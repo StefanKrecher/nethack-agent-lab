@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 13,
+  "sequence": 14,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T10:27:13.726Z",
-  "checkpointed_at": "2026-12-21T10:27:13.726Z",
-  "base_revision": "aa2a52d84e092e3caebb0e0be9498e76948870e6",
+  "observed_at": "2026-12-21T10:30:07.272Z",
+  "checkpointed_at": "2026-12-21T10:30:07.272Z",
+  "base_revision": "d0605e72c19f42999d94c0e07d7eef48198d8487",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 6,
-    "turn": 2209,
-    "x": 5,
-    "y": 13
+    "turn": 2359,
+    "x": 24,
+    "y": 11
   },
   "stats": {
     "hp": 33,
@@ -147,6 +147,13 @@
       "quantity": 1,
       "buc": null,
       "note": "Durable reserve; not yet consumed. Confirm slot live before use."
+    },
+    {
+      "letter": "k",
+      "identity": "elven dagger",
+      "quantity": 1,
+      "buc": null,
+      "note": "Carried, not readied or wielded."
     }
   ],
   "identified_items": [
@@ -158,6 +165,7 @@
     }
   ],
   "map_summary": [
+    "D4 (24,11), mapped central corridor. Dwarvish cloak left at (46,12) after burden warning; retained k elven dagger. Jackal corpse last seen on (65,6) after T2303, do not eat it after age passes. D5 main stairs (71,5); Mines stairs (35,7) distinct. Pet last seen near west room around T2213; not confirmed killed or gone.",
     "D4 return at (5,13), observed kitten in western stair room. D3 eastern object (62,11) confirmed locked chest, left untouched. D3 gold piles (31,14),(29,16) collected (+9).",
     "D3 arrival (47,4), tame kitten seen nearby in stair room. D2 southeastern and northeastern connected rooms explored; armor at (51,18) identified duplicate orcish helm and left. Short D2 approach via confirmed open door (35,13), main D3 staircase (34,14).",
     "At T2007 D2 (25,8) by D1 up stair; no immediate hostile shown, but kitten did not appear on arrival. Previously nearby on D2 at T1765; search nearby routes and distinguish f by far look. D1 exit not used. D1 entry/downstairs linked to D2.",
@@ -183,7 +191,7 @@
     "D4 up at current (5,13), revisited and adjacent kitten confirmed. D4 path through western hallway avoids (15,12) boulder and former green mold site (27,13) unless reverified."
   ],
   "objective": "Resume the same v3.1 pilot through absolute T2604; establish sustainable food, recover kitten when safe, and conserve character.",
-  "next_action": "Search D4 main-dungeon paths for supplies and consider already visited D5, only under G3 with baby cat/food/return verified. Mines route remains an optional branch with prior werejackal hazard; avoid without reason.",
+  "next_action": "Perform bounded search in D4 to retrieve tame kitten. Current 200-nutrition lichen is still carried, normal hunger. If pet cannot be retrieved after bounded checks, prefer meaningful known main-dungeon progression and record relationship before a transition. Do not enter the Mines for gear.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -284,6 +292,12 @@
       "observed_at": "2026-12-21T10:27:13.726Z",
       "turn": 2209,
       "summary": "On D3 evaluated eastern (62,11) as locked chest via far look and left it. Gathered 9 confirmed gold, avoided mapped trap coordinates, delayed descent after kitten took the other room route. At T2208 verified tame kitten adjacent through far look; safely descended to D4 with kitten alongside. Normal nutrition, durable lichen and HP33/33 intact."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T10:30:07.272Z",
+      "turn": 2359,
+      "summary": "Completed 150-turn checkpoint interval at T2359, full HP33/33. D4 identified grid bug and jackal before safe single-attack kills, no HP loss. Took an elven dagger k to supplement weapon; G8 declined cloak after carrying prompt predicted burden. Confirmed main D5 stair, deferred changing floor to find kitten. No new food carried beyond durable lichen; jackal corpse left on D4 and is now old."
     }
   ],
   "model_metadata": {
