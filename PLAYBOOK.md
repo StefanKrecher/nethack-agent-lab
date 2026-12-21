@@ -10,3 +10,9 @@
 - Before prayer, identification, risky equipment changes, polymorph, level transitions and artifact interactions, consult current constraints and version if uncertain.
 - Learn from outcomes; promotion to policy requires evidence and a clear prevention mechanism.
 - Read [knowledge/index.md](knowledge/index.md) for phase-specific pointers. Avoid loading the entire corpus into every interaction.
+
+## High-risk gates added from observed runs
+- **Before irreversible entry, prove the return route.** Check actual walls, doors, stairs, and who can move between you and them. A boulder is not guaranteed diagonal cover. If there is no verified independent option, delay an optional entry. In a no-teleport zone, ordinary teleport is not a plan.
+- **Before the first damaging exchange, stage a ready response.** Verify relevant charges, accessibility (outside the bag for emergencies), BUC where material, and the level's restrictions. After a strong hit, reconsider while at least two plausible enemy blows are still survivable; don't count on a guessed kill.
+- **At contested stairs or after UI ambiguity, stop and inspect before a turn-taking command.** Include warning indicators, alternate glyph meanings, and monsters behind the player. A clear-looking frame does not certify safe resting or movement.
+- **Food and pet are equipment gates.** Keep known food outside the bag before prolonged branches, don't probe unknown doorways while failing from hunger, and verify exact pet identity, adjacency and ability to follow before using stairs. After arrival verify it actually followed.
