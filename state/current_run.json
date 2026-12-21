@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 195,
+  "sequence": 196,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T23:38:54.818Z",
-  "checkpointed_at": "2026-12-21T23:38:54.818Z",
-  "base_revision": "8007766d88a8b5d1b69db7bf164e83a8ea0e38c9",
+  "observed_at": "2026-12-21T23:39:45.921Z",
+  "checkpointed_at": "2026-12-21T23:39:45.921Z",
+  "base_revision": "6368fe0274e367b9fdf87c7b125441df846f4996",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 11,
-    "max_dungeon_level": 11,
-    "turn": 9566,
-    "x": 23,
-    "y": 4
+    "dungeon_level": 12,
+    "max_dungeon_level": 12,
+    "turn": 9567,
+    "x": 40,
+    "y": 15
   },
   "stats": {
     "hp": 79,
@@ -419,6 +419,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9567 (40,15) on verified actual upstairs, HP79/79 AC−2 XL8 Pw12/12 Wi12, 41 loose gold, lamp w active, normal statuses. Landing room x40–44,y14–17, north closed door candidate (42,13); visible potion (44,14), fountain (44,17), darker east boundary incomplete; no monsters visible. No deeper staircase found yet.",
     "Main D11 T9566 regular down (23,4), HP79/79 AC−2 XL8, HUD41, lamp w lit, wisdom now 12, no ailments and not hungry. Ghoul first adjacent x26,y10 from north corridor, took one dagger, blue gem and one yellow-brown gem hit; not killed; last x24,y15 T9561. Reversible route north up corridor to current stairs worked. Ochre jelly thought closed in at (12,6) has since passed to near (19,4) T9566, known still alive and dangerous. Projectile dagger and three gems uncollected mid-east corridor near x26,10, not worth a blind melee trip.",
     "Main D11 T9542 (21,16) on exact regular upstairs, HP79/79 AC−2, HUD 41 gold (94 stowed), no ailment. South room x21–23,y14–17, eastern doorway candidate (24,15), north via (22,13),(22,12),(22,11),(22,10),(21,9),(21,8),(21,7). D11 down > at (23,4) directly observed in x21–23 y3–6 room. West path into D11 landing room behind closed door (12,6); no reason to reopen because ochre jelly still alive there. Ordinary kobold killed in single hit near (17,4); no followup threat or corpse consumption.",
     "Main D11 T9520 (7,6) fresh lit room x7–11,y4–9 bounded by walls with lone visible door + (12,6). 'j' unknown at (8,9), distance3, no visible others. HP77/79 AC−2 XL8; no ailments or landing injury. D10 hole (21,7) verified, not a way back.",
@@ -494,6 +495,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D12 regular up (40,15) while standing exact ':' message; D11 return to known (23,4), re-observe west jelly and southern ghoul before leaving stair. D12 single presently seen north door, room safe on arrival only.",
     "D11 down (23,4) directly verified by ':' T9566, currently standing at full HP. Return from ordinary D12 up to this same known tile; on re-entry check ochre jelly west and ghoul south. D11 up (21,16) still true, but Ghoul last at east doorway (24,15); do not assume immediate access/confinement.",
     "D11 regular up at (21,16) exact standing message T9541, now at it after picking up 41 gold. Going up returns to D10 ordinary down (visible glyph near x59,y18; actual D10 landing unverified and opposite side from old ward). Immediate reversible in-level fallback north through corridor to both stairs/cleared rooms; if descending D12 verify access and after arrival.",
     "D11 (7,6) landed via one-way hole. Only visible room exit unverified '+' (12,6); no actual upstairs found. Need safe reconnaissance before any further level transition. D10 ordinary down inferred from > on map near (59,18), not spatially verified by movement.",
@@ -503,8 +505,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Scout ordinary D12 from the actual return staircase; acquire sustainable food, safe projectiles, and defensive resources. No commitment to deeper levels without readiness.",
-  "next_action": "Fresh verify D11 down and adjacent threat distance, then cautiously descend exactly once to ordinary D12, scope actual combat/resistance hazards and reversible retreat. No exploring or resting on an ambiguous landing.",
+  "objective": "Scout and improve preparation on D12; protect return route, seek food and known equipment or safe identification.",
+  "next_action": "Approach and inspect visible potion in clear landing room without consuming unknown mixture. Map exits north/east under light, safely open ordinary door if surroundings allow; avoid optional terrain risks and fountains. Confirm threats before movement beyond room.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -633,6 +635,12 @@
       "observed_at": "2026-12-21T23:38:54.818Z",
       "turn": 9566,
       "summary": "Opened east bypass from D11 upstairs room and discovered Ghoul (adjacent at corner, confirmed farlook). G2 FAIL melee due to paralysis; immediate retreat without HP drop, relit w T9550 and used long aligned x26 corridor. Dagger and two gems hit, one gem missed; no kill. Repositioned whenever gap dropped to 2, and used mapped north route rather than pursue. Ochre jelly subsequently confirmed alive at (19,4) near north stairs, despite earlier closed door; ordinary closed door is not reliable containment. T9566 exact 'There is a staircase down here' at (23,4); full HP, normal status, ration + emergency lizards. Planned G3 reversible ordinary D12 reconnaissance: depart known staircase with no visible adjacent foe, observe precise arrival before any other turn, favor retreat to D11 on dangerous arrival if actual up usable. Do not rely on digging remaining, poison protection or unknown consumables; G7 blocks optional unfamiliar special transition."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:39:45.921Z",
+      "turn": 9567,
+      "summary": "G3 pass for one ordinary reversible staircase reconnaissance: D11 down stood verified at (23,4), full 79 HP, no status, controlled lantern, food ration, D11 path known and no immediate visible range; actual D12 landing at (40,15), matching same health and no immediate monsters. ':' verifies actual return upstairs. No farther game moves before checkpoint."
     }
   ],
   "model_metadata": {
