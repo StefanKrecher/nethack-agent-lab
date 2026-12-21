@@ -1,25 +1,206 @@
 {
   "schema_version": 1,
-  "sequence": 0,
-  "run_id": null,
-  "status": "uninitialized",
-  "observed_at": null,
-  "checkpointed_at": null,
-  "base_revision": null,
-  "game": {"server": null, "variant": null, "version": null, "character": null, "role": null, "race": null, "alignment": null},
-  "position": {"branch": null, "dungeon_level": null, "max_dungeon_level": null, "turn": null, "x": null, "y": null},
-  "stats": {"hp": null, "hp_max": null, "power": null, "power_max": null, "ac": null, "xl": null, "hunger": null, "encumbrance": null},
-  "confirmed_protections": [],
-  "hypotheses": [],
+  "sequence": 1,
+  "run_id": "attempt-24",
+  "status": "paused",
+  "observed_at": "2026-12-21T07:35:00Z",
+  "checkpointed_at": "2026-12-21T07:52:06.095Z",
+  "base_revision": "3cab2ba635c2cd5dcc8b2c32c39f2cc92a9d2c0e",
+  "game": {
+    "server": "Hardfought EU",
+    "variant": "vanilla (nh367-hdf)",
+    "version": "3.6.7-1",
+    "character": "Ensslin",
+    "role": "Valkyrie",
+    "race": "dwarf",
+    "alignment": "lawful",
+    "gender": "female"
+  },
+  "position": {
+    "branch": "Gnomish Mines",
+    "dungeon_level": 5,
+    "max_dungeon_level": 6,
+    "turn": 1604,
+    "x": 15,
+    "y": 15
+  },
+  "stats": {
+    "hp": 28,
+    "hp_max": 28,
+    "power": 3,
+    "power_max": 3,
+    "ac": -2,
+    "xl": 2,
+    "hunger": "normal (no hunger warning shown)",
+    "encumbrance": "unburdened",
+    "gold": 41
+  },
+  "confirmed_protections": [
+    "Innate cold resistance (Valkyrie); other resistances not verified."
+  ],
+  "hypotheses": [
+    "One unidentified tin remains after consuming one; confirm inventory letter and quantity before opening.",
+    "The known slow monster wand has unknown remaining charges and BUC. Do not count it as a guaranteed escape.",
+    "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful."
+  ],
   "status_effects": [],
-  "inventory": [],
-  "identified_items": [],
-  "map_summary": [],
-  "known_risks": [],
-  "escape_options": [],
-  "objective": "Verify repository access and existing live game before any moves.",
-  "next_action": "Perform access test and reconcile actual terminal state.",
+  "inventory": [
+    {
+      "letter": "a",
+      "identity": "long sword",
+      "enchantment": 1,
+      "buc": null,
+      "quantity": 1,
+      "wear": "wielded"
+    },
+    {
+      "letter": "b",
+      "identity": "dagger",
+      "enchantment": 0,
+      "buc": "blessed",
+      "quantity": 1,
+      "wear": "not readied"
+    },
+    {
+      "letter": "c",
+      "identity": "small shield",
+      "enchantment": 3,
+      "buc": "uncursed",
+      "quantity": 1,
+      "wear": "worn"
+    },
+    {
+      "letter": "d",
+      "identity": "dagger",
+      "quantity": 4,
+      "buc": null,
+      "note": "Four reported in final pickup; verify current quantity."
+    },
+    {
+      "letter": "e",
+      "identity": "tin",
+      "contents": null,
+      "quantity": null,
+      "buc": null,
+      "note": "One expected; recheck."
+    },
+    {
+      "letter": "f",
+      "identity": "orcish dagger",
+      "buc": null
+    },
+    {
+      "letter": "g",
+      "identity": "orcish helm",
+      "enchantment": 0,
+      "buc": null,
+      "wear": "worn"
+    },
+    {
+      "letter": "h",
+      "appearance": "clear potion",
+      "identity": "water (clear appearance)",
+      "buc": null,
+      "quantity": 2
+    },
+    {
+      "letter": "i",
+      "appearance": "brown potion",
+      "identity": null,
+      "buc": null
+    },
+    {
+      "letter": "j",
+      "appearance": "triangular amulet",
+      "identity": null,
+      "buc": null
+    },
+    {
+      "letter": "l",
+      "identity": "plate mail",
+      "enchantment": 0,
+      "buc": null,
+      "wear": "worn"
+    },
+    {
+      "letter": "m",
+      "appearance": "black potion",
+      "identity": null,
+      "buc": null
+    },
+    {
+      "letter": "n",
+      "appearance": "swirly potion",
+      "identity": null,
+      "buc": null
+    },
+    {
+      "letter": "o",
+      "appearance": "zinc wand",
+      "identity": "slow monster",
+      "buc": null,
+      "charges": null
+    },
+    {
+      "letter": "p",
+      "appearance": "smoky potion",
+      "identity": null,
+      "buc": null
+    },
+    {
+      "letter": "q",
+      "identity": "towel",
+      "buc": null
+    }
+  ],
+  "identified_items": [
+    {
+      "appearance": "zinc wand",
+      "identity": "slow monster",
+      "evidence": "Engraving test, turn 971: floor bugs slowed; 3.6.7 engrave.c maps this effect to slow monster.",
+      "charges_consumed_in_test": 1
+    }
+  ],
+  "map_summary": [
+    "Coordinates are terminal map positions, zero-based; verify after restoration.",
+    "Gnomish Mines 1: up (34,14) to D4. Known northwest route from (15,15) through (14,14), (13,13), (12,12), (11,11) and (10,10); actual safety must be checked again. The longer old route to the up stair loops through the southern passage; the hostile lies on or near it.",
+    "D4: Mines down (35,7); main D5 down (71,5); up (5,13). Green mold last seen (27,13); avoid passive contact. D5 main up (16,6), D6 down (57,5), locked chest (58,5), fountain (49,6). D6 main up (46,16).",
+    "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
+  ],
+  "known_risks": [
+    "At save, human-form werejackal at (18,15) threw daggers along the east firing line; last attack missed. Can switch to animal form and spread lycanthropy; it was not slowed or damaged. Tame kitten last (16,13).",
+    "Dark cavern. A previously traversed route is not proof of present clearance.",
+    "No confirmed heal, light source or independent escape in inventory; no prayer used this run. Prayer availability is conditional."
+  ],
+  "escape_options": [
+    "Previously traversed northwest line may break sight; confirm the first square and enemy options when play is authorized.",
+    "The up stair at (34,14) is a longer goal, not an immediate escape. An identified slowing wand is conditional control only."
+  ],
+  "objective": "Preserve the existing paused save. After explicit authorization, stabilize the werejackal encounter and obtain reliable food and light before deeper Mines exploration.",
+  "next_action": "None while paused. After explicit owner authorization, restore only the Ensslin nh367-hdf save, reconcile turn, position and status, identify the hostile afresh and evaluate a move that breaks its firing line or verified ranged control before any approach.",
   "pending_prompt": null,
-  "evidence": [],
-  "model_metadata": {"model": null, "reasoning": null, "source": null}
+  "evidence": [
+    {
+      "kind": "direct_terminal_observation",
+      "time_precision": "minute",
+      "observed_at": "2026-12-21T07:35:00Z",
+      "turn": 1604,
+      "summary": "Status and position observed immediately before native save; launcher then showed a resumable save for nh367-hdf."
+    },
+    {
+      "kind": "read_only_launcher_recheck",
+      "observed_at": "2026-12-21T07:51:00Z",
+      "summary": "Existing Hardfought EU launcher still showed Ensslin and Resume last save [nh367-hdf]. The save was not reopened: the launcher confirms availability, not refreshed HP, coordinates or threats."
+    },
+    {
+      "kind": "upstream_reference",
+      "summary": "NetHack 3.6.7 release: engrave.c, WAN_SLOW_MONSTER.",
+      "url": "https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/engrave.c"
+    }
+  ],
+  "model_metadata": {
+    "model": null,
+    "reasoning": null,
+    "source": null
+  }
 }
