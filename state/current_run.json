@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 19,
+  "sequence": 20,
   "run_id": "attempt-24",
   "status": "paused",
-  "observed_at": "2026-12-21T11:19:55.319Z",
-  "checkpointed_at": "2026-12-21T11:19:55.319Z",
-  "base_revision": "03bb21f2327e82557e82c4768304009f3eba283b",
+  "observed_at": "2026-12-21T11:34:31.299Z",
+  "checkpointed_at": "2026-12-21T11:34:31.299Z",
+  "base_revision": "d41e89128226045c37309e3cb38474e6feb3a223",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 6,
     "max_dungeon_level": 6,
-    "turn": 2628,
-    "x": 55,
-    "y": 12
+    "turn": 2686,
+    "x": 45,
+    "y": 17
   },
   "stats": {
-    "hp": 29,
+    "hp": 33,
     "hp_max": 33,
     "power": 5,
     "power_max": 5,
     "ac": -2,
     "xl": 3,
-    "hunger": "normal; no hunger indicator at T2628",
+    "hunger": "normal; no hunger indicator at T2686",
     "encumbrance": "unburdened",
     "gold": 50
   },
@@ -165,6 +165,7 @@
     }
   ],
   "map_summary": [
+    "At T2686 D6 (45,17), quiet explored stair room. Up staircase (46,16) cleared of a floating eye by 3 identified dagger shots from (43,16), all collected again. West corridor along y18 runs to player-accessible (28,18), boulder (27,18), blank beyond with no observed landing. No push. Known northern link (47,15)–(46,14) is a candidate route. Away from the staircase when saving.",
     "Final quiet D6 room (55,12) via confirmed open doorway (54,12); D6 up to D5 at (46,16) reached via mapped corridor and broken doorway (49,19). Eastern D6 rooms visited, no deeper descent in pilot. Max D6 matches pre-pilot maximum.",
     "At D6 (46,16) known up to D5, tame kitten seen one tile south after landing. D5 bypassed boulder at (52,11) via north (47,*); door (48,4) open. Floating eye last seen (50,6), avoided; D5 chest not forced.",
     "D5 main arrival at (16,6) from D4 ordinary staircase with kitten. D4 hidden door found (23,6) reveals spider room with peaceful gnome, gecko, and cave spiders; avoid reentry without a reason. D5 prior down to D6 (57,5), locked chest (58,5), fountain (49,6); verify due coordinate overlays.",
@@ -186,16 +187,16 @@
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "At T2628 HP29/33; all 24 turns after restoration spent on controlled recovery at (55,12). Hunger normal; no inventory changes observed. No confirmed consumable healing or independent escape; prior prayer T1792–1795, no repeat.",
-    "Tame kitten positively identified by far look at (53,12) T2607; later intermittent corridor/doorway display. No f on final frame; reverify on restore.",
-    "D6 known temporary threat corridor around (49,19)–(52,15): named kobold mummy destroyed and two iguanas killed; old mummy remains near (50,17), not food. Do not equate previous cleared state with current safety."
+    "At T2686 HP33/33; hunger normal, one carried lichen and five ordinary daggers plus other checked weapons. No known consumable healing or independent escape; prior prayer T1792–1795, do not repeat without eligibility.",
+    "Tame kitten positively checked at (54,12) and (29,18) during block. Single f at (46,16) on final frame, consistent with tame kitten; verify again on restore.",
+    "Old kobold corpse and mummy wrapping at (50,17), confirmed by floor menu, left in place. Do not eat corpse. Floating eye at (46,16) specifically killed at T2681 with ranged daggers; no known other hostile in latest frame."
   ],
   "escape_options": [
-    "Retrace observed route via (54,12),(53,12),(52,14),(50,19) and then (46,16) to D5, checking corridors/monster positions freshly. Prior threats defeated, but room is not guaranteed permanently safe.",
+    "Known D6 up stair (46,16) to D5, close to (45,17). Before using check live occupancy, return route and pet. D6 linked east via broken door (49,19) and corridor; far west ends at unpushed boulder.",
     "No identified instant healing or escape; unknown items must not be relied on."
   ],
-  "objective": "Production mode authorized. Routine native save at T2628 between execution windows, not an owner-requested pause. Next execution window may continue without new approval.",
-  "next_action": "Reconnect only if necessary, verify same Ensslin EU nh367-hdf save and exact live state, recover remaining HP on safe observed ground under G5 if warranted, keep the known lichen as reserve and find additional durable food or a verified lower-risk equipment improvement before optional descent. Do not rely on prayer or an unverified wand charge.",
+  "objective": "Production v3.1 active. Routine native save at T2686 between execution windows. D6 up staircase is clear after ranged kill; find additional durable food, safe equipment/identification opportunity or verified further route without using an unknown item.",
+  "next_action": "Restore exact save and confirm pet/health. Investigate north of the known D6 up-stair room via (47,15) then (46,14) only if freshly clear; check map, hazards and reacquire a safe return before exploring. West corridor is boulder-blocked and its west landing was not observed, so do not prioritize a push. If food pressure rises, use the known lichen before a critical condition. Do not rely on prayer or an unverified wand charge.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -332,6 +333,12 @@
       "observed_at": "2026-12-21T11:19:55.319Z",
       "turn": 2628,
       "summary": "A24 resumed in production. G5/G8 approved controlled single waits in the quiet D6 room (55,12); stops on glyph change and each HP change. At T2607 a new f was confirmed tame kitten by zero-turn far look before resuming recovery. HP26/33 to 29/33; remained D6, AC-2, XL3, no hunger or burden indicator. Native S save verified on the existing authenticated Ensslin launcher offering Resume last save [nh367-hdf]. No turn after T2628. Release sole terminal ownership for the next scheduled execution window."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T11:34:31.299Z",
+      "turn": 2686,
+      "summary": "First scheduled v3.1 production window. Original authenticated launcher resumed correct Ensslin EU nh367-hdf 3.6.7-1 at T2628. Inventory at T2630 confirmed five d daggers, carried e lichen, +1 longsword and armor. G1/G8 stopped for changed glyphs or first HP change; identified tame kitten before displacement. Passed old corpse without pickup/consumption. Evaluated (27,18) boulder at T2662 and G6 deferred pushing: western destination unobserved, safe other route available. G2 rejected melee against identified floating eye. At full HP from (43,16), with clear horizontal line and kitten off it, three in-game dagger throws killed it at T2681 without damage. All three recovered at T2685. Moved off stairs to (45,17), saved natively at T2686 and verified authenticated launcher plus Resume last save [nh367-hdf]. No turn after save."
     }
   ],
   "model_metadata": {
