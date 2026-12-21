@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 198,
+  "sequence": 199,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T23:42:38.542Z",
-  "checkpointed_at": "2026-12-21T23:42:38.542Z",
-  "base_revision": "74872f1ecdb94e9e6094fa90c21f7549b3d14b0d",
+  "observed_at": "2026-12-21T23:45:55.652Z",
+  "checkpointed_at": "2026-12-21T23:45:55.652Z",
+  "base_revision": "3a45ce9699277f6e4b9e3797fec21179322445ba",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9578,
-    "x": 46,
-    "y": 14
+    "turn": 9623,
+    "x": 33,
+    "y": 16
   },
   "stats": {
     "hp": 79,
@@ -33,7 +33,7 @@
     "xl": 8,
     "hunger": "normal HUD after paid ration T8919; one reserve ration and two lizard corpses outside bag",
     "encumbrance": "unburdened",
-    "gold": 41
+    "gold": 78
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie); other resistances not verified.",
@@ -427,6 +427,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9623 (33,16) safe lit corridor after Yellow Light harmless explosion, HP79/79 AC−2 XL8; towel q OFF, sight restored, w still lit. Down not found. D12 upstairs (40,15); northern verified route leads via door (42,13) to North room with peaceful gnome lord, then west via (38,8),(37,8–11),(34,12–15),(33,15–17). Top West near (37,5)→(36,4) fails current load despite Unburdened. Southwest terminus (33,17) cannot diagonally enter open door (32,18); eight bounded searches no revealed connecting corridor, do not repeat or assume inaccessible forever. East route from (45,14) through peaceful horse corridor has not been explored beyond (46,14). Go back and pursue east or newly proven alternate.",
     "Main D12 T9578 (46,14) HP79/79 no statuses, x41–44 room clear, w lit. Saddled warhorse verified peaceful at T9576 after vegetarian-food offer, wandered independently and nearby at (47,14) T9578; not tame, no attack. Same ration recovered and remains i. East adjacent physically blocked by horse (do not bump). Confirmed clear approach back west via (45,14); alternate north door (42,13) from safe landing room.",
     "Main D12 T9575 (44,14), HP79/79 no status, exact dust Elbereth read T9574. East doorway (45,14); saddled warhorse farlooked (48,15), approached to (45,14) before moving to (46,14); no damage. Original upstairs (40,15) unblocked. North closed door (42,13) remains alternative. One verified food ration i; no immediate nutritional pressure.",
     "Main D12 T9567 (40,15) on verified actual upstairs, HP79/79 AC−2 XL8 Pw12/12 Wi12, 41 loose gold, lamp w active, normal statuses. Landing room x40–44,y14–17, north closed door candidate (42,13); visible potion (44,14), fountain (44,17), darker east boundary incomplete; no monsters visible. No deeper staircase found yet.",
@@ -505,6 +506,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D12 known return from west (33,16)→(33,15)→(34,15..12)→(35,12),(35,11),(36,11),(37,11..8),(38,8)→north room east and south via (46,9..11),(42,11..14)→(40,15) regular up; reverify threats and doorway. Alternate through wall not established.",
     "D12 regular up (40,15) while standing exact ':' message; D11 return to known (23,4), re-observe west jelly and southern ghoul before leaving stair. D12 single presently seen north door, room safe on arrival only.",
     "D11 down (23,4) directly verified by ':' T9566, currently standing at full HP. Return from ordinary D12 up to this same known tile; on re-entry check ochre jelly west and ghoul south. D11 up (21,16) still true, but Ghoul last at east doorway (24,15); do not assume immediate access/confinement.",
     "D11 regular up at (21,16) exact standing message T9541, now at it after picking up 41 gold. Going up returns to D10 ordinary down (visible glyph near x59,y18; actual D10 landing unverified and opposite side from old ward). Immediate reversible in-level fallback north through corridor to both stairs/cleared rooms; if descending D12 verify access and after arrival.",
@@ -516,7 +518,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Scout and improve preparation on D12; protect return route, seek food and known equipment or safe identification.",
-  "next_action": "Avoid entering tile occupied by peaceful saddled warhorse. If it clears exact east corridor, scout each new tile under light; otherwise return west and open alternative north door. Seek more food, especially apple/carrot for optional horse taming after G4, and survival kit. No deeper level transition without fresh G3.",
+  "next_action": "Return along verified west route to D12 north/landing area, track domestic peaceful horse exactly and scout east if tile clear. Do not retry western blocked diagonal or spend resource changing geometry absent need. Prefer finding food and improving defenses to mere depth.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -663,6 +665,12 @@
       "observed_at": "2026-12-21T23:42:38.542Z",
       "turn": 9578,
       "summary": "G2/G4/G6 PASS for specifically a non-weapon food offer from exact verified dust Elbereth, with unambiguous single domestic warhorse target at (46,14), separation2 and unobstructed single step doorway. T9576 exact 'The food ration misses the saddled warhorse.' Output alone did not establish failure: zero-turn farlook subsequently explicitly 'peaceful saddled warhorse'. Not tame. It moved aside, T9577 actual food ration on same corridor square, T9578 retrieved i, no resource loss/no damage. Never bump or attack the peaceful horse; prefer apple/carrot for taming if later found."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:45:55.652Z",
+      "turn": 9623,
+      "summary": "T9590 peaceful gnome lord farlook, 37 loose gold gathered (HUD78). T9597 exact 'You are carrying too much to get through' on attempt to go diagonal (37,5)->(36,4) while unburdened; turned to second west route. At T9612 confirmed real open door (32,18) but diagonal from (33,17) did not move; eight deliberate searches found no connecting tile. On retreat identified yellow light at (34,12) from (33,16), no other nearby threat. Verified 3.6.7 monst.c and mondata.c/mhitu.c; G2/G4/G8 PASS: known removable towel q, stationary at secure clear tile with short monitoring and true return path. P q exact T9620 wearing and Blind, no other local telepathic threats; T9622 exact 'It explodes! You seem unaffected by it.' R q real T9623 'You were wearing a towel. You can see again.' HP79 across encounter, yellow light now absent. No blind moves and no offensive resource used."
     }
   ],
   "model_metadata": {
