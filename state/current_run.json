@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 7,
+  "sequence": 8,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-21T09:33:44.448Z",
-  "checkpointed_at": "2026-12-21T09:33:44.448Z",
-  "base_revision": "a098bf25074b8031a31c88061859b04dcf7261d0",
+  "status": "paused",
+  "observed_at": "2026-12-21T09:35:55.070Z",
+  "checkpointed_at": "2026-12-21T09:35:55.070Z",
+  "base_revision": "0126dd1195e17cdd2eafcd3c968b570e5da105b3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 6,
-    "turn": 1766,
+    "turn": 1782,
     "x": 12,
-    "y": 14
+    "y": 4
   },
   "stats": {
     "hp": 28,
@@ -144,7 +144,8 @@
     }
   ],
   "map_summary": [
-    "D1 arrival at (12,14), down stair to known D2 beneath player. At (12,15), far look identified a locked large box, contents and trap status unknown. D1 exit at roughly (40,14) is excluded. No food visible. No kitten visible on arrival; last on D2 two squares from (25,8), confirmed tame earlier. Do not claim it followed or was lost.",
+    "At native save, D1 (12,4), on mapped corridor one tile west of a room threshold. Known return walk along west/north corridor to D1 downstairs (11,14) and D2, subject to fresh checks. D1 locked large box at (11,15); not a verified food source. Do not treat the dungeon-exit stair as a retreat option.",
+    "D1 arrival at (11,14), down stair to known D2 beneath player. At (11,15), far look identified a locked large box, contents and trap status unknown. D1 exit at roughly (40,14) is excluded. No food visible. No kitten visible on arrival; last on D2 two squares from (25,8), confirmed tame earlier. Do not claim it followed or was lost.",
     "D2 arrival at (34,14), downstairs to D3 beneath player; D1 up stair at (25,8). Tame kitten far-looked at (35,12) via infravision after arrival; no hostile observed. Check corridor and door type before moving; no food apparent on the currently shown map.",
     "D3 arrival at (30,14) from D4; tame kitten followed, adjacent room glyph h at (28,15) confirmed statue of a hobbit by far look (not a monster). Gold east of hero, spare armor south, return stairs beneath hero; potential D2 up at (47,4), verify route and pets. Avoid teleport trap (28,4) and unidentified trap (12,10).",
     "At D4 (33,8), Mines stair (35,7), west doorway around (30,9), tame kitten seen in room. Marker at Mines-side landing from fallen blessed dagger is not verified; do not return just for it.",
@@ -156,16 +157,16 @@
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "Hungry since T1692, no carried known food after consuming the tin. No confirmed healing item, BUC checks, altar or eligible prayer. Prioritize a verified food source or safe protective fallback; escalate at Weak. Do not delve further carrying no food.",
+    "Hungry since T1692 (90 observed turns at save), no known carried or visible food, no known shop or altar in dungeon overview. Not Weak at save. No confirmed prayer eligibility; no prayer in pilot. Avoid consuming additional turns without a credible nutrition plan.",
     "Werejackal not killed or neutralized; remains a risk on return to Mines. Gecko and an unidentified e were observed there; kitten disengaged and followed to D4.",
     "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
   "escape_options": [
-    "Return down to D2 from (12,14) if needed; pet last seen near D2 up stair, not lost.",
-    "No independent verified emergency escape. Do not use D1 exit."
+    "Retrace the observed corridor to the D1 downstairs (11,14) if justified after a fresh frame; tame kitten last observed on D2. No verified rapid escape consumable.",
+    "No dungeon exit (ascension not achieved), no Fountain, no forced locked box without a verified safe plan."
   ],
-  "objective": "Controlled v3.1 pilot (turn cap T2604): stabilize, verify known food and retreat options; preserve Attempt 24.",
-  "next_action": "Assess alternative food sources or safe known recovery while Hungry. Evaluate exact locked box/trap mechanics before any action, never risk the primary weapon blindly. Preserve the character if no sufficiently safe line can be established.",
+  "objective": "PILOT ENDED; preserve native paused save. Resume this same character only after explicit owner authorization and a credible food/recovery plan.",
+  "next_action": "None while paused. After explicit owner authorization, validate runtime CI and restore only the matching Hardfought save, reconcile displayed facts and verify nutrition alternatives and prayer prerequisites from observed evidence before any further voluntary risk.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -225,6 +226,12 @@
       "observed_at": "2026-12-21T09:33:44.448Z",
       "turn": 1766,
       "summary": "On D2, confirmed west door and used safe observed corridors to (25,8). G3 delayed ascent for bounded waits/repositioning, but kitten remained two steps away. Early survival and reversible D1 food search took priority; record pet location for return rather than claiming it followed. D1 arrival full HP, Hungry, no visible food or hostile, nearby locked large box confirmed by far look."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T09:35:55.070Z",
+      "turn": 1782,
+      "summary": "D1 overview showed no known shop/altar; attributes verified lawful, Hungry and LT sword wielded but not luck/deity favor/eligibility. G6 rejected locked box risk (chest traps can include poison or 6d6 explosion); G5/G8 stopped before Weak with no verified nourishment. Exact cell indexing corrected past D1 entry coordinates to (11,14) and locked box to (11,15). Confirmed native save at T1782 on corridor (12,4), 28/28 HP, AC-2, XL2. Launcher authenticated Ensslin and offered Resume last save [nh367-hdf] after save without another restore."
     }
   ],
   "model_metadata": {
