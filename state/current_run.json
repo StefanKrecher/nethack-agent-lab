@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 8,
+  "sequence": 9,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-21T09:35:55.070Z",
-  "checkpointed_at": "2026-12-21T09:35:55.070Z",
-  "base_revision": "0126dd1195e17cdd2eafcd3c968b570e5da105b3",
+  "status": "active",
+  "observed_at": "2026-12-21T10:14:41.346Z",
+  "checkpointed_at": "2026-12-21T10:14:41.346Z",
+  "base_revision": "19016872d31fb91b070dc9292a4bb773f63cc1d7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 6,
-    "turn": 1782,
-    "x": 12,
+    "turn": 1795,
+    "x": 22,
     "y": 4
   },
   "stats": {
@@ -31,7 +31,7 @@
     "power_max": 3,
     "ac": -2,
     "xl": 2,
-    "hunger": "Hungry",
+    "hunger": "normal; Tyr nourished at T1795",
     "encumbrance": "unburdened",
     "gold": 41
   },
@@ -157,16 +157,16 @@
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "Hungry since T1692 (90 observed turns at save), no known carried or visible food, no known shop or altar in dungeon overview. Not Weak at save. No confirmed prayer eligibility; no prayer in pilot. Avoid consuming additional turns without a credible nutrition plan.",
+    "Hunger emergency resolved by first successful prayer; no carried food. Prior prayer at T1792–1795 establishes a new timeout of unknown exact duration. Do not rely on immediate repeat prayer; locate supplies.",
     "Werejackal not killed or neutralized; remains a risk on return to Mines. Gecko and an unidentified e were observed there; kitten disengaged and followed to D4.",
     "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
   "escape_options": [
-    "Retrace the observed corridor to the D1 downstairs (11,14) if justified after a fresh frame; tame kitten last observed on D2. No verified rapid escape consumable.",
-    "No dungeon exit (ascension not achieved), no Fountain, no forced locked box without a verified safe plan."
+    "Return through observed D1 corridors to D2 stairs (11,14); verify route and pet on arrival.",
+    "Do not exit the dungeon via D1 up stair; no confirmed consumable escape."
   ],
-  "objective": "PILOT ENDED; preserve native paused save. Resume this same character only after explicit owner authorization and a credible food/recovery plan.",
-  "next_action": "None while paused. After explicit owner authorization, validate runtime CI and restore only the matching Hardfought save, reconcile displayed facts and verify nutrition alternatives and prayer prerequisites from observed evidence before any further voluntary risk.",
+  "objective": "Resume the same v3.1 pilot through absolute T2604; establish sustainable food, recover kitten when safe, and conserve character.",
+  "next_action": "Search the remaining upper-level rooms for food and verified options. Keep the T1792–1795 prayer in the plan: no routine repeat. Use a fresh settled frame per gate.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -232,6 +232,17 @@
       "observed_at": "2026-12-21T09:35:55.070Z",
       "turn": 1782,
       "summary": "D1 overview showed no known shop/altar; attributes verified lawful, Hungry and LT sword wielded but not luck/deity favor/eligibility. G6 rejected locked box risk (chest traps can include poison or 6d6 explosion); G5/G8 stopped before Weak with no verified nourishment. Exact cell indexing corrected past D1 entry coordinates to (11,14) and locked box to (11,15). Confirmed native save at T1782 on corridor (12,4), 28/28 HP, AC-2, XL2. Launcher authenticated Ensslin and offered Resume last save [nh367-hdf] after save without another restore."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T10:14:41.346Z",
+      "turn": 1795,
+      "summary": "Owner authorized continuing original pilot to T2604. Normal reconnect restored Ensslin EU nh367-hdf 3.6.7-1 at T1782. Live options confirmed number_pad=1 before input. #conduct confirmed atheist; reached Weak at T1792 while moving on observed safe floor. In quiet D1 room (22,4), G5/G8 approved first major-trouble prayer based on known initial timeout and conduct, with luck and deity anger not directly visible. At T1795 Tyr was well pleased; stomach content, Weak cleared and Str13 recovered. HP28/28 unchanged."
+    },
+    {
+      "kind": "upstream_reference",
+      "summary": "Initial prayer timeout and Weak as major trouble, distinct from Hungry. Outcome observed in actual game.",
+      "url": "https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/pray.c#L1794-L1875"
     }
   ],
   "model_metadata": {
