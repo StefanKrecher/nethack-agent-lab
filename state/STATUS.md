@@ -1,7 +1,7 @@
 # Current status (derived, not authoritative)
 
-**Production v3.1.** Attempt 24 was natively saved on Hardfought EU at **T2947**, Dungeons of Doom L4, (41,8). Valkyrie XL3, HP 33/33, AC −2, 37 gold. Intrinsic telepathy confirmed after eating a fresh floating eye corpse following a no-damage ranged kill. The tame housecat remains nearby. No ascension.
+**Production v3.1.** Attempt 24 was natively saved on Hardfought EU at **T3192**, Dungeons of Doom L5, (47,5). Valkyrie XL4, HP 43/43, AC −2, 37 gold. Nutrition normal after the second successful prayer and subsequent foraging. No carried food. Prior intrinsic telepathy retained. Housecat not observed since the Mines exit; not confirmed lost or dead. No ascension.
 
-Routine handoff between scheduled windows. The cream pie was consumed and found rotten; normal hunger at save but no food carried. Seek durable nutrition without retracing exhausted loops. No parallel play or checkpoint writes.
+Immediate execution advanced 245 turns through four validated in-window checkpoints, with a routine native save before the next scheduled window. East door blocked by a live floating eye despite seven dagger hits; recover projectiles only with an evidence-backed safe route. Unidentified quadrupeds south. No parallel play or checkpoint writes.
 
 [Canonical checkpoint](current_run.json) · [Complete pilot outcome](../runs/attempt-24/pilot-v3.1-continuation.md)
