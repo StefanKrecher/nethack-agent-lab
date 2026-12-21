@@ -1,0 +1,15 @@
+# Checkpoint protocol (single writer)
+
+Canonical persisted record: state/current_run.json. Use schema in state/checkpoint.schema.json and validate with tools/validate_checkpoint.py when available. Entire checkpoint is committed as one file update; do not split authoritative state across competing snapshots.
+
+Triggers: every 150 turns (configurable), level/branch change, critical fight or status event, meaningful inventory/identity change, strategic change, before a pause or handoff, and after recovery. If persistence is unavailable, minimize further actions, safely stop, and report.
+
+1. Read latest remote checkpoint and revision. Compare run_id and checkpoint sequence. Stop on conflict; do not force-push or blindly retry.
+2. Inspect live state and update fields that are known. Unknown is null. Do not overwrite observed values with guesses or stale data; uncertain entries are marked hypothesis.
+3. Set observed_at and checkpointed_at in UTC, increment sequence exactly once, set status, next action, risks, recent evidence and source revision (the commit read before writing). For new runs, archive previous checkpoint and final report first.
+4. Validate entire JSON and cross-field invariants. Write as single commit, using expected revision/contents SHA if supported; otherwise re-read immediately before write and enforce single writer. If not possible, stop rather than race.
+5. Re-read remote file; verify new seq, run_id, and content. Capture returned revision; it cannot be self-referenced in the same commit.
+6. Update derived STATUS.md at safe boundaries; don't use it as authoritative checkpoint. If status write fails, checkpoint still wins.
+7. Keep large logs separate. Reference exact paths and verified dumplog links. Never store credentials, session tokens or private unrelated content.
+
+A checkpoint is documentation, not a savegame. It does not roll back death. When gameplay can be safely saved with native mechanisms, do so at genuine session boundaries.

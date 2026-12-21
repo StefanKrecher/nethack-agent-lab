@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ensslin checkpoint v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "sequence",
+    "run_id",
+    "status",
+    "observed_at",
+    "checkpointed_at",
+    "base_revision",
+    "game",
+    "position",
+    "stats",
+    "confirmed_protections",
+    "hypotheses",
+    "status_effects",
+    "inventory",
+    "identified_items",
+    "map_summary",
+    "known_risks",
+    "escape_options",
+    "objective",
+    "next_action",
+    "pending_prompt",
+    "evidence",
+    "model_metadata"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "uninitialized",
+        "active",
+        "paused",
+        "blocked",
+        "dead",
+        "ascended",
+        "ended"
+      ]
+    },
+    "observed_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "checkpointed_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "base_revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "game": {
+      "type": "object",
+      "required": [
+        "server",
+        "variant",
+        "version",
+        "character",
+        "role",
+        "race",
+        "alignment"
+      ],
+      "properties": {
+        "server": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "variant": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "character": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "role": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "race": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alignment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "position": {
+      "type": "object",
+      "required": [
+        "branch",
+        "dungeon_level",
+        "max_dungeon_level",
+        "turn",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "branch": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dungeon_level": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "max_dungeon_level": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "turn": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "x": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "y": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "required": [
+        "hp",
+        "hp_max",
+        "power",
+        "power_max",
+        "ac",
+        "xl",
+        "hunger",
+        "encumbrance"
+      ],
+      "properties": {
+        "hp": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "hp_max": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "power": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "power_max": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "ac": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "xl": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "hunger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "encumbrance": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "confirmed_protections": {
+      "type": "array"
+    },
+    "hypotheses": {
+      "type": "array"
+    },
+    "status_effects": {
+      "type": "array"
+    },
+    "inventory": {
+      "type": "array"
+    },
+    "identified_items": {
+      "type": "array"
+    },
+    "map_summary": {
+      "type": "array"
+    },
+    "known_risks": {
+      "type": "array"
+    },
+    "escape_options": {
+      "type": "array"
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "next_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pending_prompt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "model_metadata": {
+      "type": "object",
+      "required": [
+        "model",
+        "reasoning",
+        "source"
+      ],
+      "properties": {
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reasoning": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}
