@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 18,
+  "sequence": 19,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-21T11:17:45.595Z",
-  "checkpointed_at": "2026-12-21T11:17:45.595Z",
-  "base_revision": "6ccda3a561586c8951418518421fe2c413464e7e",
+  "status": "paused",
+  "observed_at": "2026-12-21T11:19:55.319Z",
+  "checkpointed_at": "2026-12-21T11:19:55.319Z",
+  "base_revision": "03bb21f2327e82557e82c4768304009f3eba283b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 6,
     "max_dungeon_level": 6,
-    "turn": 2604,
+    "turn": 2628,
     "x": 55,
     "y": 12
   },
   "stats": {
-    "hp": 26,
+    "hp": 29,
     "hp_max": 33,
     "power": 5,
     "power_max": 5,
     "ac": -2,
     "xl": 3,
-    "hunger": "normal; hunger warning T2548 cleared by fresh floor lichen T2576",
+    "hunger": "normal; no hunger indicator at T2628",
     "encumbrance": "unburdened",
     "gold": 50
   },
@@ -186,16 +186,16 @@
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "At T2604 HP26/33 following visible D6 combat, hunger normal plus a carried lichen corpse. No confirmed consumable healing or independent escape; prior prayer T1792–1795, no repeat. Current scene quiet when saved, never assume live safety on restore.",
-    "Tame kitten followed to D6 and was alive late in the segment (fed on iguana at T2600, last visible in corridor near (52,15) at T2601); not visible in final room frame. Reconcile location when authorized.",
+    "At T2628 HP29/33; all 24 turns after restoration spent on controlled recovery at (55,12). Hunger normal; no inventory changes observed. No confirmed consumable healing or independent escape; prior prayer T1792–1795, no repeat.",
+    "Tame kitten positively identified by far look at (53,12) T2607; later intermittent corridor/doorway display. No f on final frame; reverify on restore.",
     "D6 known temporary threat corridor around (49,19)–(52,15): named kobold mummy destroyed and two iguanas killed; old mummy remains near (50,17), not food. Do not equate previous cleared state with current safety."
   ],
   "escape_options": [
     "Retrace observed route via (54,12),(53,12),(52,14),(50,19) and then (46,16) to D5, checking corridors/monster positions freshly. Prior threats defeated, but room is not guaranteed permanently safe.",
     "No identified instant healing or escape; unknown items must not be relied on."
   ],
-  "objective": "Continue Attempt 24 in authorized v3.1 production mode toward one verified ascension. Immediate objective: recover HP on safe observed ground and build durable reserves before advancing.",
-  "next_action": "Verify live quiet room and keypad mode, recover HP under G5 with single observed waits, recheck kitten and nutrition, then route toward a verified useful objective. Do not rely on prayer or an unverified wand charge.",
+  "objective": "Production mode authorized. Routine native save at T2628 between execution windows, not an owner-requested pause. Next execution window may continue without new approval.",
+  "next_action": "Reconnect only if necessary, verify same Ensslin EU nh367-hdf save and exact live state, recover remaining HP on safe observed ground under G5 if warranted, keep the known lichen as reserve and find additional durable food or a verified lower-risk equipment improvement before optional descent. Do not rely on prayer or an unverified wand charge.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -326,6 +326,12 @@
       "observed_at": "2026-12-21T11:17:45.595Z",
       "turn": 2604,
       "summary": "Production cold start: reconnected original Hardfought EU browser terminal, authenticated the existing Ensslin account, and selected Resume last save [nh367-hdf]. The restore banner identified 3.6.7-1; restored lawful dwarven Valkyrie, D6 (55,12), T2604, HP26/33, AC-2, XL3, Pw5/5, $50, no hunger or burden indicator. No turn-taking action yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T11:19:55.319Z",
+      "turn": 2628,
+      "summary": "A24 resumed in production. G5/G8 approved controlled single waits in the quiet D6 room (55,12); stops on glyph change and each HP change. At T2607 a new f was confirmed tame kitten by zero-turn far look before resuming recovery. HP26/33 to 29/33; remained D6, AC-2, XL3, no hunger or burden indicator. Native S save verified on the existing authenticated Ensslin launcher offering Resume last save [nh367-hdf]. No turn after T2628. Release sole terminal ownership for the next scheduled execution window."
     }
   ],
   "model_metadata": {
