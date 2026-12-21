@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 12,
+  "sequence": 13,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T10:25:07.093Z",
-  "checkpointed_at": "2026-12-21T10:25:07.093Z",
-  "base_revision": "f235466a7ff6bc71344e58b55d65ce2f51243abc",
+  "observed_at": "2026-12-21T10:27:13.726Z",
+  "checkpointed_at": "2026-12-21T10:27:13.726Z",
+  "base_revision": "aa2a52d84e092e3caebb0e0be9498e76948870e6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
+    "dungeon_level": 4,
     "max_dungeon_level": 6,
-    "turn": 2144,
-    "x": 47,
-    "y": 4
+    "turn": 2209,
+    "x": 5,
+    "y": 13
   },
   "stats": {
     "hp": 33,
@@ -33,7 +33,7 @@
     "xl": 3,
     "hunger": "normal",
     "encumbrance": "unburdened",
-    "gold": 41
+    "gold": 50
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie); other resistances not verified."
@@ -158,6 +158,7 @@
     }
   ],
   "map_summary": [
+    "D4 return at (5,13), observed kitten in western stair room. D3 eastern object (62,11) confirmed locked chest, left untouched. D3 gold piles (31,14),(29,16) collected (+9).",
     "D3 arrival (47,4), tame kitten seen nearby in stair room. D2 southeastern and northeastern connected rooms explored; armor at (51,18) identified duplicate orcish helm and left. Short D2 approach via confirmed open door (35,13), main D3 staircase (34,14).",
     "At T2007 D2 (25,8) by D1 up stair; no immediate hostile shown, but kitten did not appear on arrival. Previously nearby on D2 at T1765; search nearby routes and distinguish f by far look. D1 exit not used. D1 entry/downstairs linked to D2.",
     "D1 eastern route mapped to (70,14): access via opened doors at (39,11),(40,5),(50,3), main east corridor, statue of a newt at (58,6), and broken door (69,14). Energy drain trap confirmed (45,4); go around via room row 3, not through trap. No food visible in traversed rooms.",
@@ -179,11 +180,10 @@
     "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
   "escape_options": [
-    "At D3 (47,4) prior D2 up route, with tame kitten verified on arrival. Return via this stair if necessary; recheck D2 (34,14) and current threats.",
-    "D3 planned routes avoid (28,4) teleport and (12,10) unknown trap. No confirmed consumable escape."
+    "D4 up at current (5,13), revisited and adjacent kitten confirmed. D4 path through western hallway avoids (15,12) boulder and former green mold site (27,13) unless reverified."
   ],
   "objective": "Resume the same v3.1 pilot through absolute T2604; establish sustainable food, recover kitten when safe, and conserve character.",
-  "next_action": "Search D3 rooms with kitten and durable food; may return to known D4 to provision only with G3 evidence. Do not enter deeper Mines merely because stairs are available.",
+  "next_action": "Search D4 main-dungeon paths for supplies and consider already visited D5, only under G3 with baby cat/food/return verified. Mines route remains an optional branch with prior werejackal hazard; avoid without reason.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -278,6 +278,12 @@
       "observed_at": "2026-12-21T10:25:07.093Z",
       "turn": 2144,
       "summary": "On D2 killed verified lichen then picked up durable corpse e at T2030. Identified approaching sewer rat before single combat, no damage and no corpse observed. Found tame kitten again at T2092 and verified exact adjacent tame identity at T2143; guard stopped upon distant unknown rats and used east shortcut instead. Returned to known D3 at T2144, kitten followed, HP33/33 XL3 and normal hunger."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T10:27:13.726Z",
+      "turn": 2209,
+      "summary": "On D3 evaluated eastern (62,11) as locked chest via far look and left it. Gathered 9 confirmed gold, avoided mapped trap coordinates, delayed descent after kitten took the other room route. At T2208 verified tame kitten adjacent through far look; safely descended to D4 with kitten alongside. Normal nutrition, durable lichen and HP33/33 intact."
     }
   ],
   "model_metadata": {
