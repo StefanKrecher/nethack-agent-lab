@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2,
+  "sequence": 3,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T09:22:39.590Z",
-  "checkpointed_at": "2026-12-21T09:22:39.590Z",
-  "base_revision": "eb9f0635d3cd4aa6257af3a678c6e084e90b5a25",
+  "observed_at": "2026-12-21T09:25:34.954Z",
+  "checkpointed_at": "2026-12-21T09:25:34.954Z",
+  "base_revision": "ca13fdef015cdc98b868cd62b1263ae4ef51d143",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines",
-    "dungeon_level": 5,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 4,
     "max_dungeon_level": 6,
-    "turn": 1609,
-    "x": 10,
-    "y": 10
+    "turn": 1641,
+    "x": 35,
+    "y": 7
   },
   "stats": {
     "hp": 28,
@@ -31,7 +31,7 @@
     "power_max": 3,
     "ac": -2,
     "xl": 2,
-    "hunger": "normal (no hunger warning shown)",
+    "hunger": "Hungry",
     "encumbrance": "unburdened",
     "gold": 41
   },
@@ -159,6 +159,7 @@
     }
   ],
   "map_summary": [
+    "D4 arrival from Mines at (35,7), adjacent accessible room interior and observed tame kitten glyph near (32,7), no visible hostile on arrival. Route through southern Mines confirmed to up stair (34,14) at T1638; do not assume future visibility or clearance.",
     "At T1609 reached (10,10) from (15,15) by five verified NW steps. Corridor and stairs are not equivalent to a verified escape route.",
     "Coordinates are terminal map positions, zero-based; verify after restoration.",
     "Gnomish Mines 1: up (34,14) to D4. Known northwest route from (15,15) through (14,14), (13,13), (12,12), (11,11) and (10,10); actual safety must be checked again. The longer old route to the up stair loops through the southern passage; the hostile lies on or near it.",
@@ -166,16 +167,16 @@
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "Human-form werejackal broke line of fire after a NW retreat; wielded a dagger at T1606, last seen that turn near (16,15), not confirmed neutralized. Kitten last seen near (15,15); gnome and other glyphs observed, not assumed harmless.",
-    "Dark cavern. A previously traversed route is not proof of present clearance.",
-    "No confirmed heal, light source or independent escape in inventory; no prayer used this run. Prayer availability is conditional."
+    "Hungry since T1632, not Weak; limited known food (one tin of newt meat). No verified emergency healing or escape item. Do not equate opening a tin with instant nutrition.",
+    "Werejackal not killed or neutralized; remains a risk on return to Mines. Gecko and an unidentified e were observed there; kitten disengaged and followed to D4.",
+    "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
   "escape_options": [
-    "At (10,10), known walkable western area remains possible cover; verify current monster positions before each step.",
-    "Stair (34,14) to D4 is a longer goal. No verified current path or independent escape. Wand usable charges are unverified."
+    "At D4 Mines staircase (35,7), do not descend automatically back into known werejackal risk.",
+    "D4 main up stair (5,13) remains a potential fallback along previously mapped passages, subject to fresh checks."
   ],
   "objective": "Controlled v3.1 pilot (turn cap T2604): stabilize, verify known food and retreat options; preserve Attempt 24.",
-  "next_action": "Reconcile fresh terminal and nearby monsters. Favor standby or safe exploration/food preparation on verified tiles; do not assume the former werejackal route is clear.",
+  "next_action": "Confirm settled D4 frame; verify tin-opening/nutrition mechanics and surroundings. Prioritize a sustainable food source on the safer upper main branch over deeper Mines. Never assume prayer eligible without checking.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -200,6 +201,12 @@
       "observed_at": "2026-12-21T09:22:39.590Z",
       "turn": 1609,
       "summary": "At restore confirmed Hardfought EU nh367-hdf 3.6.7-1 and matched T1604. G8 detected non-movement; read-only options verified number_pad=1. G2/G4 rejected melee and unknown-charge slowing wand; followed five individually verified NW steps (first over a known dagger, autopickup off), no HP loss; now (10,10) at HP28/28. Inventory at T1604 confirmed five daggers and a tin of newt meat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T09:25:34.954Z",
+      "turn": 1641,
+      "summary": "G8: far look identified gecko at T1612 after new glyph interrupted route; no attack. G1 stopped prechecked batches on noise, changed glyphs or first Hungry message; rejected wall at (28,16) before input. G3 delayed upward departure until tame kitten confirmed adjacent at T1640 by far look; native ascent reached D4 at T1641, HP28/28 and kitten followed. Route via (17,18),(20,17),(27,17),(29,18),(32,17),(34,14). No HP lost or charges used in pilot so far."
     }
   ],
   "model_metadata": {
