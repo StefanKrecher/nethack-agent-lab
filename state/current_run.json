@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 196,
+  "sequence": 197,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T23:39:45.921Z",
-  "checkpointed_at": "2026-12-21T23:39:45.921Z",
-  "base_revision": "6368fe0274e367b9fdf87c7b125441df846f4996",
+  "observed_at": "2026-12-21T23:41:35.062Z",
+  "checkpointed_at": "2026-12-21T23:41:35.062Z",
+  "base_revision": "083cc588d2b42bed8d3cd3052cdc9b8ea5de1e7d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9567,
-    "x": 40,
-    "y": 15
+    "turn": 9575,
+    "x": 44,
+    "y": 14
   },
   "stats": {
     "hp": 79,
@@ -221,6 +221,14 @@
           "quantity": 1,
           "buc": null,
           "notes": "T9506 'You put a golden potion into the bag'; exact exterior slot s removed. Original B golden instance destroyed earlier; type unknown."
+        },
+        {
+          "appearance": "emerald potion",
+          "identity": null,
+          "buc": null,
+          "quantity": 1,
+          "prior_letter": "s",
+          "notes": "D12 (44,14) found T9570, picked up T9571, exact 'You put an emerald potion into the bag' T9572."
         }
       ]
     },
@@ -419,6 +427,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9575 (44,14), HP79/79 no status, exact dust Elbereth read T9574. East doorway (45,14); saddled warhorse farlooked (48,15), approached to (45,14) before moving to (46,14); no damage. Original upstairs (40,15) unblocked. North closed door (42,13) remains alternative. One verified food ration i; no immediate nutritional pressure.",
     "Main D12 T9567 (40,15) on verified actual upstairs, HP79/79 AC−2 XL8 Pw12/12 Wi12, 41 loose gold, lamp w active, normal statuses. Landing room x40–44,y14–17, north closed door candidate (42,13); visible potion (44,14), fountain (44,17), darker east boundary incomplete; no monsters visible. No deeper staircase found yet.",
     "Main D11 T9566 regular down (23,4), HP79/79 AC−2 XL8, HUD41, lamp w lit, wisdom now 12, no ailments and not hungry. Ghoul first adjacent x26,y10 from north corridor, took one dagger, blue gem and one yellow-brown gem hit; not killed; last x24,y15 T9561. Reversible route north up corridor to current stairs worked. Ochre jelly thought closed in at (12,6) has since passed to near (19,4) T9566, known still alive and dangerous. Projectile dagger and three gems uncollected mid-east corridor near x26,10, not worth a blind melee trip.",
     "Main D11 T9542 (21,16) on exact regular upstairs, HP79/79 AC−2, HUD 41 gold (94 stowed), no ailment. South room x21–23,y14–17, eastern doorway candidate (24,15), north via (22,13),(22,12),(22,11),(22,10),(21,9),(21,8),(21,7). D11 down > at (23,4) directly observed in x21–23 y3–6 room. West path into D11 landing room behind closed door (12,6); no reason to reopen because ochre jelly still alive there. Ordinary kobold killed in single hit near (17,4); no followup threat or corpse consumption.",
@@ -506,7 +515,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Scout and improve preparation on D12; protect return route, seek food and known equipment or safe identification.",
-  "next_action": "Approach and inspect visible potion in clear landing room without consuming unknown mixture. Map exits north/east under light, safely open ordinary door if surroundings allow; avoid optional terrain risks and fountains. Confirm threats before movement beyond room.",
+  "next_action": "Check actual current ward and warhorse stance. If still hostile and exactly aligned with no intervening targets/terrain and safe recovery, known i food ration can potentially pacify rather than tame; verify in terminal and recover from floor only after verified safe. If uncertain, withdraw west toward verified up and try the north door or get preferred vegetarian food; no melee.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -641,6 +650,12 @@
       "observed_at": "2026-12-21T23:39:45.921Z",
       "turn": 9567,
       "summary": "G3 pass for one ordinary reversible staircase reconnaissance: D11 down stood verified at (23,4), full 79 HP, no status, controlled lantern, food ration, D11 path known and no immediate visible range; actual D12 landing at (40,15), matching same health and no immediate monsters. ':' verifies actual return upstairs. No farther game moves before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:41:35.062Z",
+      "turn": 9575,
+      "summary": "D12 acquired emerald potion, verified stowed in x without quaffing. The saddled warhorse was identified at distance 3 and approached quickly; retreated one to (44,14) and wrote exact dust Elbereth read back before one checked waiting turn, no HP drop; horse stood at distance2 T9575. G2 FAIL melee (24 speed; kick+bite), G4/G6 conditional non-weapon food offer can pacify: 3.6.7 monst.c domestic warhorse, objects.c marks food ration VEGGY and after SLIME_MOLD; dothrow.c / mondata.h routes a thrown vegetarian food to tamedog; dog.c first sets peaceful, then rejects MANFOOD for herbivore, so predicted not eaten/not tame and physically recoverable if no other creature, terrain or unexpected effect. Confirm live exact ward, target spacing and clear trajectory; if horse may already be peaceful inspect first. Preserve ration by avoiding an offer if actual target or recovery is unclear. Never infer success from predicted message."
     }
   ],
   "model_metadata": {
