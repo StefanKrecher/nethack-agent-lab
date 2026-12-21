@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 203,
+  "sequence": 204,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T23:54:14.919Z",
-  "checkpointed_at": "2026-12-21T23:54:14.919Z",
-  "base_revision": "f94c14a19674073365d77a9879c325820b4b2838",
+  "observed_at": "2026-12-21T23:55:26.375Z",
+  "checkpointed_at": "2026-12-21T23:55:26.375Z",
+  "base_revision": "9d918c58276a80b846f8834718e6af3f8d0520ab",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9696,
+    "turn": 9705,
     "x": 60,
     "y": 12
   },
   "stats": {
-    "hp": 78,
+    "hp": 79,
     "hp_max": 79,
     "power": 12,
     "power_max": 12,
     "ac": -2,
     "xl": 8,
-    "hunger": "normal HUD after paid ration T8919; one reserve ration and two lizard corpses outside bag",
+    "hunger": "normal; exact ration finished T9705 after Hungry first appeared T9697; no food ration remaining, two lizard corpses kept for stoning",
     "encumbrance": "unburdened",
     "gold": 78
   },
@@ -78,8 +78,9 @@
       "appearance": "zinc wand",
       "identity": "slow monster",
       "buc": null,
-      "charges": 0,
-      "notes": "Known slow monster wand, exact charges/BUC remain unknown; T9293 attempted directional zap against jelly from exact dust ward. Real sequence removed ward and triggered engulf; no positive slow outcome read. Do not rely on it for escape or cast offensively on a protective engraving. T9691 selected via z in clear line: exact 'Nothing happens.' No slowing, operationally depleted; recharge before reliance."
+      "charges": null,
+      "notes": "Known slow monster wand, exact charges/BUC remain unknown; T9293 attempted directional zap against jelly from exact dust ward. Real sequence removed ward and triggered engulf; no positive slow outcome read. Do not rely on it for escape or cast offensively on a protective engraving. T9691 selected via z in clear line: exact 'Nothing happens.' No slowing, operationally depleted; recharge before reliance.",
+      "charge_status": "operationally depleted; precise numeric value not independently observed"
     },
     {
       "letter": "q",
@@ -325,8 +326,8 @@
       "letter": "i",
       "identity": "food ration",
       "buc": null,
-      "quantity": 1,
-      "notes": "T8889–8890 owned and paid at Trenggalek's Minetown delicatessen, exact 2 at 60 each, explicit no debt. T9576 offered to D12 saddled warhorse: exact miss but verified peaceful afterward. Same ration picked up T9578, still one owned."
+      "quantity": 0,
+      "notes": "T8889–8890 owned and paid at Trenggalek's Minetown delicatessen, exact 2 at 60 each, explicit no debt. T9576 offered to D12 saddled warhorse: exact miss but verified peaceful afterward. Same ration picked up T9578, still one owned. T9705 exact finished eating food ration after protected spacing; ration consumed. No assumption of reserve."
     },
     {
       "letter": "v",
@@ -381,10 +382,11 @@
       "appearance": "marble wand",
       "identity": "wand of digging",
       "buc": null,
-      "charges": 0,
+      "charges": null,
       "known_charges_spent": 5,
       "quantity": 1,
-      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed. T9693 exact 'The wand is too worn out to engrave.' Operationally exhausted; no repeated checks or emergency dependence, recharge before relying."
+      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed. T9693 exact 'The wand is too worn out to engrave.' Operationally exhausted; no repeated checks or emergency dependence, recharge before relying.",
+      "charge_status": "operationally depleted; precise numeric value not independently observed"
     }
   ],
   "identified_items": [
@@ -427,6 +429,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9705 East Room (60,12) HP79/79 AC−2, w lit, exact dust Elbereth read T9700, verified no damage afterward. HUD78 (94 stowed). Hungry resolved consuming last i (known); two emergency lizards remain outside bag. Last visible single g(62,14) and horse u(58,15); safe east lanes and altar/shop still unknown. D12 down not confirmed.",
     "Main D12 T9696 (60,12), HP78/79, no current observed ailments. Exact dust Elbereth T9693 at (60,12) and one gremlin last (63,15), distance3. Ward induced real movement away from adjacency and HP recovered 77→78 naturally. East room open door north (59,11), unknown-aged rat corpse (not eaten), unresolved possible secret corridor (59,10). Six bounded searches before threat interrupted, no hidden connection found. Fountain (58,12) exists, protect space; gremlin (63,15) currently not near fountain.",
     "Main D12 T9686 (59,11) on verified open north doorway of clear East Room (x58–64,y12–15), HP79/79 AC−2 XL8, w lit and q off, HUD78, normal status. Giant rat corpse underfoot age unknown not eaten. Fountain (58,12) not touched. Blocked unobserved (59,10), visible corridors (60,10),(61,10) are diagonal to current door. Western door (57,15) leads to known # corridor x47–56,y15 then (47,14)→room with actual up (40,15) and gremlins/friends. Current room is best isolated return/staging if needed; D12 down not yet found.",
     "Main D12 T9649 (49,8) on verified enduring engraved Elbereth. HP74/79 AC−2 XL8 no status. Gremlins last (47,7) and (41,6); south exit (46,9) appears clear but route west via (48,8),(47,8),(46,8) not secured yet. West combat dust at (44,6) initially correct and demonstrated fear but not fresh; (47,6) malformed Elbereti, specifically invalid. Gnome lord last verified peaceful in corridor; current whereabouts unknown, not dead. Don't use known landing fountain around gremlins.",
@@ -523,7 +526,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Scout and improve preparation on D12; protect return route, seek food and known equipment or safe identification.",
-  "next_action": "Keep distance from gremlin and fountain. If safe observed north doorway (59,11) use a verified dust ward and bounded secret passage searches as progress; never rely on depleted wands. At planned handoff save natively in actual protected state and preserve exact observations. Don't assume previous west hazards dead.",
+  "next_action": "If current fresh read shows verified Elbereth and gremlin spacing improves, cautiously examine actual north door (59,11) with bounded search for hidden cardinal corridor; no food reserve currently, use the newly gained nutrition window to find safe replenishment. Native save with exact run/Resume and clean checkpoint when actual scheduled boundary nears.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -700,6 +703,12 @@
       "observed_at": "2026-12-21T23:54:14.919Z",
       "turn": 9696,
       "summary": "T9690 verified farlook one gremlin entering east room from (58,15). T9691 slow wand o returned exact 'Nothing happens' without slowing; no blind retry. Retreat to (60,12), adjacent gremlin. T9693 digging wand u answered exact 'too worn out to engrave'; gremlin attack cost 2 HP. Both now operationally unusable and ruled out for escape, no exact recharge available. G8 verified dust 'Elbereth' at (60,12) after direct read; last gremlin retreated to (63,15) distance3, no further HP loss. No spellcasting or intrinsic effects observed, not proof of immunity. Main room, north exit not safely resolved, known western stairs route not safe to assume with multiple gremlins/friends elsewhere."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:55:26.375Z",
+      "turn": 9705,
+      "summary": "T9697 actual Hungry stopped movement. Returned to known (60,12) but old dust scuffed 'Elbcreth'; replacement malformed 'Elberetm' so no eating; next exactly read 'Elbereth' at T9700. Waited before meal until observed nearby Gremlin moved to distance3 and HP79. Ate exact i known owned ration at T9705; real 'You finish eating the food ration' and Hungry cleared, full HP. Immediate next visual g(62,14), u(58,15), single visible hostile no damage. Dust must be re-read after leaving/movement; the actual floor beats inferred protection from typing."
     }
   ],
   "model_metadata": {
