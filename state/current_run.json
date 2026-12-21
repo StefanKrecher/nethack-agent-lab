@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 15,
+  "sequence": 16,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T10:33:03.861Z",
-  "checkpointed_at": "2026-12-21T10:33:03.861Z",
-  "base_revision": "f9fa6bf0a6dfd94c34edef84580131f4ae0e9ff5",
+  "observed_at": "2026-12-21T10:34:55.762Z",
+  "checkpointed_at": "2026-12-21T10:34:55.762Z",
+  "base_revision": "1fbb9a68b6b97362bf19243667da4d91fcd0047e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 6,
-    "turn": 2455,
-    "x": 16,
-    "y": 6
+    "turn": 2509,
+    "x": 46,
+    "y": 16
   },
   "stats": {
     "hp": 33,
@@ -165,6 +165,7 @@
     }
   ],
   "map_summary": [
+    "At D6 (46,16) known up to D5, tame kitten seen one tile south after landing. D5 bypassed boulder at (52,11) via north (47,*); door (48,4) open. Floating eye last seen (50,6), avoided; D5 chest not forced.",
     "D5 main arrival at (16,6) from D4 ordinary staircase with kitten. D4 hidden door found (23,6) reveals spider room with peaceful gnome, gecko, and cave spiders; avoid reentry without a reason. D5 prior down to D6 (57,5), locked chest (58,5), fountain (49,6); verify due coordinate overlays.",
     "D4 (24,11), mapped central corridor. Dwarvish cloak left at (46,12) after burden warning; retained k elven dagger. Jackal corpse last seen on (65,6) after T2303, do not eat it after age passes. D5 main stairs (71,5); Mines stairs (35,7) distinct. Pet last seen near west room around T2213; not confirmed killed or gone.",
     "D4 return at (5,13), observed kitten in western stair room. D3 eastern object (62,11) confirmed locked chest, left untouched. D3 gold piles (31,14),(29,16) collected (+9).",
@@ -189,10 +190,10 @@
     "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
   "escape_options": [
-    "At D5 up stair (16,6) verify return to D4 (71,5) if needed. No confirmed consumable escape; lichen available for nutrition."
+    "At D6 up stair (46,16) returns to D5 (57,5), where floating eye was seen to the west but can be avoided. No confirmed consumable escape; lichen reserve carried."
   ],
   "objective": "Resume the same v3.1 pilot through absolute T2604; establish sustainable food, recover kitten when safe, and conserve character.",
-  "next_action": "Search known upper D5 routes cautiously and identify potential supplies, then visit already explored D6 only if ready with kitten and reserve. End pilot at absolute T2604, preserving native save.",
+  "next_action": "Search only known and low-risk D6 main branch routes; plan safe staging before T2604, the original pilot cap. No need to enter unverified deeper branch in remaining window; native save at or before cap if safe.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -305,6 +306,12 @@
       "observed_at": "2026-12-21T10:33:03.861Z",
       "turn": 2455,
       "summary": "Opened D4 Central room west door, found hidden door (23,6) with bounded search, and far looked cave spiders, peaceful gnome, gecko. Took one point from cave spider; kitten killed and ate a spider. Chose retreat over doorway fighting, recovered HP, and reunited kitten. At T2454 tame adjacent, full HP33 reserve lichen, known return, used ordinary D5 stairs rather than Mines. Both arrived at T2455."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T10:34:55.762Z",
+      "turn": 2509,
+      "summary": "On D5 used known broken/open doors, positively identified the grid bug and avoided it; bypassed boulder via north corridor. G2/G8 identified the floating eye at (50,6), avoided melee and kept to northern room edge. Confirmed tame kitten adjacent at T2508, descended to previously reached D6 and verified both arrival and HP33/33. Chest/fountain untouched, reserve lichen still present."
     }
   ],
   "model_metadata": {
