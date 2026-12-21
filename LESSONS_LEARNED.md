@@ -26,3 +26,10 @@ Add lessons using templates/LESSON.md; record evidence, version scope, confidenc
 | L-013 | observed, 3.6.7 | Wield a known dagger to open tins faster. If food greases fingers, recover the dropped weapon away from hostiles and verify re-equipping. | [24](state/current_run.json): three-turn open, dropped dagger, restored equipment; contents and preparation vary. |
 
 Rows record observed incidents and prevention checks, not proof that any one counterfactual would have guaranteed survival. The L-003 public-dumplog verification is still open; see historical attempt 6 and contrast the observed later Medusa success.
+
+## Controlled pilot candidates (3.6.7-1)
+| ID | Status / version scope | Rule | Evidence and prevention check |
+|---|---|---|---|
+| L-014 | observed equipment loss; upstream effect confirmed | Do not open a greasy-risk tin on stairs, a trap, or hazardous terrain if plain floor is safely available. | [A24 pilot](runs/attempt-24/pilot-v3.1.md), T1646: dagger fell down the stairs. Before opening, inspect the tile and stow the main weapon. |
+| L-015 | observed interaction error, browser tty | Verify the actual keymap before the first movement of a restored session; match coordinate origin to the drawn map. | [A24 pilot](runs/attempt-24/pilot-v3.1.md): movement only worked after confirming numpad; D1 coordinate was corrected by exact glyph indexing. Fixtures should include stale frames, options, and numeric/no-numeric bindings. |
+| L-016 | observed safety guard; candidate procedure | Record onset of Hungry, definite nearby supplies, and a turn budget for detours or pet waits. Use explicit stop conditions; neither a distant room nor an unidentified box is food in reserve. | [A24 pilot](runs/attempt-24/pilot-v3.1.md), stopped alive with no verified reliable food, before Weak. Test whether notation changes branch entry and earlier provisioning decisions. |
