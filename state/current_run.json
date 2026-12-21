@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 9,
+  "sequence": 10,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T10:14:41.346Z",
-  "checkpointed_at": "2026-12-21T10:14:41.346Z",
-  "base_revision": "19016872d31fb91b070dc9292a4bb773f63cc1d7",
+  "observed_at": "2026-12-21T10:20:04.453Z",
+  "checkpointed_at": "2026-12-21T10:20:04.453Z",
+  "base_revision": "32bfd463ba754ab8a26780ff390dd162962d0241",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 6,
-    "turn": 1795,
-    "x": 22,
-    "y": 4
+    "turn": 1914,
+    "x": 70,
+    "y": 14
   },
   "stats": {
-    "hp": 28,
-    "hp_max": 28,
-    "power": 3,
-    "power_max": 3,
+    "hp": 33,
+    "hp_max": 33,
+    "power": 5,
+    "power_max": 5,
     "ac": -2,
-    "xl": 2,
-    "hunger": "normal; Tyr nourished at T1795",
+    "xl": 3,
+    "hunger": "normal",
     "encumbrance": "unburdened",
     "gold": 41
   },
@@ -133,6 +133,13 @@
       "letter": "q",
       "identity": "towel",
       "buc": null
+    },
+    {
+      "letter": "b",
+      "appearance": "scroll labeled GHOTI",
+      "identity": null,
+      "buc": null,
+      "quantity": 1
     }
   ],
   "identified_items": [
@@ -144,6 +151,7 @@
     }
   ],
   "map_summary": [
+    "D1 eastern route mapped to (70,14): access via opened doors at (39,11),(40,5),(50,3), main east corridor, statue of a newt at (58,6), and broken door (69,14). Energy drain trap confirmed (45,4); go around via room row 3, not through trap. No food visible in traversed rooms.",
     "At native save, D1 (12,4), on mapped corridor one tile west of a room threshold. Known return walk along west/north corridor to D1 downstairs (11,14) and D2, subject to fresh checks. D1 locked large box at (11,15); not a verified food source. Do not treat the dungeon-exit stair as a retreat option.",
     "D1 arrival at (11,14), down stair to known D2 beneath player. At (11,15), far look identified a locked large box, contents and trap status unknown. D1 exit at roughly (40,14) is excluded. No food visible. No kitten visible on arrival; last on D2 two squares from (25,8), confirmed tame earlier. Do not claim it followed or was lost.",
     "D2 arrival at (34,14), downstairs to D3 beneath player; D1 up stair at (25,8). Tame kitten far-looked at (35,12) via infravision after arrival; no hostile observed. Check corridor and door type before moving; no food apparent on the currently shown map.",
@@ -166,7 +174,7 @@
     "Do not exit the dungeon via D1 up stair; no confirmed consumable escape."
   ],
   "objective": "Resume the same v3.1 pilot through absolute T2604; establish sustainable food, recover kitten when safe, and conserve character.",
-  "next_action": "Search the remaining upper-level rooms for food and verified options. Keep the T1792–1795 prayer in the plan: no routine repeat. Use a fresh settled frame per gate.",
+  "next_action": "Reroute through verified D1 passages to the downstairs (11,14); avoid the known drain trap and never use the D1 dungeon-exit stair. Rejoin kitten on D2 if safe. Continue provisioning before deeper branches.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -243,6 +251,12 @@
       "kind": "upstream_reference",
       "summary": "Initial prayer timeout and Weak as major trouble, distinct from Hungry. Outcome observed in actual game.",
       "url": "https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/pray.c#L1794-L1875"
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T10:20:04.453Z",
+      "turn": 1914,
+      "summary": "Opened evaluated D1 doors and explored eastern rooms; did not push boulder, use fountain, force box or use dungeon exit. G8 caught energy drain at (45,4) and route bypassed it once revealed. Picked up unknown GHOTI scroll, did not read. Killed named lichen with no observed corpse. Far-look positively identified both sewer rats before fighting with single verified actions; no damage, rose to XL3 HP33, Pw5. Ate verified fresh sewer rat corpse promptly on ordinary floor, no adverse effect; upstream nutrition only 12."
     }
   ],
   "model_metadata": {
