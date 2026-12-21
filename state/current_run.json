@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 5,
+  "sequence": 6,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T09:30:25.440Z",
-  "checkpointed_at": "2026-12-21T09:30:25.440Z",
-  "base_revision": "6801a9418410e00f2c1742bc34eb6952d3e7242c",
+  "observed_at": "2026-12-21T09:32:06.796Z",
+  "checkpointed_at": "2026-12-21T09:32:06.796Z",
+  "base_revision": "b109f6abeae0978650f7c642c780caac4d7d32ed",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
+    "dungeon_level": 2,
     "max_dungeon_level": 6,
-    "turn": 1704,
-    "x": 30,
+    "turn": 1735,
+    "x": 34,
     "y": 14
   },
   "stats": {
@@ -144,6 +144,7 @@
     }
   ],
   "map_summary": [
+    "D2 arrival at (34,14), downstairs to D3 beneath player; D1 up stair at (25,8). Tame kitten far-looked at (35,12) via infravision after arrival; no hostile observed. Check corridor and door type before moving; no food apparent on the currently shown map.",
     "D3 arrival at (30,14) from D4; tame kitten followed, adjacent room glyph h at (28,15) confirmed statue of a hobbit by far look (not a monster). Gold east of hero, spare armor south, return stairs beneath hero; potential D2 up at (47,4), verify route and pets. Avoid teleport trap (28,4) and unidentified trap (12,10).",
     "At D4 (33,8), Mines stair (35,7), west doorway around (30,9), tame kitten seen in room. Marker at Mines-side landing from fallen blessed dagger is not verified; do not return just for it.",
     "D4 arrival from Mines at (35,7), adjacent accessible room interior and observed tame kitten glyph near (32,7), no visible hostile on arrival. Route through southern Mines confirmed to up stair (34,14) at T1638; do not assume future visibility or clearance.",
@@ -159,8 +160,8 @@
     "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
   "escape_options": [
-    "Back to D4 on current tile if necessary; previously verified access through the D4 western room. Prefer deliberate upper-level food search over descent.",
-    "No known independent escape or confirmed healing."
+    "Return down to D3 via (34,14) if needed; verify the destination again.",
+    "For food search, D1 up via (25,8) is an option if G3 passes; the D1 staircase to exit the dungeon is not a valid recovery step."
   ],
   "objective": "Controlled v3.1 pilot (turn cap T2604): stabilize, verify known food and retreat options; preserve Attempt 24.",
   "next_action": "Search only known, observed safe routes toward food or D2; verify geometric route and tame kitten. Stop movement on new glyph / any hunger worsening; determine whether a reliably safe response exists and preserve the run if not.",
@@ -211,6 +212,12 @@
       "observed_at": "2026-12-21T09:30:25.440Z",
       "turn": 1704,
       "summary": "G1: verified both D4 open doorways by far look and took orthogonal steps, routed around boulders. G8: stop on F at T1676 (far look: green mold), avoided passive contact; Hungry at T1692 stopped batch again. G3 deferred until tame kitten confirmed ready, moved away/back after two unproductive waits and then ascended; kitten followed. G8 far-looked h after D3 transition: statue of a hobbit, not hostile. HP28/28, XL2, AC-2 throughout."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T09:32:06.796Z",
+      "turn": 1735,
+      "summary": "Guarded D3 routing used exact observed corridors and verified open doors. Avoided both mapped traps. G3 waited for adjacent tame kitten and assessed early Hungry, no food, but exit to already visited D2. Far-look after arrival confirmed tame kitten via infravision. 28/28 HP unchanged; no known food found."
     }
   ],
   "model_metadata": {
