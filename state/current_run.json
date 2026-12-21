@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 11,
+  "sequence": 12,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T10:21:34.949Z",
-  "checkpointed_at": "2026-12-21T10:21:34.949Z",
-  "base_revision": "e8a30c4b9ed6a5288a87e583429aecc62cd96134",
+  "observed_at": "2026-12-21T10:25:07.093Z",
+  "checkpointed_at": "2026-12-21T10:25:07.093Z",
+  "base_revision": "f235466a7ff6bc71344e58b55d65ce2f51243abc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 2,
+    "dungeon_level": 3,
     "max_dungeon_level": 6,
-    "turn": 2007,
-    "x": 25,
-    "y": 8
+    "turn": 2144,
+    "x": 47,
+    "y": 4
   },
   "stats": {
     "hp": 33,
@@ -140,6 +140,13 @@
       "identity": null,
       "buc": null,
       "quantity": 1
+    },
+    {
+      "letter": "e",
+      "identity": "lichen corpse",
+      "quantity": 1,
+      "buc": null,
+      "note": "Durable reserve; not yet consumed. Confirm slot live before use."
     }
   ],
   "identified_items": [
@@ -151,6 +158,7 @@
     }
   ],
   "map_summary": [
+    "D3 arrival (47,4), tame kitten seen nearby in stair room. D2 southeastern and northeastern connected rooms explored; armor at (51,18) identified duplicate orcish helm and left. Short D2 approach via confirmed open door (35,13), main D3 staircase (34,14).",
     "At T2007 D2 (25,8) by D1 up stair; no immediate hostile shown, but kitten did not appear on arrival. Previously nearby on D2 at T1765; search nearby routes and distinguish f by far look. D1 exit not used. D1 entry/downstairs linked to D2.",
     "D1 eastern route mapped to (70,14): access via opened doors at (39,11),(40,5),(50,3), main east corridor, statue of a newt at (58,6), and broken door (69,14). Energy drain trap confirmed (45,4); go around via room row 3, not through trap. No food visible in traversed rooms.",
     "At native save, D1 (12,4), on mapped corridor one tile west of a room threshold. Known return walk along west/north corridor to D1 downstairs (11,14) and D2, subject to fresh checks. D1 locked large box at (11,15); not a verified food source. Do not treat the dungeon-exit stair as a retreat option.",
@@ -166,16 +174,16 @@
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "Hunger emergency resolved by first successful prayer; no carried food. Prior prayer at T1792–1795 establishes a new timeout of unknown exact duration. Do not rely on immediate repeat prayer; locate supplies.",
+    "Normal hunger after first prayer (T1792–1795); one confirmed lichen corpse as reserve. Do not rely on rapid prayer repeat. Keep the reserve until actual need and continue looking for further provisions.",
     "Werejackal not killed or neutralized; remains a risk on return to Mines. Gecko and an unidentified e were observed there; kitten disengaged and followed to D4.",
     "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
   "escape_options": [
-    "At D2 (25,8), up stair returns to D1 (11,14); a kobold last visible adjacent on D1, so only use if needed and check arrival immediately.",
-    "D2 return down toward D3 at (34,14) is a known itinerary, but secure supplies / rejoin pet before optional descent."
+    "At D3 (47,4) prior D2 up route, with tame kitten verified on arrival. Return via this stair if necessary; recheck D2 (34,14) and current threats.",
+    "D3 planned routes avoid (28,4) teleport and (12,10) unknown trap. No confirmed consumable escape."
   ],
   "objective": "Resume the same v3.1 pilot through absolute T2604; establish sustainable food, recover kitten when safe, and conserve character.",
-  "next_action": "Search adjacent D2 routes for confirmed tame kitten and real provisioning. Avoid unexplored deeper branch until G3; no need to go back to D1 kobold or reuse prayer prematurely.",
+  "next_action": "Search D3 rooms with kitten and durable food; may return to known D4 to provision only with G3 evidence. Do not enter deeper Mines merely because stairs are available.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -264,6 +272,12 @@
       "observed_at": "2026-12-21T10:21:34.949Z",
       "turn": 2007,
       "summary": "Returned through mapped D1 corridors with exact expected tile checks, bypassed (45,4) and did not push boulders. At T2004 G8 stopped route upon seeing a kobold; far-looked exact threat and bypassed on known floor, no damage. Descended the known return staircase to D2 once the D1 upper exploration was exhausted, verified live arrival and full HP33. Kitten not yet visible."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T10:25:07.093Z",
+      "turn": 2144,
+      "summary": "On D2 killed verified lichen then picked up durable corpse e at T2030. Identified approaching sewer rat before single combat, no damage and no corpse observed. Found tame kitten again at T2092 and verified exact adjacent tame identity at T2143; guard stopped upon distant unknown rats and used east shortcut instead. Returned to known D3 at T2144, kitten followed, HP33/33 XL3 and normal hunger."
     }
   ],
   "model_metadata": {
