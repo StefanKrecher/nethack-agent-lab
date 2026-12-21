@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 204,
+  "sequence": 205,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-21T23:55:26.375Z",
-  "checkpointed_at": "2026-12-21T23:55:26.375Z",
-  "base_revision": "9d918c58276a80b846f8834718e6af3f8d0520ab",
+  "status": "paused",
+  "observed_at": "2026-12-21T23:57:32.327Z",
+  "checkpointed_at": "2026-12-21T23:57:32.327Z",
+  "base_revision": "b4cf2076a5cb6064352406b72b0ace0fccd871a6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9705,
-    "x": 60,
-    "y": 12
+    "turn": 9724,
+    "x": 52,
+    "y": 15
   },
   "stats": {
-    "hp": 79,
+    "hp": 73,
     "hp_max": 79,
     "power": 12,
     "power_max": 12,
@@ -343,7 +343,7 @@
       "quantity": 1,
       "buc": null,
       "wear": null,
-      "notes": "T9511 exact lamp off in safe D9 southwest room; old lamp M remains off/limited. Starter spare w successfully tested and used in two brief stretches; exact fuel unknown. T9550 explicitly lit on D11; still lit, fuel unknown."
+      "notes": "T9511 exact lamp off in safe D9 southwest room; old lamp M remains off/limited. Starter spare w successfully tested and used in two brief stretches; exact fuel unknown. T9550 explicitly lit on D11; still lit, fuel unknown. T9724 lit at native save; leave on for immediate corridor observation on resume. Remaining fuel unknown."
     },
     {
       "letter": "z",
@@ -429,6 +429,7 @@
     }
   ],
   "map_summary": [
+    "NATIVE SAVE T9724 Main D12 (52,15) middle of lit east-west corridor on exactly re-read dust Elbereth. HP73/79 AC−2 XL8 Pw12/12 Wi12, 78 gold HUD, 94 stowed, not hungry/status clear. Last visible gremlin west (47,15), distance5. Other earlier g fled east, no death or confinement assumed. West corridor goes to (47,15),(47,14),(45,14), D12 up (40,15), multiple gremlins/friends in landing room. East through door (57,15), tested close failed ('The door resists!'), East Room and fountain (58,12), doubtful north connector through (59,11). D12 down unknown. Ration consumed, both digging and slow wands effectively exhausted, w lamp lit; reserve only two lizards for stoning, no verified ready ranged weapon or direct escape.",
     "Main D12 T9705 East Room (60,12) HP79/79 AC−2, w lit, exact dust Elbereth read T9700, verified no damage afterward. HUD78 (94 stowed). Hungry resolved consuming last i (known); two emergency lizards remain outside bag. Last visible single g(62,14) and horse u(58,15); safe east lanes and altar/shop still unknown. D12 down not confirmed.",
     "Main D12 T9696 (60,12), HP78/79, no current observed ailments. Exact dust Elbereth T9693 at (60,12) and one gremlin last (63,15), distance3. Ward induced real movement away from adjacency and HP recovered 77→78 naturally. East room open door north (59,11), unknown-aged rat corpse (not eaten), unresolved possible secret corridor (59,10). Six bounded searches before threat interrupted, no hidden connection found. Fountain (58,12) exists, protect space; gremlin (63,15) currently not near fountain.",
     "Main D12 T9686 (59,11) on verified open north doorway of clear East Room (x58–64,y12–15), HP79/79 AC−2 XL8, w lit and q off, HUD78, normal status. Giant rat corpse underfoot age unknown not eaten. Fountain (58,12) not touched. Blocked unobserved (59,10), visible corridors (60,10),(61,10) are diagonal to current door. Western door (57,15) leads to known # corridor x47–56,y15 then (47,14)→room with actual up (40,15) and gremlins/friends. Current room is best isolated return/staging if needed; D12 down not yet found.",
@@ -513,6 +514,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "Native save (52,15) on verified actual dust. Reobserve both directions with lit lamp; west g (47,15) last seen at distance5 before save, not cleared; east Gremlin fled toward (56,15) then out of view, not dead. No crossing a grease/fountain room on stale positions. At most one meaningful step per active threat.",
     "D12 East Room (58–64,12–15) clear at T9686; earlier path to home through door (57,15) and east–west corridor. Don't assume landing room safe: at least two gremlins near fountain after verified cloning T9669, independent horse and gnome nearby. South of north door room plentiful maneuver; no source of guaranteed healing or escape charges.",
     "D12 known return from west (33,16)→(33,15)→(34,15..12)→(35,12),(35,11),(36,11),(37,11..8),(38,8)→north room east and south via (46,9..11),(42,11..14)→(40,15) regular up; reverify threats and doorway. Alternate through wall not established.",
     "D12 regular up (40,15) while standing exact ':' message; D11 return to known (23,4), re-observe west jelly and southern ghoul before leaving stair. D12 single presently seen north door, room safe on arrival only.",
@@ -525,8 +527,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Scout and improve preparation on D12; protect return route, seek food and known equipment or safe identification.",
-  "next_action": "If current fresh read shows verified Elbereth and gremlin spacing improves, cautiously examine actual north door (59,11) with bounded search for hidden cardinal corridor; no food reserve currently, use the newly gained nutrition window to find safe replenishment. Native save with exact run/Resume and clean checkpoint when actual scheduled boundary nears.",
+  "objective": "Continue original Attempt 24 from guarded D12 corridor and build sustained food/defensive options; D12 downstream stairs, accessible exits and safe escape resources are the next concrete goals.",
+  "next_action": "Authorized scheduled handoff, not a user stop. Resume only exact Ensslin nh367-hdf in original EU hterm, NetHack 3.6.7-1, T9724 D12 (52,15) HP73/79 AC−2, w lit, exact dust Elbereth already re-read but re-verify. One visible hostile was west (47,15) and prior east gremlin still alive. Do not retry depleted u/o. Avoid dust rewrites when adjacent if an alternative move exists; keep ward until spacing. Seek a practical bypass of D12 using newly visible item (59,10) only if actual cardinal route exists under fresh sight, else alternate equipment/route. Avoid fountains and no food reserve; clear controlled food opportunity next. Use canonical runtime head and exact CI before gameplay.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -709,6 +711,12 @@
       "observed_at": "2026-12-21T23:55:26.375Z",
       "turn": 9705,
       "summary": "T9697 actual Hungry stopped movement. Returned to known (60,12) but old dust scuffed 'Elbcreth'; replacement malformed 'Elberetm' so no eating; next exactly read 'Elbereth' at T9700. Waited before meal until observed nearby Gremlin moved to distance3 and HP79. Ate exact i known owned ration at T9705; real 'You finish eating the food ration' and Hungry cleared, full HP. Immediate next visual g(62,14), u(58,15), single visible hostile no damage. Dust must be re-read after leaving/movement; the actual floor beats inferred protection from typing."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:57:32.327Z",
+      "turn": 9724,
+      "summary": "T9705–07 fresh attempt at north exit was aborted when gremlin gap reduced to 2; returned to previous East Room ward, read scuffed Elberet? and attempted a controlled rewrite while adjacent at full health. Actual Elber{th malformed and Gremlin caused 9 physical HP (79→70); no safe reason to rewrite there again. Withdrew down west edge of East Room avoiding fountain and friendly horse, saw new % at (59,10) (item/terrain not verified, potential hidden connection previously not visible). Exited through known west door at (57,15); closure from (56,15) returned exact 'The door resists!' and was not counted as barrier. Via verified west corridor reached (52,15), fresh exact dust Elbereth at T9716, hostile east retreated from distance1 to4. Naturally recovered to 73/79 and no ailments; at T9724 exact current readback Elbereth and single visible g west (47,15), distance5. Native Shift+S confirmed actual Yes prompt, then same EU Ensslin logged-in launcher and 'r) Resume last save [nh367-hdf]'. No later turns. Scheduled handoff not user stop."
     }
   ],
   "model_metadata": {
