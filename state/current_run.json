@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1,
+  "sequence": 2,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-21T07:35:00Z",
-  "checkpointed_at": "2026-12-21T07:52:06.095Z",
-  "base_revision": "3cab2ba635c2cd5dcc8b2c32c39f2cc92a9d2c0e",
+  "status": "active",
+  "observed_at": "2026-12-21T09:22:39.590Z",
+  "checkpointed_at": "2026-12-21T09:22:39.590Z",
+  "base_revision": "eb9f0635d3cd4aa6257af3a678c6e084e90b5a25",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 5,
     "max_dungeon_level": 6,
-    "turn": 1604,
-    "x": 15,
-    "y": 15
+    "turn": 1609,
+    "x": 10,
+    "y": 10
   },
   "stats": {
     "hp": 28,
@@ -39,7 +39,6 @@
     "Innate cold resistance (Valkyrie); other resistances not verified."
   ],
   "hypotheses": [
-    "One unidentified tin remains after consuming one; confirm inventory letter and quantity before opening.",
     "The known slow monster wand has unknown remaining charges and BUC. Do not count it as a guaranteed escape.",
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful."
   ],
@@ -72,17 +71,15 @@
     {
       "letter": "d",
       "identity": "dagger",
-      "quantity": 4,
-      "buc": null,
-      "note": "Four reported in final pickup; verify current quantity."
+      "quantity": 5,
+      "buc": null
     },
     {
       "letter": "e",
       "identity": "tin",
-      "contents": null,
-      "quantity": null,
-      "buc": null,
-      "note": "One expected; recheck."
+      "contents": "newt meat",
+      "quantity": 1,
+      "buc": null
     },
     {
       "letter": "f",
@@ -162,22 +159,23 @@
     }
   ],
   "map_summary": [
+    "At T1609 reached (10,10) from (15,15) by five verified NW steps. Corridor and stairs are not equivalent to a verified escape route.",
     "Coordinates are terminal map positions, zero-based; verify after restoration.",
     "Gnomish Mines 1: up (34,14) to D4. Known northwest route from (15,15) through (14,14), (13,13), (12,12), (11,11) and (10,10); actual safety must be checked again. The longer old route to the up stair loops through the southern passage; the hostile lies on or near it.",
     "D4: Mines down (35,7); main D5 down (71,5); up (5,13). Green mold last seen (27,13); avoid passive contact. D5 main up (16,6), D6 down (57,5), locked chest (58,5), fountain (49,6). D6 main up (46,16).",
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "At save, human-form werejackal at (18,15) threw daggers along the east firing line; last attack missed. Can switch to animal form and spread lycanthropy; it was not slowed or damaged. Tame kitten last (16,13).",
+    "Human-form werejackal broke line of fire after a NW retreat; wielded a dagger at T1606, last seen that turn near (16,15), not confirmed neutralized. Kitten last seen near (15,15); gnome and other glyphs observed, not assumed harmless.",
     "Dark cavern. A previously traversed route is not proof of present clearance.",
     "No confirmed heal, light source or independent escape in inventory; no prayer used this run. Prayer availability is conditional."
   ],
   "escape_options": [
-    "Previously traversed northwest line may break sight; confirm the first square and enemy options when play is authorized.",
-    "The up stair at (34,14) is a longer goal, not an immediate escape. An identified slowing wand is conditional control only."
+    "At (10,10), known walkable western area remains possible cover; verify current monster positions before each step.",
+    "Stair (34,14) to D4 is a longer goal. No verified current path or independent escape. Wand usable charges are unverified."
   ],
-  "objective": "Preserve the existing paused save. After explicit authorization, stabilize the werejackal encounter and obtain reliable food and light before deeper Mines exploration.",
-  "next_action": "None while paused. After explicit owner authorization, restore only the Ensslin nh367-hdf save, reconcile turn, position and status, identify the hostile afresh and evaluate a move that breaks its firing line or verified ranged control before any approach.",
+  "objective": "Controlled v3.1 pilot (turn cap T2604): stabilize, verify known food and retreat options; preserve Attempt 24.",
+  "next_action": "Reconcile fresh terminal and nearby monsters. Favor standby or safe exploration/food preparation on verified tiles; do not assume the former werejackal route is clear.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -196,6 +194,12 @@
       "kind": "upstream_reference",
       "summary": "NetHack 3.6.7 release: engrave.c, WAN_SLOW_MONSTER.",
       "url": "https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/engrave.c"
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T09:22:39.590Z",
+      "turn": 1609,
+      "summary": "At restore confirmed Hardfought EU nh367-hdf 3.6.7-1 and matched T1604. G8 detected non-movement; read-only options verified number_pad=1. G2/G4 rejected melee and unknown-charge slowing wand; followed five individually verified NW steps (first over a known dagger, autopickup off), no HP loss; now (10,10) at HP28/28. Inventory at T1604 confirmed five daggers and a tin of newt meat."
     }
   ],
   "model_metadata": {
