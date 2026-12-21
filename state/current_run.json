@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 192,
+  "sequence": 193,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T23:33:12.045Z",
-  "checkpointed_at": "2026-12-21T23:33:12.045Z",
-  "base_revision": "8406d0e9127f47a6b9ce2ec754df8836a59889b0",
+  "observed_at": "2026-12-21T23:34:04.921Z",
+  "checkpointed_at": "2026-12-21T23:34:04.921Z",
+  "base_revision": "515f028ff0bb4ec6dc183809619f7051f050ec2c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 10,
-    "max_dungeon_level": 10,
-    "turn": 9519,
-    "x": 21,
-    "y": 7
+    "dungeon_level": 11,
+    "max_dungeon_level": 11,
+    "turn": 9520,
+    "x": 7,
+    "y": 6
   },
   "stats": {
-    "hp": 76,
+    "hp": 77,
     "hp_max": 79,
     "power": 12,
     "power_max": 12,
@@ -374,9 +374,9 @@
       "identity": "wand of digging",
       "buc": null,
       "charges": null,
-      "known_charges_spent": 3,
+      "known_charges_spent": 4,
       "quantity": 1,
-      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left."
+      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect."
     }
   ],
   "identified_items": [
@@ -419,6 +419,7 @@
     }
   ],
   "map_summary": [
+    "Main D11 T9520 (7,6) fresh lit room x7–11,y4–9 bounded by walls with lone visible door + (12,6). 'j' unknown at (8,9), distance3, no visible others. HP77/79 AC−2 XL8; no ailments or landing injury. D10 hole (21,7) verified, not a way back.",
     "T9519 D10 (21,7) HP76/79 AC−2 lawful on new exact durable Elbereth. Up (22,8) just cleared; ward at up read T9517. Live kitten (23,8), dust vortex (22,9), orc (23,9), a (23,7), rat (19,8), fire sphere (17,10), cockatrices (18,8),(24,9), no ailments. Actual visible > near southeast (59,18), not yet reached; east populated.",
     "Native save T9511 Main D9 (8,16) southwest room on confirmed exact engraved Elbereth, HP79/79 AC−2 XL8; wearing oilskin (MC2), both lamps off, 94 gold in bag, u wand of digging external with two observed charges spent. D10 (22,8) exact durable protective engraving demonstrated actual flight of rust monster, killer bee, rothe, dust vortex, fire ant and flaming sphere before leaving. Re-read upon next landing: persistence/activity cannot be assumed. D9 adjacent regular down (9,16), old dust fails, safe on latest observation. D9 chest (7,17) unlocked with two unknown spellbooks stashed. No poison resistance or guaranteed escape.",
     "Current live D10 up stairs (22,8) T9508 with exact ENGRAVE Elbereth and full basic capability, HP78/79 AC−2 HUD0. Second verified charge of new digging wand spent. Adjacent rust and bee confirmed; watch threat response from the standing inscription. D9 last stairs dust now scuffed ('El|erctn'), but no close threat on last look. Do not zap down at a stair; exact source reflects and drops a rock.",
@@ -491,14 +492,15 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D11 (7,6) landed via one-way hole. Only visible room exit unverified '+' (12,6); no actual upstairs found. Need safe reconnaissance before any further level transition. D10 ordinary down inferred from > on map near (59,18), not spatially verified by movement.",
     "D10 (21,7) second verified engraved Elbereth; direct SE to up (22,8) clear T9519, must recheck after each action. Retreat if projected movement threat rises. Don't attempt dig down on stair.",
     "On D10 durable Elbereth at up (22,8) re-read exact on arrival, HP79/79; use genuine up to known D9 (9,16), then west to D9 durable ward. D11 destination unobserved, no verified return by a hole.",
     "Mine 5 up (62,7) returns to Mine 4 down (56,18); Mine 4 up (63,10) returns to Minetown. No assumptions on occupants after transit.",
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Resume main dungeon advance after provisioning. Build a verified poison or barrier strategy for D10 Big Room; prospect safe armor (especially an apron), identification, and ranged/healing opportunities en route.",
-  "next_action": "Re-check ward and floor geometry; carefully choose ordinary stair route if plausible. G3/G6 prospective hole only from this dry floor with exact ward, reliable health/spacing, verified D10 fallback if no effect, verified source for forced adjacent-level fall, direct re-observe landing and find actual D11 up. Do not premise on exact remaining charge or guaranteed D11 exit. Optional attempt fails gate if new enemy within danger, risky wand failure, unknown mechanics, or no live fallback.",
+  "objective": "Stabilize on new main D11 landing; identify j safely, map a genuine ordinary up stair and a reversible corridor before any deeper descent. Seek defensive resources and progress.",
+  "next_action": "Zero-turn farlook unknown j at (8,9); slow immobile blue/spotted jelly avoid adjacent melee or passive contact, ochre jelly requires range/retreat and may engulf. Heal naturally only with verified safe distancing. Inspect sole door (12,6) and establish actual safe route to stairs.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -609,6 +611,12 @@
       "observed_at": "2026-12-21T23:33:12.045Z",
       "turn": 9519,
       "summary": "G6 FAIL candidate (22,7): old dust scuffed, adjacent kitten (farlook identified) and hill orc visibly picked up poisoned dart. Returned to exact stair ward T9517 at full HP. Step to clear (21,7) at T9518 led to kitten bite for 3 and stairs blocked by 'o'; v adjacent. G8 PASS temporary staying/defensive engraving rather than attack, one-way blind dig or assume stair accessible. ':' verified original dry unoccupied floor, no objects. Wand of digging u third use gave exact engraving Elbereth T9519. Stair became unoccupied (<), nearest threats now distance >=2. No ailments. Single move retreat back to original stair available if live checks hold."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:34:04.921Z",
+      "turn": 9520,
+      "summary": "G0/G3/G4/G6 PASS for measured D10 bypass from T9519 (21,7) dry normal floor, exact durable ward, all visible foes ≥2, free retreat to upstairs if attempt fizzles, 76/79 HP without status, and 3 prior demonstrated wand uses. Verified 3.6.7 dig.c sends exactly adjacent dungeon level for this player-dug hole; new destination unseen, committed action is one-way pending mapping actual up. z/u had real direction prompt (successful charge, no backfire); down gave exact 'You dig a hole through the floor. You fall through...' and fresh T9520 D11 (7,6), HP77/79; no landing damage, unknown j (8,9), otherwise no visible threats and solitary visible east door. No follow-up movement before checkpoint."
     }
   ],
   "model_metadata": {
