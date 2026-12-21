@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 199,
+  "sequence": 200,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T23:45:55.652Z",
-  "checkpointed_at": "2026-12-21T23:45:55.652Z",
-  "base_revision": "3a45ce9699277f6e4b9e3797fec21179322445ba",
+  "observed_at": "2026-12-21T23:48:05.603Z",
+  "checkpointed_at": "2026-12-21T23:48:05.603Z",
+  "base_revision": "4bcd61d6c19be5fcae42a80d80c8fcd742aa8b50",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9623,
-    "x": 33,
-    "y": 16
+    "turn": 9643,
+    "x": 44,
+    "y": 6
   },
   "stats": {
     "hp": 79,
@@ -87,7 +87,7 @@
       "buc": "not cursed (successfully removed after wearing)",
       "quantity": 1,
       "wear": null,
-      "notes": "T6555 intentionally induced blindness; intrinsic telepathy located eye. T6556 immediately removed; sight restored. Do not rely on telepathy for mindless monsters."
+      "notes": "T6555 intentionally induced blindness; intrinsic telepathy located eye. T6556 immediately removed; sight restored. Do not rely on telepathy for mindless monsters. T9620–23 verified wearing/reversible against yellow light, removed promptly; currently not worn."
     },
     {
       "letter": "f",
@@ -365,8 +365,8 @@
       "appearance": "red gems",
       "identity": null,
       "buc": null,
-      "quantity": 2,
-      "notes": "T9160 rock mole loot. Exact value unknown, do not treat as ruby until identified/quoted."
+      "quantity": 1,
+      "notes": "One red gem thrown at identified gremlin T9640; missed; '*' at/near (46,11) in north-south corridor after gnome went from view. Not recovered."
     },
     {
       "letter": "F",
@@ -427,6 +427,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9643 (44,6) inside NW-connected north room on exact dust Elbereth, HP79/79 not hungry/no ailment, w lit. Two gremlins (45,8),(46,10) individually identified; north corridor mouth (46,9) open, behind them peaceful gnome lord last x46,11 and missile ground '*'; not known dead. West exits (38,5) weight-blocked and (38,8) circuit to diagonal door problem; neither needs blind brute force. Southward alignment from x46 must avoid bystanders. No nearby water in this room; don't lure gremlins to D12 landing fountain (44,17).",
     "Main D12 T9623 (33,16) safe lit corridor after Yellow Light harmless explosion, HP79/79 AC−2 XL8; towel q OFF, sight restored, w still lit. Down not found. D12 upstairs (40,15); northern verified route leads via door (42,13) to North room with peaceful gnome lord, then west via (38,8),(37,8–11),(34,12–15),(33,15–17). Top West near (37,5)→(36,4) fails current load despite Unburdened. Southwest terminus (33,17) cannot diagonally enter open door (32,18); eight bounded searches no revealed connecting corridor, do not repeat or assume inaccessible forever. East route from (45,14) through peaceful horse corridor has not been explored beyond (46,14). Go back and pursue east or newly proven alternate.",
     "Main D12 T9578 (46,14) HP79/79 no statuses, x41–44 room clear, w lit. Saddled warhorse verified peaceful at T9576 after vegetarian-food offer, wandered independently and nearby at (47,14) T9578; not tame, no attack. Same ration recovered and remains i. East adjacent physically blocked by horse (do not bump). Confirmed clear approach back west via (45,14); alternate north door (42,13) from safe landing room.",
     "Main D12 T9575 (44,14), HP79/79 no status, exact dust Elbereth read T9574. East doorway (45,14); saddled warhorse farlooked (48,15), approached to (45,14) before moving to (46,14); no damage. Original upstairs (40,15) unblocked. North closed door (42,13) remains alternative. One verified food ration i; no immediate nutritional pressure.",
@@ -518,7 +519,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Scout and improve preparation on D12; protect return route, seek food and known equipment or safe identification.",
-  "next_action": "Return along verified west route to D12 north/landing area, track domestic peaceful horse exactly and scout east if tile clear. Do not retry western blocked diagonal or spend resource changing geometry absent need. Prefer finding food and improving defenses to mere depth.",
+  "next_action": "Let nearby gremlins react to verified dust ward one action at a time; look for actual spacing to make a guarded loop around them to sole known south route. Do not attack from ward or projectiles through peaceful gnome. If route cannot safely reopen, acquire independent control or secure a safe in-level staging position for handoff, rather than force dangerous fight or assume open door.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -671,6 +672,12 @@
       "observed_at": "2026-12-21T23:45:55.652Z",
       "turn": 9623,
       "summary": "T9590 peaceful gnome lord farlook, 37 loose gold gathered (HUD78). T9597 exact 'You are carrying too much to get through' on attempt to go diagonal (37,5)->(36,4) while unburdened; turned to second west route. At T9612 confirmed real open door (32,18) but diagonal from (33,17) did not move; eight deliberate searches found no connecting tile. On retreat identified yellow light at (34,12) from (33,16), no other nearby threat. Verified 3.6.7 monst.c and mondata.c/mhitu.c; G2/G4/G8 PASS: known removable towel q, stationary at secure clear tile with short monitoring and true return path. P q exact T9620 wearing and Blind, no other local telepathic threats; T9622 exact 'It explodes! You seem unaffected by it.' R q real T9623 'You were wearing a towel. You can see again.' HP79 across encounter, yellow light now absent. No blind moves and no offensive resource used."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:48:05.603Z",
+      "turn": 9643,
+      "summary": "On return T9639 peaceful gnome lord entered narrow north corridor; newly visible g farlook gremlin. Withdrew to (46,8); red gem fired only while no line bystander, missed and subsequently gnome was behind target. No follow-up shot. Reusable mirror returned exact 'The gremlin ignores her reflection.' G2 FAIL melee and projectile while gnome behind. Pulled back to (44,6), observed two separate g glyphs and farlook confirmed both gremlins. Exact dust Elbereth verified T9643, HP79/79. Browser JS syntax error before any attempted UI action; command never ran, authorized control/HEAD/CI and live exact turn/state were re-read. No uncertain input repeated. Avoid fight from ward and protect retreat; body AC−2, no emergency cure or status immunity confirmed."
     }
   ],
   "model_metadata": {
