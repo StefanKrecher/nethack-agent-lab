@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 22,
+  "sequence": 23,
   "run_id": "attempt-24",
   "status": "paused",
-  "observed_at": "2026-12-21T12:34:24.766Z",
-  "checkpointed_at": "2026-12-21T12:34:24.766Z",
-  "base_revision": "4d5e4c74169b668fd4532a2323c0dc09c766c2b7",
+  "observed_at": "2026-12-21T13:04:49.481Z",
+  "checkpointed_at": "2026-12-21T13:04:49.481Z",
+  "base_revision": "81a35520c225126c9fa1deb89e3146c1317aa62e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 6,
-    "turn": 2788,
-    "x": 56,
-    "y": 5
+    "turn": 2850,
+    "x": 64,
+    "y": 15
   },
   "stats": {
     "hp": 33,
@@ -31,9 +31,9 @@
     "power_max": 5,
     "ac": -2,
     "xl": 3,
-    "hunger": "normal; last carried lichen fully consumed by T2742",
+    "hunger": "normal; last lichen eaten T2742; paid cream pie carried",
     "encumbrance": "unburdened",
-    "gold": 50
+    "gold": 37
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie); other resistances not verified."
@@ -135,7 +135,7 @@
       "buc": null
     },
     {
-      "letter": "b",
+      "letter": "e",
       "appearance": "scroll labeled GHOTI",
       "identity": null,
       "buc": null,
@@ -147,6 +147,13 @@
       "quantity": 1,
       "buc": null,
       "note": "Carried, not readied or wielded."
+    },
+    {
+      "letter": "b",
+      "identity": "cream pie",
+      "quantity": 1,
+      "buc": null,
+      "note": "Bought for 13 gold; paid, never unpaid after purchase. Verified slot T2850; 100 nutrition upstream v3.6.7."
     }
   ],
   "identified_items": [
@@ -158,6 +165,7 @@
     }
   ],
   "map_summary": [
+    "At T2850 D5 (64,15) west of diagonal squeeze to (65,16). Route from D5 south room (52,13) via (61,14),(62,14),(63,15),(64,15), then tight southeast diagonal to (65,16), east via (66,16),(67,16),(68,17),(69,17), Kabalebo's general store door (70,17). Merchant peaceful, bought only visible cream pie (73,18) for 13, paid inside. Magic marker (72,17) costs 67; unidentified bag (72,18) costs 133. No purchase/identification on these; no unpaid item. Full armor remained on; temporary eight-slot stash (64,15) entirely recovered. D5 x47 vertical corridor initially had a grid bug, killed T2801, no damage.",
     "At T2788 D5 (56,5), plain floor west of down stair (57,5), chest (58,5), e seen (50,6) after arrival; housecat followed. D6 West boulder now (25,18), immovable west from (26,18) before retreat. Newly revealed corridor (25,17) north of boulder; acid blob was seen there T2765, present status unknown (not seen at T2767, no direct death message). Potential diagonal bypass remains unverified. East retreat along y18 clear in this block.",
     "At T2742 D6 (48,17) quiet stair room, known up at (46,16). North via (47,15),(46,14),(45,13) to room entrance (45,8); west through (40,7) corridors looping (35,5) and (40,5). Tight northwest diagonal (34,4)->(33,5) failed due carried weight without moving or spending a turn, five controlled searches found no alternative. South door (41,8) locked from (41,7); no kick or force. Western boulder (27,18) remains untouched.",
     "At T2686 D6 (45,17), quiet explored stair room. Up staircase (46,16) cleared of a floating eye by 3 identified dagger shots from (43,16), all collected again. West corridor along y18 runs to player-accessible (28,18), boulder (27,18), blank beyond with no observed landing. No push. Known northern link (47,15)–(46,14) is a candidate route. Away from the staircase when saving.",
@@ -182,16 +190,16 @@
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "At T2788 full HP33/33; hunger normal but no food carried since lichen ended T2742. No verified instant healing or escape; prior prayer T1792–1795. Seek food without lengthy detours.",
-    "Pet grew into a housecat at T2766, explicitly identified tame at T2786 before ascent. It followed to D5 at T2787, f at (58,5) after moving off stair at T2788.",
-    "D5 floating eye glyph e at (50,6), previously positively identified in this room; re-identify if exposing self. D6 old corpse and mummy wrapping at (50,17), leave in place."
+    "At T2850 full HP33/33 and normal hunger; new paid cream pie b only 100 nutrition. No instant healing or escape confirmed. Prior prayer T1792–1795, do not rely on it without confirming eligibility.",
+    "Tame housecat followed throughout south-room approach and was visible adjacent at (63,15) when finalizing inventory. Re-verify after restore.",
+    "Avoid D5 floating eye melee, last seen near (50,6) before west exit. No equipment buried or left in the store. On narrow diagonal inventory may be Unburdened yet exceed 600, check return budget after any purchases."
   ],
   "escape_options": [
-    "D5 downstairs (57,5) to D6 (46,16) nearby; before crossing check pet and live occupancy. Known alternate escape west via northern room edge to D5 up (16,6), avoiding eye and boulder per prior map.",
+    "From (64,15) reverse mapped west route via (63,15),(62,14),(61,14) through the D5 south room to (52,13),(51,13),(47,14) and then known north/up as visible. East gate toward store needs inventory weight <=600, plus unchanged intact armor and safe watched temporary stash if used.",
     "No identified instant healing or escape; unknown items must not be relied on."
   ],
-  "objective": "Production v3.1 active. Routine save at T2788 after return to D5. Replace food reserve while nourished; do not fight the eye in melee or force the chest without verification.",
-  "next_action": "Verify D5 live terminal and tame housecat, then seek additional food with a time budget (about 150 turns since last ration is not a guaranteed buffer). Avoid the D5 eye at (50,6), prefer known northern room edge and a promising unmapped/food-bearing route. If upper-floor travel offers no realistic food and D6 is revisited, assess the newly exposed diagonal (26,18)->(25,17) without assuming its geometry or blob status; STOP on wrong glyph. Treat continuing to D4 versus local food search as a deliberate nutrition choice. Do not rely on prayer or an unverified wand charge.",
+  "objective": "Production v3.1 active. Routine save T2850 after discovering a D5 general store, buying one food item, and recovering all cached equipment. Work toward lasting food reserve or new dungeon access; 100 nutrition pie is limited.",
+  "next_action": "Restore and verify same character, housecat and current gear. D5 (64,15) west of squeeze; no stash left. Follow known west route with cat toward a promising unexplored segment or D4 while nourishment remains, or adapt if a safe D6 route offers more likelihood of provisioning. Avoid fruitless repeated loops. Use pie b when Hungry on safe ground, verify slot first. If returning to store, temporarily stage only surplus items on west side and recover exactly; no standing open bill. Unknown bag is not assumed to be holding, marker unaffordable with 37 gold.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -356,6 +364,17 @@
       "kind": "upstream_reference",
       "summary": "NetHack 3.6.7 boulder push destination, collision, pit/hole and trap handling; safe geometry still checked using the live game.",
       "url": "https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/hack.c#L102-L245"
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T13:04:49.481Z",
+      "turn": 2850,
+      "summary": "Fourth scheduled v3.1 window restored exact D5 save T2788. Bypassed floating eye at two tiles, far-looked x as grid bug and killed T2801 without damage. D5 southeast corridor denied (64,15)->(65,16) at T2825 despite Unburdened. G6 chose controlled temporary drop of five daggers, triangular amulet, GHOTI scroll and all six potions, retaining complete armor/+1 long sword/two spare daggers. One diagonal crossed T2827, saw peaceful Kabalebo, found general store, paid 13 for cream pie (T2837, $37) before exiting. Passed squeeze back with pie; recovered all eight dropped slots by T2850. Inventory confirmed cream pie b, GHOTI moved to e, d five daggers and armor unchanged. Saved natively on (64,15); original authenticated launcher offered Resume last save [nh367-hdf]."
+    },
+    {
+      "kind": "upstream_reference",
+      "summary": "NetHack 3.6.7 cream pie weight 10 and 100 nutrition; weight budget allowed retreat and did not require removing equipped armor.",
+      "url": "https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/objects.c#L740-L785"
     }
   ],
   "model_metadata": {
