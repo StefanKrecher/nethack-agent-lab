@@ -1,9 +1,9 @@
 # Current status (derived, not authoritative)
 
-**Production v3.1.** Attempt 24 was natively saved on Hardfought EU at **T4947**, Sokoban second floor (2b / `soko3-1`), at (29,14). Ensslin is a lawful dwarven Valkyrie, XL6, HP64/64, Pw10/10, AC−2, $100, normal nutrition, unburdened. Two food rations, two orcish daggers and a skilled +1 long sword. No ascension yet.
+**Production v3.1.** Attempt 24 natively saved on Hardfought EU at **T5985**, Sokoban 4a (`soko1-1`), (29,12). Ensslin is a lawful dwarven Valkyrie, XL7, intrinsically fast, 69/69 HP, 11/11 power, AC −2, $100. Two full food rations, apple, fortune cookie, tripe; two orcish daggers and skilled +1 long sword. Oak wand confirmed polymorph; charge balance and BUC unknown.
 
-This window added **781** observed turns: found the alternate D8 stairs to Sokoban, solved **all nine pits on 1b**, and filled **eight of fifteen holes on 2b**. A matchup-specific lookup confirmed that the Valkyrie's cold resistance neutralizes blue jelly and brown mold contact damage; avoid unnecessary ranged detours once both the monster and the resistance are verified. No changes were made to `main`.
+The window added **1,038 displayed game turns**. Completed Sokoban 2b and 3a and reached the last floor; one of its sixteen holes was plugged, and 71/498 planned pushes have been verified. Recovered and re-wore the enchanted shield after nymph theft. Recognized a giant mimic impersonating a boulder, avoided its sticky melee, transformed it to a large kobold, and defeated it. No ascension yet.
 
-Next: resume the existing native save, verify live state, and continue the source-checked 2b plan at index 102 with boulder P going right. Seven actual holes remain at x44–50, y16. Native `paused` is the routine execution-window boundary, not a suspension of the authorized automation.
+Next: resume the same native save and address the killer bee. It was identified at (31,14), then went out of sight after Ensslin stepped west. No death confirmed; fresh threat check before pushes. A second suspicious boulder glyph overlays the source hole at (42,5). Avoid contact and verify it before any nearby push. Continue the [verified 4a solution](https://nethackwiki.com/wiki/Sokoban_Level_4a#Strategy) from index 71. `paused` only marks the verified automatic handover; no user pause is active.
 
-[Canonical checkpoint](current_run.json) · [Validation of native-save checkpoint](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/50840408761)
+[Canonical checkpoint](current_run.json) · [Validation of native-save checkpoint](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/50846453569)
