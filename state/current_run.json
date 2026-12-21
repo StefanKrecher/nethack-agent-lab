@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 202,
+  "sequence": 203,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T23:52:41.614Z",
-  "checkpointed_at": "2026-12-21T23:52:41.614Z",
-  "base_revision": "79a5921749e0440040018fd63d3a5e39cc3ebabf",
+  "observed_at": "2026-12-21T23:54:14.919Z",
+  "checkpointed_at": "2026-12-21T23:54:14.919Z",
+  "base_revision": "f94c14a19674073365d77a9879c325820b4b2838",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9686,
-    "x": 59,
-    "y": 11
+    "turn": 9696,
+    "x": 60,
+    "y": 12
   },
   "stats": {
-    "hp": 79,
+    "hp": 78,
     "hp_max": 79,
     "power": 12,
     "power_max": 12,
@@ -78,8 +78,8 @@
       "appearance": "zinc wand",
       "identity": "slow monster",
       "buc": null,
-      "charges": null,
-      "notes": "Known slow monster wand, exact charges/BUC remain unknown; T9293 attempted directional zap against jelly from exact dust ward. Real sequence removed ward and triggered engulf; no positive slow outcome read. Do not rely on it for escape or cast offensively on a protective engraving."
+      "charges": 0,
+      "notes": "Known slow monster wand, exact charges/BUC remain unknown; T9293 attempted directional zap against jelly from exact dust ward. Real sequence removed ward and triggered engulf; no positive slow outcome read. Do not rely on it for escape or cast offensively on a protective engraving. T9691 selected via z in clear line: exact 'Nothing happens.' No slowing, operationally depleted; recharge before reliance."
     },
     {
       "letter": "q",
@@ -381,10 +381,10 @@
       "appearance": "marble wand",
       "identity": "wand of digging",
       "buc": null,
-      "charges": null,
+      "charges": 0,
       "known_charges_spent": 5,
       "quantity": 1,
-      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed."
+      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed. T9693 exact 'The wand is too worn out to engrave.' Operationally exhausted; no repeated checks or emergency dependence, recharge before relying."
     }
   ],
   "identified_items": [
@@ -427,6 +427,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9696 (60,12), HP78/79, no current observed ailments. Exact dust Elbereth T9693 at (60,12) and one gremlin last (63,15), distance3. Ward induced real movement away from adjacency and HP recovered 77→78 naturally. East room open door north (59,11), unknown-aged rat corpse (not eaten), unresolved possible secret corridor (59,10). Six bounded searches before threat interrupted, no hidden connection found. Fountain (58,12) exists, protect space; gremlin (63,15) currently not near fountain.",
     "Main D12 T9686 (59,11) on verified open north doorway of clear East Room (x58–64,y12–15), HP79/79 AC−2 XL8, w lit and q off, HUD78, normal status. Giant rat corpse underfoot age unknown not eaten. Fountain (58,12) not touched. Blocked unobserved (59,10), visible corridors (60,10),(61,10) are diagonal to current door. Western door (57,15) leads to known # corridor x47–56,y15 then (47,14)→room with actual up (40,15) and gremlins/friends. Current room is best isolated return/staging if needed; D12 down not yet found.",
     "Main D12 T9649 (49,8) on verified enduring engraved Elbereth. HP74/79 AC−2 XL8 no status. Gremlins last (47,7) and (41,6); south exit (46,9) appears clear but route west via (48,8),(47,8),(46,8) not secured yet. West combat dust at (44,6) initially correct and demonstrated fear but not fresh; (47,6) malformed Elbereti, specifically invalid. Gnome lord last verified peaceful in corridor; current whereabouts unknown, not dead. Don't use known landing fountain around gremlins.",
     "Main D12 T9643 (44,6) inside NW-connected north room on exact dust Elbereth, HP79/79 not hungry/no ailment, w lit. Two gremlins (45,8),(46,10) individually identified; north corridor mouth (46,9) open, behind them peaceful gnome lord last x46,11 and missile ground '*'; not known dead. West exits (38,5) weight-blocked and (38,8) circuit to diagonal door problem; neither needs blind brute force. Southward alignment from x46 must avoid bystanders. No nearby water in this room; don't lure gremlins to D12 landing fountain (44,17).",
@@ -522,7 +523,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Scout and improve preparation on D12; protect return route, seek food and known equipment or safe identification.",
-  "next_action": "Search adjacent to East Room north open doorway for a plausible hidden connection (bounded; no blind diagonal through intact door). Alternatively examine clear east room’s walls and safe path. Seek real food/loot, do not eat unknown-aged corpse or touch fountain. Protect current progress at routine scheduling boundary in verified quiet clear terrain.",
+  "next_action": "Keep distance from gremlin and fountain. If safe observed north doorway (59,11) use a verified dust ward and bounded secret passage searches as progress; never rely on depleted wands. At planned handoff save natively in actual protected state and preserve exact observations. Don't assume previous west hazards dead.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -693,6 +694,12 @@
       "observed_at": "2026-12-21T23:52:41.614Z",
       "turn": 9686,
       "summary": "On enduring southeastern ward (49,8), confirmed gremlin flight and actual spacing; circled through (46,9) to D12 known corridor, retrieved exactly same red gem (46,11) T9658. Reached actual D12 upstairs (40,15) T9664 again at HP77; grep actual status clear. Wrote 'ElberEth' confirmed at T9665, case-only accepted by verified 3.6.7 sengr_at/fuzzymatch. No damage on monitored wait and gremlin backed off (not claiming explicit text); further changes matter. Peaceful saddled warhorse and gnome lord later visibly alive in same room. Gremlin moved onto fountain (44,17) and exact T9669 'The gremlin multiplies!' when moving along safe north rim. Avoided both observed g and cleared east corridor to new clear East Room, naturally healed to full HP. Rat corpse at (59,11) source/age unknown, not eaten; north door open but cardinal beyond not revealed, so will verify/search rather than assume diagonal."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:54:14.919Z",
+      "turn": 9696,
+      "summary": "T9690 verified farlook one gremlin entering east room from (58,15). T9691 slow wand o returned exact 'Nothing happens' without slowing; no blind retry. Retreat to (60,12), adjacent gremlin. T9693 digging wand u answered exact 'too worn out to engrave'; gremlin attack cost 2 HP. Both now operationally unusable and ruled out for escape, no exact recharge available. G8 verified dust 'Elbereth' at (60,12) after direct read; last gremlin retreated to (63,15) distance3, no further HP loss. No spellcasting or intrinsic effects observed, not proof of immunity. Main room, north exit not safely resolved, known western stairs route not safe to assume with multiple gremlins/friends elsewhere."
     }
   ],
   "model_metadata": {
