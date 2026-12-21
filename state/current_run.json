@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3,
+  "sequence": 4,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T09:25:34.954Z",
-  "checkpointed_at": "2026-12-21T09:25:34.954Z",
-  "base_revision": "ca13fdef015cdc98b868cd62b1263ae4ef51d143",
+  "observed_at": "2026-12-21T09:27:20.596Z",
+  "checkpointed_at": "2026-12-21T09:27:20.596Z",
+  "base_revision": "e5f443c80e175cc41e7ef813968a6f1b1e26e600",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 6,
-    "turn": 1641,
-    "x": 35,
-    "y": 7
+    "turn": 1662,
+    "x": 33,
+    "y": 8
   },
   "stats": {
     "hp": 28,
@@ -31,7 +31,7 @@
     "power_max": 3,
     "ac": -2,
     "xl": 2,
-    "hunger": "Hungry",
+    "hunger": "normal (no hunger warning shown)",
     "encumbrance": "unburdened",
     "gold": 41
   },
@@ -53,14 +53,6 @@
       "wear": "wielded"
     },
     {
-      "letter": "b",
-      "identity": "dagger",
-      "enchantment": 0,
-      "buc": "blessed",
-      "quantity": 1,
-      "wear": "not readied"
-    },
-    {
       "letter": "c",
       "identity": "small shield",
       "enchantment": 3,
@@ -72,13 +64,6 @@
       "letter": "d",
       "identity": "dagger",
       "quantity": 5,
-      "buc": null
-    },
-    {
-      "letter": "e",
-      "identity": "tin",
-      "contents": "newt meat",
-      "quantity": 1,
       "buc": null
     },
     {
@@ -159,6 +144,7 @@
     }
   ],
   "map_summary": [
+    "At D4 (33,8), Mines stair (35,7), west doorway around (30,9), tame kitten seen in room. Marker at Mines-side landing from fallen blessed dagger is not verified; do not return just for it.",
     "D4 arrival from Mines at (35,7), adjacent accessible room interior and observed tame kitten glyph near (32,7), no visible hostile on arrival. Route through southern Mines confirmed to up stair (34,14) at T1638; do not assume future visibility or clearance.",
     "At T1609 reached (10,10) from (15,15) by five verified NW steps. Corridor and stairs are not equivalent to a verified escape route.",
     "Coordinates are terminal map positions, zero-based; verify after restoration.",
@@ -167,7 +153,7 @@
     "D3: teleport trap (28,4), unidentified trap (12,10), spare studded leather at (28,16)."
   ],
   "known_risks": [
-    "Hungry since T1632, not Weak; limited known food (one tin of newt meat). No verified emergency healing or escape item. Do not equate opening a tin with instant nutrition.",
+    "No known food remaining. The deep-fried newt tin cleared Hungry at T1646; slippery hands were managed in the quiet D4 room and the +1 long sword was re-equipped safely at T1662. No verified emergency healing or escape item.",
     "Werejackal not killed or neutralized; remains a risk on return to Mines. Gecko and an unidentified e were observed there; kitten disengaged and followed to D4.",
     "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
@@ -176,7 +162,7 @@
     "D4 main up stair (5,13) remains a potential fallback along previously mapped passages, subject to fresh checks."
   ],
   "objective": "Controlled v3.1 pilot (turn cap T2604): stabilize, verify known food and retreat options; preserve Attempt 24.",
-  "next_action": "Confirm settled D4 frame; verify tin-opening/nutrition mechanics and surroundings. Prioritize a sustainable food source on the safer upper main branch over deeper Mines. Never assume prayer eligible without checking.",
+  "next_action": "Search the explored upper main branch and safe side rooms for food/recovery/light without risking a return to the Mines. No known food; stop on Hungry and reassess actual resources, and do not assume prayer eligibility.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -207,6 +193,17 @@
       "observed_at": "2026-12-21T09:25:34.954Z",
       "turn": 1641,
       "summary": "G8: far look identified gecko at T1612 after new glyph interrupted route; no attack. G1 stopped prechecked batches on noise, changed glyphs or first Hungry message; rejected wall at (28,16) before input. G3 delayed upward departure until tame kitten confirmed adjacent at T1640 by far look; native ascent reached D4 at T1641, HP28/28 and kitten followed. Route via (17,18),(20,17),(27,17),(29,18),(32,17),(34,14). No HP lost or charges used in pilot so far."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T09:27:20.596Z",
+      "turn": 1662,
+      "summary": "On D4, wielded known blessed +0 dagger instead of main weapon and opened identified tin of newt meat in three opening turns. It was deep fried; no HP lost, Hungry cleared. Slippery hands dropped the dagger down the stairs (T1646); prevent recurrence by moving to equally safe plain floor before opening. Waited no longer than source-bounded effect plus margin while monitoring the room, then re-equipped +1 long sword (T1662); did not return for dropped dagger."
+    },
+    {
+      "kind": "upstream_reference",
+      "summary": "NetHack 3.6.7 start_tin and consume_tin: dagger opens in three turns unless a special tin/opener branch applies; greasy preparation lasts 5–15 turns.",
+      "url": "https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/eat.c#L1349-L1528"
     }
   ],
   "model_metadata": {
