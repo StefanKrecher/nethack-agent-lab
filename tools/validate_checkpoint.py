@@ -12,6 +12,7 @@ def validate(data):
     if not isinstance(data, dict):
         return ["checkpoint must be an object"]
     template = json.loads((Path(__file__).resolve().parents[1] / "state/checkpoint.schema.json").read_text())
+    errors.extend(check_schema(data, template))
     for key in template["required"]:
         require(key in data, f"missing {key}")
     require(data.get("schema_version") == 1, "unsupported schema version")
@@ -65,6 +66,76 @@ def validate(data):
         dl, maxdl = pos.get("dungeon_level"), pos.get("max_dungeon_level")
         if type(dl) is int and type(maxdl) is int:
             require(maxdl >= dl, "max dungeon level below current")
+    a, z = utc(data.get("observed_at")), utc(data.get("checkpointed_at"))
+    if a and z and a > z:
+        errors.append("observation is newer than checkpoint")
+    if status != "uninitialized" and not isinstance(data.get("base_revision"), str):
+        errors.append("initialized checkpoint needs base_revision")
+    return errors
+
+def utc(v):
+    try:
+        p = datetime.fromisoformat(v.replace("Z", "+00:00"))
+        return p if p.utcoffset() is not None else None
+    except (ValueError, AttributeError, TypeError):
+        return None
+
+def check_schema(value, schema, path="$"):
+    """Validate the keywords used in checkpoint.schema.json (not a general JSON Schema engine)."""
+    errors = []
+    kinds = {"null": lambda v: v is None, "string": lambda v: isinstance(v, str),
+             "integer": lambda v: type(v) is int, "number": lambda v: type(v) in (int,float),
+             "object": lambda v: isinstance(v, dict), "array": lambda v: isinstance(v, list),
+             "boolean": lambda v: type(v) is bool}
+    types = schema.get("type")
+    if types and not any(kinds[t](value) for t in ([types] if isinstance(types, str) else types)):
+        return [f"{path}: wrong type"]
+    if "const" in schema and value != schema["const"]:
+        errors.append(f"{path}: wrong constant")
+    if "enum" in schema and value not in schema["enum"]:
+        errors.append(f"{path}: not in enum")
+    if isinstance(value, dict):
+        for k in schema.get("required", []):
+            if k not in value:
+                errors.append(f"{path}.{k}: missing")
+        for k, s in schema.get("properties", {}).items():
+            if k in value:
+                errors.extend(check_schema(value[k], s, f"{path}.{k}"))
+    if isinstance(value, list) and "items" in schema:
+        for i, v in enumerate(value):
+            errors.extend(check_schema(v, schema["items"], f"{path}[{i}]"))
+    if isinstance(value, str) and len(value) < schema.get("minLength", 0):
+        errors.append(f"{path}: too short")
+    if type(value) in (int, float) and "minimum" in schema and value < schema["minimum"]:
+        errors.append(f"{path}: below minimum")
+    return errors
+
+TERMINAL = {"dead", "ascended", "ended"}
+def validate_transition(old, new):
+    if old == new:
+        return []
+    errors = []
+    if type(old.get("sequence")) is not int or new.get("sequence") != old["sequence"] + 1:
+        errors.append("checkpoint sequence must advance by exactly one")
+    if new.get("status") == "uninitialized":
+        errors.append("cannot reset to uninitialized")
+    a, b = utc(old.get("checkpointed_at")), utc(new.get("checkpointed_at"))
+    if a and b and b < a:
+        errors.append("checkpoint time regressed")
+    if old.get("run_id") != new.get("run_id"):
+        if old.get("status") not in TERMINAL | {"uninitialized"}:
+            errors.append("new run before previous run ended")
+    else:
+        if old.get("status") in TERMINAL and new.get("status") != old.get("status"):
+            errors.append("terminal run cannot be revived")
+        for field in ("turn", "max_dungeon_level"):
+            x, y = old.get("position", {}).get(field), new.get("position", {}).get(field)
+            if type(x) is int and (type(y) is not int or y < x):
+                errors.append(f"{field} regressed or became unknown")
+        for field in ("server", "variant", "version", "character"):
+            x, y = old.get("game", {}).get(field), new.get("game", {}).get(field)
+            if x is not None and x != y:
+                errors.append(f"same-run identity changed: {field}")
     return errors
 
 if __name__ == "__main__":

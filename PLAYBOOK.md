@@ -16,3 +16,6 @@
 - **Before the first damaging exchange, stage a ready response.** Verify relevant charges, accessibility (outside the bag for emergencies), BUC where material, and the level's restrictions. After a strong hit, reconsider while at least two plausible enemy blows are still survivable; don't count on a guessed kill.
 - **At contested stairs or after UI ambiguity, stop and inspect before a turn-taking command.** Include warning indicators, alternate glyph meanings, and monsters behind the player. A clear-looking frame does not certify safe resting or movement.
 - **Food and pet are equipment gates.** Keep known food outside the bag before prolonged branches, don't probe unknown doorways while failing from hunger, and verify exact pet identity, adjacency and ability to follow before using stairs. After arrival verify it actually followed.
+
+## v3.1
+These tactics supplement, not replace, mandatory DECISION_GATES.md. Runtime candidate lessons require evidence and may not override approved control rules.

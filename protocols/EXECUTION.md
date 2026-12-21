@@ -13,3 +13,6 @@ Use the current game's status, observed screen and last verified command outcome
 Warning triggers: low or rapidly falling HP; new hostile/unknown monster; serious status effect; hunger/encumbrance risk; unexpected message or menu; unidentified hazard; lost escape path; inconsistent or stale terminal. Stop current batch, reassess, and do not auto-confirm prompts.
 
 If the next move is uncertain, consult relevant knowledge/source code, considering version, then choose a justified action. If no safe verified action is possible, pause and notify.
+
+## Mandatory v3.1 gate check
+Before each turn-taking action classify it according to DECISION_GATES.md and apply all applicable gates. A FAIL or UNKNOWN blocks routine/optional input. Record high-risk gate results, exceptions and rationale at a safe checkpoint. Never infer a gate passed from the absence of a warning in a stale frame.

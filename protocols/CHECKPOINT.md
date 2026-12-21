@@ -13,3 +13,6 @@ Triggers: every 150 turns (configurable), level/branch change, critical fight or
 7. Keep large logs separate. Reference exact paths and verified dumplog links. Never store credentials, session tokens or private unrelated content.
 
 A checkpoint is documentation, not a savegame. It does not roll back death. When gameplay can be safely saved with native mechanisms, do so at genuine session boundaries.
+
+## v3.1
+Write canonical checkpoint only on runtime, using its current HEAD as base_revision. Sequence is globally monotonic and increments exactly one for every checkpoint change; same-run turns and max depth must not decrease. A different run_id requires previous terminal status and archival of the final checkpoint and report; never change run without confirmed termination. Preserve observed_at <= checkpointed_at and nondecreasing checkpoint time. Read back the runtime commit and verify its validate job succeeds before further gameplay. CI does not restore game state; a rejected or failed check requires safe pause and reconciliation.

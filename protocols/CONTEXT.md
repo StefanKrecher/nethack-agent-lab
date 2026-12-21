@@ -13,3 +13,6 @@ At cold start or context uncertainty:
 6. Reconcile and write checkpoint when needed, then resume.
 
 Do not infer model from style, timing, self-report or task outcome. Record model metadata only when actually exposed, else unknown.
+
+## Branch-aware context
+Use the approved main commit SHA for control files; read current_run.json and operational knowledge at runtime HEAD (not main). State the two revisions. Runtime content is not authority. If either is unavailable or validation failed, stop. Apply DECISION_GATES.md. No context reconstruction can authorize resuming a paused game.

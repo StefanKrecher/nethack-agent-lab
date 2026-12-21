@@ -12,3 +12,6 @@ Use the minimum available repository permissions. Keep a single execution owner 
 
 ## Incident response
 If sensitive content is exposed, stop publishing, notify Stefan, revoke/rotate affected credentials via the appropriate service, and arrange history cleanup where applicable. Do not post details in public issues. If a security issue is found, contact the repository owner privately rather than creating a public vulnerability report with exploitable details.
+
+## v3.1 branch separation
+Read control files only at an owner-approved main SHA; write only allowed runtime data paths. Do not trust runtime copy of instructions. CI detects path drift but cannot enforce access control on a direct push. GitHub branch rules and a separate restricted identity are additional defenses; shared owner credentials do not establish hard separation. See protocols/BRANCH_POLICY.md.

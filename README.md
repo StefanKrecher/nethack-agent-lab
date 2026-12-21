@@ -2,7 +2,7 @@
 
 **Ensslin — The Autonomous NetHack Ascension Experiment**
 
-Version 3.0.0 · Repository starter kit · 2026-12-21
+Version 3.1.0 · Agent harness · 2026-12-21
 
 Goal: achieve a genuine NetHack ascension through Ensslin's autonomous operation on Hardfought, prioritizing survival and verifiable results. This repository is the durable agent memory, not a game save or an autonomous bot implementation.
 
@@ -11,14 +11,14 @@ Goal: achieve a genuine NetHack ascension through Ensslin's autonomous operation
 2. Connect GitHub in Ensslin's profile and grant this repository access only. Test read and write as described in [protocols/ACCESS_TEST.md](protocols/ACCESS_TEST.md).
 3. Review [MASTER_DIRECTIVE.md](MASTER_DIRECTIVE.md) against any remaining requirements from v2.0. Do not initialize a new game just to migrate.
 4. Send Ensslin the text in [BOOTSTRAP.md](BOOTSTRAP.md); replace the repository placeholder first.
-5. On successful migration and explicit authorization to resume, Ensslin maintains the checkpoint and run records itself. Review commits and [state/STATUS.md](state/STATUS.md).
+5. On successful migration and explicit authorization to resume, Ensslin maintains the checkpoint and run records itself. Review commits and runtime status.
 
 ## Read order
 - [AGENTS.md](AGENTS.md) — entry point for every episode.
 - [MASTER_DIRECTIVE.md](MASTER_DIRECTIVE.md) — objective and boundaries.
 - [protocols/EXECUTION.md](protocols/EXECUTION.md), [protocols/CONTEXT.md](protocols/CONTEXT.md), [protocols/CHECKPOINT.md](protocols/CHECKPOINT.md) — operational loop.
 - [config/experiment.json](config/experiment.json) — adjustable parameters.
-- [state/current_run.json](state/current_run.json) — authoritative persisted checkpoint (not necessarily current live state).
+- [state/current_run.json](https://github.com/StefanKrecher/nethack-agent-lab/blob/runtime/state/current_run.json) — authoritative persisted checkpoint (not necessarily current live state).
 - [PLAYBOOK.md](PLAYBOOK.md), [LESSONS_LEARNED.md](LESSONS_LEARNED.md), relevant knowledge pages.
 
 ## Architecture
@@ -41,3 +41,7 @@ Draft posts only; Stefan decides whether to publish. Never include credentials, 
 
 ## Open research and contributions
 See [RESEARCH.md](RESEARCH.md), [SECURITY.md](SECURITY.md), and [CONTRIBUTING.md](CONTRIBUTING.md). Repository visibility is public; write access and changes to agent instructions remain owner-controlled.
+
+## v3.1 operation
+[DECISION_GATES.md](DECISION_GATES.md) defines mandatory gameplay checks. [Branch policy](protocols/BRANCH_POLICY.md) defines control trust and runtime writes. **The canonical live checkpoint is on [runtime](https://github.com/StefanKrecher/nethack-agent-lab/tree/runtime).** State on main is the migration baseline. Read controls from an explicitly owner-approved main commit SHA; no gameplay until Stefan separately authorizes resumption.
+GitHub Actions runs structural and transition validation, tests, relative-link checks and high-confidence secret-pattern checks on pushes to main/runtime and PRs to main. It does not prove game facts, enforce gameplay gates, or prevent direct runtime pushes. GitHub-side branch protection requires verified owner configuration; see branch policy.

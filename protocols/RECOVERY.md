@@ -14,3 +14,5 @@ If no objective progress after threshold in config, review last actions, map, pr
 
 ## Login / scheduling / handoff
 Ask for secure sign-in or approval as required. Never ask for secrets in chat or commit them. For continued operation, verify task is actually running or scheduled; no claim of uninterrupted execution. Single terminal owner, no duplicate jobs. Preserve active character.
+
+For v3.1 recover against runtime HEAD and owner-approved main SHA. If runtime CI fails or is missing, preserve game and investigate, never use main snapshot as the live checkpoint.

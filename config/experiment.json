@@ -1,9 +1,12 @@
 {
-  "directive_version": "3.0.0",
+  "directive_version": "3.1.0",
   "target": "one verified ascension",
   "server": "Hardfought",
   "preferred_region": "EU",
-  "allowed_version_targets": ["3.6.7", "5.0.0"],
+  "allowed_version_targets": [
+    "3.6.7",
+    "5.0.0"
+  ],
   "allow_external_work_codex_sessions": false,
   "allow_internal_read_only_review": true,
   "max_execution_owners": 1,
@@ -13,5 +16,10 @@
   "hp_fraction_warning": 0.5,
   "stop_after_verified_ascension": true,
   "model_selection": "auto_if_unavailable",
-  "public_reporting": "draft_only"
+  "public_reporting": "draft_only",
+  "control_branch": "main",
+  "runtime_branch": "runtime",
+  "require_owner_approved_control_sha": true,
+  "require_runtime_ci_before_resume": true,
+  "mandatory_decision_gates": true
 }

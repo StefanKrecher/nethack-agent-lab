@@ -1,0 +1,28 @@
+name: Validate NetHack Agent Lab
+on:
+  push:
+    branches: [main, runtime]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate current state and run tests
+        run: |
+          python3 tools/validate_checkpoint.py state/current_run.json
+          python3 -m unittest discover -s tests -v
+      - name: Validate repository and pushed history
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          BRANCH: ${{ github.ref_name }}
+        run: python3 -m tools.validate_repo --before "$BEFORE" --after "$AFTER" --branch "$BRANCH"
