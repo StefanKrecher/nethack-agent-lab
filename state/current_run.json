@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 190,
+  "sequence": 191,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T23:30:57.037Z",
-  "checkpointed_at": "2026-12-21T23:30:57.037Z",
-  "base_revision": "d6dd55c62ec7d8984ac9110dbd1561a1f76d2d7e",
+  "observed_at": "2026-12-21T23:31:33.791Z",
+  "checkpointed_at": "2026-12-21T23:31:33.791Z",
+  "base_revision": "d4a6cf2166080f1e10b9aeb6e02380305bb76143",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 9,
+    "dungeon_level": 10,
     "max_dungeon_level": 10,
-    "turn": 9511,
-    "x": 8,
-    "y": 16
+    "turn": 9513,
+    "x": 22,
+    "y": 8
   },
   "stats": {
     "hp": 79,
@@ -490,12 +490,13 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "On D10 durable Elbereth at up (22,8) re-read exact on arrival, HP79/79; use genuine up to known D9 (9,16), then west to D9 durable ward. D11 destination unobserved, no verified return by a hole.",
     "Mine 5 up (62,7) returns to Mine 4 down (56,18); Mine 4 up (63,10) returns to Minetown. No assumptions on occupants after transit.",
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Resume main dungeon advance after provisioning. Build a verified poison or barrier strategy for D10 Big Room; prospect safe armor (especially an apron), identification, and ranged/healing opportunities en route.",
-  "next_action": "Authorized routine handoff. Restore exact EU Ensslin nh367-hdf T9511 at (8,16) D9, then use new capability purposefully. D10 upstairs (22,8) had exact durable ward and verified multiple flights; check actual landing. 3.6.7 zap_dig: downward beam on stairs bounces and hurts, on normal dry floor can open hole if level allows; from swallowed non-whirly monster lowers it to 1 HP and expels, not a remedy for vortex. Consider deliberate D10→D11 hole bypass only from verified ordinary floor with actual predator spacing, explicit D11 unknown-landing/recovery plan, sufficient window and full health. Keep precious dagger, lizards, wand accessible; no offensive actions from an active ward.",
+  "next_action": "Assess current durable D10 upstairs protection and use deflected threat spacing to reach a clear route or verified emergency hole; do not fight from ward. Reject irreversible option if no alternate fallback and spacing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -594,6 +595,12 @@
       "observed_at": "2026-12-21T23:30:57.037Z",
       "turn": 9511,
       "summary": "Original EU hterm initially disconnected. Normal reconnect and verified Ensslin login; same nh367-hdf Resume restored NetHack 3.6.7-1 at exactly D9 (8,16), 79/79 HP, AC -2, XL8, lawful, engraved Elbereth read back. No turn consumed or new instance started."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T23:31:33.791Z",
+      "turn": 9513,
+      "summary": "D9 down (9,16) dust scuffed; G3 PASS for guarded D10 stair reconnaissance at full HP, verified D9 up-retreat and its nearby ward, D10 durable ward recently confirmed. On D10 upstairs (22,8), exact Elbereth and explicit cockatrice flight immediately; HP79/79, no ailments. Flaming sphere near (20,7), yeti near (24,8), cockatrice near (23,9), several ants and crowd; G6 not yet passed for dig or leaving immediate protection. Only controlled waiting if protected or safe retreat when spacing fails."
     }
   ],
   "model_metadata": {
