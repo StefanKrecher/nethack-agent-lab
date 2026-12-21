@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 10,
+  "sequence": 11,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-21T10:20:04.453Z",
-  "checkpointed_at": "2026-12-21T10:20:04.453Z",
-  "base_revision": "32bfd463ba754ab8a26780ff390dd162962d0241",
+  "observed_at": "2026-12-21T10:21:34.949Z",
+  "checkpointed_at": "2026-12-21T10:21:34.949Z",
+  "base_revision": "e8a30c4b9ed6a5288a87e583429aecc62cd96134",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 1,
+    "dungeon_level": 2,
     "max_dungeon_level": 6,
-    "turn": 1914,
-    "x": 70,
-    "y": 14
+    "turn": 2007,
+    "x": 25,
+    "y": 8
   },
   "stats": {
     "hp": 33,
@@ -151,6 +151,7 @@
     }
   ],
   "map_summary": [
+    "At T2007 D2 (25,8) by D1 up stair; no immediate hostile shown, but kitten did not appear on arrival. Previously nearby on D2 at T1765; search nearby routes and distinguish f by far look. D1 exit not used. D1 entry/downstairs linked to D2.",
     "D1 eastern route mapped to (70,14): access via opened doors at (39,11),(40,5),(50,3), main east corridor, statue of a newt at (58,6), and broken door (69,14). Energy drain trap confirmed (45,4); go around via room row 3, not through trap. No food visible in traversed rooms.",
     "At native save, D1 (12,4), on mapped corridor one tile west of a room threshold. Known return walk along west/north corridor to D1 downstairs (11,14) and D2, subject to fresh checks. D1 locked large box at (11,15); not a verified food source. Do not treat the dungeon-exit stair as a retreat option.",
     "D1 arrival at (11,14), down stair to known D2 beneath player. At (11,15), far look identified a locked large box, contents and trap status unknown. D1 exit at roughly (40,14) is excluded. No food visible. No kitten visible on arrival; last on D2 two squares from (25,8), confirmed tame earlier. Do not claim it followed or was lost.",
@@ -170,11 +171,11 @@
     "The D4 arrival room has no visible hostile on arrival, but doors/nearby unknown passages need a fresh check."
   ],
   "escape_options": [
-    "Return through observed D1 corridors to D2 stairs (11,14); verify route and pet on arrival.",
-    "Do not exit the dungeon via D1 up stair; no confirmed consumable escape."
+    "At D2 (25,8), up stair returns to D1 (11,14); a kobold last visible adjacent on D1, so only use if needed and check arrival immediately.",
+    "D2 return down toward D3 at (34,14) is a known itinerary, but secure supplies / rejoin pet before optional descent."
   ],
   "objective": "Resume the same v3.1 pilot through absolute T2604; establish sustainable food, recover kitten when safe, and conserve character.",
-  "next_action": "Reroute through verified D1 passages to the downstairs (11,14); avoid the known drain trap and never use the D1 dungeon-exit stair. Rejoin kitten on D2 if safe. Continue provisioning before deeper branches.",
+  "next_action": "Search adjacent D2 routes for confirmed tame kitten and real provisioning. Avoid unexplored deeper branch until G3; no need to go back to D1 kobold or reuse prayer prematurely.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -257,6 +258,12 @@
       "observed_at": "2026-12-21T10:20:04.453Z",
       "turn": 1914,
       "summary": "Opened evaluated D1 doors and explored eastern rooms; did not push boulder, use fountain, force box or use dungeon exit. G8 caught energy drain at (45,4) and route bypassed it once revealed. Picked up unknown GHOTI scroll, did not read. Killed named lichen with no observed corpse. Far-look positively identified both sewer rats before fighting with single verified actions; no damage, rose to XL3 HP33, Pw5. Ate verified fresh sewer rat corpse promptly on ordinary floor, no adverse effect; upstream nutrition only 12."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-21T10:21:34.949Z",
+      "turn": 2007,
+      "summary": "Returned through mapped D1 corridors with exact expected tile checks, bypassed (45,4) and did not push boulders. At T2004 G8 stopped route upon seeing a kobold; far-looked exact threat and bypassed on known floor, no damage. Descended the known return staircase to D2 once the D1 upper exploration was exhausted, verified live arrival and full HP33. Kitten not yet visible."
     }
   ],
   "model_metadata": {
