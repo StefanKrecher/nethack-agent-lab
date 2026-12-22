@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 301,
+  "sequence": 302,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T08:09:20.171Z",
-  "checkpointed_at": "2026-12-22T08:09:20.171Z",
-  "base_revision": "edc97872ff668bc5b9c84b7d439eaf1d8b36016b",
+  "observed_at": "2026-12-22T08:12:05.158Z",
+  "checkpointed_at": "2026-12-22T08:12:05.158Z",
+  "base_revision": "1bd5aa102a2c805006af9f0974269ce6d929d2d5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 6,
+    "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 12463,
-    "x": 46,
-    "y": 16
+    "turn": 12504,
+    "x": 23,
+    "y": 5
   },
   "stats": {
     "hp": 88,
@@ -332,9 +332,9 @@
     {
       "letter": "v",
       "identity": "carrot",
-      "quantity": 7,
+      "quantity": 5,
       "buc": null,
-      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food."
+      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory."
     },
     {
       "letter": "G",
@@ -680,7 +680,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use new verified safe light resources and teleport control to prepare remaining kit (poison resistance, escape, MR/reflection) and advance toward ascension.",
-  "next_action": "Main D6 (46,16) HP88/88, cash135 outer plus117 stowed. Traverse known verified route west to D6 down (22,7), check all new threats. No poison resistance yet; seek safe intrinsic opportunities. Main objective remains ascension, no arbitrary stopping.",
+  "next_action": "Main D7 (23,5), full HP, cash135 outer and117 bag. Tame pony adjacent (23,4) confirmed after actual descent. Previously fixed C statue glyphs Oracle area need individual farlook; don't mistake for centaurs. Follow known main down (69,6), keep pony within reasonable distance and verify adjacency before stairs. Use new pet to evade threats when safe; prevent death from reckless exposure.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1445,6 +1445,12 @@
       "observed_at": "2026-12-22T08:09:20.171Z",
       "turn": 12463,
       "summary": "D5 return through known open doors (18,6),(23,4),(32,7),(48,4). T12431 exact dog at (32,8) blocked south corridor. Source 3.6.7 mondata.h L216–28 and dothrow.c L1656–63 domestic dogs may be pacified by food even if not tame/eaten. Threw one carrot down clear line: 'The carrot misses the dog', farlook confirmed peaceful. Recovered carrot at (32,8) v, no food cost, no damage or hostile behavior. Followed verified route to down (57,5), exact staircase, one descent. Actual main D6 (46,16), T12463, HP88/88, normal status, no local hostile. No further input before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:12:05.158Z",
+      "turn": 12504,
+      "summary": "D6 known northern corridor. T12467 housecat (43,14) exact farlook; one carrot throw missed but actual peaceful housecat confirmed. New pony (44,14) at close range verified; T12469 one carrot consumed, exact farlook tame pony. Avoided peaceful cat and followed via open west door (30,5), no HP loss. At actual D6 down (22,7), tin whistle n T12500, three checked quiet waits brought pony to (23,7), exact tame farlook T12503. Descended one known stair, actual D7 (23,5) T12504, HP88/88, pony (23,4) directly confirmed tame. Eight C glyphs in historical Oracle layout (not yet reclassified); no new fight or unexplained HP change. No further gameplay before checkpoint."
     }
   ],
   "model_metadata": {
