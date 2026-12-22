@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 535,
+  "sequence": 536,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T22:04:37.261Z",
-  "checkpointed_at": "2026-12-22T22:04:37.261Z",
-  "base_revision": "6c7fb1796e1db214c876089d116af9f407713d45",
+  "observed_at": "2026-12-22T22:06:10.333Z",
+  "checkpointed_at": "2026-12-22T22:06:10.333Z",
+  "base_revision": "de8ec58ed89d5b532ff398ac36a0c425e24748b5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "The Quest",
     "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 20281,
-    "x": 36,
+    "turn": 20306,
+    "x": 13,
     "y": 5
   },
   "stats": {
@@ -1835,7 +1835,8 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east.",
     "Home3 Val-loca: up (68,20); arrival and southern route across wide ice; verified dry (62,19/20),(56..51,19),(52,18); blessed Lev allowed y19 west x51→20, west rim (18..20,11..18) cleared many ants and fire/hill giants, west entrance via (19,11)→(20,12), center dry row12 at down (40,12). 6 H clustered east x50..55,y15..16. Source dat/Valkyrie.des potential titan; don't fight unknown H. Actual native save at center down stair.",
     "Home4 Val-filb: up (34,4) and down (13,5), initial visible lava background } with winding dry corridors, H near NW and SW; no lava crossing without verified protection.",
-    "Home4: landmine (35,6) converted to pit T20230; after recovery, three fire giants killed near it (T20269). Fire trap (35,3) discovered. Exact burned Elbereth (36,5) T20281. Dry path around pit via (36,6),(35,7),(34,7)… to down(13,5)."
+    "Home4: landmine (35,6) converted to pit T20230; after recovery, three fire giants killed near it (T20269). Fire trap (35,3) discovered. Exact burned Elbereth (36,5) T20281. Dry path around pit via (36,6),(35,7),(34,7)… to down(13,5).",
+    "Home4 route from ward (36,5) via (37,6),(36,7),(35..30,7),(29,6),(28,5),(27,4),(26,4),(25,5) then west along y5 to (13,5) staircase down, no HP loss; yellow light neutralized by towel and stationary waiting."
   ],
   "known_risks": [
     "T20230 landmine at (35,6) caused HP139 and wounded legs/Burdened; climbed out T20234, exact legs recovered T20270 Dx18 weight normal. Three fire giants killed T20269, fire wand rays no HP loss but shield and displacement cloak thoroughly burnt; AC−4. Loot 4 rations bagged, 1 exterior, new unknown purple-red potion bagged, fire wand r tested burned Elbereth with one charge (remaining unknown).",
@@ -2110,7 +2111,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "Home4 exact burned ward (36,5), no adjacent threats. Continue dry route around pit via x36,6 then x35,7/34,7 and west to down (13,5); check trap warnings and use bounded search at narrow chokepoints. No stepping on lava. Remaining eastern ants distant; re-evaluate if they approach. Goal readiness: full HP, regen, fire/poison resist, Excalibur+6, displacement, no heal/MR/reflection; avoid Titan, Surtur isolate on dry floor, inspect exact bridge and return. Do not rely on unverified fire charge or Elbereth for nemesis.",
+  "next_action": "G3/G7 PASS for entry to Val-goal only: full HP148, fast, regeneration, displaced, +6 Expert Excalibur, fire/poison resist, 5 rations total, lizard and cancellation external. Known return stair (13,5), known dry route to Home4 up (34,4). Lev absent, no MR/reflection/heal; abort optional contact if titan or unmanageable multiple H. Goal source Val-goal lava moat, southern bridge usually open, northern random; observe arrival before move, no standing on bridge while enemies can alter it. Surtur LVL15 speed12 MR50, two 2d10 weapon and claw AD_SAMU2d6, no spell attack, fire/stone resist; prefer lure onto dry outer ground, avoid aligned projectiles, single actions and retreat if HP<110 or plausible two actions lethal. Orb gives carried half physical/spell damage/warning/luck, #invoke level teleport; retrieve immediately once safe.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4279,6 +4280,12 @@
       "observed_at": "2026-12-22T22:04:37.261Z",
       "turn": 20281,
       "summary": "Home4 G8 landmine and pit recovered; G6 displacement cloak changed on safe floor, exact combat misses; 3 fire giants killed and HP full. Shield/cloak thoroughly burnt, 5 food rations (4 bagged 1 exterior), potion unknown bagged, new fire wand burned exact Elbereth. Unencumbered, Dx18, AC−4."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T22:06:10.333Z",
+      "turn": 20306,
+      "summary": "Home4 G2 yellow light (21,6) exact farlook; towel on, waited stationary, exact 'It explodes! You seem unaffected by it', removed and returned sight. Dry direct path complete to down (13,5) full HP148, AC−4, no burden/ailment. G7 source Val-goal/monst.c/dbridge.c reviewed; entry conditional on safe arrival and retreat, not bridge crossing."
     }
   ],
   "model_metadata": {
