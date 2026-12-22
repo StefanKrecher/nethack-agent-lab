@@ -136,3 +136,16 @@ Rows record observed incidents and prevention checks, not proof that any one cou
 
 ### L-083 — Confirm fresh-corpse effect, not merely the monster's potential
 - A T9948 confirmed horse kill of a quivering blob was a possible poison-resistance opportunity. After removing actual nearby Mordor orc and holding verified retreat, selected exact fresh corpse, then exact partially eaten corpse after interruption. Finished T9958. No proven acquisition message, so still no poison resistance. Do not assume a corpse from footsteps, swapped glyph, or failed meal; earlier creature's poison resistance does not alone imply edible or guaranteed intrinsic.
+
+
+### L-084 — A visible door can establish direction without establishing access
+- D12 T10037: from (33,17), exact open door (32,18) and visible dwarf zombie inside, but diagonal travel invalid. After isolated zombie was defeated, targeted plain search exposed secret corridor (33,18); cardinal S then W worked and led to the regular down stair. Use new geometry/evidence for bounded retries, not repeated input at a blocked diagonal. D14 (21,10) symbol | was an open door while adjacent - was wall; validate ambiguous glyphs with farlook.
+
+### L-085 — Invisible followers require identity and fresh marker checks
+- D13 first arrival T10043: D12 retreat was reversible but the unseen attacker followed. From safe D12 floor with enemy at distance3 and a confirmed tame horse engaged, stationary removable towel activated known blind telepathy. Exact farlook: invisible stalker; removed towel promptly, no blind movement. Horse killed it. Stale I came from earlier squares, including after re-entering D13; 3.6.7 detect.c dosearch0 explicitly clears an adjacent invisible marker if no monster there. Confirm actual disappearance before treating the tile as clear; do not infer species or extra enemies from I alone.
+
+### L-086 — Don't leave, displace or assume a trapped ally is gone
+- D14 T10417 tame warhorse fell into a pit (42,10); halted movement and confirmed exact trapped status with farlook. Kept off pit tile, did bounded productive searches while keeping horse observed. It freed itself by T10477 and could be confirmed adjacent again. 3.6.7 trap.c mintrap allows normal random escape; help_monster_out applies lift limits and touch risk, and heavy pets cannot simply be lifted as if weightless. A tin whistle's exact high note is not a teleport or proof of regrouping. Require observed pet adjacency before stairs.
+
+### L-087 — Calculate the lighting deadline and replenish in safe terrain
+- Exact normal oil lamp flickers T10516/T10566, then considerably T10616 (3.6.7 timeout.c: 150/100 then 50). Before real depletion, retraced from D14 to previously verified D13 brass lantern. At secluded (4,13), fixed transient burden by shutting off/stowing old lamp and dropping only the previously confirmed exhausted slow wand. Verified new lantern lit, full health, unencumbered with pet adjacent. For provisions, exact counted food-ration extraction followed by eating in a cleared room removed transient burden; no automatic use of unknown food or spells.
