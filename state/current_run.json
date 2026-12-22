@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 250,
+  "sequence": 251,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:47:10.911Z",
-  "checkpointed_at": "2026-12-22T01:47:10.911Z",
-  "base_revision": "a627198df2d1e57e6a665b5a2341029e049b1f38",
+  "observed_at": "2026-12-22T01:49:33.443Z",
+  "checkpointed_at": "2026-12-22T01:49:33.443Z",
+  "base_revision": "cc41d0569551e819daa3712789d0161c5ef7c6db",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 15,
-    "turn": 11268,
-    "x": 61,
-    "y": 7
+    "turn": 11301,
+    "x": 51,
+    "y": 11
   },
   "stats": {
-    "hp": 78,
+    "hp": 86,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -371,6 +371,13 @@
       "quantity": 1,
       "wear": "worn",
       "notes": "Verified from bag, worn T11156, AC−2 unchanged. 3.6.7 objects.c displacement MC1 vs oilskin MC2; chosen for physical threat phase, oilskin off and stowed in x for situational protection."
+    },
+    {
+      "letter": "z",
+      "identity": "orcish dagger",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T11300 exact pickup from hill-orc gear at (51,10), menu only this selected, no burden. Ordinary unpoisoned by appearance, BUC/enchantment not IDed; may misfire if cursed; do not wield as current weapon."
     }
   ],
   "identified_items": [
@@ -438,6 +445,7 @@
     }
   ],
   "map_summary": [
+    "D15 NE supply walk safe, arrows around landing and a second longsword (73,3) left; no launcher found. D15 western hallway retraversed clear to (51,9): exact old saddle left; dagger at (51,10) picked up as z; knife, helm and old lizard left. At (51,11) confirmed flesh golem (54,11) with clear n/e retreat; west boulder still (50,9) untouched.",
     "At D15 (61,7) T11263 exact floor list yeti+jaguar corpses. With local approach empty chose one fresh non-poisonous smaller jaguar, declined yeti; exact 'Blecch! Rotten food!' and Conf despite four elapsed turns at most. Stopped directional moves and checked each stationary search until exact 'You feel less confused now' and cleared status at T11268, HP78. Yeti corpse not eaten; do not rely on freshness alone to exclude short random adverse effects.",
     "D15 both western followers separated by narrow (61,7) doorway. From upstairs (62,6) sigil Y approached, first hit used final active confuse-monster charge (exact hands stopped glowing), yeti visibly confused withdrew, player did not chase. Jaguar appeared later, three checked strikes from inside at (61,6): HP88→86→81→82, exact kill T11260. Yeti reappeared alone in same doorway (jaguar blocked approach before kill); three checked followup attacks, exact kill T11262 HP76/88, still in safe corner with upstairs immediately east and no new threat in visible radius. Neither corpse made a claim yet. Total fight did not move onto chest/through doorway.",
     "D15 west-linked chasm fight T11244–11247: farlook giant zombie, jaguar and yeti individually. Wait two checked single actions on safe known up; confused zombie visibly blocked the only doorway at (61,7), then moved to (61,6); four controlled attacks from (62,6) gave exact 'You destroy the giant zombie!' HP88 throughout. Jaguar dropped out of view, not presumed slain; yeti moved (59,9)→(60,8).",
@@ -539,6 +547,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Flesh golem confirmed D15 (54,11), mindless so ordinary towel does not reveal it (3.6.7 monst.c). SP8, two 2d8, AC9, base HP40 (makemon.c). Can convey resistances if suitable corpse is available, but not a reason to commit to unsafe contact or eat in threat range. Barracks other arm remains bypassed.",
     "D15 (61,6) HP76/88 after exact giant zombie, jaguar and yeti kills. Empty visible near zone except known boulder; fresh threats may approach from west or barracks and must be checked. Red hands exhausted exact before T11250. Trapped chest at (61,6) unopened.",
     "D15 expansive barracks connected from (59,13) northwest and (65,15) east. One lieutenant dead, multiple others including stronger ranks may remain. Real 22-HP turn proves need avoid adjacent weapon elites in future, even one isolated; deliberate enemy contact fails G2 at current HP57. Normal humans not ward-repelled. D15 chest (61,6) still actually trapped.",
     "D14 east room actual pit x42,y10. Horse can remain trapped over many turns and may not follow stairs. T10440 exact trapped; visible T10461. Do not push into it or assume a known glyph is safe because blocked by pet. Player has not fallen.",
@@ -582,7 +591,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve original Attempt 24 and scout the western D15 route with checked single actions; no active pet. Seek verified escape and stronger defenses; avoid grouped barracks.",
-  "next_action": "D15 doorway (61,7), 78/88, recovered immediately from short Conf; verified no enemy in visible radius except ordinary boulder 63,8. Back N to mapped room and nearby up as needed, or do productive bounded safe checks toward west after full recovery. No second corpse meal. Current lower room with group remains off limits.",
+  "next_action": "D15 (51,11), HP86/88, fresh confirmed flesh golem (54,11), SP8 AC9 and up to 32 direct physical damage/attack round; ~40 initial HP, no further close monster visible. G2 allows only controlled ranged action with owned z dagger along clear straight line and verified north pickup-free route (51,10)→(51,9)→east and native up; alternatively reposition toward known clear hallway, no corner chase. Do not use unidentified magic, multiple attack batch, or rely on concealment by telepathy. Deferrable melee until isolated adjacent on checked retreatable geometry; if notable HP drop, uncertain command, or new foe, stop and adapt.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1041,6 +1050,12 @@
       "observed_at": "2026-12-22T01:47:10.911Z",
       "turn": 11268,
       "summary": "G4/G5/G8: source 3.6.7 monst.c jaguar nonpoisonous with no special corpse flag; eat.c NOT_HUNGRY h<=1000, jaguar raw +300 below 1500/2000 fullness/choke thresholds, exact T11260 death and T11263 corpse listing. Empty tight approach, bounded intended meal. Declined yeti then exact jaguar ate completed T11266, nevertheless rotten-food transient light head and Conf. No movement while confused; four checked stationary searches, no harm and exact less confused at T11268, HP78/88. No immunity/cure added, no move after status recovery before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:49:33.443Z",
+      "turn": 11301,
+      "summary": "Productive safe exploration of known NE route while recovering 78→86, no harm. Floor NE arrows and extra longsword deliberately left. Controlled western route over already observed #, exact old saddle left, only orcish dagger z acquired T11300 from menu. New hostile flesh golem was exact farlook at (54,11) as Ensslin arrived (51,11), no contact. G0/G2/G8 stop movement at new threat and single reversible source-backed combat action only; clear back up via (51,10)/(51,9), displacement not guarantee. Source NetHack 3.6.7 monst.c lines 2071–2078, makemon.c golemhp."
     }
   ],
   "model_metadata": {
