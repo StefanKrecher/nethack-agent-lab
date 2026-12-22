@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 360,
+  "sequence": 361,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T11:37:17.872Z",
-  "checkpointed_at": "2026-12-22T11:37:17.872Z",
-  "base_revision": "2726d33be141d74b8b19205fba56b93b533c1d6b",
+  "observed_at": "2026-12-22T11:38:15.238Z",
+  "checkpointed_at": "2026-12-22T11:38:15.238Z",
+  "base_revision": "1be9a8ae35ff38f7fbe1a1fded712cbc97ca8616",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,17 +20,17 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 14542,
+    "turn": 14544,
     "x": 70,
     "y": 4
   },
   "stats": {
-    "hp": 77,
-    "hp_max": 77,
-    "power": 11,
-    "power_max": 11,
+    "hp": 86,
+    "hp_max": 86,
+    "power": 15,
+    "power_max": 15,
     "ac": -2,
-    "xl": 7,
+    "xl": 8,
     "hunger": "Normal HUD T14542; 4 lizard corpses A, old carrot/8 old apples as previously. Last prayer T13605.",
     "encumbrance": "Unencumbered T14087",
     "gold": 0,
@@ -855,6 +855,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T14543 ranged dagger killed first killer bee outside bookstore; ward readback corrupted and re-engraving yielded '7lbereth', second bee adjacent (71,4) at T14543. G8 exception: immediate +6 expert sword attack killed second bee, XL8 86/86 Pw15/15 T14544, no poison/damage. At least one bee unresolved, do not presume shop clear. Dagger e on shop floor near (73,4) or carried by shopkeeper unknown; knife u and gem C remain. Re-establish exact ward before advancing, no bee corpse consumption.",
     "G8 critical poison-susceptible killer bee swarm newly observed in Glenbeigh bookstore T14541. Immediate west retreat and exact Elbereth at corridor (70,4) T14542, all attacks missed via displacement, HP77/77. At least 3 bees sighted, now two visible a(73,4),(73,5), peaceful shopkeeper @73,3 and G75,6 (identity unverified). G2 FAIL melee, attempt ranged from protected corridor (east line clear of peaceful figures), verify ward after every action; withdraw if line unsafe or bees close. 3.6.7 monst.c: speed18, poison 1d3 sting. No poison resistance. Do not rely on displacement.",
     "D14 succubus (52,9) visible at T14494. G2/G6/G8: source 3.6.7 monst.c and mhitu.c same-sex SSEX ineffective if SEDUCE enabled (claws 1d3 twice); server option unknown, disabled variant can drain levels. Do not voluntarily enter melee based on sex alone. Known west exit via 45,10→44,10→43,10 (pit 42,10 avoid); establish ward then ranged control/retreat. Gnome king peaceful verified, acid blob killed without valuable sword corrosion, corroded knife recovered.",
     "D14 native save T14451 on exact Elbereth at up (7,3), HP77/77 Pw11/11 AC−2 XL7, normal hunger, +6 long sword, h extra healing ready and another bagged, 3 lizards, 396 gold bagged. Lantern dim twice and OFF; exact remaining unknown, use reserve lamp/light wand, don't assume permanent illumination. D14 bookstore opportunity to price-check unknown scrolls GHOTI/TEMOV, maybe identify/escape. No poison/stone/MR/reflection or reliable initiating teleport. Stop only for real hazard or scheduled handoff, automatic continuation authorized.",
@@ -978,7 +979,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Stay outside shop on exact Elbereth; ranged attack on isolated bee only if shot line clear and no threatened peaceful figure, then immediate recheck. If swarm cannot be controlled without poison exposure, retreat and choose alternative.",
+  "next_action": "Full HP but poison protection absent. Exact ward at 70,4, then single step observation if remaining bee safely avoidable or isolated, retrieve dagger and trade only if shop visibly safe.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2097,6 +2098,12 @@
       "observed_at": "2026-12-22T11:37:17.872Z",
       "turn": 14542,
       "summary": "T14498 two ranged hits on succubus; at x51,9 stepped onto VAS CORP BET MANI scroll, no ward, succubus/hobgoblin turned to flee, candidate scare monster, left on floor. Retrieved dagger, corroded knife, avoided foes and escaped gray unicorn (one displaced miss). Lizard killed and fourth corpse recovered. Glenbeigh x70,4 approach entered doorway x71,4; shop swarm attacked displaced image (all missed), promptly retreated west, exact Elbereth and bee fleeing. T14542 x70,4 HP77/77, no status effects."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T11:38:15.238Z",
+      "turn": 14544,
+      "summary": "T14543 thrown orcish dagger killed bee at range. Ward damaged on readback, rewrite confirmed malformed, adjacent second bee. Strongest immediate attack instead of another unprotected turn killed bee and game message 'Welcome to experience level 8.' HUD HP86/86 Pw15/15 AC-2 XL8; no poison or HP loss. Third bee location unknown; stay cautious."
     }
   ],
   "model_metadata": {
