@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 432,
+  "sequence": 433,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T16:37:11.128Z",
-  "checkpointed_at": "2026-12-22T16:37:11.128Z",
-  "base_revision": "be8ba67c8a6be1e00937606d769de9dc237d88de",
+  "observed_at": "2026-12-22T16:38:07.321Z",
+  "checkpointed_at": "2026-12-22T16:38:07.321Z",
+  "base_revision": "c3e7ed3fac58a251a307ee0f76d3376e08565713",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 17142,
+    "turn": 17144,
     "x": 56,
     "y": 18
   },
@@ -29,14 +29,16 @@
     "hp_max": 106,
     "power": 18,
     "power_max": 18,
-    "ac": -5,
+    "ac": -6,
     "xl": 9,
-    "hunger": "Normal T17142",
-    "encumbrance": "Unencumbered T17142",
+    "hunger": "Normal T17144",
+    "encumbrance": "Unencumbered T17144",
     "gold": 140,
-    "wisdom": 13
+    "wisdom": 13,
+    "strength": 25
   },
   "confirmed_protections": [
+    "T17144 exact +0 uncursed gauntlets of power worn m. Strength25, AC−6; ring swaps now possible because gloves not cursed. Retain armor in default combat load; verify any actual movement benefit and status.",
     "T17142 cursed burnt gloves destroyed T17134, all other armor first intentionally removed and then restored. Both uncursed worn rings remain accessible (no hand-blocking gloves). Can now test BUC-confirmed replacement riding gloves/rings in safe room; do not assume identities.",
     "T17034 dog not visible on new D6 level; do not assume presence; last live exact tame T17026 D5 (63,7).",
     "Current live tame dog confirmed T16851 at D5(49,15), T16931 adjacent D5(17,6) exact tame, successfully followed to D4 (71,6), current exact farlook tame dog. No pet immunity or guaranteed survival, keep near, assess pet independently, never sacrifice hero.",
@@ -281,10 +283,10 @@
         },
         {
           "appearance": "riding gloves",
-          "identity": null,
+          "identity": "gauntlets of power",
           "buc": "uncursed",
-          "quantity": 1,
-          "notes": "T13403 loot near gargoyle corpse; stowed T13405, unknown subtype/BUC. | T17112–14 direct neutral altar BUC and selective pickup: uncursed."
+          "quantity": 0,
+          "notes": "T13403 loot near gargoyle corpse; stowed T13405, unknown subtype/BUC. | T17112–14 direct neutral altar BUC and selective pickup: uncursed. | T17143 extracted m, T17144 actual worn and exact identify, +0, strength25, AC−6."
         },
         {
           "identity": "lamp (type not formally identified)",
@@ -940,6 +942,16 @@
       "shop_offer": 50,
       "inferred_base_price": 100,
       "notes": "T17114 direct uncursed pickup; external. Candidates destroy armor, teleportation, gold/food detection, mapping (other type appearances known). G4/G6 controlled test: remove all other worn armor, leave only cursed leather gloves as possible destroy armor target, keep rings/weapon, safe temple full HP, then read if surroundings still safe. Abort/rearm on threat. No confused reading. T17134 consumed, exact 'Your gloves vanish!'."
+    },
+    {
+      "letter": "m",
+      "identity": "gauntlets of power",
+      "appearance": "riding gloves",
+      "quantity": 1,
+      "buc": "uncursed",
+      "enchantment": 0,
+      "wear": "worn",
+      "notes": "T17144 direct inventory exact uncursed +0 gauntlets of power worn, HUD St25 and AC−6. Source 3.6.7 do_wear.c Gloves_on and attrib.c. Reversible, no cursed ring lock."
     }
   ],
   "identified_items": [
@@ -1069,6 +1081,11 @@
       "appearance": "GNIK SISI VLE",
       "identity": "scroll of destroy armor",
       "evidence": "T17134 exact Your gloves vanish! while only burned cursed gloves worn; matches 3.6.7 read.c SCR_DESTROY_ARMOR and do_wear.c destroy_arm."
+    },
+    {
+      "appearance": "riding gloves",
+      "identity": "gauntlets of power",
+      "evidence": "T17144 direct inventory uncursed +0 gauntlets of power worn, HUD strength 25 and AC−6."
     }
   ],
   "map_summary": [
@@ -1474,7 +1491,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, Minetown food and BUC logistics, acquire reliable recovery, curse removal, water crossing, MR/reflection before dangerous special levels.",
-  "next_action": "Near safe temple ward, extract uncursed riding gloves, identify via controlled wear if desired (fumbling possible, remove promptly if adverse); consider ring testing with known BUC and price classes, retain free action and teleport control when leaving safe room. Verify unknown ant before general store. Next seek identify/escape/MR/reflection/water crossing.",
+  "next_action": "Test BUC-confirmed diamond and engagement rings (base200, no polymorph/conflict) in protected temple, keep teleport control p worn and temporarily remove free action r only while safe. Seek levitation as strategic water-crossing capability; restore preferred rings upon leaving. No blind tiger-eye base300 wear.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3025,6 +3042,12 @@
       "observed_at": "2026-12-22T16:37:11.128Z",
       "turn": 17142,
       "summary": "T17124/T17133 exact Elbereth at D7 (56,18). All other armor removed, inventory confirms only cursed gloves and protected rings. T17134 read GNIK, exact 'Your gloves vanish!' no HP damage. All five pieces redonned: shield, bronze plate, oilskin, helm, jumping boots, AC−5 restored T17142. No cursed gear blocking hand slot."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T16:38:07.321Z",
+      "turn": 17144,
+      "summary": "Extracted exact uncursed riding gloves m, donned. Actual inventory uncursed +0 gauntlets of power (being worn), HUD St25 Dx18 Co18 In9 Wi13 Ch9, HP106 AC-6. Both prior rings remain equipped."
     }
   ],
   "model_metadata": {
