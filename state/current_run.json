@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 306,
+  "sequence": 307,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T08:25:57.306Z",
-  "checkpointed_at": "2026-12-22T08:25:57.306Z",
-  "base_revision": "d51376f6a491003c948ff61f2480610d8c65461d",
+  "status": "active",
+  "observed_at": "2026-12-22T08:32:42.026Z",
+  "checkpointed_at": "2026-12-22T08:32:42.026Z",
+  "base_revision": "a3da76f9ba02080717a1c1b6d2180b3452cf903b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 12625,
+    "turn": 12626,
     "x": 70,
     "y": 17
   },
@@ -32,7 +32,7 @@
     "ac": -2,
     "xl": 9,
     "hunger": "Normal HUD T12625; 5 carrots, 2 lizard corpses, 1 fortune cookie external; 13 apples and 1 ration recorded in probable holding bag.",
-    "encumbrance": "Burdened (direct HUD T12625); temporary safe shop purchase, must resolve before risky travel.",
+    "encumbrance": "Unencumbered (exact T12626 after stowing only hiking boots)",
     "gold": 42
   },
   "confirmed_protections": [
@@ -154,7 +154,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -246,6 +246,14 @@
           "buc": "cursed",
           "quantity": 1,
           "notes": "Black flash T12216 on neutral altar and exact cursed pickup, stowed T12221; do not wear."
+        },
+        {
+          "identity": null,
+          "appearance": "hiking boots",
+          "quantity": 1,
+          "buc": null,
+          "prior_letter": "u",
+          "notes": "T12626 exact placed in bag, previously paid 93, BUC and identity unknown."
         }
       ]
     },
@@ -409,14 +417,15 @@
       "notes": "T12555 selectively acquired in D8 corridor stack (48,6), lightweight."
     },
     {
-      "letter": "u",
+      "letter": null,
       "identity": null,
       "appearance": "hiking boots",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
       "wear": null,
       "shop_price": 93,
-      "notes": "T12623 exact floor quote 93; T12624 payment confirmed, no debt T12625. Do not equate price to ID. Potential speed/water/jump group only as 3.6.7 objects.c base-price inference, price/enchantment uncertainty. Existing uncursed low boots b still worn. New boots add Burdened. Resolve load by securely stowing compatible boots into probable holding bag or appropriate safe weight reduction, then confirm normal HUD; BUC before wearing."
+      "notes": "T12623 exact floor quote 93; T12624 payment confirmed, no debt T12625. Do not equate price to ID. Potential speed/water/jump group only as 3.6.7 objects.c base-price inference, price/enchantment uncertainty. Existing uncursed low boots b still worn. New boots add Burdened. Resolve load by securely stowing compatible boots into probable holding bag or appropriate safe weight reduction, then confirm normal HUD; BUC before wearing. T12626 safely put into x bag; not external.",
+      "prior_letter": "u"
     }
   ],
   "identified_items": [
@@ -635,6 +644,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T12626 unencumbered restored; bought hiking boots now bagged, identity/BUC unresolved. No nearby hostile; ant and tame pony still last out of sight.",
     "Burdened after 93-gold hiking boots bought T12624. Safe shop with no debts at T12625; resolve load before departure. Boots untested BUC/identity, do not wear blindly. 42 gold carried +117 recorded bagged. No poison protection or confirmed escape. Soldier ant last near (67,6) after fighting tame pony, T12611 attack struck displaced image; both then out of sight, outcome uncertain. Avoid returning directly into that area while burdened. Marker repeated exact dried out; dust Elbereth T12607 effective enough for observed flight of ant in pet combat but neither permanent nor proof of death.",
     "D9 T12604 definitely soldier ant (64,6), SP18 AC3 bite2d4, poison sting3d4, group generation, no hero poison protection. T12604 retreated to actual up(68,6), ant last (65,5), tame pony adjacent, T12605 safe D8 (75,17) same HP, pet nearby. No kill or poison immunity. Chest (67,5) checked 9 consecutive negatives before threat, not opened; do not infer trap-free or return without safety.",
     "D8 yellow mold (44,6) killed by pony; exact staggering suggests passive stun, current pony tame alive, no proof effect ended. Previous dust at D8 stairs 'Elbere??' malformed. Two static I remembered (32,8),(70,18) unverified alive/identity. No poison resistance.",
@@ -703,7 +713,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve armor/weight safely and acquire capability (boots BUC, poison resistance, reliable escape, reflection/MR) while retaining existing character; use observed routes toward ascension. Keep native save at each necessary execution boundary.",
-  "next_action": "Resume original Hardfought EU Ensslin [nh367-hdf] save T12625,D9 (70,17), HP88/88, AC−2 Xp9, burdened, 42 loose +117 bagged, no debt. Confirm identity/version/actual inventory and live threat. Securely put only purchased hiking boots into probable uncursed bag (ordinary boots safe to stow; keep cancellation and other wands outside); verify load cleared, otherwise reduce noncritical weight or assess better armor/known safe alternatives without sacrificing escape resources. Consider remaining merchant stock via zero-turn validated farlook; don't waste gold on redundant gear. Do not wear unknown boots until BUC checked (altar), no claim identity. Soldier ant and tame pony last near D9 upstairs corridor, both out of sight, no confirmed death; no poison resistance. Do not enter melee/leave shop Burdened. No dried marker use. Proceed single verified actions and G1–G8.",
+  "next_action": "Assess remaining armor shop stock with zero-turn farlook and available gold. Prefer clearly weight-reducing armor upgrade only when BUC safe, avoid redundant items. Find safe BUC opportunity for boots through peaceful altar or pet, not by blind wear. D9 ant last near north corridor and unresolved, no poison resistance. Keep normal load and don't approach fast poison foe; use verified route and current actual threat checks toward west/downstairs.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1498,6 +1508,12 @@
       "observed_at": "2026-12-22T08:25:57.306Z",
       "turn": 12625,
       "summary": "T12606 resumed D9 via verified stair; soldier ant (65,5), tame pony (67,6). T12607 exact dried marker fallback dust Elbereth, read back exact. One monitored wait allowed pony to fight soldier ant, ant turned to flee T12608. Carefully took confirmed east open door (69,7) and old graffiti (70,7), observed ant strike displaced image T12611, then continued south at full HP x70 corridor to Iskenderun shop (68,17) T12621. Pony/ant last out of sight; neither death confirmed. Exact farlook hiking boots (70,17), 93 zorkmids; acquired u with deliberate temporary burden only inside safe shop. Exact payment T12624 'You bought a pair of hiking boots for 93 gold pieces'; HUD $42, HP88/88 Pw16/16 AC−2 Xp9, Burdened. Direct inventory u pair of hiking boots (no BUC evidence), b low boots still worn, a +4 sword, c +3 shield, r and p both worn, i cancel0:3, G light0:14, bag x 12 items, m dagger at ready, 5 carrots, 2 lizards, fortune cookie; no unpaid status. T12625 exact 'You do not owe Iskenderun anything.' @shopkeeper69,18, no hostile visible. Native Shift+S, exact 'Really save? [yn] (n)', y and returned to original Hardfought Europe 'Logged in as: Ensslin', 'Resume last save [nh367-hdf]'. No subsequent game input. Safe handoff due execution-window boundary, not a requested operational stop."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:32:42.026Z",
+      "turn": 12626,
+      "summary": "Original Hardfought EU browser signed in Ensslin, matching native Resume [nh367-hdf] and direct restore 3.6.7-1 at D9 (70,17), exact dwarf Valkyrie status HP88/88 Pw16/16 AC−2 Xp9 T12625 Burdened, 42 gold. Shopkeeper @69,18, no hostile. G4 safe known-compatible ordinary armor storage; applied x, selected single-item stash, exact u slot from previous inventory, direct 'You put a pair of hiking boots into the bag. Your movements are now unencumbered.' T12626 normal HUD with unchanged HP/power/AC. No wands selected, no debt, no further game action before checkpoint."
     }
   ],
   "model_metadata": {
