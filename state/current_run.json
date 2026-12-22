@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 474,
+  "sequence": 475,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T18:15:46.188Z",
-  "checkpointed_at": "2026-12-22T18:15:46.188Z",
-  "base_revision": "b299d174f1de16e10a18d6d43359b00ed10a4d72",
+  "observed_at": "2026-12-22T18:16:58.567Z",
+  "checkpointed_at": "2026-12-22T18:16:58.567Z",
+  "base_revision": "7545dfd8e82cfb2885b76c3d8089001fa0a19cce",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 18169,
+    "turn": 18171,
     "x": 40,
     "y": 17
   },
@@ -38,6 +38,7 @@
     "strength": 25
   },
   "confirmed_protections": [
+    "T18171 exact blessed rustproof +6 Excalibur wielded. Official NetHack 3.6.7 include/artilist.h SPFX_DEFN DRLI(0,0) grants drain defense while wielded, physical damage/to-hit bonus PHYS(5,10), SPFX_SEARCH. Does not grant MR, reflection or immunity to ordinary vampire damage. Never unwield without explicit risk assessment.",
     "T17371 direct enlightenment attributes: piously aligned, fire resistant, cold resistant, poison resistant, telepathic, infravision, stealthy, can jump, teleport control, guarded, fast, free action, 'You can safely pray.' Expert long sword and unencumbered. No listed teleportitis, sleep/shock/disintegration resistance, magic resistance, reflection, or levitation. Does not imply future prayer eligibility after changes; last actual prayer T16581.",
     "T17359 full identify: uncursed bag of holding confirmed, blessed potion of levitation owned (temporary, water crossing not yet proven), uncursed digging wand (0:3) confirmed usable, fire (0:2), poly (0:2); blessed +2 jumping boots and rusty +2 helm, +1 elven dagger, blessed +4 accuracy ring, regeneration/searching/poly control rings, known uncursed genocide and create monster, uncursed enlightenment. No MR/reflection; no permanent water crossing yet.",
     "T17144 exact +0 uncursed gauntlets of power worn m. Strength25, AC−6; ring swaps now possible because gloves not cursed. Retain armor in default combat load; verify any actual movement benefit and status.",
@@ -69,13 +70,13 @@
   "inventory": [
     {
       "letter": "a",
-      "identity": "long sword",
+      "identity": "Excalibur",
       "enchantment": 6,
-      "buc": "cursed",
+      "buc": "blessed",
       "quantity": 1,
       "wear": "wielded",
       "skill": "Expert: explicit 'You are now most skilled in long sword.' at T7325",
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged. | T18155–59 first fountain: rust, further rust, complete rust, chill, then curse (actual inventory cursed thoroughly rusty +6 still wielded). Fountain then dried up at observed T18159 (may settle T18160); no HP loss, no hostile spawned. Excalibur CAUTION continue only on fresh cleared fountain; success bless/rustproof/reset erosion per source; do not unwield or enchant."
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged. | T18155–59 first fountain: rust, further rust, complete rust, chill, then curse (actual inventory cursed thoroughly rusty +6 still wielded). Fountain then dried up at observed T18159 (may settle T18160); no HP loss, no hostile spawned. Excalibur CAUTION continue only on fresh cleared fountain; success bless/rustproof/reset erosion per source; do not unwield or enchant. | T18171 exact hand bless/fountain disappears, inventory: 'the blessed rustproof +6 Excalibur (weapon in hand)'; artifact success after two attempts at second fountain, eight overall, no HP loss. Erosion cleared and curse removed. 3.6.7 include/artilist.h PHYS(5,10), SPFX_DEFN/DRLI(0,0), SPFX_SEARCH, SPFX_INTEL; drain resistance while wielded, searching, additional physical combat bonuses. Do not enchant beyond +6."
     },
     {
       "letter": "c",
@@ -1272,6 +1273,7 @@
     }
   ],
   "map_summary": [
+    "Main D5 T18171 second fountain (40,17) disappeared on Excalibur transformation; first fountain also dry. Adjacent ward (39,17) and west door (36,19) remain mapped. Full HP106 AC−6.",
     "Main D5 T18169 exact fountain (40,17), exact dust Elbereth adjacent (39,17) T18168, open west door (36,19) and verified route back through dry first fountain room. No threats, HP106 AC−6, unburdened.",
     "D5 fountain (30,15) exhausted after six independently checked dips; first three caused erosion cap, fourth chill, fifth source-consistent curse directly inventoried, sixth dryup. No monster or damage. Next fountain (40,17) via corridor from (31,17) to (35,19), exact open door (36,19) required.",
     "Main D5 T18154 exact ordinary fountain (30,15), west-adjacent (29,15) exact dust Elbereth verified T18153 after correcting malformed first engraving; clear room and mapped western corridor via (25,16) to (20,13) to D5 up (16,6). East corridor via y17 accessible. No visible creatures, HP106 AC−6, unburdened.",
@@ -1738,7 +1740,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "One single #dip a with exact confirmation, reassess; no re-dip if artifact success, dried fountain, unrecognized danger or adverse status.",
+  "next_action": "Preserve and wield Excalibur. Reevaluate route to further readiness: quest requires XL14, Mines' End Catacombs previously blocked by drain risk now changed but still mummy/vampire hazards. Seek safer armor, MR, reflection, XP and luckstone; do not enter special level without G7.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3541,6 +3543,12 @@
       "observed_at": "2026-12-22T18:15:46.188Z",
       "turn": 18169,
       "summary": "Second fountain exact (40,17), adjacent ward verified, HP106."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:16:58.567Z",
+      "turn": 18171,
+      "summary": "Verified inventory exact blessed rustproof +6 Excalibur wielded; actual full HP106 AC−6, second fountain disappeared."
     }
   ],
   "model_metadata": {
