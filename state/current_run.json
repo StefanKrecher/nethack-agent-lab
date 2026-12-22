@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 323,
+  "sequence": 324,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T09:30:41.091Z",
-  "checkpointed_at": "2026-12-22T09:30:41.091Z",
-  "base_revision": "dec04d29ed3b931d2c36b6dac994cd9d7cbc9092",
+  "observed_at": "2026-12-22T09:32:18.603Z",
+  "checkpointed_at": "2026-12-22T09:32:18.603Z",
+  "base_revision": "4ec528343a0cb1001f3e5ed31530084ebc97d326",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 12925,
-    "x": 7,
-    "y": 3
+    "turn": 12942,
+    "x": 10,
+    "y": 15
   },
   "stats": {
     "hp": 88,
@@ -48,7 +48,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Hallucinating after violet fungus corpse; 3.6.7 eat.c explicit +200 turns, no PR message."
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -679,6 +681,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 (10,15) Hallu T12942 HP88/88, no nearby observed monster premeal; distant e(70,14) unclassified/stale. Violet fungus SP1, no poison or acid flags, killed one hit, fresh corpse eaten. Unexpected known source-specific +200 Hallu not considered on corpse assessment; no poison resistance message. Do not rely on creature identities while Hallu. Seek safe ward/corridor and monitor safe recovery; no further tactical advancement until normal sight. No verified horn or Hallu cure.",
     "D14 exact landing (7,3) HP88/88, e(70,14) distant unclassified. No other visible creature, lamp o turned off explicitly T12925, no dim warning. Prior D14 unicorn/elemental/ward positions are stale until reobserved; no voluntary water crossing without capability. Quest still XL9, not ready. No poison/stone/MR/reflection or reliable initiating escape; i empty, p teleport control verified, r free action, existing two lizards and carrot supply. New engagement ring/hiking boots unknown BUC. Do not descent solely for depth; choose safer PR/BUC/equipment opportunities when available.",
     "D13 current ordinary up (22,10) T12913 full HP, peaceful gnome (25,8) exact farlook, Norn call only, no quest attempt at XL9. No claim previously unseen invisible stalker or other old hazards dead. D12 route across north/west cleared at observation, no hostile other than pacified dog. Lantern on, no warning; do not overconsume fuel. Gold425 recorded bag, unknown engagement ring and hiking boots, no PR/MR/reflection or working cancellation/dig wand.",
     "D12 T12886 dog confirmed near arrival, exact missed attacks; T12887 carrot miss then actual peaceful dog, no loss, no intentional attack. No current other visible foe. D12 route contains historical gremlin clones/fountains and uncertain traps/monsters; do not assume map cleared. D11 brown pudding passed with only rust/decay-resistant bronze remaining, exact bite 'bronze plate mail is not affected by decay', full gear restored at distance8, AC−2; P still alive, behind, not killed. Ghoul killed without harm, ochre jelly repelled by exact Elbereth and distance≥2. Lantern on, no warning, preserve fuel. 425 gold recorded in bag, no poison/stone/MR/reflection, i exhausted.",
@@ -768,7 +771,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Resume original Hardfought EU Ensslin [nh367-hdf] T12925 D14 (7,3), HP88/88, Pw16/16, AC−2 Xp9, unburdened, no ailment, HUD0 gold 425 recorded bagged, 3 carrots +2 lizards + fortune cookie; 13 apples bagged, no ration. Lamp o verified OFF, use in darkness; no usable cancellation/dig wand. Current D14 local room clear, far e(70,14) unclassified. Exact known D14 ordinary up(7,3) to D13 and historical down (5,15), choose checked safe western path via x10 corridor; don't volunteer risky unicorn/elemental fights or water crossing. Quest below XL14 no. Seek lawful safe PR corpse/BUC opportunities and actual escape protection before major progression; don't wear engagement ring or hiking boots blindly. Restore and verify current HEAD/CI, original tab and same native save. Automatic resumption authorized, not owner pause.",
+  "next_action": "Recover Hallu in known D14 western corridor with verified Elbereth and monitored turn-taking, choose safe stationary position/escape. Confirm actual hallucination end before further progression. Full HP, known food reserve, no nearby verified hostile; do not rely on Hallu monster identifications.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1665,6 +1668,12 @@
       "observed_at": "2026-12-22T09:30:41.091Z",
       "turn": 12925,
       "summary": "Original Ensslin EU launcher exact Resume last save nh367-hdf; restored exact version 3.6.7-1 and welcome, D14 (7,3) HP88/88 Pw16/16 AC−2 Xp9 T12925, no movement, distant e(70,14). Single owner, exact checkpoint matched."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:32:18.603Z",
+      "turn": 12942,
+      "summary": "D14 T12937 violet fungus exact farlook (10,15), SP1 and safe physical attack; one hit killed without damage; fresh corpse at (10,15) eaten, T12942 Hallu exact 'Oh wow! Great stuff!', no poison resistance message. Source eat.c explicit violet fungus +200 Hallu. G4 corpse screen failed to check cpostfx before consuming; prevent recurrence by checking all corpse effects and penalties before use."
     }
   ],
   "model_metadata": {
