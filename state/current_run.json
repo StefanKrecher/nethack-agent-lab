@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 457,
+  "sequence": 458,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:43:23.394Z",
-  "checkpointed_at": "2026-12-22T17:43:23.394Z",
-  "base_revision": "2ec62f6469a59de114b5c226e912b6ff9e8beecc",
+  "observed_at": "2026-12-22T17:44:02.543Z",
+  "checkpointed_at": "2026-12-22T17:44:02.543Z",
+  "base_revision": "6a8cacffe44fd342647751e6e5ef104995687497",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 12,
+    "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 17823,
-    "x": 44,
-    "y": 12
+    "turn": 17824,
+    "x": 60,
+    "y": 3
   },
   "stats": {
     "hp": 106,
@@ -1494,6 +1494,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G3 verified retreat D12 Catacombs up→D11 down (60,3), no hostile follower observed, HP106. G7 withheld optional Catacombs exploration until better drain protection. Prior local D11 sleep trap (51,6) bypass via southern route or known open side cells; two chickatrices may be on return route, confirm exact before every engagement. New strategic priority obtain Excalibur or equivalent drain resistance, then return to optional Mines End for luckstone.",
     "G7 FAIL for further Catacombs exploration now: actual immediately visible vampire bat (possibly shapeshifted V, no drain resistance) at (47,10) plus ettin mummy (41,11) with 2x2d6 claw, two angles, no guaranteed independent escape beyond exact up, digging cannot be relied on here, no MR/reflect/shock/sleep res. Full HP does not protect from level drain. Catacombs optional, luckstone helpful but this variant demands stronger protection. Exact safe up at hero (44,12), HP106, no adjacent monsters. G3/G7 safer alternative retreat immediately via up, prepare primarily Excalibur drain resistance using verified lawful LV9 non-Minertown fountain strategy, preserve current +6 sword and use alternatives if justified; do not fight to justify sunk costs. Later re-evaluate Catacombs with versioned preparation. No turns after arrival except zero-turn farlook/look.",
     "G3/G7 D12 potentially Mines End (3.6.7 dungeon.def Mines 8–9 levels starting D5, so end D12 or13). Read official dat/mines.des exact variants: Mimic of Mines (locked/secret niches with mimic disguises and shuffled luckstone/loadstone/flint/touchstone; no-dig), Wine Cellar (locked/secret doors, diverse gems and luckstone treasure, random traps), Catacombs (V vampires/lords drain levels, M including ettin mummy, Z, e including mindless explosive spheres, random traps + two level teleports). Source monst.c/monmove.c: vampires speed12/14 regen, DRLI, no drain res here, Elbereth applies when sighted and not exempt but don't rely on it; vampire shapes may be fog/bat. No sleep/shock resist; no blind corpse/gem/door interaction. G7 conditional entry via real stair with exact known D11 retreat, immediate arrival verify; if hostile or dangerous Catacombs layout not prepared, stay at/locate up and retreat rather than continue unprepared; no resting before observation. HP106, AC−6, strong +6 sword and two ranged, prayer T17371 safe then (not guaranteed now), healing z, horn, lizard, two slime molds, ring free action/control, lamp on/reserve, skeleton key. Digging1 unusable on bottom/nondiggable levels; don't count on it. Gray stone kick test source dokick.c formula Str25/2−wt/40; luckstone/touchstone/flint weight10→12, loadstone500→0, one uncontaminated stone and clear open landing needed, no kick into wall/monster; don't blindly pick gray stone, loadstone pickup bypass weight and can curse. No need fight optional vampires without drain protection.",
     "G2/G6 direct one fire ray T17785 hit c but not kill; glass missed, recovered. Confirmed one chickatrice kill T17796 after javelin and dagger ranged, both recovered full HP. Two more c glyphs remain possible per T17794 telepathy. No known stone resistance or sleep resistance; preserve exact external lizard A and free action/control rings; never touch corpse, no risky friendly fire. Brief towel q telepathy while stationary useful for invisible/occluded minded monsters; immediate remove verified, not proof no mindless threats. Tame kitten killed peaceful G independently T17786 (hero did not attack), alive and present at (44,9) last frame; do not intentionally use against stone threats ([dogmove.c] avoids touch-petrifies where unresistant). G2 kobold one-hit kill, no damage. Sleep gas trap left untouched. Enchant weapon stowed instead of hazardous use at +6. Fire G1, digging s1, poly t2; preserve remaining emergency charges.",
@@ -1700,7 +1701,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Return immediately via exact D12 up (44,12) to D11 down (60,3); verify arrival and any following monsters. Plan safe return to main dungeon and lawful fountain(s), acquire Excalibur/drain resistance before attempting Catacombs again. Maintain checked ranged responses to D11 remaining chickatrices and avoid gas trap.",
+  "next_action": "Return toward D11 upstairs (21,9) via observed gas-trap-free route; identify c threats and use dagger/javelin safe ranged or evade. Make progress out of Mines along proven stairs. Investigate lawful fountain dipping in 3.6.7 and choose safe non-town fountain before attempting. Avoid blind enchant at +6.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3401,6 +3402,12 @@
       "observed_at": "2026-12-22T17:43:23.394Z",
       "turn": 17823,
       "summary": "D12 actual arrival into lit rectangle Catacombs source layout; hero at exact up (44,12), HP106. B (47,10) exact vampire bat, M (41,11) exact ettin mummy. G7 conditional entry assessed and failed further exploration, return without risk instead."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:44:02.543Z",
+      "turn": 17824,
+      "summary": "You climb up the stairs from Catacombs D12 (44,12); exact D11 (60,3) HP106/106 AC−6, no hostile follower visible, no damage. G7 conditional retreat enacted, no combat."
     }
   ],
   "model_metadata": {
