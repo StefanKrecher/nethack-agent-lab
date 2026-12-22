@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 503,
+  "sequence": 504,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T20:16:22.596Z",
-  "checkpointed_at": "2026-12-22T20:16:22.596Z",
-  "base_revision": "36bab012caf781cfba899f411f2b78aa6d7043fb",
+  "observed_at": "2026-12-22T20:17:47.563Z",
+  "checkpointed_at": "2026-12-22T20:17:47.563Z",
+  "base_revision": "b67ff4bce30f43bc7501e23ba059aa0797ef83de",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 21,
-    "turn": 18783,
+    "turn": 18794,
     "x": 18,
     "y": 13
   },
@@ -33,7 +33,7 @@
     "xl": 10,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 35,
+    "gold": 0,
     "wisdom": 15,
     "strength": 25
   },
@@ -268,8 +268,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 624,
-          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0. | T14301 removed exactly133, T14302 paid exactly133 for extra healing; total396 bagged, $0. | T14550 withdrew100, paid10 to recover thrown dagger/knife in bookstore (5 each), T14558 stowed90; 386 total. | T14720 exact +40 gold stowed from D12 forest centaur, total426. | T15859 271 coins deposited, total1075 by exact recorded additions. | T15964 +49 stored; total1124 computed from exact pickups. | T17089 exact 200 removed, HUD200, now 924 remain by subtraction; T17093 spent60, loose140. | T17182 exact 300 extracted from 924, 624 remain. Loose440 then paid400 (Annootok READ ME) and 3x13 (Ymla tools), loose1 T17198."
+          "quantity": 259,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0. | T14301 removed exactly133, T14302 paid exactly133 for extra healing; total396 bagged, $0. | T14550 withdrew100, paid10 to recover thrown dagger/knife in bookstore (5 each), T14558 stowed90; 386 total. | T14720 exact +40 gold stowed from D12 forest centaur, total426. | T15859 271 coins deposited, total1075 by exact recorded additions. | T15964 +49 stored; total1124 computed from exact pickups. | T17089 exact 200 removed, HUD200, now 924 remain by subtraction; T17093 spent60, loose140. | T17182 exact 300 extracted from 924, 624 remain. Loose440 then paid400 (Annootok READ ME) and 3x13 (Ymla tools), loose1 T17198. | T18787 exact 365 removed from 624, 259 remain; plus 35 loose from ogre paid exact total400 for potion of gain level, HUD0."
         },
         {
           "appearance": "moonstone ring",
@@ -687,6 +687,14 @@
           "quantity": 0,
           "buc": null,
           "notes": "T18405 from soldier loot, T18407 exact stowed."
+        },
+        {
+          "identity": "potion of gain level",
+          "appearance": "yellow potion",
+          "quantity": 1,
+          "buc": null,
+          "prior_letter": "b",
+          "notes": "T18783 direct farlook of (13,12) exact 'a potion of gain level'; T18786 floor quote400, T18787–88 exact purchase400 gold and unencumbered; T18789 exact stowed in bag; T18790 no debts. Do NOT quaff until verified noncursed (3.6.7 potion.c cursed can cause involuntary upward level transition); retain preferably toward XL14 quest."
         }
       ]
     },
@@ -1328,7 +1336,7 @@
     {
       "appearance": "yellow potion",
       "identity": "potion of gain level",
-      "evidence": "D10 T16603–04 exact 'The dwarf lord drinks a yellow potion! The dwarf lord seems more experienced. The dwarf lord becomes a dwarf king.' Source muse.c gain-level monster use. Run-specific observation; formal discovery UI may not list. D12 yellow stock 400, compatible. Not safe to quaff unless BUC verified."
+      "evidence": "D10 T16603–04 exact 'The dwarf lord drinks a yellow potion! The dwarf lord seems more experienced. The dwarf lord becomes a dwarf king.' Source muse.c gain-level monster use. Run-specific observation; formal discovery UI may not list. D12 yellow stock 400, compatible. Not safe to quaff unless BUC verified. | T18783 direct formal farlook exact 'a potion of gain level'; T18786–89 verified purchase and stow."
     },
     {
       "appearance": "GNIK SISI VLE",
@@ -1382,6 +1390,7 @@
     }
   ],
   "map_summary": [
+    "D12 T18783–94 direct Gliwice upper row through (17,13),(16,13),(15,12)→(13,12) formal potion of gain level paid400, bagged, no debt. Left same route via (16,12),(16,13),(17,13) to outside (18,13); full HP and normal load.",
     "D12 T18708–83: known up(40,15) safe, J lamp on; discovered extra closed secret door(40,13), left untouched. Used known open (42,13) corridor north, peaceful dog avoided, west through x37 y8–11, x34 y12–15, (33,18) then open (32,18), peaceful dwarf lord not attacked. Three isolated ogres killed T18736,18749,18772, second inflicted 6 damage which fully healed, third dagger recovered, 35 gold selective pickup. A fourth ogre north room last (25,4) at T18777; no pursuing glyph on shop approach. D12(18,13) outside Gliwice, full HP, old dust malformed.",
     "D10 T18670–18704 successful west/north/east disengagement: verified jumps (17,13),(19,11),(21,9),(24,9),(27,9),(30,9), then Hungry, walked single-step north ridge (31,8)..(34,8), (35,9)..(58,9), then south to exact down(58,18). No HP loss, fully healed. Various orcs (two became invisible), c/wraith/nymph/elf crowd behind. D11 up(21,16) exact Elbereth T18704, K-ration extracted and consumed T18705; Q isolated north. T18706–07 controlled teleport triggered by Q hit, exact known down(23,4) and HP115. No other visible monsters at new position.",
     "D10 Big Room T18670 actual (17,16), HP112/116, XL10; prior hidden poisoned pit (22,14) avoided. Exact down(58,18), up(22,8); visible enemies east/south-central, west/north potential clear bypass must assess live. Ordinary c remains dangerous, chickatrice only genocided.",
@@ -1654,6 +1663,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G4/G6 PASS acquired formally identified gain-level potion for 400 in-game gold, no debt, stowed; BUC still UNKNOWN, use blocked until safe verified noncursed. Temporary burden resolved by payment. Historical shop mimic tiles avoided; no shopkeeper attacked. 259 bagged gold. Ogres one still north room; reverify on return.",
     "G4/G6 candidate targeted shop acquisition: D12 Gliwice yellow potion at prior (13,12) quote 400 and direct T16603–04 monster gain-level effect uniquely confirmed by versioned muse.c. 3.6.7 potion.c POT_GAIN_LEVEL cursed can force up one level; noncursed pluslvl(FALSE), blessed extra XP. Buy only if exact yellow appearance/price/current stock verified, use solely after BUC confirmed noncursed and safe position, ideally hold until higher XP threshold. Current bag624 and loose35; plan extract 365 after verifying item quote and safe room, exact pay. Avoid historical mimic positions and accidental merchant assault. Need XL14 for Quest, currently10.",
     "G3 PASS D10 to D11 normal stair after crowd bypass at full HP, Hungry only; exact ward arrival and K-ration consumed, hunger normal. G2 Q provoked controlled teleport from D11(22,15) to actual down(23,4) with one HP cost, ring control demonstrated, not self-initiated emergency resource. Avoid treating D10 crowd as cleared; c remains, nymph and two invisible orcs. Jumping hungry unsafe/guard blocked; use steps and safe ration, don't overuse jumps. Current D11 down is known ordinary route D12 with actual immediate retreat; check fresh arrival.",
     "G2/G8: rust monster slain with rustproof Excalibur, XL10 HPmax116. Dust vortex dispatched ranged, killer bees/fire sphere with no new status. T18667 premature dagger retrieval exposed cockatrice touch and hiss (no Stone or slowing through T18670); avoid retrieval while c adjacent, retain lizard ready. T18669 exact dust ward made c and wraith flee; verified jump west from (20,16) to actual (17,16) T18670. Multiple hostile glyphs east; no blind melee, no assumptions about hidden pits. G7 prefer safe routing, reconsider if crowd closes.",
@@ -1892,7 +1902,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Verify D12 shop yellow gain-level potion still present with quote, mimic/nonmerchant hazards and exact safe upper-row path. Buy with in-game gold if still 400 or less; store pending noncursed BUC verification. Do not drink unidentified BUC. Resume safe exploration for XL and ascension kit.",
+  "next_action": "Return via known west→north room corridor; last ogre isolated if needed, verify nearby threats. Proceed to D13 and strategic readiness, retain gain-level potion until safe BUC evidence. No new special level entry without G7.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3869,6 +3879,12 @@
       "observed_at": "2026-12-22T20:16:22.596Z",
       "turn": 18783,
       "summary": "Actual D12(18,13) HP116/116, XL10 AC−6 $35 loose, J on, E recovered at ready. Three ogres killed, no lasting harm. Shop entrance and historical stock located."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T20:17:47.563Z",
+      "turn": 18794,
+      "summary": "Actual D12(18,13), full HP116, AC−6, XL10, normal load/hunger. Potion of gain level explicitly purchased400 and stowed, exact no debt, 259 gold bagged."
     }
   ],
   "model_metadata": {
