@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 331,
+  "sequence": 332,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T09:43:28.600Z",
-  "checkpointed_at": "2026-12-22T09:43:28.600Z",
-  "base_revision": "9631da49603acc040cca26c399e2f43a0738122e",
+  "observed_at": "2026-12-22T09:45:39.092Z",
+  "checkpointed_at": "2026-12-22T09:45:39.092Z",
+  "base_revision": "3fa11f5d00a56c054215ad2c784fff9d237ced1c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 13195,
-    "x": 21,
+    "turn": 13243,
+    "x": 47,
     "y": 9
   },
   "stats": {
@@ -31,7 +31,7 @@
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "Normal HUD T13195 after 1 apple; 4 apples s external, 8 apples bagged, 3 carrots v, 2 lizards A. Apple was rotten and induced 20-turn sleep but woke unharmed. No ration.",
+    "hunger": "Normal HUD T13243 after protected second stale apple; 3 apples s external, 8 bagged, 3 carrots v, 2 lizards A. No ration.",
     "encumbrance": "Unencumbered T12925 native save",
     "gold": 0
   },
@@ -415,9 +415,9 @@
     {
       "letter": "s",
       "identity": "apple",
-      "quantity": 4,
+      "quantity": 3,
       "buc": null,
-      "notes": "T12555 selectively acquired in D8 corridor stack (48,6), lightweight.",
+      "notes": "T13175 took 5 of 13 apples from bag, T13195 and T13243 consumed 2 rotten; 3 remain outside, 8 bagged.",
       "appearance": "apple"
     },
     {
@@ -680,6 +680,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 (47,9) T13243, HP88/88, normal hunger, verified dust Elbereth at same cell T13216 (first misspelled, second exact). Protected second rotten apple caused sleep, woke without HP loss. Gecko last (52,9), hobgoblin last (54,9), new g at (58,9) unclassified, distant e(70,14). No reliable identity of new gargoyle/gremlin; source verify before voluntary engagement. Peaceful gnome king behind, left alone. Lantern o ON and fuel unknown. No PR/MR/reflection; gold425 bagged. Need better food than rotten apples, seek safe fresh nutrition or known shop food.",
     "D14 central-west room (21,9) T13195 HP88/88, Hunger resolved but apple rotten caused ~20-turn sleep, woke no injury, no local visible foe. 5 of 13 apples retrieved via exact selection, 1 eaten, 4 external s, 8 bagged. Lantern o ON. Straw golem killed T13155, no corpse; distant gnome G(34,9) shortly visible then gone, identity/peacefulness unresolved; distant e(70,14) stale. No poison resistance. Before another meal establish real protection and safer context; avoid unbounded rest.",
     "D14 (7,3) T13152 HP86/88, Hunger resolved with s cookie. Actual hostile reconnoiteress shifted joshu then reconnoiteress, strong evidence doppelganger, killed exact T13151 after controlled hits on verified up stair. No new hostile nearby, e(70,14) distant. No poison resistance; no corpse consumption from shapechanger. Source monarch forms can become nasty; never generalize encounter. Lantern o ON, no warning.",
     "D14 return from D13 T13142 (7,3), no nearby visible creature, distant e(70,14) uncertain/stale. HP88/88, normal status, lantern o ON. D14 previous unknown hallucinated pursuer(s) not proven gone; identify before engagement. No PR, no reliable initiating escape or MR/reflection. Western route known; deliberate search of safe resources vs west-room combat.",
@@ -777,7 +778,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Scout east via x22..30 row9 central room to shop, verify all glyphs and local threats. Use exact dust ward for meals as feasible; no claim old food safe. 425 bagged gold (shop purchases if safe, verify price). Do not eat violet fungus, use source eat.c special effects before corpse consumption.",
+  "next_action": "On ward in D14 east corridor, identify new g and assess gecko/hobgoblin; use alternate if gargoyle high risk, avoid unknown threats. Explore to shop only when actual geometry and safety permit; no more routine old apple meals outside protected location. Prefer safe fresh food and gear identification.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1722,6 +1723,12 @@
       "observed_at": "2026-12-22T09:43:28.600Z",
       "turn": 13195,
       "summary": "Straw golem SP12 two 1d2 claw, no corpse, two checked hits destroyed T13155. Recovered HP88 while path x10 east via x16,7 into (21,9) room. Hunger returned T13174 after low-nutrition cookie. Bag menu exact 13 apples, selected count5, T13175 s - 5 apples, 8 bagged; consumed one, rotten food sleep immediate T13195 'You wake up', HP88, normal hunger. No nearby monster detected at waking; G previously far, no identity claim. 4 apples outside."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:45:39.092Z",
+      "turn": 13243,
+      "summary": "D14 T13197 farlook peaceful gnome king (35,9), passed without combat. Avoided marked trap (42,10) via (43,9)-(43,10), east door. Hobgoblin source SP9 physical1d6, gecko exact farlook (52,9). Hunger T13215; dust first actual 'Elb6reth', second exact Elbereth T13216. Ate one old apple under verified ward, rotten-food sleep, woke T13243 HP88, normal hunger. New g(58,9), identity unresolved; gecko at (52,9). No HP loss."
     }
   ],
   "model_metadata": {
