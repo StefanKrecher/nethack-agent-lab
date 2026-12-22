@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 217,
+  "sequence": 218,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:31:48.868Z",
-  "checkpointed_at": "2026-12-22T00:31:48.868Z",
-  "base_revision": "b65fe66321f9925638499bebff61dc82e244cf8c",
+  "observed_at": "2026-12-22T00:33:26.327Z",
+  "checkpointed_at": "2026-12-22T00:33:26.327Z",
+  "base_revision": "ea839d5aa4acdfb191e52dae1636426c223622e0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 10012,
-    "x": 45,
-    "y": 7
+    "turn": 10037,
+    "x": 33,
+    "y": 17
   },
   "stats": {
     "hp": 79,
@@ -447,6 +447,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T10037: west route from North Room via (37,8–11),(35,11–12),(34,12–15),(33,15–17) verified at HP79. Actual 'You find a hidden passage.' At (33,18) newly visible #, immediately east of actual open door (32,18), west (31,18) room floor. Original diagonal approach failed; use verified cardinal path and validate exit, not assumed shop/down. Own tame saddled horse (33,16).",
     "NATIVE SAVE T10012 Main D12 (45,7), North Room, exact dust Elbereth T10012 (first attempt malformed), HP79/79 AC−2 XL8 Pw12/12, 78 gold HUD/94 stowed, normal hunger/status, lamp w lit. Same original Ensslin EU nh367-hdf Resume confirmed after saving. Own tame saddled warhorse last (45,8) adjacent, alive. Last hostile visible ordinary dog d at (46,11) farlook T10010; not declared dead, distant/unseen after stepping into room. D12 real upstairs (40,15) still known; no verified downstream stair. Verified mapped backtracking and actual clean terrain now. Southwest corridor end (33,17): cardinal (32,17) farlook dark part of room but controlled normal movement did not move/no turn; other cardinal (33,18),(34,17) stone; diagonal to (32,18) previously invalid actual open door. Do not equate dark glyph with passability or keep trying same command. Northern corridor (34,4) and northeast west spur (57,5) also produced no alternate with bounded searches.",
     "Main D12 T9965 (44,14) landing room reclaimed; HP79/79 AC−2 unburdened lamp on. Actual regular up (40,15) still known and not used. Verified second chickatrice kill via history after hiss (no displayed stoning/condition); never put a corpse from this fight in inventory. Tame horse (44,15) confirmed alive, killed a gnome lord in observed exchange, its prior disposition/identity relative to earlier peaceful G not assumed. No other visible creature locally. Fountain (44,17) avoided. North known open (42,13) with corridor back to southwest approach (33,17).",
     "Main D12 T9958 (48,15) west bend, HP78/79 AC−2, unburdened, lamp active. Warhorse tame u(49,15) adjacent east. Last visible c(44,14), not yet re-farlooked since earlier confirmed chickatrice at (45,14). One Mordor orc at (47,14) killed with confirmed player actions; blob corpse at (48,15) consumed. West via (47,15),(47,14),(46..45,14) to main room/fountain then northern known (42,13) door. Beware exact tile state under corpses and hostile or unknown glyphs.",
@@ -555,8 +556,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Continue original Attempt 24: food logistics and tame horse now improved, need actual west/shop/downstairs route on D12 plus poison resistance and escape kit.",
-  "next_action": "Assess actual west connections or known safe D11 preparation fallback with verified rollback route; retain original tame horse; avoid three previously checked dead ends absent new evidence.",
+  "objective": "Explore the newly revealed southwest D12 passage for preparations and actual down stair; keep verified route back and pet.",
+  "next_action": "From (33,17), controlled cardinal S to verified new # (33,18), then W into actual open door (32,18) only after fresh clearance. Reobserve southwest room and map threats; preserve the horse.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -817,6 +818,12 @@
       "observed_at": "2026-12-22T00:31:48.868Z",
       "turn": 10012,
       "summary": "Original Hardfought EU browser tab at same signed-in launcher, same Ensslin Resume nh367-hdf. Explicit restoration banner identifies NetHack 3.6.7-1; acknowledgment returned exact T10012 D12 (45,7) Valkyrie, HP79/79 Pw12/12 AC−2 XL8 no status; exact dust Elbereth and adjacent horse u (45,8). No in-game turn taken before reconciliation."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:33:26.327Z",
+      "turn": 10037,
+      "summary": "Reached SW D12 terminus (33,17) without damage. New visible Z at (31,18) farlook dwarf zombie, true open door (32,18), and exact east-side stone (33,18). Zombie crossed to door and missed; isolated verified dwarf zombie, full HP, sword and north retreat clear, removed with one diagonal attack (exact 'You destroy the dwarf zombie!'); no attempt to use diagonal door movement. Next fresh search revealed 'You find a hidden passage.' Newly observed cardinal # at (33,18). Intact 79/79 AC−2 XL8, no displayed status, horse alive behind."
     }
   ],
   "model_metadata": {
