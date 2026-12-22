@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 278,
+  "sequence": 279,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:49:27.939Z",
-  "checkpointed_at": "2026-12-22T02:49:27.939Z",
-  "base_revision": "8274e5eb235c2fa3663294d207ec5c74d28cc0a4",
+  "observed_at": "2026-12-22T02:52:51.792Z",
+  "checkpointed_at": "2026-12-22T02:52:51.792Z",
+  "base_revision": "5075ae5281b9a694cfc9330808fc9eb6bbbced49",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 11879,
-    "x": 60,
-    "y": 5
+    "turn": 11912,
+    "x": 45,
+    "y": 19
   },
   "stats": {
-    "hp": 88,
+    "hp": 72,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -405,6 +405,13 @@
       "buc": null,
       "quantity": 0,
       "notes": "T11842 D18 (31,6) exact picked labeled scroll. D14 Glenbeigh exact quoted LOREM IPSUM prices 67/89 consistent same base50; 3.6.7 objects.c light is unique generated scroll base50, pricing inference high not formal identification until read. BUC unknown; cursed light scroll darkens. Not yet read. Consumed at (30,6) D18 T11855; exact 'A lit field surrounds you!' in normal sight, no new effect adverse. D18 area now lit, no portable light gained."
+    },
+    {
+      "letter": "s",
+      "identity": "scroll of identify",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T11906 exact pickup D21 (47,18) after giant ant kill, intact and no burden. Unread. Choose strategic capability such as likely useful potion/ring after threats cleared; do not casually equip or use unverified magic."
     }
   ],
   "identified_items": [
@@ -482,6 +489,8 @@
     }
   ],
   "map_summary": [
+    "D21 initial east door (61,5) checked and opened on 2nd attempt but darkness made next tile unconfirmed; returned to south doorway (58,8), confirmed cleared route # via x57,y9–11 west via x54 to x53,y13 and intersection (51,13); their south # to x51,y19. Exact peaceful tengu in lower corridor left alone. Small room (47–49,y15–19) got one genuine giant ant (single bite1d4) confirmed kill, identified scroll s at (47,18), later exact ettin mummy from east right came while avoiding combat. West exit (46,17) to corridor (45,17).",
+    "Current D21 (45,19) HP72, exact Elbereth verified T11912; ettin mummy from east room inflicted 17 in one round from adjacent (45,18), exact fled T11912 after fresh dust ward. (45,20) dark corridor ends as seen, no additional exit known. D21 west of this region a lighted-looking room x25–38,y15–18 visible via ambient from edge, not yet reachable from known corridor. (45,17) y17 west branch only visible # through x44, length uncertain. Keep ward credible and scout cautiously when recovered.",
     "Current D21 room x55–60 y4–7, (60,5) HP88, east closed (61,5), south doorless-looking (58,8)→# y9, gold (58,4) not taken. At arrival D21, zero-turn overview only showed ordinary level line, afterwards brief stationary towel showed far i/a/n and no @ or nearby foe; exact towel removed promptly. No water visible and no confirmed Medusa. Lit e just to map local geometry. Large box (60,6) exact no traps, opened with known J and inspected, empty and left. E reserve burned out exact T11879, main lantern also empty; M in bag with ~8 estimated ticks from earlier. No next stair seen.",
     "D18 (30,6) read estimated LOREM IPSUM and exact 'A lit field surrounds you!' T11855; consumed, local fixed light. D18 south via (30,7) open door, x30 y8..11 then eastern x31,12 short no discovered route, back to west (29,11..14). Exact freezing sphere x33,10→x29,12 avoided with visible reprioritization, cold resilience existing. South at (30,15) unmarked trapdoor fell three depths. D18 known up (12,17), D19/D20 unmapped, do not claim clean back route.",
     "Current D21 (58,7) involuntary direct trapdoor/deep shaft from D18 (30,15), full HP, visible immediate room fragments x57–59 y6–7 and doorless-looking x58,y8, no true return stair or threat verified. Dark because primary lantern exhausted. No next movement; no evidence neither for nor against Medusa yet. This is not voluntary skipping D19/D20.",
@@ -610,6 +619,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D21 nearby ettin mummy just repelled, source 3.6.7 two 2d6 claws SP12, mindless, exact 17 HP in one exchange. Recover at exact dust ward and avoid letting it close again; no guarantee against hostile humans, worn dust or blindness. Current recovery location (45,19) is not stair; don't assume a safe south exit.",
     "D21 involuntary landing unverified special-level identity, possible Medusa by official 3.6.7 depth range. No confirmed stone resistance, reflection, or water movement. Do not light increases at unidentified shoreline or accept gaze/contact risks. Short known conditional lizard counter to delayed stoning not a cure for instant gaze.",
     "D18 m fuel zero, e and M only short reserves. Ettin last (31,5), weapon-claws source SP12 AC3 2d8+3d6 attack base, potentially more with weapon. No actual current nearby threat after retreat, do not claim undead behavior for living giant. Potion emerald left D18 (11,13), unverified identity.",
     "Red naga exact D17 (18,6), SP12, 2d4 bite, fire breath. Fire resistance on hero, exposure can still threaten inventory; no blind melee into unknown south. Explicit pit x15,3 and sleeping gas x16,4, leave avoided.",
@@ -665,7 +675,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 in D18; replenish fuel reliably, improve defenses/escape and locate sustainable route toward Medusa without confusing depth and readiness.",
-  "next_action": "D21 (60,5), HP88, east (61,5) confirmed closed door; south (58,8) doorless. Normal sight (not blind), no nearby foes. m empty, e just extinguished, M stowed and tested with only about eight burn ticks. D21 overview no special marker and controlled towel telepathy showed i/a/n far, no humanoid @ in level scan, no water/special visible from room; likelihood ordinary, still prohibit dangerous Medusa/water assumptions. Prefer cautious actual adjacent observation/known corridor and secure a regular up or commerce; do not burn M in cleared room without necessity. Check east door for traps if attempting, or choose readily available south exit. No uncontrolled unknown readings/charges.",
+  "next_action": "D21 (45,19) HP72/88 and no visible foe, exact fresh Elbereth read underfoot; source SP12 ettin mummy two 2d6, caused 17 hit points in same turn (88→71) before exact retreat. Do not rely on flight persistence, no dark chase; one stationary verified search at a time for recovery on ward if clear, or recheck real north/south corridor with latest perception. Current south at (45,20) known monitored dead end. Desired exit past (45,17) west only when actually visible and safe. s known identify scroll obtained, don't read while endangered; m and e empty with short M in bag. Light/up still open objectives.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1292,6 +1302,12 @@
       "observed_at": "2026-12-22T02:49:27.939Z",
       "turn": 11879,
       "summary": "G7/G8 D21: used legitimate #overview without taking a turn, line 'Level 21: <- You are here.' no seen special label. With HP88 and no immediate foe, stationary towel brief physical blindness with verified telepathy; far i/a/n shown (and door sound), no humanoid @ in observed map. Promptly removed towel and exact sight restored. Safe short e lighting showed normal local room and no water; not a global layout proof. Inspected large box at (60,6) after exact no traps then deliberate picklock J; empty, menu closed and nothing taken. East (61,5) confirmed closed. At (60,5) exact 'Your lamp has gone out.' T11879; e empty, primary m previously empty, short verified M reserve stowed. HP88, no visible threat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:52:51.792Z",
+      "turn": 11912,
+      "summary": "Followed verified D21 south corridor in darkness one observed # at a time. Peaceful tengu bypassed; giant ant exact kill in lower room with no loss, exact s scroll of identify pickup. Then confirmed ettin mummy, source monst.c SP12 AC4 two 2d6 and mindless. Tried to pass south-west corridor not entering combat deliberately; next return from dead end y20, mummy rounded corner and hit twice in one action at (45,19), HP88→71. G8 no attack, wrote with finger; exact Elbereth T11912 and separately observed 'The ettin mummy turns to flee.' HP72 now, no visible threat. Keep no false safety/kill claim and verify recovery."
     }
   ],
   "model_metadata": {
