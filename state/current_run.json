@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 288,
+  "sequence": 289,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T07:35:19.573Z",
-  "checkpointed_at": "2026-12-22T07:35:19.573Z",
-  "base_revision": "ec3d8c79af91522ebde735c8160dc97a48901f1a",
+  "observed_at": "2026-12-22T07:36:46.308Z",
+  "checkpointed_at": "2026-12-22T07:36:46.308Z",
+  "base_revision": "9cd1dd61fbb5ad04cec4b600f03235803f94db87",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 21,
-    "turn": 12088,
-    "x": 47,
-    "y": 16
+    "turn": 12118,
+    "x": 12,
+    "y": 19
   },
   "stats": {
     "hp": 88,
@@ -686,7 +686,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use the involuntary return to D5 as a preparation opportunity: secure sustainable light, poison protection, reliable escape and other kit before returning to depth.",
-  "next_action": "Mine1 (47,16) HP88, +4 sword in hand, no observed theft, isolated monkey and black naga hatchling killed, corpses untouched. Known peaceful G (46,12) and mobile floating eye (62,17) keep distance. Verify inventory after monkey and track cancellation wand i 0:3; no poisoned weapons as lawful. Continue established route to Mines1 down (75,12), then Minetown, avoid traps. Need new ranged/escape and light resources.",
+  "next_action": "Mine2 (12,19), full HP, normal status. G(16,19) unclassified, trap x15,19 confirmed historical sleeping gas. Farlook G before movement, navigate via row18 bypass following known map; target down (37,6) after checked light/terrain. Do not spend final lamp M gratuitously; Minetown shop is objective.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1373,6 +1373,12 @@
       "observed_at": "2026-12-22T07:35:19.573Z",
       "turn": 12088,
       "summary": "Mines1 safer route to down. Farlook e(63,18) floating eye, G(46,12) peaceful gnome, both tracked. T12079 N adjacent exactly black naga hatchling; upstream 3.6.7 monst.c L1606–12 SP10 AC6 one physical 1d4 bite, no active acid. Two checked sword strokes killed T12081, one HP lost, recovered. G4 rejected eating acidic corpse solely for possible poison intrinsic (eat.c 1551–55 up to 15 HP, L789–810 about 20% if only poison; STONE not supported by intrinsic_possible), avoided carcass south. Y at (52,16) exact monkey, source monst.c L1918–22 SP12 theft plus 1d3 bite; mhitu.c L1262–67 cancellation blocks animal item steal. T12085 used poisoned dart from range6 direct hit, but actual 'evil coward' alignment warning: confirmed error, do not repeat for lawful. Target not killed. One targeted cancellation i east, charge readback 0:3 (from 0:4), no resistance message; actual effect inferred, not independently measured. At T12088 dust EXbereth malformed, did not rely on it. Compared situation and killed isolated injured adjacent monkey with one +4 stroke, 88/88 and no observed theft. Peaceful G and mobile e still alive. No further gameplay before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T07:36:46.308Z",
+      "turn": 12118,
+      "summary": "T12088 actual inventory after monkey confirmed +4 sword, +3 shield, displacement cloak, free action worn, bag with 12 items, cancellation i 0:3, M lamp and m brass lantern intact; no poisoned dart line. No theft message. Followed verified route around known floating eye, then exact farlook peaceful gnome lord (67,7), yellow mold (61,6); avoided nearby gas trap and did not hit either. At T12112 exact peaceful hobbit and gnome by farlook, bypassed north cluster and reached Mine1 down (75,12) T12117 at HP88, exact staircase, one descent. Actual Mine2 D6 (12,19) T12118 HP88, G(16,19), visible trap x15,19. No further input before checkpoint."
     }
   ],
   "model_metadata": {
