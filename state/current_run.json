@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 412,
+  "sequence": 413,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T15:41:56.481Z",
-  "checkpointed_at": "2026-12-22T15:41:56.481Z",
-  "base_revision": "232c17fc30fb50d19ea1c721ac0684d52a921b95",
+  "observed_at": "2026-12-22T15:43:23.658Z",
+  "checkpointed_at": "2026-12-22T15:43:23.658Z",
+  "base_revision": "fc64d753f46eea9f6df72a66c4009f02124535cf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 21,
-    "turn": 16587,
-    "x": 61,
+    "turn": 16589,
+    "x": 55,
     "y": 8
   },
   "stats": {
@@ -946,6 +946,7 @@
     }
   ],
   "map_summary": [
+    "D10 T16588–16589: two verified westward jumps from (61,8) to (58,8), then (55,8). Water nymph swung wildly and missed on first, no theft or HP loss. Nymph (58,9) now east; current a(49,8), q(46,11), several orcs further west/south, @/v behind east. Current (55,8) verified actual cursor, 106 HP AC−5; farlook cursor helper returned mismatch without game turn, recovered normal observed floor look at same cursor/T16589.",
     "D10 T16582–16587: invis f, restored nutrition and AC−5. Arrived actual down(58,18), Woodland-elf missed, safe full HP. Five individually targeted verified jumps (58,18)→(61,18)→(63,16)→(63,13)→(63,10)→(61,8), all clear observed floor and HP106. Main mob behind south. Current exact water nymph (58,10), fire ant (59,11), dust vortex (59,12), @ (57,12)/(61,13) one Woodland-elf prior, farlook before future encounter. North boundary across row7 wall, west continuation along y8 clear observed to x55, towards middle north and known up(22,8).",
     "D11 T16524–16581: safe clear water dip did not uncurse gloves, clear potion retained/rebagged. Fire wand m extracted. West room (7..11,4..8) searched by controlled invisible cursor movement: no new food/loot; isolated exact quantum mechanic near (21,4) hit thin air T16558 and bypassed unharmed. Returned to up(21,16), exact ward verified T16567/T16577, no immediate foe. At T16577 Weak Burdened, previous prayer T13605 (~2972 elapsed); exact successful Tyr prayer shimmering light then 'well-pleased', stomach content, movements unencumbered T16581. Full HP106 AC−5. Q now (22,11) distance5, not killed or following assumed.",
     "D11 backtrack direct from (23,4) to up (21,16) T16517, exact ward rewritten. D10 arrival (58,18) actual multiple adjacent enemies (Woodland-elf 57,17, orc-captain 57,18, wraith 57,16; many ants, rust monster at 56,17, etc.), elf swung/missed, intact HP106. Immediate reversible down, D11(21,16) T16519 safe, no followers visible. D10 durable ward does not repel elves; G2/G3/G8 retreat; wraith drain threat. D11 (22,16) tested unknown aluminum wand, no special effect; cloak swapped. Current room clear, stairs immediately west (21,16).",
@@ -1320,7 +1321,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D10 near north boundary at (61,8), T16587. Continue calculated westward bypass with verified short jumps, current known water nymph (58,10), fire ant (59,11), dust vortex (59,12). Choose best target away from visible mobs and plan follow-up; stop/reassess each jump or new glyph/message. Avoid known traps (21,7), (37,12) and seek verified up(22,8). If threat convergence, shift north/east or use safe rare resource, not blind attacks. Verified CP after read-only JS print typo caused no input; all control files and current CP/CI rechecked.",
+  "next_action": "Continue west along clear northern floor toward (22,8) without stepping on known traps. Current a(49,8) unknown, identify with exact farlook if necessary; alternative jump (52,8) lies distance3 from a and other mobs currently farther south/east, verify path and landing. Never guess creature identity. Whole source-controlled action one per threat frame and actual cursor.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2751,6 +2752,12 @@
       "observed_at": "2026-12-22T15:41:56.481Z",
       "turn": 16587,
       "summary": "Five verified jumps following D10 entry after nutrition/incorporeal invis cloak strategy. Full HP, no status effects; current hero actual cursor (61,8), G0 confirmed after harmless read-only display helper typo. Wraith and dangerous mob avoided via open east/northeast route; no claim enemies dead. Exact water nymph, fire ant, dust vortex identified independently. Control and checkpoint/CI reread."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T15:43:23.658Z",
+      "turn": 16589,
+      "summary": "Two checked westward jumps full HP; water nymph exact 'swings wildly and misses!' confirms invis assists but not immunity. Following zero-turn farlook cursor mismatch, verified actual cursor (55,8), normal look-result message, unchanged T/HP, no turn input. Reread pinned control and exact CP412 with green CI."
     }
   ],
   "model_metadata": {
