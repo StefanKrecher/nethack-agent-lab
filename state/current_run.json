@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 373,
+  "sequence": 374,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T12:30:55.530Z",
-  "checkpointed_at": "2026-12-22T12:30:55.530Z",
-  "base_revision": "31f62666a9cadf69a6706d984b768bd125c59b9a",
+  "observed_at": "2026-12-22T12:42:36.204Z",
+  "checkpointed_at": "2026-12-22T12:42:36.204Z",
+  "base_revision": "333da8f30e800e7be52ad5523e8348db8b6bf852",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,21 +18,21 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 11,
+    "dungeon_level": 12,
     "max_dungeon_level": 21,
-    "turn": 14896,
-    "x": 57,
-    "y": 4
+    "turn": 15043,
+    "x": 26,
+    "y": 8
   },
   "stats": {
-    "hp": 93,
+    "hp": 95,
     "hp_max": 96,
     "power": 15,
     "power_max": 15,
     "ac": -7,
     "xl": 8,
-    "hunger": "Satiated T14862–14896; fresh Elvenking corpse 350 nutrition fully eaten T14862, no sleep resistance message. Do not eat until hunger returns.",
-    "encumbrance": "Unencumbered T14896",
+    "hunger": "Satiated T15043",
+    "encumbrance": "Unencumbered T15043",
     "gold": 0,
     "wisdom": 13
   },
@@ -168,7 +168,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items. | T14559 direct inventory 20 items, 386 gold, GHOTI consumed, TEMOV bagged, no debt.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items. | T14559 direct inventory 20 items, 386 gold, GHOTI consumed, TEMOV bagged, no debt. | T15016 new milky potion bagged; 426 gold unchanged, all previous contents confirmed retained by actions.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -329,7 +329,9 @@
           "appearance": "brilliant blue potion",
           "quantity": 1,
           "buc": null,
-          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter z, T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption."
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter z, T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption. | T14978 Gliwice offered 100 on floor x15,12, sale declined and exact own item recovered T14979. Source shk.c set_cost half or 3/8, objects.c candidate potion base 200 (alternative 250/300 cannot round to100). Full healing brown known, so speed/levitation/enlightenment/polymorph possible; BUC unknown, no blind consumption. Rebagged T14993.",
+          "shop_offer": 100,
+          "inferred_base_price": 200
         },
         {
           "identity": null,
@@ -413,6 +415,14 @@
           "buc": "uncursed",
           "quantity": 1,
           "notes": "T14775 stowed old pair after replacing by +2 jumping boots."
+        },
+        {
+          "appearance": "milky potion",
+          "identity": null,
+          "buc": null,
+          "quantity": 1,
+          "prior_letter": "b",
+          "notes": "T15014 selected only potion from 3 wolf cub corpse pile (17,5); T15016 bagged. Gliwice stock same appearance previously 200 at Ch9 (likely base150, possibly price surcharge; not identity). Milky appearance can trigger ghost; don't blind quaff."
         }
       ]
     },
@@ -514,8 +524,8 @@
       "appearance": "curved wand",
       "quantity": 1,
       "buc": "uncursed (source-proven remove curse while wielded; no cursed prefix in fully identified inventory T12258)",
-      "charges": 9,
-      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9)."
+      "charges": 8,
+      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion."
     },
     {
       "letter": "w",
@@ -681,7 +691,7 @@
       "quantity": 1,
       "buc": null,
       "wear": null,
-      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court."
+      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court. | T14906 hit chickatrice, recovered T14914; T14999 hit wolf cub, recovered T15015."
     },
     {
       "letter": "m",
@@ -812,6 +822,7 @@
     }
   ],
   "map_summary": [
+    "D12 T15043 x26,8 safe corridor HP95/96 AC-7. D11 chickatrice T14904–11 killed with ranged then two checked sword blows protected by worn gloves and wielded sword, two external lizards, no stoning; gem and dagger recovered. Brown pudding and ochre jelly avoided; boxed by jelly at41,7 and Q at43,7, bounded search/wait at (42,7) high HP and controlled Q hit T14917, confirmed prompt and target staircase down x23,4, actual T14918 HP95; descended safely to D12(40,15). Known route to shop verified; peaceful dog/dwarf avoided, unexpected small mimic disguised boulder x18,13 killed 4 checked blows HP86/96. Same shop stock no known healing, no purchases/debts; brilliant blue sale offer100 declined, own recovered/stowed. D12 NW dark room x18..27 y3..5 now fully lit after frost encounter T14992; telepathic quick scout identified 4 winter wolf cubs; innate cold verified by multiple hits no cold damage. Towel immediately removed, G light once, jump x22,3→19,3, withdrawn west to corridor x16,5. Four cubs killed one at a time through door x17,5 by dagger and checked sword attacks, two bites only modest HP loss, no potion outside bag, new milky potion selected/bagged T15016, dagger recovered. Bounded east wall search x27,4 12 single s, no door. Known south exit x22,6 to current route x26,8. No other visible monsters. Next x27..28,y8→29,9→30,10–14→open door30,15→down27,19 to D13; no blind descending into new risks.",
     "D11 new north shortcut (56,4) checked #untrap no traps, opened T14812; extends x55→54→53→52→51→50 row4 toward eastern room x45–48. T14896 native saved inside large east room (57,4), exact Elbereth, new open door x56,4 west. Known route west via x50,4 then south x50/48,y5–7 and x37,y7 through x36,5 room and x23,4 D12 down; verify brown pudding/ochre jelly/floating eye/Q each. D11 SE corridor x67,8→x67,9→x64,9 down x64,16 throne room x63..72,y17–19 (opulent), king isolated and killed T14848, 2 hobgoblins slain T14836/14888, 17+ other sleepers observed (rock troll (68,19), bugbears, gnomes, orcs including Uruk-hai), not engaged, no visible chest, 2 owned weapons left x64,18/19. Never assume cleared. G light 9 charges left, lantern OFF.",
     "D13 safe transit from down(33,17) through x32,18, x30,18 north x30,17→x26,14–10→x25,10→x22,10 up; peaceful gnome left. D12 T14687 down(27,19) wererat human farlook @32,18, two projectiles then two checked sword blows killed T14693 without harm or transformation; both projectiles recovered. D12 north route x32,18→x33,16→x34,15–13→x35,12→x36,11→x37,10–8→x46,8→x46,10→x43,11. Forest centaur isolated, peaceful dog avoided, two strikes killed T14718 HP84/91. Loot on x42,12 includes cursed lance/sword and standard armor, not collected; +40 gold, slime mold bagged and carrot stowed. Fresh corpse consumed T14756 health91 and St16, Satiated. Exact open vertical door x42,13 and x42,14→x40,15 up. D11 T14759 landed x23,4 with isolated Q(23,5); three single search actions HP90 after hit, prompt T14761, exact cursor to x21,16 actual T14762 HP88/91. Exact Elbereth and up stair read T14763; native save confirmed same EU signed-in Ensslin and Resume last save nh367-hdf.",
     "D13 ordinary down (33,17), exact T14675 arrival HP91/91 AC-4; Norn pleading, no visible foe. D14 return all routes verified via x60,5 south-west to x51,9 scare scroll left intact→west x45,9 then x45,10 west x44,10→x43,10 bypass pit via x43,9 x42,8 x41,7 then north room row7 and x31,9→x30–22 y9→x17,7→x16,7 south→x10,9→x10,3→D14 up x7,3. Peaceful gnome king verified. D13 known route to up (22,10) via x32,18 x31,18/17→x30,17 x29,16 x28,15 x27,15 x26,y14..10 x25,10 west.",
@@ -981,6 +992,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T15043 stable D12 HP95/96, AC-7, normal vision Satiated unencumbered. NO known healing replenished; D12 liquor shop no known healing stock and no new known cure, retain 426 gold. Brilliant blue base200 inferred, milky unknown BUC likely base150 but ghost risk; no blind quaff. D11 C/Q/jelly encounter resolved through controlled teleport, not reliable self-teleport. D12 NW four cubs eliminated, cold immunity verified, potions bagged, light wand8 counted. No PR/MR/reflection; gloves cursed locks rings. Seek resource-rich known regions, prioritize PR/remove curse/known healing instead of repeated D10 mob attempts.",
     "T14896 native saved D11 (57,4) NE room, HP93/96 AC−7 XL8 St16 Satiated unencumbered, exact dust Elbereth, no visible threat. Last extra healing consumed, NO known healing potions; horn only cures statuses, not HP. Cursed +0 leather gloves worn and locked, rings free action/telecontrol remain correctly worn. No poison/stone/MR/reflection or self-teleport. D10 no retry until material new bypass; two elves killed and crowd near stairs still blocks. D11 throne room rock troll, bugbears, many hobgoblins, hostile gnomes/wizard, Uruk-hai still asleep last; king killed, 2 hobgoblins killed; old knife/dagger floor y18/19 left, not worth risking crowd. No known need to enter court. Elvenking corpse eaten, no sleep resistance message. Brown pudding last x48,7, avoid melee and protect valuable sword/iron; use new northern bypass x56,4→x50,4, recheck actual state; floating eye last x49,7, Free action confirmed. New spellbook copper x59,4 not carried, BUC unknown/Int9 don't read blindly.",
     "D10 ward strategy eliminated second Woodland-elf T14782 at full HP, exact ward readback scuffed after attack; re-engrave exact, orc captains and water nymph explicitly fled. Third elf adjacent (57,17), bee at56,18, wraith56,17, orcs two adjacent and growing crowd. After bounded observations last elf hit HP85/91, G8 rollback D11 T14787 exact ward; no poison/theft/drain. Do NOT repeat D10 entry without materially new bypass resource. Unicorn horn source-based BUC now strong: fresh gray unicorn corpse created horn via mon.c mksobj_at(UNICORN_HORN,...,TRUE,FALSE); mkobj.c TOOL_CLASS no blessing/cursing case for unicorn horn (initialized zero), no curse event since acquisition. Actual T14788 use h yielded 'Nothing happens' at normal status, no adverse. Uncursed inferred not formal game ID; can restore attr/status with probabilistic repeats, not a guaranteed emergency instant cure.",
     "D10 T14777–79: one adjacent Woodland-elf killed in two individually verified sword hits, second adjacent Woodland-elf wounded one hit. HP91/91 throughout. G8 triggered retreat when nymph54,14 distance4 and bee53,16 distance5, wraith50,17; native descent to D11 (21,16) T14780 HP91/91, exact Elbereth. New source-verified plan, not blind retry: mon.c setmangry only penalizes hypocritical attacks from Elbereth if target onscary or peaceful; monmove.c onscary explicitly excludes S_HUMAN (elves). Therefore exact Elbereth on D10 down stair can protect against orc captain, killer bee, nymph, wraith while attacking only known hostile elves that ignore it. Verify inscription after every attack, do not attack vulnerable monsters from ward, do not rely on ward until exact readback and observed flight, retreat immediately on malformed ward + close poison/theft/drain or HP fall; no advance away from down until local crowd cleared. If ward approach fails, stop repeating and pursue different prep.",
@@ -1085,6 +1097,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D11 T14917–18 Q induced controlled teleport from (42,7) to exact known down(23,4) under worn teleport control with HP96→95, avoided adjacent ochre jelly. Only bounded favorable case, not reliable self-escape. D12 T14996 verified 3-square jump x22,3→19,3 to withdraw from wolf pack (prechecked clear path); four wolves moved in response but corridor reached without HP loss.",
     "D11 regular up (21,16) exact T14763 native save: fourth controlled quantum teleport T14761–62 from identified Q at down (23,4), exact cursor x21,16 on observed '<', actual arrival HP88/91. D10 down (58,18) known preceding, immediate rollback D11 if unsafe; G3/G7 D10 entry not yet approved by evidence. Optional noncursed invisibility cloak could alter enemies' tracking, not guarantee escape or immunity; confirm actual cursor and source-visible monster capabilities on safe D11 tiles first.",
     "D17 controlled teleport from actual isolated quantum mechanic via worn p again demonstrated T13927. Not self-initiated nor guaranteed; only consider when isolated and conservative health/movement margin, stop at failed damaging contact or new threat. D17 up (9,17) reverses to D16 down (59,6) verified.",
     "D14 actual up(7,3) ⇄ D13 down(33,17) verified T12924–25. Current room has east doorway (9,3) and previously mapped west/down route via x10 corridor to D14 ordinary down (5,15). New local threat-free observation only; distant e70,14 unknown, reverify. Native save safe with full HP, no further inputs.",
@@ -1116,7 +1129,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D11 west through newly opened shortcut; avoid puddings/court, seek healing on D12, no blind D10 crowd retry.",
+  "next_action": "Follow known D12 route to ordinary down (27,19), then D13 safe mapped transit; scout unexplored resource-bearing regions with readiness gates. No blind new-depth push and no repeat D10 crowd entry without material bypass.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2313,6 +2326,12 @@
       "observed_at": "2026-12-22T12:30:55.530Z",
       "turn": 14896,
       "summary": "Recovered same Ensslin nh367-hdf save, exact version 3.6.7-1 and D11(57,4) T14896 HP93/96 AC-7, Elbereth read, no visible monsters."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T12:42:36.204Z",
+      "turn": 15043,
+      "summary": "D12(26,8), HP95/96 Pw15/15 AC−7 XL8 St16 lawful Satiated unencumbered, no visible creatures; D11 chickatrice killed, Q teleport safely bypassed jelly; D12 shop no known healing, milky potion retrieved following 4 wolf cub kills, G light one zap, towel removed, dagger and gem recovered."
     }
   ],
   "model_metadata": {
