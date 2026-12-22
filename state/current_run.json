@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 261,
+  "sequence": 262,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:12:56.868Z",
-  "checkpointed_at": "2026-12-22T02:12:56.868Z",
-  "base_revision": "9195cbc49d08441a869b6f6ee6c20b0318c1e835",
+  "observed_at": "2026-12-22T02:13:31.553Z",
+  "checkpointed_at": "2026-12-22T02:13:31.553Z",
+  "base_revision": "20d08dd3b525d5b8c636a684ac950ad084f57ed7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 16,
-    "max_dungeon_level": 16,
-    "turn": 11535,
-    "x": 57,
-    "y": 6
+    "dungeon_level": 17,
+    "max_dungeon_level": 17,
+    "turn": 11537,
+    "x": 9,
+    "y": 17
   },
   "stats": {
     "hp": 88,
@@ -383,7 +383,7 @@
       "letter": "i",
       "appearance": "runed wand",
       "identity": "wand of cancellation",
-      "buc": "identified; no blessed/cursed prefix in full in-game result (not treated as actionable until semantics needed)",
+      "buc": "uncursed (fully identified, exact no cursed/blessed prefix, 3.6.7 objnam.c L955-985)",
       "quantity": 1,
       "charges": 6,
       "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly.",
@@ -460,6 +460,7 @@
     }
   ],
   "map_summary": [
+    "D17 arrival at (9,17) ordinary step, exact 'You enter what seems to be an older, more primitive world.' confirms Rogue variant of the main level, status gold glyph * instead of $, same 88/88 Pw16/16 AC−2 XL9. No ‘movement off stairs’ before checkpoint. D16 down (59,6) individually verified (c three tiles south at 59,9), no chase, no touch, no casting. Expected D16 landing on reversal (59,6), previous c presence to verify. Upper D16 map minimal and not fully cleared.",
     "Current D16 upstairs-side path to second room (north: x58,13→x58,12→(59,12)→x59,11..9 doorless). Ordinary down at (59,6) farlook exact, currently (57,6) HP88. Scroll at (58,7) exact identify, picked up only briefly Burdened, consumed for i; weight returned normal. c last (60,8) in same room, wounded earlier c fled north and remained alive; identity as cockatrice reverified but do not assume same health or current fleeing. Gold pile (56,7) not picked up. Stashed gold remains 192 known.",
     "D16 exact up (63,19), l near (63,18) positively leprechaun. All 98 HUD gold stashed in bag x T11510 before moving, exact confirmation and HUD zero; 192 assumed total via prior confirmed bag balance, no intervening withdrawal. Left leprechaun alive. Room x58–64,y18–19, doorless N (58,17)→# x58 y16…13. At (58,14) first exact cockatrice (58,12), retreat south known and clear; no close action yet.",
     "D16 conventional stair arrival at (63,19) with 88/88 Pw16/16 AC−2 XL9 $98, nearby l (63,18), actual HP intact, no level-specific alert or condition. No off-stair turn. D15 regular down (43,4) verified and new runed wand i acquired from (43,3) without using or claiming identity, return to step and ordinary descent T11510. Last D15 room safely mapped and readiness actual, two rations bagged, lizards, known fire/cold, free action, cloak, no guaranteed magical escape.",
@@ -596,6 +597,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D17 ordinary arrival (9,17), exact up staircase to reverify via look with Rogue glyph; D16 prior safe down (59,6) with c last (59,9). No alternative exit known in D17 yet.",
     "D16 ordinary arrival assumed directly on up (63,19) pending zero-turn look; return to observed D15 ordinary down (43,4) upon verified reverse if needed, watch possible following. D15 doorless exit (40,8) and old barracks bypass as logged.",
     "D15 new room (42,15) retreat N via doorless (42,13) to long y12 corridor east towards (51,11) → (51,9) → known up (62,6), but q/o previously closed north approach, never assume now clear. Observe room for an alternate opening. Exact dust current safe only if read back unchanged and applicable to actual foes.",
     "D15 up (62,6) ⇄ D14 down (5,15), same native stairs and known west room and D14 corridor verified; possible adjacent pursuer, inspect arrival immediately.",
@@ -617,7 +619,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D16 upper room (57,6) HP88, c last (60,8), exact staircase down (59,6) by farlook, not underfoot yet. Inspect latest cockatrice and keep clear; no cancellation test as stone protection. One room/side-step must guarantee current rollback or useful verified avoidance. Scope possible ordinary descent with alive c not on exact path and native up on next depth, no uncontrolled charge or other risk. Do not put i in holding bag, do not zap self.",
+  "next_action": "D17 Rogue screen exact older, more primitive world. (9,17) HP88, no enemies seen, no action off landing. G7 before exploration: verify up (rogue stair glyph differs) and source 3.6.7 glyphs, own movement defaults, trap/ghost/bones; confirm normal usable return D16 (59,6), and no contact with unknown letter or item. Only bounded individual moves as observation resolves. Do not rely on complete map or teleport resources.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1142,6 +1144,12 @@
       "observed_at": "2026-12-22T02:12:56.868Z",
       "turn": 11535,
       "summary": "G2/G8: first ranged dagger hit T11520, let c approach. Direct inventory confirmed +4 sword in hand and 2 lizards, versioned 3.6.7 uhitm.c AD_STON worn/wielded protection and eat.c lizard cures; withheld barehand/kick/corpse contact. One source-backed safe edged strike gave one 2HP bite, status clear; next strikes confirmed flight, not death. Let it gain distance and recovered z, then natural HP88. D16 second room ordinary down (59,6) exact farlook; side maneuver at distance3 and confirmed scroll floor at (58,7). Exact o scroll of identify, transient Burdened, read from (57,6) with no Conf, exact selected i. Result 'i - a wand of cancellation (0:6). Your movements are now unencumbered.' No charge or potion used. c last (60,8) in room, not claimed dead or reliably fleeing now."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:13:31.553Z",
+      "turn": 11537,
+      "summary": "G3/G7: true D16 stairs (59,6), two checked east steps from (57,6) away from c last (59,9); no close threat, exact look 'There is a staircase down here', HP88, solid sword and armor, two lizards and fully normal mobility, known food, lit lantern, clear D16 fallback in north room. Versioned dungeon.def places Rogue level 15–18 with normal stair generation in mklev.c. One ordinary down at T11537, exact Rogue banner, new D17 (9,17); no foe visible, no damage or extra move on landing. G7 holds exploration until glyph/route reconciliation. Fully identified cancellation (0:6) no prefix matches verified uncursed via 3.6.7 objnam.c."
     }
   ],
   "model_metadata": {
