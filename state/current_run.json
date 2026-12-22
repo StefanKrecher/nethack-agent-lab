@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 544,
+  "sequence": 545,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T22:25:41.354Z",
-  "checkpointed_at": "2026-12-22T22:25:41.354Z",
-  "base_revision": "48dc67ad7eaf48cf46aafd5eb7299c715c8e04b5",
+  "status": "paused",
+  "observed_at": "2026-12-22T22:27:54.634Z",
+  "checkpointed_at": "2026-12-22T22:27:54.634Z",
+  "base_revision": "91732bcac24dcfe2672487f43f3769cfb6bd2ff7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 1,
     "max_dungeon_level": 21,
-    "turn": 20431,
-    "x": 58,
-    "y": 15
+    "turn": 20456,
+    "x": 44,
+    "y": 12
   },
   "stats": {
     "hp": 148,
@@ -1923,6 +1923,7 @@
     "Home5 telepathic observation T20418: inner H at (33,10),(37,10),(32,11),(36,11),(37,11),(32,12),(36,12),(37,12),(39,12),(47,12),(33,13),(45,13); inner a at (37,8),(32,10),(39,10),(38,11),(32,13),(36,13),(37,13),(33,14). No mind-bearing foe seen y15–16. Towel removed T20419, full sight. Source Val-goal raw y12 map x13..21 dry => actual (35..43,16), target (39,16) on dry floor 4 squares S of nominal Surtur and no adjacent detected enemy."
   ],
   "known_risks": [
+    "T20456 native save inside Home1 shrine (44,12), actual cursor verified, full HP, peaceful warriors/Norn only visible; fire trap hit warrior remotely, hero safe on dry fixed path. Ensslin launcher r [nh367-hdf] confirmed. Norn formal chat remains pending, no claim of completion. Burdened; artifact and Bell retained exterior.",
     "T20431 Orb invoked positive Quest 1, same run Home1 (58,15) full HP, Burdened. Bell cannot be bagged; exterior, no charges used. Norn formal completion pending; actual Home1 route source +2,+2 and color-aware dry floor. Do not reuse Orb during cooldown.",
     "T20428 third Excalibur strike killed Lord Surtur exact; death narrative. T20430 Orb of Fate F and silver Bell G acquired, hero full HP148, Burdened from weight. No artifact claimed before direct pickup; formal quest return to Norn pending. Keep Orb outside bag for carried effects. No spending bell charges. Use direct positive quest level teleport via Orb #invoke when safe and verify landing; no negative/zero/random target.",
     "T20425 Surtur teleported outside, magic missile and quest taunt. Two precise Excalibur blows T20426/20427, no HP loss, explicit Surtur escapes upstairs. Hero followed exact clear (67,14)→Home4(13,5); Surtur directly W (12,5), exact farlook. Down stair retreat available, no nearby other foes. G2 direct finishing strike conditional on current live frame.",
@@ -2202,7 +2203,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Lord Surtur killed; Orb of Fate and Bell of Opening recovered. Return to Norn to formally complete quest, maintain Orb exterior and secure Bell, restore unencumbered mobility. Then prepare for Medusa/Castle gates, MR/reflection and permanent water crossing.",
-  "next_action": "Home1 (58,15) via Orb invocation, full HP Burdened. Norn return: use fixed dry source Home1 path + live color/farlook, east door (45,12) previously broken by fire giant, Norn (37,12) #chat adjacent and verify quest complete. Nearby o unknown, reassess; no stepping on ice voluntarily, avoid lava. Keep Bell and Orb exterior. Native save safely by episode boundary.",
+  "next_action": "Authorized next wake: resume exact Ensslin EU nh367-hdf Home1 (44,12) T20456 HP148 Satiated Burdened, Orb F and Bell G exterior. Safe inside shrine just past broken east doorway. Norn moving among peaceful warriors; farlook exact @ before #chat, never bump guards, do not touch chest. Last seen Norn (37,12) not guaranteed. Complete formal quest hand-in then confirm artifact retained. Restore mobility by reducing low-value inventory, prioritize MR/reflection and water crossing next. Do not invoke Orb again without verified cooldown.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4425,6 +4426,12 @@
       "observed_at": "2026-12-22T22:25:41.354Z",
       "turn": 20431,
       "summary": "G7 controlled Orb invocation F with exact positive level 1, Home1 arrival (58,15) full HP, no status except Satiated Burdened. Bell bag attempt refused safely."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T22:27:54.634Z",
+      "turn": 20456,
+      "summary": "Home1 return via verified dry path from (58,15), four orcs killed without HP loss; boulder bypass via (46,13), broken door(45,12), shrine(44,12). 148/148, Satiated, Burdened. Native save yes; exact Hardfought EU Ensslin r nh367-hdf launcher verified."
     }
   ],
   "model_metadata": {
