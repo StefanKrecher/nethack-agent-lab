@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 402,
+  "sequence": 403,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T15:17:44.073Z",
-  "checkpointed_at": "2026-12-22T15:17:44.073Z",
-  "base_revision": "b474f795ebd0c1b63c0c4514c858d4d81a3ccaba",
+  "observed_at": "2026-12-22T15:19:03.743Z",
+  "checkpointed_at": "2026-12-22T15:19:03.743Z",
+  "base_revision": "60a465b2996849e005cfd678a183b695af2174be",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,21 +18,21 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 16,
+    "dungeon_level": 15,
     "max_dungeon_level": 21,
-    "turn": 16302,
-    "x": 59,
-    "y": 6
+    "turn": 16318,
+    "x": 43,
+    "y": 4
   },
   "stats": {
-    "hp": 105,
+    "hp": 106,
     "hp_max": 106,
     "power": 18,
     "power_max": 18,
     "ac": -4,
     "xl": 9,
-    "hunger": "Normal T16302",
-    "encumbrance": "Unencumbered T16302",
+    "hunger": "Normal T16318",
+    "encumbrance": "Unencumbered T16318",
     "gold": 0,
     "wisdom": 13
   },
@@ -914,6 +914,7 @@
     }
   ],
   "map_summary": [
+    "D16 T16302–18 direct south shortcut from down(59,6): x59,y7..12→(58,12) south to room doorway(58,17)→(58,18) then (59,19) diagonal and east x60..63 y19, bypass east loop/falling rock/west clay golem. Farlook l (63,18) exact leprechaun; no loose gold, avoided and no damage. Exact ward and up(63,19) after one malformed rewrite. D15 arrived (43,4) T16318 full HP106 AC−4, q(41,6) visible in current room, identity unverified. No game moves after observation.",
     "D17 T16282–16302: from down(36,18), north x36,y17..14, east x37..49,y14, north (49,13) door to ring room where Q(48,11) exact isolated, full HP. Two bounded search opportunities while following planned route (49,12),(48,12),(47,11); Q moved (46,11); T16300 hit and exact teleport control prompt. Cursor navigated stepwise to (9,17) exact menu 'staircase up', selected and arrived T16301 HP105. Zombies/ooze far east, no damage from them. Exact ward and climb T16302; D16 arrival(59,6) HP105 AC−4, exact previous Elbereth, no local visible foe. Distinct from enabling self-teleport; only opportunistic Q contact.",
     "D18 T16244–82: backtracked safely (39,6) through open door(38,6) west to (33,6)→(33,5),(32,5),(32,4),(32,3) west x31..28,3→(28,4) west x27..20,4→(20,3) west x19..14,3→south x14,4..9→(13,9),(13,10),(12,10),(11,10),(11,11),(11,12)→(12,12) south to up(12,17). Natural regen full HP106; no new threat, avoided shaft(30,15), old poly trap(16,4). (11,13) exact uncursed wand of probing on floor left, not escape, no need to burden. Exact ward and climb T16281, D17 Rogue arrival (36,18) T16282 full HP106, AC−4, exact previous Elbereth. No local visible foe. Prior D17 dangerous north group avoid, follow verified south route.",
     "D18 T16189–16244: down(72,14)→(71,13),(70,13),(69,13),(69,12),(69,11) to west y11, raven B exact, dagger v hit, exact ward provoked flight T16196; v recovered T16199 (65,11). x63,11 north x63,7, raven blocked, two malformed inscriptions, single sword hit inflicted, bite1 and blinded; verified telepathic adjacent B, next sword killed T16206, horn exact sight restored T16207. 9 darts at(63,6) left. Room x55..61,y5..9, troll exact (58,8), approached and threw cloudy potion T16210, momentary stiffness only, 1HP lost. Ward exact T16212 at open door(62,6) provoked flight; search revealed extra hidden passage (62,5), not pursued. Via (61,6),(61,7),(60,8),(59,8),(58,8),(57,9),(56,9). Winter wolf cubs appeared, frost resistance protected HP except item damage; exact ward T16219 caused flight, (55,9),(55,8), killed first exit-blocking cub 3 sword blows T16223. At(55,7) frost beam hit, exact healing potion m froze/shattered, HP104 then regen105. Second cub blocking (54,7) killed 3 checked strikes T16226, minimum HP95 after bites. Escaped via(54,7),(53,7) south x53,8..11 then west x52..42,y11; elf zombie (41,11) exact killed two hits, no damage. West x41..39,y11 north x39,10..6. HP recovered100, normal load/status, no local visible foe. Troll and remaining cubs left alive east room; no intentional return.",
@@ -1109,6 +1110,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D15 q glyph in room near(41,6), reidentify before movement, possible leocrotta (historical encounter), avoid high-speed multihits. Prior barracks south group; current known up toward east x62,6. D16 leprechaun harmless with loose gold0, left; no pet.",
     "D17 Q(46,11) remains, opportunistic T16300 controlled AD_TLPT to known up saved transit; no guarantee next teleport. D16 known up(63,19), use direct south corridor if observed or verified east loop x61,8→x66 y8..19, avoid falling rock (72,6) and west clay golem/tight gap. HP105/106; no healing, no pet, G7 preparation.",
     "D17 Rogue glyphs differ; known west route to up(9,17) through ring room, central room and shortcut; avoid north old group and traps; farlook glyph anomalies. HP recovered106 by checked walking; no known healing, retain G7 preparation.",
     "Critical resource loss T16223: potion of healing m shattered by frost despite intrinsic cold resistance; no known healing currently. Prevent repeat: when cold-breath group identified and HP high/no immediate need, proactively bag known potions before aligned exposure or use nonaligned route; unbag in safe combat preparation. T16210 free action protected against likely paralysis from thrown cloudy potion. D18 remaining cubs and troll alive east, avoid. Current HP100/106 after regeneration.",
@@ -1270,7 +1272,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D16 regular down(59,6) T16302 HP105/106 AC−4. Reobserve room and known south route to up(63,19): inspect direct corridor via (59,8/9) if connected; otherwise verified eastern loop to (66,19). Backtrack D15 then D14 shop/earlier gear; no blind item use, no optional special levels.",
+  "next_action": "D15 regular down(43,4), full HP106 AC−4. First farlook q near(41,6), select safer route to known D15 up in east room via verified corridors, avoid barracks group; do not fight optional leocrotta. Seek D14 bookstore or D12 potion shop, protect known resources. Green CI required.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2641,6 +2643,12 @@
       "observed_at": "2026-12-22T15:17:44.073Z",
       "turn": 16302,
       "summary": "D17 south corridor and ring room reached undamaged; isolated quantum mechanic exact, bounded search while routing prompted controlled teleport T16300. Cursor exact (9,17) 'staircase up', period confirmed actual target T16301 HP105/106. Exact ward and climb, D16(59,6) T16302 HP105 Pw18 AC−4 XL9 normal, no near hostile; no confirmed self-teleport."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T15:19:03.743Z",
+      "turn": 16318,
+      "summary": "D16 direct known south corridor revalidated, no danger, regained106 HP. Exact leprechaun farlook, avoided on known room floor, no loose gold/theft. Stair ward exact, climb to D15(43,4) T16318 HP106 Pw18 AC−4 XL9 normal, visible q near(41,6) not yet classified."
     }
   ],
   "model_metadata": {
