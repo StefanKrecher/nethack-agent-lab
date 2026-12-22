@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 546,
+  "sequence": 547,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T23:00:35.295Z",
-  "checkpointed_at": "2026-12-22T23:00:35.295Z",
-  "base_revision": "6d23810fd650f0d435842f9cf0ad8ad10b4bd541",
+  "observed_at": "2026-12-22T23:02:10.936Z",
+  "checkpointed_at": "2026-12-22T23:02:10.936Z",
+  "base_revision": "f53f7dd3040977a8619f10b05856dab6e4fd1b99",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 1,
     "max_dungeon_level": 21,
-    "turn": 20456,
-    "x": 44,
-    "y": 12
+    "turn": 20477,
+    "x": 26,
+    "y": 11
   },
   "stats": {
     "hp": 148,
@@ -2202,8 +2202,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Lord Surtur killed; Orb of Fate and Bell of Opening recovered. Return to Norn to formally complete quest, maintain Orb exterior and secure Bell, restore unencumbered mobility. Then prepare for Medusa/Castle gates, MR/reflection and permanent water crossing.",
-  "next_action": "Locate Norn via exact farlook, then approach on dry shrine floor and chat. No hostile currently visible; HP full. Preserve artifacts.",
+  "objective": "Quest formally completed. Preserve artifacts and restore unencumbered mobility; leave quest via known dry route/portal, then equipment preparation for Medusa/Castle.",
+  "next_action": "Inspect actual inventory; reduce weight without abandoning critical gear. Move by dry terrain toward known quest portal (68,19); seek MR/reflection and permanent water crossing before Medusa/Castle.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4438,6 +4438,12 @@
       "observed_at": "2026-12-22T23:00:35.295Z",
       "turn": 20456,
       "summary": "G0 verified reconnect and authorized login to original Hardfought EU Ensslin; exact native r nh367-hdf restored, 3.6.7-1 banner, Home1 (44,12) T20456 HP148/148 Pw37 AC−4 XL14 Satiated Burdened, matches CP545."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T23:02:10.936Z",
+      "turn": 20477,
+      "summary": "Home1 Norn identified repeatedly among peaceful warriors; safely approached west, exact Norn (26,10) adjacent to hero (26,11); #chat north T20476 produced dialogue 'You may take the Orb of Fate with you, Ensslin' and 'You must now begin in Tyr's name to search for the Amulet of Yendor.' Formal quest complete. More acknowledged, T20477 HP148/148 AC−4 XL14 Satiated Burdened, no hostile."
     }
   ],
   "model_metadata": {
