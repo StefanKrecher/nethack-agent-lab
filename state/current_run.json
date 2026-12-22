@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 431,
+  "sequence": 432,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T16:35:47.023Z",
-  "checkpointed_at": "2026-12-22T16:35:47.023Z",
-  "base_revision": "186cd7021d2b31a177c7f53d37fe96a05941ec47",
+  "observed_at": "2026-12-22T16:37:11.128Z",
+  "checkpointed_at": "2026-12-22T16:37:11.128Z",
+  "base_revision": "be8ba67c8a6be1e00937606d769de9dc237d88de",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 17123,
-    "x": 55,
-    "y": 17
+    "turn": 17142,
+    "x": 56,
+    "y": 18
   },
   "stats": {
     "hp": 106,
@@ -31,12 +31,13 @@
     "power_max": 18,
     "ac": -5,
     "xl": 9,
-    "hunger": "Satiated T17123 (floor food ration eaten T17103)",
-    "encumbrance": "Unencumbered T17123",
+    "hunger": "Normal T17142",
+    "encumbrance": "Unencumbered T17142",
     "gold": 140,
     "wisdom": 13
   },
   "confirmed_protections": [
+    "T17142 cursed burnt gloves destroyed T17134, all other armor first intentionally removed and then restored. Both uncursed worn rings remain accessible (no hand-blocking gloves). Can now test BUC-confirmed replacement riding gloves/rings in safe room; do not assume identities.",
     "T17034 dog not visible on new D6 level; do not assume presence; last live exact tame T17026 D5 (63,7).",
     "Current live tame dog confirmed T16851 at D5(49,15), T16931 adjacent D5(17,6) exact tame, successfully followed to D4 (71,6), current exact farlook tame dog. No pet immunity or guaranteed survival, keep near, assess pet independently, never sacrifice hero.",
     "T16793 visible hero with +0 oilskin cloak e AC−5, invisibility f safely removed/bagged for future and burnt displacement remains bagged; no claim oilskin enables water crossing. Shopkeeper refuses invisible customers per shk.c.",
@@ -817,13 +818,13 @@
       "wear": "worn"
     },
     {
-      "letter": "u",
+      "letter": null,
       "identity": "leather gloves",
       "enchantment": 0,
       "buc": "cursed",
-      "quantity": 1,
-      "wear": "worn",
-      "notes": "T14874 exact successful equip AC−7 then removal denied cursed, confirmed exact inventory. Ordinary gloves prevent contact petrification when applicable, not intrinsic stone resistance. Cannot change rings while cursed; keep both useful worn rings, seek remove curse. | T15797 fire ray hit, gloves smoulder, AC−6→−5, HP106 by fire resistance. Still worn, cursed; verify exact erosion. | T16067 direct cursed burnt +0 pair leather gloves worn."
+      "quantity": 0,
+      "wear": null,
+      "notes": "T14874 exact successful equip AC−7 then removal denied cursed, confirmed exact inventory. Ordinary gloves prevent contact petrification when applicable, not intrinsic stone resistance. Cannot change rings while cursed; keep both useful worn rings, seek remove curse. | T15797 fire ray hit, gloves smoulder, AC−6→−5, HP106 by fire resistance. Still worn, cursed; verify exact erosion. | T16067 direct cursed burnt +0 pair leather gloves worn. | T17134 uncursed GNIK scroll exactly 'Your gloves vanish!' while only cursed gloves worn. Destroyed deliberately at verified safe temple ward; hands now free."
     },
     {
       "letter": "v",
@@ -931,14 +932,14 @@
       "notes": "T16861 exact extraction, bounded calls helped tame dog follow after approach; ordinary whistle, does not teleport pet."
     },
     {
-      "letter": "b",
+      "letter": null,
       "appearance": "GNIK SISI VLE",
-      "identity": null,
+      "identity": "scroll of destroy armor",
       "buc": "uncursed",
-      "quantity": 1,
+      "quantity": 0,
       "shop_offer": 50,
       "inferred_base_price": 100,
-      "notes": "T17114 direct uncursed pickup; external. Candidates destroy armor, teleportation, gold/food detection, mapping (other type appearances known). G4/G6 controlled test: remove all other worn armor, leave only cursed leather gloves as possible destroy armor target, keep rings/weapon, safe temple full HP, then read if surroundings still safe. Abort/rearm on threat. No confused reading."
+      "notes": "T17114 direct uncursed pickup; external. Candidates destroy armor, teleportation, gold/food detection, mapping (other type appearances known). G4/G6 controlled test: remove all other worn armor, leave only cursed leather gloves as possible destroy armor target, keep rings/weapon, safe temple full HP, then read if surroundings still safe. Abort/rearm on threat. No confused reading. T17134 consumed, exact 'Your gloves vanish!'."
     }
   ],
   "identified_items": [
@@ -1063,6 +1064,11 @@
       "appearance": "yellow potion",
       "identity": "potion of gain level",
       "evidence": "D10 T16603–04 exact 'The dwarf lord drinks a yellow potion! The dwarf lord seems more experienced. The dwarf lord becomes a dwarf king.' Source muse.c gain-level monster use. Run-specific observation; formal discovery UI may not list. D12 yellow stock 400, compatible. Not safe to quaff unless BUC verified."
+    },
+    {
+      "appearance": "GNIK SISI VLE",
+      "identity": "scroll of destroy armor",
+      "evidence": "T17134 exact Your gloves vanish! while only burned cursed gloves worn; matches 3.6.7 read.c SCR_DESTROY_ARMOR and do_wear.c destroy_arm."
     }
   ],
   "map_summary": [
@@ -1285,6 +1291,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G4/G6 PASS evidence: GNIK exact uncursed BUC, price100, source 3.6.7 destroy_arm worn-only. Safe temple floor D7(56,18), exact Elbereth T17124 and T17133, no near hostile, full HP. Removed helm, boots, cloak, shield, plate, inventory verified only cursed burnt gloves worn. Read T17134: Your gloves vanish! All remaining armor fully reequipped T17142 AC-5, HP106. No loss except intentional obsolete gloves and consumed scroll. Priest peaceful, distant crashing rock/acoustics observed during donning, do not assume threat-free elsewhere.",
     "G4/G6 candidate GNIK (uncursed base100). Source 3.6.7 read.c SCR_DESTROY_ARMOR and do_wear.c destroy_arm restricts destruction to worn armor. In safe temple remove noncursed armor g,j,c,e,l (respective removal prerequisites), keep only cursed gloves u, sword and rings; read only if G0/G2 safe and full HP/no Conf. If destroy armor eliminates gloves, enables ring swaps; else detect/teleport (control ring active, select known safe tile). Reequip promptly, stop on novel monster/HP change. Blue potion poly excluded by exact 'Interesting...', do not conflate with confirmed specific identity.",
     "T17094 actual native save confirmed Hardfought EU Ensslin menu 'r) Resume last save [nh367-hdf]'. No debt or unpaid food, 60 in-game gold paid. Food ration D moved into bag, 140 loose, 924 bagged by exact partial removal of 200 from 1124 and purchase60, total1064. Unencumbered after stowing food. No pet visible current branch. Distant ant unknown; do not approach shop without G2 exact identity. Green mold stationary, no melee.",
     "G3 Minetown arrival T17055: normal hunger, full HP, AC-5, healing z, no pet seen; main objective food/BUC, do not pursue optional combat. G2 UNKNOWN distant ant glyph at general shop; relevant historical ant death, identify before approach; stay away and prefer alternate route as necessary.",
@@ -1467,7 +1474,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, Minetown food and BUC logistics, acquire reliable recovery, curse removal, water crossing, MR/reflection before dangerous special levels.",
-  "next_action": "G4/G6 bounded GNIK test per source and current safe temple: remove only noncursed armor one at a time, verify only cursed gloves worn, no nearby hostile, then read. G2 abort and rearm at first threat. Review source for relevant actual outcome. No prayer at neutral altar.",
+  "next_action": "Near safe temple ward, extract uncursed riding gloves, identify via controlled wear if desired (fumbling possible, remove promptly if adverse); consider ring testing with known BUC and price classes, retain free action and teleport control when leaving safe room. Verify unknown ant before general store. Next seek identify/escape/MR/reflection/water crossing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3012,6 +3019,12 @@
       "observed_at": "2026-12-22T16:35:47.023Z",
       "turn": 17123,
       "summary": "Exact altar BUC 11 items: uncursed riding gloves, GNIK, clear water, milky, restore ability, healing, both diamond and engagement rings; blessed brilliant blue and clay ring. Selective pickup excludes floor cursed mithril. Blue dip violet gem exact Interesting T17122, retained, rebagged T17123. Full HP, satiated unencumbered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T16:37:11.128Z",
+      "turn": 17142,
+      "summary": "T17124/T17133 exact Elbereth at D7 (56,18). All other armor removed, inventory confirms only cursed gloves and protected rings. T17134 read GNIK, exact 'Your gloves vanish!' no HP damage. All five pieces redonned: shield, bronze plate, oilskin, helm, jumping boots, AC−5 restored T17142. No cursed gear blocking hand slot."
     }
   ],
   "model_metadata": {
