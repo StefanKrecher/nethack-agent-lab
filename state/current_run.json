@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 367,
+  "sequence": 368,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T12:03:35.179Z",
-  "checkpointed_at": "2026-12-22T12:03:35.179Z",
-  "base_revision": "b05b8dffbd5f6047357d5ee8d42e9618339464a6",
+  "observed_at": "2026-12-22T12:05:35.402Z",
+  "checkpointed_at": "2026-12-22T12:05:35.402Z",
+  "base_revision": "a6c9f1772c0c08e0f702a30318bcb5c1bb792995",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 14770,
+    "turn": 14777,
     "x": 21,
     "y": 16
   },
   "stats": {
-    "hp": 90,
+    "hp": 91,
     "hp_max": 91,
     "power": 15,
     "power_max": 15,
-    "ac": -4,
+    "ac": -6,
     "xl": 8,
     "hunger": "Satiated T14756–14763; exact fresh forest centaur corpse 600 nutrition consumed, after prior unicorn 300 nutrition. St16 explicitly observed after exercising at T14756; no further food until hunger returns.",
     "encumbrance": "Unencumbered T14722–14763",
@@ -45,7 +45,8 @@
     "T12764 actual hostile quantum mechanic AD_TLPT activated ring of teleport control; direct target prompt and cursor selection (9,16) yielded exact actual D9 arrival. Does not itself enable initiating teleport or guarantee level restrictions.",
     "Displacement from re-equipped uncursed cloak w T13831, exact message monsters have difficulty pinpointing location. Ring free action and teleport control directly confirmed worn left and right T13834. Source polyself.c adjabil changes level-based intrinsics on newman; XL7 still Valkyrie speed threshold, reverify; prior intrinsic fire/cold, telepathy not shown lost.",
     "Optional +0 noncursed cloak of invisibility in bag, exact tested T14627–29. This is not magic resistance. Wearing it removes @ player glyph, so do not use prior @-dependent normal-frame parser; verify actual visible terminal cursor against position (setup stationary then controlled single steps) before movement. Displacement w currently worn; invisibility may assist D10 transit after verified source, enemy visibility and suitable fallback.",
-    "T14765–14767 optional invisibility equipped and D11 safe cursor navigation tested: DOM snapshot rendered cursor (21,16) on '<', east single (22,16) on '.', west (21,16), exact ':' staircase confirmed with invisible hero. Parser FI must verify true status/prompt/current cursor; not yet used near threats. T14768 displacement restored; invisibility bagged T14769. Source monst.c Woodland-elf, Green-elf, Grey-elf M1_SEE_INVIS; monmove.c set_apparxy unseen 1/3 correct position vs displaced 1/4, elves see invis, so invisibility NOT strategy against known elf group. Prefer displacement, do not claim cloak solves D10."
+    "T14765–14767 optional invisibility equipped and D11 safe cursor navigation tested: DOM snapshot rendered cursor (21,16) on '<', east single (22,16) on '.', west (21,16), exact ':' staircase confirmed with invisible hero. Parser FI must verify true status/prompt/current cursor; not yet used near threats. T14768 displacement restored; invisibility bagged T14769. Source monst.c Woodland-elf, Green-elf, Grey-elf M1_SEE_INVIS; monmove.c set_apparxy unseen 1/3 correct position vs displaced 1/4, elves see invis, so invisibility NOT strategy against known elf group. Prefer displacement, do not claim cloak solves D10.",
+    "T14774 AC−6 from +2 hiking boots exact inventory; T14774 #jump prompt, T14776 actual jump x21,16→x23,17, T14777 actual jump back to x21,16; confirms extrinsic jumping. Source apply.c is_valid_jump_pos physical dist²≤9, target visible, path checked; jump uses walk_path/hurtle_jump then nomul(-1), hunger rnd25. Requires unencumbered, Str≥6, hunger>100, no wounded legs/grab/levitation. Not teleport, obstacle/monster can truncate path, no jumping adjacent to unknown danger. Do not equate 1 displayed turn with one action."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -116,12 +117,13 @@
     },
     {
       "letter": "j",
-      "identity": "wand of probing",
-      "buc": "uncursed",
+      "identity": "jumping boots",
+      "buc": null,
       "quantity": 0,
       "known_charges_spent": 4,
-      "notes": "T7901 directed at known hidden snake (48,6); game showed exact Status Level 4 HP23(25) AC3, hiding, scared, slow, not carrying. Matches versioned WAN_PROBING. Known uncursed. Remaining charges unknown. Tactical observation, not escape. T8030 confirmed verified soldier Level6 HP40 AC3 and exact inventory via probing; no remaining charge count. T8069 selection of probing returned 'Nothing happens' before any direction confirmation; likely exhausted, never count as usable until positively tested/restored. | Dropped exhausted probing at D18 (11,13) T13714.",
-      "wear": null
+      "notes": "T7901 directed at known hidden snake (48,6); game showed exact Status Level 4 HP23(25) AC3, hiding, scared, slow, not carrying. Matches versioned WAN_PROBING. Known uncursed. Remaining charges unknown. Tactical observation, not escape. T8030 confirmed verified soldier Level6 HP40 AC3 and exact inventory via probing; no remaining charge count. T8069 selection of probing returned 'Nothing happens' before any direction confirmation; likely exhausted, never count as usable until positively tested/restored. | Dropped exhausted probing at D18 (11,13) T13714. | T14774 exact inventory +2 pair of hiking boots worn and AC−6. Source objects.c base50 and do_wear.c no speed auto-ID, #jump exact target prompt T14774; actual safe jump T14776 from (21,16) to (23,17) and return (21,16) T14777. Proven jumping capability; noncursed likely by generation, exact BUC unknown, no attempt to remove yet.",
+      "wear": "worn",
+      "enchantment": 2
     },
     {
       "letter": "r",
@@ -403,6 +405,12 @@
           "quantity": 1,
           "buc": null,
           "notes": "T14722 old exterior carrot stowed to restore unencumbered; food age uncertain."
+        },
+        {
+          "identity": "low boots +0",
+          "buc": "uncursed",
+          "quantity": 1,
+          "notes": "T14775 stowed old pair after replacing by +2 jumping boots."
         }
       ]
     },
@@ -453,13 +461,14 @@
       "notes": "T7970 known protected D8 room (76,17), positively farlooked and picked up, unread. T12217 altar drop and selective pickup directly established uncursed. T12254–56 Annootok offered 30, source price class 80 previously calibrated 3/8, offer declined and no-charge recovery. T12257 exact effect, consumed, user label remove curse. Old k scroll consumed T12257; current k is separate rocks."
     },
     {
-      "letter": "b",
+      "letter": null,
       "identity": "low boots",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "worn",
-      "notes": "Exact no-flash altar and uncursed pickup; successfully worn at T8905, AC -2 to -3. | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again.",
-      "enchantment": 0
+      "wear": null,
+      "notes": "Exact no-flash altar and uncursed pickup; successfully worn at T8905, AC -2 to -3. | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14772 removed +0 low boots; T14775 bagged exact uncursed.",
+      "enchantment": 0,
+      "prior_letter": "b"
     },
     {
       "letter": "n",
@@ -753,6 +762,11 @@
       "appearance": "ornamental cope",
       "identity": "cloak of invisibility",
       "evidence": "T14627 exact wear message and invisible player; T14628 normal sight of self, removed +0; not cursed."
+    },
+    {
+      "appearance": "hiking boots",
+      "identity": "jumping boots +2",
+      "evidence": "T14774 exact inventory +2, #jump gave targeting without movement; two actual jumps T14776–77 verified positions and HP, source apply.c physical jump."
     }
   ],
   "map_summary": [
@@ -924,6 +938,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G3/G7 D10 new readiness: exact +2 jumping boots (AC−6), tested jump to clear visible floor and return to stairs, full 91 HP, St16 Satiated, extra healing accessible, 2 lizards, +6 sword, displacement. No PR/MR/reflection or reliable self-teleport. Invisibility ineffective versus known elves. One bounded reconnaissance D10 from D11 up only with immediate rollback, inspect arrival before any action, stop on crowd, poison threat, high damage/special hazard. Do not auto-reenter after failed gate. Use jump only clear visible route (including intermediate tiles), confirm actual result; can jump back to stair if path clear and distance²≤9. Current Q22,15 fled under exact Elbereth T14777, no immediate damage.",
     "G4 bounded hiking boots test: established original D9 armor shop stock quote 93 at Ch9 (T8037/T12623). 3.6.7 shk.c getprice/get_cost: 93 implies effective pre-multiplier70 with normal 4/3 charisma, or ~52.3 if additional 4/3 surcharge; possible shuffled boot cost 50/30/8 plus 10 per positive enchant means only70 possible (cost50 +2 or cost30 +4; 8 + n*10 cannot). Thus positive enchantment strongly inferred, generated armor positive spe branch mkobj.c not cursed; BUC remains unknown (later curse/bones not impossible). Cost50 types speed/water walking/jumping, cost30 fumble/levitation +4 extremely uncommon but removable if original generated positive. G4 controlled test only on full HP, verified exact Elbereth, no adjacent enemies, existing low boots uncursed keep backup. If unexpected harmful result, remove immediately. Q22,12 distance4, exact ward last T14769, stop if danger approaches.",
     "T14763 native saved on D11 ordinary up 21,16 HP88/91, XL8 AC-4 St16 Satiated, no visible hostile. No poison/stone/MR/reflection or self-initiated teleport. New noncursed +0 invisibility cloak bagged affords tactical option versus monsters lacking SEE_INVIS but not reliable against adjacency or area effects; wearing removes @ on terminal, so verify visible UI cursor on safe D11 before using in dangerous level. At D10 previous dense crowds, elves ignore Elbereth, reliable rollback mandatory; no blind retry. Source monst.c orc captain, water nymph, wraith, soldier ant, cockatrice lack M1_SEE_INVIS but can still guess/attack or apply passive/hazards; do not infer universal safety. G2/G3/G7 explicit before entry. Horn unknown BUC, not safe cure until verified.",
     "D13 returned from D14 upstairs T14675 full91/91; normal sight/hunger, no visible creatures. D14 succubus alive avoided, gray unicorn/hobgoblin killed. New optional cloak invisibility can help Big Room, but prior @-based parser fails, adapt cursor-based verified location and do not assume invisible vs all monsters. Before Big Room renewed G3/G7 assessment: crowd, no poison, no self-teleport, use cloak only if safe route/see-invis knowledge and cursor verified. Horn BUC uncertain; safe BUC/identify needed.",
@@ -1054,7 +1069,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Perform bounded boots test at exact Elbereth if Q remains remote; remove known low boots then wear j, verify exact effect; if harmful remove immediately. Restore protection/normal load. Subsequently reassess D10 with actual boots capability; invis ineffective against elves per source.",
+  "next_action": "Perform bounded D10 entry after explicit ready kit assessment, inspect arrival and decide route. If immediate safe space and isolated threat use displacement and tested jump, maintain verified rollback. If crowd/poison prevent safe advance retreat; consider safer TEMOV test without armor on guarded tile or other preparation rather than repeated retry.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2215,6 +2230,12 @@
       "observed_at": "2026-12-22T12:03:35.179Z",
       "turn": 14770,
       "summary": "T14765 invisible hero verified on exact cursor (21,16), one safe east step cursor (22,16) then west (21,16) and exact staircase read T14767. Returned displacement T14768, stowed invisibility T14769, renewed exact Elbereth. Source verified elves SEE_INVIS, no assumption invisible route. Extracted pair hiking boots j T14770 for bounded source-price test, HP90/91, Q22,12, no other local creature. No harmful change yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T12:05:35.402Z",
+      "turn": 14777,
+      "summary": "T14772 old low boots removed, T14774 +2 hiking boots worn exact inventory and AC−6; Q fled Elbereth. #jump target prompt confirmed, cancelled zero turns. Old low boots bagged T14775. Actual safe jump from (21,16) to (23,17) T14776, return to stairs (21,16) T14777 with exact Elbereth and Q fleeing. HP91/91, Pw15/15 XL8 St16 Satiated, unencumbered. New readiness, no poison resistance claim."
     }
   ],
   "model_metadata": {
