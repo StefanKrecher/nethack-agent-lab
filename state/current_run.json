@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 371,
+  "sequence": 372,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T12:12:10.503Z",
-  "checkpointed_at": "2026-12-22T12:12:10.503Z",
-  "base_revision": "065f999f4c874a46142390c959abf0b772e615be",
+  "status": "paused",
+  "observed_at": "2026-12-22T12:26:28.679Z",
+  "checkpointed_at": "2026-12-22T12:26:28.679Z",
+  "base_revision": "05e19d6cd82adcc8a28b1ce1f3704749605e9558",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,19 +20,19 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 14788,
-    "x": 21,
-    "y": 16
+    "turn": 14896,
+    "x": 57,
+    "y": 4
   },
   "stats": {
-    "hp": 85,
-    "hp_max": 91,
+    "hp": 93,
+    "hp_max": 96,
     "power": 15,
     "power_max": 15,
-    "ac": -6,
+    "ac": -7,
     "xl": 8,
-    "hunger": "Satiated T14756–14763; exact fresh forest centaur corpse 600 nutrition consumed, after prior unicorn 300 nutrition. St16 explicitly observed after exercising at T14756; no further food until hunger returns.",
-    "encumbrance": "Unencumbered T14722–14763",
+    "hunger": "Satiated T14862–14896; fresh Elvenking corpse 350 nutrition fully eaten T14862, no sleep resistance message. Do not eat until hunger returns.",
+    "encumbrance": "Unencumbered T14896",
     "gold": 0,
     "wisdom": 13
   },
@@ -46,7 +46,8 @@
     "Displacement from re-equipped uncursed cloak w T13831, exact message monsters have difficulty pinpointing location. Ring free action and teleport control directly confirmed worn left and right T13834. Source polyself.c adjabil changes level-based intrinsics on newman; XL7 still Valkyrie speed threshold, reverify; prior intrinsic fire/cold, telepathy not shown lost.",
     "Optional +0 noncursed cloak of invisibility in bag, exact tested T14627–29. This is not magic resistance. Wearing it removes @ player glyph, so do not use prior @-dependent normal-frame parser; verify actual visible terminal cursor against position (setup stationary then controlled single steps) before movement. Displacement w currently worn; invisibility may assist D10 transit after verified source, enemy visibility and suitable fallback.",
     "T14765–14767 optional invisibility equipped and D11 safe cursor navigation tested: DOM snapshot rendered cursor (21,16) on '<', east single (22,16) on '.', west (21,16), exact ':' staircase confirmed with invisible hero. Parser FI must verify true status/prompt/current cursor; not yet used near threats. T14768 displacement restored; invisibility bagged T14769. Source monst.c Woodland-elf, Green-elf, Grey-elf M1_SEE_INVIS; monmove.c set_apparxy unseen 1/3 correct position vs displaced 1/4, elves see invis, so invisibility NOT strategy against known elf group. Prefer displacement, do not claim cloak solves D10.",
-    "T14774 AC−6 from +2 hiking boots exact inventory; T14774 #jump prompt, T14776 actual jump x21,16→x23,17, T14777 actual jump back to x21,16; confirms extrinsic jumping. Source apply.c is_valid_jump_pos physical dist²≤9, target visible, path checked; jump uses walk_path/hurtle_jump then nomul(-1), hunger rnd25. Requires unencumbered, Str≥6, hunger>100, no wounded legs/grab/levitation. Not teleport, obstacle/monster can truncate path, no jumping adjacent to unknown danger. Do not equate 1 displayed turn with one action."
+    "T14774 AC−6 from +2 hiking boots exact inventory; T14774 #jump prompt, T14776 actual jump x21,16→x23,17, T14777 actual jump back to x21,16; confirms extrinsic jumping. Source apply.c is_valid_jump_pos physical dist²≤9, target visible, path checked; jump uses walk_path/hurtle_jump then nomul(-1), hunger rnd25. Requires unencumbered, Str≥6, hunger>100, no wounded legs/grab/levitation. Not teleport, obstacle/monster can truncate path, no jumping adjacent to unknown danger. Do not equate 1 displayed turn with one action.",
+    "T14792 actual apply h cured Conf after booze, confirming useful horn; curse absent by behavior and fresh-drop source. Cure chance not guaranteed first application, always verify. T14874 cursed ordinary +0 leather gloves worn, AC−7; prevents direct corpse contact stoning in applicable handling, not stone resistance. Rings currently locked under cursed gloves, prioritize remove curse; no damage or inability to move."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -116,14 +117,15 @@
       "appearance": "silver ring"
     },
     {
-      "letter": "j",
+      "letter": null,
       "identity": "jumping boots",
       "buc": null,
       "quantity": 0,
       "known_charges_spent": 4,
       "notes": "T7901 directed at known hidden snake (48,6); game showed exact Status Level 4 HP23(25) AC3, hiding, scared, slow, not carrying. Matches versioned WAN_PROBING. Known uncursed. Remaining charges unknown. Tactical observation, not escape. T8030 confirmed verified soldier Level6 HP40 AC3 and exact inventory via probing; no remaining charge count. T8069 selection of probing returned 'Nothing happens' before any direction confirmation; likely exhausted, never count as usable until positively tested/restored. | Dropped exhausted probing at D18 (11,13) T13714. | T14774 exact inventory +2 pair of hiking boots worn and AC−6. Source objects.c base50 and do_wear.c no speed auto-ID, #jump exact target prompt T14774; actual safe jump T14776 from (21,16) to (23,17) and return (21,16) T14777. Proven jumping capability; noncursed likely by generation, exact BUC unknown, no attempt to remove yet.",
-      "wear": "worn",
-      "enchantment": 2
+      "wear": null,
+      "enchantment": 2,
+      "prior_letter": "j"
     },
     {
       "letter": "r",
@@ -175,13 +177,13 @@
           "notes": "Owned seven candles paid to Izchak for 91; unlit and stored for invocation. Still need Candelabrum, Bell, Book, other readiness."
         },
         {
-          "identity": null,
+          "identity": "potion of booze",
           "appearance": "swirly potion",
           "buc": "uncursed",
-          "quantity": 1,
+          "quantity": 0,
           "shop_offer": 25,
           "inferred_base_price": 50,
-          "notes": "Exact Kabalebo sale offer under same attire; shop calibrated at half-base, not identity or BUC. Stored in bag T8373 to protect from freezing; future extraction slot unknown.",
+          "notes": "Exact Kabalebo sale offer under same attire; shop calibrated at half-base, not identity or BUC. Stored in bag T8373 to protect from freezing; future extraction slot unknown. | T14790 exact liquid fire and Conf, named booze, consumed. Controlled TEMOV test.",
           "prior_letter": "w"
         },
         {
@@ -235,10 +237,10 @@
         },
         {
           "identity": "leather gloves",
-          "quantity": 1,
+          "quantity": 0,
           "buc": null,
           "prior_letter": "i",
-          "notes": "From probable bones; selected stowed T9768; do not wear without BUC."
+          "notes": "From probable bones; selected stowed T9768; do not wear without BUC. | T14873 extracted, T14874 donned then attempted removal, exact cursed, +0, wearing; AC−7. Gloves lock access to worn rings until uncursed, not stone resistance."
         },
         {
           "identity": "cloak of displacement +0",
@@ -347,10 +349,10 @@
         },
         {
           "appearance": "scroll labeled TEMOV",
-          "identity": null,
+          "identity": "scroll of fire",
           "buc": null,
-          "quantity": 1,
-          "notes": "T13521 from tested box, T13522 stored, unknown. | T14555 exact Glenbeigh offer50 declined, own scroll recovered/rebagged T14557. Candidates include teleportation, destroy armor, magic mapping, detection, fire (confuse monster and scare already known), no blind read.",
+          "quantity": 0,
+          "notes": "T13521 from tested box, T13522 stored, unknown. | T14555 exact Glenbeigh offer50 declined, own scroll recovered/rebagged T14557. Candidates include teleportation, destroy armor, magic mapping, detection, fire (confuse monster and scare already known), no blind read. | T14791 read while Conf and confirmed fire resistance, exact 'Oh, look, what a pretty fire in your hands.' Consumed, no armor or HP harm. Source read.c SCR_FIRE.",
           "shop_offer": 50,
           "inferred_base_price": 100
         },
@@ -420,7 +422,7 @@
       "buc": null,
       "quantity": 1,
       "appearance": "violet gem",
-      "notes": "T13521 exact large box loot, outside bag, identity unknown. | T14394 thrown at blocking acid blob, missed, exact recovered T14399."
+      "notes": "T13521 exact large box loot, outside bag, identity unknown. | T14394 thrown at blocking acid blob, missed, exact recovered T14399. | T14846 thrown at Elvenking and recovered T14863, in quiver pouch, exact inventory T14874."
     },
     {
       "letter": "D",
@@ -512,8 +514,8 @@
       "appearance": "curved wand",
       "quantity": 1,
       "buc": "uncursed (source-proven remove curse while wielded; no cursed prefix in fully identified inventory T12258)",
-      "charges": 14,
-      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use."
+      "charges": 9,
+      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9)."
     },
     {
       "letter": "w",
@@ -558,12 +560,12 @@
       "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning. | T14087 exact 'Your lamp is now off.' | T14306 first observed 'Your lantern is getting dim'; 3.6.7 timeout.c warnings 150/100/50/25 fuel, exact threshold unknown; T14313 off. Reserve lamp in bag and 14-charge light wand. Use sparingly. | T14435 second observed dim warning. T14450 exact lamp off. First warning 14306 and source 150/100/50/25 fuel, threshold unknown. Reserve lamp in bag and 14-charge wand of light; use conservatively."
     },
     {
-      "letter": "e",
+      "letter": null,
       "identity": "orcish dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead. | T14393 and T14425 controlled throw; exact recovered T14399/T14432. | T14502 recovered dagger after succubus throw; at ready. | T14551 re-purchased for5 from shop after bee dagger throw; paid and directly verified. | T14572 recovered after ranged unicorn hit earlier; killed hobgoblin with dagger and recovered T14577. T14594 thrown NW at succubus, game confirmed hit, dagger now on floor x61,5 adjacent on observed map. Slot e was ornamental cope now bagged. | T14621 recovered, initially burdened; T14623 stowed 2 lizards, restored normal load. | D12 T14689 throw hit wererat, thrown back at hero and missed, recovered T14695, at ready.",
-      "wear": "at ready",
+      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead. | T14393 and T14425 controlled throw; exact recovered T14399/T14432. | T14502 recovered dagger after succubus throw; at ready. | T14551 re-purchased for5 from shop after bee dagger throw; paid and directly verified. | T14572 recovered after ranged unicorn hit earlier; killed hobgoblin with dagger and recovered T14577. T14594 thrown NW at succubus, game confirmed hit, dagger now on floor x61,5 adjacent on observed map. Slot e was ornamental cope now bagged. | T14621 recovered, initially burdened; T14623 stowed 2 lizards, restored normal load. | D12 T14689 throw hit wererat, thrown back at hero and missed, recovered T14695, at ready. | T14837 thrown in court; observed floor glyph, left due mob, at D11 court (64,18) approximate by observed throw. Not carried, do not claim recovered.",
+      "wear": null,
       "prior_letter": "e"
     },
     {
@@ -575,12 +577,13 @@
       "prior_letter": "m"
     },
     {
-      "letter": "s",
+      "letter": null,
       "identity": "apple",
       "quantity": 0,
       "buc": null,
       "notes": "Last direct inventory T14313 partly eaten apple; T14314→14343 resumed last bite, fell asleep then woke; actual remaining quantity uncertain until next exact inventory. Do not assume safe fruit.",
-      "appearance": "apple"
+      "appearance": "apple",
+      "prior_letter": "s"
     },
     {
       "letter": null,
@@ -628,14 +631,15 @@
       "notes": "T13305 bought from Glenbeigh D14 for80 gold, fully paid; exact separate inventory T13316. Unknown BUC, do not read before G4 or source-based risk assessment."
     },
     {
-      "letter": "u",
+      "letter": null,
       "identity": "knife",
       "appearance": "knife",
       "buc": null,
-      "quantity": 1,
-      "notes": "T13488 picked exact knife at D15 (51,10). T13619 threw knife hit cockatrice; T13622 select only knife from corpse pile, exact u at the ready, corpse untouched. | T14369 thrown at ape, T14391 exact picked up u at ready. | T14392 and T14426 controlled throw, exact retrieved T14400/T14432, now at ready. | T14470 acid blob corroded knife, retrieved T14476; thrown at succubus and recovered T14503. | T14551 re-purchased for5 from shop after thrown knife landed on shop floor; directly verified. | T14690 hit wererat, recovered T14698. No longer at ready; dagger e ready.",
+      "quantity": 0,
+      "notes": "T13488 picked exact knife at D15 (51,10). T13619 threw knife hit cockatrice; T13622 select only knife from corpse pile, exact u at the ready, corpse untouched. | T14369 thrown at ape, T14391 exact picked up u at ready. | T14392 and T14426 controlled throw, exact retrieved T14400/T14432, now at ready. | T14470 acid blob corroded knife, retrieved T14476; thrown at succubus and recovered T14503. | T14551 re-purchased for5 from shop after thrown knife landed on shop floor; directly verified. | T14690 hit wererat, recovered T14698. No longer at ready; dagger e ready. | T14837 thrown in court; observed floor glyph, left due mob, at D11 court (64,19) approximate by observed throw. Not carried, do not claim recovered.",
       "wear": null,
-      "erosion": "corroded"
+      "erosion": "corroded",
+      "prior_letter": "u"
     },
     {
       "letter": "h",
@@ -645,19 +649,47 @@
       "notes": "T14597 confirmed gray unicorn slain; T14600 directly picked up horn. BUC unknown; source 3.6.7 cursed horn can cause adverse symptoms so safe test/altar before emergency use; do not assume guaranteed cure. | T14788 exact 'Nothing happens' no adverse. mon.c make_corpse and mkobj.c TOOL_CLASS guarantee default noncursed fresh horn at generation; no subsequent curse event observed. apply.c uncursed horn can restore 0–3 troubles per use, repeated checks needed."
     },
     {
-      "letter": "k",
+      "letter": null,
       "identity": "potion of extra healing",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T14594 extracted remaining purchased potion from bag, ready. First h consumed T14593; no other known healing potion."
+      "notes": "T14594 extracted remaining purchased potion from bag, ready. First h consumed T14593; no other known healing potion. | Last known extra healing consumed T14845 HP75/91→96/96; no known healing potion currently. Prioritize resupply.",
+      "prior_letter": "k"
     },
     {
       "letter": "j",
       "appearance": "hiking boots",
-      "identity": null,
+      "identity": "jumping boots",
       "buc": null,
       "quantity": 1,
-      "notes": "T14770 direct extraction; price93 implies positive enchantment as described, test not yet performed."
+      "notes": "T14770 direct extraction; price93 implies positive enchantment as described, test not yet performed. | Exact +2 pair of hiking boots T14774 inventory, controlled real jumps T14776–77 and king fight retreat T14845. Still worn T14874, AC−7 with gloves.",
+      "enchantment": 2,
+      "wear": "worn"
+    },
+    {
+      "letter": "u",
+      "identity": "leather gloves",
+      "enchantment": 0,
+      "buc": "cursed",
+      "quantity": 1,
+      "wear": "worn",
+      "notes": "T14874 exact successful equip AC−7 then removal denied cursed, confirmed exact inventory. Ordinary gloves prevent contact petrification when applicable, not intrinsic stone resistance. Cannot change rings while cursed; keep both useful worn rings, seek remove curse."
+    },
+    {
+      "letter": "s",
+      "identity": "elven dagger",
+      "quantity": 1,
+      "buc": null,
+      "wear": null,
+      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court."
+    },
+    {
+      "letter": "m",
+      "identity": null,
+      "appearance": "yellowish brown gem",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T14799 picked up D11 x48,4; thrown to king and recovered T14863."
     }
   ],
   "identified_items": [
@@ -767,9 +799,20 @@
       "appearance": "hiking boots",
       "identity": "jumping boots +2",
       "evidence": "T14774 exact inventory +2, #jump gave targeting without movement; two actual jumps T14776–77 verified positions and HP, source apply.c physical jump."
+    },
+    {
+      "appearance": "swirly potion",
+      "identity": "potion of booze",
+      "evidence": "T14790 liquid fire and Conf, manually called booze."
+    },
+    {
+      "appearance": "TEMOV",
+      "identity": "scroll of fire",
+      "evidence": "T14791 deliberate confused read, exact pretty fire in hands with fire resistance, consumed."
     }
   ],
   "map_summary": [
+    "D11 new north shortcut (56,4) checked #untrap no traps, opened T14812; extends x55→54→53→52→51→50 row4 toward eastern room x45–48. T14896 native saved inside large east room (57,4), exact Elbereth, new open door x56,4 west. Known route west via x50,4 then south x50/48,y5–7 and x37,y7 through x36,5 room and x23,4 D12 down; verify brown pudding/ochre jelly/floating eye/Q each. D11 SE corridor x67,8→x67,9→x64,9 down x64,16 throne room x63..72,y17–19 (opulent), king isolated and killed T14848, 2 hobgoblins slain T14836/14888, 17+ other sleepers observed (rock troll (68,19), bugbears, gnomes, orcs including Uruk-hai), not engaged, no visible chest, 2 owned weapons left x64,18/19. Never assume cleared. G light 9 charges left, lantern OFF.",
     "D13 safe transit from down(33,17) through x32,18, x30,18 north x30,17→x26,14–10→x25,10→x22,10 up; peaceful gnome left. D12 T14687 down(27,19) wererat human farlook @32,18, two projectiles then two checked sword blows killed T14693 without harm or transformation; both projectiles recovered. D12 north route x32,18→x33,16→x34,15–13→x35,12→x36,11→x37,10–8→x46,8→x46,10→x43,11. Forest centaur isolated, peaceful dog avoided, two strikes killed T14718 HP84/91. Loot on x42,12 includes cursed lance/sword and standard armor, not collected; +40 gold, slime mold bagged and carrot stowed. Fresh corpse consumed T14756 health91 and St16, Satiated. Exact open vertical door x42,13 and x42,14→x40,15 up. D11 T14759 landed x23,4 with isolated Q(23,5); three single search actions HP90 after hit, prompt T14761, exact cursor to x21,16 actual T14762 HP88/91. Exact Elbereth and up stair read T14763; native save confirmed same EU signed-in Ensslin and Resume last save nh367-hdf.",
     "D13 ordinary down (33,17), exact T14675 arrival HP91/91 AC-4; Norn pleading, no visible foe. D14 return all routes verified via x60,5 south-west to x51,9 scare scroll left intact→west x45,9 then x45,10 west x44,10→x43,10 bypass pit via x43,9 x42,8 x41,7 then north room row7 and x31,9→x30–22 y9→x17,7→x16,7 south→x10,9→x10,3→D14 up x7,3. Peaceful gnome king verified. D13 known route to up (22,10) via x32,18 x31,18/17→x30,17 x29,16 x28,15 x27,15 x26,y14..10 x25,10 west.",
     "D14 full east transit T14542: central north path around pit (42,10), ward (45,9), possible scare monster scroll VAS CORP BET MANI remains FLOOR x51,9 (succubus and hobgoblin turned to flee upon stepping, no inscription, not identified by game, do not pick until verified reason). Succubus and hobgoblin evaded, gray unicorn hostile miss at displaced image, cornered route out east x63,6 down x63→64,12 to x64,16→x67,16→x71,15→x72,15→73,15 north x73,8 west x70,8 north x70,4. Statue of floating eye at (70,14) exact farlook. Lizard corpse recovered at (69,15). Glenbeigh peaceful shopkeeper verified; three killer bees block optional trade.",
@@ -938,6 +981,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T14896 native saved D11 (57,4) NE room, HP93/96 AC−7 XL8 St16 Satiated unencumbered, exact dust Elbereth, no visible threat. Last extra healing consumed, NO known healing potions; horn only cures statuses, not HP. Cursed +0 leather gloves worn and locked, rings free action/telecontrol remain correctly worn. No poison/stone/MR/reflection or self-teleport. D10 no retry until material new bypass; two elves killed and crowd near stairs still blocks. D11 throne room rock troll, bugbears, many hobgoblins, hostile gnomes/wizard, Uruk-hai still asleep last; king killed, 2 hobgoblins killed; old knife/dagger floor y18/19 left, not worth risking crowd. No known need to enter court. Elvenking corpse eaten, no sleep resistance message. Brown pudding last x48,7, avoid melee and protect valuable sword/iron; use new northern bypass x56,4→x50,4, recheck actual state; floating eye last x49,7, Free action confirmed. New spellbook copper x59,4 not carried, BUC unknown/Int9 don't read blindly.",
     "D10 ward strategy eliminated second Woodland-elf T14782 at full HP, exact ward readback scuffed after attack; re-engrave exact, orc captains and water nymph explicitly fled. Third elf adjacent (57,17), bee at56,18, wraith56,17, orcs two adjacent and growing crowd. After bounded observations last elf hit HP85/91, G8 rollback D11 T14787 exact ward; no poison/theft/drain. Do NOT repeat D10 entry without materially new bypass resource. Unicorn horn source-based BUC now strong: fresh gray unicorn corpse created horn via mon.c mksobj_at(UNICORN_HORN,...,TRUE,FALSE); mkobj.c TOOL_CLASS no blessing/cursing case for unicorn horn (initialized zero), no curse event since acquisition. Actual T14788 use h yielded 'Nothing happens' at normal status, no adverse. Uncursed inferred not formal game ID; can restore attr/status with probabilistic repeats, not a guaranteed emergency instant cure.",
     "D10 T14777–79: one adjacent Woodland-elf killed in two individually verified sword hits, second adjacent Woodland-elf wounded one hit. HP91/91 throughout. G8 triggered retreat when nymph54,14 distance4 and bee53,16 distance5, wraith50,17; native descent to D11 (21,16) T14780 HP91/91, exact Elbereth. New source-verified plan, not blind retry: mon.c setmangry only penalizes hypocritical attacks from Elbereth if target onscary or peaceful; monmove.c onscary explicitly excludes S_HUMAN (elves). Therefore exact Elbereth on D10 down stair can protect against orc captain, killer bee, nymph, wraith while attacking only known hostile elves that ignore it. Verify inscription after every attack, do not attack vulnerable monsters from ward, do not rely on ward until exact readback and observed flight, retreat immediately on malformed ward + close poison/theft/drain or HP fall; no advance away from down until local crowd cleared. If ward approach fails, stop repeating and pursue different prep.",
     "D10 bounded reconnaissance G3: actual arrival exact down (58,18), HP91/91 AC−6, Satiated, no damage, immediate known D11 rollback. G2/G7 FAIL for leaving stair west/north: Woodland-elves at 57,18 adjacent, 56,18 and 56,16 (confirmed farlook) and orc-captain at57,17 adjacent plus 54,16; killer bee49,16, wraith48,16, gecko52,16. Other distant monsters. Elves see invis and ignore Elbereth. G2 conditional one defensive attack on adjacent single elf from actual stair with +6 expert sword, full HP, monitor every attack; if meaningful HP loss (<80), poison/stone/drain threat within4, new troop adjacency or reduced clear rollback, immediately take down stair. Avoid optional leave of anchor. No assumption one strike kills or that foes cannot follow. If unable to safely reduce crowd, retreat and develop alternate way across/level teleport test; no repeated reckless retries.",
@@ -1072,7 +1116,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Investigate controlled TEMOV bypass before any D10 retry. Source-confirmed base100 TEMOV excludes same-run known confusion/scare, candidate destroy armor, teleportation, gold/food detection, magic mapping, fire. Confusion makes destroy armor alter erosionproof without destruction; fire under innate Fire_resistance safe; teleport while confused level tele with worn control ring (choose D9 or known safe shallower depth if prompted; verify arrival). Uncursed swirly potion base50 (booze, sickness, fruit juice, see invisible) controlled test only on full armor exact ward; if booze confuses, use extracted TEMOV while confused, all armor preserved. If sickness source max10 HP and −3..6 attribute, immediately use fresh noncursed horn to restore via checked actions; if other outcome, no blind TEMOV read with valuable armor. Avoid uncertain curse/teleport prompt. Keep k healing available. Do not incur purposeless risk, alternate safe exploration if unable.",
+  "next_action": "Authorized continuation restore exact T14896 D11 NE room (57,4), read runtime+CI and verify live. No new blind D10 attempt. Use new north shortcut to bypass brown pudding and traverse known west→D11 down→D12 potion shop, seek known healing and price-identify brilliant blue/other items; find remove curse XOR OTA, poison resistance from source-safe corpse, altar or teleport resource. Explore safely for missing capabilities rather than repeating optional court. Retain AC−7/+6 sword/jumps, h horn inferred uncursed with verified actual cure, 2 lizards ready plus 2 bagged. No healing potion currently. Stop before hostile crowd or major gate if resources not ready.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2257,6 +2301,12 @@
       "observed_at": "2026-12-22T12:12:10.503Z",
       "turn": 14788,
       "summary": "D10 second operation: exact Elbereth T14781; wounded Woodland-elf slain T14782, no damage, dust scuffed on reread. Rewrote exact; orc captains and water nymph turned to flee. Third elf adjacent, poison bee two away, wraith two, other crowd; no safe attack with ward scuff risk. T14787 elf hit HP85; returned D11(21,16) same turn exact Elbereth. T14788 actual apply h unicorn horn 'Nothing happens' no adverse; fresh-drop source confirms noncursed by generation absent curse event. No further D10 retry until actual new capability."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T12:26:28.679Z",
+      "turn": 14896,
+      "summary": "T14790 uncursed swirly potion exact booze/Conf; TEMOV tested while Conf T14791 actual scroll of fire pale hands, fire resistance prevented harm; h horn cured Conf T14792. Evaded ochre jelly using verified jump, fifth controlled quantum teleport to known D11 east room (47,5) T14796. Gem picked up; new safe north shortcut door x56,4 checked and opened. D11 SE court corridor illuminated; hobgoblin killed ranged, Elvenking isolated via knife hit, two rounds damage HP74, jumped back T14845, used remaining extra healing maxHP96, gem hit, two further sword blows killed T14848. Fresh corpse consumed T14862 (no sleep-resistance message); recovered both gems and elven dagger; court entrance revealed 17+ sleepers incl rock troll/bugbears/orcs/gnomes, no further advance. Original dagger/knife left floor. Leather gloves worn T14874 AC−7, removal denied cursed, exact inventory G0:9 no healing, a +6, j +2 boots, free action r & control p. Another isolated hobgoblin killed T14888 and new s dagger retrieved. T14896 D11(57,4) HP93/96, exact dust Elbereth, Satiated, unburdened. Native save confirmed signed-in EU Ensslin Resume last save nh367-hdf, no turn after."
     }
   ],
   "model_metadata": {
