@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 509,
+  "sequence": 510,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T20:39:35.440Z",
-  "checkpointed_at": "2026-12-22T20:39:35.440Z",
-  "base_revision": "a75445cf0d7598bc9704651c1fcb363120cf8eef",
+  "observed_at": "2026-12-22T20:43:33.530Z",
+  "checkpointed_at": "2026-12-22T20:43:33.530Z",
+  "base_revision": "93bc05dbe69d88fde4482cb64d4cedfe01e55cb3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 19009,
-    "x": 33,
-    "y": 17
+    "turn": 19056,
+    "x": 54,
+    "y": 7
   },
   "stats": {
-    "hp": 116,
+    "hp": 120,
     "hp_max": 120,
     "power": 21,
     "power_max": 21,
@@ -388,9 +388,9 @@
         },
         {
           "identity": "candles",
-          "quantity": 5,
+          "quantity": 4,
           "buc": null,
-          "notes": "T13713 bagged separately, reserve distinct from earlier 7."
+          "notes": "T13713 bagged separately, reserve distinct from earlier 7. | T19017 one of total12 merged candles extracted, 11 remaining bagged, seven invocation reserved."
         },
         {
           "identity": "potion of extra healing",
@@ -674,9 +674,9 @@
         },
         {
           "identity": "C-ration",
-          "quantity": 2,
+          "quantity": 1,
           "buc": null,
-          "notes": "T18405 from soldier loot, T18406 exact stowed. | T18514 one removed and consumed, normal hunger."
+          "notes": "T18405 from soldier loot, T18406 exact stowed. | T18514 one removed and consumed, normal hunger. | T19017 exact one extracted, T19018 consumed, one remains in bag."
         },
         {
           "identity": "K-ration",
@@ -847,7 +847,7 @@
       "appearance": "lamp",
       "buc": null,
       "quantity": 1,
-      "notes": "The tested reserve M again external after verified extraction T11914, unlit. Estimated ~8 fuel ticks, previous T11705 turn off. Only portable light known usable. Kept apart from i cancellation as appropriate; no wand put in bag. | T19003 exact uncursed extracted, T19006 ON, fuel unknown."
+      "notes": "The tested reserve M again external after verified extraction T11914, unlit. Estimated ~8 fuel ticks, previous T11705 turn off. Only portable light known usable. Kept apart from i cancellation as appropriate; no wand put in bag. | T19003 exact uncursed extracted, T19006 ON, fuel unknown. | T19014 lamp went out, exhausted fuel. Not reliable until refilled."
     },
     {
       "letter": null,
@@ -1268,6 +1268,13 @@
       "buc": "uncursed",
       "wear": "on left hand",
       "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action."
+    },
+    {
+      "letter": "H",
+      "identity": "candle",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T19017 exact one candle extracted from merged12, T19019 lit brightly, currently ON, fuel/BUC/type unknown. 11 bagged, 7 invocation reserved. Do not light whole stack or use reserved invocation stock."
     }
   ],
   "identified_items": [
@@ -1445,6 +1452,7 @@
     }
   ],
   "map_summary": [
+    "D13 T19010–56 north corridor from down room x33,16→x33,14→x35,14..10; M lamp exhausted T19014, ward (35,12), one C-ration consumed and one candle H of 12 lit T19019, 11 bagged. Telepathy T19023 no T visible, W still NE and garters behind. Prior troll room (35,9) now safe passage. Old x43,7 deadend 10 more searches nothing. Crucial alternative hidden door (42,5) found T19040 from (41,6) after systematic wall sweep with +6 Excalibur auto search. Four negative #untrap checks, door opened no injury T19046. East corridor y5 x43..48→(48,6)→x49..54,y6→(54,7) actual Morgue entrance. Isolated fire ant hit but zero HP due fire resistance, one Excalibur blow kill. Actual adjacent room floor (55,7); visible W (57,6),(60,6),(62,6), Z (59,5),(61,5),(59,6),(61,6), kobold mummy previously (55,7)/(56,7) now out of view. Full HP120/120, no stone/sleep/shock/free action/MR/reflection. Do not enter blindly, narrow corridor west return known to D13 up via new door and shortcut.",
     "D13 T18967–19009 safe recovery on down(33,17), exact ward reverified. Ring regeneration acquired/worn, three separate snake observations (two killed, two other garter snakes remained after last corpse). HP116/120, hunger normal after corpse, no ailments. M oil lamp ON, J near exhausted OFF. No new depth or quest progress.",
     "D13 T18944–67: s last charge east from (44,15) opened # through (49,15) only; adjacent north/south/east exact stone, actual deadend. 52 gold at (49,15) acquired but troll pursued down straight corridor; repeated lightning cost HP and destroyed f slow and r free action. Full heal, regular heal and extra heal used; at x47,15 T approached adjacent x46, two Excalibur hits killed T18953. Selective b lightning acquired T18955, corpse remains x46, may revive, 2 slime molds left. Retreated west through x44,15→x42,15→x41,16..17→x37..33,y17. Current (33,17) known down, HP75/120, clear visible area, no harmful status.",
     "D13 T18909–44 alternate southern route x22,10→x26,y10–15→x29,16→x33,17 down room→x37..41,y17→(41,16),(42,16),(42,15),(43,15),(44,15) dead end. 10 checked searches no passage; previous 16 too. J lamp flicker and OFF, exact dust ward. Telepathy T18943 identified actual troll (37,17) behind return path and fire ant (47,5), W cluster unchanged. Towel removed sight clear. HP107, no direct threat adjacent.",
@@ -1722,6 +1730,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G7/G2: actual Morgue access newly found via upper secret door, seven W previously telepathy, three direct wraiths earlier, new visible W/Z and kobold mummy. Current (54,7) on corridor, full HP, H candle ON, no hunger. Lure one confirmed wraith at a time through corridor and to D12, not deliberately face multiple or Nazgul (sleep breath) / other W class or unidentified Z. Need full identity/geometry scout before crossing (55,7) into room, retreat to x54,6 and west if crowd approaches. No armed T seen during fresh nearby telepathy, corpse at southeast may revive but disarmed. Source detect.c dosearch0 Excalibur +6 effective fund cap5, hidden door chance rnl(2), systematic sweep discovered x42,5 instead of risky digging. No further speculative digging. Free action lost; do not fight paralysis monsters, particularly floating eye.",
     "G5 PASS stabilization: D13 down (33,17) exact dust ward; uncursed regeneration f worn empty left and +1HP/world turn, recovery from75 to116. Two garter snakes isolated and killed without damage; two others at (31,18),(32,18) individually telepathic/farlook exact garter, one fled ward. Source monst.c speed8, bite1d2, nutrition60; T19009 ate fresh actual corpse on ward, random rotten food but hunger normal and no status. Never assume safe nutrition = no rotten risk. 2 C-rations bagged remain. Lamp M extracted/ON, J near depleted OFF. Direct T18967 inventory d cancellation0:5, s0:0, p teleport control, y healing and Excalibur+6/armor/lizard confirmed intact. Stowed s0/b lightning unknown charges and 52 coins. G2 resume low-risk route only, no free action/sleep/shock/MR/reflection/stone resistance. T corpse x46,15 may revive but lightning wand removed, do not linger or fight optional.",
     "G8 major emergency resolved at T18953: lateral digging opened ONLY deadend x49,15, not eastern room. Greedy 52 gold pickup T18949 while unknown armed troll at x43 straight line triggered 29 HP lightning+blindness and destroyed slow wand; preventable. Full healing w restored120/120 and sight. Jump failed in dark (no turn). Subsequent steps exposed double-bouncing lightning, 52 HP then another42 HP and destruction of ring of free action; minimum40/120. Used known healing z then extracted exact extra healing i and regular healing y in one action; i drunk HP40→70, sight restored. T moved adjacent (46,15), two deliberate checked Excalibur blows killed T18953, no further HP loss. T18955 directly took exact b wand of lightning from corpse pile; corpse stays (46,15) may revive but disarmed. Withdrew behind turns to D13 down(33,17) HP75/120, normal sight/hunger/load. All remaining heal potion y ready, BUC unknown. No free action, d cancellation must verify post-hit inventory; no digging charges; prioritize stability, regain protections. Do not revisit deadend, do not rely on new wand until individual charge/BUC and ray geometry checked. G8 exception urgent healing/extraction/combat necessary to avoid imminent death. G6 after-action analysis: lateral digging can increase risk by creating long straight firing corridor, verify coverage/escape; never equate dig range with connection or stop for loot when invisible/distant pursuer can move-shoot. Source muse.c and monmove.c: ranged attacks possible same monster turn as movement, dark corridor does not ensure separation.",
     "G2/G6/G8: D13 alternate southeast deadend (44,15) reached safely, repeated 10 searches no opening (prior 16). Exact ward T18943, full sight T18944. Telepathy T18943 actual troll (37,17) on sole west return route, exact ID, assume armed with lightning from prior unless disproved; no shock/reflection. Fire ant (47,5), previously seen at (51,15), resistant to fire but hero also fire resistant, W cluster still NE. Source 3.6.7 muse.c find_offensive requires orthogonal/diagonal lined_up and charged wand; cancellation doesn't disable carried wand. At deadend troll 7 tiles behind with bends, no immediate line; no blind melee. G6 PASS conditional for using last s digging (0:1) east from (44,15) to create lateral path away from approaching dangerous troll and possibly connect east accessible region previously observed ant; source dig.c zap_dig digdepth rn1(18,8), ordinary rock may_dig, no guarantee connects across hidden terrain, possible door/wall effects. Compare alternative down hole: one-way random D14 landing; west path blocked by T with known lightning, higher immediate risk. Spending last charge justified by actual retreat obstruction, not optional shortcut or depth ambition. Verify fresh screen and exact west distance, one charge, no self/down accidental, stop on any uncertain prompt, then assess resulting corridor; if no path need safe ward retreat/alternate. w/z healing ready, HP107/116, exact ward and normal status. No blind advance into revealed hostile.",
@@ -1969,7 +1978,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Acquire quest-ready XL14 via controlled wraith opportunities discovered D13 and verified gain-level potion (BUC pending), protect character against armed troll/lightning and acquire needed MR/reflection/shock/water-crossing, then legitimate quest/Medusa/Castle gates. No premature entry.",
-  "next_action": "Reverify eating completed and current live frame. Avoid low-value snake group, use north route from D13 down to previously explored north room cautiously (armed troll slain/disarmed; not assumed absent). Seek eastern route with fresh light M and bounded search, or safer progression toward known D14 if access blocked. Do not enter morgue blindly or approach unknown multiple W; verify exact identities and lure feasibility. Take opportunity to use regeneration while tracking food and maintain safe retreat. No free action, only healing y and d cancellation ready.",
+  "next_action": "Stay outside morgue room. On safe corridor verify immediate threat geometry, if needed ward then short towel scout (remove before moving); directly identify W species near entrance and relevant other monsters. Lure confirmed isolated wraith to D12 via mapped west route and ordinary up if actual safe follower; no ward on final lure if it causes flight. Use health/regeneration and not risk Nazgul or crowds. If unsafe, retreat, plan alternatives. One C-ration bagged; monitor hunger/illumination.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3982,6 +3991,12 @@
       "observed_at": "2026-12-22T20:39:35.440Z",
       "turn": 19009,
       "summary": "Actual D13 (33,17), HP116/120, normal hunger, no status; regen ring on left, M ON, J OFF. d 0:5 and p verified; s/b stowed, all 52 gold bagged. Exact two garter snakes last observed at (31,18),(32,18)."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T20:43:33.530Z",
+      "turn": 19056,
+      "summary": "Actual D13 (54,7), HP120/120, normal hunger/load, H single candle ON. Found/opened secret x42,5, mapped route to morgue entrance, fire ant killed with no HP loss; visible W/Z, room not entered. Exact 11 candles bagged, 1 C-ration remains."
     }
   ],
   "model_metadata": {
