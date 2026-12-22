@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 524,
+  "sequence": 525,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:33:30.333Z",
-  "checkpointed_at": "2026-12-22T21:33:30.333Z",
-  "base_revision": "c5a9a47272676c8f742890c9609e990dedfe5756",
+  "observed_at": "2026-12-22T21:34:24.289Z",
+  "checkpointed_at": "2026-12-22T21:34:24.289Z",
+  "base_revision": "c0f14a1fffae3e50318146263d4a8321c9123b7b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -21,7 +21,7 @@
     "dungeon_level": 11,
     "max_dungeon_level": 21,
     "turn": 19806,
-    "x": 21,
+    "x": 22,
     "y": 15
   },
   "stats": {
@@ -1778,6 +1778,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G0 correction: post-consumption frame initially parsed (21,15); subsequent stable AX and posCursor prove actual T19806 D11(22,15), no added turn. Hill orc at25,15 exact farlook. No input after correction except read-only look.",
     "T19806 G7: Big Room ascent D10(58,18) conditional with exact retreat; ordinary W at50,17, cockatrice49,11 and crowd far. Controlled single action waiting at D10 stair, when W adjacent T19802 stepped downstairs before other foes closed. D11 W arrived on up stair, moved off to21,15, two Excalibur blows killed T19805; exact fresh corpse consumed T19806, level14 confirmed. 148/148 HP. Hero no longer on stair, new orc o x24,15 investigate. E projectile fell short D10, not recovered.",
     "G0 PASS T19777 exact original EU Ensslin launcher r [nh367-hdf] restored 3.6.7-1 D12(42,12) HP141/141 XL13 and exact Elbereth. Prior runtime HEAD and validate green verified. Local tool runtime restarted before write; re-read actual main control + exact runtime, no change or game action, confirmed live state.",
     "T19777 native S and exact launcher logged Ensslin r [nh367-hdf] confirmed, room corridor safe, (42,12) exact Elbereth. Known distant leprechaun (41,15), peaceful dog north, dwarf lord south; old pile at42,12 contains cursed gear, no pickup. k snuffed, short; b/H old short OFF. No input after native save.",
@@ -4143,6 +4144,12 @@
       "observed_at": "2026-12-22T21:33:30.333Z",
       "turn": 19806,
       "summary": "D12 upstairs to D11, Q zapped self steel wand and vanished, no damage. D11 up exact Elbereth. D10 conditional ascent T19794, exact W50,17 via farlook, cockatrice49,11 and rabid rat48,16, elf47,11; no adjacent threat, stair retreat. Confirmed W moved adjacent T19802, descended before critical foes approach. D11 W moved from stair21,16→21,15, killed off stair at T19805; exact corpse eaten T19806, Welcome to experience level 14. D11(21,15) HP148/148 Pw37/37 AC−6, normal load/hunger."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:34:24.289Z",
+      "turn": 19806,
+      "summary": "Stable frame and actual cursor both (22,15); previous coordinate estimate (21,15) corrected before gameplay. XL14 HP148/148, no changes. Hill orc (25,15) exact."
     }
   ],
   "model_metadata": {
