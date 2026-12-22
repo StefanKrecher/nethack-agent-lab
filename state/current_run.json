@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 523,
+  "sequence": 524,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:30:46.857Z",
-  "checkpointed_at": "2026-12-22T21:30:46.857Z",
-  "base_revision": "4ab791c324da1d7fbe0303199f610a5c11ec5021",
+  "observed_at": "2026-12-22T21:33:30.333Z",
+  "checkpointed_at": "2026-12-22T21:33:30.333Z",
+  "base_revision": "c5a9a47272676c8f742890c9609e990dedfe5756",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,25 +18,24 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 12,
+    "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 19777,
-    "x": 42,
-    "y": 12
+    "turn": 19806,
+    "x": 21,
+    "y": 15
   },
   "stats": {
-    "hp": 141,
-    "hp_max": 141,
-    "power": 31,
-    "power_max": 31,
+    "hp": 148,
+    "hp_max": 148,
+    "power": 37,
+    "power_max": 37,
     "ac": -6,
-    "xl": 13,
+    "xl": 14,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 0,
     "wisdom": 16,
-    "strength": 25,
-    "experience_points": 75209
+    "strength": 25
   },
   "confirmed_protections": [
     "T18969 uncursed ring of regeneration on LEFT, HP+1 per world turn demonstrably; free action ring destroyed by T18951 lightning, no current free-action protection. Right teleport control remains directly verified T18967.",
@@ -1779,6 +1778,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T19806 G7: Big Room ascent D10(58,18) conditional with exact retreat; ordinary W at50,17, cockatrice49,11 and crowd far. Controlled single action waiting at D10 stair, when W adjacent T19802 stepped downstairs before other foes closed. D11 W arrived on up stair, moved off to21,15, two Excalibur blows killed T19805; exact fresh corpse consumed T19806, level14 confirmed. 148/148 HP. Hero no longer on stair, new orc o x24,15 investigate. E projectile fell short D10, not recovered.",
     "G0 PASS T19777 exact original EU Ensslin launcher r [nh367-hdf] restored 3.6.7-1 D12(42,12) HP141/141 XL13 and exact Elbereth. Prior runtime HEAD and validate green verified. Local tool runtime restarted before write; re-read actual main control + exact runtime, no change or game action, confirmed live state.",
     "T19777 native S and exact launcher logged Ensslin r [nh367-hdf] confirmed, room corridor safe, (42,12) exact Elbereth. Known distant leprechaun (41,15), peaceful dog north, dwarf lord south; old pile at42,12 contains cursed gear, no pickup. k snuffed, short; b/H old short OFF. No input after native save.",
     "T19748 G5: last successful prayer now T19748, no ordinary food reserve (3 bagged+1 exterior lizards); do not rely on another prayer soon. Wraith hunt 7 transported & killed, 2 corpses, 3rd level via blessed GL. Actual XP75209 of 80000. W returned while looting, second lure and one strike away from stair T19704 no corpse. Both morgue boxes empty of useful items, spare enchant weapon and restore ability left. d0:4; k OFF,8 candles bagged incl7 reserve.",
@@ -2039,8 +2039,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Acquire final 4791 XP (current exact 75209, XL14 threshold80000) or another gain-level/Wraith corpse. All seven original morgue W defeated on D12; no extra level from last. Food now restored by verified prayer, seek sustainable supply and MR/reflection/shock/water crossing.",
-  "next_action": "Resume original EU r only, verify T19777 D12(42,12), HP141/141 XL13 AC−6 exact Elbereth. k partly used, OFF (short at19775), b/H short off; 8 bagged candles (7 reserve). Move south through known door(42,13) then 42,14 and toward up(40,15); exact leprechaun last (41,15) avoid, no loose gold. Prior prayer T19748 successful, nutrition normal ~installed 900 minus29 turns, no ordinary food reserve. Consider D12–13 or shallower XP/resource opportunities; remaining 4791XP or gain-level/corpse, no quest before XL14. No blind new combat or descent. Goal MR/reflection/shock and water crossing.",
+  "objective": "XL14 attained. Find and enter Valkyrie quest portal on D13 after specific source-based readiness assessment; quest artifact Orb of Fate is major defense capability. Obtain reliable levitation/water crossing, fire protection already intrinsic, adequate food and escape; verify alignment with leader. No premature Medusa/Castle.",
+  "next_action": "D11(21,15), XL14 HP148/148, o appeared at24,15 after eating, identify before action. Return via D11 down(23,4) and D12→D13, find actual quest portal after reading 3.6.7 quest layout/source. E dagger thrown short on D10 at54,17, left amid dangerous crowd, do not return solely for it. No food reserve, prior prayer T19748; hunger normal.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4137,6 +4137,12 @@
       "observed_at": "2026-12-22T21:30:46.857Z",
       "turn": 19777,
       "summary": "Native r restored same Ensslin dwarven Valkyrie, 3.6.7-1, D12(42,12), HP141/141 Pw31/31 AC−6 XL13, exact Elbereth and no ailments; repeated observation confirms same state after local tool reset."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:33:30.333Z",
+      "turn": 19806,
+      "summary": "D12 upstairs to D11, Q zapped self steel wand and vanished, no damage. D11 up exact Elbereth. D10 conditional ascent T19794, exact W50,17 via farlook, cockatrice49,11 and rabid rat48,16, elf47,11; no adjacent threat, stair retreat. Confirmed W moved adjacent T19802, descended before critical foes approach. D11 W moved from stair21,16→21,15, killed off stair at T19805; exact corpse eaten T19806, Welcome to experience level 14. D11(21,15) HP148/148 Pw37/37 AC−6, normal load/hunger."
     }
   ],
   "model_metadata": {
