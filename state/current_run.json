@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 249,
+  "sequence": 250,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:46:07.746Z",
-  "checkpointed_at": "2026-12-22T01:46:07.746Z",
-  "base_revision": "161eabc91080fa94c0806a8cb49f63ee754b2813",
+  "observed_at": "2026-12-22T01:47:10.911Z",
+  "checkpointed_at": "2026-12-22T01:47:10.911Z",
+  "base_revision": "a627198df2d1e57e6a665b5a2341029e049b1f38",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 15,
-    "turn": 11262,
+    "turn": 11268,
     "x": 61,
-    "y": 6
+    "y": 7
   },
   "stats": {
-    "hp": 76,
+    "hp": 78,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "normal; second ration extracted and finished T10985; one ration plus 13 apples remain in bag, eight carrots carried as last known",
+    "hunger": "normal; consumed one fresh level-15 jaguar corpse T11266, rotten food message; actual nutrition gained unknown. Remaining one ration and 13 apples in bag as last verified, eight carrots carried as last verified.",
     "encumbrance": "unburdened confirmed after ration",
     "gold": 98
   },
@@ -438,6 +438,7 @@
     }
   ],
   "map_summary": [
+    "At D15 (61,7) T11263 exact floor list yeti+jaguar corpses. With local approach empty chose one fresh non-poisonous smaller jaguar, declined yeti; exact 'Blecch! Rotten food!' and Conf despite four elapsed turns at most. Stopped directional moves and checked each stationary search until exact 'You feel less confused now' and cleared status at T11268, HP78. Yeti corpse not eaten; do not rely on freshness alone to exclude short random adverse effects.",
     "D15 both western followers separated by narrow (61,7) doorway. From upstairs (62,6) sigil Y approached, first hit used final active confuse-monster charge (exact hands stopped glowing), yeti visibly confused withdrew, player did not chase. Jaguar appeared later, three checked strikes from inside at (61,6): HP88→86→81→82, exact kill T11260. Yeti reappeared alone in same doorway (jaguar blocked approach before kill); three checked followup attacks, exact kill T11262 HP76/88, still in safe corner with upstairs immediately east and no new threat in visible radius. Neither corpse made a claim yet. Total fight did not move onto chest/through doorway.",
     "D15 west-linked chasm fight T11244–11247: farlook giant zombie, jaguar and yeti individually. Wait two checked single actions on safe known up; confused zombie visibly blocked the only doorway at (61,7), then moved to (61,6); four controlled attacks from (62,6) gave exact 'You destroy the giant zombie!' HP88 throughout. Jaguar dropped out of view, not presumed slain; yeti moved (59,9)→(60,8).",
     "Current D15 reentry (62,6) T11243 full HP, visible Z (60,8), old boulder (63,8), no movement off landing. D14 east no longer needed: exact water elemental kill at T11206 without damage from D14 (44,10); straw golem fell in D14 (42,10) pit, bypassed north. Gray unicorn alive at last observation. D14 (51,9) scare scroll left on floor; dust ward (10,9) scuffed E|bereth, not relied on. D14 (5,15) down reconfirmed before descent.",
@@ -581,7 +582,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve original Attempt 24 and scout the western D15 route with checked single actions; no active pet. Seek verified escape and stronger defenses; avoid grouped barracks.",
-  "next_action": "D15 (61,6) inside room, fixed trap on chest below known (do not open), ordinary up (62,6) immediately east, HP76/88 now. Examine actual postfight nearby glyphs and stay in mapped room to regain health by productive safe searches or verified nutrition if Hungry; do not make a corpse/eating assumption from '%' or enter barracks. Later recheck route west south through (61,7).",
+  "next_action": "D15 doorway (61,7), 78/88, recovered immediately from short Conf; verified no enemy in visible radius except ordinary boulder 63,8. Back N to mapped room and nearby up as needed, or do productive bounded safe checks toward west after full recovery. No second corpse meal. Current lower room with group remains off limits.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1034,6 +1035,12 @@
       "observed_at": "2026-12-22T01:46:07.746Z",
       "turn": 11262,
       "summary": "G2/G8: 3.6.7 monst.c confirms jaguar and yeti speed15 physical 1d4+1d4+1d8 and 1d6+1d6+1d4 respectively. No move into contested corridor. On stairs one yeti hit exact final red hand glow and confusion; did not pursue. At (61,6) inside room fought jaguar and yeti one enemy at a time through blocked south doorway; after every strike verified HP/status and left clear east stair. Exact jaguar kill T11260 then yeti kill T11262. HP76/88 with no shown ailment and no new glyph close aside from known boulder. Unchecked attack batches and frontal barracks advance avoided. Native save not yet sent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:47:10.911Z",
+      "turn": 11268,
+      "summary": "G4/G5/G8: source 3.6.7 monst.c jaguar nonpoisonous with no special corpse flag; eat.c NOT_HUNGRY h<=1000, jaguar raw +300 below 1500/2000 fullness/choke thresholds, exact T11260 death and T11263 corpse listing. Empty tight approach, bounded intended meal. Declined yeti then exact jaguar ate completed T11266, nevertheless rotten-food transient light head and Conf. No movement while confused; four checked stationary searches, no harm and exact less confused at T11268, HP78/88. No immunity/cure added, no move after status recovery before checkpoint."
     }
   ],
   "model_metadata": {
