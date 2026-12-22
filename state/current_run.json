@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 472,
+  "sequence": 473,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T18:13:20.787Z",
-  "checkpointed_at": "2026-12-22T18:13:20.787Z",
-  "base_revision": "d04a7777c3277fef68fd70127c8992a6111b4464",
+  "observed_at": "2026-12-22T18:15:02.180Z",
+  "checkpointed_at": "2026-12-22T18:15:02.180Z",
+  "base_revision": "125346d4d22f0e259b8463c6277e1eb186ecaacd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 18154,
+    "turn": 18159,
     "x": 30,
     "y": 15
   },
@@ -71,11 +71,11 @@
       "letter": "a",
       "identity": "long sword",
       "enchantment": 6,
-      "buc": null,
+      "buc": "cursed",
       "quantity": 1,
       "wear": "wielded",
       "skill": "Expert: explicit 'You are now most skilled in long sword.' at T7325",
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged."
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged. | T18155–59 first fountain: rust, further rust, complete rust, chill, then curse (actual inventory cursed thoroughly rusty +6 still wielded). Fountain then dried up at observed T18159 (may settle T18160); no HP loss, no hostile spawned. Excalibur CAUTION continue only on fresh cleared fountain; success bless/rustproof/reset erosion per source; do not unwield or enchant."
     },
     {
       "letter": "c",
@@ -1272,6 +1272,7 @@
     }
   ],
   "map_summary": [
+    "D5 fountain (30,15) exhausted after six independently checked dips; first three caused erosion cap, fourth chill, fifth source-consistent curse directly inventoried, sixth dryup. No monster or damage. Next fountain (40,17) via corridor from (31,17) to (35,19), exact open door (36,19) required.",
     "Main D5 T18154 exact ordinary fountain (30,15), west-adjacent (29,15) exact dust Elbereth verified T18153 after correcting malformed first engraving; clear room and mapped western corridor via (25,16) to (20,13) to D5 up (16,6). East corridor via y17 accessible. No visible creatures, HP106 AC−6, unburdened.",
     "Main D4 T18110→18137 safely via exact doors (36,9),(61,7) to regular down (71,5); actual D5 up (16,6) T18138 on exact dust Elbereth. Visible ordinary fountains approx (30,15),(40,17),(49,6); verify exact tile and retreat before dipping. No visible hostile; full HP106 AC−6.",
     "Mines D5 T18074–18110 exit; confirmed tame dog and yellow mold at (61,6), avoided mold and trap (61,7) via y8. Floating eye (59,14) avoided. Forest centaur (53,4) exact, speed18, two projectiles then one +6 sword hit confirmed kill, no damage; recovered b javelin and v +1 dagger. Up (34,14) T18109, D4 main (35,7) T18110. HP106 AC−6. No follower confirmed on arrival.",
@@ -1735,7 +1736,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Perform one lawful Excalibur #dip of single ordinary sword a; observe all messages, map, HP, BUC/erosion and reevaluate before another dip.",
+  "next_action": "Approach second fountain (40,17), exact adjacent ward and G6 renewed; retain cursed +6 sword, no enchant or weapon swap. If all fountains exhausted seek remove curse/holy water and erosion recovery.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3526,6 +3527,12 @@
       "observed_at": "2026-12-22T18:13:20.787Z",
       "turn": 18154,
       "summary": "Fountain exact (30,15), full HP106 AC−6, west adjacent exact Elbereth previously verified. G6 documented."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:15:02.180Z",
+      "turn": 18159,
+      "summary": "Inventory explicitly cursed thoroughly rusty +6 long sword; dryup message following sixth dip; HP106."
     }
   ],
   "model_metadata": {
