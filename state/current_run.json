@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 304,
+  "sequence": 305,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T08:18:28.865Z",
-  "checkpointed_at": "2026-12-22T08:18:28.865Z",
-  "base_revision": "1621f7d7c74cf4d802953fb4496d9b1b0d2704d3",
+  "observed_at": "2026-12-22T08:20:51.034Z",
+  "checkpointed_at": "2026-12-22T08:20:51.034Z",
+  "base_revision": "1ab9d8139469ff6c1397045fa4ce8b9e0dd289e8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 9,
+    "dungeon_level": 8,
     "max_dungeon_level": 21,
-    "turn": 12595,
-    "x": 68,
-    "y": 6
+    "turn": 12605,
+    "x": 75,
+    "y": 17
   },
   "stats": {
     "hp": 88,
@@ -372,13 +372,6 @@
       "recharges": 0
     },
     {
-      "letter": "s",
-      "identity": "scroll of identify",
-      "quantity": 0,
-      "buc": null,
-      "notes": "T11906 exact pickup D21 (47,18) after giant ant kill, intact and no burden. Unread. Choose strategic capability such as likely useful potion/ring after threats cleared; do not casually equip or use unverified magic. Consumed exact identify scroll T12182, chose p."
-    },
-    {
       "letter": "M",
       "identity": "lamp (type not formally identified)",
       "appearance": "lamp",
@@ -630,6 +623,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D9 T12604 definitely soldier ant (64,6), SP18 AC3 bite2d4, poison sting3d4, group generation, no hero poison protection. T12604 retreated to actual up(68,6), ant last (65,5), tame pony adjacent, T12605 safe D8 (75,17) same HP, pet nearby. No kill or poison immunity. Chest (67,5) checked 9 consecutive negatives before threat, not opened; do not infer trap-free or return without safety.",
     "D8 yellow mold (44,6) killed by pony; exact staggering suggests passive stun, current pony tame alive, no proof effect ended. Previous dust at D8 stairs 'Elbere??' malformed. Two static I remembered (32,8),(70,18) unverified alive/identity. No poison resistance.",
     "Mine2 T12317 gnome triggered land mine and fell into fresh pit, location not positively mapped (possible far west). No harm; safely bypassed via x22 corridor and row18, avoid revisiting uncertain former floor until reverified.",
     "Formerly cursed G light now verified effect of remove curse while wielded, no cursed prefix at T12258 and all 14 charges retained. If BUC uncertainty persists, reconfirm at altar before zapping; don't repeat old catastrophic explosive-wand assumption. No unknown items bought. Gold 135 loose, 117 bagged.",
@@ -695,7 +689,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use new verified safe light resources and teleport control to prepare remaining kit (poison resistance, escape, MR/reflection) and advance toward ascension.",
-  "next_action": "Main D9 (68,6), HP88/88, cash135 outer plus117 stowed. Tame pony arrived (68,7) visible, verify species/attitude. Avoid magic trap (67,9), watch gelatinous cube and other historical threats if actually present. Shop opportunities optional, no reckless unknown testing. Find safe route toward D9 down (9,16), prepare for D10 poison and cockatrice; no blind use of stairs. Keep pony alive and no unsupported assumptions about previous enemies.",
+  "next_action": "D8 actual down at (75,17), HP88/88, cash135 outer plus117 stowed. Tame pony adjacent (76,17) likely, confirm. D9 soldier ant last (65,5) after safe retreat, not killed; SP18 two attacks incl lethal potential poison, no hero poison resistance. Do not enter melee. Plan bounded D9 stair reassessment only if safe: descent, inspect ant and pony; if distance permits exact Elbereth defensive ward on arrival with real readback, verify actual ant flight, move east toward established open/closable door only when safe, or back up. No attack from ward. If ward cannot be reliably made or ant reaches dangerous range, retreat rather than blind cancellation. Keep old chest unentered.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1478,6 +1472,12 @@
       "observed_at": "2026-12-22T08:18:28.865Z",
       "turn": 12595,
       "summary": "D8 east route bypassed old I (32,8),(70,18); did not claim unobserved snake dead. Farlook ring adornment and fortune cookie, selective dagger m at T12553 after declined burden and dropped two rocks (k), explicit at ready, no burden. Fortune cookie s T12555. T12555 exact swap with actual tame pony on safe corridor tile, no contact with nonpet. T12559 'Off with her head!' ambient court message verified in 3.6.7 sounds.c L48–66, no voluntary court exploration. Used known diagonal (54,8)->(55,9) to avoid boulder; followed north-east room via exact open door (62,8) and east south corridor, no HP loss. Whistle reconciled pony briefly out of sight at (62,9) then followed. Confirmed tame pony adjacent (75,16) on D8 down T12594; actual D9 (68,6) T12595, HP88/88, adjacent u (68,7), no other visible foe. No further input before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:20:51.034Z",
+      "turn": 12605,
+      "summary": "On D9 identified adjacent pony tame, saw chest (67,5), moved to safe chest square. Repeated #untrap nine negative checks, stopped immediately when a(64,6) appeared. Source 3.6.7 trap.c L4294–4327 nonconfused detection10/(31−XL), finite false negatives; did not open. Exact farlook soldier ant, source monst.c L115–20 speed18 bite2d4 poison3d4, group behavior. G2/G8 block melee and further looting. One diagonal to actual D9 up(68,6), verified ant (65,5) and tame pony (67,5), no hit. Took immediate known upstairs, actual D8 (75,17) T12605 HP88/88 no ailment, u(76,17), old I32,8 and70,18. No further input before checkpoint. Original Attempt 24."
     }
   ],
   "model_metadata": {
