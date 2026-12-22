@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 528,
+  "sequence": 529,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:44:35.370Z",
-  "checkpointed_at": "2026-12-22T21:44:35.370Z",
-  "base_revision": "c96e46e9fbed6f455a2831f18b7d328f378ba317",
+  "observed_at": "2026-12-22T21:47:17.740Z",
+  "checkpointed_at": "2026-12-22T21:47:17.740Z",
+  "base_revision": "ce3cf74a1f50bcb465942b69246c69aa2c7f2847",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 1,
+    "dungeon_level": 2,
     "max_dungeon_level": 21,
-    "turn": 19999,
-    "x": 38,
-    "y": 13
+    "turn": 20024,
+    "x": 14,
+    "y": 9
   },
   "stats": {
     "hp": 148,
@@ -1779,6 +1779,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Quest ice filler: rendered dots ambiguous without color; farlook agrees cyan color-6 ice / plain dry; verify terrain and safe route.",
     "T19999 G7: Quest leader Norn formally accepted XL14/pious alignment; exact directive defeat Lord Surtur, return Orb. Home east door broken by fire giant, killed both isolated with Excalibur, no lasting damage; six+ fire ants and giant spider killed. On fixed dry path actual remote fire ant fire trap melted ice and it drowned T19965, direct demonstration not to step off dry floor even with fire resistance. No aggression toward guards/Norn, chest never touched. Normal hunger, food may be taken from freshly slain giant if safe.",
     "T19961 G7: exact portal found D13(61,17), automatically triggered on moving into unknown trap, full HP arrival Home1(68,19), no turn discrepancy. Source dat/Valkyrie.des Home noteleport/hardfloor/icedpools, fixed dry floor paths amidst randomized ice/pools/lava, six fire traps and ten fire ants + giants. At Home use source fixed floor mask + live farlook/visibility; fire resistance does not prevent drowning from melted ice; never cross lava or water. Nearby unknown a/o; assess. Quest.h XL14 and align20 required; actual level14 and recent well-pleased Tyr, leader approval pending.",
     "T19955 G7: new southeast room via Morgue south corridor discovered, no portal yet. Rust monster exact at42,5 T19908; advancing before accounting speed18 let it rust power gloves twice, AC−6→−5. Sword rustproof held and killed one strike; fresh corpse ate T19925, 250 nutrition source no special effect. Future rust monster avoid until ranged/ward or kill without entry, no avoidable erosion. Quest access XL14, pious alignment latest prayer well-pleased; exact portal not yet located. i fresh candle, 7 invocation reserve.",
@@ -2045,7 +2046,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "Home1 inside Shrine (38,13), T19999 HP148/148 XL14, Norn gave exact assignment. Both fixed fire giants killed on dry floor (first door45,12, second43,12) and multiple fire ants, spider; fresh fire giant corpse at43,12 likely safe food if exact and not too late, 750 nutrition, no cannibalism for dwarf; avoid Satiated/choke, no need to collect heavy corpse. Don't touch Norn chest38,12 or peaceful @. Home west door source26,10→28,12 now smashed by giant; dry floor route to stairs20,3 from source map. i candle ON despite Home lit, snuff safely. Verify actual terrain before steps, fire trap was seen melting ice and drowning ant. On deeper levels need solid path or proven levitation, no irreversible crossing. Last prayer T19748; no ordinary ration reserve.",
+  "next_action": "Traverse Val-fila on verified dry floor toward down stair at (52,2); cyan dots are ice, plain dots dry (farlook confirmed). Stop and assess all nearby threats; avoid fire-induced drowning.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4172,6 +4173,12 @@
       "observed_at": "2026-12-22T21:44:35.370Z",
       "turn": 19999,
       "summary": "Home1 from portal via fixed source offset path (68,19)→(64,19)→(63,18)→(61,17)→(59,16)→(57,15)→(55,14)→(50,14)→(49,13)→(46,12). Fire ants, hill orc, giant spider defeated; fire ant elsewhere drowned after fire trap melted ice, hero safe on dry floor. Exact fire giants at45,12 and38,12, both killed isolated as approached; one boulder missed. Inside shrine guarded, exact peaceful Norn(37,12) and hero(38,13); #chat NW explicit accepted quest, recover Orb of Fate from Lord Surtur. No harmful status; HP148/148."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:47:17.740Z",
+      "turn": 20024,
+      "summary": "Home2 arrival at cursor (14,9), HP148/148 AC-5 XL14. Farlook (15,9),(16,9),(14,10) floor, (14,8) ice; no injury. Norn accepted at T19999."
     }
   ],
   "model_metadata": {
