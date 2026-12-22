@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 311,
+  "sequence": 312,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T08:44:43.783Z",
-  "checkpointed_at": "2026-12-22T08:44:43.783Z",
-  "base_revision": "a1078cf75554d1e096dc6a645f5af985fba98948",
+  "observed_at": "2026-12-22T08:52:09.916Z",
+  "checkpointed_at": "2026-12-22T08:52:09.916Z",
+  "base_revision": "06b9743051db3513420e84ddc0b77b3aae4158d6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,19 +20,19 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 12669,
-    "x": 63,
-    "y": 7
+    "turn": 12700,
+    "x": 52,
+    "y": 8
   },
   "stats": {
-    "hp": 83,
+    "hp": 88,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "Normal HUD, 4 carrots by observed depletion (verify inventory), 2 lizard corpses, 1 fortune cookie external; 13 apples and 1 ration recorded bagged.",
-    "encumbrance": "Unencumbered T12669",
+    "hunger": "Normal after one carrot T12688; rotten-food confusion resolved T12693. Direct inventory 3 carrots T12695, two lizards and fortune cookie, 13 apples and 1 ration recorded bagged. Prefer ration in safe place soon.",
+    "encumbrance": "Unencumbered T12700",
     "gold": 42
   },
   "confirmed_protections": [
@@ -341,9 +341,9 @@
     {
       "letter": "v",
       "identity": "carrot",
-      "quantity": 4,
+      "quantity": 3,
       "buc": null,
-      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots. T12663 one of five carrots thrown at large cat; exact miss, cat farlook peaceful. Carrot floor not retrieved, now 4 by direct counted depletion pending inventory confirmation. T12668 inventory confirmed exactly 4 carrots."
+      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots. T12663 one of five carrots thrown at large cat; exact miss, cat farlook peaceful. Carrot floor not retrieved, now 4 by direct counted depletion pending inventory confirmation. T12668 inventory confirmed exactly 4 carrots. T12688 one eaten, exact rotten food and light headed, confusion ended T12693, direct T12695 inventory 3."
     },
     {
       "letter": "G",
@@ -403,11 +403,12 @@
       "notes": "Five separately carried spare candles paid to Izchak 65 T12175; no longer unpaid; do not confuse with seven invocation candles bagged. Actual type and remaining fuel unverified."
     },
     {
-      "letter": "m",
+      "letter": null,
       "identity": "dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T12553 picked from D8 (47,6) after dropping both rocks; exact at the ready. No burden; no poison prefix."
+      "notes": "T12553 picked from D8 (47,6) after dropping both rocks; exact at the ready. No burden; no poison prefix. T12700 thrown north at exact cockatrice from (52,8), direct hit but no kill, floor location likely near (52,6) unverified; not carried. Don't blindly pick up any corpse.",
+      "prior_letter": "m"
     },
     {
       "letter": "s",
@@ -508,6 +509,7 @@
     }
   ],
   "map_summary": [
+    "Current D9 (52,8), door (52,7) exact open with rust monster corpse T12696. Main middle room x51..54,y3..6; cube last (53,6) still alive, cockatrice (52,6) seen at range2, one dagger hit, not killed. Route from east to here via (62,8) (61,8)..(59,8) (58,9)..(54,10) (53,9) (52,8); mummy fled at (61,9) then out of sight, not killed. Flaming sphere exact exploded, unaffected. Existing Elbereth at (62,8) previously verified, later walked off, not assumed intact.",
     "Current D9 western corridor (63,7), two separate hostile kills at (62,8): newt and second soldier ant T12667–69, no creature visible after. Northward room (63,6)->64,6 known, no pet. West path x62,8 then x61..59,y8 onward; check glyph of potential corpse before moving and no ingestion of old/poisonous items.",
     "Current D9 (63,6) after opening route west from room via (68,7) (67,7) (66,7) (65,6) (64,6). White unicorn last inside room, confirmed previously peaceful. Actual T12666 pet killed in animal conflict; no visible creature in corridor on screen. Cat earlier peaceful at (66,8). North/east stairs (68,6), west route from x63 down to y8 then x62..60 onward toward x60,y9; verify live terrain, avoid x67,9 magic trap.",
     "Current D9 (69,7) doorway between room x64–68 y4–8 and east corridor x70 y7..15. Exact soldier ant killed at (68,8) T12662; tame pony (68,8) now moved onto former target tile, white unicorn (64,6) previously peaceful, large cat (67,8) previously hostile at 65,7, reverify live. Chest now (70,8) after pet dropped it (not opened); unknown contents/trap. Prior ward at (70,7) last exact Elbereth T12660, leave no guarantee after walking. D9 up(68,6), west route from x64..63 toward y8 corridor, magic trap (67,9) avoid. Main down (9,16) remains eventual objective.",
@@ -648,6 +650,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T12700 cockatrice (52,6), one dagger hit, still alive; cube last (53,6), two sword hits, free action confirmed and actual momentary stiffen. Both SP6, never use bare hands against cockatrice. Source 3.6.7 monst.c and mhitu.c AD_STON: attack bite1d3/touch0 with possible 5-turn stoning; wielded weapon protects passive per uhitm, not active hiss. Two lizard corpses outside bag verified; use immediate one on any stoning. Retreat if both enemies approach together. Do not fetch thrown dagger blindly if cockatrice corpse later appears. No poison/stone resistance. Rust monster killed unarmed, sword re-equipped +4 exact before any cube/cockatrice contact. T12688 carrot caused temporary Conf, cleared T12693, no damage.",
     "T12667 newt (62,8) exact killed, immediately DIFFERENT a same tile, exact farlook soldier ant. G2/G8 adjacent no speed escape; scoped last-but-one cancellation i SW, source MR0 + poison gate, direct 0:1. Two checked attacks killed second soldier ant T12669 HP83/88; no poison symptom. Only one cancellation charge remains; group generation means more a possible, never assume all one kind or all cancelled. Do not spend final charge on optional target. D9 ambient wolf howl, no actual werewolf current; remain vigilant.",
     "T12666 tame pony definitively killed by previously peaceful white unicorn after pony attacked first. No hero attack or HP loss. Do not retaliate against lawful peaceful unicorn, no claim of alignment damage. Pony no longer available as ally, do not assume future tame pets can safely coexist with high-speed unicorns. Large cat pacified via one carrot T12663, exact farlook peaceful; no other seen hostile at current corridor (63,6).",
     "D9 soldier ant that blocked northern room now exact killed T12662 after targeted cancellation and pet combat; don't assume any future ant is cancelled/poison resistance acquired. Large cat (67,8) previously farlook hostile, can consider scoped carrot pacification if clear line no pet/peaceful target. Tame pony alive confirmed after combat; white unicorn peaceful and untouched. Hero full HP. Existing dust wards wear when traversed; multiple malformed attempts not protection. Prior ant corpse not on visible floor yet, no eating unknown aged corpse; poisonous soldier ant corpse is 4/5 STR loss/1–15 HP, 20% PR, avoid while STR15 unless strategic risk assessed.",
@@ -721,7 +724,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve armor/weight safely and acquire capability (boots BUC, poison resistance, reliable escape, reflection/MR) while retaining existing character; use observed routes toward ascension. Keep native save at each necessary execution boundary.",
-  "next_action": "D9 western corridor (63,7) HP83/88, both newt and second soldier ant exact killed, no local visible creature. One cancellation charge remaining (0:1); no poison resistance. Continue checked known west corridor toward central room/world down, recover through safe movement, stop for new threats. No eating soldier ant corpses without verified safety/recovery; seek fresh safer PR corpse, BUC boots at suitable opportunity. Do not repeat exhausted resourcing/tactics by default. G8 after any new a, don't assume all ants same or cancelled.",
+  "next_action": "D9 corridor (52,8), HP88/88, +4 sword wielded, r free action left and p teleport control right verified T12695; c cockatrice (52,6) speed6 one ranged hit, cube last in room (53,6) two sword hits, no poison/stone resistance. Hold/retreat on safe corridor if both approach; never attack cockatrice without weapon (passive instant stoning) or step onto ambiguous corpse. G2: if isolated and unavoidable, wielded sword protects passive, active hiss may start 5-turn Stoned; immediately eat accessible lizard A if status appears (two verified). Prefer exact dust ward and avoid, or single controlled sword strike if isolated and safer than prolonged obstruction, observe each. One cancellation charge remaining, cockatrice MR30 not guaranteed cancel. Cube paralysis blocked by confirmed free action, max physical 2d4; safe isolated sword response only. Need ration in secure place soon, avoid confusion from old foods. Continue west via actual room and routes once clear.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1546,6 +1549,12 @@
       "observed_at": "2026-12-22T08:44:43.783Z",
       "turn": 12669,
       "summary": "T12667 actual one south step from (63,6) to (63,7) revealed : (62,8), exact farlook newt, one +4 sword hit killed. A DIFFERENT a immediately appeared on same (62,8); farlook exact soldier ant, adjacent, no hero injury yet. G2/G8: SP18 cannot safely outrun, lone hostile, verified trajectory SW and peaceful unicorn well off line. One cancellation zap i as in T12662, source 3.6.7 MR0 and poison requires uncancelled, direct inventory i (0:1) from (0:2), G unaffected, v 4 carrots; no separate cancellation status message. T12668 first checked SW sword strike hit, ant bit for 5HP, second attack missed. Next checked strike T12669 exact 'You kill the soldier ant!', hero HP83/88, no poison/other status, no local hostile visible, normal load. No further game action before checkpoint. Distinct second ant, no general poison protection."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:52:09.916Z",
+      "turn": 12700,
+      "summary": "T12670 ettin mummy (61,8) hit displaced image, no hero injury; full HP83. G2/G8 exact dust Elbereth written (62,8), actual mummy turns to flee and verified inscription, waited two checked turns then passed once no visible mummy, not dead. T12674 exact farlook flaming sphere; 3.6.7 monst.c SP13 AT_EXPL AD_FIRE4d6, mhitu.c explmu recognizes Fire_resistance and no inventory destroy calls in this branch. Existing intrinsic fire resistance verified before; one safe west step, exact 'The flaming sphere explodes! You seem unaffected by it.' HP84 unchanged. T12679 R (53,5) exact rust monster; source SP18 two AD_RUST touches 0d0 and passive erosion only with weapon (uhitm.c AD_RUST), current cape/bronze/nonrustable and helm already max rust. Deliberate w-minus T12680, exact empty-handed, waited for isolated approach at (52,7), monitored all individual bare-hand attacks and rust messages. Farlook distant leprechaun (55,14) avoided. T12688 Hungry, ate one known carrot v; exact rotten food/light headed -> Conf, waited in place only against non-damaging rust until T12693 'You feel less confused now', HP88. T12694 new b exact gelatinous cube (52,6), remained behind rust; T12695 exact killed rust monster with bare hands, immediately rewielded a, direct '+4 long sword (weapon in hand)' and inventory confirms no erosion, ring free action r left, teleport control p right, 3 carrots and bag13 items. T12696 stepped onto actual open doorway (52,7), rust monster corpse left. 3.6.7 cube SP6 2d4 paralysis touch/1d4 passive, mhitu.c AD_PLYS and uhitm.c Free_action block paralysis. Two checked sword hits T12697–98, exact 'You momentarily stiffen.' Hero HP88 no paralysis. New c (50,6) farlook cockatrice, advanced to (51,6), G8 immediate retreat to (52,8) T12699. T12700 exact throw of ordinary dagger m north at c (52,6) with no ally on line: 'The dagger hits the cockatrice.' It remains alive in view, HP88 unchanged, cube last (53,6) not proven dead. No further input before checkpoint."
     }
   ],
   "model_metadata": {
