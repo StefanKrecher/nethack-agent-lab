@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 438,
+  "sequence": 439,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T16:51:34.818Z",
-  "checkpointed_at": "2026-12-22T16:51:34.818Z",
-  "base_revision": "25ca96c148534a7cc49a9fb1869739aae9434af0",
+  "status": "paused",
+  "observed_at": "2026-12-22T16:57:40.469Z",
+  "checkpointed_at": "2026-12-22T16:57:40.469Z",
+  "base_revision": "17535b71147cc3f8e5801fb6ef48914d0a8ba2a2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 17254,
-    "x": 62,
-    "y": 7
+    "turn": 17370,
+    "x": 12,
+    "y": 3
   },
   "stats": {
     "hp": 106,
@@ -31,13 +31,14 @@
     "power_max": 18,
     "ac": -6,
     "xl": 9,
-    "hunger": "Normal T17242",
-    "encumbrance": "Unencumbered T17242",
+    "hunger": "Normal T17370",
+    "encumbrance": "Unencumbered T17370",
     "gold": 1,
-    "wisdom": 13,
+    "wisdom": 14,
     "strength": 25
   },
   "confirmed_protections": [
+    "T17359 full identify: uncursed bag of holding confirmed, blessed potion of levitation owned (temporary, water crossing not yet proven), uncursed digging wand (0:3) confirmed usable, fire (0:2), poly (0:2); blessed +2 jumping boots and rusty +2 helm, +1 elven dagger, blessed +4 accuracy ring, regeneration/searching/poly control rings, known uncursed genocide and create monster, uncursed enlightenment. No MR/reflection; no permanent water crossing yet.",
     "T17144 exact +0 uncursed gauntlets of power worn m. Strength25, AC−6; ring swaps now possible because gloves not cursed. Retain armor in default combat load; verify any actual movement benefit and status.",
     "T17142 cursed burnt gloves destroyed T17134, all other armor first intentionally removed and then restored. Both uncursed worn rings remain accessible (no hand-blocking gloves). Can now test BUC-confirmed replacement riding gloves/rings in safe room; do not assume identities.",
     "T17034 dog not visible on new D6 level; do not assume presence; last live exact tame T17026 D5 (63,7).",
@@ -88,15 +89,15 @@
       "letter": "g",
       "identity": "orcish helm",
       "enchantment": 2,
-      "buc": null,
+      "buc": "blessed",
       "wear": "worn",
       "erosion": "thoroughly rusty (rusts completely confirmed)",
-      "notes": "Additional T9434 confirmed completely rusted, AC remains −2. Worn metal head protection remains distinct from AC bonus. | T14559 GHOTI scroll enchanted thoroughly rusty helm +0→+2, HUD AC-4, directly verified full inventory."
+      "notes": "Additional T9434 confirmed completely rusted, AC remains −2. Worn metal head protection remains distinct from AC bonus. | T14559 GHOTI scroll enchanted thoroughly rusty helm +0→+2, HUD AC-4, directly verified full inventory. | T17359 exact blessed +2."
     },
     {
       "letter": "q",
       "identity": "towel",
-      "buc": "not cursed (successfully removed after wearing)",
+      "buc": "uncursed",
       "quantity": 1,
       "wear": null,
       "notes": "T6555 intentionally induced blindness; intrinsic telepathy located eye. T6556 immediately removed; sight restored. Do not rely on telepathy for mindless monsters. T9620–23 verified wearing/reversible against yellow light, removed promptly; currently not worn."
@@ -154,7 +155,8 @@
       "buc": "uncursed",
       "quantity": 1,
       "known_charges_spent": 4,
-      "notes": " T12217 altar drop and selective pickup directly established uncursed. | T13824→25 uncursed wand self-polymorph with period, exact 'You feel like a new dwarf!' restored natural form, XL9→7, HP88max→72max; charge spent, remaining unknown. Do not repeat unnecessarily."
+      "notes": " T12217 altar drop and selective pickup directly established uncursed. | T13824→25 uncursed wand self-polymorph with period, exact 'You feel like a new dwarf!' restored natural form, XL9→7, HP88max→72max; charge spent, remaining unknown. Do not repeat unnecessarily. | T17359 exact (0:2).",
+      "charges": 2
     },
     {
       "letter": "l",
@@ -176,11 +178,11 @@
     },
     {
       "letter": "x",
-      "identity": null,
+      "identity": "bag of holding",
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items. | T14559 direct inventory 20 items, 386 gold, GHOTI consumed, TEMOV bagged, no debt. | T15016 new milky potion bagged; 426 gold unchanged, all previous contents confirmed retained by actions. | T15210 direct 21 items, armor restored exterior after test; no discard/stash outside, 426 gold unchanged. | T15292 exact 55 gold put into bag; total481, HUD0. | T15481 clear potion added, 481 gold unchanged. | T15499 additional diamond ring stowed; 481 gold, water and all other contents retained. | D20 added 209+33+81 gold, dark called restore ability potion and clay ring. No new wand stored. | T15793 direct 25 items. | T15802 exhausted light wand, T15805 wand of fire safely stowed; 27 items inferred. | T15859 271 gold added, T15860 mirror f added restored unencumbered. T15885 GNIK SISI VLE scroll bagged. T15888 carrot extracted and thrown at warhorse. | T15890 one apple extracted f, 7 remain | T16067 direct bag containing 28 items, no new contents taken since gold deposit. | T16074 one of two A lizards stowed to restore normal load. | Slime mold consumed T16341, apples7 remain; no new purchases. | T16445 exact three apples extracted, 4 remain; one eaten T16473, two outside b. | T16522 invisibility extracted f, T16524 displacement stowed, inventory exact 27 items. | T16526 water rebagged, T16527 fire wand m removed, 26 items by count. | T16752 tripe; T16753 tiger-eye ring; T16754 fire wand; T16755 two apples; T16756 marker; T16757 whistle; T16758 lock pick stowed. Unencumbered confirmed. Bag item stack count not freshly read. | T16792 oilskin extracted, invis stored; T16797–16831 price tests of scrolls/rings/milky/cyan/lamp all recovered and rebagged, no sales. Aluminum now bagged on two independent exclusion criteria. Actual 12 candles merged verified. T16831 unencumbered, no debt T16832. | Doggy tripe consumed T16851; n whistle extracted T16861. Nonrotting lichen added and six old apples dropped outside bag, no weight issue. | T17007 lichen consumed. T17089 200 coins taken out (924 remain), T17093 ration D purchased 60, T17094 bagged and now unencumbered. | T17112–14 staged 11 BUCs in neutral altar. Retrieved all, left unrelated cursed elven mithril. Rebagged all except GNIK b and known healing z. Blue dip exclusion T17122. | T17153–54 diamond and engagement back, T17166 cyan, T17167 clay/tiger, T17168 blessed aluminum bagged; fire G and lamp M exterior. | T17221 READ ME, T17222 duplicate whistle and near-exhausted lantern stowed; T17223 food ration extracted D. New lamp J and key I external, previous lamp M external.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items. | T14559 direct inventory 20 items, 386 gold, GHOTI consumed, TEMOV bagged, no debt. | T15016 new milky potion bagged; 426 gold unchanged, all previous contents confirmed retained by actions. | T15210 direct 21 items, armor restored exterior after test; no discard/stash outside, 426 gold unchanged. | T15292 exact 55 gold put into bag; total481, HUD0. | T15481 clear potion added, 481 gold unchanged. | T15499 additional diamond ring stowed; 481 gold, water and all other contents retained. | D20 added 209+33+81 gold, dark called restore ability potion and clay ring. No new wand stored. | T15793 direct 25 items. | T15802 exhausted light wand, T15805 wand of fire safely stowed; 27 items inferred. | T15859 271 gold added, T15860 mirror f added restored unencumbered. T15885 GNIK SISI VLE scroll bagged. T15888 carrot extracted and thrown at warhorse. | T15890 one apple extracted f, 7 remain | T16067 direct bag containing 28 items, no new contents taken since gold deposit. | T16074 one of two A lizards stowed to restore normal load. | Slime mold consumed T16341, apples7 remain; no new purchases. | T16445 exact three apples extracted, 4 remain; one eaten T16473, two outside b. | T16522 invisibility extracted f, T16524 displacement stowed, inventory exact 27 items. | T16526 water rebagged, T16527 fire wand m removed, 26 items by count. | T16752 tripe; T16753 tiger-eye ring; T16754 fire wand; T16755 two apples; T16756 marker; T16757 whistle; T16758 lock pick stowed. Unencumbered confirmed. Bag item stack count not freshly read. | T16792 oilskin extracted, invis stored; T16797–16831 price tests of scrolls/rings/milky/cyan/lamp all recovered and rebagged, no sales. Aluminum now bagged on two independent exclusion criteria. Actual 12 candles merged verified. T16831 unencumbered, no debt T16832. | Doggy tripe consumed T16851; n whistle extracted T16861. Nonrotting lichen added and six old apples dropped outside bag, no weight issue. | T17007 lichen consumed. T17089 200 coins taken out (924 remain), T17093 ration D purchased 60, T17094 bagged and now unencumbered. | T17112–14 staged 11 BUCs in neutral altar. Retrieved all, left unrelated cursed elven mithril. Rebagged all except GNIK b and known healing z. Blue dip exclusion T17122. | T17153–54 diamond and engagement back, T17166 cyan, T17167 clay/tiger, T17168 blessed aluminum bagged; fire G and lamp M exterior. | T17221 READ ME, T17222 duplicate whistle and near-exhausted lantern stowed; T17223 food ration extracted D. New lamp J and key I external, previous lamp M external. | T17359 identify all exterior exact uncursed bag of holding. T17360–64 confirmed rebagged newly identified levitation, enlightenment, accuracy+4, polymorph control, regeneration, genocide, create monster and searching. No unsafe wand added.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -209,13 +211,13 @@
           "prior_letter": "z"
         },
         {
-          "identity": null,
+          "identity": "potion of enlightenment",
           "appearance": "cyan potion",
           "buc": "uncursed",
           "quantity": 1,
           "shop_offer": 100,
           "inferred_base_price": 200,
-          "notes": "T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered. Stored in bag T8373 to protect from freezing; future extraction slot unknown. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17155 violet gem #dip exactly Interesting, no consume, excludes polymorph per potion.c, same base200 candidate subset speed/levitation/enlightenment, no formal ID. Rebagged T17166.",
+          "notes": "T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered. Stored in bag T8373 to protect from freezing; future extraction slot unknown. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17155 violet gem #dip exactly Interesting, no consume, excludes polymorph per potion.c, same base200 candidate subset speed/levitation/enlightenment, no formal ID. Rebagged T17166. | T17359–60 full identify exact potion of enlightenment, T17360–64 rebagged.",
           "prior_letter": "G"
         },
         {
@@ -297,11 +299,11 @@
           "inferred_base_price": 10
         },
         {
-          "identity": null,
+          "identity": "scroll of create monster",
           "appearance": "EIRIS SAZUN IDISI",
           "quantity": 1,
           "buc": "uncursed",
-          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter N, T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC.",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter N, T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17359–60 full identify exact scroll of create monster, T17360–64 rebagged.",
           "shop_offer": 100,
           "inferred_base_price": 200
         },
@@ -341,20 +343,20 @@
           "notes": "Stored D15 T13489 via exact selective bag menu; prior letter E, T13309 bought Glenbeigh D14 for80 gold, fully paid, exact separate inventory T13316; not merged with B, BUC unknown, do not blindly read. | T14082 bag read revealed two merged; extracted individually at T14083/85, read T14084/86, both +1. Both consumed."
         },
         {
-          "identity": null,
+          "identity": "potion of levitation",
           "appearance": "brilliant blue potion",
           "quantity": 1,
           "buc": "blessed",
-          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter z, T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption. | T14978 Gliwice offered 100 on floor x15,12, sale declined and exact own item recovered T14979. Source shk.c set_cost half or 3/8, objects.c candidate potion base 200 (alternative 250/300 cannot round to100). Full healing brown known, so speed/levitation/enlightenment/polymorph possible; BUC unknown, no blind consumption. Rebagged T14993. | T17112–14 direct neutral altar BUC and selective pickup: blessed. T17122 #dip violet gem C into d exactly 'Interesting...' with potion retained, excludes POLYMORPH per 3.6.7 potion.c (poly branch always responds Nothing happens / Nothing seems to happen / transformation), base200 remaining speed/levitation/enlightenment, full healing appearance brown known. T17123 rebagged.",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter z, T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption. | T14978 Gliwice offered 100 on floor x15,12, sale declined and exact own item recovered T14979. Source shk.c set_cost half or 3/8, objects.c candidate potion base 200 (alternative 250/300 cannot round to100). Full healing brown known, so speed/levitation/enlightenment/polymorph possible; BUC unknown, no blind consumption. Rebagged T14993. | T17112–14 direct neutral altar BUC and selective pickup: blessed. T17122 #dip violet gem C into d exactly 'Interesting...' with potion retained, excludes POLYMORPH per 3.6.7 potion.c (poly branch always responds Nothing happens / Nothing seems to happen / transformation), base200 remaining speed/levitation/enlightenment, full healing appearance brown known. T17123 rebagged. | T17359–60 full identify exact potion of levitation, T17360–64 rebagged.",
           "shop_offer": 100,
           "inferred_base_price": 200
         },
         {
-          "identity": null,
+          "identity": "ring of regeneration",
           "appearance": "engagement ring",
           "quantity": 1,
           "buc": "uncursed",
-          "notes": "Stored D15 T13522 via exact selective bag menu; prior letter k, T12738 exact selective pickup after werewolf corpse left behind. No BUC/identity or price known; never blind wear, candidate for identify/altar. Current confirmed free action and teleport control stay worn. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17112–14 direct neutral altar BUC and selective pickup: uncursed. | T17147/49 direct worn in protected temple: no levitation; T17149/51 Ctrl-T each 'You don't know that spell' while XL9 and control ring p kept, source teleport.c dotele excludes teleportation effect. Both removable, rebagged T17153–54. Remaining base200 candidates regeneration/searching/fire resistance/slow digestion; formal ID needed.",
+          "notes": "Stored D15 T13522 via exact selective bag menu; prior letter k, T12738 exact selective pickup after werewolf corpse left behind. No BUC/identity or price known; never blind wear, candidate for identify/altar. Current confirmed free action and teleport control stay worn. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17112–14 direct neutral altar BUC and selective pickup: uncursed. | T17147/49 direct worn in protected temple: no levitation; T17149/51 Ctrl-T each 'You don't know that spell' while XL9 and control ring p kept, source teleport.c dotele excludes teleportation effect. Both removable, rebagged T17153–54. Remaining base200 candidates regeneration/searching/fire resistance/slow digestion; formal ID needed. | T17359–60 full identify exact ring of regeneration, T17360–64 rebagged.",
           "shop_offer": 100,
           "inferred_base_price": 200
         },
@@ -378,10 +380,10 @@
         },
         {
           "appearance": "diamond ring",
-          "identity": null,
+          "identity": "ring of searching",
           "buc": "uncursed",
           "quantity": 1,
-          "notes": "T13521 from tested box, T13522 stored, unknown. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17112–14 direct neutral altar BUC and selective pickup: uncursed. | T17147/49 direct worn in protected temple: no levitation; T17149/51 Ctrl-T each 'You don't know that spell' while XL9 and control ring p kept, source teleport.c dotele excludes teleportation effect. Both removable, rebagged T17153–54. Remaining base200 candidates regeneration/searching/fire resistance/slow digestion; formal ID needed.",
+          "notes": "T13521 from tested box, T13522 stored, unknown. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17112–14 direct neutral altar BUC and selective pickup: uncursed. | T17147/49 direct worn in protected temple: no levitation; T17149/51 Ctrl-T each 'You don't know that spell' while XL9 and control ring p kept, source teleport.c dotele excludes teleportation effect. Both removable, rebagged T17153–54. Remaining base200 candidates regeneration/searching/fire resistance/slow digestion; formal ID needed. | T17359–60 full identify exact ring of searching, T17360–64 rebagged.",
           "shop_offer": 100,
           "inferred_base_price": 200
         },
@@ -455,10 +457,10 @@
         },
         {
           "appearance": "diamond ring",
-          "identity": null,
+          "identity": "ring of searching",
           "quantity": 1,
           "buc": "uncursed",
-          "notes": "T15498 e picked from underneath violet fungus (33,19); T15499 exact stowed. Separate instance of existing appearance; BUC/identity unknown, never wear blindly. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17112–14 direct neutral altar BUC and selective pickup: uncursed. | T17147/49 direct worn in protected temple: no levitation; T17149/51 Ctrl-T each 'You don't know that spell' while XL9 and control ring p kept, source teleport.c dotele excludes teleportation effect. Both removable, rebagged T17153–54. Remaining base200 candidates regeneration/searching/fire resistance/slow digestion; formal ID needed.",
+          "notes": "T15498 e picked from underneath violet fungus (33,19); T15499 exact stowed. Separate instance of existing appearance; BUC/identity unknown, never wear blindly. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 100 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 200 inference, not identity or BUC. | T17112–14 direct neutral altar BUC and selective pickup: uncursed. | T17147/49 direct worn in protected temple: no levitation; T17149/51 Ctrl-T each 'You don't know that spell' while XL9 and control ring p kept, source teleport.c dotele excludes teleportation effect. Both removable, rebagged T17153–54. Remaining base200 candidates regeneration/searching/fire resistance/slow digestion; formal ID needed. | T17359–60 full identify exact ring of searching, T17360–64 rebagged.",
           "shop_offer": 100,
           "inferred_base_price": 200
         },
@@ -470,13 +472,14 @@
           "notes": "T15717 bagged, same run called appearance; BUC unverified. | T17112–14 direct neutral altar BUC and selective pickup: uncursed."
         },
         {
-          "identity": null,
+          "identity": "ring of increase accuracy",
           "appearance": "clay ring",
           "quantity": 1,
           "buc": "blessed",
-          "notes": "T15742 exact bagged. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 75 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 150 inference, not identity or BUC. | T17112–14 direct neutral altar BUC and selective pickup: blessed.",
+          "notes": "T15742 exact bagged. | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 75 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 150 inference, not identity or BUC. | T17112–14 direct neutral altar BUC and selective pickup: blessed. | T17359–60 full identify exact ring of increase accuracy, T17360–64 rebagged.",
           "shop_offer": 75,
-          "inferred_base_price": 150
+          "inferred_base_price": 150,
+          "enchantment": 4
         },
         {
           "identity": "wand of light",
@@ -534,11 +537,11 @@
           "notes": "T16758 exact stowed after successful unlock"
         },
         {
-          "identity": null,
+          "identity": "ring of polymorph control",
           "appearance": "tiger eye ring",
           "quantity": 1,
           "buc": "uncursed",
-          "notes": "T16753 exact stowed, identity/BUC unknown | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 150 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 300 inference, not identity or BUC. | T17159 exact neutral altar selective pickup, rebagged T17167; base300 potentially polymorph/conflict/poly control, never blindly wear.",
+          "notes": "T16753 exact stowed, identity/BUC unknown | T16797–16827 Kabalebo calibrated half-base sale pattern; exact offer 150 (for diamond, one tested instance; type base applies), declined and retrieved/rebagged. Base 300 inference, not identity or BUC. | T17159 exact neutral altar selective pickup, rebagged T17167; base300 potentially polymorph/conflict/poly control, never blindly wear. | T17359–60 full identify exact ring of polymorph control, T17360–64 rebagged.",
           "shop_offer": 150,
           "inferred_base_price": 300
         },
@@ -565,12 +568,12 @@
         },
         {
           "appearance": "READ ME",
-          "identity": null,
+          "identity": "scroll of genocide",
           "buc": "uncursed",
           "quantity": 1,
           "shop_price": 400,
           "inferred_base_price": 300,
-          "notes": "T17186 paid400; T17217 exact BUC uncursed, T17221 stowed. Candidate charging/genocide/punishment/stinking cloud, no blind read."
+          "notes": "T17186 paid400; T17217 exact BUC uncursed, T17221 stowed. Candidate charging/genocide/punishment/stinking cloud, no blind read. | T17359–60 full identify exact scroll of genocide, T17360–64 rebagged."
         },
         {
           "identity": "tin whistle",
@@ -588,8 +591,8 @@
     },
     {
       "letter": "C",
-      "identity": null,
-      "buc": null,
+      "identity": "worthless piece of violet glass",
+      "buc": "uncursed",
       "quantity": 1,
       "appearance": "violet gem",
       "notes": "T13521 exact large box loot, outside bag, identity unknown. | T14394 thrown at blocking acid blob, missed, exact recovered T14399. | T14846 thrown at Elvenking and recovered T14863, in quiver pouch, exact inventory T14874. | T15050 fired at sphere, missed, recovered T15056, quiver pouch. | T15174 fired and hit giant bat; exact recovered T15179, direct T15210 carried not quivered."
@@ -834,9 +837,9 @@
       "letter": "j",
       "appearance": "hiking boots",
       "identity": "jumping boots",
-      "buc": null,
+      "buc": "blessed",
       "quantity": 1,
-      "notes": "T14770 direct extraction; price93 implies positive enchantment as described, test not yet performed. | Exact +2 pair of hiking boots T14774 inventory, controlled real jumps T14776–77 and king fight retreat T14845. Still worn T14874, AC−7 with gloves.",
+      "notes": "T14770 direct extraction; price93 implies positive enchantment as described, test not yet performed. | Exact +2 pair of hiking boots T14774 inventory, controlled real jumps T14776–77 and king fight retreat T14845. Still worn T14874, AC−7 with gloves. | T17359 exact blessed +2 jumping boots.",
       "enchantment": 2,
       "wear": "worn"
     },
@@ -853,9 +856,10 @@
       "letter": "v",
       "identity": "elven dagger",
       "quantity": 1,
-      "buc": null,
+      "buc": "uncursed",
       "wear": null,
-      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court. | T14906 hit chickatrice, recovered T14914; T14999 hit wolf cub, recovered T15015. | T15049 thrown at sphere, recovered T15057, T15097 hit leocrotta, recovered T15099. T15172 hit giant bat west from D16 (58,6); no recovery yet, projectile likely x53,6. Must not claim carried until recovered. | T15179 both dagger and violet gem recovered exactly (s at ready), T15210 direct inventory verified.  | D19 T15522/15523 thrown at umber hulk from (37,19), exact hits both; landed at (34,19) inferred, not recovered to preserve survival. No longer in exterior inventory. | T15677 direct floor two exact daggers at D19(34,19), T15678 exact pickup s elven at ready, z orcish. | T15920 thrown, recovered exact s at ready T15932 at (37,18). | T16073 exact recovered v at ready from D21(65,18), normal load restored by one lizard stash T16074. s is digging wand, not projectile. | T16194 thrown at raven; exact v recovered T16199, at ready."
+      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court. | T14906 hit chickatrice, recovered T14914; T14999 hit wolf cub, recovered T15015. | T15049 thrown at sphere, recovered T15057, T15097 hit leocrotta, recovered T15099. T15172 hit giant bat west from D16 (58,6); no recovery yet, projectile likely x53,6. Must not claim carried until recovered. | T15179 both dagger and violet gem recovered exactly (s at ready), T15210 direct inventory verified.  | D19 T15522/15523 thrown at umber hulk from (37,19), exact hits both; landed at (34,19) inferred, not recovered to preserve survival. No longer in exterior inventory. | T15677 direct floor two exact daggers at D19(34,19), T15678 exact pickup s elven at ready, z orcish. | T15920 thrown, recovered exact s at ready T15932 at (37,18). | T16073 exact recovered v at ready from D21(65,18), normal load restored by one lizard stash T16074. s is digging wand, not projectile. | T16194 thrown at raven; exact v recovered T16199, at ready.",
+      "enchantment": 1
     },
     {
       "letter": "m",
@@ -894,8 +898,8 @@
       "appearance": "marble wand (known run identity)",
       "quantity": 1,
       "buc": "uncursed",
-      "charges": null,
-      "notes": "T16049 exact pickup after red naga kill. Unknown charges/BUC; no blind use, keep outside bag for future tested escape, verify restrictions before relying. | T17157 exact uncursed BUC, T17163 engraved exact Elbereth at D7(56,16), gravel flies; one verified use since acquisition. Remaining charges unknown; don't assert escape guaranteed."
+      "charges": 3,
+      "notes": "T16049 exact pickup after red naga kill. Unknown charges/BUC; no blind use, keep outside bag for future tested escape, verify restrictions before relying. | T17157 exact uncursed BUC, T17163 engraved exact Elbereth at D7(56,16), gravel flies; one verified use since acquisition. Remaining charges unknown; don't assert escape guaranteed. | T17359 direct (0:3), three confirmed remaining now; restrictions remain."
     },
     {
       "letter": null,
@@ -928,7 +932,7 @@
       "letter": "w",
       "identity": "pancake",
       "quantity": 1,
-      "buc": null,
+      "buc": "uncursed",
       "notes": "T16750 exact chest pickup, held ready; old chest food may be rotten, eat only safe protected location."
     },
     {
@@ -949,7 +953,7 @@
     },
     {
       "letter": "n",
-      "identity": "whistle",
+      "identity": "tin whistle",
       "quantity": 1,
       "buc": "not cursed inferred from high whistle",
       "notes": "T16861 exact extraction, bounded calls helped tame dog follow after approach; ordinary whistle, does not teleport pet."
@@ -979,8 +983,8 @@
       "identity": "wand of fire",
       "quantity": 1,
       "buc": "uncursed",
-      "charges": null,
-      "notes": "T17157 exact uncursed pickup; T17165 successful burned Elbereth and flames fly, one charge spent; prior soldier used multiple, can't guarantee remains. Held outside for tactical emergency when source permits."
+      "charges": 2,
+      "notes": "T17157 exact uncursed pickup; T17165 successful burned Elbereth and flames fly, one charge spent; prior soldier used multiple, can't guarantee remains. Held outside for tactical emergency when source permits. | T17359 exact (0:2), two remaining."
     },
     {
       "letter": "M",
@@ -1001,17 +1005,17 @@
     },
     {
       "letter": "I",
-      "identity": "key",
+      "identity": "skeleton key",
       "buc": "uncursed",
       "quantity": 1,
       "notes": "T17195 paid13 to Ymla, likely skeleton key; source objects.c key fixed, safer tool to open ordinary locked containers. Do not misuse in Minetown property. | T17217 exact neutral altar BUC and pickup."
     },
     {
       "letter": "J",
-      "identity": "lamp (base10 inferred oil lamp)",
+      "identity": "oil lamp",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "T17196 paid13 in Ymla, separate reserve J, BUC and fuel unknown. Existing M previously verified on/off. Test BUC/fuel before dark mines. | T17217 exact neutral altar BUC and pickup. T17219 on, T17220 off, working, actual fuel unknown. Primary new light ready."
+      "notes": "T17196 paid13 in Ymla, separate reserve J, BUC and fuel unknown. Existing M previously verified on/off. Test BUC/fuel before dark mines. | T17217 exact neutral altar BUC and pickup. T17219 on, T17220 off, working, actual fuel unknown. Primary new light ready. | T17360 full identify oil lamp, T17369 OFF after exploration, fuel unknown."
     },
     {
       "letter": null,
@@ -1023,9 +1027,15 @@
     {
       "letter": "D",
       "identity": "food ration",
-      "buc": null,
+      "buc": "uncursed",
       "quantity": 1,
       "notes": "Paid T17093 and bagged, T17223 extracted, ready for hunger. Age/BUC unknown, eat in safe area."
+    },
+    {
+      "letter": null,
+      "identity": "scroll of identify",
+      "quantity": 0,
+      "notes": "T17358 exact L picked from wood nymph loot, T17359–60 read, full identify all exterior, consumed. BUC unknown before use; no specific BUC claim."
     }
   ],
   "identified_items": [
@@ -1160,9 +1170,50 @@
       "appearance": "riding gloves",
       "identity": "gauntlets of power",
       "evidence": "T17144 direct inventory uncursed +0 gauntlets of power worn, HUD strength 25 and AC−6."
+    },
+    {
+      "appearance": "READ ME",
+      "identity": "scroll of genocide",
+      "evidence": "T17359–60 direct full identify from scroll L found on freshly killed wood nymph."
+    },
+    {
+      "appearance": "EIRIS SAZUN IDISI",
+      "identity": "scroll of create monster",
+      "evidence": "T17359–60 direct full identify from scroll L found on freshly killed wood nymph."
+    },
+    {
+      "appearance": "brilliant blue potion",
+      "identity": "potion of levitation",
+      "evidence": "T17359–60 direct full identify from scroll L found on freshly killed wood nymph."
+    },
+    {
+      "appearance": "cyan potion",
+      "identity": "potion of enlightenment",
+      "evidence": "T17359–60 direct full identify from scroll L found on freshly killed wood nymph."
+    },
+    {
+      "appearance": "clay ring",
+      "identity": "ring of increase accuracy",
+      "evidence": "T17359–60 direct full identify from scroll L found on freshly killed wood nymph."
+    },
+    {
+      "appearance": "diamond ring",
+      "identity": "ring of searching",
+      "evidence": "T17359–60 direct full identify from scroll L found on freshly killed wood nymph."
+    },
+    {
+      "appearance": "engagement ring",
+      "identity": "ring of regeneration",
+      "evidence": "T17359–60 direct full identify from scroll L found on freshly killed wood nymph."
+    },
+    {
+      "appearance": "tiger eye ring",
+      "identity": "ring of polymorph control",
+      "evidence": "T17359–60 direct full identify from scroll L found on freshly killed wood nymph."
     }
   ],
   "map_summary": [
+    "D9 Mines5 T17254–17370 explored east to west: up(62,7) via row8 west x54, (53,9) to x48,9 then (47,10) west x35,11; north via (38,9) to (38,3), corridor row4 west x17 (peaceful G blocked, bounded search/move follow), south x17,y5–20 then (16,20),(15,19),(13,18) west x7,18. New west vertical corridor x9,y17–8, peaceful G blocked, bounded waiting succeeded. Key (9,15) duplicate left. At (10,7), wood nymph (9,6) exact identified, killed one sword blow T17349, no theft or damage. At (9,6) exact corpse, Identify and looking glass; tried fresh corpse for possible teleport but random rotten sleep, woke T17357, partly eaten corpse left, no intrinsic claimed, identify L picked T17358 and full exterior ID T17359–60. Wi14 via exercise. Explored west small room (7,4)→(12,3), dead end not known onward. Down stair NOT found; return east via previous route, investigate southern/eastern unexplored areas. Lamp J off T17369, exact dust Elbereth T17370 (12,3), native save menu EU Ensslin Resume last save nh367-hdf.",
     "D8 Mines4 up (63,10) -> via (62,10),(61,10),(60,9), quasit followed and adjacent (61,10) exact one +6 sword strike kill T17245, HP106 unchanged. Peaceful Green-elf exact at (57,12), avoided, peaceful dwarf near (57,16) exact; route west from (60,9) via (59,9),(58,10),(57,10),(56,11), x56 y12–15, (55,16),(56,17),(56,18) exact down. D9 Mines5 arrived (62,7) T17254, HP106 AC-6 St25, normal hunger, no obvious traps on current tile; adjacent G UNKNOWN (61,7) and several distant G/h. Identify before any move, do not attack peaceful. Down not yet visible.",
     "Minetown D7 actual down (64,4) exact look T17241. Safe eastern route from temple via (49,17),(49,15),(50,14)..(57,14),(58,13)..(58,8),(59,7),(60,7),(61,6),(62,5),(63,4),(64,4) bypassed gray ooze and peaceful residents. Gray ooze exact T17228 'oozes under the door', never assume doors contain ooze. D8 Mines4 arrival (63,10) at T17242, HP106 AC-6 St25; surroundings lit, nearby i at approx (64,13) UNKNOWN, distant h west approx (46,14); down visible southern room around (56,18), exact validate. Return via current upstairs and eastern Minetown route.",
     "Minetown T17172 exact farlook on stationary a(43,7): statue of giant beetle, not hostile ant. Shop Annootok door(44,8) exact welcome, peaceful owner; 44,6 scroll READ ME now bought for400, no debt; stock banded120, visored helmet89 (unknown type, no blind wear), tin7, cursed bubbly200, booze67. Unwanted stock left. Gray ooze P exact (47,11) T17180/87, avoid rust/corrode melee. Peaceful white unicorn at (51,9) T17180, possible gem gifts once verified. Ymla hardware entrance (39,9) open, peaceful owner, key13 + lamp13 + whistle13 all fully paid. Actual helmet/armor remains intact, T17198 x37,y10.",
@@ -1386,6 +1437,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T17370 no nearby hostile, exact new native save confirmed. Nymph intended theft neutralized one +6 sword strike; fresh corpse random rotten/unconscious (T17357), no harm, partly eaten left, do not assume telepathy/teleport gained. Identified blessed levitation potion is temporary; plan actual duration and return route, don't cross water blindly. Genocide uncursed targets single species, save for verified endgame threat or blessing; no dwarven own-race genocide. Polymorph control not worn, two poly charges not tested routinely; no unsafe polymorph. MR/reflection still missing. Exact digging3/fire2 usable if level permits. Remember maps are observed; no hidden-state guesses.",
     "D8 G2 quasit source speed15, claw dex drain and bite, high HP, known PR and +6 sword with power gloves. Attempted avoidance then when i adjacent one checked strike exact kill, no damage/stat loss. Green-elf exact peaceful, dwarf peaceful, never attacked. D9 immediate G unknown; no action except read before assessment. G3 ordinary layer, native escape via up.",
     "G3 PASS ordinary level below Minetown, exact down, full HP, normal hunger, unencumbered, food D, healing z, horn h, light J/M verified, 2 rings and gauntlets of power. Arrival G2 UNKNOWN i glyph ~3 tiles, identify immediately before approach; distant h unknown, do not attack peaceful. No new movement before threat assessment.",
     "T17223 new READ ME/key/lamp/whistle all exact uncursed BUC. New lamp J works on/off, primary, M also tested working reserve; no guaranteed fuel count. K ordinary tin duplicate, bagged. Skeleton key I ready; no locks manipulated in town. Known food ration D outside, pancake w and lizard A available, no hunger. Prepare for ordinary Mines below Minetown with verified route and safe return. No MR/reflection/drain resistance; special Catacombs vamp hazards require G7, do not treat lower mine as automatic.",
@@ -1573,8 +1625,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Preserve Attempt 24, Minetown food and BUC logistics, acquire reliable recovery, curse removal, water crossing, MR/reflection before dangerous special levels.",
-  "next_action": "Observe and identify adjacent G at (61,7) and any new G/h, locate actual down stair using safe exploration, avoid peaceful targets and traps. If Mines End identified, apply G7 source mines.des; note Catacombs vamp/levelport hazards. No blind moves.",
+  "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
+  "next_action": "Resume exact native save D9 (12,3) T17370, full106 AC-6 St25 Wi14, J oil lamp OFF. Confirm runtime CI; reobserve ward/map, use light only as needed. Backtrack western corridor to unexplored eastern/southern D9 candidate areas to locate down (not found). Consider using known enlightenment potion in safe ward for full intrinsic review; conserve blessed levitation/uncursed genocide and digging/fire charges. Keep r/p and gauntlets. G7 Mines End variant-specific risk; no blind entry if inadequate.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3161,6 +3213,12 @@
       "observed_at": "2026-12-22T16:51:34.818Z",
       "turn": 17254,
       "summary": "D8 quasit exact one sword kill T17245, no damage after controlled approach; peaceful Green-elf and dwarf avoided. Exact down at (56,18) and D9 arrival at (62,7) T17254 HP106 AC-6 St25. Fresh adjacent G uncertain, evaluate before input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T16:57:40.469Z",
+      "turn": 17370,
+      "summary": "T17349 wood nymph killed in one blow, HP106 no theft. Fresh corpse random rotten sleep, awake T17357; partly eaten left. Identify L picked T17358, read T17359 full identification including blessed levitation, enlightenment, genocide, create monster, accuracy+4, regeneration, searching, polymorph control, bag of holding, digging3/fire2/poly2, skeleton key, oil lamp, blessed jumping boots. Rebagged eight tested items exact T17360–64. Wi14. Current D9 (12,3), full HP106 AC-6 St25, normal hunger unencumbered, lamp OFF, exact Elbereth, native save and launcher confirmed T17370."
     }
   ],
   "model_metadata": {
