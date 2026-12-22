@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 294,
+  "sequence": 295,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T07:51:42.006Z",
-  "checkpointed_at": "2026-12-22T07:51:42.006Z",
-  "base_revision": "10385b9c9ce1d6d23b11b3129204c4285704042d",
+  "status": "paused",
+  "observed_at": "2026-12-22T07:55:45.384Z",
+  "checkpointed_at": "2026-12-22T07:55:45.384Z",
+  "base_revision": "57c35cfbf02b005d33d8332d63443e03da4a73df",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,19 +20,19 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 12237,
-    "x": 47,
-    "y": 19
+    "turn": 12259,
+    "x": 43,
+    "y": 6
   },
   "stats": {
-    "hp": 83,
+    "hp": 88,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
     "ac": -2,
     "xl": 9,
     "hunger": "normal; Hungry T11980, safely retrieved and fully consumed one bagged food ration T11985, normal status thereafter. One additional ration and 13 apples in bag; 7 carrots carried.",
-    "encumbrance": "unburdened T12221, gold and two BUC-verified potions and cursed H ring rebagged",
+    "encumbrance": "unburdened confirmed inventory at native save",
     "gold": 135
   },
   "confirmed_protections": [
@@ -287,11 +287,11 @@
     },
     {
       "letter": "k",
-      "identity": null,
+      "identity": "scroll of remove curse (effect-confirmed, called remove curse)",
       "appearance": "XOR OTA",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T7970 known protected D8 room (76,17), positively farlooked and picked up, unread. T12217 altar drop and selective pickup directly established uncursed."
+      "notes": "T7970 known protected D8 room (76,17), positively farlooked and picked up, unread. T12217 altar drop and selective pickup directly established uncursed. T12254–56 Annootok offered 30, source price class 80 previously calibrated 3/8, offer declined and no-charge recovery. T12257 exact effect, consumed, user label remove curse."
     },
     {
       "letter": "b",
@@ -341,9 +341,9 @@
       "identity": "wand of light",
       "appearance": "curved wand",
       "quantity": 1,
-      "buc": "cursed",
+      "buc": "uncursed (source-proven remove curse while wielded; no cursed prefix in fully identified inventory T12258)",
       "charges": 14,
-      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item."
+      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use."
     },
     {
       "letter": "w",
@@ -473,6 +473,11 @@
       "appearance": "LOREM IPSUM",
       "identity": "scroll of light",
       "evidence": "Read owned o after prior calibrated D14 price, exact lit field effect T11855, no ailment. 3.6.7 read.c SCR_LIGHT."
+    },
+    {
+      "appearance": "XOR OTA",
+      "identity": "scroll of remove curse",
+      "evidence": "T12254 observed sale offer 30, uncursed BUC; T12257 exact 'You feel like someone is helping you' from 3.6.7 read.c remove curse, named manually, formerly cursed wielded wand changed to no cursed prefix. Not random cross-run appearance."
     }
   ],
   "map_summary": [
@@ -611,6 +616,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Formerly cursed G light now verified effect of remove curse while wielded, no cursed prefix at T12258 and all 14 charges retained. If BUC uncertainty persists, reconfirm at altar before zapping; don't repeat old catastrophic explosive-wand assumption. No unknown items bought. Gold 135 loose, 117 bagged.",
     "Golem class glyph apostrophe was omitted from old parser, detected by exact attack message at T12226 and farlook (47,16). Add punctuation monster classes, e.g. apostrophe, and verify all map symbols before input. Rock mole in town actually damaged terrain; former wall/hall assumptions must be checked, not reused blindly.",
     "Light bottleneck materially improved: new o lantern verified on/off, five spare candles outside bag. No tested exact fuel count; use only in darkness. Old m empty sold for 6, e newly candles not old dropped lamp. Avoid unnecessary cursed wand use. Current shop no debt, BUC on new light unknown.",
     "T12085 poisoned dart used against monkey: exact lawful alignment warning. Preventive rule: no discretionary poisoned weapons for lawful hero, even when individual damage benefits seem high; check alignment prior to special quest. Dart spent, not presumed recoverable. Cancellation i exact 0:3 after one use. Dust 'EXbereth' at Mine1 (47,16) malformed, not protection.",
@@ -672,8 +678,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Sustainable light secured; use Minetown to identify high-value unknowns and improve poison/escape/defensive readiness before return to main dungeon.",
-  "next_action": "Minetown (47,19), HP83/88, two isolated threats killed, 135 loose +117 bag gold. Confirm gnomes peaceful, recover naturally while using known south/west path then north toward Annootok store (44,8) only if clear. Survey stock for genuinely valuable healing, defensive or identification resource, no blind purchase. If session end approaching choose safe native boundary with no debt. Continue after green CI.",
+  "objective": "Use new verified safe light resources and teleport control to prepare remaining kit (poison resistance, escape, MR/reflection) and advance toward ascension.",
+  "next_action": "Routine scheduled handoff, user continuation authorized. Verify exact runtime HEAD and green CI, original Ensslin EU Resume [nh367-hdf] and actual Minetown general store (43,6), T12259 88/88, AC−2, XL9, no status or debt. Safe new light available: o lantern off, e five spare candles, G wand of light (0:14) formerly cursed, exact remove curse while wielded T12257 and inventory no cursed prefix at T12258; BUC check at altar if fuller confirmation needed before first zap. Teleport control p right, free action r left, +4 sword a. Cash 135 outside +117 bag. Shop current swirly potion 67 duplicates known stock, READ ME scroll 400 not affordable, banded mail 120 same base AC/MC as bronze but 100 lighter and different erosion; no purchase yet. Avoid statue a(43,7), peacefully exit if no further shop benefit. Maintain single terminal owner and continue to main strategic preparation.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1396,6 +1402,12 @@
       "observed_at": "2026-12-22T07:51:42.006Z",
       "turn": 12237,
       "summary": "Left neutral altar without incident, peaceful priest and gnome untouched. T12226 gold golem hit displaced image from west. Apostrophe glyph was absent from previous hostile parser; actual (47,16) farlook confirmed, parser expanded. Source 3.6.7 monst.c L2053–58 SP9 AC6 two physical 2d3 claws, no special effect. Controlled wait from (49,17) drew it to (48,17), four observed sword hits killed T12231, HP84 from88. T12233 collected exact 135 gold; prior 117 remains bagged. Rock mole positively identified and tried to avoid, adjacent bite T12235 HP85→82; shopkeeper repaired wall after mole dig. Three checked sword blows killed rock mole T12237 HP83, no poison, no peaceful attack. Current D7 (47,19), G at (51,17),(30,19), no immediate hostile. No gameplay after kill before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T07:55:45.384Z",
+      "turn": 12259,
+      "summary": "Recovered while following town north route to Annootok; identified peaceful gnomes, shopkeeper and priest, statue a(43,7) farlook confirmed giant beetle statue, not monster. In store exact swirly potion 67, READ ME 400, banded mail 120; none purchased. Offered own uncursed XOR OTA (k) for price only, exact 30, declined and confirmed no charge then selectively recovered; 3.6.7 shk.c set_cost divisor2 and unknown-object lowball 3/4, historical same merchant calibrated 3/8, base80 (remove curse/enchant armor); alternative base60 enchant weapon considered safe. Source objects.c and read.c, no over-enchanted armor. At full HP, temporarily wielded known cursed G wand of light (0:14), source wield.c will_weld excludes wands, uncursed remove curse applies to W_WEP. Read k exact 'You feel like someone is helping you', manually named remove curse, no harm. T12258 a +4 sword re-wielded; inventory G wand of light 0:14 lacks prior cursed prefix, p teleport control right, r free action left, all unchanged. T12259 exact no debt to Annootok; safe native Shift+S, exact 'Really save? [yn] (n)', y and original Hardfought Europe signed-in Ensslin showing Resume last save [nh367-hdf]. No game action after save. Routine active automation handoff, not owner pause."
     }
   ],
   "model_metadata": {
