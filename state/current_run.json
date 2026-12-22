@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 208,
+  "sequence": 209,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:04:15.815Z",
-  "checkpointed_at": "2026-12-22T00:04:15.815Z",
-  "base_revision": "97f633ecf68f30dfffa37c8a1229cb1876c265ba",
+  "observed_at": "2026-12-22T00:06:51.654Z",
+  "checkpointed_at": "2026-12-22T00:06:51.654Z",
+  "base_revision": "6ca410f344f2b33dfc88964686f21bdda9131b13",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9764,
+    "turn": 9769,
     "x": 59,
-    "y": 11
+    "y": 10
   },
   "stats": {
     "hp": 79,
@@ -31,8 +31,8 @@
     "power_max": 12,
     "ac": -2,
     "xl": 8,
-    "hunger": "normal; exact ration finished T9705 after Hungry first appeared T9697; no food ration remaining, two lizard corpses kept for stoning",
-    "encumbrance": "unburdened",
+    "hunger": "normal; last ate T9705. New 3 food rations, 13 apples stowed and 9 carrots outside bag after one used; unknown BUC from bones",
+    "encumbrance": "unburdened confirmed 'Your movements are now unencumbered'",
     "gold": 78
   },
   "confirmed_protections": [
@@ -230,6 +230,34 @@
           "quantity": 1,
           "prior_letter": "s",
           "notes": "D12 (44,14) found T9570, picked up T9571, exact 'You put an emerald potion into the bag' T9572."
+        },
+        {
+          "identity": "apple",
+          "quantity": 13,
+          "buc": null,
+          "prior_letter": "s",
+          "notes": "Selected stowed T9768; verify via bag read when tactically clear."
+        },
+        {
+          "identity": "food ration",
+          "quantity": 3,
+          "buc": null,
+          "prior_letter": "F",
+          "notes": "Exact put 3 food rations into bag T9768."
+        },
+        {
+          "identity": "leather gloves",
+          "quantity": 1,
+          "buc": null,
+          "prior_letter": "i",
+          "notes": "From probable bones; selected stowed T9768; do not wear without BUC."
+        },
+        {
+          "identity": "cloak of displacement +0",
+          "quantity": 1,
+          "buc": "uncursed",
+          "prior_letter": "m",
+          "notes": "Known owned spare, selected stowed T9768."
         }
       ]
     },
@@ -305,37 +333,12 @@
       "enchantment": 0
     },
     {
-      "letter": "m",
-      "identity": "cloak of displacement",
-      "appearance": "tattered cape",
-      "buc": "uncursed",
-      "quantity": 1,
-      "wear": null,
-      "notes": "T8903 explicit uncursed altar pickup. T8906 put on at neutral altar, direct game announcement of displacement and AC -3. Not poison protection or reliable emergency defense.",
-      "enchantment": 0
-    },
-    {
       "letter": "n",
       "identity": "tin whistle",
       "appearance": "whistle",
       "buc": "not cursed (high note, exact blessed/uncursed unresolved)",
       "quantity": 1,
       "notes": "T8611 safe apply at quiet D6 (22,7), explicit 'You produce a high whistling sound.' Source 3.6.7 use_whistle high for noncursed tin and shrill for cursed; not magical recall. Sound may wake nearby monsters."
-    },
-    {
-      "letter": "i",
-      "identity": "food ration",
-      "buc": null,
-      "quantity": 0,
-      "notes": "T8889–8890 owned and paid at Trenggalek's Minetown delicatessen, exact 2 at 60 each, explicit no debt. T9576 offered to D12 saddled warhorse: exact miss but verified peaceful afterward. Same ration picked up T9578, still one owned. T9705 exact finished eating food ration after protected spacing; ration consumed. No assumption of reserve."
-    },
-    {
-      "letter": "v",
-      "identity": "orcish dagger",
-      "quantity": 0,
-      "buc": null,
-      "notes": "Last ready orcish dagger fired from D11 (26,13) north; hit the ghoul T9550 and was not retrieved. v absent from full inventory afterward.",
-      "wear": "quivered"
     },
     {
       "letter": "w",
@@ -370,14 +373,6 @@
       "notes": "One red gem thrown at identified gremlin T9640; missed; '*' at/near (46,11) in north-south corridor after gnome went from view. Not recovered. Same red gem physically picked back up T9658 by exact message; restored count two."
     },
     {
-      "letter": "F",
-      "appearance": "blue gem",
-      "identity": null,
-      "buc": null,
-      "quantity": 0,
-      "notes": "Blue gem thrown T9551 as safe improvised projectile and hit ghoul; not retrieved."
-    },
-    {
       "letter": "u",
       "appearance": "marble wand",
       "identity": "wand of digging",
@@ -387,6 +382,22 @@
       "quantity": 1,
       "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed. T9693 exact 'The wand is too worn out to engrave.' Operationally exhausted; no repeated checks or emergency dependence, recharge before relying.",
       "charge_status": "operationally depleted; precise numeric value not independently observed"
+    },
+    {
+      "letter": "v",
+      "identity": "carrot",
+      "quantity": 9,
+      "buc": null,
+      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food."
+    },
+    {
+      "letter": "G",
+      "identity": null,
+      "appearance": "curved wand",
+      "quantity": 1,
+      "buc": null,
+      "charges": null,
+      "notes": "Acquired from ghost's recovered D12 cache, explicit inventory T9767. Kept outside bag; no use or identity inferred."
     }
   ],
   "identified_items": [
@@ -429,6 +440,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9769 p(59,10) at actual cardinal corridor north of east room. HP79/79 AC−2, w lit, $78 loose, no ailments and unburdened. Ordinary named ghost destroyed T9766, opened traversable tile and found old cache. East along (60,10),(61,10),(62,10) # now mapped, further unknown. Horse confirmed tame & saddled at (59,13), engaged with gremlin (58,13), both alive. Remaining cache gear, single carrot/slime mold, gold & old human corpse not taken.",
     "Main D12 East Room north doorway at (59,11), HP79/79 T9764. Old giant rat corpse underfoot left untouched. Direct farlook of blank (59,10) identified named hostile ordinary ghost, not hidden wall; corridor glyphs (60,10),(61,10) extend east. Named ghost and static old corpses suggest ordinary bones mechanics but source of current layout/items unconfirmed. Keep pot/armor BUC unknown; all exact items need verification. Horse peaceful unhit last (61,13); no other nearby visible threat.",
     "Main D12 T9762 (58,15), full HP79/79 AC−2, w running and normal status. Actual east room one gremlin killed by sword; no observed other hostile inside. Peaceful saddled warhorse u(61,15) latest. Retreat door (57,15) open; at least two gremlins and a 'c' unconfirmed cockatrice class west of north junction, not safe to return without observation. Verified dust Elbereth at corridor (55,15) T9752 after malformed first attempt, demonstrated two gremlin flights; re-read actual floor if revisited. North room door (59,11) and potential new corpse/visible route (59,10) from late previous wake; proof still to follow.",
     "NATIVE SAVE T9724 Main D12 (52,15) middle of lit east-west corridor on exactly re-read dust Elbereth. HP73/79 AC−2 XL8 Pw12/12 Wi12, 78 gold HUD, 94 stowed, not hungry/status clear. Last visible gremlin west (47,15), distance5. Other earlier g fled east, no death or confinement assumed. West corridor goes to (47,15),(47,14),(45,14), D12 up (40,15), multiple gremlins/friends in landing room. East through door (57,15), tested close failed ('The door resists!'), East Room and fountain (58,12), doubtful north connector through (59,11). D12 down unknown. Ration consumed, both digging and slow wands effectively exhausted, w lamp lit; reserve only two lizards for stoning, no verified ready ranged weapon or direct escape.",
@@ -529,8 +541,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Continue original Attempt 24 from guarded D12 corridor and build sustained food/defensive options; D12 downstream stairs, accessible exits and safe escape resources are the next concrete goals.",
-  "next_action": "Prefer holding one checked action for ordinary ghost movement and use actual route if it clears. If it blocks exit and fresh isolated target verified, controlled single sword strikes acceptable at HP79, no ward at foot, with clear retreat room and monitored physical-only risk. No unsafe long repeats. Search east/north for actual loot and stairs; blessings/identities not assumed.",
+  "objective": "Use the new supplies and tame warhorse to secure the new northeastern D12 route, then find down and strengthen defensive/escape capabilities.",
+  "next_action": "Avoid defeating pet by accidental direction or throwing through it. Observe ally and enemy, allow verified following if nearby, and explore live east corridor with mounted possibilities only after source check and safe saddle state. Take new food from bag only in a safe food window. Use unknown curved wand only after G4 safe identification; prioritize potential escape capability.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -737,6 +749,12 @@
       "observed_at": "2026-12-22T00:04:15.815Z",
       "turn": 9764,
       "summary": "Ordinary north move had been withheld previously due blank glyph; direct zero-turn farlook from actual open doorway (59,11) to cardinal (59,10) revealed named ordinary ghost (not shade). G0 distinguishes blank ghost from unknown stone. 3.6.7 monst.c: ordinary ghost speed3, AC −5, physical touch 1d1, phase walls, cold/disintegration/sleep/poison/stone resist; evaluate single attack or simple bypass, avoid mistaking later blank glyphs. bones.c source says most inherited items become cursed; no unidentified equipment automatically donned. Prior % at (59,10) now not displayed; do not infer death or exact item."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:06:51.654Z",
+      "turn": 9769,
+      "summary": "T9765 hit named ordinary ghost once; verified same blank target again and T9766 exact 'You destroy post163's ghost!', no HP loss. Moved cardinal through open door to (59,10), exact pile of 13 apples, 10+1 carrots, 3 food rations, curved wand, leather gloves, armor and old corpses. Selective pickup confirmed by inventory; did not touch old corpses or wear unknown gear. Temporarily Burdened, selected only gloves/spare cloak/apples/rations for verified bag menu (no wands), then used one preferred carrot on confirmed peaceful saddled warhorse straight through (59,11),(59,12), actual eats carrot. Exact unencumbered message and farlook 'tame saddled warhorse' at (59,13) T9769. It and gremlin (58,13) exchanged misses, do not claim kill or mount. An attempt to launch checkpoint tool was interrupted before verified write; reconciled actual HEAD, sequence and full controls; no duplicate writes."
     }
   ],
   "model_metadata": {
