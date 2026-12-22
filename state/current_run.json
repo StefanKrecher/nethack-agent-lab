@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 328,
+  "sequence": 329,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T09:39:28.871Z",
-  "checkpointed_at": "2026-12-22T09:39:28.871Z",
-  "base_revision": "0cb9be6921259ff15950942b1656a331ca77d61d",
+  "observed_at": "2026-12-22T09:40:07.604Z",
+  "checkpointed_at": "2026-12-22T09:40:07.604Z",
+  "base_revision": "8ec74bd5a794cbd6301e675aa64cb5ba05d6c916",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 13,
+    "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 13141,
-    "x": 33,
-    "y": 17
+    "turn": 13142,
+    "x": 7,
+    "y": 3
   },
   "stats": {
     "hp": 88,
@@ -679,6 +679,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 return from D13 T13142 (7,3), no nearby visible creature, distant e(70,14) uncertain/stale. HP88/88, normal status, lantern o ON. D14 previous unknown hallucinated pursuer(s) not proven gone; identify before engagement. No PR, no reliable initiating escape or MR/reflection. Western route known; deliberate search of safe resources vs west-room combat.",
     "D13 T13141 (33,17), exact Hallu ended 'Everything looks SO boring now.', HP88/88, no visible monster, normal hunger, AC−2. No poison resistance acquired. D14 previous unknown attacker(s) and possible werecreature; use direct farlook now sight restored. Lantern o ON, no warning. D14 up landing can be contested despite clean prior frame; check before any onward steps. Avoid violet fungus corpse (200 Hallu) in future.",
     "D13 returned (33,17) T13124 HP88/88, still Hallu, no visible creature, Norn call only. D14 multiple hallucinated glyphs and attacks on displaced image, full HP throughout; one message 'turns into' suggests possible werecreature but actual identity unknown. Evaded instead of attacking. Lantern o ON exact T13103, no warning. D14 hero stair route x10 north still open at T13122; opponents behind, possible follow if nearby. ~18 turns Hallu expected; recover on observed stair after checking exact layout and no threats. No poison resistance confirmed.",
     "D14 return T13095 (5,15), Hallu remains, HP88/88. Hallucinated q at (6,16) same coordinate as & before descending. It did not damage hero, identity/peacefulness unresolved; do not attack based on hallucination. D15 T13094 approaching glyph at (60,8) from (59,9), avoided via up. D15 distant I(49,9), sounds.c General MacArthur is Hallu barracks clue, avoid barracks. Hallu recovery on stairs maintained full HP and no hunger status through 138 turns; expected ~47 turns remain. D14 known route to west/north up if safe; do not assume adjacent creature hostile or safe.",
@@ -773,7 +774,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Resume meaningful route now Hallu cured. Verify D13 down (33,17), scout known D14 arrival with immediate exact threat identification, no blind melee. Choose safe independent equipment/PR opportunities. Do not recross if arrival dangerous; actual health and resources dictate.",
+  "next_action": "D14 fresh normal sight. Explore known corridor x10 south, identify actual enemy near turn changes, no optional unsafe melee, consider central/eastern shops/resources or known down if appropriate. Lantern ON. Avoid unexplored area when threatened.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1700,6 +1701,12 @@
       "observed_at": "2026-12-22T09:39:28.871Z",
       "turn": 13141,
       "summary": "On D13 cleared ordinary down stair monitored individual waiting actions ended Hallu T13141, exact message Everything looks SO boring now; full HP88, normal status, no creature. Entire episode survived without HP loss; no PR message. Correct source eat.c violet fungus special Hallu penalty even though not poisonous."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:40:07.604Z",
+      "turn": 13142,
+      "summary": "After Hallu ended, reentered ordinary D14 from D13, actual arrival (7,3) T13142 HP88/88 normal sight; distant e only. No immediate threat on current frame, no death/ascension."
     }
   ],
   "model_metadata": {
