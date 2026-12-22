@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 389,
+  "sequence": 390,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T14:34:46.261Z",
-  "checkpointed_at": "2026-12-22T14:34:46.261Z",
-  "base_revision": "34d505654d2fdff38b7dba1b63d2e5a2e048e199",
+  "observed_at": "2026-12-22T14:39:38.203Z",
+  "checkpointed_at": "2026-12-22T14:39:38.203Z",
+  "base_revision": "8fe89ab8eb46a8c0209ce596b7c23b7b245b3f7c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 15822,
-    "x": 21,
+    "turn": 15889,
+    "x": 32,
     "y": 4
   },
   "stats": {
@@ -31,8 +31,8 @@
     "power_max": 18,
     "ac": -5,
     "xl": 9,
-    "hunger": "Normal T15822",
-    "encumbrance": "Unencumbered T15822",
+    "hunger": "Normal T15889",
+    "encumbrance": "Unencumbered T15889",
     "gold": 0,
     "wisdom": 13
   },
@@ -47,7 +47,8 @@
     "Optional +0 noncursed cloak of invisibility in bag, exact tested T14627–29. This is not magic resistance. Wearing it removes @ player glyph, so do not use prior @-dependent normal-frame parser; verify actual visible terminal cursor against position (setup stationary then controlled single steps) before movement. Displacement w currently worn; invisibility may assist D10 transit after verified source, enemy visibility and suitable fallback.",
     "T14765–14767 optional invisibility equipped and D11 safe cursor navigation tested: DOM snapshot rendered cursor (21,16) on '<', east single (22,16) on '.', west (21,16), exact ':' staircase confirmed with invisible hero. Parser FI must verify true status/prompt/current cursor; not yet used near threats. T14768 displacement restored; invisibility bagged T14769. Source monst.c Woodland-elf, Green-elf, Grey-elf M1_SEE_INVIS; monmove.c set_apparxy unseen 1/3 correct position vs displaced 1/4, elves see invis, so invisibility NOT strategy against known elf group. Prefer displacement, do not claim cloak solves D10.",
     "T14774 AC−6 from +2 hiking boots exact inventory; T14774 #jump prompt, T14776 actual jump x21,16→x23,17, T14777 actual jump back to x21,16; confirms extrinsic jumping. Source apply.c is_valid_jump_pos physical dist²≤9, target visible, path checked; jump uses walk_path/hurtle_jump then nomul(-1), hunger rnd25. Requires unencumbered, Str≥6, hunger>100, no wounded legs/grab/levitation. Not teleport, obstacle/monster can truncate path, no jumping adjacent to unknown danger. Do not equate 1 displayed turn with one action.",
-    "T14792 actual apply h cured Conf after booze, confirming useful horn; curse absent by behavior and fresh-drop source. Cure chance not guaranteed first application, always verify. T14874 cursed ordinary +0 leather gloves worn, AC−7; prevents direct corpse contact stoning in applicable handling, not stone resistance. Rings currently locked under cursed gloves, prioritize remove curse; no damage or inability to move."
+    "T14792 actual apply h cured Conf after booze, confirming useful horn; curse absent by behavior and fresh-drop source. Cure chance not guaranteed first application, always verify. T14874 cursed ordinary +0 leather gloves worn, AC−7; prevents direct corpse contact stoning in applicable handling, not stone resistance. Rings currently locked under cursed gloves, prioritize remove curse; no damage or inability to move.",
+    "T15889 D21 actual 'tame warhorse' exact farlook (32,8), following successful carrot throw along clear line from (32,4). Pet provides tactical support but no guaranteed protection; monitor pet identity and actual proximity, impairment, feed and follow behavior."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -94,8 +95,9 @@
     {
       "letter": "f",
       "identity": "looking glass (mirror)",
-      "quantity": 1,
-      "buc": null
+      "quantity": 0,
+      "buc": null,
+      "notes": "undefined | T15860 exact looking glass stored to restore mobility."
     },
     {
       "letter": null,
@@ -168,7 +170,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items. | T14559 direct inventory 20 items, 386 gold, GHOTI consumed, TEMOV bagged, no debt. | T15016 new milky potion bagged; 426 gold unchanged, all previous contents confirmed retained by actions. | T15210 direct 21 items, armor restored exterior after test; no discard/stash outside, 426 gold unchanged. | T15292 exact 55 gold put into bag; total481, HUD0. | T15481 clear potion added, 481 gold unchanged. | T15499 additional diamond ring stowed; 481 gold, water and all other contents retained. | D20 added 209+33+81 gold, dark called restore ability potion and clay ring. No new wand stored. | T15793 direct 25 items. | T15802 exhausted light wand, T15805 wand of fire safely stowed; 27 items inferred.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items. | T14559 direct inventory 20 items, 386 gold, GHOTI consumed, TEMOV bagged, no debt. | T15016 new milky potion bagged; 426 gold unchanged, all previous contents confirmed retained by actions. | T15210 direct 21 items, armor restored exterior after test; no discard/stash outside, 426 gold unchanged. | T15292 exact 55 gold put into bag; total481, HUD0. | T15481 clear potion added, 481 gold unchanged. | T15499 additional diamond ring stowed; 481 gold, water and all other contents retained. | D20 added 209+33+81 gold, dark called restore ability potion and clay ring. No new wand stored. | T15793 direct 25 items. | T15802 exhausted light wand, T15805 wand of fire safely stowed; 27 items inferred. | T15859 271 gold added, T15860 mirror f added restored unencumbered. T15885 GNIK SISI VLE scroll bagged. T15888 carrot extracted and thrown at warhorse.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -251,8 +253,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 804,
-          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0. | T14301 removed exactly133, T14302 paid exactly133 for extra healing; total396 bagged, $0. | T14550 withdrew100, paid10 to recover thrown dagger/knife in bookstore (5 each), T14558 stowed90; 386 total. | T14720 exact +40 gold stowed from D12 forest centaur, total426."
+          "quantity": 1075,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0. | T14301 removed exactly133, T14302 paid exactly133 for extra healing; total396 bagged, $0. | T14550 withdrew100, paid10 to recover thrown dagger/knife in bookstore (5 each), T14558 stowed90; 386 total. | T14720 exact +40 gold stowed from D12 forest centaur, total426. | T15859 271 coins deposited, total1075 by exact recorded additions."
         },
         {
           "appearance": "moonstone ring",
@@ -406,9 +408,9 @@
         },
         {
           "identity": "carrot",
-          "quantity": 1,
+          "quantity": 0,
           "buc": null,
-          "notes": "T14722 old exterior carrot stowed to restore unencumbered; food age uncertain."
+          "notes": "T14722 old exterior carrot stowed to restore unencumbered; food age uncertain. | T15888 extracted v, thrown at warhorse T15889, exact tame farlook."
         },
         {
           "identity": "low boots +0",
@@ -466,6 +468,20 @@
           "buc": null,
           "charges": null,
           "notes": "T15796/98 soldier observed using wand, T15800 killed, picked b T15804 and stored T15805. At least four prior fire zaps attributed to same soldier (two before visual confirmation), charge count unverified. Not ready emergency tool; no blind use while unknown BUC."
+        },
+        {
+          "identity": "looking glass (mirror)",
+          "quantity": 1,
+          "buc": null,
+          "notes": "T15860 exact stowed.",
+          "prior_letter": "f"
+        },
+        {
+          "appearance": "GNIK SISI VLE",
+          "identity": null,
+          "quantity": 1,
+          "buc": null,
+          "notes": "D21(34,4) pickup e T15884; T15885 bagged, never blind read."
         }
       ]
     },
@@ -610,7 +626,7 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning. | T14087 exact 'Your lamp is now off.' | T14306 first observed 'Your lantern is getting dim'; 3.6.7 timeout.c warnings 150/100/50/25 fuel, exact threshold unknown; T14313 off. Reserve lamp in bag and 14-charge light wand. Use sparingly. | T14435 second observed dim warning. T14450 exact lamp off. First warning 14306 and source 150/100/50/25 fuel, threshold unknown. Reserve lamp in bag and 14-charge wand of light; use conservatively. | T15106 activated in D15 on exact ward, verified controlled jumps while lit; T15133 exact lamp off on D16. Fuel uncertain, preserve. | T15761 third dim warning, T15786 fourth, exact OFF T15787; fuel very limited."
+      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning. | T14087 exact 'Your lamp is now off.' | T14306 first observed 'Your lantern is getting dim'; 3.6.7 timeout.c warnings 150/100/50/25 fuel, exact threshold unknown; T14313 off. Reserve lamp in bag and 14-charge light wand. Use sparingly. | T14435 second observed dim warning. T14450 exact lamp off. First warning 14306 and source 150/100/50/25 fuel, threshold unknown. Reserve lamp in bag and 14-charge wand of light; use conservatively. | T15106 activated in D15 on exact ward, verified controlled jumps while lit; T15133 exact lamp off on D16. Fuel uncertain, preserve. | T15761 third dim warning, T15786 fourth, exact OFF T15787; fuel very limited. | T15881 lit to inspect room, T15884 exact off; near burnout, reserve lantern remains."
     },
     {
       "letter": null,
@@ -873,6 +889,7 @@
     }
   ],
   "map_summary": [
+    "D21 T15823–15889: exact ward on up(21,4). Tengu peaceful (20,8) and later (38,17), not attacked. North door (24,3) leads east corridor to apparent dead end (28,3); 4 searches then ettin mummy appeared, exact ward, s dagger hit and two sword attacks destroyed T15835 HP106; corpse and wrapping left (25,3), own s recovered at (24,3). Return up room, east door (24,6) then (25,6..12), (24,12..14), (23,14..17), (24,17) into southern room x25..37 y16..18. 271 gold (29,17) bagged, mirror stowed for weight. Gargoyle (49,17) exact, avoided east corridor. Tengu opened (37,15) door, north x37,y14..10, tight NE diagonal (38,9) avoided west x36..32,y10 then x32 north to y4 via doorless (32,6). Lantern revealed small room x32–34 y4–5, scroll (34,4) acquired/stowed. Warhorse u followed (32,7), exact ward (33,4) elicited retreat. Extracted carrot v at T15888; from (32,4) threw south at aligned u (32,8), T15889 farlook 'tame warhorse' (no damage). New pet last x32,8, must verify proximity and condition, keep food accessible, never hit it. Room has no obvious second exit; bounded search before retracing.",
     "D20 T15805–22: (35,6) west through x34..31,y6, connects directly x30..23 central room. Trapper t surprise attack T15811 at (28,7) adjacent to hero (27,6), no HP loss; immediate west retreat via x26,6→x24,6→(23,7)→x19,7→(19,6) west x18..11,y6. Exact dust Elbereth and same-tile down at (11,6), ordinary D21 arrival (21,4) T15822 HP106/106 AC−5. Live map D21 i(19,7) prior peaceful tengu must reverify, no close visible foe; east doorless (24,6), corridor south and eastern rooms previously known only partial. Do not eat peaceful tengu or expose to trapper. D20 return verified.",
     "D20 cleared previously unknown fire zapper soldier near (35,6), south alternate to room x37–39, safe observed passage from (36,6) to (35,6). Pile remains at (35,6), no corpse listed. Additional northward chamber/remainder unexplored.",
     "D20: up(12,16) ward; statue H(11,17) confirmed. North x10 corridor to down(11,6), east door(13,6) to x19,7→room x23–29 y4–7→south x27,8–12→room x22–29 y14–16→east(30,15) door→x31,12→x33,12→x34,9→x35,8→east door(36,8) to lit chamber x37–39 y4–8. Untouched chest contents at (38,8): gray stone (possible loadstone), two spellbooks, 2 tripe; chest checked, unlocked, tipped. Alternate doorway x35,6 not explored. Murky potion dropped at (38,4).",
@@ -1056,6 +1073,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D21 gargoyle exact farlook (49,17) T15860, left alive. Warhorse now verified tame (32,8); do not confuse new u with this pet without reverify. Tengu peaceful, may move/teleport, avoid hitting. D21 no resistance/escape upgrade other than new pet; no MR/reflection, healing, stone resistance; G7 not met. Lamp off near exhaustion. Newly acquired scroll identity/BUC unknown.",
     "D20 trapper t (28,7) attack by surprise T15811 while crossing known dark area. Avoid immediately, no HP loss; engulf/digest hazard. Do not confuse remembered clear map with live safety. D21 i last known peaceful tengu, actual identity reverify. D21 ordinary, no Medusa or Castle attempted. G7 next special level remains blocked pending prerequisites.",
     "D20 identified soldier at (34,7), wand forked identified fire T15796. Weapon spear, observed four strikes from x36,6 killed T15800, no HP harm but gloves burnt AC−5. Remaining loot at x35,6 helmet/leather gloves/low boots/small shield/leather armor/spear. G2/G8: do not infer empty wand from weapon being wielded; source muse.c lined_up requires orthogonal/diagonal line, choose nonaligned route where possible. Unknown wand k and depleted i outside, never bag cancellation; fire and light safely bagged.",
     "T15792–93 nearby/distant zap, unseen source, fire beam bounced through chamber and struck; innate fire resistance prevented HP harm but cloak smouldered AC−6. Do not stay in ray line; observe immediately on restore, locate/avoid caster, retreat to verified route as safe. No visible caster. No MR/reflection. Last wand light charge exhausted, lantern near burnout. No blind gray stone pickup or wand test under threat.",
@@ -1205,7 +1223,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D21 current regular upstairs (21,4), T15822, HP106 AC−5. Reverify peaceful i, exact ward on stairs and inspect known/nearby routes. Seek healing, lighting, MR/reflection and other gear; do not enter special level until G7 passes. Avoid optional trapper fight on D20.",
+  "next_action": "D21 current small room (32,4) T15889 full HP, normal load, exact tame warhorse last (32,8). Verify pet on live frame; consider accessible single apple for pet logistics, bounded search west/north if safe, otherwise retrace and explore eastern passage with pet support, avoid gargoyle and special-level transition before G7. Seek MR/reflection, healing, remover for cursed gloves and lighting.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2498,6 +2516,12 @@
       "observed_at": "2026-12-22T14:34:46.261Z",
       "turn": 15822,
       "summary": "D20 east passage links center x31,6. Trapper surprise from (28,7), immediate retreat west with no damage. Exact Elbereth on known ordinary down (11,6); 'You descend the stairs' then D21 displayed (21,4), HP106/106 Pw18/18 AC−5 XL9 T15822, normal hunger and load. Both return stair identities verified previously; G3 ordinary destination."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T14:39:38.203Z",
+      "turn": 15889,
+      "summary": "Ettin mummy isolated and destroyed with dagger + two sword strikes no damage; s recovered, aged corpse/wrapping left. D21 +271 gold stored and mirror stowed restored normal load. Gargoyle identified but not fought; peaceful tengu opened door, bypass west of tight diagonal. Light found GNIK SISI VLE; scroll bagged, lantern off. Warhorse pursued, exact Elbereth verified T15887; carrot v extracted, throw south T15889 and farlook exact 'tame warhorse'. HP106/106 AC−5 XL9 x32,4. No blind unknown-item use."
     }
   ],
   "model_metadata": {
