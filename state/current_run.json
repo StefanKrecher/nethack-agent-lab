@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 480,
+  "sequence": 481,
   "run_id": "attempt-24",
-  "status": "saved",
-  "observed_at": "2026-12-22T18:26:03.816Z",
-  "checkpointed_at": "2026-12-22T18:26:03.816Z",
-  "base_revision": "0d9d040c7464e08498895c63e1003e8fd8e031cb",
+  "status": "paused",
+  "observed_at": "2026-12-22T18:26:47.591Z",
+  "checkpointed_at": "2026-12-22T18:26:47.591Z",
+  "base_revision": "3ccb48f857a8c014f5c9f853125ad144a9764e70",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1540,6 +1540,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "CP480 erroneously serialized status 'saved', disallowed by approved schema. CI failure 51135804822 diagnosed $.status not in enum. Native save evidence unchanged. Corrected status to approved 'paused' (technical handoff between authorized automated episodes, not owner pause); no gameplay since save.",
     "D8 returning staircase is not invulnerable: wizard attacked on arrival for 7HP; verified isolated adjacent and killed with +6 Excalibur. Current D8 remaining visible hill orc, likely more monsters; use fresh arrival and G2, control chokepoint. Do not treat Elbereth as universal spellcaster protection; do not fight from ward. Northern route to Sokoban blocked by boulder and wall, use south corridor.",
     "G8 door trap false negative: one no-trap #untrap does not guarantee safe door; actual D8 (43,8) explosion did 10 HP/Stun despite prior check. Horn immediately cured. Future optional locked doors use multiple bounded checks (still probabilistic), safe HP and escape, weigh alternatives. D8 gnomish wizard and hobgoblin last adjacent south corridor, reassess on return; don't fight two simultaneously or from Elbereth.",
     "G6 PASS renewed for one dip at second ordinary fountain: cursed thoroughly rusty +6 still wielded, erosion capped and success blesses/clears. Full health, ready heal, mapped west retreat and adjacent exact Elbereth. Other fountain outcomes remain as CP472; evaluate each new frame, not unchecked repetitions.",
@@ -3600,6 +3601,12 @@
       "observed_at": "2026-12-22T18:26:03.816Z",
       "turn": 18340,
       "summary": "Full HP106 at D7 stair room; exact Elbereth; native save yes, signed-in launcher r Resume last save nh367-hdf."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:26:47.591Z",
+      "turn": 18340,
+      "summary": "No game input after native save; previous observation remains exact. Schema correction only."
     }
   ],
   "model_metadata": {
