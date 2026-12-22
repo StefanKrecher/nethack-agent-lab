@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 363,
+  "sequence": 364,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T11:47:40.545Z",
-  "checkpointed_at": "2026-12-22T11:47:40.545Z",
-  "base_revision": "2a035c493a82ba3b70bbe8cb5f73ed84b3d9b495",
+  "observed_at": "2026-12-22T11:51:18.053Z",
+  "checkpointed_at": "2026-12-22T11:51:18.053Z",
+  "base_revision": "c41837da0f7fdb4fd6404b2bc4fe2f75e1d3aacf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,21 +18,21 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 14,
+    "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 14619,
-    "x": 60,
-    "y": 5
+    "turn": 14675,
+    "x": 33,
+    "y": 17
   },
   "stats": {
-    "hp": 86,
+    "hp": 91,
     "hp_max": 91,
     "power": 15,
     "power_max": 15,
     "ac": -4,
     "xl": 8,
     "hunger": "Normal HUD T14619, fresh gray unicorn corpse 300 nutrition completely eaten; no poison resistance message.",
-    "encumbrance": "Unencumbered T14087",
+    "encumbrance": "Unencumbered T14629–14675",
     "gold": 0,
     "wisdom": 13
   },
@@ -43,7 +43,8 @@
     "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity.",
     "Extrinsic teleport control: T12182 identify p = uncursed ring of teleport control; T12183 equipped right, T12184 inventory confirms worn and free action still on left. Does not itself enable teleport; no claim it overrides level restrictions or Amulet effects.",
     "T12764 actual hostile quantum mechanic AD_TLPT activated ring of teleport control; direct target prompt and cursor selection (9,16) yielded exact actual D9 arrival. Does not itself enable initiating teleport or guarantee level restrictions.",
-    "Displacement from re-equipped uncursed cloak w T13831, exact message monsters have difficulty pinpointing location. Ring free action and teleport control directly confirmed worn left and right T13834. Source polyself.c adjabil changes level-based intrinsics on newman; XL7 still Valkyrie speed threshold, reverify; prior intrinsic fire/cold, telepathy not shown lost."
+    "Displacement from re-equipped uncursed cloak w T13831, exact message monsters have difficulty pinpointing location. Ring free action and teleport control directly confirmed worn left and right T13834. Source polyself.c adjabil changes level-based intrinsics on newman; XL7 still Valkyrie speed threshold, reverify; prior intrinsic fire/cold, telepathy not shown lost.",
+    "Optional +0 noncursed cloak of invisibility in bag, exact tested T14627–29. This is not magic resistance. Wearing it removes @ player glyph, so do not use prior @-dependent normal-frame parser; verify actual visible terminal cursor against position (setup stationary then controlled single steps) before movement. Displacement w currently worn; invisibility may assist D10 transit after verified source, enemy visibility and suitable fallback."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -379,10 +380,16 @@
         },
         {
           "appearance": "ornamental cope",
-          "identity": null,
+          "identity": "cloak of invisibility +0",
           "quantity": 1,
+          "buc": "not cursed (removed successfully)",
+          "notes": "Gray unicorn loot T14598, picked up T14599, bagged T14601 restored unencumbered. 3.6.7 objects.c shuffled magical cloaks; displacement already game-identified, so plausible protection, invisibility, magic resistance. No subtype or BUC verified. Source do_wear.c protection/invisibility auto-identify, magic resistance no immediate message. Controlled test only safe placement, consider curse/can't remove. | T14624 extraction j. T14627 actual 'Suddenly you cannot see yourself. You are now wearing a cloak of invisibility.' T14628 successfully removed +0, no curse; T14629 redonned +0 displacement and stowed invisibility, normal load."
+        },
+        {
+          "identity": "lizard corpse",
+          "quantity": 2,
           "buc": null,
-          "notes": "Gray unicorn loot T14598, picked up T14599, bagged T14601 restored unencumbered. 3.6.7 objects.c shuffled magical cloaks; displacement already game-identified, so plausible protection, invisibility, magic resistance. No subtype or BUC verified. Source do_wear.c protection/invisibility auto-identify, magic resistance no immediate message. Controlled test only safe placement, consider curse/can't remove."
+          "notes": "T14623 exact partial stash to keep total carrying weight manageable; 2 outside, 2 inside."
         }
       ]
     },
@@ -404,8 +411,8 @@
       "letter": "A",
       "identity": "lizard corpse",
       "buc": null,
-      "quantity": 4,
-      "notes": "Full inventory at T8447 confirms two lizard corpses outside bag; reserve at least one for stoning, no direct stone resistance. | T14240 consumed one of 3 reserve lizards (2 left); T14243 fresh killed lizard recovered, count3 again. | Fourth lizard at T14527 picked up."
+      "quantity": 2,
+      "notes": "Full inventory at T8447 confirms two lizard corpses outside bag; reserve at least one for stoning, no direct stone resistance. | T14240 consumed one of 3 reserve lizards (2 left); T14243 fresh killed lizard recovered, count3 again. | Fourth lizard at T14527 picked up. | T14623 exact 2 put in bag, 2 carried, 4 total."
     },
     {
       "letter": "J",
@@ -528,11 +535,11 @@
       "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning. | T14087 exact 'Your lamp is now off.' | T14306 first observed 'Your lantern is getting dim'; 3.6.7 timeout.c warnings 150/100/50/25 fuel, exact threshold unknown; T14313 off. Reserve lamp in bag and 14-charge light wand. Use sparingly. | T14435 second observed dim warning. T14450 exact lamp off. First warning 14306 and source 150/100/50/25 fuel, threshold unknown. Reserve lamp in bag and 14-charge wand of light; use conservatively."
     },
     {
-      "letter": null,
+      "letter": "e",
       "identity": "orcish dagger",
-      "quantity": 0,
+      "quantity": 1,
       "buc": null,
-      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead. | T14393 and T14425 controlled throw; exact recovered T14399/T14432. | T14502 recovered dagger after succubus throw; at ready. | T14551 re-purchased for5 from shop after bee dagger throw; paid and directly verified. | T14572 recovered after ranged unicorn hit earlier; killed hobgoblin with dagger and recovered T14577. T14594 thrown NW at succubus, game confirmed hit, dagger now on floor x61,5 adjacent on observed map. Slot e was ornamental cope now bagged.",
+      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead. | T14393 and T14425 controlled throw; exact recovered T14399/T14432. | T14502 recovered dagger after succubus throw; at ready. | T14551 re-purchased for5 from shop after bee dagger throw; paid and directly verified. | T14572 recovered after ranged unicorn hit earlier; killed hobgoblin with dagger and recovered T14577. T14594 thrown NW at succubus, game confirmed hit, dagger now on floor x61,5 adjacent on observed map. Slot e was ornamental cope now bagged. | T14621 recovered, initially burdened; T14623 stowed 2 lizards, restored normal load.",
       "wear": null,
       "prior_letter": "e"
     },
@@ -572,13 +579,14 @@
       "notes": "T12708 extracted from bag, T12710 exact finished eating; caused temporary blindness, T12716 sight restored."
     },
     {
-      "letter": "k",
+      "letter": null,
       "identity": null,
       "appearance": "engagement ring",
       "quantity": 0,
       "buc": null,
       "wear": null,
-      "notes": "T12738 exact selective pickup after werewolf corpse left behind. No BUC/identity or price known; never blind wear, candidate for identify/altar. Current confirmed free action and teleport control stay worn."
+      "notes": "T12738 exact selective pickup after werewolf corpse left behind. No BUC/identity or price known; never blind wear, candidate for identify/altar. Current confirmed free action and teleport control stay worn.",
+      "prior_letter": "k"
     },
     {
       "letter": "z",
@@ -718,9 +726,15 @@
       "appearance": "GHOTI",
       "identity": "scroll of enchant armor",
       "evidence": "T14553 offer40, XOR OTA remove curse known, T14559 exact silver glow and +0→+2 helm/AC−2→−4, consumed."
+    },
+    {
+      "appearance": "ornamental cope",
+      "identity": "cloak of invisibility",
+      "evidence": "T14627 exact wear message and invisible player; T14628 normal sight of self, removed +0; not cursed."
     }
   ],
   "map_summary": [
+    "D13 ordinary down (33,17), exact T14675 arrival HP91/91 AC-4; Norn pleading, no visible foe. D14 return all routes verified via x60,5 south-west to x51,9 scare scroll left intact→west x45,9 then x45,10 west x44,10→x43,10 bypass pit via x43,9 x42,8 x41,7 then north room row7 and x31,9→x30–22 y9→x17,7→x16,7 south→x10,9→x10,3→D14 up x7,3. Peaceful gnome king verified. D13 known route to up (22,10) via x32,18 x31,18/17→x30,17 x29,16 x28,15 x27,15 x26,y14..10 x25,10 west.",
     "D14 full east transit T14542: central north path around pit (42,10), ward (45,9), possible scare monster scroll VAS CORP BET MANI remains FLOOR x51,9 (succubus and hobgoblin turned to flee upon stepping, no inscription, not identified by game, do not pick until verified reason). Succubus and hobgoblin evaded, gray unicorn hostile miss at displaced image, cornered route out east x63,6 down x63→64,12 to x64,16→x67,16→x71,15→x72,15→73,15 north x73,8 west x70,8 north x70,4. Statue of floating eye at (70,14) exact farlook. Lizard corpse recovered at (69,15). Glenbeigh peaceful shopkeeper verified; three killer bees block optional trade.",
     "D14 ordinary up (7,3) T14451 exact native save after return from discovered D12 shop. D12 blocking acid blob (18,12) took dagger/knife hits, gem missed; sheath +6 sword then one barehanded punch destroyed T14396 no HP/armor loss. Sword +6 exactly re-equipped T14397, all dagger/gem/knife recovered. Secret route retraced via x18,7→x16,7→x16,5→west door (17,5)→x22,5→x22,6 door→x22,7 east winding path→x30,10–14. Isolated giant beetle in south secret corridor: dagger hit, knife missed, three checked sword strikes killed T14428 no damage. Picked single corpse accidentally via comma, immediately dropped (30,14) T14430 without eating; recovered both projectiles separately (30,15) T14432. Avoided distant @ (33,18), down(27,19) T14435 with lamp dim warning. D13 peaceful gnome exact and known east corridor to down(33,17), T14449 D14 up(7,3) full77. D14 distant e(70,14) old actual farlook statue floating eye, reverify if approaching. T14450 lamp off, exact dust Elbereth T14451, native save rather than owner pause; same Ensslin EU launcher exact Resume last save nh367-hdf.",
     "D12 T14391 exterior shop (18,13), loot all safe, 77/77 HP, hunger resolved by fresh ape (550 nutrition) without prayer. Safe shop upper y12 x11..16 and lower y14 x11..13; avoid mimics x13,13 x14,13 x15,14. Real stock: murky x15,12 67, swirly x14,12 89, yellow x13,12 400, orange x12,13 400, clear x11,12 7, dark green x11,14 200, milky x14,14 200. Exact extra healing x12,12 purchased133, no debt, other unknown stock left. T14366 carnivorous ape in shop; lured north corridor to (18,11) with target (18,13), dagger and knife hit, three +6 strikes killed T14372, grab but HP73/77, no other active foe; acid blob north passive. Ate fresh exact corpse from ground at (18,12) T14373→90, taste okay, no adverse status, HP77, normal hunger. Both projectiles retrieved at (18,13) T14391. Avoid acid blob last (18,11) and prior west room (23,5); no attack or ingestion.",
@@ -887,6 +901,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D13 returned from D14 upstairs T14675 full91/91; normal sight/hunger, no visible creatures. D14 succubus alive avoided, gray unicorn/hobgoblin killed. New optional cloak invisibility can help Big Room, but prior @-based parser fails, adapt cursor-based verified location and do not assume invisible vs all monsters. Before Big Room renewed G3/G7 assessment: crowd, no poison, no self-teleport, use cloak only if safe route/see-invis knowledge and cursor verified. Horn BUC uncertain; safe BUC/identify needed.",
     "Gray unicorn slain T14597 in controlled fight after range hit and 3 sword blows; HP briefly68/86, succubus entered and ward verified; quaff extra healing T14593 HP91/91. Unicorn horn acquired h and ornamental cope bagged; corpse consumed T14619, no poison resistance message; normal hunger. Remaining succubus at53,10, avoid close. Dagger floor 61,5; recover and then evaluate cloak at safe ward. Current ward exact last read T14601, verify again. Cannot assert installed MR from appearance or untested cloak. G4 bounded test alternative: all possible un-IDed shuffled cloak types have useful properties but cursed item can lock, may have negative enchant; if risk unacceptable keep bagged until altar or identify.",
     "T14547 killed third bee at narrow door using +6 sword, no HP/poison, no additional bees visible. Peaceful gnomish wizard and Glenbeigh confirmed. Purchases paid; all three bee corpses not consumed. TEMOV base100 remains unknown, no risky blind read. Shop no identify or new armor. Current no local hostile. Safe return route to x70,4 via x72,4 and x71,4; never bump peaceful shopkeeper. Consider gray unicorn horn and potential safe poison resistance only isolated with verified terrain/escape; source confirmed high speed24 and 1d12+1d6, no poison, maximum two attacks per round. Do not pursuit herd or risk multiple enemies.",
     "T14543 ranged dagger killed first killer bee outside bookstore; ward readback corrupted and re-engraving yielded '7lbereth', second bee adjacent (71,4) at T14543. G8 exception: immediate +6 expert sword attack killed second bee, XL8 86/86 Pw15/15 T14544, no poison/damage. At least one bee unresolved, do not presume shop clear. Dagger e on shop floor near (73,4) or carried by shopkeeper unknown; knife u and gem C remain. Re-establish exact ward before advancing, no bee corpse consumption.",
@@ -1013,7 +1028,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Recover dagger if safe; test ornamental cope only after source-backed risk evaluation and exact protection, or defer until BUC. Horn h unknown BUC available but not guaranteed. Retrieve and preserve current strong gear and move toward safe resource objectives.",
+  "next_action": "D13 toward up (22,10), then D12/D11, seek safe preparation for strategic return toward Minetown/BUC and equipment. No D10 Big Room entry until new invisibility-based route/control and danger plan validated. Do not lose current character.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2150,6 +2165,12 @@
       "observed_at": "2026-12-22T11:47:40.545Z",
       "turn": 14619,
       "summary": "T14567 ranged dagger hit gray unicorn and escaped, recovered. Hobgoblin killed T14574 by ranged hit, recovered. T14590 first actual unicorn exchange, T14591 sword hit HP68/86 after two unicorn rounds, next hit withdrew, exact ward with succubus fleeing T14592, quaff extra healing HP91/91 T14593, remaining extra healing k extracted T14594. Dagger thrown at succubus and left 61,5. T14597 final sword strike killed gray unicorn, HP82/91. T14598 corpse/horn/ornamental cope observed. Exact ward T14599/14601. Horn h picked up, cloak bagged restored unencumbered. Fresh gray unicorn corpse eaten from floor T14602–14619, tasted okay, finished, HP86/91, no poison resistance message. Current x60,5, succubus far 53,10, statue e70,14."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T11:51:18.053Z",
+      "turn": 14675,
+      "summary": "T14621 dagger retrieved and T14623 exactly two lizards stowed (2 ready). Cloak j extraction and exact safe test: T14627 wear gave invisibility, T14628 removed +0 noncursed, T14629 displacement restored and invisibility bagged. AC-4, no burden. Crossed east room avoiding succubus, stepped onto old scare monster scroll (not collected); traversed central room avoiding pit, peaceful gnome king and old acid corpse. Up at D14(7,3) T14674, actual D13(33,17) T14675, HP91/91 Pw15/15 XL8 AC-4, normal sight/hunger, no local glyph. No poison resistance acquired."
     }
   ],
   "model_metadata": {
