@@ -176,3 +176,15 @@ Rows record observed incidents and prevention checks, not proof that any one cou
 
 ### L-096 — Use schema vocabulary for native-save boundaries
 - Checkpoint status is `paused` for a native session boundary, not the natural-language value `saved`. T11359 had already been natively saved and read from the launcher before a wrong enum was spotted. Appended one schema-corrected checkpoint, without gameplay or history rewrite, with successful exact CI. Candidate only: run enum/local checkpoint validation before writing, and distinguish operating authorization from the saved character's terminal status.
+
+### L-097 — Confirm the dangerous wand, then keep it separate
+- D15 found a runed wand and used a verified identify scroll on D16 to obtain i wand of cancellation (0:6). In 3.6.7 `objnam.c`, fully identified charged items without cursed/blessed prefix are uncursed; `pickup.c` makes cancellation especially unsafe in a bag of holding. Keep it outside, never self-zap casually. After two deliberately targeted uses, inventory readback confirmed (0:4).
+
+### L-098 — Silent cancellation is not proof of immunity or of a useful hit
+- D17 a targeted use at the quantum mechanic returned no explicit effect. A subsequent isolated sword attack still allowed a claw hit that teleported the hero across D17. New actual frame, 87/88 HP, no further action until checkpoint and CI. Do not equate 'used a charge', 'correct line', and 'confirmed cancellation.' Prioritize ranged/terrain options and preserve an adaptive escape plan if safe control isn't verifiable.
+
+### L-099 — Identical room symbols can conceal different terrain and hidden monsters
+- Rogue both stairs display %, and + also marks a doorless opening. Farlook and literal same-tile look confirmed roles; direct diagonal through a nominal doorway with no actual movement was not retried blindly. Apparent bow square instead concealed a pit viper, which bit on approach even without pickup. Retreat first; an exact ward helped buy space. 3.6.7 confirmed the viper's MR0 and cancelled poison condition; used a scoped single cancellation charge, verified inventory and exit, then killed it with individually checked hits. No poison resistance gained or corpse touched.
+
+### L-100 — Budget conservative lantern fuel, and confirm the fallback before darkness
+- T11610 lantern 'getting dim' is shared by the 150/100/50 counters in 3.6.7 `timeout.c`; plan from 50 when the exact stage is unknown. A safe ambient-lit room let us confirm bag quantities, extract only the older lamp M without burden, verify it lit, turn it back off, and turn the main lantern off to preserve its remaining fuel. A second untested lamp remains in the bag. Don't enter another dark corridor with both off or assume an unlit spare has more fuel than verified.
