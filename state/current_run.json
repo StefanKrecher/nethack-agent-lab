@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 260,
+  "sequence": 261,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:10:11.184Z",
-  "checkpointed_at": "2026-12-22T02:10:11.184Z",
-  "base_revision": "ad30fbc9875eb3cc8f83a9bd889ce29d44a1047d",
+  "observed_at": "2026-12-22T02:12:56.868Z",
+  "checkpointed_at": "2026-12-22T02:12:56.868Z",
+  "base_revision": "9195cbc49d08441a869b6f6ee6c20b0318c1e835",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 16,
-    "turn": 11519,
-    "x": 58,
-    "y": 14
+    "turn": 11535,
+    "x": 57,
+    "y": 6
   },
   "stats": {
     "hp": 88,
@@ -382,11 +382,12 @@
     {
       "letter": "i",
       "appearance": "runed wand",
-      "identity": null,
-      "buc": null,
+      "identity": "wand of cancellation",
+      "buc": "identified; no blessed/cursed prefix in full in-game result (not treated as actionable until semantics needed)",
       "quantity": 1,
-      "charges": null,
-      "notes": "T11508 exact pickup from D15 (43,3), no use. Different from prior fear scroll i (left D14). Unburdened. No zap/engraving without confirming safe BUC and charge bound; do not put in probable bag of holding."
+      "charges": 6,
+      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly.",
+      "recharges": 0
     }
   ],
   "identified_items": [
@@ -451,9 +452,15 @@
       "appearance": "VAS CORP BET MANI",
       "identity": "scroll of scare monster (source-backed floor effect, appearance not formally auto-added to Discoveries)",
       "evidence": "At D14 51,9 exact drop, immediately gray unicorn turns to flee; at T11193 exact water elemental turns to flee while standing on that scroll. Source monmove.c onscary handles SCR_SCARE_MONSTER; previous same effect with stock/floor verified. BUC unknown. Leave at this anchor rather than risk crumbling when picked up."
+    },
+    {
+      "appearance": "runed wand",
+      "identity": "wand of cancellation",
+      "evidence": "Owned from D15 (43,3); found another preidentified scroll of identify in D16 (58,7) T11534, used exact selection i at (57,6), read T11535 i - a wand of cancellation (0:6). No charge spent."
     }
   ],
   "map_summary": [
+    "Current D16 upstairs-side path to second room (north: x58,13→x58,12→(59,12)→x59,11..9 doorless). Ordinary down at (59,6) farlook exact, currently (57,6) HP88. Scroll at (58,7) exact identify, picked up only briefly Burdened, consumed for i; weight returned normal. c last (60,8) in same room, wounded earlier c fled north and remained alive; identity as cockatrice reverified but do not assume same health or current fleeing. Gold pile (56,7) not picked up. Stashed gold remains 192 known.",
     "D16 exact up (63,19), l near (63,18) positively leprechaun. All 98 HUD gold stashed in bag x T11510 before moving, exact confirmation and HUD zero; 192 assumed total via prior confirmed bag balance, no intervening withdrawal. Left leprechaun alive. Room x58–64,y18–19, doorless N (58,17)→# x58 y16…13. At (58,14) first exact cockatrice (58,12), retreat south known and clear; no close action yet.",
     "D16 conventional stair arrival at (63,19) with 88/88 Pw16/16 AC−2 XL9 $98, nearby l (63,18), actual HP intact, no level-specific alert or condition. No off-stair turn. D15 regular down (43,4) verified and new runed wand i acquired from (43,3) without using or claiming identity, return to step and ordinary descent T11510. Last D15 room safely mapped and readiness actual, two rations bagged, lizards, known fire/cold, free action, cloak, no guaranteed magical escape.",
     "Current D15 north center room x40–44,y3–7 (exact limits partly visible), confirmed ordinary down (43,4), unidentified wand glyph (43,3). Exit only verified (40,8) doorless→(40,9), west via (38,9) to NW map or east along y9 to (42,9), then y10–12 connects western return route. Two separate boulders at (45,9),(50,9) with stale I(49,9) are not used in descent plan. D15 lower y12 route east to (51,11) via (50,12) then known corridor to up (62,6). Western whole loop from (40,12) via x30–26 and opened x25,11 door into room x20–24, separate west exit (19,9)→(18,9) and north to y5, then east all along y5 to (38,5) and south to (38,9), central room accessible without barracks. Additional NW room accessible y5 via (13,5), its (12,10) doorway reconnects to (18,9). D15 (34,16) and (17,12) no secret found after bounded search. D15 red mold (24,8) avoided, Python still alive last observed (23,7), speed3 with nonpoisonous grab; no prey pursuit. Western large box (24,11) untouched.",
@@ -563,7 +570,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
-    "D16 current cockatrice (58,12), 3.6.7 monst.c SP6, bite1d3 and active/passive stoning, no stone resistance. Two lizard corpses A carried, no bare-handed contact, no eating/pickup/falling onto corpse; safe range priority. Known clear south fallback. D16 leprechaun alive in room, coin protection is stowed x not universal immunity.",
+    "D16 upper room live cockatrice last (60,8), SP6 AD_STON, may no longer be fleeing. Release route south doorless (59,9), usable only as observed. Two actual corpses A and +4 sword in hand directly confirmed. Cancellation i destructive to probable holding bag, keep outside; does not justify ignoring stoning. D16 ordinary down (59,6) not entered yet.",
     "D15 leocrotta SP18, AC4, 3 x 2d6 physical (36 per full sequence, more than one can be possible); no blind chase even at full HP. Exact ward repel T11359 but ordinary dust can erode; own attack may invalidate. Unclassified orc x42,11 and unengaged floating eye x33,12. x50,9 boulder not moved. Warhorse dead, no known reliable emergency wand or healing, no proven poison/MR/reflection.",
     "D15 (61,6) HP76/88 after exact giant zombie, jaguar and yeti kills. Empty visible near zone except known boulder; fresh threats may approach from west or barracks and must be checked. Red hands exhausted exact before T11250. Trapped chest at (61,6) unopened.",
     "D15 expansive barracks connected from (59,13) northwest and (65,15) east. One lieutenant dead, multiple others including stronger ranks may remain. Real 22-HP turn proves need avoid adjacent weapon elites in future, even one isolated; deliberate enemy contact fails G2 at current HP57. Normal humans not ward-repelled. D15 chest (61,6) still actually trapped.",
@@ -610,7 +617,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D16 (58,14), HP88, exact cockatrice at (58,12) with one empty corridor square (58,13), no other nearby enemy. G2/G8: do not advance voluntarily into melee; choose one checked ranged dagger z from clear straight line then verify and retreat on clear south connector (58,15/16) to spacious stair room if needed. No touching corpse/foot collision or blind uses. Two proven lizard corpses A for emergency stoning; free action does not prevent petrification. Can safely sidestep or deploy checked dry ward beyond melee range for future control.",
+  "next_action": "D16 upper room (57,6) HP88, c last (60,8), exact staircase down (59,6) by farlook, not underfoot yet. Inspect latest cockatrice and keep clear; no cancellation test as stone protection. One room/side-step must guarantee current rollback or useful verified avoidance. Scope possible ordinary descent with alive c not on exact path and native up on next depth, no uncontrolled charge or other risk. Do not put i in holding bag, do not zap self.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1129,6 +1136,12 @@
       "observed_at": "2026-12-22T02:10:11.184Z",
       "turn": 11519,
       "summary": "On D16 up at (63,19) positively farlooked adjacent leprechaun; 3.6.7 steal.c stealgold->findgold(invent) only selects loose inventory gold, not inside bag. Exact stashed all 98 with no loss/ailment, HUD0; verified exact 'There is a staircase up here'. Bypassed without combat. Mapped room and N corridor x58 to (58,14) before first unknown c. Exact farlook cockatrice (58,12), versioned 3.6.7 monst.c movement6 and 1d3 bite plus AD_STON contact/passive. G2/G8: voluntary adjacency blocked, distance2, clear ranged line and three steps known south, two lizards available. No further turn after identity."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:12:56.868Z",
+      "turn": 11535,
+      "summary": "G2/G8: first ranged dagger hit T11520, let c approach. Direct inventory confirmed +4 sword in hand and 2 lizards, versioned 3.6.7 uhitm.c AD_STON worn/wielded protection and eat.c lizard cures; withheld barehand/kick/corpse contact. One source-backed safe edged strike gave one 2HP bite, status clear; next strikes confirmed flight, not death. Let it gain distance and recovered z, then natural HP88. D16 second room ordinary down (59,6) exact farlook; side maneuver at distance3 and confirmed scroll floor at (58,7). Exact o scroll of identify, transient Burdened, read from (57,6) with no Conf, exact selected i. Result 'i - a wand of cancellation (0:6). Your movements are now unencumbered.' No charge or potion used. c last (60,8) in room, not claimed dead or reliably fleeing now."
     }
   ],
   "model_metadata": {
