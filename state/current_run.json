@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 529,
+  "sequence": 530,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:47:17.740Z",
-  "checkpointed_at": "2026-12-22T21:47:17.740Z",
-  "base_revision": "ce3cf74a1f50bcb465942b69246c69aa2c7f2847",
+  "observed_at": "2026-12-22T21:49:48.934Z",
+  "checkpointed_at": "2026-12-22T21:49:48.934Z",
+  "base_revision": "24f625b6cc771ac2078d31443484d4e0c8df7ef5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 2,
+    "dungeon_level": 3,
     "max_dungeon_level": 21,
-    "turn": 20024,
-    "x": 14,
-    "y": 9
+    "turn": 20099,
+    "x": 68,
+    "y": 20
   },
   "stats": {
     "hp": 148,
@@ -1779,6 +1779,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Home3 Val-loca source: titan spellcaster possible without MR, fire giants and fast fire ants, ice and lava. No blind contact.",
     "Quest ice filler: rendered dots ambiguous without color; farlook agrees cyan color-6 ice / plain dry; verify terrain and safe route.",
     "T19999 G7: Quest leader Norn formally accepted XL14/pious alignment; exact directive defeat Lord Surtur, return Orb. Home east door broken by fire giant, killed both isolated with Excalibur, no lasting damage; six+ fire ants and giant spider killed. On fixed dry path actual remote fire ant fire trap melted ice and it drowned T19965, direct demonstration not to step off dry floor even with fire resistance. No aggression toward guards/Norn, chest never touched. Normal hunger, food may be taken from freshly slain giant if safe.",
     "T19961 G7: exact portal found D13(61,17), automatically triggered on moving into unknown trap, full HP arrival Home1(68,19), no turn discrepancy. Source dat/Valkyrie.des Home noteleport/hardfloor/icedpools, fixed dry floor paths amidst randomized ice/pools/lava, six fire traps and ten fire ants + giants. At Home use source fixed floor mask + live farlook/visibility; fire resistance does not prevent drowning from melted ice; never cross lava or water. Nearby unknown a/o; assess. Quest.h XL14 and align20 required; actual level14 and recent well-pleased Tyr, leader approval pending.",
@@ -2046,7 +2047,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "Traverse Val-fila on verified dry floor toward down stair at (52,2); cyan dots are ice, plain dots dry (farlook confirmed). Stop and assess all nearby threats; avoid fire-induced drowning.",
+  "next_action": "Home3 Val-loca: approach on dry floor only using source and live colors; verify all H (titan critical); avoid lava and fire-melted ice, preserve return route. Exit is central cave descending stairs, exact observed location to establish.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4179,6 +4180,12 @@
       "observed_at": "2026-12-22T21:47:17.740Z",
       "turn": 20024,
       "summary": "Home2 arrival at cursor (14,9), HP148/148 AC-5 XL14. Farlook (15,9),(16,9),(14,10) floor, (14,8) ice; no injury. Norn accepted at T19999."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:49:48.934Z",
+      "turn": 20099,
+      "summary": "Home2 crossed via plain rendered dry floor confirmed by farlook; x19,8 trap bypass; isolated ants and giant killed; k food ration acquired; fresh giant corpse partially eaten (Satiated); no HP loss remaining. Jump (51,4)→down stair(52,2) verified; descended Home3 (68,20) HP148/148 AC-5 XL14 Satiated."
     }
   ],
   "model_metadata": {
