@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 305,
+  "sequence": 306,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T08:20:51.034Z",
-  "checkpointed_at": "2026-12-22T08:20:51.034Z",
-  "base_revision": "1ab9d8139469ff6c1397045fa4ce8b9e0dd289e8",
+  "status": "paused",
+  "observed_at": "2026-12-22T08:25:57.306Z",
+  "checkpointed_at": "2026-12-22T08:25:57.306Z",
+  "base_revision": "d51376f6a491003c948ff61f2480610d8c65461d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 8,
+    "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 12605,
-    "x": 75,
+    "turn": 12625,
+    "x": 70,
     "y": 17
   },
   "stats": {
@@ -31,9 +31,9 @@
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "normal; Hungry T11980, safely retrieved and fully consumed one bagged food ration T11985, normal status thereafter. One additional ration and 13 apples in bag; 7 carrots carried.",
-    "encumbrance": "unburdened confirmed inventory at native save",
-    "gold": 135
+    "hunger": "Normal HUD T12625; 5 carrots, 2 lizard corpses, 1 fortune cookie external; 13 apples and 1 ration recorded in probable holding bag.",
+    "encumbrance": "Burdened (direct HUD T12625); temporary safe shop purchase, must resolve before risky travel.",
+    "gold": 42
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
@@ -146,7 +146,7 @@
       "buc": "uncursed",
       "quantity": 1,
       "charges": 0,
-      "notes": "Two source-cost 8–15-charge enchant weapon scrolls successfully written; total 16–30 spent, current balance still unknown. One blessed blank C plus one uncursed D remain. One additional 8-letter MARK Elbereth T7762 cost 4 charges; confirmation exact before use. Projectile at T7765 later scuffed it to Elbcreth; no standing ward claim. Second verified lasting inscription at T7842 used 4 more charges, now 8 ward charges since T7112; exact remaining unknown. Third verified lasting Elbereth used 4 more charges at T8071, exact writing at (63,5) frightened cube. Prior dust malformed, not relied on. Fourth confirmed exact 8-letter MARK ward T8100 at (70,7) cost 4 more; provoked flight T8101, bypass succeeded. Remaining charges unknown. T8219 explicit 'Your marker has dried out' before fallback to dust; do not rely on marker until legitimately recharged."
+      "notes": "Two source-cost 8–15-charge enchant weapon scrolls successfully written; total 16–30 spent, current balance still unknown. One blessed blank C plus one uncursed D remain. One additional 8-letter MARK Elbereth T7762 cost 4 charges; confirmation exact before use. Projectile at T7765 later scuffed it to Elbcreth; no standing ward claim. Second verified lasting inscription at T7842 used 4 more charges, now 8 ward charges since T7112; exact remaining unknown. Third verified lasting Elbereth used 4 more charges at T8071, exact writing at (63,5) frightened cube. Prior dust malformed, not relied on. Fourth confirmed exact 8-letter MARK ward T8100 at (70,7) cost 4 more; provoked flight T8101, bypass succeeded. Remaining charges unknown. T8219 explicit 'Your marker has dried out' before fallback to dust; do not rely on marker until legitimately recharged. T12607 repeated exact 'Your marker has dried out. You write in the dust with an uncursed magic marker.' Zero operational charges; do not make further futile tests, use finger for dust."
     },
     {
       "letter": "x",
@@ -319,22 +319,23 @@
       "notes": "Both red gems thrown at verified chickatrice from safe aligned paths T9837/T9840; both missed, ground (62,5), tame horse later picked up one exact. Do not claim carried or damage."
     },
     {
-      "letter": "u",
+      "letter": null,
       "appearance": "marble wand",
       "identity": "wand of digging",
       "buc": null,
       "charges": null,
       "known_charges_spent": 5,
       "quantity": 0,
-      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed. T9693 exact 'The wand is too worn out to engrave.' Operationally exhausted; no repeated checks or emergency dependence, recharge before relying. Explicitly dropped gear for weight at D18 (31,6) T11843, confirmed unburdened. Still empty; not carried.",
-      "charge_status": "operationally depleted; precise numeric value not independently observed"
+      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed. T9693 exact 'The wand is too worn out to engrave.' Operationally exhausted; no repeated checks or emergency dependence, recharge before relying. Explicitly dropped gear for weight at D18 (31,6) T11843, confirmed unburdened. Still empty; not carried. Former slot u reused for new hiking boots T12623, not this dropped wand.",
+      "charge_status": "operationally depleted; precise numeric value not independently observed",
+      "prior_letter": "u"
     },
     {
       "letter": "v",
       "identity": "carrot",
       "quantity": 5,
       "buc": null,
-      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory."
+      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots."
     },
     {
       "letter": "G",
@@ -406,6 +407,16 @@
       "quantity": 1,
       "buc": null,
       "notes": "T12555 selectively acquired in D8 corridor stack (48,6), lightweight."
+    },
+    {
+      "letter": "u",
+      "identity": null,
+      "appearance": "hiking boots",
+      "quantity": 1,
+      "buc": null,
+      "wear": null,
+      "shop_price": 93,
+      "notes": "T12623 exact floor quote 93; T12624 payment confirmed, no debt T12625. Do not equate price to ID. Potential speed/water/jump group only as 3.6.7 objects.c base-price inference, price/enchantment uncertainty. Existing uncursed low boots b still worn. New boots add Burdened. Resolve load by securely stowing compatible boots into probable holding bag or appropriate safe weight reduction, then confirm normal HUD; BUC before wearing."
     }
   ],
   "identified_items": [
@@ -488,6 +499,7 @@
     }
   ],
   "map_summary": [
+    "Current D9 secure Iskenderun's used armor shop (70,17), exact entry (68,17) via known east corridor x70 y7..16 and x68,y16..17; shopkeeper peaceful @69,18. New boots bought at (70,17), remaining stock glyphs (71,17),(70,18),(70,19), weapon (71,19), identities unverified. D9 up (68,6), chest (67,5) not opened, east door (69,7) and prior graffiti (70,7); no claim ant or pony died. Known west downstairs (9,16) from prior map, reverify live route.",
     "D19 landing (21,6), confirmed staircase down. Fountain at (20,4), T12003 hidden level teleport trap (21,3), unexpectedly sent to D5 (41,19). D5 visible ordinary south room x37..45 y16..19, door west (36,19), known prior full-level map shows upstairs <(16,6), down >(57,5), no live monster visible. D19 up not located.",
     "D20 verified down (11,6), northern west room (8..12,y3..6), south exit (10,7), corridor x10 y8..14 then x11 y14..16, actual staircase up (12,16) to D19. Statue hill giant (11,17) confirmed farlook, potion (10,17) left. Iron piercer (9,3) dropped; helm protected from impact, left alive. D19 arrived (21,6) after exact up.",
     "D21 retreat from mummy to NW: (24,13) via (24,12) then x25 y12..6, deliberate unlock and open western (24,6) no traps found. Entered (24,6)→west along y6 x21 room, exact peaceful tengu on left. D21 upstairs (21,4) positively confirmed, important recovery after forced fall; no inferred map from orientation. High-waterline left only max D21, now current D20.",
@@ -623,6 +635,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Burdened after 93-gold hiking boots bought T12624. Safe shop with no debts at T12625; resolve load before departure. Boots untested BUC/identity, do not wear blindly. 42 gold carried +117 recorded bagged. No poison protection or confirmed escape. Soldier ant last near (67,6) after fighting tame pony, T12611 attack struck displaced image; both then out of sight, outcome uncertain. Avoid returning directly into that area while burdened. Marker repeated exact dried out; dust Elbereth T12607 effective enough for observed flight of ant in pet combat but neither permanent nor proof of death.",
     "D9 T12604 definitely soldier ant (64,6), SP18 AC3 bite2d4, poison sting3d4, group generation, no hero poison protection. T12604 retreated to actual up(68,6), ant last (65,5), tame pony adjacent, T12605 safe D8 (75,17) same HP, pet nearby. No kill or poison immunity. Chest (67,5) checked 9 consecutive negatives before threat, not opened; do not infer trap-free or return without safety.",
     "D8 yellow mold (44,6) killed by pony; exact staggering suggests passive stun, current pony tame alive, no proof effect ended. Previous dust at D8 stairs 'Elbere??' malformed. Two static I remembered (32,8),(70,18) unverified alive/identity. No poison resistance.",
     "Mine2 T12317 gnome triggered land mine and fell into fresh pit, location not positively mapped (possible far west). No harm; safely bypassed via x22 corridor and row18, avoid revisiting uncertain former floor until reverified.",
@@ -666,6 +679,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D9 native save (70,17) inside peaceful merchant's shop, sole west door (68,17) to corridor x68..70; no debt (explicit). Reverify live shop and load. Corridor north toward prior D9 up (68,6) had soldier ant and pony, not a confirmed safe route; west route to down unknown live. No immediate actual hostile at save.",
     "D18 ordinary arrival (12,17), expected up; verify before moving, rollback to D17 confirmed ordinary down (36,18) and mapped northern-room path. Not assumed to stop enemies. D17 deliberate return north via (36,15) doorless.",
     "D17 ordinary arrival (9,17), exact up staircase to reverify via look with Rogue glyph; D16 prior safe down (59,6) with c last (59,9). No alternative exit known in D17 yet.",
     "D16 ordinary arrival assumed directly on up (63,19) pending zero-turn look; return to observed D15 ordinary down (43,4) upon verified reverse if needed, watch possible following. D15 doorless exit (40,8) and old barracks bypass as logged.",
@@ -688,8 +702,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Use new verified safe light resources and teleport control to prepare remaining kit (poison resistance, escape, MR/reflection) and advance toward ascension.",
-  "next_action": "D8 actual down at (75,17), HP88/88, cash135 outer plus117 stowed. Tame pony adjacent (76,17) likely, confirm. D9 soldier ant last (65,5) after safe retreat, not killed; SP18 two attacks incl lethal potential poison, no hero poison resistance. Do not enter melee. Plan bounded D9 stair reassessment only if safe: descent, inspect ant and pony; if distance permits exact Elbereth defensive ward on arrival with real readback, verify actual ant flight, move east toward established open/closable door only when safe, or back up. No attack from ward. If ward cannot be reliably made or ant reaches dangerous range, retreat rather than blind cancellation. Keep old chest unentered.",
+  "objective": "Improve armor/weight safely and acquire capability (boots BUC, poison resistance, reliable escape, reflection/MR) while retaining existing character; use observed routes toward ascension. Keep native save at each necessary execution boundary.",
+  "next_action": "Resume original Hardfought EU Ensslin [nh367-hdf] save T12625,D9 (70,17), HP88/88, AC−2 Xp9, burdened, 42 loose +117 bagged, no debt. Confirm identity/version/actual inventory and live threat. Securely put only purchased hiking boots into probable uncursed bag (ordinary boots safe to stow; keep cancellation and other wands outside); verify load cleared, otherwise reduce noncritical weight or assess better armor/known safe alternatives without sacrificing escape resources. Consider remaining merchant stock via zero-turn validated farlook; don't waste gold on redundant gear. Do not wear unknown boots until BUC checked (altar), no claim identity. Soldier ant and tame pony last near D9 upstairs corridor, both out of sight, no confirmed death; no poison resistance. Do not enter melee/leave shop Burdened. No dried marker use. Proceed single verified actions and G1–G8.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1478,6 +1492,12 @@
       "observed_at": "2026-12-22T08:20:51.034Z",
       "turn": 12605,
       "summary": "On D9 identified adjacent pony tame, saw chest (67,5), moved to safe chest square. Repeated #untrap nine negative checks, stopped immediately when a(64,6) appeared. Source 3.6.7 trap.c L4294–4327 nonconfused detection10/(31−XL), finite false negatives; did not open. Exact farlook soldier ant, source monst.c L115–20 speed18 bite2d4 poison3d4, group behavior. G2/G8 block melee and further looting. One diagonal to actual D9 up(68,6), verified ant (65,5) and tame pony (67,5), no hit. Took immediate known upstairs, actual D8 (75,17) T12605 HP88/88 no ailment, u(76,17), old I32,8 and70,18. No further input before checkpoint. Original Attempt 24."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:25:57.306Z",
+      "turn": 12625,
+      "summary": "T12606 resumed D9 via verified stair; soldier ant (65,5), tame pony (67,6). T12607 exact dried marker fallback dust Elbereth, read back exact. One monitored wait allowed pony to fight soldier ant, ant turned to flee T12608. Carefully took confirmed east open door (69,7) and old graffiti (70,7), observed ant strike displaced image T12611, then continued south at full HP x70 corridor to Iskenderun shop (68,17) T12621. Pony/ant last out of sight; neither death confirmed. Exact farlook hiking boots (70,17), 93 zorkmids; acquired u with deliberate temporary burden only inside safe shop. Exact payment T12624 'You bought a pair of hiking boots for 93 gold pieces'; HUD $42, HP88/88 Pw16/16 AC−2 Xp9, Burdened. Direct inventory u pair of hiking boots (no BUC evidence), b low boots still worn, a +4 sword, c +3 shield, r and p both worn, i cancel0:3, G light0:14, bag x 12 items, m dagger at ready, 5 carrots, 2 lizards, fortune cookie; no unpaid status. T12625 exact 'You do not owe Iskenderun anything.' @shopkeeper69,18, no hostile visible. Native Shift+S, exact 'Really save? [yn] (n)', y and returned to original Hardfought Europe 'Logged in as: Ensslin', 'Resume last save [nh367-hdf]'. No subsequent game input. Safe handoff due execution-window boundary, not a requested operational stop."
     }
   ],
   "model_metadata": {
