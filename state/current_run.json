@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 281,
+  "sequence": 282,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T02:56:44.636Z",
-  "checkpointed_at": "2026-12-22T02:56:44.636Z",
-  "base_revision": "5e263287ee01af7a9cc0ce7903e4fb7a142d7979",
+  "status": "paused",
+  "observed_at": "2026-12-22T02:58:43.000Z",
+  "checkpointed_at": "2026-12-22T07:03:50.226Z",
+  "base_revision": "5b30e186206b27fdc72bcb2249f1dfa17f3b6f76",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 20,
     "max_dungeon_level": 21,
-    "turn": 11976,
+    "turn": 11978,
     "x": 11,
     "y": 6
   },
@@ -624,6 +624,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D20 dark; primary m and reserve e exhausted; M unlit short emergency fuel only. D21 west up traversed, previously seen ettin mummy is not dead. D19 entirely unreached. No proven reflection, poison/stone/magic resistance, or controlled water travel.",
     "D21 nearby ettin mummy just repelled, source 3.6.7 two 2d6 claws SP12, mindless, exact 17 HP in one exchange. Recover at exact dust ward and avoid letting it close again; no guarantee against hostile humans, worn dust or blindness. Current recovery location (45,19) is not stair; don't assume a safe south exit.",
     "D21 involuntary landing unverified special-level identity, possible Medusa by official 3.6.7 depth range. No confirmed stone resistance, reflection, or water movement. Do not light increases at unidentified shoreline or accept gaze/contact risks. Short known conditional lizard counter to delayed stoning not a cure for instant gaze.",
     "D18 m fuel zero, e and M only short reserves. Ettin last (31,5), weapon-claws source SP12 AC3 2d8+3d6 attack base, potentially more with weapon. No actual current nearby threat after retreat, do not claim undead behavior for living giant. Potion emerald left D18 (11,13), unverified identity.",
@@ -679,8 +680,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Continue original Attempt 24 in D18; replenish fuel reliably, improve defenses/escape and locate sustainable route toward Medusa without confusing depth and readiness.",
-  "next_action": "D20 at (11,6) after verified up from D21 (21,4), HP88, adjacent unknown 'a' at (12,6). G0/G2/G8: prior to any movement, farlook the insect and verify actual down underfoot. If venomous/group/unknown, immediate known safe reversal to D21 west room, not blind fight; otherwise handle one action using verified fallback. Neither primary lantern nor e works; M carried unlit for short emergency, secure actual durable light. Aim to reconnect upward to known D18 and get light/poison prep; D20 underequipped despite full health.",
+  "objective": "Preserve Attempt 24, reconnect upward to known D18 and secure sustainable light and defensive capabilities.",
+  "next_action": "Routine prior native save, owner explicitly authorized continuation. Verify this exact runtime checkpoint and CI first; then original EU Ensslin Resume [nh367-hdf] and actual D20 (11,6), T11978, 88/88 HP, AC−2, XL9 before playing. Down underfoot is a verified fallback to D21 west, not the objective. Find D20 up with single observed safe steps; M unlit short reserve, m/e depleted; no blind use of unknown magic.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1325,6 +1326,12 @@
       "observed_at": "2026-12-22T02:56:44.636Z",
       "turn": 11976,
       "summary": "G3 recovery priority. Recovered from 83 to 88 while following new # corridor westward, no visible threat. At D21 (25,6) checked west locked door, exact no traps found, deliberately picked J and opened; no injury. West room exact peaceful tengu, ignored. Verified literal 'There is a staircase up here.' D21 (21,4) with health 87 and no nearby hostile, then one upward command, after actual landing at D20 (11,6) HP88, new 'a' (12,6), no status effect and no move off landing. No durable light or unsupported Medusa claim. Original D21 warp-side danger mitigated by finding real return stairs."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:58:43.000Z",
+      "turn": 11978,
+      "summary": "At D20 identified sole adjacent a (12,6) via farlook as giant ant (3.6.7 SP18, 1d4 nonvenomous bite). From (11,6) two individually verified sword attacks, one ant miss, exact kill T11978; HP unchanged 88/88 and no visible foes or conditions. ':' exact staircase down. Shift+S exact 'Really save? [yn] (n)', y, returned to original Hardfought Europe launcher showing Logged in as: Ensslin and Resume last save [nh367-hdf]. No game action after save. Same living Attempt 24; no ascension. Save observed in prior session, checkpoint sync delayed."
     }
   ],
   "model_metadata": {
