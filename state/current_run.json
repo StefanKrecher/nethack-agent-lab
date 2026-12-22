@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 333,
+  "sequence": 334,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T09:50:47.432Z",
-  "checkpointed_at": "2026-12-22T09:50:47.432Z",
-  "base_revision": "18adb317d965e6a68c6f10a5593b3a7d70b87812",
+  "status": "paused",
+  "observed_at": "2026-12-22T09:55:04.317Z",
+  "checkpointed_at": "2026-12-22T09:55:04.317Z",
+  "base_revision": "7b7abe9d73663b57d9a8bbd20f09e05bcb382a18",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 13284,
-    "x": 71,
-    "y": 15
+    "turn": 13344,
+    "x": 76,
+    "y": 4
   },
   "stats": {
     "hp": 88,
@@ -31,9 +31,9 @@
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "Hungry HUD T13279 onward; 3 apples s external, 8 bagged; 2 carrots v after one rotten consumed, 2 lizards A; no ration. Need substantial safe food.",
-    "encumbrance": "Unencumbered T12925 native save",
-    "gold": 0
+    "hunger": "Hungry, not Weak T13344. 2 apples s external, 8 bagged; 1 carrot v external, 2 lizards A reserved. Repeated rotten food sleep/confusion, net nutrition poor; seek safe substantial fresh food.",
+    "encumbrance": "Unencumbered T13344, after payment; no remaining debt.",
+    "gold": 132
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
@@ -155,7 +155,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -210,10 +210,10 @@
         },
         {
           "identity": "apple",
-          "quantity": 13,
+          "quantity": 8,
           "buc": null,
           "prior_letter": "s",
-          "notes": "Selected stowed T9768; verify via bag read when tactically clear."
+          "notes": "Selected stowed T9768; verify via bag read when tactically clear. T13175 removed 5, remaining 8 confirmed by direct selection."
         },
         {
           "identity": "food ration",
@@ -238,8 +238,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 425,
-          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0."
+          "quantity": 0,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose."
         },
         {
           "appearance": "moonstone ring",
@@ -321,11 +321,11 @@
     },
     {
       "letter": "E",
-      "appearance": "red gems",
-      "identity": null,
+      "appearance": "scroll of enchant weapon",
+      "identity": "scroll of enchant weapon",
       "buc": null,
-      "quantity": 0,
-      "notes": "Both red gems thrown at verified chickatrice from safe aligned paths T9837/T9840; both missed, ground (62,5), tame horse later picked up one exact. Do not claim carried or damage."
+      "quantity": 1,
+      "notes": "T13309 bought Glenbeigh D14 for80 gold, fully paid, exact separate inventory T13316; not merged with B, BUC unknown, do not blindly read."
     },
     {
       "letter": null,
@@ -342,9 +342,9 @@
     {
       "letter": "v",
       "identity": "carrot",
-      "quantity": 2,
+      "quantity": 1,
       "buc": null,
-      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots. T12663 one of five carrots thrown at large cat; exact miss, cat farlook peaceful. Carrot floor not retrieved, now 4 by direct counted depletion pending inventory confirmation. T12668 inventory confirmed exactly 4 carrots. T12688 one eaten, exact rotten food and light headed, confusion ended T12693, direct T12695 inventory 3. T12887 one carrot thrown NE at actual dog, exact miss/farlook peaceful. Not recovered; 2 by counted depletion pending next inventory. T12888 recovered exact carrot thrown to peaceful dog; 3 by verified pickup/depletion."
+      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots. T12663 one of five carrots thrown at large cat; exact miss, cat farlook peaceful. Carrot floor not retrieved, now 4 by direct counted depletion pending inventory confirmation. T12668 inventory confirmed exactly 4 carrots. T12688 one eaten, exact rotten food and light headed, confusion ended T12693, direct T12695 inventory 3. T12887 one carrot thrown NE at actual dog, exact miss/farlook peaceful. Not recovered; 2 by counted depletion pending next inventory. T12888 recovered exact carrot thrown to peaceful dog; 3 by verified pickup/depletion. T13257 and T13338 consumed two rotten carrots, Conf cleared T13259 and T13344; one remains."
     },
     {
       "letter": "G",
@@ -395,7 +395,7 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown."
+      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save."
     },
     {
       "letter": "e",
@@ -415,9 +415,9 @@
     {
       "letter": "s",
       "identity": "apple",
-      "quantity": 3,
+      "quantity": 2,
       "buc": null,
-      "notes": "T13175 took 5 of 13 apples from bag, T13195 and T13243 consumed 2 rotten; 3 remain outside, 8 bagged.",
+      "notes": "T13175 took 5 of 13 apples from bag, T13195 and T13243 consumed 2 rotten; 3 remain outside, 8 bagged. T13317+ third apple consumed, rotten sleep, woke T13337 no harm, still Hungry.",
       "appearance": "apple"
     },
     {
@@ -455,6 +455,14 @@
       "buc": null,
       "quantity": 1,
       "notes": "T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption."
+    },
+    {
+      "letter": "B",
+      "identity": "scroll of enchant weapon",
+      "appearance": "scroll of enchant weapon",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T13305 bought from Glenbeigh D14 for80 gold, fully paid; exact separate inventory T13316. Unknown BUC, do not read before G4 or source-based risk assessment."
     }
   ],
   "identified_items": [
@@ -537,6 +545,7 @@
     }
   ],
   "map_summary": [
+    "Main D14 T13344 native save inside Glenbeigh shop (76,4), doorway (71,4) west to corridor x70 then x73 east southern room, actual potion found (71,15) and statue floating eye (70,14), peaceful gnomish wizard. Route west across large east room via x63,6 corridor x63,11 to (64,12..16),(65,16),(66,16),(67,16) room; live gargoyle, gray unicorn and hobgoblin still not killed. Old scare monster floor at (51,9) confirmed fear again; dust at (53,10),(60,10) last exact, stale. Shop goods checked, two enchant weapon bought, cursed/reused scare scroll crumbled, paid exact 133. Other shelves DAIYEN FOOELS 267, light 67, confuse monster 133, novel 27; no identify or food available. Native save signed-in Ensslin launcher exact Resume last save nh367-hdf.",
     "Current D14 (7,3) regular up after verified D13 down (33,17), exact native save T12925. Small northwest room x5..8,y3..5, known east doorway (9,3), corridor x10 south, D14 down (5,15) western room known from historical map. Actual far e(70,14) unclassified, no close visible foe. Prior D14 gray unicorn and water elemental last historical eastern area, must not assume cleared. D13 route from up(22,10) via (23,10),(24,10),(25,10),(26,11..14),(27,15),(28,15),(29,16),(30,17),(31,18),(32,18),(33,17) confirmed clear, peaceful gnome left alone. No Quest portal entered.",
     "Current D13 (22,10) normal up, full health, exact again Norn pleading, peaceful gnome (25,8) by direct farlook. Fountain (22,7), known east exit x25,10 and corridor x26,y10–15, then east lower room down (33,17). Quest inaccessible XL9 (need XL14), do not enter portal as routine. D12 traversed exact route north from up: x41,14 carrot retrieved→x42,14/13/12→x43..45,y11→x46,10/9→x45..38,y8→x37,9/10→x36,11→x35,12→x34,13..15→x33,16..18→open door32,18→x31..28,18→down27,19. No hostile/harm after dog pacification. D12 old stair dust malformed at down; return map known.",
     "Current D12 regular up (40,15), arrival via verified D11 down (23,4). Actual D12 dog (41,14) missed twice; carrot pacified, farlook peaceful (43,15). Known D12 down (27,19) western room, previous path north from here via x42,y14..11, x46,11/9, north room western side and x37,y8..11 then x34,y12..16 to x33,17 and door (32,18); reverify actual map. D12 old stair dust unreadable. Current D11 new verified east-west connection: from x67,9 bypass of slow P through x67,8→x67..57,y7, full original gear restored, x56..37,y7, x37,5→room x36..31,y5–6, 157 gold at33,5 taken, x30..25,y6 ends secret door (24,6). Searched, exact hidden, checked/lockpicked/opened; (23,6),(23,5),(23,4) down. Ochre jelly last (21,4) fled, not killed. Ghoul in east corridor x49,7 exact destroyed, no damage.",
@@ -688,6 +697,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 native save T13344 (76,4) inside Glenbeigh second-hand bookstore, no hostile visible, peaceful wizard G(74,5), shopkeeper @(72,5), e(70,14) statue. HP88/88, Hunger (not Weak), unencumbered, HUD132 gold, no debt. 2 purchased enchant weapon scrolls B/E separately listed, unknown BUC. VAS CORP BET MANI shop copy crumbled on pickup; 133 debt paid, no item gained. Prior floor scare scroll (51,9) left intact at last observation; do not casually pick up (blessing/pickup history). Lantern o OFF. Old food 2 apples and 1 carrot external, 8 apples bagged, 2 lizards reserved. Repeated rotten food causes sleep/confusion; current nutrition a strategic bottleneck. Need safe fresh substantial food before further deep progression; exact prayer eligibility only when applicable and safe. No PR/MR/reflection or reliable initiating escape.",
     "D14 southeastern room (71,15) T13284 HP88/88 Hungry, z brilliant blue potion unknown, e(70,14) exact statue of floating eye (not a creature), peaceful gnomish wizard last x73,14, no nearby hostile. Successfully passed live gargoyle and gray unicorn with scare floor scroll and precisely verified dust at (53,10),(60,10), not killed, left behind east room. No PR/MR/reflection or working intentional escape. Lantern ON, fuel unknown. Gold425 bagged; shop known NE via east corridor row15/x73 north. Nutrition low, prefer robust safe food; one carrot rotten Conf safely cured while on ward. Avoid blind consumption and unsupported prayer.",
     "D14 (47,9) T13243, HP88/88, normal hunger, verified dust Elbereth at same cell T13216 (first misspelled, second exact). Protected second rotten apple caused sleep, woke without HP loss. Gecko last (52,9), hobgoblin last (54,9), new g at (58,9) unclassified, distant e(70,14). No reliable identity of new gargoyle/gremlin; source verify before voluntary engagement. Peaceful gnome king behind, left alone. Lantern o ON and fuel unknown. No PR/MR/reflection; gold425 bagged. Need better food than rotten apples, seek safe fresh nutrition or known shop food.",
     "D14 central-west room (21,9) T13195 HP88/88, Hunger resolved but apple rotten caused ~20-turn sleep, woke no injury, no local visible foe. 5 of 13 apples retrieved via exact selection, 1 eaten, 4 external s, 8 bagged. Lantern o ON. Straw golem killed T13155, no corpse; distant gnome G(34,9) shortly visible then gone, identity/peacefulness unresolved; distant e(70,14) stale. No poison resistance. Before another meal establish real protection and safer context; avoid unbounded rest.",
@@ -787,7 +797,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D14 (71,15) in clear southeast room, proceed east through open doorway to x73 corridor, then north to known NE book/scroll shop if safe. Exact peaceful gnomish wizard leave alone, statue e not threat. Need take gold and inspect shop identify/food. Don't wear unknown items; can use safe purchase and identify priorities. Food 3 apples +8 bagged, 2 carrots, 2 lizards reserved. Seek fresh substantial safe food. Lantern active.",
+  "next_action": "Resume original Ensslin EU native [nh367-hdf] save T13344 D14 (76,4) shop, HP88/88 Pw16/16 AC−2 Xp9 Hungry unencumbered, $132 loose, no debt, lantern OFF. Current gnome wizard and shopkeeper peaceful, e statue. Inspect exact status, prioritize fresh safe substantial nutrition (weak hunger prayer only if verified eligible) and BUC testing for B/E scrolls, unknown engagement ring and hiking boots. No further useful identify or food stock here, no new shop copy of scare monster. Use already verified route and avoid live gargoyle/unicorn from east room. Do not spend remaining funds blindly or re-eat many rotten apples while unprotected. Automatic resumption authorized, not owner pause.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1744,6 +1754,12 @@
       "observed_at": "2026-12-22T09:50:47.432Z",
       "turn": 13284,
       "summary": "D14 g exact gargoyle (SP10 AC−4, claw2d6 twice bite2d4), u exact gray unicorn SP24. T13246 old VAS CORP BET MANI floor ward at (51,9); gecko killed one stroke, no corpse; exact gargoyle and hobgoblin fled T13248, two carefully verified attacks from durable floor scroll while adjacent, no HP loss; gargoyle withdrew, not pursued. Successfully crossed large east room using two exact dust wards (53,10 and 60,10), one stale carrot induced brief Conf, monitored expiration T13259. All threats left behind, no damage in crossing. E-shaped glyph (70,14) exact statue of floating eye, not monster. Peaceful gnomish wizard farlook, did not attack. At (71,15) collected z brilliant blue potion, unknown, T13284 HP88 Hungry."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:55:04.317Z",
+      "turn": 13344,
+      "summary": "T13297 bag exact 425 gold withdrawn, HUD425. Peaceful wizard moved off doorway and entered Glenbeigh T13300. Paid 80 each for B/E scrolls of enchant weapon, confirmed exact inventory separate T13316. Shop VAS CORP BET MANI copy crumbled on pickup, cost133 paid exact, shopkeeper thanks and unencumbered; HUD132 and no debt. Other shelf offers inspected, no identify or food. T13317+ old apple rotten sleep woke T13337; other carrot rotten Conf cleared T13344, HP88, Hungry not Weak, 2 apples and 1 carrot left outside, 8 apples bagged, 2 lizards. Exact brass lantern off T13344. Native save confirmation accepted, actual original logged-in Ensslin launcher shows Resume last save [nh367-hdf]; no more input. No death/ascension."
     }
   ],
   "model_metadata": {
