@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 298,
+  "sequence": 299,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T08:04:26.515Z",
-  "checkpointed_at": "2026-12-22T08:04:26.515Z",
-  "base_revision": "ea9061a9d82d7c58d129e3bccf9f11ca719f9d3b",
+  "observed_at": "2026-12-22T08:05:53.681Z",
+  "checkpointed_at": "2026-12-22T08:05:53.681Z",
+  "base_revision": "d005729fdf231f4c5139259c19180b72f07ed1b7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines",
-    "dungeon_level": 5,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 12335,
-    "x": 75,
-    "y": 12
+    "turn": 12381,
+    "x": 35,
+    "y": 7
   },
   "stats": {
     "hp": 88,
@@ -680,7 +680,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use new verified safe light resources and teleport control to prepare remaining kit (poison resistance, escape, MR/reflection) and advance toward ascension.",
-  "next_action": "Mine1 D5 at (75,12), HP88/88, cash135 outer plus117 stowed. h(73,5) unclassified as of restore, farlook before movement. Known west route avoiding (61,7) and yellow mold at (61,6), then southern route to up (34,14). Preserve light and both rings. No contact with peaceful inhabitants; avoid all newly identified traps.",
+  "next_action": "Main D4 Mines branch staircase down (35,7), HP88/88, cash135 outer and 117 bagged. Follow known main east route via open doors (36,9), (61,7) to main down at (71,5). Avoid uncontrolled encounters. Main progress after stronger light and teleport control; prioritize poison resistance and superior kit, no reckless shortcut.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1427,6 +1427,12 @@
       "observed_at": "2026-12-22T08:04:26.515Z",
       "turn": 12335,
       "summary": "Mine2 return from (37,6), checked all new glyphs by farlook, peaceful gnomes; T12317 exact landmine blast and gnome fell into pit while hero at (25,8), HP88, prior floor geometry reevaluated. No actual known pit tile claimed; chose east-of-glyphs x22 corridor and row18 (avoids x15,19 sleeping gas). Reached (12,19) T12334, exact up and one ascent. Actual Mine1 D5 (75,12), T12335, full HP88, no condition, h(73,5) distant and not yet classified. No further input before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:05:53.681Z",
+      "turn": 12381,
+      "summary": "Mine1 safe return from (75,12) via known east corridor and checked route. Individual farlook peaceful occupants; visible floating eye tracked with >=2 spacing and no melee, yellow mold never contacted. T12368 dust EX?ere? malformed, not used as ward. Reached actual Mine1 up (34,14) T12380, exact staircase, one up. Actual main D4 (35,7) at T12381, HP88/88, no ailment no visible monster. No further input before checkpoint."
     }
   ],
   "model_metadata": {
