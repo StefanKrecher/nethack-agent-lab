@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 445,
+  "sequence": 446,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:12:53.747Z",
-  "checkpointed_at": "2026-12-22T17:12:53.747Z",
-  "base_revision": "10320e4807ba3decdff763c6d0b2eacf58179b59",
+  "observed_at": "2026-12-22T17:18:15.298Z",
+  "checkpointed_at": "2026-12-22T17:18:15.298Z",
+  "base_revision": "e9bd371ac5465c3e777de80f0b844b52b8285dfa",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 10,
     "max_dungeon_level": 21,
-    "turn": 17533,
-    "x": 54,
-    "y": 14
+    "turn": 17636,
+    "x": 4,
+    "y": 4
   },
   "stats": {
     "hp": 106,
@@ -594,6 +594,13 @@
           "buc": null,
           "quantity": 1,
           "notes": "T17513 exact pickup b, T17514 direct stowed. Do not blind read at In9."
+        },
+        {
+          "appearance": "bubbly potion",
+          "identity": null,
+          "buc": null,
+          "quantity": 1,
+          "notes": "T17604 picked up i D10(13,5), T17605 stowed exact; never blind quaff."
         }
       ]
     },
@@ -866,7 +873,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": null,
-      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court. | T14906 hit chickatrice, recovered T14914; T14999 hit wolf cub, recovered T15015. | T15049 thrown at sphere, recovered T15057, T15097 hit leocrotta, recovered T15099. T15172 hit giant bat west from D16 (58,6); no recovery yet, projectile likely x53,6. Must not claim carried until recovered. | T15179 both dagger and violet gem recovered exactly (s at ready), T15210 direct inventory verified.  | D19 T15522/15523 thrown at umber hulk from (37,19), exact hits both; landed at (34,19) inferred, not recovered to preserve survival. No longer in exterior inventory. | T15677 direct floor two exact daggers at D19(34,19), T15678 exact pickup s elven at ready, z orcish. | T15920 thrown, recovered exact s at ready T15932 at (37,18). | T16073 exact recovered v at ready from D21(65,18), normal load restored by one lizard stash T16074. s is digging wand, not projectile. | T16194 thrown at raven; exact v recovered T16199, at ready.",
+      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court. | T14906 hit chickatrice, recovered T14914; T14999 hit wolf cub, recovered T15015. | T15049 thrown at sphere, recovered T15057, T15097 hit leocrotta, recovered T15099. T15172 hit giant bat west from D16 (58,6); no recovery yet, projectile likely x53,6. Must not claim carried until recovered. | T15179 both dagger and violet gem recovered exactly (s at ready), T15210 direct inventory verified.  | D19 T15522/15523 thrown at umber hulk from (37,19), exact hits both; landed at (34,19) inferred, not recovered to preserve survival. No longer in exterior inventory. | T15677 direct floor two exact daggers at D19(34,19), T15678 exact pickup s elven at ready, z orcish. | T15920 thrown, recovered exact s at ready T15932 at (37,18). | T16073 exact recovered v at ready from D21(65,18), normal load restored by one lizard stash T16074. s is digging wand, not projectile. | T16194 thrown at raven; exact v recovered T16199, at ready. | T17558 hit ogre lord at D10(37,9); recovered T17571 direct +1 at ready.",
       "enchantment": 1
     },
     {
@@ -939,9 +946,9 @@
     {
       "letter": "w",
       "identity": "pancake",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T16750 exact chest pickup, held ready; old chest food may be rotten, eat only safe protected location."
+      "notes": "T16750 exact chest pickup, held ready; old chest food may be rotten, eat only safe protected location. | T17565 thrown north and devoured by large dog; exactly tame farlook."
     },
     {
       "letter": "z",
@@ -1051,6 +1058,15 @@
       "quantity": 2,
       "buc": null,
       "notes": "T17529 exact 2 slime molds pickup; age/BUC unknown, eat safely only."
+    },
+    {
+      "letter": "f",
+      "appearance": "uranium wand",
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "charges": null,
+      "notes": "T17552 direct pickup D10(42,14), external. No blind zap or bagging; BUC/ID before use."
     }
   ],
   "identified_items": [
@@ -1228,6 +1244,7 @@
     }
   ],
   "map_summary": [
+    "D10 both staircases directly verified: up (4,4) at T17636, down (37,16) at T17557. Safe traversed route west→east: (4,4),(3,5),(3,6) east to (9,6),(9,5),(9,4),(10,3),(12,3),(12,4),(13,5),(14,5),(15,6),(16,7),(17,7),(17,8),(18,9),(19,10),(19,11),(20,12),(21,12),(22,13),(23,13),(24,14),(25,15),(26,16/17),(27,16),(27,15),(27,14),(28,13),(28,12),(29,11),(30,11) north to (30,7),(31,6),(31,5),(31,4),(32,3),(33,3),(34,3),(35,4),(36,4),(37,5) south along x37 to (37,9),(38,10),(39,11),(39,12),(38,13),(38,14),(38,15),(37,16). No need to traverse exact path if new obstacle; validate current terrain. D10 dog last observed tame near 38,12; noises afterwards, current whereabouts unknown. D9 down stair still not verified; traverse up from current D10 and identify exact D9 arrival down for future return before descending again.",
     "D10 Mines arrival via one dig down from D9(69,18); exact current (54,14) ordinary narrow passage, visible G x51 y9 and x52 y7, x51 y4; unknown + south (56,16), no stairs yet visible. D9 hole remains at (69,18) but do not assume future relocation. Locate D10 up first.",
     "D9 terrain-only map (#terrain option a) exact T17529 shows only up at (65,7), no known down; one previously known southern dead end checked T17533. #overview T17533 lists explored Mines D5–9; official 3.6.7 dungeon.def total 8 or 9 branch levels, D9 fifth, so further depth expected, not yet observed.",
     "D9 return from west chamber: after levelport trap cancellation (12,5), through (11,4),(10,5–7),(9,8), west narrow x9 south to y17; peaceful G blocked, bounded wait-follow safely. Through (8,18)...(13,18),(14,19),(15,19),(16,20),(17,20), north x17,y4. Long y4 corridor east: peaceful G between hero and hostile yeti Y; initial ward (25,4) scuffed, exact new wards (26,4),(33,4) + controlled wait/movement enabled G to move ahead without attacking it. Yeti hit by dagger at (39,4) T17462 after G clear; yeti adjacent (37,5) killed one sword strike T17463, full HP. Fresh yeti corpse eaten T17464–90 to satiated, no adverse effects. Dagger v recovered exactly at (39,4) T17493 (at the ready). Current G nearby peaceful, no other observed threats. Lamp J ON. Down not yet found; unexplored southeast/east remaining.",
@@ -1456,6 +1473,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G2 giant spider 3.6.7 monst.c speed15, poisonous bite2d4, PR confirmed. Two checked sword strokes killed T17542 HP103, healed naturally. Ogre lord LV7 speed12 attack weapon2d6 + weapon; dagger hit from distance7 with verified clear ray, two checked sword blows when adjacent; one club hit −14 HP, recovered to full. Dust Elbereth erodes, inspected 'Elbere?n', do not rely. T17565 exact domestic large dog tamed via uncursed pancake (dog.c dogfood ACCFOOD, tamedog; exact tame farlook), protect and don't attack; whereabouts now unknown. Gnomish wizard crackle exact peaceful farlook, avoid friendly fire. Cloth spellbook pickup would burden, declined no pickup. Unknown uranium wand f external, not in holding bag, no charge/BUC tests. New bubbly potion stowed for formal ID.",
     "G3 verified successful dig arrival D10 T17533, full HP; source dig.c one deeper within branch. Return up staircase not yet located; prioritize it. G2 G glyphs not individually verified and no blind attack; ordinary movement from immediate vicinity only after current threat check. Potential + at (56,16) unknown.",
     "G3: Extensive D9 exploration, no verified down even terrain-only map. Source 3.6.7 dig.c digactualhole makes hole and leads one level deeper in present branch, if diggable; random landing, return stairs must be found. Full HP106 AC−6, max strength, two lights, food, healing, free action, teleport control, PR/FR/CR; no active threats near current dead end. Consider controlled known digging wand s (3 charges) down from observed safe ordinary floor, then immediate G2/return route assessment; no assumption of fair landing.",
     "G2 Yeti source speed15, claw1d6 x2 bite1d4 (max16 base), cold resistant; safely separated peaceful G via checked waits/wards; no ranged input through bystander. Dagger hit and one sword killed; no HP or gear loss. Source dothrow.c hurtle_step says jumping into monster wakes/angers it, so do not jump over peaceful. Exact fresh yeti corpse ate T17490, satiation. Ward not permanent; don't assume old dust valid.",
@@ -1650,7 +1668,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Assess nearby G and south/east corridor; find D10 up and safe retreat, then map for stair down. Preserve 2 digging charges for emergencies.",
+  "next_action": "G3 verify D9 arrival stair from D10 up (4,4), obtain exact D9 down coordinate, then return D10 using it if safe. Continue south branch via proven D10 down (37,16) only after confirming return and local threats. Find Mines End luckstone, do not overextend.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3279,6 +3297,12 @@
       "observed_at": "2026-12-22T17:12:53.747Z",
       "turn": 17533,
       "summary": "You dig a hole through the floor. You fall through... D10 exact HUD full HP106/106, AC−6, Satiated, x54 y14. No nearby adjacent hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:18:15.298Z",
+      "turn": 17636,
+      "summary": "D10(4,4) exact staircase up, HP106/106 AC−6 XP9 Satiated. Down exact at (37,16). Giant spider and ogre lord killed with no lasting damage; tame dog obtained, wand and potion obtained. No current visible hostile."
     }
   ],
   "model_metadata": {
