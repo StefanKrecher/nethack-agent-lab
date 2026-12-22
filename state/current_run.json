@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 211,
+  "sequence": 212,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:14:44.197Z",
-  "checkpointed_at": "2026-12-22T00:14:44.197Z",
-  "base_revision": "a46f145c0c64efd159eb96c68c152d8ab5293288",
+  "observed_at": "2026-12-22T00:17:23.337Z",
+  "checkpointed_at": "2026-12-22T00:17:23.337Z",
+  "base_revision": "c2f89fb0105cb5fec7e08c12cbc197e0c62652ea",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9866,
-    "x": 57,
+    "turn": 9895,
+    "x": 61,
     "y": 5
   },
   "stats": {
@@ -440,6 +440,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9895 (61,5) Northeast room's open west door, HP79/79 AC−2 unburdened not hungry, lamp w active. Dead chickatrice corpse '%' (62,5) intentionally unhandled; don't pick it up or eat. Horse u last (66,6) tamed, alive; red gem drop(s) in room untracked exact quantity. Corridor west x57–60,y5 dead ends; correct dust at x58 T9869 (scuffs if left/reentered). Farthest west alternatives outside this room still north weight pinch / southwest y17; shop remains unlocated.",
     "Main D12 T9866 (57,5) guarded dead-end on exact dust Elbereth T9855, HP79/79 AC−2, w lamp lit. West branch from northeast room (61,5)->(60..57,5) dead end after verified bounded searches; no open west/north/south adjacent tile. Chickatrice individually identified, now on east door (61,5) distance4, alive. Tame saddled warhorse last (63,5) beyond it; observed picked up a red gem, no petrification evidence. Northern alternate corridor y3 x36–61 thoroughly mapped, via (36,4) ends (34,4); three blank cardinal farlooks at deadend said stone, 12 searches had none, older x37,5 diagonal fails while carrying current kit. No confirmed D12 down yet. Heard explicit shoplifter line T9791/T9829 but shop not found.",
     "Main D12 T9783 (67,4), north-east room x62–68,y3–6. South open door (63,7) to corridor and D12 east cache; west open door (61,5) and possible open passage (61,3) unify towards unverified area. Room no hostile visible after pet killed gremlin. Horse u(65,5) tame & saddled; no rider attempt. Leather armor (64,4) not taken (inferior) and warg corpse (64,5) dropped by pet, no eating. Warg at choke (62,9) killed after three verified attacks with one 4 HP bite; no pack observed. HP77 recovered naturally.",
     "Main D12 T9769 p(59,10) at actual cardinal corridor north of east room. HP79/79 AC−2, w lit, $78 loose, no ailments and unburdened. Ordinary named ghost destroyed T9766, opened traversable tile and found old cache. East along (60,10),(61,10),(62,10) # now mapped, further unknown. Horse confirmed tame & saddled at (59,13), engaged with gremlin (58,13), both alive. Remaining cache gear, single carrot/slime mold, gold & old human corpse not taken.",
@@ -544,7 +545,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use the new supplies and tame warhorse to secure the new northeastern D12 route, then find down and strengthen defensive/escape capabilities.",
-  "next_action": "Reverify dust and actual c corridor spacing. No west passage per bounded search; reposition to move east after actual retreat of slow chickatrice, then try distinct southwest D12 corridor (33,17) where blank cardinal tiles previously were not directly farlooked; available direct D11 escape if D12 impasse persists. Check playable avenues before any irreversible dig or unknown item use.",
+  "next_action": "Avoid touching or picking up exact fresh chickatrice corpse, particularly under blindness; ordinary sighted walk with pickup off only if needed. Rejoin own horse safely and use mapped southeast corridor to reach remaining western frontier around (33,17), checking cardinal blanks by farlook. Prefer safe confirmed routes or D11 strategic break over more repetitive blocked actions.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -769,6 +770,12 @@
       "observed_at": "2026-12-22T00:14:44.197Z",
       "turn": 9866,
       "summary": "T9791/T9829 heard 'You hear someone cursing shoplifters', not proof of shop location. Traced y3 west corridor to (34,4), no ghost via three cardinal farlooks, bounded searches no connection. On retrace confirmed own single tame saddled horse at (51,3); safe normal cardinal move on already tested clear corridor gave 'You swap places with your saddled warhorse.' New c at Northeast room (62,5) farlook chickatrice, not ordinary cockatrice. Source 3.6.7 monst.c: speed4, 1d2 bite, active/passive stoning, dogmove avoids voluntarily attacking petrifying touch if pet lacks resistance; not immune to attack. G2 FAIL melee. Two individual red-gem throws missed from verified clear paths; stopped immediately when horse occupied straight line. Dynamically lured slow chickatrice east, circled around south around T9845–51 without HP/status damage, did not stop to pick up missiles or close door on ally. West corridor leads dead-end; exact dust at (57,5) T9855 after invalid first spelling, monitored searches no new path. Horse still alive last sighting beyond chickatrice, not mounted."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:17:23.337Z",
+      "turn": 9895,
+      "summary": "At x58,5 T9869 exact dusty Elbereth after first malformed ElHereth; in verified waiting the chickatrice retreated from distance1 to3 but repeatedly blocked the narrow exit over about 20 displayed turns. G2/G6 reassessed vs repeated unproductive safe maneuver: exact 3.6.7 ordinary chickatrice speed4, 1d2 bite, active hiss may start 5-turn stoning; uhitm.c permits a wielded blade to prevent passive touch stoning, not immunity to hiss or body contact; eat.c confirms fresh verified inventory A=2 lizard corpses cures on eating. Full 79, one isolated target, confirmed ordinary sword a +4 wielded, actual west retreat corridor/good ward and an unobstructed single target. T9892 chickatrice missed twice; three individually checked weapon hits T9893–95 produced exact 'You kill the chickatrice!' at HP79 no stoning or status. No hand, kick, corpse interaction, or offensive action from ward. Horse survived and was not in target line."
     }
   ],
   "model_metadata": {
