@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 255,
+  "sequence": 256,
   "run_id": "attempt-24",
-  "status": "saved",
-  "observed_at": "2026-12-22T01:55:39.630Z",
-  "checkpointed_at": "2026-12-22T01:55:39.630Z",
-  "base_revision": "fe704e45c330224d01dd4d1f6ba109c6e6d4e343",
+  "status": "paused",
+  "observed_at": "2026-12-22T01:55:55.895Z",
+  "checkpointed_at": "2026-12-22T01:55:55.895Z",
+  "base_revision": "794b68347b9ce17f158f482590580959fc3d0516",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1085,6 +1085,12 @@
       "observed_at": "2026-12-22T01:55:39.630Z",
       "turn": 11359,
       "summary": "D15 lower corridor proved west access without advancing into the barracks or moving obstructed boulder. Floating eye exact (33,12) deliberately not melee'd. Leocrotta exact (42,11), versioned 3.6.7 monst.c SP18, AC4, three 2d6; verified two-tile approach (42,13) to player (42,15) and distant orc, stationary dust E - used instead of unknown magic/chase. Read exact Elbereth, one checked search then 'The leocrotta turns to flee' and q(40,14), full HP. Re-read ward exact. Native Shift+S and exact y produced original EU Hardfought launcher showing 'Logged in as: Ensslin' and 'Resume last save [nh367-hdf]'. No subsequent move. Same Attempt 24 alive, +246 displayed turns since T11113, no ascension. Deliberate native boundary for scheduled automatic continuation, not a request for user input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:55:55.895Z",
+      "turn": 11359,
+      "summary": "Persistence-only correction: the verified native save remains T11359. The previous checkpoint encoded 'saved', which is not an allowed status in v3.1 schema. This append-only successor encodes documented 'paused' for the genuine native session boundary; authorization and schedule remain in force. No second save or gameplay occurred and no history was rewritten."
     }
   ],
   "model_metadata": {
