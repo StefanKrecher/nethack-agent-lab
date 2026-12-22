@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 507,
+  "sequence": 508,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T20:31:18.683Z",
-  "checkpointed_at": "2026-12-22T20:31:18.683Z",
-  "base_revision": "95dbbc98f772ac58c2b367974e99d4de414a8c5d",
+  "observed_at": "2026-12-22T20:36:01.946Z",
+  "checkpointed_at": "2026-12-22T20:36:01.946Z",
+  "base_revision": "c7fb76d0daa0ef8aaa1582940abb5a300f7bd525",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,27 +20,26 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 18944,
-    "x": 44,
-    "y": 15
+    "turn": 18967,
+    "x": 33,
+    "y": 17
   },
   "stats": {
-    "hp": 107,
-    "hp_max": 116,
+    "hp": 75,
+    "hp_max": 120,
     "power": 21,
     "power_max": 21,
     "ac": -6,
     "xl": 10,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 0,
+    "gold": 52,
     "wisdom": 15,
     "strength": 25
   },
   "confirmed_protections": [
     "T18524 explicit genocide of chickatrice species only: 'Wiped out all chickatrices.' Does NOT grant stoning resistance or genocide of cockatrice/pyrolisk. Continue avoid melee c and carry lizard/horn etc.",
     "T18171 exact blessed rustproof +6 Excalibur wielded. Official NetHack 3.6.7 include/artilist.h SPFX_DEFN DRLI(0,0) grants drain defense while wielded, physical damage/to-hit bonus PHYS(5,10), SPFX_SEARCH. Does not grant MR, reflection or immunity to ordinary vampire damage. Never unwield without explicit risk assessment.",
-    "T17371 direct enlightenment attributes: piously aligned, fire resistant, cold resistant, poison resistant, telepathic, infravision, stealthy, can jump, teleport control, guarded, fast, free action, 'You can safely pray.' Expert long sword and unencumbered. No listed teleportitis, sleep/shock/disintegration resistance, magic resistance, reflection, or levitation. Does not imply future prayer eligibility after changes; last actual prayer T16581.",
     "T17359 full identify: uncursed bag of holding confirmed, blessed potion of levitation owned (temporary, water crossing not yet proven), uncursed digging wand (0:3) confirmed usable, fire (0:2), poly (0:2); blessed +2 jumping boots and rusty +2 helm, +1 elven dagger, blessed +4 accuracy ring, regeneration/searching/poly control rings, known uncursed genocide and create monster, uncursed enlightenment. No MR/reflection; no permanent water crossing yet.",
     "T17144 exact +0 uncursed gauntlets of power worn m. Strength25, AC−6; ring swaps now possible because gloves not cursed. Retain armor in default combat load; verify any actual movement benefit and status.",
     "T17142 cursed burnt gloves destroyed T17134, all other armor first intentionally removed and then restored. Both uncursed worn rings remain accessible (no hand-blocking gloves). Can now test BUC-confirmed replacement riding gloves/rings in safe room; do not assume identities.",
@@ -51,17 +50,13 @@
     "Innate cold resistance (Valkyrie), confirmed intrinsic fire resistance since T11332, AND confirmed intrinsic poison resistance T15615 (blue jelly corpse, exact 'You feel healthy.', 3.6.7 eat.c givit POISON_RES sets HPoison_resistance FROMOUTSIDE). No proof of stone, MR, reflection or other elemental resistances.",
     "Intrinsic telepathy gained from verified fresh floating eye corpse T2945; message: You feel a strange mental acuity. In ordinary 3.6.7 intrinsic-only mode exploit this as information when blind, not passive protection from monsters while sighted.",
     "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message.",
-    "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity.",
-    "Extrinsic teleport control: T12182 identify p = uncursed ring of teleport control; T12183 equipped right, T12184 inventory confirms worn and free action still on left. Does not itself enable teleport; no claim it overrides level restrictions or Amulet effects.",
     "T12764 actual hostile quantum mechanic AD_TLPT activated ring of teleport control; direct target prompt and cursor selection (9,16) yielded exact actual D9 arrival. Does not itself enable initiating teleport or guarantee level restrictions.",
-    "Displacement from re-equipped uncursed cloak w T13831, exact message monsters have difficulty pinpointing location. Ring free action and teleport control directly confirmed worn left and right T13834. Source polyself.c adjabil changes level-based intrinsics on newman; XL7 still Valkyrie speed threshold, reverify; prior intrinsic fire/cold, telepathy not shown lost.",
     "Optional +0 noncursed cloak of invisibility in bag, exact tested T14627–29. This is not magic resistance. Wearing it removes @ player glyph, so do not use prior @-dependent normal-frame parser; verify actual visible terminal cursor against position (setup stationary then controlled single steps) before movement. Displacement w currently worn; invisibility may assist D10 transit after verified source, enemy visibility and suitable fallback.",
     "T14765–14767 optional invisibility equipped and D11 safe cursor navigation tested: DOM snapshot rendered cursor (21,16) on '<', east single (22,16) on '.', west (21,16), exact ':' staircase confirmed with invisible hero. Parser FI must verify true status/prompt/current cursor; not yet used near threats. T14768 displacement restored; invisibility bagged T14769. Source monst.c Woodland-elf, Green-elf, Grey-elf M1_SEE_INVIS; monmove.c set_apparxy unseen 1/3 correct position vs displaced 1/4, elves see invis, so invisibility NOT strategy against known elf group. Prefer displacement, do not claim cloak solves D10.",
     "T14774 AC−6 from +2 hiking boots exact inventory; T14774 #jump prompt, T14776 actual jump x21,16→x23,17, T14777 actual jump back to x21,16; confirms extrinsic jumping. Source apply.c is_valid_jump_pos physical dist²≤9, target visible, path checked; jump uses walk_path/hurtle_jump then nomul(-1), hunger rnd25. Requires unencumbered, Str≥6, hunger>100, no wounded legs/grab/levitation. Not teleport, obstacle/monster can truncate path, no jumping adjacent to unknown danger. Do not equate 1 displayed turn with one action.",
     "T14792 actual apply h cured Conf after booze, confirming useful horn; curse absent by behavior and fresh-drop source. Cure chance not guaranteed first application, always verify. T14874 cursed ordinary +0 leather gloves worn, AC−7; prevents direct corpse contact stoning in applicable handling, not stone resistance. Rings currently locked under cursed gloves, prioritize remove curse; no damage or inability to move.",
     "T15889 D21 actual 'tame warhorse' exact farlook (32,8), following successful carrot throw along clear line from (32,4). Pet provides tactical support but no guaranteed protection; monitor pet identity and actual proximity, impairment, feed and follow behavior.",
-    "T16119 exact 'You have a sad feeling for a moment, then it passes.' Source 3.6.7 mon.c monkilled emits when mdef->mtame !=0 and DEADMONSTER after invisible kill. Only known living pet was the tame warhorse, so its death is confirmed by message and disappearance; specific killer not visible (xorn nearby, inferred, not proof). No currently verified pet support.",
-    "Free action ring r T16210 cloudy potion thrown by troll caused exact 'You stiffen momentarily.' No lasting paralysis, actual voluntary movement at T16211 and later. Source potion.c can cause this with Free_action; cloudy appearance inferred paralysis only; no formal game identification."
+    "T16119 exact 'You have a sad feeling for a moment, then it passes.' Source 3.6.7 mon.c monkilled emits when mdef->mtame !=0 and DEADMONSTER after invisible kill. Only known living pet was the tame warhorse, so its death is confirmed by message and disappearance; specific killer not visible (xorn nearby, inferred, not proof). No currently verified pet support."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -146,11 +141,11 @@
       "letter": "r",
       "identity": "ring of free action",
       "buc": "uncursed",
-      "quantity": 1,
+      "quantity": 0,
       "shop_offer": 75,
       "inferred_base_price": 200,
-      "notes": "T11153 explicit identify, T11154 exact worn on left. Protection versus paralysis and free-action effects, not reflection, poison resistance, stunning or physical damage.",
-      "wear": "on left hand"
+      "notes": "T11153 explicit identify, T11154 exact worn on left. Protection versus paralysis and free-action effects, not reflection, poison resistance, stunning or physical damage. | T18951 lightning turned to dust and vanished, left finger now empty; FREE ACTION LOST.",
+      "wear": null
     },
     {
       "letter": "t",
@@ -666,15 +661,15 @@
         },
         {
           "identity": "potion of healing",
-          "quantity": 1,
+          "quantity": 0,
           "buc": null,
-          "notes": "T18346 picked y, T18347 put in bag."
+          "notes": "T18346 picked y, T18347 put in bag. | T18952 exact extraction for emergency."
         },
         {
           "identity": "potion of extra healing",
-          "quantity": 1,
+          "quantity": 0,
           "buc": null,
-          "notes": "T18346 picked i, T18349 put in bag."
+          "notes": "T18346 picked i, T18349 put in bag. | T18952 exact extraction for emergency."
         },
         {
           "identity": "C-ration",
@@ -1007,8 +1002,8 @@
       "appearance": "marble wand (known run identity)",
       "quantity": 1,
       "buc": "uncursed",
-      "charges": 1,
-      "notes": "T16049 exact pickup after red naga kill. Unknown charges/BUC; no blind use, keep outside bag for future tested escape, verify restrictions before relying. | T17157 exact uncursed BUC, T17163 engraved exact Elbereth at D7(56,16), gravel flies; one verified use since acquisition. Remaining charges unknown; don't assert escape guaranteed. | T17359 direct (0:3), three confirmed remaining now; restrictions remain. | T17533 exact zap downward D9 (69,18), hole/fall message, arrived D10(54,14) HP106. Two charges inferred by one confirmed zap. | T17782 directed SE from (34,6), opened # (35,7),(36,8),(37,9) and beyond. One confirmed charge spent; last remaining by count. Bypassed peaceful G through (35,7)→(36,6) with no attack or HP loss."
+      "charges": 0,
+      "notes": "T16049 exact pickup after red naga kill. Unknown charges/BUC; no blind use, keep outside bag for future tested escape, verify restrictions before relying. | T17157 exact uncursed BUC, T17163 engraved exact Elbereth at D7(56,16), gravel flies; one verified use since acquisition. Remaining charges unknown; don't assert escape guaranteed. | T17359 direct (0:3), three confirmed remaining now; restrictions remain. | T17533 exact zap downward D9 (69,18), hole/fall message, arrived D10(54,14) HP106. Two charges inferred by one confirmed zap. | T17782 directed SE from (34,6), opened # (35,7),(36,8),(37,9) and beyond. One confirmed charge spent; last remaining by count. Bypassed peaceful G through (35,7)→(36,6) with no attack or HP loss. | T18944 final lateral zap east, dug only to (49,15) dead end. Charges now0, don't rely."
     },
     {
       "letter": null,
@@ -1047,9 +1042,10 @@
     {
       "letter": "z",
       "identity": "potion of healing",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T16750 exact chest menu and acquisition, now immediate known healing at hand; protect from cold breath when safe, no claim extra/full. No potion consumed since acquisition. | T17114 exact uncursed pickup from altar, ready."
+      "notes": "T16750 exact chest menu and acquisition, now immediate known healing at hand; protect from cold breath when safe, no claim extra/full. No potion consumed since acquisition. | T17114 exact uncursed pickup from altar, ready. | T18951 consumed emergency HP68/120→82/120 with eyesight restored.",
+      "wear": null
     },
     {
       "letter": "e",
@@ -1202,9 +1198,10 @@
     {
       "letter": "w",
       "identity": "potion of full healing",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T18346 acquired, exact inventory T18368, emergency available. BUC unknown."
+      "notes": "T18346 acquired, exact inventory T18368, emergency available. BUC unknown. | T18950 consumed in emergency, HP80/116→120/120 and blindness cured; noncursed effect +4 max.",
+      "wear": null
     },
     {
       "letter": "d",
@@ -1218,10 +1215,34 @@
     {
       "letter": "f",
       "identity": "wand of slow monster",
+      "quantity": 0,
+      "buc": null,
+      "charges": null,
+      "notes": "T18847 direct floor D13(4,13), T18848 exact pickup, T18906 post-lightning inventory still carries f. BUC/charges unverified. 3.6.7 zap.c WAN_SLOW_MONSTER checks resist then mon_adjust_speed(-1); may expel whirly swallower; not guaranteed. Never self-zap (loses intrinsic fast), not immediate reliable escape until verified. | T18949 lightning destroyed/exploded, no longer carried.",
+      "wear": null
+    },
+    {
+      "letter": "y",
+      "identity": "potion of healing",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T18952 exact extraction from bag, ready. BUC unknown, heals all BUC per 3.6.7 potion.c, preserve for emergency."
+    },
+    {
+      "letter": null,
+      "prior_letter": "i",
+      "identity": "potion of extra healing",
+      "quantity": 0,
+      "buc": null,
+      "notes": "T18952 exact extracted i, consumed immediately, HP40→70 and eyesight restored. No extra healing remains."
+    },
+    {
+      "letter": "b",
+      "identity": "wand of lightning",
       "quantity": 1,
       "buc": null,
       "charges": null,
-      "notes": "T18847 direct floor D13(4,13), T18848 exact pickup, T18906 post-lightning inventory still carries f. BUC/charges unverified. 3.6.7 zap.c WAN_SLOW_MONSTER checks resist then mon_adjust_speed(-1); may expel whirly swallower; not guaranteed. Never self-zap (loses intrinsic fast), not immediate reliable escape until verified."
+      "notes": "T18955 exact selective pickup from slain troll at D13(46,15). Monster fired at least 4 times T18892,T18949,T18950,T18951; remaining charges UNKNOWN, may be depleted. Never rely without verification, ray bounces & causes blindness and item destruction; no hero shock resistance/reflection, avoid enclosed shots. Never allow armed enemy to recover it."
     }
   ],
   "identified_items": [
@@ -1399,6 +1420,7 @@
     }
   ],
   "map_summary": [
+    "D13 T18944–67: s last charge east from (44,15) opened # through (49,15) only; adjacent north/south/east exact stone, actual deadend. 52 gold at (49,15) acquired but troll pursued down straight corridor; repeated lightning cost HP and destroyed f slow and r free action. Full heal, regular heal and extra heal used; at x47,15 T approached adjacent x46, two Excalibur hits killed T18953. Selective b lightning acquired T18955, corpse remains x46, may revive, 2 slime molds left. Retreated west through x44,15→x42,15→x41,16..17→x37..33,y17. Current (33,17) known down, HP75/120, clear visible area, no harmful status.",
     "D13 T18909–44 alternate southern route x22,10→x26,y10–15→x29,16→x33,17 down room→x37..41,y17→(41,16),(42,16),(42,15),(43,15),(44,15) dead end. 10 checked searches no passage; previous 16 too. J lamp flicker and OFF, exact dust ward. Telepathy T18943 identified actual troll (37,17) behind return path and fire ant (47,5), W cluster unchanged. Towel removed sight clear. HP107, no direct threat adjacent.",
     "D13 T18829–18908: ordinary up(22,10) exact Elbereth; killed hill orc one hit after 1 HP, peaceful gnome avoided. West corridor to D13(4,13) verified wand slow monster acquired f, 8 bounded searches north wall no door, returned safe. T18867 morgue ambient clue, T18876–78 telepathy seven W in unvisited NE (three exact wraiths), T near north room. New corridor (25,8)..(31,8),(31,9),(31,10)..(35,10) connects initial room to north door(35,9); T18892 entering door exposed troll lightning for 26HP and blindness. Immediate reverse through cover, horn cured, back to up(22,10). At T18908 HP95/116, exact Elbereth, lamp J OFF. Native save confirmed original signed-in EU launcher. D13 quest portal unlocated/unentered, XL10 gate remains.",
     "D12 T18783–94 direct Gliwice upper row through (17,13),(16,13),(15,12)→(13,12) formal potion of gain level paid400, bagged, no debt. Left same route via (16,12),(16,13),(17,13) to outside (18,13); full HP and normal load.",
@@ -1674,6 +1696,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G8 major emergency resolved at T18953: lateral digging opened ONLY deadend x49,15, not eastern room. Greedy 52 gold pickup T18949 while unknown armed troll at x43 straight line triggered 29 HP lightning+blindness and destroyed slow wand; preventable. Full healing w restored120/120 and sight. Jump failed in dark (no turn). Subsequent steps exposed double-bouncing lightning, 52 HP then another42 HP and destruction of ring of free action; minimum40/120. Used known healing z then extracted exact extra healing i and regular healing y in one action; i drunk HP40→70, sight restored. T moved adjacent (46,15), two deliberate checked Excalibur blows killed T18953, no further HP loss. T18955 directly took exact b wand of lightning from corpse pile; corpse stays (46,15) may revive but disarmed. Withdrew behind turns to D13 down(33,17) HP75/120, normal sight/hunger/load. All remaining heal potion y ready, BUC unknown. No free action, d cancellation must verify post-hit inventory; no digging charges; prioritize stability, regain protections. Do not revisit deadend, do not rely on new wand until individual charge/BUC and ray geometry checked. G8 exception urgent healing/extraction/combat necessary to avoid imminent death. G6 after-action analysis: lateral digging can increase risk by creating long straight firing corridor, verify coverage/escape; never equate dig range with connection or stop for loot when invisible/distant pursuer can move-shoot. Source muse.c and monmove.c: ranged attacks possible same monster turn as movement, dark corridor does not ensure separation.",
     "G2/G6/G8: D13 alternate southeast deadend (44,15) reached safely, repeated 10 searches no opening (prior 16). Exact ward T18943, full sight T18944. Telepathy T18943 actual troll (37,17) on sole west return route, exact ID, assume armed with lightning from prior unless disproved; no shock/reflection. Fire ant (47,5), previously seen at (51,15), resistant to fire but hero also fire resistant, W cluster still NE. Source 3.6.7 muse.c find_offensive requires orthogonal/diagonal lined_up and charged wand; cancellation doesn't disable carried wand. At deadend troll 7 tiles behind with bends, no immediate line; no blind melee. G6 PASS conditional for using last s digging (0:1) east from (44,15) to create lateral path away from approaching dangerous troll and possibly connect east accessible region previously observed ant; source dig.c zap_dig digdepth rn1(18,8), ordinary rock may_dig, no guarantee connects across hidden terrain, possible door/wall effects. Compare alternative down hole: one-way random D14 landing; west path blocked by T with known lightning, higher immediate risk. Spending last charge justified by actual retreat obstruction, not optional shortcut or depth ambition. Verify fresh screen and exact west distance, one charge, no self/down accidental, stop on any uncertain prompt, then assess resulting corridor; if no path need safe ward retreat/alternate. w/z healing ready, HP107/116, exact ward and normal status. No blind advance into revealed hostile.",
     "G0 PASS T18908: original signed-in Hardfought EU Ensslin launcher r [nh367-hdf] restored exact 3.6.7-1 D13(22,10) HP95/116, XL10 AC−6 and same Elbereth/attributes. No other visible monsters, normal status. Previous runtime HEAD validated and one owner.",
     "Strategic opportunity G7 conditional: source sounds.c 'unnaturally quiet' is actual morgue undead clue; telepathy T18876–78 observed seven W at east x56..62,y5–6, THREE directly confirmed wraiths (56,5),(58,5),(62,6); no graveyard entry or exact layout. 3.6.7 monst.c wraith SP12, AC4 MR15, 1d6 drain touch, M2_STALK; Excalibur wielded supplies drain resistance (mhitu.c AD_DRLI checks !Drain_resistance). eat.c PM_WRAITH -> pluslvl(FALSE) if fresh actual corpse consumed. mon.c LEVEL_SPECIFIC_NOCORPSE and mklev.c morgue marks entire level graveyard; corpse chance ~1/6 on graveyard vs 1/2 on normal other level. dog.c keepdogs and mondata.c levl_follower allow adjacent stalking nonfleeing mobile wraiths to follow stairs; conditional strategy lure ONE at a time to D12, not from Elbereth if fleeing, verify actual follow/landing and safe kill, then eat fresh exact wraith corpse. No class-wide identity claim; beware Nazgul sleep breath and barrow wight, other threats. Do not risk multiple or armed troll to reach reward. Need safe access corridor first (unexplored east dead ends x43,7/x44,15); do not consume last digging charge without G6. Current actual safe D13 up, heal naturally or use known potion if justified before reengagement.",
@@ -1883,6 +1906,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D13 down(33,17) known ordinary D14 up(7,3), now safe retreat option pending fresh G3. Alternative up via south corridor x30,y17..18→x29,16..15→x26,y15..10→x22,10. Avoid newly excavated x44..49,y15. Troll corpse x46,y15 can revive; wand removed.",
     "D13 current known upstairs (22,10) ⇄ D12 down(27,19), full mapped reverse, native save. If troll approaches, no lightning line assumptions, immediate upstairs if necessary. New north room approach via y8 x25–31 then x31,y9–10 and x35,y10, but (35,9) currently G2 FAIL armed lightning troll. Safe other route via old south corridor when checked. D12 had peaceful dwarf lord and no last hostiles near stair; confirm arrival, potentially lure exact isolated wraith then kill on non-graveyard level only if G2/G3 pass.",
     "D11 T18707 actual down(23,4) via controlled quantum mechanic teleport; known reverse from D12 ordinary up(40,15). Current room clear; fresh arrival observations before leaving stair. D11 northern east room historical sleep trap, not on normal descent.",
     "D15 lamps enable jumping in darkness: x60,9→57/58,9 rejected because target not visible, no turn. Lantern ON under exact ward T15106 enabled confirmed jumps; straight clear paths work, diagonal through doorway may be rejected (x41,9→40,7) despite visible landing. Actual x40,9→40,6 straight doorway succeeded, x42,4→down(43,4) evaded leocrotta, no follower D16.",
@@ -1918,7 +1942,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Acquire quest-ready XL14 via controlled wraith opportunities discovered D13 and verified gain-level potion (BUC pending), protect character against armed troll/lightning and acquire needed MR/reflection/shock/water-crossing, then legitimate quest/Medusa/Castle gates. No premature entry.",
-  "next_action": "If current live safe geometry remains, use last digging charge east from exact D13 deadend (44,15), justified by armed troll obstructing west route and known eastern area. Observe opened cells and actual threats; do not assume corridor reached room. If blocked, assess alternative safe survival route and heal. No further high-risk inputs without readback/CI.",
+  "next_action": "Stabilize now. Verify actual inventory and protections after multiple lightning hits; free action lost, digging exhausted, all heal except y spent. Obtain recovery on safe ward/stair (known uncursed ring of regeneration may be worn on empty left; verify reversible, manage hunger). No new dangerous exposure until HP restored. Reevaluate quest strategy and route; D13 armed troll neutralized for now but corpse may revive, no voluntary return to deadend. Seek free action replacement, MR/reflection/shock, heal stock. Consider safer retreat to D14 or D12 only with current G3.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3919,6 +3943,12 @@
       "observed_at": "2026-12-22T20:31:18.683Z",
       "turn": 18944,
       "summary": "Actual D13 (44,15) HP107/116, exact Elbereth T18943 and sight restored T18944. Telepathy confirmed troll on return route (37,17), fire ant (47,5), no adjacent threat; lamp off after low fuel. G6 lateral digging plan."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T20:36:01.946Z",
+      "turn": 18967,
+      "summary": "Actual D13 (33,17) HP75/120 AC−6 XL10, sight restored, no ailments, 52 gold. Troll killed two Excalibur hits; exact wand of lightning picked up; corpse left. Slow wand and free action ring destroyed by lightning; final digging spent; healing w,z,i consumed, y ready. Retreat succeeded."
     }
   ],
   "model_metadata": {
