@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 481,
+  "sequence": 482,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T18:26:47.591Z",
-  "checkpointed_at": "2026-12-22T18:26:47.591Z",
-  "base_revision": "3ccb48f857a8c014f5c9f853125ad144a9764e70",
+  "status": "active",
+  "observed_at": "2026-12-22T18:29:51.760Z",
+  "checkpointed_at": "2026-12-22T18:29:51.760Z",
+  "base_revision": "1f867f9210c4afd6116de2a363f5863dbbb1a4f7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1540,6 +1540,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G0 PASS at T18340: same EU Ensslin launcher r [nh367-hdf] resumed, version banner 3.6.7-1 Unix post-release; actual D7 (69,6) HP106 AC−6 XL9, exact Elbereth, normal hunger and unencumbered. Previous episode fully saved, only one owner.",
     "CP480 erroneously serialized status 'saved', disallowed by approved schema. CI failure 51135804822 diagnosed $.status not in enum. Native save evidence unchanged. Corrected status to approved 'paused' (technical handoff between authorized automated episodes, not owner pause); no gameplay since save.",
     "D8 returning staircase is not invulnerable: wizard attacked on arrival for 7HP; verified isolated adjacent and killed with +6 Excalibur. Current D8 remaining visible hill orc, likely more monsters; use fresh arrival and G2, control chokepoint. Do not treat Elbereth as universal spellcaster protection; do not fight from ward. Northern route to Sokoban blocked by boulder and wall, use south corridor.",
     "G8 door trap false negative: one no-trap #untrap does not guarantee safe door; actual D8 (43,8) explosion did 10 HP/Stun despite prior check. Horn immediately cured. Future optional locked doors use multiple bounded checks (still probabilistic), safe HP and escape, weigh alternatives. D8 gnomish wizard and hobgoblin last adjacent south corridor, reassess on return; don't fight two simultaneously or from Elbereth.",
@@ -3607,6 +3608,12 @@
       "observed_at": "2026-12-22T18:26:47.591Z",
       "turn": 18340,
       "summary": "No game input after native save; previous observation remains exact. Schema correction only."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:29:51.760Z",
+      "turn": 18340,
+      "summary": "Launcher logged Ensslin, restore 3.6.7-1 and welcome back dwarven Valkyrie, D7(69,6), HP106/106, exact Elbereth."
     }
   ],
   "model_metadata": {
