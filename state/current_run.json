@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 264,
+  "sequence": 265,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:18:38.090Z",
-  "checkpointed_at": "2026-12-22T02:18:38.090Z",
-  "base_revision": "a48cc457cbddacc6bddc517ff87b5127e5b4708f",
+  "observed_at": "2026-12-22T02:19:14.882Z",
+  "checkpointed_at": "2026-12-22T02:19:14.882Z",
+  "base_revision": "88d4895b1bd1c6ac517273dc9fa786be4c5260ed",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11596,
-    "x": 7,
-    "y": 16
+    "turn": 11597,
+    "x": 54,
+    "y": 17
   },
   "stats": {
-    "hp": 88,
+    "hp": 87,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -460,6 +460,7 @@
     }
   ],
   "map_summary": [
+    "D17 actual single Q claw triggered uncontrolled teleport from (7,16) to (54,17) T11597; exact 'Your position suddenly seems very uncertain!' and HP88→87. Same level, narrow dark #@# horizontal, no visible creature, unexplored around anchor. Old south-west up now remote. Q took one sword hit but survives, previously targeted cancellation did not yield observed prevention; do not assume why.",
     "D17 entrance room actually extends farther west (x3…22 confirmed y16/17) and (5,15) '+' farlook exact doorway, not closed door. Q, ape, and distinct carnivorous ape verified; at (9,17) exact dust Elbereth repelled all three across separate observed messages, later scuffed. A second exact ward at (7,16) later scuffed too. Used known cancellation i once (9,16) west toward known Q three away, no outcome text, do not assume cancel. Current (7,16), Q (6,16) sole adjacent, Y x4,16 and x5,17, full HP. Dagger floor (5,16) not acquired. Stay away from multi-foe proximity.",
     "D17 entry room observed x6–22,y16–17; Rogue stairs use % (up at x9,y17, exact look). Room east wall x23, no secret found from x22,17 in 10 attempted searches or northern x14,x11,y16 bounded so far. Distinct enemies outside west visible by infravision first around T11578: Q quantum mechanic at (5,16), Y ape at (5,15). Farlook x6,16 says floor of a room despite blank on actual rendering. No loot, no branch progress elsewhere. Verified loading and no apparent harm.",
     "D17 arrival at (9,17) ordinary step, exact 'You enter what seems to be an older, more primitive world.' confirms Rogue variant of the main level, status gold glyph * instead of $, same 88/88 Pw16/16 AC−2 XL9. No ‘movement off stairs’ before checkpoint. D16 down (59,6) individually verified (c three tiles south at 59,9), no chase, no touch, no casting. Expected D16 landing on reversal (59,6), previous c presence to verify. Upper D16 map minimal and not fully cleared.",
@@ -573,6 +574,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D17 current isolated dark passage (54,17), one HP damage and uncontrolled same-level teleport. Stale old hostile positions after teleport, no nearby visible foe. Confirm route and any new room, not safe to test unknown teleport methods.",
     "D16 upper room live cockatrice last (60,8), SP6 AD_STON, may no longer be fleeing. Release route south doorless (59,9), usable only as observed. Two actual corpses A and +4 sword in hand directly confirmed. Cancellation i destructive to probable holding bag, keep outside; does not justify ignoring stoning. D16 ordinary down (59,6) not entered yet.",
     "D15 leocrotta SP18, AC4, 3 x 2d6 physical (36 per full sequence, more than one can be possible); no blind chase even at full HP. Exact ward repel T11359 but ordinary dust can erode; own attack may invalidate. Unclassified orc x42,11 and unengaged floating eye x33,12. x50,9 boulder not moved. Warhorse dead, no known reliable emergency wand or healing, no proven poison/MR/reflection.",
     "D15 (61,6) HP76/88 after exact giant zombie, jaguar and yeti kills. Empty visible near zone except known boulder; fresh threats may approach from west or barracks and must be checked. Red hands exhausted exact before T11250. Trapped chest at (61,6) unopened.",
@@ -621,7 +623,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D17 (7,16), 88/88, Q (6,16) only actual adjacent enemy, apes x4,16 and x5,17. Newly confirmed doorway x5,15; (9,17) exact up two squares east, clear east rollback. Ward underfoot malformed El|ere?h and unavailable. Q last shot of exact i along verified line T11589; outcome not seen and teleport risk remains. G2/G8: do not step into group or rely on displaced image, ward, or assumed cancellation. If no safer reset opens route, at most one checked +4 sword hit against Q alone (AD_TLPT max 1d4, may teleport to unsafe location; current full health, prevent contact with both apes, stop immediately if position/status changes). Safer delay/retreat if more than one enemy closes, or head west only when actually spaced. Confirm i count via inventory independently if needed; never put i in bag.",
+  "next_action": "D17 unplanned teleport to dark horizontal corridor (54,17), exact HP87/88, no visible nearby enemy/status, no map exit established. G8 holds blind followup; verify adjacent actual # east/west (53,17 and 55,17) and current threats, develop reversible one-step map from this anchor. Original up (9,17) now remote, Q and two Y still alive in original room and ward scuffed. Do not equate previous cancellation zap with success. Neither old ward nor staircase is current retreat.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1164,6 +1166,12 @@
       "observed_at": "2026-12-22T02:18:38.090Z",
       "turn": 11596,
       "summary": "G0/G2/G4: fired single dagger at Q five away; miss. Two distinct Y identified through farlook and exact 'ape'/'carnivorous ape' messages. Exact Elbereth by dust on up caused Q and both apes to flee at separate observed times T11581–11586. Later text corrupted after movement. Safe uncursed cancellation wand i chosen at range3 along clear Q line, total identified six beforehand, one charge counted, no explicit effect text so not treated as guaranteed. Tried flanking when fleeing, repeated directional safety stops, confirmed Rogue '+' at (5,15) doorway. Escaped renewed group without damage. Second ward now explicitly 'El|ere?h'. Current Q only adjacent, one-action combat considered only if no safer noncontact control remains; two apes still two/three away, true clear east/southeast rollback, no readiness claim versus teleport. No turn after checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:19:14.882Z",
+      "turn": 11597,
+      "summary": "At full HP in known ground, Q alone adjacent and apes farther away, one documented G2 sword strike from (7,16), no long command. Exact hit followed by actual Q hit and 'Your position suddenly seems very uncertain!' Player moved in same D17 to (54,17), HP87, no trouble status displaying, no visible monster in immediate radius. No further turn. Cancellation previously used once did not reliably suppress this ability; no guarantee it hit or was not resisted. Reconcile from actual new frame; do not try old path."
     }
   ],
   "model_metadata": {
