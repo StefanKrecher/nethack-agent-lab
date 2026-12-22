@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 225,
+  "sequence": 226,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:43:49.273Z",
-  "checkpointed_at": "2026-12-22T00:43:49.273Z",
-  "base_revision": "31ff3b16b85e51cd61006a57f0f6bbfe3179ace1",
+  "observed_at": "2026-12-22T00:47:21.136Z",
+  "checkpointed_at": "2026-12-22T00:47:21.136Z",
+  "base_revision": "74b9bd114464b16bfce99bf8996b8205ae7b08a0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 14,
-    "turn": 10178,
-    "x": 7,
-    "y": 3
+    "turn": 10319,
+    "x": 5,
+    "y": 15
   },
   "stats": {
     "hp": 79,
@@ -447,6 +447,7 @@
     }
   ],
   "map_summary": [
+    "Main D14 T10319 standing on confirmed down (5,15), 79 HP, 111 HUD gold, no status. From up (7,3), (9,3) initially hidden east door found by bounded search at (8,4); correct trap check no discovery, opened with no damage. Corridor x10 y3–18, splits at y9 east in y9 to (16,9) north (16,7), doorless (17,7) into middle room. East exit (22,9) → x23–29,y9 corridor → small east room x31–43 y6..10. Lizard (31,8) killed with 3 separately checked sword attacks, one bite for 2, restored full hp by walking. Corpse left. Middle room south open door (21,10), not (22,10) which is wall. Leads down x21,y11–14 then x23,y14–16 through open | (23,17) to south room. Opened south room east door x24,y18 after trap check; follows y18 to x32 then y17 to x35,17 dead end despite 18 bounded searches. Cash register heard T10293 while back at (21,10), shop location unknown. Direct D14 stairs connection after x10,y18 via # x9–7,y18, doorless (6,18), West Room x2–5 y13–18 then (5,15). West Room also visibly has exits (6,14) and (6,16); unexplored southeast branch x11–13,y18/19. Pet last seen (10,11) at T10313, no known injury/death, not within immediate radius after entering West Room. Find/reverify pet and look for the actual shop before optional descent.",
     "Main D14 T10178 (7,3) exact regular upstairs. HP79/79, AC−2, XL8, Pw12/12, 111 HUD gold, unburdened, no ailment. Landing room x5–8 y3–5, undiscovered exit toward west or south; safe visible frame, no hostile. Own tame saddled horse (8,5), exact farlook, followed.",
     "Main D13 T10177 current (33,17) exact regular down staircase; 79/79 HP, AC−2, XL8, Pw12/12, 111 HUD gold plus 94 stowed last verified, normal status. Tame saddled warhorse (34,17) exact farlook. Main D13 up (22,10) ↔ down (33,17): from up east x23–25,y10, east # x26,10 then south x26,11–15→east (29,15)→(29,16),(30,17),(30,18),(31,18),(32,18),(33,17). Several loops/side routes: from bottom room (33,15) up corridor x33–35,y14→x35,y13..10→door (35,9) to North Room x33–41 y5..8; east branch from room x42,7 to dead end (43,7), 15 bounded searches produced no connection. East of bottom room (37,17) through # x38–41,17→x41–42,y16→x42–44,y15; end (44,15) 16 searches no connection. Grave (34,16) untouched. Quest portal not found or entered. West from up: x19,10–12 to x18,12–13 then x13,13..14, x10,14..15,x9,15. Hidden door (8,15) found, locked, trap check no discovery, unlocked with known lock pick J and opened, no damage. West Room brass lantern (4,13) intentionally left after lifting burden prompt; 11 rocks (7,15), imp figurine later dropped by horse in corridor, not used.",
     "Main D13 T10053 stable landing (22,10) directly verified regular upstairs. Own tame saddled horse visible adjacent (23,10). Arrival without injury; last I (22,11) immediately cleared by controlled manual search. Fountain (22,7), observed west corridor (# at 19,10) and east room not yet mapped. Norn calls here; do not enter Quest at XL8 (3.6.7 requires XL14).",
@@ -568,7 +569,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Explore the newly revealed southwest D12 passage for preparations and actual down stair; keep verified route back and pet.",
-  "next_action": "Explore D14 for identified equipment, safe poison resistance/control and ordinary route; preserve horse, keep known stairs and actual safe retreat always. No unknown wand or grave use, research any new special threats before advancing.",
+  "next_action": "D14 (5,15) safe, owner horse not adjacent: G3 FAIL descent now; not leave pet. Explore West Room exits x6,14/x6,16 or known # near horse last (10,11); locate shop for equipment first. No rushing into D15, potential Rogue range starts there. Stay at actual full HP and monitor return route.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -877,6 +878,12 @@
       "observed_at": "2026-12-22T00:43:49.273Z",
       "turn": 10178,
       "summary": "Browser runtime rejected dynamic JS compilation before any UI/game input. Re-read all pinned main control files and verified unchanged exact runtime HEAD and validate; independently read actual live T10178 D14 (7,3), HP79/79, adjacent-visible tame horse (8,5) and same display as prior. No rejected command repeated. Use literal tool functions only."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:47:21.136Z",
+      "turn": 10319,
+      "summary": "Opened D14 start-room secret (9,3) without damage. Mapped east; isolated lizard dispatched with one 2 HP bite, natural heal verified 79. Opened second south door with untrap checks, bounded southeast dead-end no connection. Heard cash register on return T10293, does not locate shop. From western junction mapped D14 down (5,15) and standing exact look. Pet last observed x10,11 at T10313, not adjacent and no outcome assumed. G3 deferred optional descent to preserve pet and seek shop."
     }
   ],
   "model_metadata": {
