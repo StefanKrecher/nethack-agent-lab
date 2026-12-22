@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 223,
+  "sequence": 224,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:42:38.852Z",
-  "checkpointed_at": "2026-12-22T00:42:38.852Z",
-  "base_revision": "7e87e22d829e35d25b121b9f50fb3df65212ee1e",
+  "observed_at": "2026-12-22T00:43:12.899Z",
+  "checkpointed_at": "2026-12-22T00:43:12.899Z",
+  "base_revision": "8f9a276abd9d80a5ab934aa97930830fee46d2bc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 13,
-    "max_dungeon_level": 13,
-    "turn": 10177,
-    "x": 33,
-    "y": 17
+    "dungeon_level": 14,
+    "max_dungeon_level": 14,
+    "turn": 10178,
+    "x": 7,
+    "y": 3
   },
   "stats": {
     "hp": 79,
@@ -447,6 +447,7 @@
     }
   ],
   "map_summary": [
+    "Main D14 T10178 (7,3) exact regular upstairs. HP79/79, AC−2, XL8, Pw12/12, 111 HUD gold, unburdened, no ailment. Landing room x5–8 y3–5, undiscovered exit toward west or south; safe visible frame, no hostile. Own tame saddled horse (8,5), exact farlook, followed.",
     "Main D13 T10177 current (33,17) exact regular down staircase; 79/79 HP, AC−2, XL8, Pw12/12, 111 HUD gold plus 94 stowed last verified, normal status. Tame saddled warhorse (34,17) exact farlook. Main D13 up (22,10) ↔ down (33,17): from up east x23–25,y10, east # x26,10 then south x26,11–15→east (29,15)→(29,16),(30,17),(30,18),(31,18),(32,18),(33,17). Several loops/side routes: from bottom room (33,15) up corridor x33–35,y14→x35,y13..10→door (35,9) to North Room x33–41 y5..8; east branch from room x42,7 to dead end (43,7), 15 bounded searches produced no connection. East of bottom room (37,17) through # x38–41,17→x41–42,y16→x42–44,y15; end (44,15) 16 searches no connection. Grave (34,16) untouched. Quest portal not found or entered. West from up: x19,10–12 to x18,12–13 then x13,13..14, x10,14..15,x9,15. Hidden door (8,15) found, locked, trap check no discovery, unlocked with known lock pick J and opened, no damage. West Room brass lantern (4,13) intentionally left after lifting burden prompt; 11 rocks (7,15), imp figurine later dropped by horse in corridor, not used.",
     "Main D13 T10053 stable landing (22,10) directly verified regular upstairs. Own tame saddled horse visible adjacent (23,10). Arrival without injury; last I (22,11) immediately cleared by controlled manual search. Fountain (22,7), observed west corridor (# at 19,10) and east room not yet mapped. Norn calls here; do not enter Quest at XL8 (3.6.7 requires XL14).",
     "D12 southwest room T10047: invisible stalker confirmed using stationary towel with existing telepathy at distance3 and safe removal; pet killed with exact alert. Known previous I at (26,17)/(26,19) may be stale; fresh % at (27,17), not eaten. Horse alive at (26,18), 79/79 player.",
@@ -549,6 +550,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D14 upstairs (7,3) expected D13 (33,17), exact D14 'There is a staircase up here;' known cleared D13 return room and ordinary route to D12, subject to live verification.",
     "D13 ordinary down (33,17), exact anchor for intended immediate return from D14; verified clear route back to D13 up (22,10) via West doorway (31,18) and loop x26,y10–15. Verify actual monster/status/menu at arrival, stairs can't be assumed to block stalker.",
     "D13 real upstairs (22,10) -> D12 (27,19), previously verified reversible with pet; don't assume all foes stay behind. D12 East exit via x32,18, native secret #33,18, known stairs to D11.",
     "D12 proven immediate rollback from ordinary depth below, ordinarily same D12 down stair (27,19) and east through door (32,18) then # (33,18) north to North Room; verify actual alignment/arrival and local threats. D12 dust at (27,19) malformed, not protection.",
@@ -566,7 +568,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Explore the newly revealed southwest D12 passage for preparations and actual down stair; keep verified route back and pet.",
-  "next_action": "G3: If still D13 (33,17), D13 down identified and HP79, exact neighboring trustworthy horse (34,17), no status and full provisions, take only ordinary down and observe D14 arrival, verifying up stair and companion. Destination hazards not known; no special branch entry. Seek better armor, poison resistance, control/escape, and defer actual Quest until XL14. No reliance on unidentified items or stale ward.",
+  "next_action": "Explore D14 for identified equipment, safe poison resistance/control and ordinary route; preserve horse, keep known stairs and actual safe retreat always. No unknown wand or grave use, research any new special threats before advancing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -863,6 +865,12 @@
       "observed_at": "2026-12-22T00:42:38.852Z",
       "turn": 10177,
       "summary": "Explored D13 without player damage. West secret locked door found after bounded search; exact untrap none found; known lock pick J successful and opens safely. Rejected brass lantern pickup at a real encumbrance prompt; no equipment or protection changed. Mapped D13 down (33,17) and routes to up; 33 gold collected, HUD 111. T10116 rock piercer fell from ceiling: exact 'Its blow glances off your helm.' No harm. Halted route, acknowledged displayed pages, moved diagonally away once into safe floor and horse explicitly killed it T10117. North and east ends gave no route after bounded searches; existing regular down and whole local rollback validated. At T10177 exact horse adjacent and no visible opponent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:43:12.899Z",
+      "turn": 10178,
+      "summary": "G3 controlled conventional D13 descent with adjacent checked tame horse, verified arrival D14 (7,3), exact upstairs, no other visible monster and full HP/no status. Tame horse exact farlook (8,5). No in-level step taken before checkpoint."
     }
   ],
   "model_metadata": {
