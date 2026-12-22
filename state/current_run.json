@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 355,
+  "sequence": 356,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T11:16:15.417Z",
-  "checkpointed_at": "2026-12-22T11:16:15.417Z",
-  "base_revision": "0d1ffc25b34d68af1bdedb9b858e729511aa2c90",
+  "observed_at": "2026-12-22T11:22:40.708Z",
+  "checkpointed_at": "2026-12-22T11:22:40.708Z",
+  "base_revision": "21b825a0dd7d2ecbdd5adc216d32dd5310b350d8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 21,
-    "turn": 14295,
+    "turn": 14391,
     "x": 18,
     "y": 13
   },
@@ -31,7 +31,7 @@
     "power_max": 11,
     "ac": -2,
     "xl": 7,
-    "hunger": "Hungry T14295. Last prayer T13605; 690 turns elapsed, exact randomized timeout still unknown; consider source-defined trouble major at Weak if food unavailable, safe ward and eligibility assessment. One old apple T14283 rotten, unconscious then woke HP62. All carried apples consumed, eight bagged old apples remain, three nonrotting lizards.",
+    "hunger": "Normal HUD T14390 after fresh carnivorous ape eaten immediately (550 nutrition from 3.6.7 monst.c). Last prayer still T13605; no prayer this episode. Some old partly eaten apple remains or finished uncertain; last explicit resume T14314→14343 caused sleep. Do not rely on old apples without safe conditions.",
     "encumbrance": "Unencumbered T14087",
     "gold": 0,
     "wisdom": 13
@@ -95,10 +95,11 @@
     },
     {
       "letter": "h",
-      "identity": "scroll of earth (deterministic Sokoban fixed placement; observed VELOX NEB)",
-      "quantity": 0,
-      "buc": "cursed",
-      "notes": " T12217 altar drop and selective pickup directly established cursed."
+      "identity": "potion of extra healing",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T14296 exact h - a potion of extra healing, BUC unknown, ready. 3.6.7 potion.c heals 4d8 if cursed,6d8 uncursed,8d8 blessed and can increase maxHP, cures Hallu and blindness per source, do not waste.",
+      "appearance": "emerald"
     },
     {
       "letter": "p",
@@ -243,8 +244,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 529,
-          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0."
+          "quantity": 396,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0. | T14301 removed exactly133, T14302 paid exactly133 for extra healing; total396 bagged, $0."
         },
         {
           "appearance": "moonstone ring",
@@ -360,9 +361,16 @@
         {
           "identity": "potion of extra healing",
           "appearance": "emerald potion",
+          "quantity": 0,
+          "buc": null,
+          "notes": "D18 (11,13) pickup T13712 and bagged T13713. | Same run appearance confirmed potion of extra healing by blessed emerald test T14295. Separate unknown BUC, retain as known identity emergency healing; BUC check if possible. | T14296 exact h - a potion of extra healing from bag, now immediately available, BUC unknown."
+        },
+        {
+          "identity": "potion of extra healing",
+          "appearance": "emerald",
           "quantity": 1,
           "buc": null,
-          "notes": "D18 (11,13) pickup T13712 and bagged T13713. | Same run appearance confirmed potion of extra healing by blessed emerald test T14295. Separate unknown BUC, retain as known identity emergency healing; BUC check if possible."
+          "notes": "Purchased exactly133 T14302 from Gliwice D12, k separate from h; exact stowed T14313, protection against cold and theft. No debt."
         }
       ]
     },
@@ -505,15 +513,15 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning. | T14087 exact 'Your lamp is now off.'"
+      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning. | T14087 exact 'Your lamp is now off.' | T14306 first observed 'Your lantern is getting dim'; 3.6.7 timeout.c warnings 150/100/50/25 fuel, exact threshold unknown; T14313 off. Reserve lamp in bag and 14-charge light wand. Use sparingly."
     },
     {
       "letter": "e",
       "identity": "orcish dagger",
       "quantity": 1,
       "buc": null,
-      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile.",
-      "wear": "at the ready"
+      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead.",
+      "wear": null
     },
     {
       "letter": null,
@@ -528,7 +536,7 @@
       "identity": "apple",
       "quantity": 0,
       "buc": null,
-      "notes": "T13175 took 5 of 13 apples from bag, T13195 and T13243 consumed 2 rotten; 3 remain outside, 8 bagged. T13317+ third apple consumed, rotten sleep, woke T13337 no harm, still Hungry.",
+      "notes": "Last direct inventory T14313 partly eaten apple; T14314→14343 resumed last bite, fell asleep then woke; actual remaining quantity uncertain until next exact inventory. Do not assume safe fruit.",
       "appearance": "apple"
     },
     {
@@ -581,7 +589,8 @@
       "appearance": "knife",
       "buc": null,
       "quantity": 1,
-      "notes": "T13488 picked exact knife at D15 (51,10). T13619 threw knife hit cockatrice; T13622 select only knife from corpse pile, exact u at the ready, corpse untouched."
+      "notes": "T13488 picked exact knife at D15 (51,10). T13619 threw knife hit cockatrice; T13622 select only knife from corpse pile, exact u at the ready, corpse untouched. | T14369 thrown at ape, T14391 exact picked up u at ready.",
+      "wear": "at the ready"
     }
   ],
   "identified_items": [
@@ -679,6 +688,7 @@
     }
   ],
   "map_summary": [
+    "D12 T14391 exterior shop (18,13), loot all safe, 77/77 HP, hunger resolved by fresh ape (550 nutrition) without prayer. Safe shop upper y12 x11..16 and lower y14 x11..13; avoid mimics x13,13 x14,13 x15,14. Real stock: murky x15,12 67, swirly x14,12 89, yellow x13,12 400, orange x12,13 400, clear x11,12 7, dark green x11,14 200, milky x14,14 200. Exact extra healing x12,12 purchased133, no debt, other unknown stock left. T14366 carnivorous ape in shop; lured north corridor to (18,11) with target (18,13), dagger and knife hit, three +6 strikes killed T14372, grab but HP73/77, no other active foe; acid blob north passive. Ate fresh exact corpse from ground at (18,12) T14373→90, taste okay, no adverse status, HP77, normal hunger. Both projectiles retrieved at (18,13) T14391. Avoid acid blob last (18,11) and prior west room (23,5); no attack or ingestion.",
     "D12 genuine Gliwice liquor emporium discovered at (17,13) entrance T14254; route from x16,6→x16,7→x17,7→x18,7→x18,y8–13. Rope golem and floating eye exact farlooks; golem hit twice HP72→64 at (17,7), withdrew (16,7), isolated then three verified +6 blows destroyed T14248 after HP55/72 and grab; eye passive gaze caused momentary stiffen only with worn free action, killed T14250. Shopkeeper peaceful Gliwice, mimics telepathy x13,13 and x14,13 (small), x15,14 (small), no bump; safe floor x16,13 and x16,12, merchant moves, door x17,13, external ward x18,13 exact T14294. Safe shop selling offer on x16,12, home square x16,13 no offer; emerald blessed offer50 declined and recovered. Current at x18,13 exterior ward, HP77/77, Hungry, no local visible foe. Potions dark restore, golden confusion, emerald extra healing newly confirmed. No debts or purchases, gold529 bagged.",
     "D12 genuine shop identified: telepathy T14121 @ (16,13), farlook exact 'peaceful Gliwice', 3 mimics at 11,13/14,13/15,14, eye e17,13, lizard :14,14; T14157 non-Hallu 'You hear the chime of a cash register.' Source 3.6.7 sounds.c tended_shop confirms current shop. Approach unknown but two new secret doors discovered. From down room x25..31,y16–19 searched west/north, hidden door (30,15) revealed T14176, #untrap exact negative, open. New winding corridor north x30,10→x29,10/9→x28,9/8→x25,8→x25,7 west x22,7, hidden north door (22,6) revealed T14220 after safe food delay; checked no traps, opened. NW dark room x18..25/26,y3..5, acid blob at(23,5) avoided, 51 gold acquired/stowed. West door (17,5) checked and opened; lizard plus rope golem fighting each other, controlled retreat and exact ward. Isolated lizard killed one +6 sword strike T14242, recovered dagger e and fresh lizard T14243. Current x16,6 toward south corridor; e(18,7), golem '(18,8) new visible, unknown until farlook; likely previously rope golem but reverify. Shop west at x16,13 still not reached.",
     "D12 T14120 actual up (40,15) full72HP, dog (43,16) prior peaceful, reverify. D11 new alternate east from up room (21,16) via x22,16→x23,15→x25,15 north x25,13→x26,13 north x26,9→x28,9→x28,7→x30,7 x30,6→x31,6. D11 pile (26,10) dagger e at ready recovered, blue and yellowish brown gems left due load. Telepathy T14104 briefly showed c/Q west (11/12,6), e at (37,11), mostly orcish dense group southeastern x63–72,18/19, not engaged; towel off immediately. Brown pudding exact x36,5 blocked east room, bypassed west. Q isolated at x23,6, controlled contact from x24,6 T14118 exact prompt, destination (23,4) staircase down label, T14119 HP71/72, immediately descended. No other foe on arrival except dog.",
@@ -842,6 +852,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D12 nutrition restored T14390 by safe fresh ape; no prayer needed. Lamp dim T14306 then OFF T14313, exact fuel unknown <=150; use light wand if needed, reserve bag lamp. Two extra healing verified (h ready, second bagged), unknown BUC, even cursed source heals. Gold396. Shop debt paid. D10 crowd still requires alternate plan; next target D14 known bookstore for price-test GHOTI/TEMOV and seek identify/escape scroll. No further positive enchant +6 sword.",
     "D12 shop now located with verified safe entrance and trade square. Three mimics remain disguised, do not step on (13,13),(14,13),(15,14); x15,14 and x14,13 small mimic confirmed, x13,13 size unverified. Ensure no adjacent hostile when experimenting. Hungry, old apples rot; seek substantial food, prayer eligibility source and likelihood assess. Health77/77 and separate extra healing known inside bag; prioritize carrying known emergency healing within capacity, not unidentified dangerous potions.",
     "D12 hunger cycling with old apples; seek fresh food in confirmed shop, avoid rotten food incapacitation near monsters. Current HP72/72, e and golem ahead, do not assume glyph identity/peacefulness. Source 3.6.7 uhitm.c Free_action prevents floating eye passive paralysis if exact ring worn, verify. Rope golem source SP9 claws1d4×2 and hugs6d1, max14 before weapon/other foes; avoid simultaneous fights. Current D12 secret route verified no traps on doors via #untrap, not guarantee other traps absent.",
     "D11 no need to enter Big Room or crowded southeastern room. Brown pudding remains x35,6 last; Q x23,6 alive; c west unverified species; ochre jelly followed earlier. D12 investigate actual upper east gear, avoid gremlin/fountain crowd and dangerous corpses, evaluate BUC before wearing.",
@@ -961,7 +972,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D12 outside Gliwice shop on exact ward, HP77/77 Hungry. Verify identity extra healing via inventory for remaining emerald and consider carrying one ready (unknown BUC, healing still useful) with load management. Price-ID stock only on safe nonmimic squares; prioritize known extra healing or identifying safe groups, avoid costly speculation. Nutrition plan: late prior prayer T13605, ~690 turns, source major hunger remedy if eligibility reasonably inferred at Weak; preserve lizards if possible, don't risk fainting. No uncontrolled movement or shopping debt.",
+  "next_action": "D12 at (18,13), full health and normal hunger, lamp off/dim; reverify acid blob positions and reserve lighting. Return safely via newly opened doors to D12 down (27,19) and D13; consider D14 remembered bookstore for safe price-ID and possible identify/escape/food detection scrolls, no blind consumption. Protect h healing and bagged reserve; preserve gold396 and three lizards. No repeated D10 Big Room attempt without new capability.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2050,6 +2061,12 @@
       "observed_at": "2026-12-22T11:16:15.417Z",
       "turn": 14295,
       "summary": "T14244 ring r free action and +6 sword explicitly reverified, e floating eye and rope golem farlook; HP72→64 double-hit while adjacent rope, retreat isolated x16,7, 3 controlled strikes destroyed golem after grab and HP55 T14248. Floating eye exact momentary stiffen from gaze (ring), killed T14250 no additional harm. D12 Gliwice liquor emporium entry T14254; brief telepathy recon mimics x13,13 x14,13 small x15,14 small, sight restored. Controlled tests on verified Elbereth outside entrance: initial dark uncursed base100 from earlier pricing, exact Wow! This makes you feel good, Wis12→13, named restore ability. Uncursed golden base100 exact Conf, cleared T14276 with checked stationary searches, no damage. Old apple T14283 rotten temporary unconscious, wake no harm, hungry. Shop x16,12 offered50 for own blessed emerald, declined and exact pickup no debt. Returned exterior, exact ward readback T14294. Source objects.c/shk.c/potion.c price group100 only restore/confusion/healing/extra healing/hallucination/sleeping (water fixed clear), Free_action blocks sleeping; controlled blessed emerald test T14295 'You feel much better', 64/72→77/77, extra healing. Separate emerald remains bagged same identity unknown BUC. No spending. Full HP, normal status except Hungry, no local foe."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T11:22:40.708Z",
+      "turn": 14391,
+      "summary": "T14296 bag directly shows 'a potion of extra healing', extracted h. Gliwice genuine shop stock farlook and safe navigation, known extra healing at (12,12) exact offer133, removed exact133 bag gold529, bought and paid T14302, HUD0 (396 bagged), k owned. Other stock identified by appearance/price left; mimics avoided. T14306 lantern dim, off T14313; inventory h+k both extra healing, 3 lizards, bag20, partly eaten apple, no debt. Stowed k T14313, exact put confirmation; resume partly eaten apple T14314–43 rotten sleep, woke without harm. T14366 exact carnivorous ape at(16,13) in shop; lured away into corridor x18,11, dagger and knife hit, 3 single +6 blows killed T14372 after grab and 4 damage, acid blob farlook exact north, no active attack. T14373 fresh corpse exact on(18,12) source carnivorous ape 550 nutrition no poison/cannibal/stoning; ate floor corpse immediately, T14390 exact finish tastes okay, HP77/77 and hungry cleared. T14391 both own weapons recovered, u knife at ready, e orcish dagger. No prayer, damage or gear loss from acid blob."
     }
   ],
   "model_metadata": {
