@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 452,
+  "sequence": 453,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:33:08.609Z",
-  "checkpointed_at": "2026-12-22T17:33:08.609Z",
-  "base_revision": "ec444d34316215592a902717340d57b1295e6628",
+  "observed_at": "2026-12-22T17:34:35.129Z",
+  "checkpointed_at": "2026-12-22T17:34:35.129Z",
+  "base_revision": "b526885ada41bfc390407efebeabc0d539541823",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 17775,
-    "x": 27,
+    "turn": 17781,
+    "x": 34,
     "y": 6
   },
   "stats": {
@@ -1477,6 +1477,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G6 candidate terrain change PASS: D11 ordinary cavern, observed x34,6 full HP, peaceful G adjacent east x35,6, chickatrice x41,6 ~7 away (slow4); kitten west, peaceful white unicorn elsewhere exact. Repeated bounded waits/retreats did not clear bystander. Verified 3.6.7 dig.c zap_dig normal lateral converts diggable rock/wall to corridor, no monster damage, no shop/town at site, digdepth rn1(18,8) limited by stone/walls; diagonal SE from x34,6 opens (35,7) if diggable, potential bypass via (36,6) after safe observed route and distances. Cost one of two remaining charges, preserve last emergency charge. Never presume worked; verify terrain, G and c before movement. If no safe bypass remains, retreat or wait rather than touch c. G2 and G8 require immediate reassess.",
     "G2 critical double chickatrice, confirmed speed4, passive/active stoning, no stone resistance; retreat from (36,6) to (27,6) wide chamber with verified dust Elbereth T17760. Bounded waits saw G oscillate ahead of c, no clear ray; use strategic positioning, never fire through G. Exact sleep gas trap (51,6); no sleep resistance, avoid/traverse via verified alternative if safe. G2 domestic kitten tamed T17755 with confirmed uncursed ration D, exact 'tame kitten' farlook; no harm. Tame dog previously D10, not presumed current. Two slime molds and lizards available, hunger now normal. Lamp on T17748. Farlook cursor mismatch T17751 resolved via active targeting screen, read exact AGENTS+CP, no turn input before actual cursor returned, no HP loss.",
     "G0 PASS exact launcher Ensslin EU nh367-hdf, version 3.6.7-1 banner, native r restored D11(36,6) T17747 HP106, exact Elbereth. Same c at 41,6 beyond adjacent peaceful G. L214 confirms chickatrice speed4, 5-turn stoning onset, lizard cures at first bite. Maintain cleared line, avoid contact, no friendly fire.",
     "G2 critical chickatrice directly identified D11(43,6) T17738; prior D9/other run deaths and source stoning. HP irrelevant for petrification. Gauntlets of power worn, one lizard corpse A ready (3 more bagged), no stone resistance. Never deliberately melee or touch corpse; no projectile or fire ray through peaceful G. Retreated x39→36 and ward exact; bounded wait saw G move west and c approach to ~5, ward still readable. On resume confirm lamp, exact glyph identities, safe ray, ready dagger v. Prefer wait from ward / kiting and dagger with clear line, if needed wand fire only if ray and bounce safe; if hissing/stoning eat known lizard immediately if source-confirmed timing. Reassess C high speed18 and kitten/bat west. Avoid minion conflicts. Exact native save confirmed launcher Ensslin resume last save [nh367-hdf] after verified lamp off.",
@@ -1678,7 +1679,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Keep distance from chickatrices and peaceful G, use wide room or verified terrain modification only if necessary to gain a safe clear single projectile path; consider controlled digging side corridor only after source/G6 verification. Avoid sleep gas at D11(51,6), no sleep resistance. Advance east only following removal/avoidance of c and other threats; do not dig down blindly into possible Mines End.",
+  "next_action": "If current live frame still x34,6, HP106, G at (35,6) and c≥6 east, verified wand s downward diagonal SE (3, not >) to carve side corridor and isolate bystander; check map/HP before movement, use if safe. If G already moves clear, no charge needed. No game-state manipulation.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3349,6 +3350,12 @@
       "observed_at": "2026-12-22T17:33:08.609Z",
       "turn": 17775,
       "summary": "D11(27,6) HP106/106 AC−6 no hunger status or burden. Two chickatrices individually exact, retreated to broad chamber; tamed kitten with ration T17755; no hostile damage. Trap x51 y6 exact sleeping gas, previously kobold fell asleep. Lamp J ON, fresh Elbereth T17760; no risky input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:34:35.129Z",
+      "turn": 17781,
+      "summary": "D11(34,6) HP106 AC−6 normal hunger, G at35,6 and c around41,6; cat behind, corridor walls north/south. Peaceful white unicorn farlook T17775. Multiple positioning/waits did not separate G, source reviewed for legitimate terrain modification."
     }
   ],
   "model_metadata": {
