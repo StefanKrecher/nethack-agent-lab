@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 487,
+  "sequence": 488,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T18:38:20.874Z",
-  "checkpointed_at": "2026-12-22T18:38:20.874Z",
-  "base_revision": "5dddea593028210e04106155252934e0ae63de78",
+  "observed_at": "2026-12-22T18:39:17.164Z",
+  "checkpointed_at": "2026-12-22T18:39:17.164Z",
+  "base_revision": "b36b7df0271637c229abb16ac8cd98139c545ecc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 18448,
-    "x": 36,
-    "y": 17
+    "turn": 18462,
+    "x": 45,
+    "y": 12
   },
   "stats": {
     "hp": 106,
@@ -1372,6 +1372,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban D5 soko2-2 T18448–62 safe east along former holes y17. Exact wolf (48,16) approached and killed one hit, no HP harm. Actual (48,16) broken door with orcish helm left. Exact spotted jelly (46,9) avoided, up (45,12). Full HP106 AC−6, unburdened.",
     "Sokoban D6 soko3-1 T18414–47: traversed pre-filled former hole y16 via x35..50, past (51,15) doorless. Exact human zombie (25,9) avoided, exact quivering blob (43,13) avoided via east/north, no damage. Exact up(47,10), ascended to Sokoban D5 (36,17) T18448; layout soko2-2 origin (30,6), prior holes y17 filled, exact visible up (45,12). Armor glyph at original door (48,16), verify actual passability before entering. No monsters visible on arrival.",
     "Sokoban bottom D7 T18390–18413: soko4-1 solved, around eastern room via (42,11..13) to (39,16), armor (36,16) exact orcish helm passed; two soldiers encountered at (34,15)/(34,14), isolated kills with Excalibur, no HP harm. Selected 3 C-rations and K-ration from pile, bagged, dropped two old slime molds to regain unencumbered. Up (38,12) exact T18413, arrived D6 (35,8) T18414, map matches soko3-1 origin (24,6). Original hole chain y16 appears filled, locked door original (51,15) now floor. Verify route and actual up (47,10); no push or threat apparent.",
     "Main D8 branch up (64,6)→Sokoban bottom D7 (38,10), exact map matches official NetHack 3.6.7 dat/sokoban.des soko4-1 geometry, origin (32,6). Only spare boulder (35,8) visible, original pit chain already filled (no ^/holes observed), exact up (38,12), no foes. No push needed. Walk verified floor around east and south route; one armor glyph at (36,16) may obstruct parser only, verify farlook and traverse if safe.",
@@ -1630,6 +1631,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G7 conditional PASS for reversible entry to top Sokoban floor only: source dat/sokoban.des soko1-1/1-2, two giant mimics disguised as boulders, zoo behind locked door, reward one 50% bag of holding/amulet reflection with burnt Elbereth and cursed scare scroll, nondiggable/nonteleport. No blind opening of zoo or pushing before actual map; approach only if safe return and clear threats. Avoid acid passive spotted jelly behind.",
     "G3/G7 conditional PASS for reversible entry to Sokoban from distinct D8 up (64,6): full HP, basic recovery and escape ready, actual branch exit map verified. Sokoban no assumption of puzzle layout/prize or old progress; inspect actual entire layout, threats and return on arrival. No boulder push without G6 solver or verified solution. Two remembered I marks distant, hobgoblin trailing west but not visible near stair.",
     "G1/G2 isolated group at D8 chokepoint: repeated full-frame checks, exact identities, retreat route via door (43,8), no fight on ward; 10 confirmed kills no damage. G6 picked high-value potions, accepted temporary burden then dropped/packed optional gear before advancing. Actual w full healing unknown BUC, z uncursed healing at ready; i/y in bag. Never rely on bagged wands (s digging1 remains exterior).",
     "G0 PASS at T18340: same EU Ensslin launcher r [nh367-hdf] resumed, version banner 3.6.7-1 Unix post-release; actual D7 (69,6) HP106 AC−6 XL9, exact Elbereth, normal hunger and unencumbered. Previous episode fully saved, only one owner.",
@@ -1855,7 +1857,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Navigate solved third floor east y17 then door (48,16) to up (45,12); verify top floor progress, prize potentially accessible. Do not push spare boulders.",
+  "next_action": "Ascend exact top-floor stairs, inspect actual map/previously solved holes, prize availability. No mandatory zoo engagement without G2/G7.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3736,6 +3738,12 @@
       "observed_at": "2026-12-22T18:38:20.874Z",
       "turn": 18448,
       "summary": "Actual Soko D5 (36,17), HP106 AC−6, soko2-2 hole row filled."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:39:17.164Z",
+      "turn": 18462,
+      "summary": "Third Soko floor up(45,12), HP106, no damage in wolf engagement, jelly untouched."
     }
   ],
   "model_metadata": {
