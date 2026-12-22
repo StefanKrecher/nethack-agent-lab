@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 351,
+  "sequence": 352,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T10:55:31.060Z",
-  "checkpointed_at": "2026-12-22T10:55:31.060Z",
-  "base_revision": "54855860ae588b9dc205cc0b7e80b22c185e7f0c",
+  "status": "active",
+  "observed_at": "2026-12-22T11:01:08.666Z",
+  "checkpointed_at": "2026-12-22T11:01:08.666Z",
+  "base_revision": "1fb14c0aee1ac46220b93df00811fd8101f074ed",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -940,7 +940,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Authorized automated resumption only after repo and live identity/CI verification. D11 upstairs (21,16) safe ward; reverify jelly and lamp. Do not attack ochre jelly in melee or assume D10 Big Room clear: verified elf ignores Elbereth, poison projectile risk, multiple pursuers. Seek alternate strategy (safe exploration D11/12, tactical identification/escape resources, or validated controlled teleport; do not loop into same crowd). +6 sword no further positive enchant. Maintain food and health; preserve character.",
+  "next_action": "Assess D11 actual escape/resource opportunities. Do not retry Big Room failed crowd crossing without a new strategy. Ochre jelly distance3, exact Elbereth on up. Brief controlled telepathic reconnaissance or safe alternative corridor; avoid passive acid contact. Preserve character/gear.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2005,6 +2005,12 @@
       "observed_at": "2026-12-22T10:55:31.060Z",
       "turn": 14087,
       "summary": "D11 on up (21,16), exact Elbereth T14057 (read-back); bounded checked searches healed HP66→71, stopped at newly visible j(22,13) T14082, farlook exact ochre jelly, exact ward reverified. Bag menu revealed 2 scrolls of enchant weapon merged, unknown BUC. Verified NetHack 3.6.7 read.c SCR_ENCHANT_WEAPON and wield.c chwepon: at pre-use +4/+5 no overenchant destruction, possible curse −1, blessed +1/+2, uncursed +1, no confusion/Blind and no adjacent foe. Extracted one B T14083, read T14084 exact blue glow, inventory verified +5. Second extracted T14085, read T14086 blue glow, inventory verified +6 (no further positive enchant permitted); bag24, all gear/rings intact. HP72/72. T14087 lamp off, verified exact floor Elbereth again, native save asked yes, signed-in launcher exact Resume last save nh367-hdf. No game inputs since native save."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T11:01:08.666Z",
+      "turn": 14087,
+      "summary": "Original Hardfought EU browser signed in Ensslin, exact Resume last save nh367-hdf; native restoration 3.6.7-1, 'Velkommen Ensslin, the dwarven Valkyrie', D11 (21,16) T14087 HP72/72 Pw11/11 AC−2 Xp7, exact Elbereth, normal HUD and ochre jelly glyph (22,13). All matches CP351; no game move."
     }
   ],
   "model_metadata": {
