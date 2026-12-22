@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 313,
+  "sequence": 314,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T08:56:57.196Z",
-  "checkpointed_at": "2026-12-22T08:56:57.196Z",
-  "base_revision": "a347939cd095e3874d8c6d1d21e01c22a3079db8",
+  "status": "active",
+  "observed_at": "2026-12-22T09:01:55.117Z",
+  "checkpointed_at": "2026-12-22T09:01:55.117Z",
+  "base_revision": "0021c0c5fa64943c3ca4a9bbbd333ba0c840aac5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,19 +20,19 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 12720,
-    "x": 51,
+    "turn": 12726,
+    "x": 48,
     "y": 3
   },
   "stats": {
-    "hp": 88,
+    "hp": 74,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
     "ac": -2,
     "xl": 9,
     "hunger": "Normal HUD after confirmed food ration fully eaten T12710; temporary Blind resolved T12716, 3 carrots, 2 lizard corpses, 1 fortune cookie external and 13 apples bagged (verified T12707); no food ration remaining.",
-    "encumbrance": "Unencumbered T12720 native save",
+    "encumbrance": "Unencumbered T12726",
     "gold": 0
   },
   "confirmed_protections": [
@@ -376,9 +376,10 @@
       "identity": "wand of cancellation",
       "buc": "uncursed (fully identified, exact no cursed/blessed prefix, 3.6.7 objnam.c L955-985)",
       "quantity": 1,
-      "charges": 1,
-      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly. T11589 one verified directional zap toward Q via one confirmed direction prompt, no returned effect text, 5 remaining by count pending inventory read. Not assumed neutralized. T11632 second aimed cancellation from (64,11) east along x65 clear toward lone identified MR0 pit viper at (66,11). Inventory direct shows (0:4). No ambiguity in charge; poison suppression consistent with source and observed normal bites, no explicit effect text. T12085 used toward isolated monkey; direct inventory now (0:3). T12662 targeted direct SW at verified adjacent soldier ant (68,8) from (69,7), no friendly on ray; exact inventory (0:2). 3.6.7 zap.c L2730–74 and L5160–5204 support MR0 cancellation; mhitu.c L1126–39 poison requires uncancelled. Effect inferred from verified targeting/charge and source, not direct status read. Immediately exact one sword hit killed ant T12662; no HP loss. Keep remaining two charges for serious threats. T12668 second distinct soldier ant at (62,8) directly targeted from (63,7) SW after farlook; exact 0:1 in inventory. No independent cancel status message; same version/source rationale MR0. Two checked sword strokes killed T12669, 5HP physical bite loss, no poison message. LAST charge now, reserve for urgent high-value target.",
-      "recharges": 0
+      "charges": 0,
+      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly. T11589 one verified directional zap toward Q via one confirmed direction prompt, no returned effect text, 5 remaining by count pending inventory read. Not assumed neutralized. T11632 second aimed cancellation from (64,11) east along x65 clear toward lone identified MR0 pit viper at (66,11). Inventory direct shows (0:4). No ambiguity in charge; poison suppression consistent with source and observed normal bites, no explicit effect text. T12085 used toward isolated monkey; direct inventory now (0:3). T12662 targeted direct SW at verified adjacent soldier ant (68,8) from (69,7), no friendly on ray; exact inventory (0:2). 3.6.7 zap.c L2730–74 and L5160–5204 support MR0 cancellation; mhitu.c L1126–39 poison requires uncancelled. Effect inferred from verified targeting/charge and source, not direct status read. Immediately exact one sword hit killed ant T12662; no HP loss. Keep remaining two charges for serious threats. T12668 second distinct soldier ant at (62,8) directly targeted from (63,7) SW after farlook; exact 0:1 in inventory. No independent cancel status message; same version/source rationale MR0. Two checked sword strokes killed T12669, 5HP physical bite loss, no poison message. LAST charge now, reserve for urgent high-value target. T12723 adjacent third distinct soldier ant west at (48,3), cube behind. Last confirmed charge targeted west from (49,3) on clear ray; direct inventory 0:0. No direct monster status, source MR0 + poison gate rationale. Two checked sword strokes killed T12725, then cube killed T12726, hero HP74 no poison symptoms. Last charge consumed; new priority escape/poison resistance.",
+      "recharges": 0,
+      "charge_status": "No usable charges; exact 0:0 T12723 inventory. Do not rely on repeated zap or wrest for routine threats."
     },
     {
       "letter": "M",
@@ -517,6 +518,7 @@
     }
   ],
   "map_summary": [
+    "Current D9 western corridor (48,3) T12726, standing on directly observed soldier ant corpse (do not ingest/collect), door (50,3) now open after targeted #untrap exact negative T12721. Third distinct soldier ant and pursuing gelatinous cube from room both exact killed; local no visible foe. West continuation # x47..41 along y3 (item stack near 41,3), then bends west/south toward central-left room. Prior werewolf beyond doorway not confirmed now.",
     "Current D9 (51,3) room x51..54,y3..6, west closed door (50,3), cube b (53,3) observed at distance2; prior werewolf beyond west door last historical (46,3), not assumed present. Actual path into room from (53,9) via (52,8),(52,7) open doorway,(52,6),(51,5),(51,4). T12705 exact killed cockatrice at (52,6), do not touch/eat corpse; floor later clear, no dagger recovered. Cube previously ate visible floor items by slurping inference, final (53,3) alive, no kill claim. D9 southern/west alternate known door (50,6) to x49 corridor, evaluate before optional opening (50,3). Verified dust Elbereth (53,9) T12707, may be smeared after departure. Natived save exact T12720.",
     "Current D9 (52,8), door (52,7) exact open with rust monster corpse T12696. Main middle room x51..54,y3..6; cube last (53,6) still alive, cockatrice (52,6) seen at range2, one dagger hit, not killed. Route from east to here via (62,8) (61,8)..(59,8) (58,9)..(54,10) (53,9) (52,8); mummy fled at (61,9) then out of sight, not killed. Flaming sphere exact exploded, unaffected. Existing Elbereth at (62,8) previously verified, later walked off, not assumed intact.",
     "Current D9 western corridor (63,7), two separate hostile kills at (62,8): newt and second soldier ant T12667–69, no creature visible after. Northward room (63,6)->64,6 known, no pet. West path x62,8 then x61..59,y8 onward; check glyph of potential corpse before moving and no ingestion of old/poisonous items.",
@@ -659,6 +661,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T12723 third soldier ant at (48,3) adjacent and cube approaching behind in narrow corridor. Immediate last cancellation on clear line, i 0:0, no usable charges. Two sword strikes exact ant killed, cube then exact killed T12726; HP74/88, no poison, no paralysis. Do not rely on cancellation again. Need seek safer PR corpse/escape and improved protection, not voluntary melee with live poison threat. Soldier ant corpse at current location poisonous; no eating by default. Ambient werewolf still possible west, reverify. Previous cube no longer pursuing (direct kill), new b must be classified.",
     "T12705 cockatrice exact killed after dagger hit + 3 checked sword hits, two lizards available in inventory; no petrification or HP loss. Cube still alive (53,3), prior two hits and Free_action actual momentary stiffen; no need to pursue if safer route. T12710 ration rotten -> Blind, all food consumed and Hungry cleared, observed safe stationary waits on last exact Elbereth until T12716 sight returned. No claim blind telepathy sees mindless cube or mummy. Gold 159 bagged, HUD0, leprechaun no exposed gold. West door (50,3) closed, historical werewolf beyond, newer a seen telepathic at (42,3) while blind T12715 unclassified, not local sight at save. No poison/stone/MR/reflection; last cancellation 0:1.",
     "T12700 cockatrice (52,6), one dagger hit, still alive; cube last (53,6), two sword hits, free action confirmed and actual momentary stiffen. Both SP6, never use bare hands against cockatrice. Source 3.6.7 monst.c and mhitu.c AD_STON: attack bite1d3/touch0 with possible 5-turn stoning; wielded weapon protects passive per uhitm, not active hiss. Two lizard corpses outside bag verified; use immediate one on any stoning. Retreat if both enemies approach together. Do not fetch thrown dagger blindly if cockatrice corpse later appears. No poison/stone resistance. Rust monster killed unarmed, sword re-equipped +4 exact before any cube/cockatrice contact. T12688 carrot caused temporary Conf, cleared T12693, no damage.",
     "T12667 newt (62,8) exact killed, immediately DIFFERENT a same tile, exact farlook soldier ant. G2/G8 adjacent no speed escape; scoped last-but-one cancellation i SW, source MR0 + poison gate, direct 0:1. Two checked attacks killed second soldier ant T12669 HP83/88; no poison symptom. Only one cancellation charge remains; group generation means more a possible, never assume all one kind or all cancelled. Do not spend final charge on optional target. D9 ambient wolf howl, no actual werewolf current; remain vigilant.",
@@ -735,7 +738,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue west from D9 safely toward known down(9,16), prioritize poison resistance and actual equipment upgrade without sacrificing +4 sword, seek reliable escape/reflection/MR before deeper progression. Preserve Attempt 24.",
-  "next_action": "Resume original Hardfought EU Ensslin [nh367-hdf] T12720,D9 (51,3), HP88/88, XL9 AC−2 unburdened normal status, HUD0 gold 159 bagged. x probable holding bag contains 13 apples, last ration consumed; 3 carrots, 2 lizards, fortune cookie external. Cube (53,3) last alive, exact free action r left, teleport control p right, +4 long sword intact; G2 isolated cube only if necessary, don't chase. Cockatrice exact killed (52,6), corpse/throwing dagger not recovered, don't touch unknown corpse. West (50,3) closed; prior werewolf west and new telepathic a (42,3) last T12715 not classified. Before opening check trap, exact version, threat and retreat; consider alternate (50,6) if route viable. No forced progression, safe BUC opportunity for boots still stowed. One cancellation charge, no poison/stone/MR/reflection. Native save occurred for scheduler boundary, not owner pause; continue when next wake validates exact HEAD+CI.",
+  "next_action": "D9 western corridor (48,3) HP74/88, unburdened, no visible creature, two lizards and rings confirmed, i cancellation exhausted 0:0. Recover through safe checked west movement or verified ward if needed, not unnecessary combat; actual west route known corridor x47..41 y3 to x37 bend and room on left; recheck all new glyphs. Third distinct ant/cube killed; do not eat poisonous soldier ant at feet purely for intrinsic chance. Need actual poison resistance/escape urgently; fresh safe cave spider/shrieker/quivering blob opportunities, no blind worn boots. Werewolf last historical x46,3, never assume gone. Keep checkpoint evidence, advance west to verified D9 down(9,16) only when safe.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1572,6 +1575,12 @@
       "observed_at": "2026-12-22T08:56:57.196Z",
       "turn": 12720,
       "summary": "T12700–01 actual inventory a +4 sword in hand, A two lizard corpses outside bag, r free action left, p right. Cockatrice slow at (52,6), dagger prior hit. Exact farlook leprechaun (54,11), secure storage only $42 into x T12701, HUD0 (prior117 bagged, now159 recorded). G2 controlled isolated doorway attack with wielded sword (3.6.7 uhitm.c passive AD_STON weapon protects; mhitu.c active hiss can start 5-turn stoning; eat.c cprefx lizard cures immediately). T12702–03 first hit, cockatrice touch and hiss; acknowledged exact More, no Stoned or damage. T12704 second checked strike, bite/touch but HP88 and no stoning; Hungry meant stop and reassess. Brief immediate third strike T12705 exact 'You kill the cockatrice!', HP88. Cube last (53,5) alive. Backed to (52,8) then (53,9) T12706, exact farlook ettin mummy (54,14), no contact. First dust E~hereth malformed, overwritten, exact Elbereth T12707. Both cube (52,5) and mummy (54,15) far. G5 protected food: x single category and exact menu 13 apples and one food ration, selected only ration, F T12708. E F T12710 actual rotten-food blindness and exact 'You finish eating the food ration.' Hunger cleared; telepathy showed live distant sentient creatures, not mindless threats. Stayed stationary only, full HP88, monitored exact status; T12716 'You can see again.' Cube (51,5) visible, mummy not visible nor declared dead. Returned to room via (52,8),(52,7),(52,6),(51,5),(51,4),(51,3) T12720, no new attack, no pickup or corpse contact action, room floor now clear where rust/cockatrice were. Cube b (53,3) alive distance2, free action worn, no other actual visible threat, west door (50,3) closed. Native Shift+S, 'Really save? [yn] (n)', y, exact original Hardfought Europe 'Logged in as: Ensslin' and 'Resume last save [nh367-hdf]'. No subsequent input. Native save at actual time boundary, production authorization unchanged."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:01:55.117Z",
+      "turn": 12726,
+      "summary": "Original Hardfought EU browser signed in Ensslin with r) Resume [nh367-hdf], exact restore version 3.6.7-1 and dwarf Valkyrie status D9 (51,3) T12720 HP88/88 Pw16/16 AC−2 Xp9 normal status, b(53,3), closed west door. T12721 #untrap exact negative on west door, then open exact 'The door opens.' T12722 step west to (50,3), cube (52,3). T12723 one west step (49,3), a(48,3) attacked, exact soldier ant and HP87 after bite. Cube behind x51,3. G2/G8 urgent last known cancellation charge i directed W along verified adjacent ant; no friendly on ray; 3.6.7 source same MR0 and poison uncancelled condition. HP83 after sting, no poison status; direct inventory i (0:0), a +4 sword, r free action, A two lizard corpses. Two separately checked sword strikes T12724 HP78 and T12725 exact 'You kill the soldier ant! The gelatinous cube touches you!', HP74/88, no poison or paralysis. T12725 one west step (48,3), exact soldier ant corpse, cube pursues x49,3. One checked east strike T12726 exact 'You kill the gelatinous cube!', HP74 and no visible monsters/status. Both specific enemies killed, no general immunity; cancellation depleted. No further inputs before checkpoint."
     }
   ],
   "model_metadata": {
