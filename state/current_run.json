@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 486,
+  "sequence": 487,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T18:37:19.390Z",
-  "checkpointed_at": "2026-12-22T18:37:19.390Z",
-  "base_revision": "9d664d59855278c7bc77e74a0399be9f5d603ae5",
+  "observed_at": "2026-12-22T18:38:20.874Z",
+  "checkpointed_at": "2026-12-22T18:38:20.874Z",
+  "base_revision": "5dddea593028210e04106155252934e0ae63de78",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 6,
+    "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 18414,
-    "x": 35,
-    "y": 8
+    "turn": 18448,
+    "x": 36,
+    "y": 17
   },
   "stats": {
     "hp": 106,
@@ -1372,6 +1372,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban D6 soko3-1 T18414–47: traversed pre-filled former hole y16 via x35..50, past (51,15) doorless. Exact human zombie (25,9) avoided, exact quivering blob (43,13) avoided via east/north, no damage. Exact up(47,10), ascended to Sokoban D5 (36,17) T18448; layout soko2-2 origin (30,6), prior holes y17 filled, exact visible up (45,12). Armor glyph at original door (48,16), verify actual passability before entering. No monsters visible on arrival.",
     "Sokoban bottom D7 T18390–18413: soko4-1 solved, around eastern room via (42,11..13) to (39,16), armor (36,16) exact orcish helm passed; two soldiers encountered at (34,15)/(34,14), isolated kills with Excalibur, no HP harm. Selected 3 C-rations and K-ration from pile, bagged, dropped two old slime molds to regain unencumbered. Up (38,12) exact T18413, arrived D6 (35,8) T18414, map matches soko3-1 origin (24,6). Original hole chain y16 appears filled, locked door original (51,15) now floor. Verify route and actual up (47,10); no push or threat apparent.",
     "Main D8 branch up (64,6)→Sokoban bottom D7 (38,10), exact map matches official NetHack 3.6.7 dat/sokoban.des soko4-1 geometry, origin (32,6). Only spare boulder (35,8) visible, original pit chain already filled (no ^/holes observed), exact up (38,12), no foes. No push needed. Walk verified floor around east and south route; one armor glyph at (36,16) may obstruct parser only, verify farlook and traverse if safe.",
     "Main D8 T18368–89: south corridor (43,10),(43,11) cleared two hobgoblins (one killed, one slow pursuer later left behind), bugbear and hostile gnome; all confirmed individual kills, no HP loss. East path via (44..57,11), Excalibur passive search revealed hidden passage at (58,11); (58,11),(59,11),(60,10),(61,9),(62,9), exact open door (62,8), (62,7),(63,7),(64,6). Exact up staircase, no hostiles visible in room, HP106 AC−6. D8 branch relative location confirmed by #overview (Sokoban level 7).",
@@ -1854,7 +1855,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Traverse pre-solved soko3-1 via verified floor path without boulder push; inspect upper floor and prize progress. Food now 3 C +1 K bagged, one lizard ready.",
+  "next_action": "Navigate solved third floor east y17 then door (48,16) to up (45,12); verify top floor progress, prize potentially accessible. Do not push spare boulders.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3729,6 +3730,12 @@
       "observed_at": "2026-12-22T18:37:19.390Z",
       "turn": 18414,
       "summary": "Actual Soko D6 (35,8), HP106 AC−6, unencumbered, 4 military rations stowed, exact second layout pre-solved."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:38:20.874Z",
+      "turn": 18448,
+      "summary": "Actual Soko D5 (36,17), HP106 AC−6, soko2-2 hole row filled."
     }
   ],
   "model_metadata": {
