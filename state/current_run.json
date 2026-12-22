@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 379,
+  "sequence": 380,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T13:39:36.438Z",
-  "checkpointed_at": "2026-12-22T13:39:36.438Z",
-  "base_revision": "fa591c245b7fb8e5683a18b4925bab4ebc0d8959",
+  "observed_at": "2026-12-22T13:45:21.634Z",
+  "checkpointed_at": "2026-12-22T13:45:21.634Z",
+  "base_revision": "74527af4ce2f66c3935e1ec145a35aba4471bb64",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 17,
+    "dungeon_level": 18,
     "max_dungeon_level": 21,
-    "turn": 15294,
-    "x": 9,
+    "turn": 15400,
+    "x": 12,
     "y": 17
   },
   "stats": {
@@ -524,8 +524,8 @@
       "appearance": "curved wand",
       "quantity": 1,
       "buc": "uncursed (source-proven remove curse while wielded; no cursed prefix in fully identified inventory T12258)",
-      "charges": 8,
-      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion. | T15210 direct exact (0:8)."
+      "charges": 5,
+      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion. | T15210 direct exact (0:8). | T15295,15311,15372 exact lit field effects at D17 start, middle, ring rooms; 3 charges used from 8, 5 inferred remaining, confirm inventory."
     },
     {
       "letter": "w",
@@ -539,9 +539,9 @@
     {
       "letter": "z",
       "identity": "orcish dagger",
-      "quantity": 0,
+      "quantity": 1,
       "buc": null,
-      "notes": "T11300 exact pickup from hill-orc gear at (51,10), menu only this selected, no burden. Ordinary unpoisoned by appearance, BUC/enchantment not IDed; may misfire if cursed; do not wield as current weapon. Thrown east at T11301, exact hit on flesh golem; floor glyph at (54,11) after it moved, not picked up since. Recovered exact z orcish dagger (at the ready) at (54,11) T11337; still carried, known historical one hit. Two throws T11370 and T11452 targeted isolated confirmed floating eye and hill orc; exact hits and after kills explicitly recovered each time (z at the ready by T11465). Separate orc-wielded dagger welded; not picked up. Wielded ranged from (10,16) D17; exact miss at Q T11579. Dagger observed floor (5,16), not yet recovered."
+      "notes": "T15298 direct z pickup at D17(5,16); T15340 throw hit carnivorous ape; exact recovery T15343 (18,6), ready additional projectile, BUC/enchantment unknown."
     },
     {
       "letter": "i",
@@ -822,6 +822,7 @@
     }
   ],
   "map_summary": [
+    "D17 T15294–15400: lit start room G at T15295, gray ooze (13,17) avoided; acquired orcish dagger z (5,16). West corridor (5,15)→(5,13)→(16,13)→(16,12)→(16,11), lit middle room T15311. NW route (19,9)→doorway(19,8)→(19,7)→(18,7)→door(18,6) then (18,5),(17,5),(18,4),(18,3),(19,3) avoids traps (15,3),(16,4). Dwarf zombies killed in isolated corridor (21,3),(25,2), human mummy at (26,2), 4 attacks, HP minimum87. North room at (26,2) revealed Z adjacent, B, Q×2, A behind, avoided immediately west; food at (30,4) not acquired. Retreat via known route; carnivorous ape blocked (18,6), z throw and two sword attacks killed no HP loss, z recovered. Middle room east door (22,11)→(23,11) third dwarf zombie, killed, ape killed at (38,9); lit ring room T15372, free action duplicate left. South (49,13)→(49,14)→x36 via ape (46,14) killed; down (36,18), exact Elbereth T15391, checked again T15400 after monitored natural regen HP96. D18 arrival (12,17) exact HP96/96 AC-7, no close visible monsters. D18 traps (30,15) shaft and one-shot polymorph (16,4) remain avoided. No new items other than z.",
     "D17 T15294 direct descent from D16 (59,6), previous staircase up (9,17), exact arrival full HP96 AC-7, normal hunger, dark current room with no local visible foe. Far : at (30,4), unidentified; other old map monsters not confirmed absent globally. Prior D16 ward corrected and exact read T15293. D17 ward decayed, rewrite before relying. Strategic route to known down via northwest doorway, western middle room and south shortcut, alternate safe exploration only.",
     "D16 T15292 new eastern loop: north room (59,6) down via (61,8),(62,8) doorless→(63,8)→(64,8)→(64,7) east to (66,7), (66,8) then x66 y9–19; secret door (65,19) found from (66,18), checked no traps/open, enters southern room up (63,19). Ice vortex killed without HP loss. NE dark room entry (67,7)→(68,7), extends x69–74 y4–7, door (68,5) opened/checked connects via (67,5),(67,6),(67,7). North exit (74,3) to (74,2) appears dead end, 10 searches no discovery. Falling-rock trap (72,6) T15276, mitigated by hard helm, 2 HP lost recovered; avoid square. 55 gold (74,4) recovered and bagged. WEST (52,7) live clay golem attacked displaced image at T15214, retreated no damage, distant 'Off with her head!' indicates possible throne room; no armor reduction or jump across tight gap. Exact source dothrow.c hurtle_step >600 and wedging damage; jump is not bypass. Current ward decayed, rewrite before relying.",
     "D16 T15210 ordinary down (59,6), HP96/96 AC-7, normal hunger, no visible foes, lamp OFF, exact dust Elbereth read, verified native save same EU Ensslin menu Resume last save nh367-hdf. D16 giant bat at (53,6) after first dagger hit, violet gem hit T15174, exact last sword attack kill T15178 HP95, both projectiles recovered T15179. West new corridor (55,6) door→54,6→53,6→52,7 diagonal. T15164 original load >600 blocked. Safe ward x59,6, cloak temporarily off, +0 bronze plate mail safely removed T15190/stowed T15191, cloak redonned AC-1, returned x53,6 and same load gate still failed T15196. Returned without any harm, ward exact, entire armor restored: +0 bronze T15209, +0 displacement T15210, direct inventory complete +6 long sword, +3 small shield, rusty +2 helm, cursed +0 gloves, +2 jumping, 2 lizards, free action and teleport control, G light 0:8, t polymorph unknown charges, bag21, dagger s and violet gem C. no items left behind. Next evaluate actual weights from 3.6.7 object data, inspect bag contents and source weight mechanics; do not repeat same test; consider safe temporary stash of nonessential heavy duplicates/food while preserving core equipment and supplies; restore armor before combat, or seek alternate secret door / D17 known route. No unauthorized pause, automatic continuation authorized.",
@@ -997,6 +998,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D17 north middle room (26,2) G2/G8 FAIL group Z/B/Q/Q/A; don't reenter solely for ration. D17 visible : (30,4) historical food but current not verified. D18 shaft at (30,15) can skip levels; use known alternate route and preserve return stair. G light 5 inferred.",
     "G2/G6/G8 western tight gap blocked by >600 load and clay golem (speed7, 3d10 physical, AC7) beyond plus court shout; never remove defensive armor near it, avoid elective engagement; jump through gap also fails/damages per source. D16 rock trap (72,6).",
     "T15210 native save D16(59,6) ordinary down with exact Elbereth, HP96/96 AC-7 XL8, no nearby foe. D16 west secret passage genuine but tight diagonal >600 even plate bagged; gear fully restored, no loss; do NOT repeat this unsuccessful configuration. Giant bat slain, both projectiles recovered. Bronze mail proven not cursed. No known healing, no PR/MR/reflection; D15 Leocrotta still alive, fast, avoid blind repeat. New milky and brilliant blue unknown; don't blind quaff. Hunger normal, lamp off, G light8 exact.",
     "T15172 D16 near down(59,6); HP95/96, AC-7 XL8, normal nutrition, no status, no visible monsters. Giant bat just hit with only dagger and moved out of sight; never claim it dead. New west passage blocked by actual carry load >600 tight diagonal (not Burdened). Consider safe equipment reconfiguration only on exact ward with clear threat assessment; retain all gear and restore armor after passage. No known healing, PR/MR/reflection or reliable self teleport. D15 leocrotta still alive, fast18, 3×2d6, avoid returning blindly; 15 HP loss from malformed dust ward illustrates no assumed protection. Lantern verified off, remaining uncertain; use while escape jump visibility needed.",
@@ -1138,7 +1140,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D17 arrival checked. Verify ward; use known route to NW door (5,15), guarded by actual observation; no blind attacks. Use light if necessary, look for new food/healing/PR before optional depth or major gate.",
+  "next_action": "D18 ordinary up (12,17) arrival verified. Seek previously untouched door (33,7) in side room and actual down route; do not enter (30,15), or repeat (16,4) polymorph tile. Verify G light charges and inventory, preserve scarce healing resources and all kit, only G7-ready special level entry.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2371,6 +2373,12 @@
       "observed_at": "2026-12-22T13:39:36.438Z",
       "turn": 15294,
       "summary": "D16 exact ward rewritten T15293 then ordinary down; D17 up (9,17) T15294 HP96/96 AC-7 XL8 Pw15/15, normal hunger, no close visible enemy, prior ward malformed. G3 known route and retreat; no new actions after arrival."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T13:45:21.634Z",
+      "turn": 15400,
+      "summary": "D17 paths verified, three dwarf zombies, human mummy, carnivorous ape, two apes killed. Risk group at north door avoided; three light charges used, new orcish dagger acquired/recovered. Minimum HP87, monitored regeneration to96; exact ward before descent. D18(12,17) HP96/96 AC-7 Pw15/15 XL8 T15400, normal hunger, no visible threat. No ascension/death."
     }
   ],
   "model_metadata": {
