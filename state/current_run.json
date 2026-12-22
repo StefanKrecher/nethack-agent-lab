@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 234,
+  "sequence": 235,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:06:49.215Z",
-  "checkpointed_at": "2026-12-22T01:06:49.215Z",
-  "base_revision": "927ffbc4728f741a1fa0876e0d64b9b8fa24da96",
+  "observed_at": "2026-12-22T01:09:32.601Z",
+  "checkpointed_at": "2026-12-22T01:09:32.601Z",
+  "base_revision": "b8ec3aa4283b598bdb9affbfd0a2379912748207",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 15,
-    "turn": 10729,
+    "turn": 10785,
     "x": 69,
     "y": 3
   },
@@ -445,6 +445,7 @@
     }
   ],
   "map_summary": [
+    "D15: West wall of start room searched at (60,4),(60,5), no passage found. West boulder (58,9) still untouched, behind (57,9) farlook unexplored, cannot assume clear safe push. Large cat approached isolated at (61,7), three own Expert blade strikes killed; bite cost 4, fully recovered by T10775. T10784 controlled stationary towel telepathy at (68,3) showed dense group of @ in south x57..63 y15..18 indicative of probable barracks; no independently detected enemy within 8 steps of northeast position except own pet. Sight restored immediately. Active (69,3), pet behind (68,3), known trap on door (70,3), no visible hostile, HP79.",
     "D15: regular up (62,6). Chest (61,6) has explicit trap; declined disarm, not opened. Door (63,4) opened after no traps found, connects via corridor x64–67,y4→x67,y3→(69,3). Secret door (70,3) found T10727, explicit trap confirmed, disarm declined; stay clear. South stair-room doorless (61,7) to x60/61,y8–9; two stationary boulders (58,9),(63,8), latter bypassed from (63,9) diagonally to (64,8). NE corridor ends (66,7), bounded search no route. South corridor (60,10),(60,11),(59,12),(59,13) leads to room with multiple @; exact soldier identified (59,14) before it moved, others unconfirmed. Honing blades/dice corroborates probable barracks, not a reason to challenge group. No damage or status.",
     "Main D15 at T10685 (62,6) exact regular upstairs; return anchor is D14 (5,15). Arrival 79/79 HP, no state changes, companion u (62,4). Normal glyphs, no Rogue level banner, closed door (63,4), open southern route (61,7), tool-like glyph (61,6) unidentified, no nearby hostile visible. D14 approach traversed safely; ordinary whistle and a few checks let horse catch up.",
     "Native save T10633 D13 West Room (4,13), HP79/79 AC−2 XL8 Pw12/12, 111 HUD gold, satiation normal/unburdened/no ailments. Brass lantern m verified lit (replacement for oil lamp w which flickered considerably at T10616, turned off and stowed in x). Exhausted wand of slow monster o left at save tile (4,13), not active escape. Same tame saddled horse last (5,13), adjacent, visible. No hostile in room. Original Hardfought EU browser returned to Ensslin logged-in launcher and 'r) Resume last save [nh367-hdf]'. D14 highest reached; D14 down (5,15), confirmed route, cash register not yet mapped; known pit D14 (42,10) avoid. D13 West Room open east door (8,15) with imp figurine on it, (7,15) 11 rocks, use observed no-pick m as appropriate.",
@@ -574,7 +575,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "D15 (69,3) full HP, do not disarm door at (70,3) or chest at (61,6) under current risk. Verify live prompt settled. Look for actual west alternative near stationary (58,9) boulder, do not push blindly. Prefer corridors and only identified isolated combat; no unverified wand. If trapped door becomes only viable route, compare exact 3.6.7 disarm failure/explosion, recoil, monster access and actual safer alternatives before acting.",
+  "next_action": "Brief G6 exception only if actual full HP, clear normal state, current exact previously identified door (70,3), retreat intact and no new threat: one careful #untrap attempt on the known trapped ordinary door, not chest. If explosion, no movement while stunned and no iteration; observe actual damage/threat and take safe real response. Abort if unexpected entity or effects. 3.6.7 trap.c: door HP bounded by 5+2+floor(level_difficulty/2), here expected max14 plus same-duration stun and waking; disarm failure probable at XL8. Fresh telepathy showed no nearby minds but does not exclude mindless/hidden beyond. Safe fallback if first action deviates, don't enter barracks cluster or blind push western boulder.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -937,6 +938,12 @@
       "observed_at": "2026-12-22T01:06:49.215Z",
       "turn": 10729,
       "summary": "Explicit #untrap exposed chest trap near up and secret door trap at (70,3); declined both. Door (63,4) handled uneventfully. Approached but did not enter soldier room, retreated when another @ appeared. 3.6.7 monst.c confirms soldier SP10 and 1d8 weapon attack, stronger ranks exist. 3.6.7 trap.c D15 door-trap failure probable with XL8 non-Rogue (ch=23 vs rnd82), damage up to 14 and stun/wake possible; prefer avoiding while other corridors not ruled out. No unverified injury or enemy claim."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:09:32.601Z",
+      "turn": 10785,
+      "summary": "Actual west alternatives checked without boulder push; southern passage revealed dense human group by reversible stationary telepathy, so frontal advance fails G2. On returning toward trapped northeast door, towel removed explicitly with sight restored and no ailment. From full HP and empty mapped retreat corridor on D15, bounded ordinary-door danger per 3.6.7 trap.c compared favourably to unseen boulder destination or grouped soldiers; source-bounded explosion, stun and wake considered. No loot chase required; no movement while stunned or continuation into threatened room. Isolated large cat killed before observation, HP recovered to 79."
     }
   ],
   "model_metadata": {
