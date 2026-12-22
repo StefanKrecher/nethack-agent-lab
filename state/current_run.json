@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 455,
+  "sequence": 456,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:39:55.451Z",
-  "checkpointed_at": "2026-12-22T17:39:55.451Z",
-  "base_revision": "700b4481ae1ff178759aa557e18575584cb7ef0c",
+  "observed_at": "2026-12-22T17:42:26.563Z",
+  "checkpointed_at": "2026-12-22T17:42:26.563Z",
+  "base_revision": "ff8980fedfa7cf671b094010426a2efd037894c7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 17801,
-    "x": 47,
-    "y": 9
+    "turn": 17822,
+    "x": 60,
+    "y": 3
   },
   "stats": {
     "hp": 106,
@@ -1257,6 +1257,7 @@
     }
   ],
   "map_summary": [
+    "D11 down (60,3) exact standing look T17822; up (21,9). Safe demonstrated detour bypasses gas trap(51,6): from east stair (60,3),(59,4),(59,5),(59,6),(59,7),(59,8),(59,9),(59,10),(59,11),(60,12),(61,13),(62,13) then reverse toward (61,13),(60,12),(59,12),(58,12),(57,12),(56,11),(55,10),(54,10),(53,10),(52,9),(51,9),(50,10),(49,10),(48,10),(47,9),(46,9),(45,9),(45,8),(46,7),(45,6) then west corridor to (29,6) and up (21,9). Reassess c and trap on return; c last telepathy T17802 at (37,6),(41,11), do not assume stationary. Pet tame kitten last seen west G fight at (48,9) T17807; not within sight now. D11 down reached without damage or sleep gas exposure.",
     "D11 new east southern chamber entered via (45,6)→(46,7)→(45,8)→(45,9)→(46,9)→(47,9). T17794 brief towel telepathy revealed THREE c glyphs: (35,7) in side tunnel, (44,9),(42,11); centaur unseen then, not presumed slain. Sight immediately restored, no movement while blind. One c at (45,9) exact chickatrice killed via javelin and dagger; other two not confirmed killed. Sleeping gas (51,6) could bypass via observed (50,7),(51,7),(52,6) if no blocker/valid diagonal, not yet traversed. D11 down not found. Enchant weapon scroll acquired (47,9), bagged. Potion of confusion left D11(45,9).",
     "D11 dig-added side corridor diagonal SE from (34,6) via # (35,7),(36,8),(37,9). Verified movement (34,6)→(35,7)→(36,6), bypassed G(35,6); no HP loss. East clear line to chickatrice (41,6 moved to42,6), dagger at (41,6) after hit, kobold farther east, gas trap(51,6), eastern wall x64. Kitten independently attacking G behind, no hero hostility.",
     "D11 known east corridor y6, exact sleep gas trap (51,6) farlook T17775, earlier kobold fell asleep; no sleep resistance. Side alcove x48–51 y7 partly visible, investigate safe route and jump feasibility, never step on trap. Current x27,6 wide chamber; outward x29→64 corridor. Two separate chickatrices exact T17751 at (41,6),(43,6), one out of sight after retreat/observation, not presumed slain. G moving intermittently in front of visible chickatrice. Forest centaur and kobold farther east, ordinary bat and tame kitten west/near hero.",
@@ -1492,6 +1493,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G3/G7 D12 potentially Mines End (3.6.7 dungeon.def Mines 8–9 levels starting D5, so end D12 or13). Read official dat/mines.des exact variants: Mimic of Mines (locked/secret niches with mimic disguises and shuffled luckstone/loadstone/flint/touchstone; no-dig), Wine Cellar (locked/secret doors, diverse gems and luckstone treasure, random traps), Catacombs (V vampires/lords drain levels, M including ettin mummy, Z, e including mindless explosive spheres, random traps + two level teleports). Source monst.c/monmove.c: vampires speed12/14 regen, DRLI, no drain res here, Elbereth applies when sighted and not exempt but don't rely on it; vampire shapes may be fog/bat. No sleep/shock resist; no blind corpse/gem/door interaction. G7 conditional entry via real stair with exact known D11 retreat, immediate arrival verify; if hostile or dangerous Catacombs layout not prepared, stay at/locate up and retreat rather than continue unprepared; no resting before observation. HP106, AC−6, strong +6 sword and two ranged, prayer T17371 safe then (not guaranteed now), healing z, horn, lizard, two slime molds, ring free action/control, lamp on/reserve, skeleton key. Digging1 unusable on bottom/nondiggable levels; don't count on it. Gray stone kick test source dokick.c formula Str25/2−wt/40; luckstone/touchstone/flint weight10→12, loadstone500→0, one uncontaminated stone and clear open landing needed, no kick into wall/monster; don't blindly pick gray stone, loadstone pickup bypass weight and can curse. No need fight optional vampires without drain protection.",
     "G2/G6 direct one fire ray T17785 hit c but not kill; glass missed, recovered. Confirmed one chickatrice kill T17796 after javelin and dagger ranged, both recovered full HP. Two more c glyphs remain possible per T17794 telepathy. No known stone resistance or sleep resistance; preserve exact external lizard A and free action/control rings; never touch corpse, no risky friendly fire. Brief towel q telepathy while stationary useful for invisible/occluded minded monsters; immediate remove verified, not proof no mindless threats. Tame kitten killed peaceful G independently T17786 (hero did not attack), alive and present at (44,9) last frame; do not intentionally use against stone threats ([dogmove.c] avoids touch-petrifies where unresistant). G2 kobold one-hit kill, no damage. Sleep gas trap left untouched. Enchant weapon stowed instead of hazardous use at +6. Fire G1, digging s1, poly t2; preserve remaining emergency charges.",
     "G2/G6 now one chickatrice visible after exact dagger hit, not killed; second earlier chickatrice still unaccounted. Dagger not at hand until recovered. Hero x36 y6 full HP, nearest c x42,6, known kobold x45 behind, no peaceful in east ray. 3.6.7 zap.c dobuzz range rn1(7,7)=7–13, no east wall until x64, target c MR_POISON|MR_STONE not fire resistant, fire ray can hit/miss/reflect from equipment; no known reflector and hero fire resist but inventory vulnerability. One of two exact available fire charges is justified if live clear ray persists, to avoid deadly approach and safely recover dagger; reserve last for emergency. Do not shoot if any peaceful or tame target has entered ray, or trap/terrain changes. Verify after animation.",
     "G6 candidate terrain change PASS: D11 ordinary cavern, observed x34,6 full HP, peaceful G adjacent east x35,6, chickatrice x41,6 ~7 away (slow4); kitten west, peaceful white unicorn elsewhere exact. Repeated bounded waits/retreats did not clear bystander. Verified 3.6.7 dig.c zap_dig normal lateral converts diggable rock/wall to corridor, no monster damage, no shop/town at site, digdepth rn1(18,8) limited by stone/walls; diagonal SE from x34,6 opens (35,7) if diggable, potential bypass via (36,6) after safe observed route and distances. Cost one of two remaining charges, preserve last emergency charge. Never presume worked; verify terrain, G and c before movement. If no safe bypass remains, retreat or wait rather than touch c. G2 and G8 require immediate reassess.",
@@ -1696,7 +1698,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Assess current D11 southern chamber from (47,9), consider safe stationary towel telepathy if needed then immediately remove; locate remaining c and down stair, use two projectiles from safe clear beam. Avoid sleep gas (51,6) via side chamber or validated jump only. Continue Mines End after G7 exact preparation; no blind dig downward.",
+  "next_action": "If current live D11(60,3) exact stair and no new threat, descend via real stair once to D12, verify arrival and exact terrain/variant before anything else. G7 Catacombs immediate risk review, preserve return route. If ordinary cavern continue cautious; if actual special level, identify map and prerequisites, use controlled approach only if safe.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3385,6 +3387,12 @@
       "observed_at": "2026-12-22T17:39:55.451Z",
       "turn": 17801,
       "summary": "D11(47,9) HP106/106 AC−6, unencumbered. One fire hit then c withdrew; dagger/glass recovered. Kobold exact killed. Temporary blindness T17794 showed three c glyphs; towel removed immediately. Exact chickatrice killed T17796 by javelin+dagger fire, both recovered T17799. Enchant weapon scroll i picked and stowed T17801; +6 sword unchanged."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:42:26.563Z",
+      "turn": 17822,
+      "summary": "D11(60,3) exact staircase down; HP106/106 AC−6, normal hunger, no burden. Second stationary telepathy T17802 showed two remaining c (37,6),(41,11), no C; towel removed immediately. Traversed east southern loop via x48–62 and north x59, bypassed (51,6) sleeping gas, zero damage. Source dat/mines.des all 3 variants reviewed before assuming D12 ordinary/special."
     }
   ],
   "model_metadata": {
