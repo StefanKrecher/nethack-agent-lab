@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 263,
+  "sequence": 264,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:15:32.237Z",
-  "checkpointed_at": "2026-12-22T02:15:32.237Z",
-  "base_revision": "7a02a65be6486f4a9eb52532ff965dbfb84722a8",
+  "observed_at": "2026-12-22T02:18:38.090Z",
+  "checkpointed_at": "2026-12-22T02:18:38.090Z",
+  "base_revision": "a48cc457cbddacc6bddc517ff87b5127e5b4708f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11578,
-    "x": 10,
+    "turn": 11596,
+    "x": 7,
     "y": 16
   },
   "stats": {
@@ -375,9 +375,9 @@
     {
       "letter": "z",
       "identity": "orcish dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T11300 exact pickup from hill-orc gear at (51,10), menu only this selected, no burden. Ordinary unpoisoned by appearance, BUC/enchantment not IDed; may misfire if cursed; do not wield as current weapon. Thrown east at T11301, exact hit on flesh golem; floor glyph at (54,11) after it moved, not picked up since. Recovered exact z orcish dagger (at the ready) at (54,11) T11337; still carried, known historical one hit. Two throws T11370 and T11452 targeted isolated confirmed floating eye and hill orc; exact hits and after kills explicitly recovered each time (z at the ready by T11465). Separate orc-wielded dagger welded; not picked up."
+      "notes": "T11300 exact pickup from hill-orc gear at (51,10), menu only this selected, no burden. Ordinary unpoisoned by appearance, BUC/enchantment not IDed; may misfire if cursed; do not wield as current weapon. Thrown east at T11301, exact hit on flesh golem; floor glyph at (54,11) after it moved, not picked up since. Recovered exact z orcish dagger (at the ready) at (54,11) T11337; still carried, known historical one hit. Two throws T11370 and T11452 targeted isolated confirmed floating eye and hill orc; exact hits and after kills explicitly recovered each time (z at the ready by T11465). Separate orc-wielded dagger welded; not picked up. Wielded ranged from (10,16) D17; exact miss at Q T11579. Dagger observed floor (5,16), not yet recovered."
     },
     {
       "letter": "i",
@@ -385,8 +385,8 @@
       "identity": "wand of cancellation",
       "buc": "uncursed (fully identified, exact no cursed/blessed prefix, 3.6.7 objnam.c L955-985)",
       "quantity": 1,
-      "charges": 6,
-      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly.",
+      "charges": 5,
+      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly. T11589 one verified directional zap toward Q via one confirmed direction prompt, no returned effect text, 5 remaining by count pending inventory read. Not assumed neutralized.",
       "recharges": 0
     }
   ],
@@ -460,6 +460,7 @@
     }
   ],
   "map_summary": [
+    "D17 entrance room actually extends farther west (x3…22 confirmed y16/17) and (5,15) '+' farlook exact doorway, not closed door. Q, ape, and distinct carnivorous ape verified; at (9,17) exact dust Elbereth repelled all three across separate observed messages, later scuffed. A second exact ward at (7,16) later scuffed too. Used known cancellation i once (9,16) west toward known Q three away, no outcome text, do not assume cancel. Current (7,16), Q (6,16) sole adjacent, Y x4,16 and x5,17, full HP. Dagger floor (5,16) not acquired. Stay away from multi-foe proximity.",
     "D17 entry room observed x6–22,y16–17; Rogue stairs use % (up at x9,y17, exact look). Room east wall x23, no secret found from x22,17 in 10 attempted searches or northern x14,x11,y16 bounded so far. Distinct enemies outside west visible by infravision first around T11578: Q quantum mechanic at (5,16), Y ape at (5,15). Farlook x6,16 says floor of a room despite blank on actual rendering. No loot, no branch progress elsewhere. Verified loading and no apparent harm.",
     "D17 arrival at (9,17) ordinary step, exact 'You enter what seems to be an older, more primitive world.' confirms Rogue variant of the main level, status gold glyph * instead of $, same 88/88 Pw16/16 AC−2 XL9. No ‘movement off stairs’ before checkpoint. D16 down (59,6) individually verified (c three tiles south at 59,9), no chase, no touch, no casting. Expected D16 landing on reversal (59,6), previous c presence to verify. Upper D16 map minimal and not fully cleared.",
     "Current D16 upstairs-side path to second room (north: x58,13→x58,12→(59,12)→x59,11..9 doorless). Ordinary down at (59,6) farlook exact, currently (57,6) HP88. Scroll at (58,7) exact identify, picked up only briefly Burdened, consumed for i; weight returned normal. c last (60,8) in same room, wounded earlier c fled north and remained alive; identity as cockatrice reverified but do not assume same health or current fleeing. Gold pile (56,7) not picked up. Stashed gold remains 192 known.",
@@ -620,7 +621,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D17 (10,16) HP88, exact Quantum mechanic Q (5,16), ape Y (5,15), return stairs (9,17) exact and adjacent diagonal. Q can teleport hero on hit (3.6.7 monst.c SP12 AC3 MR10 claw AD_TLPT1d4 and mhitu.c conditional); no teleport control. Avoid both in melee, consider one ordinary dagger throw along inspected y16 or ward/retreat to known up, no unknown item use or relying on cancellation through resistance. D16 rollback last c distant, still reobserve. Don't treat blank lit-map cells or Q capitalization as terrain/identity.",
+  "next_action": "D17 (7,16), 88/88, Q (6,16) only actual adjacent enemy, apes x4,16 and x5,17. Newly confirmed doorway x5,15; (9,17) exact up two squares east, clear east rollback. Ward underfoot malformed El|ere?h and unavailable. Q last shot of exact i along verified line T11589; outcome not seen and teleport risk remains. G2/G8: do not step into group or rely on displaced image, ward, or assumed cancellation. If no safer reset opens route, at most one checked +4 sword hit against Q alone (AD_TLPT max 1d4, may teleport to unsafe location; current full health, prevent contact with both apes, stop immediately if position/status changes). Safer delay/retreat if more than one enemy closes, or head west only when actually spaced. Confirm i count via inventory independently if needed; never put i in bag.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1157,6 +1158,12 @@
       "observed_at": "2026-12-22T02:15:32.237Z",
       "turn": 11578,
       "summary": "G7 Rogue mapping confirmed actual up from (9,17), shown by % on departure; dark sparse render explored with verified dots, stairs remain close. Limited searches E/N no hidden route seen. New Q exact quantum mechanic and Y exact ape at >4 distance, no HP loss. A read-only versioned search expression failed before any browser input; re-read pinned control and exact previous CI then reobserved same terminal before one checked retreat-adjacent move. Current Q5,16 Y5,15; G2 blocks routine melee because source AD_TLPT. Floor x6,16 checked. Full HP and no conditions."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:18:38.090Z",
+      "turn": 11596,
+      "summary": "G0/G2/G4: fired single dagger at Q five away; miss. Two distinct Y identified through farlook and exact 'ape'/'carnivorous ape' messages. Exact Elbereth by dust on up caused Q and both apes to flee at separate observed times T11581–11586. Later text corrupted after movement. Safe uncursed cancellation wand i chosen at range3 along clear Q line, total identified six beforehand, one charge counted, no explicit effect text so not treated as guaranteed. Tried flanking when fleeing, repeated directional safety stops, confirmed Rogue '+' at (5,15) doorway. Escaped renewed group without damage. Second ward now explicitly 'El|ere?h'. Current Q only adjacent, one-action combat considered only if no safer noncontact control remains; two apes still two/three away, true clear east/southeast rollback, no readiness claim versus teleport. No turn after checkpoint."
     }
   ],
   "model_metadata": {
