@@ -149,3 +149,15 @@ Rows record observed incidents and prevention checks, not proof that any one cou
 
 ### L-087 — Calculate the lighting deadline and replenish in safe terrain
 - Exact normal oil lamp flickers T10516/T10566, then considerably T10616 (3.6.7 timeout.c: 150/100 then 50). Before real depletion, retraced from D14 to previously verified D13 brass lantern. At secluded (4,13), fixed transient burden by shutting off/stowing old lamp and dropping only the previously confirmed exhausted slow wand. Verified new lantern lit, full health, unencumbered with pet adjacent. For provisions, exact counted food-ration extraction followed by eating in a cleared room removed transient burden; no automatic use of unknown food or spells.
+
+### L-088 — Weapon elites and giant claws threaten the ally, not just the hero
+- D15 lieutenant (+long sword) caused 22 HP in the same round as two attack channels against the warhorse; breaking contact preserved the player. A later giant zombie (3.6.7 monst.c: speed8, two 2d8, mindless) landed two attacks on the horse in one verified exchange and killed it. Do not equate slow speed, visible pet, or full player HP with a safe fighting position for the ally. Preserve a plan to separate the pet from heavy attackers rather than using it as a disposable shield.
+
+### L-089 — Confirm dangerous backfire caps before unidentified wand tests
+- D14 left curved wand G from bones unused. 3.6.7 engrave.c consumes a charge before checking cursed backfire, read.c wand_explode varies damage by the wand class, and mkobj.c nondir wands other than wishing may begin with 15 charges (ordinary backfire can be 16d6 after removal, max96). Neither a cleared room nor full 79 HP makes an unverified curse safe. Check BUC or otherwise establish actual bound first.
+
+### L-090 — Bypass a slower physical threat with a verified geometry loop
+- D14 observed a speed6 water elemental (5d6) north of the safe floor strip. One unpoisoned gem hit, then widened distance, circled with observed ≥2 separation, avoided known pit (42,10), and used east doorway. The creature itself fell into the pit while the door resisted closure; not a kill or permanent ward. Keep safe map and dynamic distance, never swap in a chokepoint blindly.
+
+### L-091 — Shop stock glyphs are not proof of objects
+- D14 Glenbeigh bookstore T11099/T11103: two apparent merchandise squares revealed a small and giant mimic when approached. Exact 'cannot escape' proved sticky grab even at full HP, so movement is not always available. Both fell to carefully checked individual same-target sword attacks, no player damage or damage to stock; left with no purchases. Prefer price verification and screen inspection when possible; don't batch floor testing around unseen stocked glyphs.
