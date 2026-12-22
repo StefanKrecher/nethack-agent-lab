@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 254,
+  "sequence": 255,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T01:53:24.391Z",
-  "checkpointed_at": "2026-12-22T01:53:24.391Z",
-  "base_revision": "dde5e57d648b291f50ceef7095f1e316e1585446",
+  "status": "saved",
+  "observed_at": "2026-12-22T01:55:39.630Z",
+  "checkpointed_at": "2026-12-22T01:55:39.630Z",
+  "base_revision": "fe704e45c330224d01dd4d1f6ba109c6e6d4e343",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 15,
-    "turn": 11344,
-    "x": 52,
-    "y": 9
+    "turn": 11359,
+    "x": 42,
+    "y": 15
   },
   "stats": {
     "hp": 88,
@@ -445,6 +445,7 @@
     }
   ],
   "map_summary": [
+    "Native save T11359 at D15 (42,15), Main, HP88/88 Pw16/16 AC−2 XL9 $98 unburdened, no ailment, exact Elbereth dust at save tile (read twice). New lower west access bypasses blocked x50,9 boulder: from (51,11) to (50,12) then west along y12 through x49…39; e floating eye identified at (33,12) left undisturbed. D15 x42,13 doorway to separate south room x39–44 y14–17, no stairs known yet. q leocrotta identified (42,11), came to (42,13), then exact 'The leocrotta turns to flee' and (40,14) while hero stayed on verified ward. o last (42,11), not classified. Save confirmed original logged-in Ensslin EU and exact Resume last save [nh367-hdf], no game input afterward.",
     "D15 west alternate x51,11→x55,11 actually reverses to a third sightline on massed barracks (multiple @ x58–61 y14..17), declined advance. Recovered dagger z, returned to (51,9). G6 x50 boulder push denied by actual 'You hear a monster behind the boulder...' and fresh I at (49,9); boulder did not move. Retreat east (52,9) and stationary towel q briefly revealed orcs x44–48 y5..8, unknown q-like creature not precisely identified, and many southern humans; mindless unseen still possible. Exact towel removal and restored sight T11344, no hostile adj, boulder and I still visible, not evidence that I is an orc or gone.",
     "D15 west corridor at (52,9): ate exact flesh golem corpse one action after death, lower and eastern approaches in view with no hostile. Exact 'You finish eating the flesh golem corpse. You feel a momentary chill.' T11332. 3.6.7 eat.c givit FIRE_RES L812–816 maps to FROMOUTSIDE fire resistance; not cold, shock, sleep or poison. HP88, no illness or hunger warning.",
     "D15 west branch isolated confirmed flesh golem: one controlled orcish dagger hit T11301 from 3 tiles. Drew back from (51,11) through (51,10) to (51,9) known open east rollback. Full HP regained before approach. Golem finally moved (51,10), three checked sword hits; then moved to (52,9), verified alternate clear tile south (51,10) before final exact kill. No hero damage. Corpse not yet verified; saddle remains at (51,9), boulder x50 did not move.",
@@ -550,6 +551,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D15 leocrotta SP18, AC4, 3 x 2d6 physical (36 per full sequence, more than one can be possible); no blind chase even at full HP. Exact ward repel T11359 but ordinary dust can erode; own attack may invalidate. Unclassified orc x42,11 and unengaged floating eye x33,12. x50,9 boulder not moved. Warhorse dead, no known reliable emergency wand or healing, no proven poison/MR/reflection.",
     "D15 (61,6) HP76/88 after exact giant zombie, jaguar and yeti kills. Empty visible near zone except known boulder; fresh threats may approach from west or barracks and must be checked. Red hands exhausted exact before T11250. Trapped chest at (61,6) unopened.",
     "D15 expansive barracks connected from (59,13) northwest and (65,15) east. One lieutenant dead, multiple others including stronger ranks may remain. Real 22-HP turn proves need avoid adjacent weapon elites in future, even one isolated; deliberate enemy contact fails G2 at current HP57. Normal humans not ward-repelled. D15 chest (61,6) still actually trapped.",
     "D14 east room actual pit x42,y10. Horse can remain trapped over many turns and may not follow stairs. T10440 exact trapped; visible T10461. Do not push into it or assume a known glyph is safe because blocked by pet. Player has not fallen.",
@@ -574,6 +576,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D15 new room (42,15) retreat N via doorless (42,13) to long y12 corridor east towards (51,11) → (51,9) → known up (62,6), but q/o previously closed north approach, never assume now clear. Observe room for an alternate opening. Exact dust current safe only if read back unchanged and applicable to actual foes.",
     "D15 up (62,6) ⇄ D14 down (5,15), same native stairs and known west room and D14 corridor verified; possible adjacent pursuer, inspect arrival immediately.",
     "D14 upstairs (7,3) expected D13 (33,17), exact D14 'There is a staircase up here;' known cleared D13 return room and ordinary route to D12, subject to live verification.",
     "D13 ordinary down (33,17), exact anchor for intended immediate return from D14; verified clear route back to D13 up (22,10) via West doorway (31,18) and loop x26,y10–15. Verify actual monster/status/menu at arrival, stairs can't be assumed to block stalker.",
@@ -593,7 +596,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve original Attempt 24 and scout the western D15 route with checked single actions; no active pet. Seek verified escape and stronger defenses; avoid grouped barracks.",
-  "next_action": "D15 (52,9), HP88/88, fire/cold resistance, confirmed sight restored, no pending prompt and no contact. West x50 boulder still in place after blocked push; stale I at (49,9) cannot prove current creature, several orcs telepathic west at x44–48 y5..8, and south route from x55,11 opens to same barracks. G2/G6 fail blind pushing or barracks frontal engagement. Keep east rollback and revalidate changed geometry/occupants. Use separate safe mapped corridor or legitimate scouting to find alternate next step; no premature attack or unknown resource.",
+  "next_action": "Perform original EU Ensslin Resume nh367-hdf, reconcile live T11359/level/HP/ward with no meaningful input and record green recovery checkpoint. Last seen SP18 leocrotta x40,14 physically dangerous but exact turned to flee at ward x42,15; o x42,11 unconfirmed species. Avoid leaving verified dust for melee or assuming current flee persists. Ward last confirmed exact after flight; attacking may remove ward. Map lower room corners only after safe observation; use prepared nonadjacent probe/rollback or seek mapped clear north-east route rather than enter barracks. Ring of free action is verified; consult 3.6.7 before relying against the floating eye e (33,12).",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1076,6 +1079,12 @@
       "observed_at": "2026-12-22T01:53:24.391Z",
       "turn": 11344,
       "summary": "G1/G2/G6: at x55,11 first sign of extra connected soldier route, retreated rather than advance. At x51,9 one west push had verified physical corridor at (49,9) but explicit hidden monster prevented move; corrected stale map inference. Towel put on only from (52,9), boulder two away, east route unobstructed, no movement while blind. Group of telepathic o and south @ seen briefly. Remove-menu readback evaluator hit a null interim position after q; reobserved exact 'You were wearing a towel. You can see again.' at original (52,9) T11344, no duplicate key or active menu. Exact pinned main files reloaded, canonical runtime previous CI green and compared before write. Full HP and original Attempt 24."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:55:39.630Z",
+      "turn": 11359,
+      "summary": "D15 lower corridor proved west access without advancing into the barracks or moving obstructed boulder. Floating eye exact (33,12) deliberately not melee'd. Leocrotta exact (42,11), versioned 3.6.7 monst.c SP18, AC4, three 2d6; verified two-tile approach (42,13) to player (42,15) and distant orc, stationary dust E - used instead of unknown magic/chase. Read exact Elbereth, one checked search then 'The leocrotta turns to flee' and q(40,14), full HP. Re-read ward exact. Native Shift+S and exact y produced original EU Hardfought launcher showing 'Logged in as: Ensslin' and 'Resume last save [nh367-hdf]'. No subsequent move. Same Attempt 24 alive, +246 displayed turns since T11113, no ascension. Deliberate native boundary for scheduled automatic continuation, not a request for user input."
     }
   ],
   "model_metadata": {
