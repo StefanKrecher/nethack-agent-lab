@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 274,
+  "sequence": 275,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:36:58.909Z",
-  "checkpointed_at": "2026-12-22T02:36:58.909Z",
-  "base_revision": "62a7ba662dfed528f564401d6c01e5b1faa3c2dd",
+  "observed_at": "2026-12-22T02:40:16.303Z",
+  "checkpointed_at": "2026-12-22T02:40:16.303Z",
+  "base_revision": "dd9b745d4e9d96e7a5b2906a42d9fe9bd09d06e9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 17,
-    "max_dungeon_level": 17,
-    "turn": 11721,
-    "x": 16,
-    "y": 5
+    "dungeon_level": 18,
+    "max_dungeon_level": 18,
+    "turn": 11779,
+    "x": 12,
+    "y": 17
   },
   "stats": {
-    "hp": 80,
+    "hp": 88,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -360,7 +360,7 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame. Confirmed off via 'Your lamp is now off.' T11639 after reserve M verified off. Active protection was preserved, no tick of lantern burn while unlit. At most ~28 displayed turns consumed after last dim warning before switched off; if 50 warning, roughly ~21 turns left; exact fuel unknown. Relit T11704 (exact lantern/lamp on response tied to m) and active, actual old dim warning margin unknown. Confirmed lit again T11704, turned off at T11714 to preserve unknown remaining fuel, e lit."
+      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame. Confirmed off via 'Your lamp is now off.' T11639 after reserve M verified off. Active protection was preserved, no tick of lantern burn while unlit. At most ~28 displayed turns consumed after last dim warning before switched off; if 50 warning, roughly ~21 turns left; exact fuel unknown. Relit T11704 (exact lantern/lamp on response tied to m) and active, actual old dim warning margin unknown. Confirmed lit again T11704, turned off at T11714 to preserve unknown remaining fuel, e lit. Relit with exact on T11743, e off T11744. Active on D18 arrival. Dim exact T11753; brass wording can be ambiguous 150/100/50/25 (see timeout.c), inferred interval from prior warning roughly 50 active burns but treat as low and replenish soon."
     },
     {
       "letter": "w",
@@ -394,7 +394,7 @@
       "appearance": "lamp",
       "quantity": 1,
       "buc": null,
-      "notes": "T11713 exact older saved w oil lamp removed from bag as e, confirmed lit T11714, only active light now; historically it had 50 fuel T10616 and was turned off within ~17 turns, so reserve is limited. Do not ignore warnings."
+      "notes": "T11713 exact older saved w oil lamp removed from bag as e, confirmed lit T11714, only active light now; historically it had 50 fuel T10616 and was turned off within ~17 turns, so reserve is limited. Do not ignore warnings. Exact 'Your lamp seems about to go out' T11724, 25 ticks, turned off at T11744 after brass m activated T11743; brief remaining fuel only (~5). Not the active light."
     }
   ],
   "identified_items": [
@@ -467,6 +467,8 @@
     }
   ],
   "map_summary": [
+    "D17 after naga: confirmed south doorless (18,6) to east (19,7) and south (19,8) in west-middle room. East doorway (22,11)→y11 tunnel x31, then north x31,y9 and east to doorway (45,9). Ring room: duplicate free action at (46,9) left, unidentified ring (46,12) and coin pile (48,12) left. South doorless at (49,13) then # y14 west to x36; bounded search exposes doorless (36,15). Bottom-middle room with exact D17 down (36,18), scale mail (35,18) left (known class not upgrade). Other eastern door (38,17) likely joins earlier y17 dark hallway but not traversed. No poison, sleep, or magic-resistance assumptions.",
+    "D18 regular landing (12,17) HP88/88 Pw16/16 AC−2 XL9 $0, no nearby visible foe. Local room roughly x11–14,y12–17, potion glyph (11,13), exits apparently to north (11,11) and east on y17 pending exact confirmation. D17 down came from (36,18) confirmed exact both farlook and same-tile '%' Rogue, ventured no extra steps in D18 before checkpoint.",
     "At (16,5), pulled red naga into room after distinct trap escape; one wait allowed it into (17,5), hit and bit once (86 to80) then exact kill T11721, no crossfire or unusual status. Path to south doorway (18,6) should use already seen east y5, don't step x16,4 gas or x15,3 pit. No visible enemies at confirmed kill.",
     "D17 NW room escaped pit x15,3; exact edge then successful east T11712 to (16,3), trap marked ^. Replaced active light with e, third saved lamp, left brass m off and stowed weaker nonlit M; normal load restored. NW room hidden sleep gas x16,4 triggered despite ordinary floor, actual 'The combat suddenly awakens you' displayed without visible foe or damage; exact look gas and next diagonal move to (17,5) succeeded, no lingering effect. At (17,5) exact red naga x18,6 in south doorway, do not advance blindly or step on either known trap.",
     "D17 N-middle room crossed west, rations (30,4) left untouched, verified exit (26,2), west y2 via x21 and short south/left to doorway (19,3). Switched to main m at T11704 then M off T11705 in safe tunnel, never both off. NW room x12..18,y3..5, coins at (17,4), weapon glyph (13,5), plus south doorway (18,6) not checked. While west on visually clear floor exact hidden pit at (15,3) T11710 caused 5 damage; stopped immediately. No creature in view. Current actual pit anchor, unladen and no new other effect displayed.",
@@ -619,6 +621,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D18 ordinary arrival (12,17), expected up; verify before moving, rollback to D17 confirmed ordinary down (36,18) and mapped northern-room path. Not assumed to stop enemies. D17 deliberate return north via (36,15) doorless.",
     "D17 ordinary arrival (9,17), exact up staircase to reverify via look with Rogue glyph; D16 prior safe down (59,6) with c last (59,9). No alternative exit known in D17 yet.",
     "D16 ordinary arrival assumed directly on up (63,19) pending zero-turn look; return to observed D15 ordinary down (43,4) upon verified reverse if needed, watch possible following. D15 doorless exit (40,8) and old barracks bypass as logged.",
     "D15 new room (42,15) retreat N via doorless (42,13) to long y12 corridor east towards (51,11) → (51,9) → known up (62,6), but q/o previously closed north approach, never assume now clear. Observe room for an alternate opening. Exact dust current safe only if read back unchanged and applicable to actual foes.",
@@ -640,8 +643,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Continue original attempt from Rogue D17, preserve known working light and avoid surprise poison; secure actual route to D18 and maintain emergency options.",
-  "next_action": "D17 (16,5) HP80/88 after exact naga kill, no visible threat. Regain HP via productive safe local steps or briefly verified stationary search, keep e lamp fuel budget short. Known gas x16,4 and pit x15,3; safe east along y5 to previously observed (17,5),(18,5) then confirm south Rogue '+' at (18,6), possible useful alternate. Corpses optional; hold shop budget safe, no unknown magic or chase. Confirm current light warnings; only one worn/wielded unstructured hazard at a time.",
+  "objective": "Continue original Attempt 24 in D18; replenish fuel reliably, improve defenses/escape and locate sustainable route toward Medusa without confusing depth and readiness.",
+  "next_action": "D18 (12,17), exact arrival 88/88, no visible foe. Verify staircase up and actual return D17 (36,18), clear room, look at potion (11,13) with no assumption/use. Main brass m lit since T11743 after the older oil-light transfer; exact dim T11753, remaining fuel at least ~24 only if last warning was 50 (may be 25 under exact indistinguishable phrasing if lantern_message at 25; no exact promise). Two very short unlit lamp reserves e outside and M stowed. Prioritize a verified refill/lighting route and safe room by exploring only visible terrain. Don't use unknown potions, candles only if needed for immediate survival and within readiness.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1244,6 +1247,12 @@
       "observed_at": "2026-12-22T02:36:58.909Z",
       "turn": 11721,
       "summary": "G2 red naga identified, sidestepped during doorway approach without entering its unknown area or triggering the known traps. It approached as sole foe at (17,5), known source bite, safe west back line, hero fire resistance. One checked hit and exact one bite 86→80, no breath or item damage. One separately assessed follow-up exact 'You kill the red naga!' at same T11721 (speed action), HP80/88, no visible threat/ailment. Left corpse alone."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:40:16.303Z",
+      "turn": 11779,
+      "summary": "Safely found D17 ordinary down (36,18) via western-middle -> ring room -> hidden doorway (36,15), avoiding both marked traps. Rogue % interpretation explicitly confirmed. e warned 25 fuel T11724, switched m on before e off (T11743/T11744), m warned dim T11753 but still lit. D17 scale mail and duplicate ring free action not taken. At D17 stairs full HP88, two lizards, backed return geography, ready weapon and food, limited live light. G3 chose a single reversible normal descent; actual D18 (12,17) HP88, potion and room, no foe, no extra turn. D18 is new max depth and Rogue level is behind current route; not an ascension."
     }
   ],
   "model_metadata": {
