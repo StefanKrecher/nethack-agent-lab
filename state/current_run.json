@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 220,
+  "sequence": 221,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:35:23.744Z",
-  "checkpointed_at": "2026-12-22T00:35:23.744Z",
-  "base_revision": "a7927f013d2bf963b04d5cb2672b6e1e929770d1",
+  "observed_at": "2026-12-22T00:36:22.897Z",
+  "checkpointed_at": "2026-12-22T00:36:22.897Z",
+  "base_revision": "e65808eaaef23bde989e274ceeed1068e46a6c96",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 13,
-    "turn": 10044,
-    "x": 28,
-    "y": 18
+    "turn": 10047,
+    "x": 30,
+    "y": 17
   },
   "stats": {
     "hp": 79,
@@ -447,6 +447,7 @@
     }
   ],
   "map_summary": [
+    "D12 southwest room T10047: invisible stalker confirmed using stationary towel with existing telepathy at distance3 and safe removal; pet killed with exact alert. Known previous I at (26,17)/(26,19) may be stale; fresh % at (27,17), not eaten. Horse alive at (26,18), 79/79 player.",
     "Main D13 T10043 arrived (22,10) at actual verified ordinary upstairs; messages from Norn mentioning Shrine of Destiny and transporter; Quest branch entry likely on D13, portal location unknown, not entered. D13 starting room visible x21–24 y7–11, fountain near (22,7), western #, east unobserved, unknown unseen creature acted (I 22,11). Original tame horse confirmed at (21,10). Reversed successfully to D12 actual down (27,19), horse and unseen follower came too, now D12 SW Room (28,18) HP79, pet x26,18, I x26,19. No quest entry attempted.",
     "Main D12 SW Room x25–31 y16–19. Secret corridor (33,18) -> cardinal open door (32,18) -> clear room. Actual regular staircase down (27,19) confirmed via look here; current player on it, no special stair description. T10043 tame saddled horse exact farlook adjacent (28,19), no other nearby visible monsters. Failed dust read E.bereth; no ward reliance.",
     "Main D12 T10037: west route from North Room via (37,8–11),(35,11–12),(34,12–15),(33,15–17) verified at HP79. Actual 'You find a hidden passage.' At (33,18) newly visible #, immediately east of actual open door (32,18), west (31,18) room floor. Original diagonal approach failed; use verified cardinal path and validate exit, not assumed shop/down. Own tame saddled horse (33,16).",
@@ -561,7 +562,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Explore the newly revealed southwest D12 passage for preparations and actual down stair; keep verified route back and pet.",
-  "next_action": "G8 resolve invisible enemy with verified spacing and actual horse outcome. No blind forced attack and don't assume stair retreats separate it. If tactical identification by telepathy considered, require verified safe distance and reversible towel, avoid movement blind and unknown other foes. Return via verified D12 down to D13 only after threats cleared and checks.",
+  "next_action": "Reverify stale I markers without consuming turns from afar; safe southeast path back to known (27,19) avoiding fresh corpse. Tame horse adjacency before D13 staircase, reobserve arrival and verify opponent absent. Prior D13 audible Norn; do not enter quest prematurely at XL8.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -840,6 +841,12 @@
       "observed_at": "2026-12-22T00:35:23.744Z",
       "turn": 10044,
       "summary": "Ordinary descent verified D13 (22,10) at exact up staircase; own horse confirmed adjacent, Norn message on arrival. Immediately visible I(22,11), pet and unseen monster traded hits. G0/G8 FAIL forward travel and blind fight; safe known one-step reversal to D12 showed original horse and actual I(26,19) also followed, proved stairs did not separate. No damage to player; safe diagonal NE to (28,18) separated by two tiles, farlook gives only unseen remembered monster. Pet hit/bit several times and took hits, alive last frame. Neither kill nor monster species assumed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:36:22.897Z",
+      "turn": 10047,
+      "summary": "At T10045 player (29,17), enemy distance3, horse engaged; G2/G4/G8 PASS bounded stationary towel q with reversible known effect, full HP, verified position, no unknown visible enemy within close range and actual east retreat. Blind telepathy farlook exactly 'an elemental (invisible stalker) [seen: telepathy]' (26,17). Removed towel promptly with exact sight restored, no blind move. 3.6.7 monst.c stalker speed12 and one 4d4 claw, warhorse speed24, kick 1d10 plus bite 1d4. Another safe step east at range, controlled acknowledgment showed 'It is killed!' after its bites, fresh corpse glyph (27,17), horse still visible (26,18), player 79/79. Retained recorded I positions until checked, not proof of extra creatures."
     }
   ],
   "model_metadata": {
