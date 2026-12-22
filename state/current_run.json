@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 545,
+  "sequence": 546,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T22:27:54.634Z",
-  "checkpointed_at": "2026-12-22T22:27:54.634Z",
-  "base_revision": "91732bcac24dcfe2672487f43f3769cfb6bd2ff7",
+  "status": "active",
+  "observed_at": "2026-12-22T23:00:35.295Z",
+  "checkpointed_at": "2026-12-22T23:00:35.295Z",
+  "base_revision": "6d23810fd650f0d435842f9cf0ad8ad10b4bd541",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -2203,7 +2203,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Lord Surtur killed; Orb of Fate and Bell of Opening recovered. Return to Norn to formally complete quest, maintain Orb exterior and secure Bell, restore unencumbered mobility. Then prepare for Medusa/Castle gates, MR/reflection and permanent water crossing.",
-  "next_action": "Authorized next wake: resume exact Ensslin EU nh367-hdf Home1 (44,12) T20456 HP148 Satiated Burdened, Orb F and Bell G exterior. Safe inside shrine just past broken east doorway. Norn moving among peaceful warriors; farlook exact @ before #chat, never bump guards, do not touch chest. Last seen Norn (37,12) not guaranteed. Complete formal quest hand-in then confirm artifact retained. Restore mobility by reducing low-value inventory, prioritize MR/reflection and water crossing next. Do not invoke Orb again without verified cooldown.",
+  "next_action": "Locate Norn via exact farlook, then approach on dry shrine floor and chat. No hostile currently visible; HP full. Preserve artifacts.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4432,6 +4432,12 @@
       "observed_at": "2026-12-22T22:27:54.634Z",
       "turn": 20456,
       "summary": "Home1 return via verified dry path from (58,15), four orcs killed without HP loss; boulder bypass via (46,13), broken door(45,12), shrine(44,12). 148/148, Satiated, Burdened. Native save yes; exact Hardfought EU Ensslin r nh367-hdf launcher verified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T23:00:35.295Z",
+      "turn": 20456,
+      "summary": "G0 verified reconnect and authorized login to original Hardfought EU Ensslin; exact native r nh367-hdf restored, 3.6.7-1 banner, Home1 (44,12) T20456 HP148/148 Pw37 AC−4 XL14 Satiated Burdened, matches CP545."
     }
   ],
   "model_metadata": {
