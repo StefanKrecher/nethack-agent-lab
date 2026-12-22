@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 485,
+  "sequence": 486,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T18:35:31.264Z",
-  "checkpointed_at": "2026-12-22T18:35:31.264Z",
-  "base_revision": "32954120229ccbfc00c815802f157a378bd928d7",
+  "observed_at": "2026-12-22T18:37:19.390Z",
+  "checkpointed_at": "2026-12-22T18:37:19.390Z",
+  "base_revision": "9d664d59855278c7bc77e74a0399be9f5d603ae5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 7,
+    "dungeon_level": 6,
     "max_dungeon_level": 21,
-    "turn": 18390,
-    "x": 38,
-    "y": 10
+    "turn": 18414,
+    "x": 35,
+    "y": 8
   },
   "stats": {
     "hp": 106,
@@ -674,6 +674,18 @@
           "quantity": 1,
           "buc": null,
           "notes": "T18346 picked i, T18349 put in bag."
+        },
+        {
+          "identity": "C-ration",
+          "quantity": 3,
+          "buc": null,
+          "notes": "T18405 from soldier loot, T18406 exact stowed."
+        },
+        {
+          "identity": "K-ration",
+          "quantity": 1,
+          "buc": null,
+          "notes": "T18405 from soldier loot, T18407 exact stowed."
         }
       ]
     },
@@ -1128,9 +1140,9 @@
     {
       "letter": "d",
       "identity": "slime mold",
-      "quantity": 2,
+      "quantity": 0,
       "buc": null,
-      "notes": "T17529 exact 2 slime molds pickup; age/BUC unknown, eat safely only."
+      "notes": "T17529 exact 2 slime molds pickup; age/BUC unknown, eat safely only. | T18408 dropped both old slime molds after replacing with 3 C-rations and 1 K-ration; unencumbered."
     },
     {
       "letter": "f",
@@ -1360,6 +1372,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban bottom D7 T18390–18413: soko4-1 solved, around eastern room via (42,11..13) to (39,16), armor (36,16) exact orcish helm passed; two soldiers encountered at (34,15)/(34,14), isolated kills with Excalibur, no HP harm. Selected 3 C-rations and K-ration from pile, bagged, dropped two old slime molds to regain unencumbered. Up (38,12) exact T18413, arrived D6 (35,8) T18414, map matches soko3-1 origin (24,6). Original hole chain y16 appears filled, locked door original (51,15) now floor. Verify route and actual up (47,10); no push or threat apparent.",
     "Main D8 branch up (64,6)→Sokoban bottom D7 (38,10), exact map matches official NetHack 3.6.7 dat/sokoban.des soko4-1 geometry, origin (32,6). Only spare boulder (35,8) visible, original pit chain already filled (no ^/holes observed), exact up (38,12), no foes. No push needed. Walk verified floor around east and south route; one armor glyph at (36,16) may obstruct parser only, verify farlook and traverse if safe.",
     "Main D8 T18368–89: south corridor (43,10),(43,11) cleared two hobgoblins (one killed, one slow pursuer later left behind), bugbear and hostile gnome; all confirmed individual kills, no HP loss. East path via (44..57,11), Excalibur passive search revealed hidden passage at (58,11); (58,11),(59,11),(60,10),(61,9),(62,9), exact open door (62,8), (62,7),(63,7),(64,6). Exact up staircase, no hostiles visible in room, HP106 AC−6. D8 branch relative location confirmed by #overview (Sokoban level 7).",
     "Main D8 T18341–68: arrived at full health; hill orc and hobgoblin killed one at a time at door (43,8). Loot exact healing, extra healing, full healing; all picked, brief burden, y and i bagged. Additional gnome king, hill orc, 3 bugbears, plains centaur, kobold lord and hobgoblin killed at chokepoint in observed separate fights, no HP loss; Excalibur strong. Restored unencumbered by stowing E/u, OFF reserve lamp M, fire G0, speed f, violet glass k, poly t2; primary J remains off. Javelin b at (43,9) left due burden, v ready. Status HP106 AC−6, no visible moving foe, current (43,9). Distant I markers unchanged.",
@@ -1841,7 +1854,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Navigate solved bottom floor to up (38,12) without pushing, next floor observe actual layout and hole status.",
+  "next_action": "Traverse pre-solved soko3-1 via verified floor path without boulder push; inspect upper floor and prize progress. Food now 3 C +1 K bagged, one lizard ready.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3710,6 +3723,12 @@
       "observed_at": "2026-12-22T18:35:31.264Z",
       "turn": 18390,
       "summary": "Sokoban bottom exact layout soko4-1; no visible trap or hostile, full HP, up stairs (38,12)."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:37:19.390Z",
+      "turn": 18414,
+      "summary": "Actual Soko D6 (35,8), HP106 AC−6, unencumbered, 4 military rations stowed, exact second layout pre-solved."
     }
   ],
   "model_metadata": {
