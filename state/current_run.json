@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 542,
+  "sequence": 543,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T22:23:31.379Z",
-  "checkpointed_at": "2026-12-22T22:23:31.379Z",
-  "base_revision": "ed735fc23ea96bb96d146a4fdcf01674d3e2a271",
+  "observed_at": "2026-12-22T22:24:44.900Z",
+  "checkpointed_at": "2026-12-22T22:24:44.900Z",
+  "base_revision": "527175dd7118d2c4ad651599b28c46bfca0a4887",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "The Quest",
     "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 20428,
-    "x": 13,
+    "turn": 20430,
+    "x": 12,
     "y": 5
   },
   "stats": {
@@ -32,7 +32,7 @@
     "ac": -4,
     "xl": 14,
     "hunger": "satiated",
-    "encumbrance": "unencumbered",
+    "encumbrance": "burdened",
     "gold": 0,
     "wisdom": 16,
     "strength": 25
@@ -57,7 +57,8 @@
     "T14774 AC−6 from +2 hiking boots exact inventory; T14774 #jump prompt, T14776 actual jump x21,16→x23,17, T14777 actual jump back to x21,16; confirms extrinsic jumping. Source apply.c is_valid_jump_pos physical dist²≤9, target visible, path checked; jump uses walk_path/hurtle_jump then nomul(-1), hunger rnd25. Requires unencumbered, Str≥6, hunger>100, no wounded legs/grab/levitation. Not teleport, obstacle/monster can truncate path, no jumping adjacent to unknown danger. Do not equate 1 displayed turn with one action.",
     "T14792 actual apply h cured Conf after booze, confirming useful horn; curse absent by behavior and fresh-drop source. Cure chance not guaranteed first application, always verify. T14874 cursed ordinary +0 leather gloves worn, AC−7; prevents direct corpse contact stoning in applicable handling, not stone resistance. Rings currently locked under cursed gloves, prioritize remove curse; no damage or inability to move.",
     "T15889 D21 actual 'tame warhorse' exact farlook (32,8), following successful carrot throw along clear line from (32,4). Pet provides tactical support but no guaranteed protection; monitor pet identity and actual proximity, impairment, feed and follow behavior.",
-    "T16119 exact 'You have a sad feeling for a moment, then it passes.' Source 3.6.7 mon.c monkilled emits when mdef->mtame !=0 and DEADMONSTER after invisible kill. Only known living pet was the tame warhorse, so its death is confirmed by message and disappearance; specific killer not visible (xorn nearby, inferred, not proof). No currently verified pet support."
+    "T16119 exact 'You have a sad feeling for a moment, then it passes.' Source 3.6.7 mon.c monkilled emits when mdef->mtame !=0 and DEADMONSTER after invisible kill. Only known living pet was the tame warhorse, so its death is confirmed by message and disappearance; specific killer not visible (xorn nearby, inferred, not proof). No currently verified pet support.",
+    "Orb of Fate carried exterior T20430; half physical damage and half spell damage, warning, luck per NetHack 3.6.7 include/artilist.h."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -1428,6 +1429,20 @@
       "quantity": 0,
       "buc": null,
       "notes": "T20417 exact extracted pre-existing KO BATE; same type; BUC unverified. If cursed, levelteleport prompt controllable, choose Quest Home4 positive level4, never 0/negative/random. | T20419–20 consumed for exact controlled entry and evacuation."
+    },
+    {
+      "letter": "F",
+      "identity": "The Orb of Fate",
+      "quantity": 1,
+      "buc": "blessed by source initial spawn; current BUC not formally identified",
+      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive."
+    },
+    {
+      "letter": "G",
+      "identity": "Bell of Opening",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T20430 exact silver bell acquired from Surtur corpse; source quest nemesis guaranteed Bell. Charges not directly identified (do not expend)."
     }
   ],
   "identified_items": [
@@ -1908,6 +1923,7 @@
     "Home5 telepathic observation T20418: inner H at (33,10),(37,10),(32,11),(36,11),(37,11),(32,12),(36,12),(37,12),(39,12),(47,12),(33,13),(45,13); inner a at (37,8),(32,10),(39,10),(38,11),(32,13),(36,13),(37,13),(33,14). No mind-bearing foe seen y15–16. Towel removed T20419, full sight. Source Val-goal raw y12 map x13..21 dry => actual (35..43,16), target (39,16) on dry floor 4 squares S of nominal Surtur and no adjacent detected enemy."
   ],
   "known_risks": [
+    "T20428 third Excalibur strike killed Lord Surtur exact; death narrative. T20430 Orb of Fate F and silver Bell G acquired, hero full HP148, Burdened from weight. No artifact claimed before direct pickup; formal quest return to Norn pending. Keep Orb outside bag for carried effects. No spending bell charges. Use direct positive quest level teleport via Orb #invoke when safe and verify landing; no negative/zero/random target.",
     "T20425 Surtur teleported outside, magic missile and quest taunt. Two precise Excalibur blows T20426/20427, no HP loss, explicit Surtur escapes upstairs. Hero followed exact clear (67,14)→Home4(13,5); Surtur directly W (12,5), exact farlook. Down stair retreat available, no nearby other foes. G2 direct finishing strike conditional on current live frame.",
     "T20419 controlled z landing exact (39,16), no HP loss; explicit Lord Surtur picks up a glass orb and zaps maple wand, magic missile whizzed by twice. E was noncursed and controlled evacuation to exact (60,15) T20420 full HP. Surtur active and armed, both scrolls consumed. No reliable teleport left; prior stairs and dry route retained.",
     "T20419 G7 telepathy-assisted entry plan, two scrolls confirmed, one exact uncursed z, E unknown BUC (source read.c cursed leveltele, control positive quest level). Fixed dry (39,16) validated source; no adjacent minded foe T20418, but traps/changes unknown; teleport fallback safe terrain not guaranteed combat safety. Full HP, no status, no burden. Do not stand on bridge.",
@@ -2184,8 +2200,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "G2 PASS conditional direct attack west once: Lord Surtur exact farlook (12,5) next to hero (13,5) down stair, two Excalibur hits already inflicted T20426–27, then escaped upstairs. Hero HP148 AC−4 displacement regen, no nearby other foes (a far east x36,y7). Surtur speed12 physical max2x20+12 before weapon bonuses, known magic missile wand, no MR/reflection; single west strike and verify; if flee/teleport check new position, don’t step on lava or follow blindly; retreat down stair if HP<110 or plausible severe threat. Collect Orb and Bell promptly on safe floor once confirmed slain.",
+  "objective": "Lord Surtur killed; Orb of Fate and Bell of Opening recovered. Return to Norn to formally complete quest, maintain Orb exterior and secure Bell, restore unencumbered mobility. Then prepare for Medusa/Castle gates, MR/reflection and permanent water crossing.",
+  "next_action": "Stow G Bell safely, keep F Orb exterior. Restore unencumbered by discarding/temporarily stashing low-value spare books/exhausted tools only if needed. Source #invoke Orb level teleport positive Quest 1 (#level display), use from safe dry tile and verify target prompt, actual Home1 arrival. Return to Norn via fixed dry paths only; no new combat or lava/ice exposure unnecessary.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4396,6 +4412,12 @@
       "observed_at": "2026-12-22T22:23:31.379Z",
       "turn": 20428,
       "summary": "Surtur appeared on outside dry court, two Excalibur blows and no HP loss; escaped upstairs. Followed through known stair; now Home4 down (13,5), HP148, exact Lord Surtur W (12,5), other a far east. Source tactics flee/heal stairs verified. No Orb claimed yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T22:24:44.900Z",
+      "turn": 20430,
+      "summary": "You kill Lord Surtur! exact game message and death narrative; three Excalibur hits total, no HP loss. Corpse x12,5 Home4 loot exact glass orb named The Orb of Fate and silver bell, both picked up F/G; Norn return quest narrative. 148/148 HP, Burdened, Satiated."
     }
   ],
   "model_metadata": {
