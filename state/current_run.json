@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 346,
+  "sequence": 347,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T10:40:53.042Z",
-  "checkpointed_at": "2026-12-22T10:40:53.042Z",
-  "base_revision": "e3ff03ba69ff7011cea16bfabe1deb2de0dbdd14",
+  "observed_at": "2026-12-22T10:43:37.781Z",
+  "checkpointed_at": "2026-12-22T10:43:37.781Z",
+  "base_revision": "3fcc2330e40a438bf935999f422c0f1acb9e71c2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,19 +20,19 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 18,
     "max_dungeon_level": 21,
-    "turn": 13814,
+    "turn": 13834,
     "x": 16,
     "y": 4
   },
   "stats": {
-    "hp": 7,
-    "hp_max": 9,
-    "power": 16,
-    "power_max": 16,
-    "ac": 6,
-    "xl": 9,
-    "hunger": "Normal HUD T13605, prayer exactly 'Your stomach feels content'; 3.6.7 pray.c fix TROUBLE_STARVING init_uhunger; large restored reserve. Last prayer began T13602, completed T13605; no repeated prayer until source eligibility later.",
-    "encumbrance": "Overloaded in jellyfish form, original XL9 HP88/88 at T13811; actual monster HD3 not XL.",
+    "hp": 72,
+    "hp_max": 72,
+    "power": 11,
+    "power_max": 11,
+    "ac": -2,
+    "xl": 7,
+    "hunger": "Normal HUD T13834. 3.6.7 polyself.c newman resets nutrition to 500–999; no exact value observed. Last prayer T13605; beware unverified timeout.",
+    "encumbrance": "Unencumbered exact #attributes T13834",
     "gold": 0
   },
   "confirmed_protections": [
@@ -41,34 +41,33 @@
     "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message.",
     "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity.",
     "Extrinsic teleport control: T12182 identify p = uncursed ring of teleport control; T12183 equipped right, T12184 inventory confirms worn and free action still on left. Does not itself enable teleport; no claim it overrides level restrictions or Amulet effects.",
-    "T12764 actual hostile quantum mechanic AD_TLPT activated ring of teleport control; direct target prompt and cursor selection (9,16) yielded exact actual D9 arrival. Does not itself enable initiating teleport or guarantee level restrictions."
+    "T12764 actual hostile quantum mechanic AD_TLPT activated ring of teleport control; direct target prompt and cursor selection (9,16) yielded exact actual D9 arrival. Does not itself enable initiating teleport or guarantee level restrictions.",
+    "Displacement from re-equipped uncursed cloak w T13831, exact message monsters have difficulty pinpointing location. Ring free action and teleport control directly confirmed worn left and right T13834. Source polyself.c adjabil changes level-based intrinsics on newman; XL7 still Valkyrie speed threshold, reverify; prior intrinsic fire/cold, telepathy not shown lost."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [
-    "Involuntary polymorph into jellyfish; original dwarf form and gear recovery emergency. HP drains out of water down to 1 (3.6.7 allmain.c) but ordinary damage to zero rehumanizes unless Unchanging, not known present."
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
       "identity": "long sword",
       "enchantment": 4,
       "buc": null,
-      "quantity": 0,
-      "wear": null,
+      "quantity": 1,
+      "wear": "wielded",
       "skill": "Expert: explicit 'You are now most skilled in long sword.' at T7325",
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending."
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again."
     },
     {
       "letter": "c",
       "identity": "small shield",
       "enchantment": 3,
       "buc": "uncursed",
-      "quantity": 0,
-      "wear": null,
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending."
+      "quantity": 1,
+      "wear": "worn",
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again."
     },
     {
       "letter": "g",
@@ -134,17 +133,17 @@
       "identity": "wand of polymorph (oak appearance)",
       "buc": "uncursed",
       "quantity": 1,
-      "known_charges_spent": 3,
-      "notes": " T12217 altar drop and selective pickup directly established uncursed."
+      "known_charges_spent": 4,
+      "notes": " T12217 altar drop and selective pickup directly established uncursed. | T13824→25 uncursed wand self-polymorph with period, exact 'You feel like a new dwarf!' restored natural form, XL9→7, HP88max→72max; charge spent, remaining unknown. Do not repeat unnecessarily."
     },
     {
       "letter": "l",
       "identity": "bronze plate mail",
       "enchantment": 0,
       "buc": null,
-      "quantity": 0,
-      "wear": null,
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending."
+      "quantity": 1,
+      "wear": "worn",
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again."
     },
     {
       "letter": "d",
@@ -415,10 +414,10 @@
     {
       "letter": "b",
       "identity": "low boots",
-      "quantity": 0,
+      "quantity": 1,
       "buc": "uncursed",
-      "wear": null,
-      "notes": "Exact no-flash altar and uncursed pickup; successfully worn at T8905, AC -2 to -3. | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending.",
+      "wear": "worn",
+      "notes": "Exact no-flash altar and uncursed pickup; successfully worn at T8905, AC -2 to -3. | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again.",
       "enchantment": 0
     },
     {
@@ -470,9 +469,9 @@
       "identity": "cloak of displacement",
       "enchantment": 0,
       "buc": "uncursed",
-      "quantity": 0,
-      "wear": null,
-      "notes": "Verified from bag, worn T11156, AC−2 unchanged. 3.6.7 objects.c displacement MC1 vs oilskin MC2; chosen for physical threat phase, oilskin off and stowed in x for situational protection. | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending."
+      "quantity": 1,
+      "wear": "worn",
+      "notes": "Verified from bag, worn T11156, AC−2 unchanged. 3.6.7 objects.c displacement MC1 vs oilskin MC2; chosen for physical threat phase, oilskin off and stowed in x for situational protection. | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again."
     },
     {
       "letter": "z",
@@ -664,6 +663,7 @@
     }
   ],
   "map_summary": [
+    "D18 northwestern room (16,4) at T13834, actual normal dwarf restored by self polymorph, all gear recovered at exact tile. Trap glyph not visible after trigger (source polymorph trap one-shot); hazardous context, no current foe, heard a door open during last dressing. Avoid x30,15 trapdoor. Return known west to x14,4 then south via corridor x14..11 and up at (12,17); take alternate safe route at x14,3 to avoid walking exact x16,4 again if practical.",
     "D18 (16,4) northwest room polymorph trap T13812, triggered unexpectedly while retracing known path, form jellyfish, all gear dropped here. D18 southern (14,19) dead-end 5 searches nothing; east from (14,17) through # x24,17 then (24,18) door x25,18 lockpicked and opened. Empty room x26..39 y17..19; search at (30,17) revealed north secret door (30,16) directly adjacent historical trapdoor (30,15): avoid. No actual down found. Returned via stair region and known northern corridor. T13814 no visible hostile. Probing wand dropped (11,13).",
     "D17 direct safe shortcut T13646–57: from ordinary up room (9,17) move W/NW around gray ooze and group, cardinal onto x5,15 doorway, north (5,14),(5,13), E y13 x6–16, N (16,12) ordinary doorway and (16,11). Connected to known west-middle room. North route (19,7) blocked by actual ettin (18,6), avoided; east from (22,11) via x31,11→x31,9→x45,9 ordinary doorway. Both rings (46,9),(46,12) exact duplicates free action, left. Gold133 (48,12) collected and stowed, existing 314→447. South (49,13)→(49,14)→x36,14→(36,15) doorless→(36,18) exact down. D18 arrival (12,17) T13707 HP88 and no visible monster. Old Q/Y/gray ooze/ettin remain alive.",
     "Main D17 Rogue T13633 native save at ordinary up (9,17), exact dust Elbereth T13632, HP88/88, normal hunger, *0, 314 bagged, lamp OFF. Gray ooze last (7,16) with light, unknown QQ/YY east group last (16,16),(15,17),(17,17),(18,17), : distant. P not slain, no fight. Save verified signed-in Ensslin launcher exact Resume last save [nh367-hdf]. D16 down (59,6) reopened clear; cockatrice killed and knife recovered. D15 lower route and northern loop traversed, large box at (24,11) now empty, east door (25,11) locked but separate opening (25,9) allowed leocrotta. D15 last prayer T13602–05 successful.",
@@ -819,6 +819,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "EMERGENCY RESOLVED T13834: #attributes exact level7 dwarven Valkyrie, lawful, XP964, HP72/72, Pw11/11, AC−2, expert long sword, unencumbered; all gear and bag recovered, 25 items exact bag, worn rings both. Loss 2 experience levels and 16 maximum HP (newman), no equipment lost. Heard distant door open during dressing. Avoid repeat polymorph trap via search in unfamiliar and revisited dark areas; former trap appears consumed, do not claim guarantees on unknown traps. No MR/reflection/poison resistance and now weaker HP/XL; prioritize safe lower-level development, no deep advancement.",
     "CRITICAL T13814 involuntary jellyfish HP7/9, AC6, overloaded, no effective armor/weapon, gear dropped (16,4), lamp still lit, no other actual visible monster. Recover via source-validated action, not blind wait or premature prayer. Prayer last T13605; pray.c major trouble requires hidden timeout<=200, not guaranteed. Zap requires manageable load; consider temporarily dropping bag on same gear tile and one careful self-polymorph only if safer than alternatives. Original form HP88/88 T13811.",
     "D18 ordinary up (12,17) T13707 HP88/88, normal hunger, no local visible foe. Potion !(11,13) untested, room x11–14 y12–17, north doorway (11,11) and south exit (14,18) visible, historical map. D17 major shortcut found x5,15 doorway→x5,13→x16,13→x16,12 middle room, avoids group. D17 Q probe T13637 hit2 no teleport, do not repeat with same Q; back to ward, fled group; Ettin (18,6) high physical max34 plus weapon, avoided. No new PR/MR/reflection or reliable initiating escape. Gold447 bagged. Lantern ON since T13634. Last prayer T13605.",
     "D17 Rogue native save T13633 actual regular up (9,17), exact Elbereth T13632 after two malformed dust attempts; not assumed durable after save. Full HP88/88, normal hunger, AC−2 Xp9, unencumbered, *0 loose,314 bagged. Lantern o OFF T13633 exact. P(7,16) exact gray ooze speed1 rust bite2d8, M1_ACID, out of sight when lantern off, not killed. Q glyphs (16,16),(15,17), Y(17,17),(18,17) approaching but not individually identified yet, nearest6 at native save. : (30,4) stale. No PR/MR/reflection or reliable initiating escape. Last prayer T13605 successful, don't repeat prematurely. Preserve existing save, verify live state on restore, no blind melee/crowd. 3 lizards, knife u recovered, violet gem C, unknown BUC scrolls/rings/gloves bagged.",
@@ -929,7 +930,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Emergency: verify inventory and source; restore normal form, reclaim equipment and re-equip before any further exploration. Avoid intentional exposure, risky prayer without eligibility, trapdoor, and untended turns.",
+  "next_action": "Reverify normal form after closing attributes. Reassess G1/G3: XL7 HP72, no MR/reflection/poison or robust escape; retreat to safer depth, obtain food/defensive upgrades and XP prior to deeper progress. Search at room edges and uncertain trap tiles; do not assume past route safe. Preserve current character.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1964,6 +1965,12 @@
       "observed_at": "2026-12-22T10:40:53.042Z",
       "turn": 13814,
       "summary": "T13718–13811 safe exploration full HP; (14,19) dead end; x24,18 east door lockpick success, empty room; secret door at (30,16) found using four searches from (30,17), avoid trapdoor (30,15). Returned via north route; T13812 exact 'You step onto a polymorph trap! ... You turn into a jellyfish!' Armor fell, cloak shrank off, shield helm boots weapon dropped, exact overloaded at (16,4), T13814 7/9 HP AC6 HD3. Inventory direct i shows knife, 2 apples, carrot, 3 lizards, free action left tentacle and teleport control right tentacle, cancellation0:0, light0:14, uncursed polymorph wand, bag containing25 items, mirror, whistle, lit lantern, lockpick, marker, towel, violet gem. No visible other monsters."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T10:43:37.781Z",
+      "turn": 13834,
+      "summary": "T13822 dropped bag x on own gear pile; still Overtaxed HP4/9. T13824 selected exact multiple drop (knife, 2 apples, carrot, 3 lizards, cancellation0:0, light0:14, mirror, whistle, lit lantern, lockpick, marker, towel, violet gem); final unencumbered HP4/9, retained worn r/p and uncursed poly wand t. T13825 z,t,. verified 'You feel like a new dwarf!' HP72/72, Pw11/11, AC10 XL7. Pickup menu exact 20 items, all owned, recovered all; weapon a, shield c, plate l, cloak w, boots b, helmet g restored individually T13826–34. Inventory exact all original gear worn/wielded, bag25, 3 lizards, both rings, lit lantern, uncursed poly wand, no probing (left earlier). #attributes T13834 exact lawful level7 dwarven Valkyrie, XP964, all72 HP and11 Pw, AC−2, unencumbered, expert long sword, autopickup off. No local monsters; heard distant door open. Source 3.6.7 pray.c major trouble prayer time <=200 uncertain after T13605; chose polyself with full original HP, Con18, avoid blind prayer. polyself.c newman preserves HP fraction but alters XL, max HP, Pw, nutrition. No targeted hidden game data used."
     }
   ],
   "model_metadata": {
