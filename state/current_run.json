@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 437,
+  "sequence": 438,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T16:49:28.154Z",
-  "checkpointed_at": "2026-12-22T16:49:28.154Z",
-  "base_revision": "3a1751a58ff1fff1ec0388e75bc8b9a83183e238",
+  "observed_at": "2026-12-22T16:51:34.818Z",
+  "checkpointed_at": "2026-12-22T16:51:34.818Z",
+  "base_revision": "25ca96c148534a7cc49a9fb1869739aae9434af0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 8,
+    "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 17242,
-    "x": 63,
-    "y": 10
+    "turn": 17254,
+    "x": 62,
+    "y": 7
   },
   "stats": {
     "hp": 106,
@@ -1163,6 +1163,7 @@
     }
   ],
   "map_summary": [
+    "D8 Mines4 up (63,10) -> via (62,10),(61,10),(60,9), quasit followed and adjacent (61,10) exact one +6 sword strike kill T17245, HP106 unchanged. Peaceful Green-elf exact at (57,12), avoided, peaceful dwarf near (57,16) exact; route west from (60,9) via (59,9),(58,10),(57,10),(56,11), x56 y12–15, (55,16),(56,17),(56,18) exact down. D9 Mines5 arrived (62,7) T17254, HP106 AC-6 St25, normal hunger, no obvious traps on current tile; adjacent G UNKNOWN (61,7) and several distant G/h. Identify before any move, do not attack peaceful. Down not yet visible.",
     "Minetown D7 actual down (64,4) exact look T17241. Safe eastern route from temple via (49,17),(49,15),(50,14)..(57,14),(58,13)..(58,8),(59,7),(60,7),(61,6),(62,5),(63,4),(64,4) bypassed gray ooze and peaceful residents. Gray ooze exact T17228 'oozes under the door', never assume doors contain ooze. D8 Mines4 arrival (63,10) at T17242, HP106 AC-6 St25; surroundings lit, nearby i at approx (64,13) UNKNOWN, distant h west approx (46,14); down visible southern room around (56,18), exact validate. Return via current upstairs and eastern Minetown route.",
     "Minetown T17172 exact farlook on stationary a(43,7): statue of giant beetle, not hostile ant. Shop Annootok door(44,8) exact welcome, peaceful owner; 44,6 scroll READ ME now bought for400, no debt; stock banded120, visored helmet89 (unknown type, no blind wear), tin7, cursed bubbly200, booze67. Unwanted stock left. Gray ooze P exact (47,11) T17180/87, avoid rust/corrode melee. Peaceful white unicorn at (51,9) T17180, possible gem gifts once verified. Ymla hardware entrance (39,9) open, peaceful owner, key13 + lamp13 + whistle13 all fully paid. Actual helmet/armor remains intact, T17198 x37,y10.",
     "Minetown D7 temple fallback (56,16) permanent engraved Elbereth T17163 digging; (55,16) fire-burned Elbereth exact T17165; both actual direct #look. (56,18) earlier dust ward. Current (55,16), HP106 AC-6 St25.",
@@ -1385,6 +1386,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D8 G2 quasit source speed15, claw dex drain and bite, high HP, known PR and +6 sword with power gloves. Attempted avoidance then when i adjacent one checked strike exact kill, no damage/stat loss. Green-elf exact peaceful, dwarf peaceful, never attacked. D9 immediate G unknown; no action except read before assessment. G3 ordinary layer, native escape via up.",
     "G3 PASS ordinary level below Minetown, exact down, full HP, normal hunger, unencumbered, food D, healing z, horn h, light J/M verified, 2 rings and gauntlets of power. Arrival G2 UNKNOWN i glyph ~3 tiles, identify immediately before approach; distant h unknown, do not attack peaceful. No new movement before threat assessment.",
     "T17223 new READ ME/key/lamp/whistle all exact uncursed BUC. New lamp J works on/off, primary, M also tested working reserve; no guaranteed fuel count. K ordinary tin duplicate, bagged. Skeleton key I ready; no locks manipulated in town. Known food ration D outside, pancake w and lizard A available, no hunger. Prepare for ordinary Mines below Minetown with verified route and safe return. No MR/reflection/drain resistance; special Catacombs vamp hazards require G7, do not treat lower mine as automatic.",
     "T17198 no unpaid items. READ ME price300 class includes punishment; do not blind read. Lamp J unknown fuel/BUC, M working. Whistle K unknown tin/magic; safe BUC apply away from merchants. Gray ooze (47,11) can erode gear, avoid; a was statue, not monster. Watchman/gnomes peaceful, no theft or fountain use in town.",
@@ -1572,7 +1574,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, Minetown food and BUC logistics, acquire reliable recovery, curse removal, water crossing, MR/reflection before dangerous special levels.",
-  "next_action": "Identify nearby i on actual frame and assess source 3.6.7 speed/passive and ranged options; avoid or repel if safe. Navigate cautiously toward actual down if readiness holds, collect valuable safe loot only, note trap/return. No optional Mines End entry without G7. Current up known at (63,10).",
+  "next_action": "Observe and identify adjacent G at (61,7) and any new G/h, locate actual down stair using safe exploration, avoid peaceful targets and traps. If Mines End identified, apply G7 source mines.des; note Catacombs vamp/levelport hazards. No blind moves.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3153,6 +3155,12 @@
       "observed_at": "2026-12-22T16:49:28.154Z",
       "turn": 17242,
       "summary": "Actual Minetown down (64,4), G3 safe readiness. Arrived D8 Mines4 (63,10) HP106/106 AC−6 St25 XL9, normal hunger, unencumbered, i nearby/distant h unknown. No pet or other active instance."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T16:51:34.818Z",
+      "turn": 17254,
+      "summary": "D8 quasit exact one sword kill T17245, no damage after controlled approach; peaceful Green-elf and dwarf avoided. Exact down at (56,18) and D9 arrival at (62,7) T17254 HP106 AC-6 St25. Fresh adjacent G uncertain, evaluate before input."
     }
   ],
   "model_metadata": {
