@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 290,
+  "sequence": 291,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T07:38:22.942Z",
-  "checkpointed_at": "2026-12-22T07:38:22.942Z",
-  "base_revision": "605e15563e803bab8e0aa6a1efaa9c531449bb5e",
+  "observed_at": "2026-12-22T07:42:11.302Z",
+  "checkpointed_at": "2026-12-22T07:42:11.302Z",
+  "base_revision": "68a00766b630f29b3c6e3c4605677b219e054b0f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 12148,
-    "x": 9,
-    "y": 14
+    "turn": 12181,
+    "x": 29,
+    "y": 11
   },
   "stats": {
     "hp": 88,
@@ -32,8 +32,8 @@
     "ac": -2,
     "xl": 9,
     "hunger": "normal; Hungry T11980, safely retrieved and fully consumed one bagged food ration T11985, normal status thereafter. One additional ration and 13 apples in bag; 7 carrots carried.",
-    "encumbrance": "unburdened confirmed after ration",
-    "gold": 0
+    "encumbrance": "unburdened confirmed upon selling exhausted lantern",
+    "gold": 117
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
@@ -137,13 +137,6 @@
       "wear": "worn"
     },
     {
-      "letter": "y",
-      "identity": "poisoned dart",
-      "buc": null,
-      "quantity": 1,
-      "notes": "Reserve for actual emergency; lawful alignment consequences of poison, no routine use."
-    },
-    {
       "letter": "d",
       "identity": "magic marker",
       "buc": "uncursed",
@@ -157,18 +150,13 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
           "quantity": 7,
           "buc": null,
           "notes": "Owned seven candles paid to Izchak for 91; unlit and stored for invocation. Still need Candelabrum, Bell, Book, other readiness."
-        },
-        {
-          "identity": "gold pieces",
-          "quantity": 192,
-          "notes": "Prior 94 stowed T9506 and exact additional 98 T11510, $0 HUD. No open bill or withdrawal logged."
         },
         {
           "identity": null,
@@ -224,7 +212,7 @@
         },
         {
           "identity": "food ration",
-          "quantity": 2,
+          "quantity": 1,
           "buc": null,
           "prior_letter": "F",
           "notes": "Exact put 3 food rations into bag T9768."
@@ -350,14 +338,6 @@
       "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item."
     },
     {
-      "letter": "m",
-      "identity": "brass lantern",
-      "quantity": 1,
-      "buc": null,
-      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame. Confirmed off via 'Your lamp is now off.' T11639 after reserve M verified off. Active protection was preserved, no tick of lantern burn while unlit. At most ~28 displayed turns consumed after last dim warning before switched off; if 50 warning, roughly ~21 turns left; exact fuel unknown. Relit T11704 (exact lantern/lamp on response tied to m) and active, actual old dim warning margin unknown. Confirmed lit again T11704, turned off at T11714 to preserve unknown remaining fuel, e lit. Relit with exact on T11743, e off T11744. Active on D18 arrival. Dim exact T11753; brass wording can be ambiguous 150/100/50/25 (see timeout.c), inferred interval from prior warning roughly 50 active burns but treat as low and replenish soon. Actual 'Your lantern has run out of power.' at T11853 exact; unlit and operationally empty. Only use after a legitimate verified refill.",
-      "fuel": 0
-    },
-    {
       "letter": "w",
       "identity": "cloak of displacement",
       "enchantment": 0,
@@ -379,17 +359,9 @@
       "identity": "wand of cancellation",
       "buc": "uncursed (fully identified, exact no cursed/blessed prefix, 3.6.7 objnam.c L955-985)",
       "quantity": 1,
-      "charges": 4,
-      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly. T11589 one verified directional zap toward Q via one confirmed direction prompt, no returned effect text, 5 remaining by count pending inventory read. Not assumed neutralized. T11632 second aimed cancellation from (64,11) east along x65 clear toward lone identified MR0 pit viper at (66,11). Inventory direct shows (0:4). No ambiguity in charge; poison suppression consistent with source and observed normal bites, no explicit effect text.",
+      "charges": 3,
+      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly. T11589 one verified directional zap toward Q via one confirmed direction prompt, no returned effect text, 5 remaining by count pending inventory read. Not assumed neutralized. T11632 second aimed cancellation from (64,11) east along x65 clear toward lone identified MR0 pit viper at (66,11). Inventory direct shows (0:4). No ambiguity in charge; poison suppression consistent with source and observed normal bites, no explicit effect text. T12085 used toward isolated monkey; direct inventory now (0:3).",
       "recharges": 0
-    },
-    {
-      "letter": "o",
-      "appearance": "LOREM IPSUM",
-      "identity": "scroll of light",
-      "buc": null,
-      "quantity": 0,
-      "notes": "T11842 D18 (31,6) exact picked labeled scroll. D14 Glenbeigh exact quoted LOREM IPSUM prices 67/89 consistent same base50; 3.6.7 objects.c light is unique generated scroll base50, pricing inference high not formal identification until read. BUC unknown; cursed light scroll darkens. Not yet read. Consumed at (30,6) D18 T11855; exact 'A lit field surrounds you!' in normal sight, no new effect adverse. D18 area now lit, no portable light gained."
     },
     {
       "letter": "s",
@@ -399,21 +371,26 @@
       "notes": "T11906 exact pickup D21 (47,18) after giant ant kill, intact and no burden. Unread. Choose strategic capability such as likely useful potion/ring after threats cleared; do not casually equip or use unverified magic."
     },
     {
-      "letter": "e",
-      "identity": "lamp (type not formally identified)",
-      "appearance": "lamp",
-      "fuel": 0,
-      "buc": null,
-      "quantity": 0,
-      "notes": "Empty; deliberately dropped D21 (45,19) T11913, not carried."
-    },
-    {
       "letter": "M",
       "identity": "lamp (type not formally identified)",
       "appearance": "lamp",
       "buc": null,
       "quantity": 1,
       "notes": "The tested reserve M again external after verified extraction T11914, unlit. Estimated ~8 fuel ticks, previous T11705 turn off. Only portable light known usable. Kept apart from i cancellation as appropriate; no wand put in bag."
+    },
+    {
+      "letter": "o",
+      "identity": "brass lantern",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold."
+    },
+    {
+      "letter": "e",
+      "identity": "candles",
+      "quantity": 5,
+      "buc": null,
+      "notes": "Five separately carried spare candles paid to Izchak 65 T12175; no longer unpaid; do not confuse with seven invocation candles bagged. Actual type and remaining fuel unverified."
     }
   ],
   "identified_items": [
@@ -626,6 +603,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Light bottleneck materially improved: new o lantern verified on/off, five spare candles outside bag. No tested exact fuel count; use only in darkness. Old m empty sold for 6, e newly candles not old dropped lamp. Avoid unnecessary cursed wand use. Current shop no debt, BUC on new light unknown.",
     "T12085 poisoned dart used against monkey: exact lawful alignment warning. Preventive rule: no discretionary poisoned weapons for lawful hero, even when individual damage benefits seem high; check alignment prior to special quest. Dart spent, not presumed recoverable. Cancellation i exact 0:3 after one use. Dust 'EXbereth' at Mine1 (47,16) malformed, not protection.",
     "D19 hidden level teleport trap (21,3) proved active. Forced ascent to D5, no harm. No current visible hostile, but no guarantee on rest of shallow level. D5 fountain on (40,17), avoid voluntary use. Preserve lamp M pending secure access to durable light.",
     "D19 presently dark, tiny local visible patch, unknown global level layout. No durable light; preserve M for specific need. D20 iron piercer alive last (9,3), avoided; unidentified potion and ring left behind. No claim protected from all ceiling attacks.",
@@ -685,8 +663,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Use the involuntary return to D5 as a preparation opportunity: secure sustainable light, poison protection, reliable escape and other kit before returning to depth.",
-  "next_action": "Minetown (9,14), HP88/88, up known underfoot, no current foe seen. Revisit Izchak from safe north-west route and verified south doorway (30,14) while avoiding earlier western quasit and shopkeeper/guards. Survey his current lighting goods before spending 192 bagged gold. Seek tool/armor upgrades, poison/MR/reflection/escape, prioritize sustainable light. No blind use of cursed light wand.",
+  "objective": "Sustainable light secured; use Minetown to identify high-value unknowns and improve poison/escape/defensive readiness before return to main dungeon.",
+  "next_action": "Inside Izchak at (29,11), HP88/88, peaceful Izchak, no debt, 117 loose gold. Newly tested o brass lantern OFF, five spare paid candles e outside seven invocation candles in bag. M reserve low. Read identify scroll s only in safe clear setting after weighing BUC and prioritize unknown uncursed silver ring p; consider extracting and BUC-checking moonstone ring and potions via neutral altar. Explore useful shop opportunities without overspending, repair encumbrance, consider prayer/alignment history. Do not use any poisoned weapon routinely.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1385,6 +1363,12 @@
       "observed_at": "2026-12-22T07:38:22.942Z",
       "turn": 12148,
       "summary": "Mine2 actual T12118 up (12,19), identified G(16,19) peaceful. Bypassed known sleeping-gas trap (15,19) along row18; gnome stepped onto it and fell asleep at T12126, hero unharmed. North route x21,18 to x22,8 and east via (33,8) to (37,7), all new G individually confirmed peaceful by farlook, including final lord east; no attacks, status or HP loss. Actual stair (37,6) exact look and single descent; reached Minetown (9,14) T12148 HP88/88, XL9, AC−2, normal status, no local hostile visible. Same Attempt 24."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T07:42:11.302Z",
+      "turn": 12181,
+      "summary": "Minetown returned via north path from up (9,14), verified peaceful gnomes and green mold, no wrong-target hits or damage; T12158 actual wisdom increase Wi13. Found multiple @ glyphs in town and corrected parser to require live cursor position plus map hero glyph instead of last @, identified peaceful Izchak and watchman. T12171 exact Izchak welcome via south open door (30,14). At (29,12) five candles quoted 65; exact bag 192 gold withdrawn and paid, $127. At (29,11) brass lantern quoted 16; safely accepted temporary Burdened in shop, exact paid $111, o acquired. T12179 exact lamp on, T12180 off. Sold verified old depleted brass lantern m for 6, $117 and explicit unencumbered T12181. Inventory verified e 5 candles, M lamp, o brass lantern, x bag 11 items, p silver ring uncursed and s identify. No debt, no HP harm, no game action after verification before checkpoint."
     }
   ],
   "model_metadata": {
