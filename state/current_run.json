@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 238,
+  "sequence": 239,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:20:00.719Z",
-  "checkpointed_at": "2026-12-22T01:20:00.719Z",
-  "base_revision": "a6b6753edecac46f594626f51cf7ef65fed3c90b",
+  "observed_at": "2026-12-22T01:21:17.995Z",
+  "checkpointed_at": "2026-12-22T01:21:17.995Z",
+  "base_revision": "8db2dc340c1eb302ba9a59fde1cdc22ed859a7f8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 15,
-    "turn": 10962,
-    "x": 5,
-    "y": 15
+    "turn": 10972,
+    "x": 10,
+    "y": 9
   },
   "stats": {
     "hp": 79,
@@ -31,7 +31,7 @@
     "power_max": 12,
     "ac": -2,
     "xl": 8,
-    "hunger": "Hungry displayed T10956; D14 landing clear; provisions not yet used",
+    "hunger": "normal; one outside carrot consumed T10963, initial rotten-food message but no status or damage",
     "encumbrance": "unburdened confirmed after dropping spent slow wand",
     "gold": 142
   },
@@ -368,7 +368,7 @@
     {
       "letter": "v",
       "identity": "carrot",
-      "quantity": 9,
+      "quantity": 8,
       "buc": null,
       "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food."
     },
@@ -379,7 +379,7 @@
       "quantity": 1,
       "buc": null,
       "charges": null,
-      "notes": "Acquired from ghost's recovered D12 cache, explicit inventory T9767. Kept outside bag; no use or identity inferred."
+      "notes": "Acquired from ghost's recovered D12 cache, explicit inventory T9767. Kept outside bag; no use or identity inferred. G4 FAIL after source check: unknown BUC/capacity, bones may be cursed; some initial wand classes have 15 charges (mkobj.c). On attempted engrave charge removed then rare backfire, read.c wand_explode can produce 16d6 (max96) for normally high-charge types, not bounded below current HP79. Unused, no power/identity assumed."
     },
     {
       "letter": "i",
@@ -572,7 +572,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "D14 (5,15) safe room. Verify no follower before consuming known ready carrot or counted ration from bag. Without pet, do NOT re-enter contested D15 just to reclaim its gear. Build confirmed emergency control, defenses and/or a new ally; explore legitimate D14 shop leads or return to better preparation area. Keep original character, 79/79 HP. Record loss and learn from slow high-damage enemy attacking the pet; don't assume survival of ally because player unhurt.",
+  "next_action": "D14 junction (10,9), 79HP and normal hunger, exact Elbereth dust. Don't use unknown bones wand G until positive BUC or otherwise proven safe. Explore genuine uncharted D14 shop leads rather than returning to contested D15; check maps and verifiable escape improvements. Do not rely on any ally, previous horse died.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -959,6 +959,12 @@
       "observed_at": "2026-12-22T01:20:00.719Z",
       "turn": 10962,
       "summary": "G6 D15 western boulder moved from (58,9) to (50,9) with individual reactions; when blocked by unseen creature stopped and used reversible stationary towel telepathy, confirmed hill orc and later clear destination before new push. Opened side corridor at (51,10); killed lizard and two hill orcs, no damage to Ensslin. Giant zombie verified via direct farlook (53,12) and chased toward (51,10). Confirmed tame swap put horse between player and zombie; one support strike hit but exact at T10953 two giant-zombie hits on horse then 'The saddled warhorse is killed!' This disproves assumption that pet tanking was safe solely because zombie is slow, despite known two 2d8 claws. Player withdrew immediately with no damage, Hungry developed, cat and giant stayed behind visible corridors. Took verified D15 up at (62,6) after creating space; actual D14 (5,15), clear arrival. Attempt 24 alive, no ascension. No subsequent turn before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:21:17.995Z",
+      "turn": 10972,
+      "summary": "Ate one accessible known carrot T10963, hunger cleared, no damage/condition. At quiet known D14 junction (10,9) reached with full HP, verified actual dust Elbereth by read-back. Considered engraving test of retained unknown curved bones wand G but withheld before item use: 3.6.7 engrave.c consumes charge then may invoke read.c wand_explode for cursed wand; mkobj.c nondir wands can start at 15 charges, giving ordinary 16d6 max96 after one charge, enough to die at 79. G4 FAIL without BUC proof. No unidentified wand charge consumed."
     }
   ],
   "model_metadata": {
