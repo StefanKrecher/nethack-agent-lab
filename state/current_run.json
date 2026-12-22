@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 536,
+  "sequence": 537,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T22:06:10.333Z",
-  "checkpointed_at": "2026-12-22T22:06:10.333Z",
-  "base_revision": "de8ec58ed89d5b532ff398ac36a0c425e24748b5",
+  "observed_at": "2026-12-22T22:06:53.144Z",
+  "checkpointed_at": "2026-12-22T22:06:53.144Z",
+  "base_revision": "a30c019d54d31d4b29bb7899e79523f1ab584135",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 20306,
-    "x": 13,
-    "y": 5
+    "turn": 20307,
+    "x": 67,
+    "y": 14
   },
   "stats": {
     "hp": 148,
@@ -1836,7 +1836,8 @@
     "Home3 Val-loca: up (68,20); arrival and southern route across wide ice; verified dry (62,19/20),(56..51,19),(52,18); blessed Lev allowed y19 west x51→20, west rim (18..20,11..18) cleared many ants and fire/hill giants, west entrance via (19,11)→(20,12), center dry row12 at down (40,12). 6 H clustered east x50..55,y15..16. Source dat/Valkyrie.des potential titan; don't fight unknown H. Actual native save at center down stair.",
     "Home4 Val-filb: up (34,4) and down (13,5), initial visible lava background } with winding dry corridors, H near NW and SW; no lava crossing without verified protection.",
     "Home4: landmine (35,6) converted to pit T20230; after recovery, three fire giants killed near it (T20269). Fire trap (35,3) discovered. Exact burned Elbereth (36,5) T20281. Dry path around pit via (36,6),(35,7),(34,7)… to down(13,5).",
-    "Home4 route from ward (36,5) via (37,6),(36,7),(35..30,7),(29,6),(28,5),(27,4),(26,4),(25,5) then west along y5 to (13,5) staircase down, no HP loss; yellow light neutralized by towel and stationary waiting."
+    "Home4 route from ward (36,5) via (37,6),(36,7),(35..30,7),(29,6),(28,5),(27,4),(26,4),(25,5) then west along y5 to (13,5) staircase down, no HP loss; yellow light neutralized by towel and stationary waiting.",
+    "Home5 Val-goal: up (67,14) exact arrival; source offset +22,+4 from raw STAIRS(45,10). Initial visible outer dry area x51..67 y14 and south/east, moat } and fortress east wall x47..48, central bridge/Orb not yet observed."
   ],
   "known_risks": [
     "T20230 landmine at (35,6) caused HP139 and wounded legs/Burdened; climbed out T20234, exact legs recovered T20270 Dx18 weight normal. Three fire giants killed T20269, fire wand rays no HP loss but shield and displacement cloak thoroughly burnt; AC−4. Loot 4 rations bagged, 1 exterior, new unknown purple-red potion bagged, fire wand r tested burned Elbereth with one charge (remaining unknown).",
@@ -2111,7 +2112,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "G3/G7 PASS for entry to Val-goal only: full HP148, fast, regeneration, displaced, +6 Expert Excalibur, fire/poison resist, 5 rations total, lizard and cancellation external. Known return stair (13,5), known dry route to Home4 up (34,4). Lev absent, no MR/reflection/heal; abort optional contact if titan or unmanageable multiple H. Goal source Val-goal lava moat, southern bridge usually open, northern random; observe arrival before move, no standing on bridge while enemies can alter it. Surtur LVL15 speed12 MR50, two 2d10 weapon and claw AD_SAMU2d6, no spell attack, fire/stone resist; prefer lure onto dry outer ground, avoid aligned projectiles, single actions and retreat if HP<110 or plausible two actions lethal. Orb gives carried half physical/spell damage/warning/luck, #invoke level teleport; retrieve immediately once safe.",
+  "next_action": "Val-goal arrival on verified up stair (67,14), full HP. Offset +22,+4 from source confirmed; fortress east wall x47–48, Orb/Surtur nominal (39,12), southern drawbridge nominal (39,18), actual bridge must be observed. Explore dry east outer area (row14 x51–67), avoid } and walls, identify any H before approach. Clear isolated giants; Surtur can teleport, keep exit via up stair. No optional bridge crossing until actual state and projectile lines clear. Assume no reliable MR, no fire wand remaining charge until proven. Abort titan or critical multiple threats; preserve character.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4286,6 +4287,12 @@
       "observed_at": "2026-12-22T22:06:10.333Z",
       "turn": 20306,
       "summary": "Home4 G2 yellow light (21,6) exact farlook; towel on, waited stationary, exact 'It explodes! You seem unaffected by it', removed and returned sight. Dry direct path complete to down (13,5) full HP148, AC−4, no burden/ailment. G7 source Val-goal/monst.c/dbridge.c reviewed; entry conditional on safe arrival and retreat, not bridge crossing."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T22:06:53.144Z",
+      "turn": 20307,
+      "summary": "Home5 arrival after explicit lair of Lord Surtur text. Exact (67,14) up stair, HP148/148 AC−4 XL14, no burden/ailment, no visible hostile initially. G7 conditional entry succeeded."
     }
   ],
   "model_metadata": {
