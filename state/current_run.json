@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 265,
+  "sequence": 266,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:19:14.882Z",
-  "checkpointed_at": "2026-12-22T02:19:14.882Z",
-  "base_revision": "88d4895b1bd1c6ac517273dc9fa786be4c5260ed",
+  "observed_at": "2026-12-22T02:20:25.194Z",
+  "checkpointed_at": "2026-12-22T02:20:25.194Z",
+  "base_revision": "48df9c5ca181d9f8c7fa42de76f55ab764c7f6be",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11597,
-    "x": 54,
+    "turn": 11610,
+    "x": 67,
     "y": 17
   },
   "stats": {
-    "hp": 87,
+    "hp": 88,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -361,7 +361,7 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen."
+      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame."
     },
     {
       "letter": "w",
@@ -460,6 +460,7 @@
     }
   ],
   "map_summary": [
+    "D17 after teleport full HP recovered. Direct y17 east route to x64 apparent dead-end; two checked searches gave exact 'You find a hidden passage.' and new # (65,17). Followed to (67,17); first observed lantern getting dim on this window, no current foe, path west back to (54,17) mapped and east (68,17) with turn at (68,16). No full exit or next staircase may be assumed.",
     "D17 actual single Q claw triggered uncontrolled teleport from (7,16) to (54,17) T11597; exact 'Your position suddenly seems very uncertain!' and HP88→87. Same level, narrow dark #@# horizontal, no visible creature, unexplored around anchor. Old south-west up now remote. Q took one sword hit but survives, previously targeted cancellation did not yield observed prevention; do not assume why.",
     "D17 entrance room actually extends farther west (x3…22 confirmed y16/17) and (5,15) '+' farlook exact doorway, not closed door. Q, ape, and distinct carnivorous ape verified; at (9,17) exact dust Elbereth repelled all three across separate observed messages, later scuffed. A second exact ward at (7,16) later scuffed too. Used known cancellation i once (9,16) west toward known Q three away, no outcome text, do not assume cancel. Current (7,16), Q (6,16) sole adjacent, Y x4,16 and x5,17, full HP. Dagger floor (5,16) not acquired. Stay away from multi-foe proximity.",
     "D17 entry room observed x6–22,y16–17; Rogue stairs use % (up at x9,y17, exact look). Room east wall x23, no secret found from x22,17 in 10 attempted searches or northern x14,x11,y16 bounded so far. Distinct enemies outside west visible by infravision first around T11578: Q quantum mechanic at (5,16), Y ape at (5,15). Farlook x6,16 says floor of a room despite blank on actual rendering. No loot, no branch progress elsewhere. Verified loading and no apparent harm.",
@@ -623,7 +624,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D17 unplanned teleport to dark horizontal corridor (54,17), exact HP87/88, no visible nearby enemy/status, no map exit established. G8 holds blind followup; verify adjacent actual # east/west (53,17 and 55,17) and current threats, develop reversible one-step map from this anchor. Original up (9,17) now remote, Q and two Y still alive in original room and ward scuffed. Do not equate previous cancellation zap with success. Neither old ward nor staircase is current retreat.",
+  "next_action": "D17 (67,17) HP88, exact lantern dim warning at T11610. Source 3.6.7 timeout.c same phrase at 150/100/50, safest assume at most 50 turns for planning until proven otherwise; no more aimless searches. Explore one short clear bend N around x68 only toward useful light/room, recover verified reserve oil lamp from bag in safe terrain soon. Move back via long y17 east–west confirmed corridor if needed; no new descent with no dependable light. Known old lamp described inside bag e.g. one turned off during pre-D14 replacement at known near-depletion, another older M with unknown fuel; carry if possible, don't assume reliable and don't use a wrong item. Keep cancellation wand outside bag.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1172,6 +1173,12 @@
       "observed_at": "2026-12-22T02:19:14.882Z",
       "turn": 11597,
       "summary": "At full HP in known ground, Q alone adjacent and apes farther away, one documented G2 sword strike from (7,16), no long command. Exact hit followed by actual Q hit and 'Your position suddenly seems very uncertain!' Player moved in same D17 to (54,17), HP87, no trouble status displaying, no visible monster in immediate radius. No further turn. Cancellation previously used once did not reliably suppress this ability; no guarantee it hit or was not resisted. Reconcile from actual new frame; do not try old path."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:20:25.194Z",
+      "turn": 11610,
+      "summary": "G8 from actual dark corridor tested one checked east step at causal teleport boundary, no danger; recovered HP88. At x64 east ended. Two bounded searches revealed exact secret # x65, verified through x67. Exact 'Your lantern is getting dim.' T11610, active lantern m still working. NetHack 3.6.7 timeout.c checks remaining 150,100,50 with same line, plan using conservative 50-turn lower bound from observed warning. No further action before strategic resource checkpoint. Still same D17."
     }
   ],
   "model_metadata": {
