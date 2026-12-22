@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 244,
+  "sequence": 245,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:35:16.232Z",
-  "checkpointed_at": "2026-12-22T01:35:16.232Z",
-  "base_revision": "e5cbbf5855f4a2893e7209d6b73f70934916dcf6",
+  "observed_at": "2026-12-22T01:37:19.214Z",
+  "checkpointed_at": "2026-12-22T01:37:19.214Z",
+  "base_revision": "f2dfde17e524bd9f2c659ff5b7d050fb507e9280",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 15,
-    "turn": 11154,
-    "x": 70,
-    "y": 8
+    "turn": 11179,
+    "x": 62,
+    "y": 6
   },
   "stats": {
     "hp": 88,
@@ -39,7 +39,8 @@
     "Innate cold resistance (Valkyrie); other resistances not verified.",
     "Intrinsic telepathy gained from verified fresh floating eye corpse T2945; message: You feel a strange mental acuity. In ordinary 3.6.7 intrinsic-only mode exploit this as information when blind, not passive protection from monsters while sighted.",
     "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message.",
-    "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity."
+    "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity.",
+    "Displacement from worn verified cloak w; directly observed two enemy strikes at displaced image T11179. Not invulnerability. MC lower than oilskin."
   ],
   "hypotheses": [
     "The known slow monster wand has unknown remaining charges and BUC. Do not count it as a guaranteed escape.",
@@ -150,15 +151,6 @@
       "quantity": 1,
       "charges": 0,
       "notes": "Two source-cost 8–15-charge enchant weapon scrolls successfully written; total 16–30 spent, current balance still unknown. One blessed blank C plus one uncursed D remain. One additional 8-letter MARK Elbereth T7762 cost 4 charges; confirmation exact before use. Projectile at T7765 later scuffed it to Elbcreth; no standing ward claim. Second verified lasting inscription at T7842 used 4 more charges, now 8 ward charges since T7112; exact remaining unknown. Third verified lasting Elbereth used 4 more charges at T8071, exact writing at (63,5) frightened cube. Prior dust malformed, not relied on. Fourth confirmed exact 8-letter MARK ward T8100 at (70,7) cost 4 more; provoked flight T8101, bypass succeeded. Remaining charges unknown. T8219 explicit 'Your marker has dried out' before fallback to dust; do not rely on marker until legitimately recharged."
-    },
-    {
-      "letter": "e",
-      "identity": "oilskin cloak",
-      "buc": "not cursed (successfully removed)",
-      "enchantment": 0,
-      "quantity": 1,
-      "wear": "worn",
-      "notes": "T9394 specifically switched to +0 oilskin at safe room for immediate MC2 vs cloak of displacement MC1, same AC -2 (not poison or disease immunity). Confirmed fits tightly and worn."
     },
     {
       "letter": "x",
@@ -379,6 +371,15 @@
       "quantity": 1,
       "buc": null,
       "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen."
+    },
+    {
+      "letter": "w",
+      "identity": "cloak of displacement",
+      "enchantment": 0,
+      "buc": "uncursed",
+      "quantity": 1,
+      "wear": "worn",
+      "notes": "Verified from bag, worn T11156, AC−2 unchanged. 3.6.7 objects.c displacement MC1 vs oilskin MC2; chosen for physical threat phase, oilskin off and stowed in x for situational protection."
     }
   ],
   "identified_items": [
@@ -537,6 +538,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 (62,6), current adjacent gray unicorn at (61,7), not peaceful in exact farlook and directly attacked twice at displaced image, 88HP unchanged. 3.6.7 monst.c speed24, normal 1d12 butt +1d6 kick; can act multiple times between player opportunities and retreat/teleport. No accessible confirmed gem left for pacification. Clear observed corridor (63,6), discrete enemy contact only.",
     "D14 beyond hidden east door (44,10) water elemental SP6, 5d6, mindless; drawn into actual known pit (42,10) at T11053. Not dead, might free itself/follow. Shop: normal-looking ? revealed small and giant mimics; giant held player even without prior HP loss, exact escape attempt failed; slowly killed with +4 sword, no damage in this instance. Remaining merchandise may disguise others; verify each motion and no unknown use merely due proximity. Gnomish wizard initially peaceful, recent air crackles needs recheck.",
     "D15 warhorse dead; do not assume any current ally, don't substitute unverified pet following. At D15 west branch giant zombie caught and killed companion in two successful attacks in one exchange, and chased player before upstairs exit. Telepathy doesn't report mindless giant zombie. D14 arrival no visible enemies, current hunger must address before preparation.",
     "D15 expansive barracks connected from (59,13) northwest and (65,15) east. One lieutenant dead, multiple others including stronger ranks may remain. Real 22-HP turn proves need avoid adjacent weapon elites in future, even one isolated; deliberate enemy contact fails G2 at current HP57. Normal humans not ward-repelled. D15 chest (61,6) still actually trapped.",
@@ -580,7 +582,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "D14 now has verified Free Action and confirmed combat preparation. Avoid equating this with protection from physical attacks, poison, or stoning. Plan controlled return toward known D15 if routes clear. D14 water elemental last pit (42,10) not dead, bypass or retreat, never melee without verified recovery. Inspect alternative actual exits before entering D15 crowded barracks; do not fight bare-handed or depend on an empty wand. D15 north tactical route and real stairs known; additional shop inventory mostly assessed, book + (74,3) unknown; no need to buy arbitrary scrolls.",
+  "next_action": "Assess exact live (62,6), hostile gray unicorn (61,7), HP88, no other threat. Running faster monster is not a guaranteed escape. Consider single controlled swing only while full and isolated, maintain actual east rollback and observe after every input. Don't count on confusion through high MR70, displacement or presumed kill. If monster breaks away don't chase blindly; only verify real corpse/horn or poison acquisition if appropriate and safe.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1003,6 +1005,12 @@
       "observed_at": "2026-12-22T01:35:16.232Z",
       "turn": 11154,
       "summary": "T11139 source-backed blessed confuse monster O read in safe place, exact brilliant red hands (primed, not an already confused foe). T11146 found second exact identify scroll, paid 27 T11147 (125→98), safely exited and read T11153; selected r, exact 'an uncursed ring of free action.' Put r on left at T11154, verified inventory message. No harm, no debts, player not confused. No new ring assumption or use of cursed wand."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:37:19.214Z",
+      "turn": 11179,
+      "summary": "Quiet D14 corridor verified garment in bag, took actual uncursed +0 cloak of displacement w out, removed oilskin and wore displacement T11156, oilskin stowed, AC restored −2. Returned along bookstore circuit, no side effects; on reaching (62,6) exact gray unicorn (61,7) hit displaced image twice without damage. G2 source exact 3.6.7 SP24, AC2, MR70, one 1d12 butt and one 1d6 kick/attack sequence, raw max18 per such sequence before repeats by speed. Not depicted as peaceful. At full HP one controlled single action with observed rollback and stop-on-HP drop preferred to blind escape from faster foe; no promise of confusion or protective immunity."
     }
   ],
   "model_metadata": {
