@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 540,
+  "sequence": 541,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T22:20:09.324Z",
-  "checkpointed_at": "2026-12-22T22:20:09.324Z",
-  "base_revision": "2d70dd59b2d70eaa389263294d1cdea87241e197",
+  "observed_at": "2026-12-22T22:22:00.124Z",
+  "checkpointed_at": "2026-12-22T22:22:00.124Z",
+  "base_revision": "3b2dcedaf058eab4cd42377123286b3d58e81ea3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 20419,
-    "x": 23,
-    "y": 10
+    "turn": 20420,
+    "x": 60,
+    "y": 15
   },
   "stats": {
     "hp": 148,
@@ -1394,9 +1394,9 @@
     {
       "letter": "z",
       "identity": "scroll of teleportation",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T20409 produced from separate polymorph scroll; T20414 formal identify exact uncursed."
+      "notes": "T20409 produced from separate polymorph scroll; T20414 formal identify exact uncursed. | T20419–20 consumed for exact controlled entry and evacuation."
     },
     {
       "letter": "v",
@@ -1425,9 +1425,9 @@
     {
       "letter": "E",
       "identity": "scroll of teleportation",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T20417 exact extracted pre-existing KO BATE; same type; BUC unverified. If cursed, levelteleport prompt controllable, choose Quest Home4 positive level4, never 0/negative/random."
+      "notes": "T20417 exact extracted pre-existing KO BATE; same type; BUC unverified. If cursed, levelteleport prompt controllable, choose Quest Home4 positive level4, never 0/negative/random. | T20419–20 consumed for exact controlled entry and evacuation."
     }
   ],
   "identified_items": [
@@ -1607,6 +1607,16 @@
       "appearance": "KO BATE",
       "identity": "scroll of teleportation",
       "evidence": "T20414 formal identify z exact uncursed scroll of teleportation; earlier identical appearance in bag unknown BUC."
+    },
+    {
+      "appearance": "dark green potion",
+      "identity": "potion of invisibility",
+      "evidence": "T20345 fire giant drank dark green potion and suddenly invisible."
+    },
+    {
+      "appearance": "maple wand",
+      "identity": "wand of magic missile",
+      "evidence": "T20419 Lord Surtur zaps maple wand, exact magic missile ray message."
     }
   ],
   "map_summary": [
@@ -1898,6 +1908,7 @@
     "Home5 telepathic observation T20418: inner H at (33,10),(37,10),(32,11),(36,11),(37,11),(32,12),(36,12),(37,12),(39,12),(47,12),(33,13),(45,13); inner a at (37,8),(32,10),(39,10),(38,11),(32,13),(36,13),(37,13),(33,14). No mind-bearing foe seen y15–16. Towel removed T20419, full sight. Source Val-goal raw y12 map x13..21 dry => actual (35..43,16), target (39,16) on dry floor 4 squares S of nominal Surtur and no adjacent detected enemy."
   ],
   "known_risks": [
+    "T20419 controlled z landing exact (39,16), no HP loss; explicit Lord Surtur picks up a glass orb and zaps maple wand, magic missile whizzed by twice. E was noncursed and controlled evacuation to exact (60,15) T20420 full HP. Surtur active and armed, both scrolls consumed. No reliable teleport left; prior stairs and dry route retained.",
     "T20419 G7 telepathy-assisted entry plan, two scrolls confirmed, one exact uncursed z, E unknown BUC (source read.c cursed leveltele, control positive quest level). Fixed dry (39,16) validated source; no adjacent minded foe T20418, but traps/changes unknown; teleport fallback safe terrain not guaranteed combat safety. Full HP, no status, no burden. Do not stand on bridge.",
     "T20408–14 G4/G6 legitimate bounded separated-scroll polymorph gave two surviving scrolls: KO BATE and identify (other two vanished). Identify B consumed, exact z uncursed teleportation. Earlier identical KO BATE in bag known type now, BUC unknown. Local JS helper TypeError after first red book stash (no subsequent input); exact approved control and CI re-read, terminal matches T20414 (23,10), HP148/Satiated, Burdened, red book stowed.",
     "G7 FAIL bridge crossing: both raised, no Lev and no opening capability confirmed. Aluminum wand bounded test failed to open; don't try to cross/destroy without plan. Current safe west area, no local hostile. G6 candidate: legitimate separated-tile polymorph of surplus scrolls (create monster, cursed earth, excess enchant weapon, light), wand poly known 0:2, only one charge authorized by tactical rationale; no important items or actor on ray; source zap.c poly_obj preserves BUC and charge, obj_shudders risk; separate items one per tile prevents golem creation. Seek known identify ZLORFIK or formal teleportation/charging, do not blind-read. If not useful, retreat safely for opening/teleport capability, no risky self-poly or lava crossing.",
@@ -2173,7 +2184,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "G7 bounded controlled entry: teleport using z KNOWN UNCURSED and p teleport control to (39,16), fixed source dry center south of lava ring, telepathy just confirmed no adjacent minded enemy; source teleport.c teleok rejects lava/occupant/trap and falls back safe random if invalid, so verify outcome instead of assuming. Entry activates Surtur via clear LOS through inner lava. If any threat, use E backup IMMEDIATELY (same-level controlled target (60,15) broad known dry outer floor near up(67,14); if cursed level teleport prompt, enter positive Quest level4 verified semantics, then verify arrival). No deliberate fight inside crowd; seek Surtur on dry outer ground, avoid aligned projectiles/crowd. Conditional retreat before HP110 or any disabling warning. Preserve no other use of E. Do not select lava, bridge/wall, negative or random level.",
+  "next_action": "Surtur activated, carrying Orb of Fate, zapped maple wand magic missile; both controlled teleportations worked, now outer court (60,15) full HP. No teleport scroll left. Wait/advance to up stair (67,14) with actual dry route x61..66,15→67,14; actively assess every new hostile/HP and avoid straight magic missile line. Surtur may teleport beside hero or heal near stairs; identify before strike. Fight on dry broad floor, keep exit, retreat if HP<110 or plausible damage exceeds margin. Need retrieve Orb and Bell promptly on safe floor once dead. No crossing bridge. No MR/reflection; magic missile ray known, don't wait aligned. If Surtur stays inside, use nearby known room to lure/observe; no new risky teleport.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4372,6 +4383,12 @@
       "observed_at": "2026-12-22T22:20:09.324Z",
       "turn": 20419,
       "summary": "Red/silver books and DAIYEN and poly t0:1 safely rebagged; E scroll of teleportation exact extracted, separate from z uncursed. Telepathic scout of Goal with towel, map coordinates recorded, no nearby visible competitor; towel removed, full sight. Source code checked controlled teleport and cursed scroll positive quest-level semantics. G7 conditional entry with immediate independent escape."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T22:22:00.124Z",
+      "turn": 20420,
+      "summary": "G7 two-scroll tactic succeeded: actual controlled teleport to (39,16), explicit Surtur picked glass orb and zapped magic missile, hero unharmed. Second controlled teleport exact dry exterior (60,15), full HP148 XL14 AC−4 Satiated. No consumed scroll remains."
     }
   ],
   "model_metadata": {
