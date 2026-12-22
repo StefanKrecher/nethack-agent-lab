@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 256,
+  "sequence": 257,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T01:55:55.895Z",
-  "checkpointed_at": "2026-12-22T01:55:55.895Z",
-  "base_revision": "794b68347b9ce17f158f482590580959fc3d0516",
+  "status": "active",
+  "observed_at": "2026-12-22T02:01:07.046Z",
+  "checkpointed_at": "2026-12-22T02:01:07.046Z",
+  "base_revision": "6cec53b8a1eadc8d507bab28858f714ec5545bdc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -596,7 +596,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve original Attempt 24 and scout the western D15 route with checked single actions; no active pet. Seek verified escape and stronger defenses; avoid grouped barracks.",
-  "next_action": "Perform original EU Ensslin Resume nh367-hdf, reconcile live T11359/level/HP/ward with no meaningful input and record green recovery checkpoint. Last seen SP18 leocrotta x40,14 physically dangerous but exact turned to flee at ward x42,15; o x42,11 unconfirmed species. Avoid leaving verified dust for melee or assuming current flee persists. Ward last confirmed exact after flight; attacking may remove ward. Map lower room corners only after safe observation; use prepared nonadjacent probe/rollback or seek mapped clear north-east route rather than enter barracks. Ring of free action is verified; consult 3.6.7 before relying against the floating eye e (33,12).",
+  "next_action": "D15 (42,15) full HP88, exact dust Elbereth flashed in restoration message. Leocrotta at (40,14) last independently fled; unclassified orc at (42,11). Take one bounded stationary check or observe identities and a clear alternate route, no melee without a fresh G2 check; do not assume speed or ward protection against all monsters.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1091,6 +1091,12 @@
       "observed_at": "2026-12-22T01:55:55.895Z",
       "turn": 11359,
       "summary": "Persistence-only correction: the verified native save remains T11359. The previous checkpoint encoded 'saved', which is not an allowed status in v3.1 schema. This append-only successor encodes documented 'paused' for the genuine native session boundary; authorization and schedule remain in force. No second save or gameplay occurred and no history was rewritten."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:01:07.046Z",
+      "turn": 11359,
+      "summary": "Original Hardfought EU browser Ensslin logged in, matched r) Resume last save [nh367-hdf] and exact 3.6.7-1 banner. Resume actual T11359 D15 (42,15), 88/88 Pw16/16 AC−2 XL9 $98, no illness/encumbrance. Exact dust Elbereth read by game, q(40,14) and o(42,11) still visible. No turn-taking inputs after restore, menu acknowledgment only. Active standing authorization and one owner/writer."
     }
   ],
   "model_metadata": {
