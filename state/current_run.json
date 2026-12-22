@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 414,
+  "sequence": 415,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T15:48:35.359Z",
-  "checkpointed_at": "2026-12-22T15:48:35.359Z",
-  "base_revision": "0780c2633fa64f7171bad17003711654ff8eac42",
+  "observed_at": "2026-12-22T15:49:53.454Z",
+  "checkpointed_at": "2026-12-22T15:49:53.454Z",
+  "base_revision": "67b0de66a4a553a05fc0ec39d3ec14ac27ef1668",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 16606,
-    "x": 9,
-    "y": 16
+    "turn": 16613,
+    "x": 12,
+    "y": 11
   },
   "stats": {
     "hp": 105,
@@ -31,8 +31,8 @@
     "power_max": 18,
     "ac": -5,
     "xl": 9,
-    "hunger": "Normal T16606",
-    "encumbrance": "Unencumbered T16606",
+    "hunger": "Normal T16613",
+    "encumbrance": "Unencumbered T16613",
     "gold": 0,
     "wisdom": 13
   },
@@ -951,6 +951,7 @@
     }
   ],
   "map_summary": [
+    "D9 T16606→16613 moved from down(9,16) to (12,11) via known west room and north corridor. Q(11,11) actual quantum mechanic struck after first frame, transient prompt 'Where do you want to be teleported?' with HP105. A farlook semicolon already sent during delayed emergence appears to have selected current square: latest settled terminal blank message, actual cursor (12,11) unchanged, T16613; no claimed relocation. Reread pinned controls and CP414/CI after cursor mismatch.",
     "D10 T16582–16606 successful reverse crossing Big Room from down(58,18) to up(22,8) in ~24 displayed turns, invis f AC−5 and nutrition after prayer. Individually verified jumps via (61,18),(63,16),(63,13),(63,10),(61,8),(58,8),(55,8),(52,8),(50,10),(48,8),(45,8), step (44,8), kill hill orc at (43,9), attempted jump (42,9) explicitly illegal CANCELLED, single steps (43,9),(42,9), second hill orc killed blocking west, jumps (39,9),(37,11),(35,13),(33,15),(30,15),(27,15),(24,15),(22,13),(22,10),(22,8), verify engraved Elbereth and up. Lowest HP103 from fire ant/dart, never blind attack/follow. Avoided c/wraith/rust/vortex/nymph and preserved all gear, no item theft. Yellow potion gained level of dwarf lord→king T16604, exact peaceful dwarf king (21,8), not attacked. D9 arrived on down(9,16) HP105 AC−5, no visible hostile, old dust malformed; known west room and long eastern route/armor shop reverify.",
     "D10 T16588–16589: two verified westward jumps from (61,8) to (58,8), then (55,8). Water nymph swung wildly and missed on first, no theft or HP loss. Nymph (58,9) now east; current a(49,8), q(46,11), several orcs further west/south, @/v behind east. Current (55,8) verified actual cursor, 106 HP AC−5; farlook cursor helper returned mismatch without game turn, recovered normal observed floor look at same cursor/T16589.",
     "D10 T16582–16587: invis f, restored nutrition and AC−5. Arrived actual down(58,18), Woodland-elf missed, safe full HP. Five individually targeted verified jumps (58,18)→(61,18)→(63,16)→(63,13)→(63,10)→(61,8), all clear observed floor and HP106. Main mob behind south. Current exact water nymph (58,10), fire ant (59,11), dust vortex (59,12), @ (57,12)/(61,13) one Woodland-elf prior, farlook before future encounter. North boundary across row7 wall, west continuation along y8 clear observed to x55, towards middle north and known up(22,8).",
@@ -1157,6 +1158,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Delayed terminal world update can change interaction mode after cursor movement. D9 Q hit and teleport prompt emerged after prior frame; attempted farlook apparently selected current location. Do not send farlook or another gameplay input until getAXState and settled current message/cursor after each turn. No blind retry. Q confirmed lone adjacent creature, speed12 1d4 AD_TLPT; consider bounded stationary searches and use exact teleport prompt if it reappears, avoid overusing health.",
     "D10 crossing proven on actual T16582–16606 with invisibility and jumping boots; not general guarantee. Fire ant and giant ant still can guess and hit invisible hero, fire resistance doesn't prevent item burns. Elf sees invis, avoided by maintaining separation, no Wraith contact. D9 next route to up (68,6), optional old armor shop near (68,17) verify stock; beware old magic trap x67,9 and historical threats. Current low food risk post-prayer but jumps consume rnd25 each; no known healing, curse glove unchanged. Seek actual food and equipment, no Medusa before gate.",
     "D10 live mob still present behind, invisibility not effective against elves; avoid contact with nymph item theft, fire ant and dust vortex. Current (61,8) no adjacent threat; water nymph at (58,10) means next targeted jump west (58,8) within radius2, reassess G2/G6; nymph speed12 not SeeInvisible, can guess/steal, further jump west possible if fresh frame clear. Never blindly jump onto glyph/unknown terrain. Actual cursor not @. No valid retreat guarantee back to down, but new east/north route provides multiple observed escape directions. HP106 and plentiful food restored T16581.",
     "Nutrition temporarily restored by successful Tyr prayer T16581; cooldown reset, do NOT repeat prematurely; seek fresh ration before later emergency. D10 ingress crowd includes Wraith (drain), elves (see invisible), rust monster (fast/erosion), ants and other foes. Invisibility empirically caused Q to strike thin air, but elves see it and crowded D10 needs exact new plan. Fire wand m accessible but charges/BUC unknown, not reliable. Clear potion i rebagged after unsuccessful uncurse, do not claim holy water.",
@@ -1328,7 +1330,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D9(9,16), full-like HP105/106, cloak invis f AC−5. Reverify known stairs and actual map; proceed toward D9 east/up and armor shop only if safe/relevant. Before any vendor, remove invisibility/re-equip displacement if shopkeeper cannot see and safe, verify shop access and BUC. Priority Minetown food/altar, fresh healing, remove curse, MR/reflection/water crossing. Yellow potion gain level observed on D10; don't buy speculatively if no safe BUC. G7 still blocked.",
+  "next_action": "D9(12,11), HP105 AC−5. Reobserve mode and sole Q(11,11). Bounded single searches can opportunistically trigger hostile AD_TLPT, if prompt verify actual cursor and known upstairs (68,6), then select explicitly. Stop if health loss or new threat, do not repeat stale inputs. Otherwise safe alternative around isolated Q via checked combat and known path.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2771,6 +2773,12 @@
       "observed_at": "2026-12-22T15:48:35.359Z",
       "turn": 16606,
       "summary": "Actual D10 successful full reverse crossing after earlier failed attempts. 18+ single checked targeted jumps, deliberate west detours and two hill-orc blocking kills, illegal jump refused, no stoning/level drain/crowd capture, minor HP loss only 103 minimum and 105 on exact D9 arrival. Nymph swung wildly/missed; fire ant bit and missed fire, giant ant bite, dart hit, no other known loss. Exact D10 up (22,8) durable ward, ascended to D9 (9,16) actual. T16604 yellow potion dwarf lord gained level and became dwarf king; farlook confirms peaceful. G3/G2/G6/G8 passed by alternative plan and verified one-action assessments."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T15:49:53.454Z",
+      "turn": 16613,
+      "summary": "Actual after Q hit and prompt transience, HP105 current (12,11), no relocation observed. No stale prompt retries, full terminal re-read, pinned control and exact CI read verified. Source and expected mode reconciled. G0 current settled position confirmed, one owner."
     }
   ],
   "model_metadata": {
