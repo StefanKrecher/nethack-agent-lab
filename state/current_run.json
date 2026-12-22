@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 525,
+  "sequence": 526,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:34:24.289Z",
-  "checkpointed_at": "2026-12-22T21:34:24.289Z",
-  "base_revision": "c0f14a1fffae3e50318146263d4a8321c9123b7b",
+  "observed_at": "2026-12-22T21:38:37.658Z",
+  "checkpointed_at": "2026-12-22T21:38:37.658Z",
+  "base_revision": "52b325f566d1ce7b78cf4814384685e5329867f1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,18 +18,18 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 11,
+    "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 19806,
-    "x": 22,
-    "y": 15
+    "turn": 19955,
+    "x": 66,
+    "y": 18
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
     "power": 37,
     "power_max": 37,
-    "ac": -6,
+    "ac": -5,
     "xl": 14,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -1136,7 +1136,8 @@
       "buc": "uncursed",
       "enchantment": 0,
       "wear": "worn",
-      "notes": "T17144 direct inventory exact uncursed +0 gauntlets of power worn, HUD St25 and AC−6. Source 3.6.7 do_wear.c Gloves_on and attrib.c. Reversible, no cursed ring lock."
+      "notes": "T17144 direct inventory exact uncursed +0 gauntlets of power worn, HUD St25 and AC−6. Source 3.6.7 do_wear.c Gloves_on and attrib.c. Reversible, no cursed ring lock. | T19909 exact rust twice and AC−6→−5, strength25 unchanged.",
+      "erosion": "very rusty"
     },
     {
       "letter": "G",
@@ -1778,6 +1779,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T19955 G7: new southeast room via Morgue south corridor discovered, no portal yet. Rust monster exact at42,5 T19908; advancing before accounting speed18 let it rust power gloves twice, AC−6→−5. Sword rustproof held and killed one strike; fresh corpse ate T19925, 250 nutrition source no special effect. Future rust monster avoid until ranged/ward or kill without entry, no avoidable erosion. Quest access XL14, pious alignment latest prayer well-pleased; exact portal not yet located. i fresh candle, 7 invocation reserve.",
     "G0 correction: post-consumption frame initially parsed (21,15); subsequent stable AX and posCursor prove actual T19806 D11(22,15), no added turn. Hill orc at25,15 exact farlook. No input after correction except read-only look.",
     "T19806 G7: Big Room ascent D10(58,18) conditional with exact retreat; ordinary W at50,17, cockatrice49,11 and crowd far. Controlled single action waiting at D10 stair, when W adjacent T19802 stepped downstairs before other foes closed. D11 W arrived on up stair, moved off to21,15, two Excalibur blows killed T19805; exact fresh corpse consumed T19806, level14 confirmed. 148/148 HP. Hero no longer on stair, new orc o x24,15 investigate. E projectile fell short D10, not recovered.",
     "G0 PASS T19777 exact original EU Ensslin launcher r [nh367-hdf] restored 3.6.7-1 D12(42,12) HP141/141 XL13 and exact Elbereth. Prior runtime HEAD and validate green verified. Local tool runtime restarted before write; re-read actual main control + exact runtime, no change or game action, confirmed live state.",
@@ -2040,8 +2042,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "XL14 attained. Find and enter Valkyrie quest portal on D13 after specific source-based readiness assessment; quest artifact Orb of Fate is major defense capability. Obtain reliable levitation/water crossing, fire protection already intrinsic, adequate food and escape; verify alignment with leader. No premature Medusa/Castle.",
-  "next_action": "D11(21,15), XL14 HP148/148, o appeared at24,15 after eating, identify before action. Return via D11 down(23,4) and D12→D13, find actual quest portal after reading 3.6.7 quest layout/source. E dagger thrown short on D10 at54,17, left amid dangerous crowd, do not return solely for it. No food reserve, prior prayer T19748; hunger normal.",
+  "objective": "Locate D13 actual quest portal; XL14 reached, source 3.6.7 quest.h MIN_QUEST_LEVEL14 MIN_QUEST_ALIGN20 (pious), dat/Valkyrie.des home safe fixed floor maze amidst random ice/lava/pools and fire traps. Enter only on actual portal, stay solid floor, seek Norn; do not enter lava/pools/ice if unsafe. Need stronger MR/reflection and safe route before deeper hazards/titans/goal drawbridges.",
+  "next_action": "D13 x66,18 at new southeast branch, HP148/148 AC−5 XL14, i fresh single candle ON, k exhausted, 7 invocation candles reserved. Explore west x65,18 toward partly revealed new fountain room x60–64; unknown contents/portal, observe and stop for threats. New route from Morgue exit (56,8) south56,9→59,9→59,12→67,12→67,14→66,15..18, can reverse. First room north corridor dead end29,6 no hidden after10 searches, start and middle room largely covered no portal. Continue methodical new areas.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4150,6 +4152,12 @@
       "observed_at": "2026-12-22T21:34:24.289Z",
       "turn": 19806,
       "summary": "Stable frame and actual cursor both (22,15); previous coordinate estimate (21,15) corrected before gameplay. XL14 HP148/148, no changes. Hill orc (25,15) exact."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:38:37.658Z",
+      "turn": 19955,
+      "summary": "T19841 D13 returned with XL14. First room north corridor x26–29 y6 discovered dead end; ten checked searches no trap/door. North-room mostly covered. Orc mummy slain; rust monster twice eroded power gloves and AC worsened to−5, no HP harm; rustproof Excalibur kill and verified fresh corpse consumed T19925. k expired, i lit last spare, seven bagged. From Morgue south exit x56,8 uncovered corridor east to59,9 south59,12 east67,12 south67,14 SW66,15..18. New fountain room west, current x66,18 full HP148, normal hunger/load."
     }
   ],
   "model_metadata": {
