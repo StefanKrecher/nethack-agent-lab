@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 350,
+  "sequence": 351,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T10:53:21.017Z",
-  "checkpointed_at": "2026-12-22T10:53:21.017Z",
-  "base_revision": "4c9b6b18657f561419c88773ef04c1f8b6d262cd",
+  "status": "paused",
+  "observed_at": "2026-12-22T10:55:31.060Z",
+  "checkpointed_at": "2026-12-22T10:55:31.060Z",
+  "base_revision": "54855860ae588b9dc205cc0b7e80b22c185e7f0c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,19 +20,19 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 14056,
+    "turn": 14087,
     "x": 21,
     "y": 16
   },
   "stats": {
-    "hp": 66,
+    "hp": 72,
     "hp_max": 72,
     "power": 11,
     "power_max": 11,
     "ac": -2,
     "xl": 7,
-    "hunger": "Normal HUD T13834. 3.6.7 polyself.c newman resets nutrition to 500–999; no exact value observed. Last prayer T13605; beware unverified timeout.",
-    "encumbrance": "Unencumbered exact #attributes T13834",
+    "hunger": "Normal HUD T14087 after newman reset T13825 (source 500–999, exact unknown); last prayer T13605, eligibility must revalidate.",
+    "encumbrance": "Unencumbered T14087",
     "gold": 0,
     "wisdom": 12
   },
@@ -54,12 +54,12 @@
     {
       "letter": "a",
       "identity": "long sword",
-      "enchantment": 4,
+      "enchantment": 6,
       "buc": null,
       "quantity": 1,
       "wear": "wielded",
       "skill": "Expert: explicit 'You are now most skilled in long sword.' at T7325",
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again."
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5."
     },
     {
       "letter": "c",
@@ -305,16 +305,16 @@
         {
           "identity": "scroll of enchant weapon",
           "appearance": "scroll of enchant weapon",
-          "quantity": 1,
-          "buc": null,
-          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter B, T13305 bought from Glenbeigh D14 for80 gold, fully paid; exact separate inventory T13316. Unknown BUC, do not read before G4 or source-based risk assessment."
+          "quantity": 0,
+          "buc": "noncursed inferred by positive effect; blessed/uncursed unresolved",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter B, T13305 bought from Glenbeigh D14 for80 gold, fully paid; exact separate inventory T13316. Unknown BUC, do not read before G4 or source-based risk assessment. | T14082 bag read revealed two merged; extracted individually at T14083/85, read T14084/86, both +1. Both consumed."
         },
         {
           "identity": "scroll of enchant weapon",
           "appearance": "scroll of enchant weapon",
-          "quantity": 1,
-          "buc": null,
-          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter E, T13309 bought Glenbeigh D14 for80 gold, fully paid, exact separate inventory T13316; not merged with B, BUC unknown, do not blindly read."
+          "quantity": 0,
+          "buc": "noncursed inferred by positive effect; blessed/uncursed unresolved",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter E, T13309 bought Glenbeigh D14 for80 gold, fully paid, exact separate inventory T13316; not merged with B, BUC unknown, do not blindly read. | T14082 bag read revealed two merged; extracted individually at T14083/85, read T14084/86, both +1. Both consumed."
         },
         {
           "identity": null,
@@ -505,7 +505,7 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning."
+      "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning. | T14087 exact 'Your lamp is now off.'"
     },
     {
       "letter": "e",
@@ -664,6 +664,7 @@
     }
   ],
   "map_summary": [
+    "D11 T14087 native save at ordinary up (21,16); exact `You read: \"Elbereth\"` pre-save, ochre jelly at doorway (22,13) following but three tiles away, no contact, no other actual visible monster. Native launcher exact Logged in as Ensslin and Resume last save [nh367-hdf]. Healed 66→72 on checked searches, took and used two exact enchant weapon scrolls singly; a +6 verified T14086. Lamp off T14087. Bag exact 24 items post consumption, gold478.",
     "D11 native ordinary up (21,16), T14056 HP66/72; D10 actual down (58,18) reached from here T14044. D10 south path x58→x56,y18→x55,y17→x53,y17, mob rapidly pursued from north, two woodland elves farlooked, one extra @ likely but unconfirmed, water nymph turned to flee from exact ward T14051. Elf hit on correct ward, so Elbereth cannot protect versus elves. Retreated x54,17→x55,18→x58,18 and descended; no pursuit visible at landing. D11 ochre jelly last x22,4 via prior D12 return, bypassed south x21,7→x21/22,y10 then x22,13 into lower room. D12 (27,19) through west room x31,17 +31gold stowed, regular east doorway x32,18, north corridor around x33..38,y8, east to x46,8 then south x46..42 via y11 and x42,13 doorway to up (40,15); dog explicitly peaceful. D13 normal up (22,10) from (33,17), no harm.",
     "D13 arrival (33,17) ordinary down T13992 from D14 (7,3), exact Norn pleading, no foe. D16 (59,6)→south y9 door x59 then corridor x59/58→(58,17)→(59,18)→x63,19 up: leprechaun (63,18) avoided, gold bagged. D15 (43,4)→(40,7), Wi13→12 exact foolish message T13945, via (40,8)→(42,9) y10/11/12 then east x51,12; controlled brief towel telepathy T13953 showed orcs north, q northwest, S west, mass @ barracks southeast, no living telepathic target at static I(49,9); remove towel immediately. Leocrotta x42,12 appeared behind, retreat north x51,11/10/9 then east x60,9→x61,8→x61,7→x61,6 trapped chest not touched→x62,6 up; no damage. D14 x5,15→x9,16→x10,15 north x10 through y3 door x9,3 then x7,3 up, two isolated exact orc zombie kills T13977/T13982 without injury.",
     "D16 returned exact regular down (59,6) T13928 HP71/72, no foe. D17 northward exit via ring room at x49,13 blocked by exact ettin and Q at x48–49,12, avoided; alternative south room x38,17 open door → x39..68,y17 → x68,14→ x65,14→ x65,13 south door; eastern room x64–68 y9–12, skirt weapon x66,11 → x68,8 north door → x68..56 y7→ x56,6 door. North room Q(56,5) and human mummy(57,5), retreat x56,7 then single Q advanced to x56,6; controlled 3 search actions at full HP, exact hit 'Where do you want to be teleported?' T13926, selected exact known up (9,17) through cursor and staircase label, landed HP71/72 T13927 no other local visible foes. Ascended D16 T13928. Giant bat isolated in D17 southern room was killed T13852 after two hits, six HP temporarily lost, regeneration recovered.",
@@ -823,6 +824,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Native save on D11 ordinary up (21,16) T14087 exactly HP72/72, Pw11/11 AC−2 XL7, normal hunger, +6 long sword expert, lamp off, exact dust Elbereth on same tile. Ochre jelly last (22,13) farlook confirmed, slow SP3 but acid/paralysis/bump risk; no other visible foe. D10 actual down (58,18) crowd 3 @/water nymph/orc-captain and more, not safe merely because ward. Do not retry without a new robust bypass plan, use lower-risk D11–D12 item/experience opportunities or investigate controlled teleport resources. This pause is only native safe handoff between authorized automatic episodes; no owner pause.",
     "D10 Big Room retreat blocked by dense live mob incl woodland elves (ignore verified Elbereth), water nymph (explicit fled), orc captain (scimitar), wraith, ants, cockatrices, unidentified orcs incl message poisoned dart pickup. D10 down accurately (58,18), immediate rollback to D11 up (21,16) successful HP66/72; no local foe on D11 arrival. Do not retry unprepared crossing without reliable escape or threat dispersal plan. Ward near D10 (53,17) exact T14049 but left, no protection now. G2/G3 rejected further D10 approach, G8 retreat. Seek local safe prep (known enchant weapon source check, bounded risk) before another attempt.",
     "D13 returned full HP, XL7, normal hunger, no local creature. Quest inaccessible XL7. D15 leocrotta seen following from x42,12, avoided and no contact; barracks recon shows mass @ and a; do not challenge. Known trapped chest (61,6) untouched. D14 two orc zombies killed without damage; no claims about e statue or other prior threats.",
     "D16 now safer retreat path to D15 and preparation. D17 actual Q and human mummy in northeastern room and Q+ettin in ring room remain alive, avoid simultaneous fights. D17 south alternative corridor documented. No other visible D16 local foe at arrival.",
@@ -938,7 +940,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D11 no local threat at (21,16): verify exact dust Elbereth and bounded healing to full. Consider one known enchant weapon scroll from bag under documented 3.6.7 read.c and wield.c chwepon G4: +4 healthy exact wield, no Conf, unknown BUC downside −1, blessed +1/+2, uncursed +1, destruction check only current spe>5; verify inventory result and never apply another if +6 or higher. Preserve resources and do not enter D10 crowd again without new plan.",
+  "next_action": "Authorized automated resumption only after repo and live identity/CI verification. D11 upstairs (21,16) safe ward; reverify jelly and lamp. Do not attack ochre jelly in melee or assume D10 Big Room clear: verified elf ignores Elbereth, poison projectile risk, multiple pursuers. Seek alternate strategy (safe exploration D11/12, tactical identification/escape resources, or validated controlled teleport; do not loop into same crowd). +6 sword no further positive enchant. Maintain food and health; preserve character.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1997,6 +1999,12 @@
       "observed_at": "2026-12-22T10:53:21.017Z",
       "turn": 14056,
       "summary": "D13 up T14004, D12 down T14005. Gold31 pickup & exact stow T14009; +447→478. D12 peaceful dog verified, D11 arrival T14034 ochre jelly farlook x21,4, avoided south route T14043. D10 up from D11 T14044 actual down (58,18), dense mob north. Orc-captain farlook x63,14, moved west along southern edge; message hill orc picks up poisoned dart. Woodland-elves farlook 52,12 and52,13, nymph nearby. Ward at (53,17) first malformed Elberevh; second exact Elbereth T14049, water nymph turns to flee T14051, Woodland-elf wields sword and hit despite inscription T14052 HP69/72. Immediately retreated east via x54,17→x55,18→x58,18; final 66HP, no poison/status/equipment loss observed. Native D11 landing (21,16) T14056 no visible foe. G3 crossing failed, not repeat without plan."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T10:55:31.060Z",
+      "turn": 14087,
+      "summary": "D11 on up (21,16), exact Elbereth T14057 (read-back); bounded checked searches healed HP66→71, stopped at newly visible j(22,13) T14082, farlook exact ochre jelly, exact ward reverified. Bag menu revealed 2 scrolls of enchant weapon merged, unknown BUC. Verified NetHack 3.6.7 read.c SCR_ENCHANT_WEAPON and wield.c chwepon: at pre-use +4/+5 no overenchant destruction, possible curse −1, blessed +1/+2, uncursed +1, no confusion/Blind and no adjacent foe. Extracted one B T14083, read T14084 exact blue glow, inventory verified +5. Second extracted T14085, read T14086 blue glow, inventory verified +6 (no further positive enchant permitted); bag24, all gear/rings intact. HP72/72. T14087 lamp off, verified exact floor Elbereth again, native save asked yes, signed-in launcher exact Resume last save nh367-hdf. No game inputs since native save."
     }
   ],
   "model_metadata": {
