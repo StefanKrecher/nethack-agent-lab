@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 478,
+  "sequence": 479,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T18:20:28.525Z",
-  "checkpointed_at": "2026-12-22T18:20:28.525Z",
-  "base_revision": "669972c805c87b783a80ec9ae90a5a5353c6fbfb",
+  "observed_at": "2026-12-22T18:23:56.020Z",
+  "checkpointed_at": "2026-12-22T18:23:56.020Z",
+  "base_revision": "1ed7c0b28d97a9f341387ab9ed66aaffff3f8be7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 8,
+    "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 18256,
-    "x": 44,
-    "y": 7
+    "turn": 18312,
+    "x": 69,
+    "y": 6
   },
   "stats": {
     "hp": 106,
@@ -34,7 +34,7 @@
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 1,
-    "wisdom": 14,
+    "wisdom": 15,
     "strength": 25
   },
   "confirmed_protections": [
@@ -1096,6 +1096,20 @@
       "buc": "uncursed",
       "quantity": 1,
       "notes": "T17926 exact pickup D10(23,13), previously dog dropped/carried. Unknown identity, no unicorn gift unless genuine verified. | T18011 neutral altar exact uncursed, selected own item recovered."
+    },
+    {
+      "letter": "E",
+      "identity": "dagger",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T18258 exact pickup, no wield or BUC ID; spare ranged."
+    },
+    {
+      "letter": "u",
+      "identity": "orcish dagger",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T18258 exact pickup, no wield/BUC ID; third dagger declined because burden prompt."
     }
   ],
   "identified_items": [
@@ -1273,6 +1287,7 @@
     }
   ],
   "map_summary": [
+    "Main D8 T18256–86: exact two old I markers (32,8),(70,18) remembered unseen creature, not confirmed current. East route (47,6) then (48,6): picked E dagger and u orcish dagger, third declined at burden prompt; remained unencumbered. North corridor x54,y6..8 blocked by boulder (54,9), wall (55,6) exact. Alternative eastern room access open door (62,8) from (62,9), accessible via southern corridors. Returned to central room. D8 south door (43,8) exact closed, #untrap said 'You find no traps on the door' T18272, unlocking with key I triggered trap KABOOM T18273 10 HP and Stun; horn h immediately cleared Stun T18274. Door now destroyed/doorless. On verified ward recovered HP99, Wi15, but hobgoblin (43,9) and gnomish wizard (42,9) exact hostile/unconfirmed peaceful, avoided engaging two. Up (44,7) T18285→D7(69,6) T18286. Exact dust Elbereth T18287, checked rest to full HP106 T18312. No monster followed, no other status, Excalibur retained.",
     "Main D7 T18221–55 all eight C glyphs individually farlook confirmed statues, untouched. Northern corridor bypass via (27,6)→(33,6)→x41–60,y5→x61–69,y6; D7 down (69,6). Actual Main D8 (44,7) T18256 HP106 AC−6, faded ward not protective, searching found hidden door. Second up (64,6) likely Sokoban, exact confirm. Two distant I glyphs (32,8)/(~70,18) unclassified, no encounters; reobserve as required.",
     "Main D6 T18194–18221 route (46,16)→(47,15)→north x45→west y7, Excalibur passive search revealed hidden south door (42,8) T18204; not approached. West via open door (30,5), (22,7) down exact. D7 Main (23,5) arrived T18221 HP106 AC−6. Oracle room centaur glyphs may be statues; don't assume all are safe, use fresh farlook. Down (69,6) prior known ordinary; route via east doorless (27,6) and northern corridor, verify.",
     "Main D5 T18171–18194: #overview D8 stairs up to Sokoban level7 verified. East from former fountain (40,17) through room (46,17), north corridor x47, exact rocks (47,12) and (47,11) passed without pickup, exact open door (48,4), north room to down(57,5), climbed to Main D6(46,16) T18194 HP106 AC−6. No hostiles. Sokoban actual prize status unresolved; recon before decision.",
@@ -1524,6 +1539,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G8 door trap false negative: one no-trap #untrap does not guarantee safe door; actual D8 (43,8) explosion did 10 HP/Stun despite prior check. Horn immediately cured. Future optional locked doors use multiple bounded checks (still probabilistic), safe HP and escape, weigh alternatives. D8 gnomish wizard and hobgoblin last adjacent south corridor, reassess on return; don't fight two simultaneously or from Elbereth.",
     "G6 PASS renewed for one dip at second ordinary fountain: cursed thoroughly rusty +6 still wielded, erosion capped and success blesses/clears. Full health, ready heal, mapped west retreat and adjacent exact Elbereth. Other fountain outcomes remain as CP472; evaluate each new frame, not unchecked repetitions.",
     "G6 PASS conditional for exactly one #dip of wielded single +6 ordinary long sword a at non-town fountain, lawful XL9. Official 3.6.7 src/fountain.c dipfountain: 1/6 candidate if Excalibur not already created, success bless/rustproof/clear erosion; other cases water damage, curse, water demon/nymph/snakes, gush/dryup. G2/G8 after every dip: if dangerous monster stop, prioritize west retreat/Elbereth (reverify; gush may alter terrain), controlled melee/range for isolated snakes (poison resistance), avoid nymph theft, demon evaluate exact speed/attacks/wish prompt; dig wand s 0:1 if ordinary level permits. Full HP, healing z, jump boots, no encumbrance. No guarantee path or artifact; no dip Minetown. Keep sword wielded if cursed.",
     "G4 uranium wand f source confirmed speed monster (not formal inventory identification), uncursed and one charge used, no hazard. No need self-zap already fast; keep external. Priest safe no attack; gray ooze and green mold avoided. D6 two G glyphs not individually verified; no adjacent hostile. Avoid D6 gas trap (15,19), do not dip town fountains.",
@@ -1743,7 +1759,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Investigate D8 eastern staircase up toward Sokoban, verify route and I glyph threats, actual branch progress. Renew ward before safe save if necessary.",
+  "next_action": "Restored full HP on D7; descend D8 when safe, observe fresh monster positions and prioritize isolated control. Then use doorless (43,8) and south corridor route to (62,9) and exact open door (62,8) toward Sokoban. Do not push boulder at (54,9).",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3570,6 +3586,12 @@
       "observed_at": "2026-12-22T18:20:28.525Z",
       "turn": 18256,
       "summary": "Actual Main D8 (44,7), HP106, second up visible, stale dust."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:23:56.020Z",
+      "turn": 18312,
+      "summary": "Door explosion despite prior check, horn cured Stun; tactical ascent and checked rest restored 106/106 HP, Wi15, normal status."
     }
   ],
   "model_metadata": {
