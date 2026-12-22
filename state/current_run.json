@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 229,
+  "sequence": 230,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T00:55:07.160Z",
-  "checkpointed_at": "2026-12-22T00:55:07.160Z",
-  "base_revision": "fc271e4a52617b43c2f00aac8793f8416806612c",
+  "status": "paused",
+  "observed_at": "2026-12-22T00:57:09.153Z",
+  "checkpointed_at": "2026-12-22T00:57:09.153Z",
+  "base_revision": "f1fc52f16fb0230a5dd36762e505f1f59d51de18",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 14,
-    "turn": 10595,
-    "x": 33,
-    "y": 17
+    "turn": 10633,
+    "x": 4,
+    "y": 13
   },
   "stats": {
     "hp": 79,
@@ -32,7 +32,7 @@
     "ac": -2,
     "xl": 8,
     "hunger": "normal; one ration from bag x eaten T10575, initial rotten-food message but completed, no displayed ailment, hunger cleared; two rations plus 13 apples still in x",
-    "encumbrance": "unburdened after finishing ration; verify live before moving",
+    "encumbrance": "unburdened confirmed after dropping spent slow wand",
     "gold": 111
   },
   "confirmed_protections": [
@@ -72,15 +72,6 @@
       "wear": "worn",
       "erosion": "thoroughly rusty (rusts completely confirmed)",
       "notes": "Additional T9434 confirmed completely rusted, AC remains −2. Worn metal head protection remains distinct from AC bonus."
-    },
-    {
-      "letter": "o",
-      "appearance": "zinc wand",
-      "identity": "slow monster",
-      "buc": null,
-      "charges": null,
-      "notes": "Known slow monster wand, exact charges/BUC remain unknown; T9293 attempted directional zap against jelly from exact dust ward. Real sequence removed ward and triggered engulf; no positive slow outcome read. Do not rely on it for escape or cast offensively on a protective engraving. T9691 selected via z in clear line: exact 'Nothing happens.' No slowing, operationally depleted; recharge before reliance.",
-      "charge_status": "operationally depleted; precise numeric value not independently observed"
     },
     {
       "letter": "q",
@@ -173,7 +164,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Uncursed at Minetown altar. Two owned food rations inside at T7130, immediately eliminated Burdened without other inventory change: strong evidence for bag of holding, not formally identified. No wands, containers or emergency items inside.",
+      "notes": "Uncursed at Minetown altar. Two owned food rations inside at T7130, immediately eliminated Burdened without other inventory change: strong evidence for bag of holding, not formally identified. No wands, containers or emergency items inside. T10633: 2 rations remain after eating one on D14, 13 apples as observed bag menu, and additionally former oil lamp w off and stowed with earlier lamp M. Treat retained in-bag identifiers as pre-stow only.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -348,14 +339,6 @@
       "notes": "T8611 safe apply at quiet D6 (22,7), explicit 'You produce a high whistling sound.' Source 3.6.7 use_whistle high for noncursed tin and shrill for cursed; not magical recall. Sound may wake nearby monsters."
     },
     {
-      "letter": "w",
-      "identity": "lamp (ordinary oil lamp inferred from price; exact fuel/BUC unknown)",
-      "quantity": 1,
-      "buc": null,
-      "wear": null,
-      "notes": "T9511 exact lamp off in safe D9 southwest room; old lamp M remains off/limited. Starter spare w successfully tested and used in two brief stretches; exact fuel unknown. T9550 explicitly lit on D11; still lit, fuel unknown. T9724 lit at native save; leave on for immediate corridor observation on resume. Remaining fuel unknown."
-    },
-    {
       "letter": "z",
       "appearance": "violet gem",
       "identity": null,
@@ -413,6 +396,13 @@
       "buc": null,
       "quantity": 1,
       "notes": "T10345 D14 floor at (15,19), picked up normally. Tame horse visibly turned to flee when Ensslin stepped onto the scroll, consistent with scare monster as 3.6.7 monmove.c, but species behavior alone not formal identity proof or BUC. Do not read/drop/rely on until justified; documented risk that scare scroll can turn into dust on later pickups."
+    },
+    {
+      "letter": "m",
+      "identity": "brass lantern",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen."
     }
   ],
   "identified_items": [
@@ -455,6 +445,7 @@
     }
   ],
   "map_summary": [
+    "Native save T10633 D13 West Room (4,13), HP79/79 AC−2 XL8 Pw12/12, 111 HUD gold, satiation normal/unburdened/no ailments. Brass lantern m verified lit (replacement for oil lamp w which flickered considerably at T10616, turned off and stowed in x). Exhausted wand of slow monster o left at save tile (4,13), not active escape. Same tame saddled horse last (5,13), adjacent, visible. No hostile in room. Original Hardfought EU browser returned to Ensslin logged-in launcher and 'r) Resume last save [nh367-hdf]'. D14 highest reached; D14 down (5,15), confirmed route, cash register not yet mapped; known pit D14 (42,10) avoid. D13 West Room open east door (8,15) with imp figurine on it, (7,15) 11 rocks, use observed no-pick m as appropriate.",
     "Main D13 T10595 arrived back (33,17) through ordinary D14 up with pet u (33,16) adjacent. 79 HP, 111 HUD, no condition. D14 progress preserved. Retrieve brass lantern D13 West Room (4,13) along mapped route, then refit to stay Unburdened. Official 3.6.7 timeout.c: oil lamp ordinary flickers at 150 and 100 fuel, 'considerably' at 50; exact T10516/T10566 normal flicker 50 turns apart strongly indicates present w about 71 lit game turns left at T10595, not guaranteed if timing/effects vary. Preserve until spare ready.",
     "Main D14 T10595 (7,3) exact known ordinary upstairs. Own tame saddled horse (7,4) adjacent after earlier pit self-escape and regrouping, no hostile visible, HP79/79 AC−2 XL8 Pw12/12 HUD111, normal status. Lit oil lamp w flickered T10516 and T10566, reliable remaining duration not yet measured. D13 brass lantern known (4,13) left previously over carrying threshold; alternative old lamp M in x also low earlier. D14 shop still not located (repeat register/cursing confirms only existence); D14 down (5,15) reliable. Safe route back known D13 down (33,17), onward route to D13 brass via regular D13 upstairs room (22,10) and western locked door now open (8,15).",
     "Main D14 T10461 east room (37,6), HP79/79 AC−2 XL8, no condition. Own horse fell into ordinary pit (42,10) at T10417, exact tame/trapped farlook repeated T10440; glyph remains there T10461, alive last sighting. Avoid pit cardinal/diagonal entry and displacing trapped pet. Bounded searches at x43,8/x43,6/x40,6/x37,6 found no new exit. D14 west stair (5,15) safe approach; north spur (7,14) 14 searches no pass. Corridor x10,y18→x12,y18→x12,y19→x13,y19→(14,19) door (checked and opened) links West to same South Room, a shorter return alternative once pet safe. Spur x12,17→x13,17 to x13–18,y16→(18,15): bounded searches no connection. Shop cash register and curses heard twice thereafter, actual shop still unlocated. Scroll VAS CORP BET MANI picked up at (15,19) as i; hypothesis only.",
@@ -580,8 +571,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Explore the newly revealed southwest D12 passage for preparations and actual down stair; keep verified route back and pet.",
-  "next_action": "On D13 down (33,17), safe route to existing spare brass lantern (4,13). Verify actual horse continuity and no new threat. Keep current oil lamp w lit until replacement ready, restore movement after any temporary pickup burden held only in verified safe room. Maintain actual return to D14.",
+  "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
+  "next_action": "Authorized scheduled handoff, not explicit user stop. Resume existing EU account/nh367-hdf, exact NetHack 3.6.7-1 and T10633 D13 (4,13), checked brass lantern m lit and HP79 unburdened. Horse (5,13) last tame. East route (6,14)→(7,15) rocks→(8,15) door/figurine→(9,15) corridor→D13 (22,10) upstairs room then east/south to D13 down (33,17). Peaceful gnome last (24,7), verify separately. Return to D14 ordinary staircase once safe; known path to D14 down (5,15). Seek equipment/verification, then controlled descent only with actual companion, readiness and reverse route. Rogue level may occur starting D15, and Quest requires XL14 (currently 8); do not enter quest prematurely. No user confirmation needed for authorized resumption.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -914,6 +905,12 @@
       "observed_at": "2026-12-22T00:55:07.160Z",
       "turn": 10595,
       "summary": "G3 controlled reversal from exact D14 up with checked adjacent own tame saddled horse, stable D13 (33,17), same HP/status and adjacent horse, Norn reminder. No action off the stairs before checkpoint. Purpose is replacing nearly depleted light before D15, with actual brass lantern location verified on this run, not abandonment."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:57:09.153Z",
+      "turn": 10633,
+      "summary": "At T10616 w visibly flickered considerably; source timeout.c 3.6.7 threshold50. Reached observed spare brass lantern at D13 (4,13) T10628 with safe route; acknowledged controlled brief burden to pick up m, lit successfully T10630. Turned only w off and stowed in x; dropped explicitly identified exhausted slow wand o on D13 (4,13) and actual movement unencumbered T10633. Actual inventory 'm - a brass lantern (lit)'. Tame horse adjacent at (5,13), clear room, 79/79, hunger normal. Native Shift+S confirmation and y returned same Ensslin EU signed-in launcher and exact matching Resume; no other move followed. Total 621 displayed turns in this window; max depth D14 from D12; no death or ascension."
     }
   ],
   "model_metadata": {
