@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 497,
+  "sequence": 498,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T19:56:02.911Z",
-  "checkpointed_at": "2026-12-22T19:56:02.911Z",
-  "base_revision": "5b2ec54c37a7e106b401e6384463da17f7afbe26",
+  "status": "active",
+  "observed_at": "2026-12-22T19:59:55.357Z",
+  "checkpointed_at": "2026-12-22T19:59:55.357Z",
+  "base_revision": "2493d93a0b4a211150f2ebccd5a8b72067b52231",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1649,6 +1649,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G0 PASS T18591: original EU Ensslin launcher r [nh367-hdf] restored exact 3.6.7-1 D9(52,6) HP106 AC−6, exact Elbereth and same attributes, no visible hostile. Single execution owner; runtime status/CI verified.",
     "Critical logistics: ready d wand of cancellation 5 normal charges explicitly identified, NEVER bag it or self-zap. Source zap.c cancel_monst resist check then mcan=1; no guaranteed success against MR65 nalfeshnee, no invisibility removal, may disable some special attacks (version-specific). Retain as tactical control and research before use. Former E external rebagged; v and u ready, w full healing and z uncursed heal ready.",
     "G6 PASS for consuming explicitly uncursed scroll of genocide on exact 'chickatrice' species: four current chickatrices block escape path, no stone resistance, only two ready low-power daggers, no fire charges. Source read.c SCR_GENOCIDE unconfused uncursed do_genocide(REALLY) and monst.c G_GENO chickatrice, not own role/race; removes all current/future chickatrices (not cockatrices). Opportunity cost lost single genocide for another species, but current lethal cluster/escape route justifies. Verify BUC exact after extraction, no confusion/Blind/Hallu, exact prompt spelling, one action then evaluate. No class genocide unless blessed confirmed. No melee.",
     "G0 PASS recovery following inactivity: optional separate candidate plan publication triggered approval and did not complete; runtime HEAD CP490 verified unchanged and green. Hardfought original tab connection closed; normal reconnect and authorized login to same EU Ensslin succeeded. Native server save r restored 3.6.7-1 at exactly D4 Sokoban (27,5) T18465 HP106 AC−6 with same map/attributes. No duplicate game or lost turns observed. Candidate plan publication is optional, no retry blindly; branch lease before each checkpoint.",
@@ -3821,6 +3822,12 @@
       "observed_at": "2026-12-22T19:56:02.911Z",
       "turn": 18591,
       "summary": "Actual HP106, AC−6, XL9, unencumbered, D9 north room exact Elbereth, native save and same account launcher verified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T19:59:55.357Z",
+      "turn": 18591,
+      "summary": "Actual signed-in account restore same run/position/HP, exact Elbereth."
     }
   ],
   "model_metadata": {
