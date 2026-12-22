@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 366,
+  "sequence": 367,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T12:01:20.615Z",
-  "checkpointed_at": "2026-12-22T12:01:20.615Z",
-  "base_revision": "8703f96e8bf94bc253f90818cba400a18920822f",
+  "observed_at": "2026-12-22T12:03:35.179Z",
+  "checkpointed_at": "2026-12-22T12:03:35.179Z",
+  "base_revision": "b05b8dffbd5f6047357d5ee8d42e9618339464a6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 14763,
+    "turn": 14770,
     "x": 21,
     "y": 16
   },
   "stats": {
-    "hp": 88,
+    "hp": 90,
     "hp_max": 91,
     "power": 15,
     "power_max": 15,
@@ -44,7 +44,8 @@
     "Extrinsic teleport control: T12182 identify p = uncursed ring of teleport control; T12183 equipped right, T12184 inventory confirms worn and free action still on left. Does not itself enable teleport; no claim it overrides level restrictions or Amulet effects.",
     "T12764 actual hostile quantum mechanic AD_TLPT activated ring of teleport control; direct target prompt and cursor selection (9,16) yielded exact actual D9 arrival. Does not itself enable initiating teleport or guarantee level restrictions.",
     "Displacement from re-equipped uncursed cloak w T13831, exact message monsters have difficulty pinpointing location. Ring free action and teleport control directly confirmed worn left and right T13834. Source polyself.c adjabil changes level-based intrinsics on newman; XL7 still Valkyrie speed threshold, reverify; prior intrinsic fire/cold, telepathy not shown lost.",
-    "Optional +0 noncursed cloak of invisibility in bag, exact tested T14627–29. This is not magic resistance. Wearing it removes @ player glyph, so do not use prior @-dependent normal-frame parser; verify actual visible terminal cursor against position (setup stationary then controlled single steps) before movement. Displacement w currently worn; invisibility may assist D10 transit after verified source, enemy visibility and suitable fallback."
+    "Optional +0 noncursed cloak of invisibility in bag, exact tested T14627–29. This is not magic resistance. Wearing it removes @ player glyph, so do not use prior @-dependent normal-frame parser; verify actual visible terminal cursor against position (setup stationary then controlled single steps) before movement. Displacement w currently worn; invisibility may assist D10 transit after verified source, enemy visibility and suitable fallback.",
+    "T14765–14767 optional invisibility equipped and D11 safe cursor navigation tested: DOM snapshot rendered cursor (21,16) on '<', east single (22,16) on '.', west (21,16), exact ':' staircase confirmed with invisible hero. Parser FI must verify true status/prompt/current cursor; not yet used near threats. T14768 displacement restored; invisibility bagged T14769. Source monst.c Woodland-elf, Green-elf, Grey-elf M1_SEE_INVIS; monmove.c set_apparxy unseen 1/3 correct position vs displaced 1/4, elves see invis, so invisibility NOT strategy against known elf group. Prefer displacement, do not claim cloak solves D10."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -259,10 +260,10 @@
         {
           "identity": null,
           "appearance": "hiking boots",
-          "quantity": 1,
+          "quantity": 0,
           "buc": null,
           "prior_letter": "u",
-          "notes": "T12626 exact placed in bag, previously paid 93, BUC and identity unknown."
+          "notes": "T12626 exact placed in bag, previously paid 93, BUC and identity unknown. | T14770 extracted j for bounded price-supported test."
         },
         {
           "appearance": "riding gloves",
@@ -640,6 +641,14 @@
       "quantity": 1,
       "buc": null,
       "notes": "T14594 extracted remaining purchased potion from bag, ready. First h consumed T14593; no other known healing potion."
+    },
+    {
+      "letter": "j",
+      "appearance": "hiking boots",
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "notes": "T14770 direct extraction; price93 implies positive enchantment as described, test not yet performed."
     }
   ],
   "identified_items": [
@@ -915,6 +924,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G4 bounded hiking boots test: established original D9 armor shop stock quote 93 at Ch9 (T8037/T12623). 3.6.7 shk.c getprice/get_cost: 93 implies effective pre-multiplier70 with normal 4/3 charisma, or ~52.3 if additional 4/3 surcharge; possible shuffled boot cost 50/30/8 plus 10 per positive enchant means only70 possible (cost50 +2 or cost30 +4; 8 + n*10 cannot). Thus positive enchantment strongly inferred, generated armor positive spe branch mkobj.c not cursed; BUC remains unknown (later curse/bones not impossible). Cost50 types speed/water walking/jumping, cost30 fumble/levitation +4 extremely uncommon but removable if original generated positive. G4 controlled test only on full HP, verified exact Elbereth, no adjacent enemies, existing low boots uncursed keep backup. If unexpected harmful result, remove immediately. Q22,12 distance4, exact ward last T14769, stop if danger approaches.",
     "T14763 native saved on D11 ordinary up 21,16 HP88/91, XL8 AC-4 St16 Satiated, no visible hostile. No poison/stone/MR/reflection or self-initiated teleport. New noncursed +0 invisibility cloak bagged affords tactical option versus monsters lacking SEE_INVIS but not reliable against adjacency or area effects; wearing removes @ on terminal, so verify visible UI cursor on safe D11 before using in dangerous level. At D10 previous dense crowds, elves ignore Elbereth, reliable rollback mandatory; no blind retry. Source monst.c orc captain, water nymph, wraith, soldier ant, cockatrice lack M1_SEE_INVIS but can still guess/attack or apply passive/hazards; do not infer universal safety. G2/G3/G7 explicit before entry. Horn unknown BUC, not safe cure until verified.",
     "D13 returned from D14 upstairs T14675 full91/91; normal sight/hunger, no visible creatures. D14 succubus alive avoided, gray unicorn/hobgoblin killed. New optional cloak invisibility can help Big Room, but prior @-based parser fails, adapt cursor-based verified location and do not assume invisible vs all monsters. Before Big Room renewed G3/G7 assessment: crowd, no poison, no self-teleport, use cloak only if safe route/see-invis knowledge and cursor verified. Horn BUC uncertain; safe BUC/identify needed.",
     "Gray unicorn slain T14597 in controlled fight after range hit and 3 sword blows; HP briefly68/86, succubus entered and ward verified; quaff extra healing T14593 HP91/91. Unicorn horn acquired h and ornamental cope bagged; corpse consumed T14619, no poison resistance message; normal hunger. Remaining succubus at53,10, avoid close. Dagger floor 61,5; recover and then evaluate cloak at safe ward. Current ward exact last read T14601, verify again. Cannot assert installed MR from appearance or untested cloak. G4 bounded test alternative: all possible un-IDed shuffled cloak types have useful properties but cursed item can lock, may have negative enchant; if risk unacceptable keep bagged until altar or identify.",
@@ -1044,7 +1054,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Authorized continuation: restore exact Attempt24 T14763 D11(21,16), native save. Validate current checkpoint/CI. Develop/test cursor-based observation with newly confirmed noncursed cloak of invisibility on safe D11 room and verify ability to remove/re-wear displacement; analyze D10 Big Room known route and actual threats, only attempt if G2/G3/G7 pass with immediate rollback and tactical alternatives. Aim return toward Minetown neutral altar for BUC/identify and safe poison resistance; assess Sokoban history and possible remaining reward. If new plan insufficient seek other resource options. Never automatically enter D10 while unprepared.",
+  "next_action": "Perform bounded boots test at exact Elbereth if Q remains remote; remove known low boots then wear j, verify exact effect; if harmful remove immediately. Restore protection/normal load. Subsequently reassess D10 with actual boots capability; invis ineffective against elves per source.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2199,6 +2209,12 @@
       "observed_at": "2026-12-22T12:01:20.615Z",
       "turn": 14763,
       "summary": "Recovery: exact EU signed-in Ensslin Resume last save nh367-hdf; restored version 3.6.7-1; dwarven Valkyrie D11 (21,16) T14763 HP88/91 Pw15/15 AC−4 XL8 St16 Satiated, exact Elbereth. No local creatures visible. No turn advanced."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T12:03:35.179Z",
+      "turn": 14770,
+      "summary": "T14765 invisible hero verified on exact cursor (21,16), one safe east step cursor (22,16) then west (21,16) and exact staircase read T14767. Returned displacement T14768, stowed invisibility T14769, renewed exact Elbereth. Source verified elves SEE_INVIS, no assumption invisible route. Extracted pair hiking boots j T14770 for bounded source-price test, HP90/91, Q22,12, no other local creature. No harmful change yet."
     }
   ],
   "model_metadata": {
