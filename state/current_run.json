@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 370,
+  "sequence": 371,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T12:08:34.309Z",
-  "checkpointed_at": "2026-12-22T12:08:34.309Z",
-  "base_revision": "bfca2d22000c24273c7d821546db5e71ade96722",
+  "observed_at": "2026-12-22T12:12:10.503Z",
+  "checkpointed_at": "2026-12-22T12:12:10.503Z",
+  "base_revision": "065f999f4c874a46142390c959abf0b772e615be",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 14780,
+    "turn": 14788,
     "x": 21,
     "y": 16
   },
   "stats": {
-    "hp": 91,
+    "hp": 85,
     "hp_max": 91,
     "power": 15,
     "power_max": 15,
@@ -641,8 +641,8 @@
       "letter": "h",
       "identity": "unicorn horn",
       "quantity": 1,
-      "buc": null,
-      "notes": "T14597 confirmed gray unicorn slain; T14600 directly picked up horn. BUC unknown; source 3.6.7 cursed horn can cause adverse symptoms so safe test/altar before emergency use; do not assume guaranteed cure."
+      "buc": "uncursed inferred from fresh-drop initialization + safe test",
+      "notes": "T14597 confirmed gray unicorn slain; T14600 directly picked up horn. BUC unknown; source 3.6.7 cursed horn can cause adverse symptoms so safe test/altar before emergency use; do not assume guaranteed cure. | T14788 exact 'Nothing happens' no adverse. mon.c make_corpse and mkobj.c TOOL_CLASS guarantee default noncursed fresh horn at generation; no subsequent curse event observed. apply.c uncursed horn can restore 0–3 troubles per use, repeated checks needed."
     },
     {
       "letter": "k",
@@ -938,6 +938,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D10 ward strategy eliminated second Woodland-elf T14782 at full HP, exact ward readback scuffed after attack; re-engrave exact, orc captains and water nymph explicitly fled. Third elf adjacent (57,17), bee at56,18, wraith56,17, orcs two adjacent and growing crowd. After bounded observations last elf hit HP85/91, G8 rollback D11 T14787 exact ward; no poison/theft/drain. Do NOT repeat D10 entry without materially new bypass resource. Unicorn horn source-based BUC now strong: fresh gray unicorn corpse created horn via mon.c mksobj_at(UNICORN_HORN,...,TRUE,FALSE); mkobj.c TOOL_CLASS no blessing/cursing case for unicorn horn (initialized zero), no curse event since acquisition. Actual T14788 use h yielded 'Nothing happens' at normal status, no adverse. Uncursed inferred not formal game ID; can restore attr/status with probabilistic repeats, not a guaranteed emergency instant cure.",
     "D10 T14777–79: one adjacent Woodland-elf killed in two individually verified sword hits, second adjacent Woodland-elf wounded one hit. HP91/91 throughout. G8 triggered retreat when nymph54,14 distance4 and bee53,16 distance5, wraith50,17; native descent to D11 (21,16) T14780 HP91/91, exact Elbereth. New source-verified plan, not blind retry: mon.c setmangry only penalizes hypocritical attacks from Elbereth if target onscary or peaceful; monmove.c onscary explicitly excludes S_HUMAN (elves). Therefore exact Elbereth on D10 down stair can protect against orc captain, killer bee, nymph, wraith while attacking only known hostile elves that ignore it. Verify inscription after every attack, do not attack vulnerable monsters from ward, do not rely on ward until exact readback and observed flight, retreat immediately on malformed ward + close poison/theft/drain or HP fall; no advance away from down until local crowd cleared. If ward approach fails, stop repeating and pursue different prep.",
     "D10 bounded reconnaissance G3: actual arrival exact down (58,18), HP91/91 AC−6, Satiated, no damage, immediate known D11 rollback. G2/G7 FAIL for leaving stair west/north: Woodland-elves at 57,18 adjacent, 56,18 and 56,16 (confirmed farlook) and orc-captain at57,17 adjacent plus 54,16; killer bee49,16, wraith48,16, gecko52,16. Other distant monsters. Elves see invis and ignore Elbereth. G2 conditional one defensive attack on adjacent single elf from actual stair with +6 expert sword, full HP, monitor every attack; if meaningful HP loss (<80), poison/stone/drain threat within4, new troop adjacency or reduced clear rollback, immediately take down stair. Avoid optional leave of anchor. No assumption one strike kills or that foes cannot follow. If unable to safely reduce crowd, retreat and develop alternate way across/level teleport test; no repeated reckless retries.",
     "G3/G7 D10 new readiness: exact +2 jumping boots (AC−6), tested jump to clear visible floor and return to stairs, full 91 HP, St16 Satiated, extra healing accessible, 2 lizards, +6 sword, displacement. No PR/MR/reflection or reliable self-teleport. Invisibility ineffective versus known elves. One bounded reconnaissance D10 from D11 up only with immediate rollback, inspect arrival before any action, stop on crowd, poison threat, high damage/special hazard. Do not auto-reenter after failed gate. Use jump only clear visible route (including intermediate tiles), confirm actual result; can jump back to stair if path clear and distance²≤9. Current Q22,15 fled under exact Elbereth T14777, no immediate damage.",
@@ -1071,7 +1072,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Bounded second D10 operation using new source-backed exact ward to isolate elf group; enter on known down, inspect arrival, write/read exact Elbereth if safe one turn, target only verified hostile elves, check HP/threats/ward every action. Immediate descent if unable to maintain safety.",
+  "next_action": "Investigate controlled TEMOV bypass before any D10 retry. Source-confirmed base100 TEMOV excludes same-run known confusion/scare, candidate destroy armor, teleportation, gold/food detection, magic mapping, fire. Confusion makes destroy armor alter erosionproof without destruction; fire under innate Fire_resistance safe; teleport while confused level tele with worn control ring (choose D9 or known safe shallower depth if prompted; verify arrival). Uncursed swirly potion base50 (booze, sickness, fruit juice, see invisible) controlled test only on full armor exact ward; if booze confuses, use extracted TEMOV while confused, all armor preserved. If sickness source max10 HP and −3..6 attribute, immediately use fresh noncursed horn to restore via checked actions; if other outcome, no blind TEMOV read with valuable armor. Avoid uncertain curse/teleport prompt. Keep k healing available. Do not incur purposeless risk, alternate safe exploration if unable.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2250,6 +2251,12 @@
       "observed_at": "2026-12-22T12:08:34.309Z",
       "turn": 14780,
       "summary": "On D10 down (58,18), first adjacent Woodland-elf slain T14779 after 2 +6 hits; second Woodland-elf hit once and its broadsword missed. No HP loss. Nymph d4 and killer bee d5 closed, G8 rollback to D11 at T14780, exact Elbereth, Q23,14, HP91/91. Read mon.c setmangry and monmove.c onscary: only vulnerable or peaceful attacked from Elbereth causes penalty; hostile elves S_HUMAN are immune, so proposed new ward segregation is source-backed, not yet tested on D10."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T12:12:10.503Z",
+      "turn": 14788,
+      "summary": "D10 second operation: exact Elbereth T14781; wounded Woodland-elf slain T14782, no damage, dust scuffed on reread. Rewrote exact; orc captains and water nymph turned to flee. Third elf adjacent, poison bee two away, wraith two, other crowd; no safe attack with ward scuff risk. T14787 elf hit HP85; returned D11(21,16) same turn exact Elbereth. T14788 actual apply h unicorn horn 'Nothing happens' no adverse; fresh-drop source confirms noncursed by generation absent curse event. No further D10 retry until actual new capability."
     }
   ],
   "model_metadata": {
