@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 506,
+  "sequence": 507,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T20:29:37.446Z",
-  "checkpointed_at": "2026-12-22T20:29:37.446Z",
-  "base_revision": "fb529aa5b9e110311b4240a72117633e5d5ad059",
+  "observed_at": "2026-12-22T20:31:18.683Z",
+  "checkpointed_at": "2026-12-22T20:31:18.683Z",
+  "base_revision": "95dbbc98f772ac58c2b367974e99d4de414a8c5d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 18908,
-    "x": 22,
-    "y": 10
+    "turn": 18944,
+    "x": 44,
+    "y": 15
   },
   "stats": {
-    "hp": 95,
+    "hp": 107,
     "hp_max": 116,
     "power": 21,
     "power_max": 21,
@@ -1124,7 +1124,7 @@
       "identity": "oil lamp",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "T17196 paid13 in Ymla, separate reserve J, BUC and fuel unknown. Existing M previously verified on/off. Test BUC/fuel before dark mines. | T17217 exact neutral altar BUC and pickup. T17219 on, T17220 off, working, actual fuel unknown. Primary new light ready. | T17360 full identify oil lamp, T17369 OFF after exploration, fuel unknown. | T17372 on, direct no dim warning throughout D9–11. T17747 exact 'Your lamp is now off.' Native save confirmed. | T17748 exact ON, no dim warning. | T17987 exact switched OFF at D7(58,4) before native save, fuel unknown. | T18709 exact lamp now ON, no dim warning. | T18907 explicit OFF, unknown fuel."
+      "notes": "T17196 paid13 in Ymla, separate reserve J, BUC and fuel unknown. Existing M previously verified on/off. Test BUC/fuel before dark mines. | T17217 exact neutral altar BUC and pickup. T17219 on, T17220 off, working, actual fuel unknown. Primary new light ready. | T17360 full identify oil lamp, T17369 OFF after exploration, fuel unknown. | T17372 on, direct no dim warning throughout D9–11. T17747 exact 'Your lamp is now off.' Native save confirmed. | T17748 exact ON, no dim warning. | T17987 exact switched OFF at D7(58,4) before native save, fuel unknown. | T18709 exact lamp now ON, no dim warning. | T18907 explicit OFF, unknown fuel. | T18909 ON, flicker T18919, OFF T18942, very low fuel, no reliable illumination until new lamp/fuel."
     },
     {
       "letter": null,
@@ -1399,6 +1399,7 @@
     }
   ],
   "map_summary": [
+    "D13 T18909–44 alternate southern route x22,10→x26,y10–15→x29,16→x33,17 down room→x37..41,y17→(41,16),(42,16),(42,15),(43,15),(44,15) dead end. 10 checked searches no passage; previous 16 too. J lamp flicker and OFF, exact dust ward. Telepathy T18943 identified actual troll (37,17) behind return path and fire ant (47,5), W cluster unchanged. Towel removed sight clear. HP107, no direct threat adjacent.",
     "D13 T18829–18908: ordinary up(22,10) exact Elbereth; killed hill orc one hit after 1 HP, peaceful gnome avoided. West corridor to D13(4,13) verified wand slow monster acquired f, 8 bounded searches north wall no door, returned safe. T18867 morgue ambient clue, T18876–78 telepathy seven W in unvisited NE (three exact wraiths), T near north room. New corridor (25,8)..(31,8),(31,9),(31,10)..(35,10) connects initial room to north door(35,9); T18892 entering door exposed troll lightning for 26HP and blindness. Immediate reverse through cover, horn cured, back to up(22,10). At T18908 HP95/116, exact Elbereth, lamp J OFF. Native save confirmed original signed-in EU launcher. D13 quest portal unlocated/unentered, XL10 gate remains.",
     "D12 T18783–94 direct Gliwice upper row through (17,13),(16,13),(15,12)→(13,12) formal potion of gain level paid400, bagged, no debt. Left same route via (16,12),(16,13),(17,13) to outside (18,13); full HP and normal load.",
     "D12 T18708–83: known up(40,15) safe, J lamp on; discovered extra closed secret door(40,13), left untouched. Used known open (42,13) corridor north, peaceful dog avoided, west through x37 y8–11, x34 y12–15, (33,18) then open (32,18), peaceful dwarf lord not attacked. Three isolated ogres killed T18736,18749,18772, second inflicted 6 damage which fully healed, third dagger recovered, 35 gold selective pickup. A fourth ogre north room last (25,4) at T18777; no pursuing glyph on shop approach. D12(18,13) outside Gliwice, full HP, old dust malformed.",
@@ -1673,6 +1674,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G2/G6/G8: D13 alternate southeast deadend (44,15) reached safely, repeated 10 searches no opening (prior 16). Exact ward T18943, full sight T18944. Telepathy T18943 actual troll (37,17) on sole west return route, exact ID, assume armed with lightning from prior unless disproved; no shock/reflection. Fire ant (47,5), previously seen at (51,15), resistant to fire but hero also fire resistant, W cluster still NE. Source 3.6.7 muse.c find_offensive requires orthogonal/diagonal lined_up and charged wand; cancellation doesn't disable carried wand. At deadend troll 7 tiles behind with bends, no immediate line; no blind melee. G6 PASS conditional for using last s digging (0:1) east from (44,15) to create lateral path away from approaching dangerous troll and possibly connect east accessible region previously observed ant; source dig.c zap_dig digdepth rn1(18,8), ordinary rock may_dig, no guarantee connects across hidden terrain, possible door/wall effects. Compare alternative down hole: one-way random D14 landing; west path blocked by T with known lightning, higher immediate risk. Spending last charge justified by actual retreat obstruction, not optional shortcut or depth ambition. Verify fresh screen and exact west distance, one charge, no self/down accidental, stop on any uncertain prompt, then assess resulting corridor; if no path need safe ward retreat/alternate. w/z healing ready, HP107/116, exact ward and normal status. No blind advance into revealed hostile.",
     "G0 PASS T18908: original signed-in Hardfought EU Ensslin launcher r [nh367-hdf] restored exact 3.6.7-1 D13(22,10) HP95/116, XL10 AC−6 and same Elbereth/attributes. No other visible monsters, normal status. Previous runtime HEAD validated and one owner.",
     "Strategic opportunity G7 conditional: source sounds.c 'unnaturally quiet' is actual morgue undead clue; telepathy T18876–78 observed seven W at east x56..62,y5–6, THREE directly confirmed wraiths (56,5),(58,5),(62,6); no graveyard entry or exact layout. 3.6.7 monst.c wraith SP12, AC4 MR15, 1d6 drain touch, M2_STALK; Excalibur wielded supplies drain resistance (mhitu.c AD_DRLI checks !Drain_resistance). eat.c PM_WRAITH -> pluslvl(FALSE) if fresh actual corpse consumed. mon.c LEVEL_SPECIFIC_NOCORPSE and mklev.c morgue marks entire level graveyard; corpse chance ~1/6 on graveyard vs 1/2 on normal other level. dog.c keepdogs and mondata.c levl_follower allow adjacent stalking nonfleeing mobile wraiths to follow stairs; conditional strategy lure ONE at a time to D12, not from Elbereth if fleeing, verify actual follow/landing and safe kill, then eat fresh exact wraith corpse. No class-wide identity claim; beware Nazgul sleep breath and barrow wight, other threats. Do not risk multiple or armed troll to reach reward. Need safe access corridor first (unexplored east dead ends x43,7/x44,15); do not consume last digging charge without G6. Current actual safe D13 up, heal naturally or use known potion if justified before reengagement.",
     "G8 CRITICAL: T18892 entering D13 north room at (35,9), troll at (34,8) immediately zapped platinum wand of lightning, 26 HP loss to90/116 and Blind. Bolt also hit troll; do NOT assume exhausted or dead. No shock resistance/reflection. Retreat (35,10) west behind wall to (31,10), exact uncursed horn use T18898 cured blindness, then west via (31,9),(30,8)..(25,8),(24,8),(23,9),(22,10). HP95, no further harm, sight normal. Post-hit direct T18906 inventory confirms cancellation (0:5), digging (0:1), slow wand, rings, healing w/z, Excalibur +6/armor/lizard intact. G2 FAIL further approach to armed troll until heal, safer cover, reliable mitigation/counter or alternate route. Cancellation affects monster abilities but does not neutralize wand item; do not assume it solves ranged lightning. Lightning threat must be treated even with HP full; avoid line, don't enter blind door next to known but uninspected armed T. G0 safe native save at exact D13 up and Elbereth T18908, original EU Ensslin launcher r [nh367-hdf] shown; status paused technical handoff only.",
@@ -1916,7 +1918,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Acquire quest-ready XL14 via controlled wraith opportunities discovered D13 and verified gain-level potion (BUC pending), protect character against armed troll/lightning and acquire needed MR/reflection/shock/water-crossing, then legitimate quest/Medusa/Castle gates. No premature entry.",
-  "next_action": "Resume original native save r; verify D13(22,10) exact HP95/116, ward and no ailments, check inventory. Restore HP to safe margin before further dangerous combat. Plan safe access to D13 morgue, avoid lightning troll via alternative corridor or verified mitigation with adequate ready healing. Wraith lure only isolated, nonfleeing, with actual safe D12 arrival. No further mandatory user confirmation; continue production.",
+  "next_action": "If current live safe geometry remains, use last digging charge east from exact D13 deadend (44,15), justified by armed troll obstructing west route and known eastern area. Observe opened cells and actual threats; do not assume corridor reached room. If blocked, assess alternative safe survival route and heal. No further high-risk inputs without readback/CI.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3911,6 +3913,12 @@
       "observed_at": "2026-12-22T20:29:37.446Z",
       "turn": 18908,
       "summary": "Native r restored same 3.6.7-1 Ensslin D13(22,10), HP95/116, exact Elbereth; no turn elapsed or identity discrepancy."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T20:31:18.683Z",
+      "turn": 18944,
+      "summary": "Actual D13 (44,15) HP107/116, exact Elbereth T18943 and sight restored T18944. Telepathy confirmed troll on return route (37,17), fire ant (47,5), no adjacent threat; lamp off after low fuel. G6 lateral digging plan."
     }
   ],
   "model_metadata": {
