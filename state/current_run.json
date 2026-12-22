@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 395,
+  "sequence": 396,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T15:02:18.188Z",
-  "checkpointed_at": "2026-12-22T15:02:18.188Z",
-  "base_revision": "7657cc204e10714c60fbb460526942602207a2f9",
+  "observed_at": "2026-12-22T15:03:26.337Z",
+  "checkpointed_at": "2026-12-22T15:03:26.337Z",
+  "base_revision": "7cdea7b7c7f5a56c94f9788fafc49002721d1c20",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 16109,
-    "x": 58,
-    "y": 5
+    "turn": 16119,
+    "x": 52,
+    "y": 13
   },
   "stats": {
     "hp": 106,
@@ -31,8 +31,8 @@
     "power_max": 18,
     "ac": -4,
     "xl": 9,
-    "hunger": "Normal T16109",
-    "encumbrance": "Unencumbered T16109",
+    "hunger": "Normal T16119",
+    "encumbrance": "Unencumbered T16119",
     "gold": 0,
     "wisdom": 13
   },
@@ -48,7 +48,8 @@
     "T14765–14767 optional invisibility equipped and D11 safe cursor navigation tested: DOM snapshot rendered cursor (21,16) on '<', east single (22,16) on '.', west (21,16), exact ':' staircase confirmed with invisible hero. Parser FI must verify true status/prompt/current cursor; not yet used near threats. T14768 displacement restored; invisibility bagged T14769. Source monst.c Woodland-elf, Green-elf, Grey-elf M1_SEE_INVIS; monmove.c set_apparxy unseen 1/3 correct position vs displaced 1/4, elves see invis, so invisibility NOT strategy against known elf group. Prefer displacement, do not claim cloak solves D10.",
     "T14774 AC−6 from +2 hiking boots exact inventory; T14774 #jump prompt, T14776 actual jump x21,16→x23,17, T14777 actual jump back to x21,16; confirms extrinsic jumping. Source apply.c is_valid_jump_pos physical dist²≤9, target visible, path checked; jump uses walk_path/hurtle_jump then nomul(-1), hunger rnd25. Requires unencumbered, Str≥6, hunger>100, no wounded legs/grab/levitation. Not teleport, obstacle/monster can truncate path, no jumping adjacent to unknown danger. Do not equate 1 displayed turn with one action.",
     "T14792 actual apply h cured Conf after booze, confirming useful horn; curse absent by behavior and fresh-drop source. Cure chance not guaranteed first application, always verify. T14874 cursed ordinary +0 leather gloves worn, AC−7; prevents direct corpse contact stoning in applicable handling, not stone resistance. Rings currently locked under cursed gloves, prioritize remove curse; no damage or inability to move.",
-    "T15889 D21 actual 'tame warhorse' exact farlook (32,8), following successful carrot throw along clear line from (32,4). Pet provides tactical support but no guaranteed protection; monitor pet identity and actual proximity, impairment, feed and follow behavior."
+    "T15889 D21 actual 'tame warhorse' exact farlook (32,8), following successful carrot throw along clear line from (32,4). Pet provides tactical support but no guaranteed protection; monitor pet identity and actual proximity, impairment, feed and follow behavior.",
+    "T16119 exact 'You have a sad feeling for a moment, then it passes.' Source 3.6.7 mon.c monkilled emits when mdef->mtame !=0 and DEADMONSTER after invisible kill. Only known living pet was the tame warhorse, so its death is confirmed by message and disappearance; specific killer not visible (xorn nearby, inferred, not proof). No currently verified pet support."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -912,6 +913,7 @@
     }
   ],
   "map_summary": [
+    "D21 T16109–19: tame warhorse verified (57,7) on recovery. Retraced from (58,5) via (58,6..9),(57,9..11),(56,11), xorn X in nearby rock at (57,12), farlook temporarily stone due wall walk. Retreat (55,11),(54,11),(54,12),(53,12),(53,13); distant combat noises T16118, horse last seen (54,11). On (52,13) T16119 exact sad feeling, source mon.c confirms offscreen tame-monster death. Hero remained full HP106 AC−4. No pet corpse or exact killer observed.",
     "D21 T16068–16109: retraced from (68,15) through (67,15..17)→(66,17)→(66,18)→(65,18) and recovered exact elven dagger v at ready T16073; burden restored by stowing one of two lizards T16074 (one A outside,3 bagged). West via (64,18),(63,17),(62,16),(62,15),(61,15)→x60..57,y15. Xorn X (58,16) exact farlook T16081 adjacent, exact Elbereth T16082, retreated via x57,y16..17 and x56..54,y17→(54,18) west x53..51,y18. Xorn avoided, no damage. From x51 y17..13 east x52..53,y13 north(53,12)→(54,12)→(54,11) east x57,y11 north y10..9→(58,9)→doorless(58,8)→(58,7)→(59,6) NE room. Box(60,6) exact farlook empty unlocked, pet later picked it up; no loot. Blue gem(58,4) exact, pickup declined on burden. East open door(61,5) leads only visible diagonal #(62,6) not pursued; alternative via room west/south. Current (58,5), full HP106 AC−4, exact Elbereth T16109, no visible hostile, tame horse last (56,6) nearby. Native save confirmed signed-in EU Ensslin launcher Resume last save nh367-hdf. No game input after save.",
     "D21 T15995–16067: south door(74,9) of down room checked/opened, corridor x74 y10..12→(75,12) south to room x72–76 y16..19. Only leather armor(73,18), left for lack of value; lamp brief on/off, peaceful tengu in room. Pet independently fought tengu (no direct player attack), result unknown, pet followed. Retraced to down(72,8), ward degraded; passed without descent. Return via (70,8)→(69,8)..(69,12)→(68,12)..(68,15)→(67,15)..(67,16). Jaguar f (65,18) identified, one elven dagger hit T16032, dagger floor (65,18) confirmed T16035 under player. Adjacent red naga(64,17), G2 fail multiple threats, withdrew via x66,18→x67,17→x67,16. Pet fought and followed. Hungry T16039, ate apple f on ward, random rotten confusion/unconsciousness; combat awakened T16042, horn cured immediately, naga fire breath struck despite intrinsic resistance, wooden shield burnt AC−5→−4, no HP harm. Retreated nonaligned via (67,15)→(68,15)→(68,14), isolated jaguar slain T16046 one sword attack, red naga slain T16047 three observed sword hits, HP106. Both corpses at(68,15), wand of digging s picked T16049, BUC/charges unknown. Exact renewed ward T16050; fresh jaguar meal random rotten unconsciousness but woke with HP106 T16058, partly eaten, finished T16067 without further status. Red naga corpse left. Inventory directly verifies healing m still held, s digging, k aluminum, t polymorph, burnt shield/helm/cloak/gloves, bag28, no dagger. Pet tame verified before swap T16047, now (67,15) nearby. No Medusa entry.",
     "D21 T15933–15994: pet alone defeated gray ooze T15934 with one observed bite to pet, hero HP94 and sword unaffected. East from (37,17) through x38..47,y17; verified lamp (45,19) via x45,y17..19, empty 'This lamp has no oil' test, exact dropped, unencumbered T15945. East room via (47,17)→(49,18)→x52..54,y18, bypass boulder(54,19) via (54,17) east x57,17 then x57,16..15→x60,15→open door(61,15) into room x62..64,y15..19. 49 gold from (62,16) bagged, fountain(64,19) avoided. East exit(65,18)→(66,18)→(66,17)→(67,17)→x67,16..15→(68,15) north x68,14..12→(69,12) north x69,11..8. Ten checked searches at apparent deadend revealed secret door(70,8) T15989. Checked untrap none, open T15990. Lamp lit T15991 revealed D21 down(72,8) and stationary spotted jelly(72,6). Approach x71,8→x72,8, exact down read, lamp OFF T15993, exact Elbereth T15994. Pet tame verified repeatedly and nearby x73,7 last; no pet death. New closed south door (74,9), unknown corridor. D22 not entered: G7 UNKNOWN/FAIL because Medusa may be next per 3.6.7 dungeon.def D(25,5) and medusa(-5,4); actual variant/layout not observed and no MR/reflection/reliable water crossing or independent escape. Maintain G7. Explore remaining D21 or backtrack for gear.",
@@ -1100,6 +1102,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T16119 pet death source-confirmed; likely xorn-related but unobserved killer. Do not rely on pet, return for corpse, or deliberately engage wall-phasing Xorn, speed9 AC−2, 3×1d3 claws + 4d6 bite max33. Current Xorn position unknown, follows stone, ward only when verified. Hero HP106, armor AC−4, healing m at hand.",
     "D21 xorn(58,16) exact T16081, wall-phasing and multiple attacks, avoided using ward and route; no loss but may pursue through walls. Current nearby room safe at last observation, do not assume future safety. Pet picked up an empty large box, may slow/relocate belongings; check actual identity and proximity. Now v elven dagger ready, s digging wand, one A lizard ready and three bagged, healing m at hand. G7 D22 potential Medusa still blocked; prioritize gear preparation rather than descent.",
     "T16043 red naga breath aligned along (65,18)→(67,16), HP immune but shield burnt. Confusion from fresh/inventory food can occur despite normal initial HUD; free action does not prevent rotten-food unconsciousness, immediately horn/verify and avoid directional input. Both jaguar and red naga killed; pet alive, possible injury unmeasured. Dagger floor (65,18), last confirmed after pet movement, s now digging wand; do not throw s as dagger. G7 still not met.",
     "G7 UNKNOWN/FAIL at down D21(72,8): source dat/dungeon.def 3.6.7 medusa @(-5,4) relative to randomized DoD depth; no proof D22 ordinary. Required gaze defense and robust water crossing/return resources not complete. Do not descend for depth; prepare. Spotted jelly (72,6) exact speed0 passive acid, avoid contact; not a stone resist source. Tame horse near (73,7), coordinate changes, reverify. Lantern near burnout; empty lamp left x45,19. Pet may carry dropped cancellation wand or other loot; never bag unknown wand.",
@@ -1254,7 +1257,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D21 current(58,5) after exact native recovery, full HP106 AC−4, exact Elbereth and u nearby, verify tame. Continue gear-oriented backtrack from NE room via (58,8), central rooms and known D21 up, or explore additional known safe corridor if useful. D22 possible Medusa, G7 not met. No gameplay before CI.",
+  "next_action": "D21 current(52,13) T16119 HP106/106 AC−4, continue retreat away from Xorn to known up via x51,13 south, eastern room west x37,y17 to x24,17 then x23 north and x25 to up room(21,4). No voluntary pet-body recovery. Seek armor repair/holy water and early fountain, shop ID; G7 not met. Verify CI before movement.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2583,6 +2586,12 @@
       "observed_at": "2026-12-22T15:02:18.188Z",
       "turn": 16109,
       "summary": "Original signed-in EU Ensslin launcher resumed last save nh367-hdf; displayed 3.6.7-1 and exact dwarf Valkyrie status D21(58,5) T16109 HP106 Pw18 AC−4 XL9. No adverse status/hunger/encumbrance. Exact Elbereth read on recovery, visible u near (57,7), no other visible foe. No additional game turns."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T15:03:26.337Z",
+      "turn": 16119,
+      "summary": "Tame warhorse exact farlook after resume; xorn X visible in rock behind at (57,12). On controlled retreat, 'You hear some noises' T16118 then exact 'You have a sad feeling for a moment, then it passes.' T16119; only known pet disappeared. Source mon.c monkilled explicitly requires tame victim and DEADMONSTER for this message. Pet death verified, exact killer unknown, xorn suspected. Hero full HP, no status effects."
     }
   ],
   "model_metadata": {
