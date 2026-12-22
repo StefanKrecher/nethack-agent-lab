@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 496,
+  "sequence": 497,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T19:53:12.501Z",
-  "checkpointed_at": "2026-12-22T19:53:12.501Z",
-  "base_revision": "d638253501c1b43134c6f50094dce85f9aac3800",
+  "status": "paused",
+  "observed_at": "2026-12-22T19:56:02.911Z",
+  "checkpointed_at": "2026-12-22T19:56:02.911Z",
+  "base_revision": "5b2ec54c37a7e106b401e6384463da17f7afbe26",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 18559,
-    "x": 70,
-    "y": 8
+    "turn": 18591,
+    "x": 52,
+    "y": 6
   },
   "stats": {
     "hp": 106,
@@ -33,7 +33,7 @@
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 1,
+    "gold": 0,
     "wisdom": 15,
     "strength": 25
   },
@@ -1382,6 +1382,7 @@
     }
   ],
   "map_summary": [
+    "Main D9 T18559–91: left chest unlocked, four items remain. South x70 to (69,15) cursed spear pile passed, leprechaun hit for 1HP and stole only loose 1 gold (624 bagged unchanged). Iskenderun shop visit exact peace; splint mail 107 and ring mail 133, no MR/reflection, no purchase or debt. Source objects.c bronze plate 450 wt AC6 MC1 and splint 400 wt AC6 MC1; 50 wt reduction alone not worth BUC/armor swap and rust risk. Returned via x70 north, ettin mummy (69,7) exact one Excalibur attack destroyed without damage; no corpse consumption. West through peaceful cat/unicorn room, unicorn moved before gift could align, no throw; (65,4) passive search found hidden north door not opened. West via (64,6),(63,7),(62,8),(58,9),(55,10),(53,9),(52,8), exact open door (52,7), orc shaman pointed/cursed then killed one hit with no HP loss. Safe room (52,6) T18591, 4 gold pieces on floor left, exact dust Elbereth. Native save yes, same signed-in EU Ensslin launcher Resume last save [nh367-hdf]. No turn after save.",
     "Main D9 T18545–59: peaceful white unicorn moved out of clear aligned throw, no gift after bounded reposition; peaceful cat not attacked. East door (69,7) open, chest exact (70,8) in corridor. Six negative #untrap checks T18552–55 (source trap.c probabilistic 10/(MAXULEV+1−XL)=10/22, not guarantee), #loot locked, skeleton key I successfully unlocked T18556 no damage. Contents scroll identify and cancellation wand, two spellbooks and slime mold/booze left. Took b identify and d cancellation T18558, read identify and chose d, actual full ID (0:5), no cursed/blessed prefix. Rebagged E dagger T18559 restored unencumbered. HP106; no new visible threats current. NEVER bag d cancellation.",
     "Main D8 T18531–44 from Sokoban exit via (68,7),(69,8),(70,10..14), temporary towel check T18540 showed no telepathic enemy at old I(70,18), actual other threats distant. Removed towel T18541 and proceeded (71,15),(72,16),(73,17) to down(75,17), exact T18544. D9(68,6) T18545 HP106 AC−6, faded ward. Exact peaceful white unicorn (65,4), peaceful large cat (68,7), leprechaun (70,8). Avoid magic trap (67,9), avoid peaceful attacks.",
     "Sokoban D7 T18523–31: uncursed scroll of genocide directly verified H from bag; T18524 exact 'Wiped out all chickatrices.' Source 3.6.7 read.c and monst.c confirm successful species genocide, not class. Four current threats removed without contact or damage; toy opportunity spent deliberately. Recovered exact dagger v at (40,13), E/u still at hand, unencumbered; traversed former threat locations and exact down(38,10) T18531→Main D8 (64,6). Full HP106 AC−6, no hostile in arrival room. No changes to puzzle boulders or top reward.",
@@ -1879,7 +1880,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Continue south along D9 x70 corridor to armor shop, assess actual stock and prioritize MR/reflection/AC; avoid magic trap (67,9), retain external cancellation, never blind equip.",
+  "next_action": "Resume exact Main D9 (52,6) T18591 106/106 via r; verify room/ward and west door (49,6). Continue via known north-west corridors toward regular D9 down(9,16), target safer XP/gear and MR/reflection/water crossing; avoid D10 Big Room when conditions unsafe and no Medusa before G7. Retain external d cancellation (0:5) and two healing potions. No parallel instance.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3814,6 +3815,12 @@
       "observed_at": "2026-12-22T19:53:12.501Z",
       "turn": 18559,
       "summary": "Exact chest loot and d wand cancellation (0:5) via identify, normal HP106 unencumbered, no trap triggered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T19:56:02.911Z",
+      "turn": 18591,
+      "summary": "Actual HP106, AC−6, XL9, unencumbered, D9 north room exact Elbereth, native save and same account launcher verified."
     }
   ],
   "model_metadata": {
