@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 479,
+  "sequence": 480,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T18:23:56.020Z",
-  "checkpointed_at": "2026-12-22T18:23:56.020Z",
-  "base_revision": "1ed7c0b28d97a9f341387ab9ed66aaffff3f8be7",
+  "status": "saved",
+  "observed_at": "2026-12-22T18:26:03.816Z",
+  "checkpointed_at": "2026-12-22T18:26:03.816Z",
+  "base_revision": "0d9d040c7464e08498895c63e1003e8fd8e031cb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 18312,
+    "turn": 18340,
     "x": 69,
     "y": 6
   },
@@ -1287,6 +1287,7 @@
     }
   ],
   "map_summary": [
+    "Main D8 T18313–23: descended at full HP, gnomish wizard cast 'brain is on fire' on arrival, HP99. Identified adjacent wizard (43,8), one Excalibur attack killed. From doorless (43,8), exact plains centaur (42,9) killed one Excalibur hit, exact snake (43,9) killed one hit with poison resistance, hobgoblin (43,10) killed with single javelin b at range, recovered exact b. Orc shaman (44,11) cast then cursed (no other damage/status), exact isolated one Excalibur hit killed. Hill orc (45,11) next, deliberate retreat via (43,9),(43,8),(43,7),(44,7) up→D7(69,6) T18323. HP101, checked rest T18324–40 restored 106, exact Elbereth T18340, lamp off; native save confirmed signed-in EU Ensslin launcher 'Resume last save [nh367-hdf]'. No subsequent game input.",
     "Main D8 T18256–86: exact two old I markers (32,8),(70,18) remembered unseen creature, not confirmed current. East route (47,6) then (48,6): picked E dagger and u orcish dagger, third declined at burden prompt; remained unencumbered. North corridor x54,y6..8 blocked by boulder (54,9), wall (55,6) exact. Alternative eastern room access open door (62,8) from (62,9), accessible via southern corridors. Returned to central room. D8 south door (43,8) exact closed, #untrap said 'You find no traps on the door' T18272, unlocking with key I triggered trap KABOOM T18273 10 HP and Stun; horn h immediately cleared Stun T18274. Door now destroyed/doorless. On verified ward recovered HP99, Wi15, but hobgoblin (43,9) and gnomish wizard (42,9) exact hostile/unconfirmed peaceful, avoided engaging two. Up (44,7) T18285→D7(69,6) T18286. Exact dust Elbereth T18287, checked rest to full HP106 T18312. No monster followed, no other status, Excalibur retained.",
     "Main D7 T18221–55 all eight C glyphs individually farlook confirmed statues, untouched. Northern corridor bypass via (27,6)→(33,6)→x41–60,y5→x61–69,y6; D7 down (69,6). Actual Main D8 (44,7) T18256 HP106 AC−6, faded ward not protective, searching found hidden door. Second up (64,6) likely Sokoban, exact confirm. Two distant I glyphs (32,8)/(~70,18) unclassified, no encounters; reobserve as required.",
     "Main D6 T18194–18221 route (46,16)→(47,15)→north x45→west y7, Excalibur passive search revealed hidden south door (42,8) T18204; not approached. West via open door (30,5), (22,7) down exact. D7 Main (23,5) arrived T18221 HP106 AC−6. Oracle room centaur glyphs may be statues; don't assume all are safe, use fresh farlook. Down (69,6) prior known ordinary; route via east doorless (27,6) and northern corridor, verify.",
@@ -1539,6 +1540,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D8 returning staircase is not invulnerable: wizard attacked on arrival for 7HP; verified isolated adjacent and killed with +6 Excalibur. Current D8 remaining visible hill orc, likely more monsters; use fresh arrival and G2, control chokepoint. Do not treat Elbereth as universal spellcaster protection; do not fight from ward. Northern route to Sokoban blocked by boulder and wall, use south corridor.",
     "G8 door trap false negative: one no-trap #untrap does not guarantee safe door; actual D8 (43,8) explosion did 10 HP/Stun despite prior check. Horn immediately cured. Future optional locked doors use multiple bounded checks (still probabilistic), safe HP and escape, weigh alternatives. D8 gnomish wizard and hobgoblin last adjacent south corridor, reassess on return; don't fight two simultaneously or from Elbereth.",
     "G6 PASS renewed for one dip at second ordinary fountain: cursed thoroughly rusty +6 still wielded, erosion capped and success blesses/clears. Full health, ready heal, mapped west retreat and adjacent exact Elbereth. Other fountain outcomes remain as CP472; evaluate each new frame, not unchecked repetitions.",
     "G6 PASS conditional for exactly one #dip of wielded single +6 ordinary long sword a at non-town fountain, lawful XL9. Official 3.6.7 src/fountain.c dipfountain: 1/6 candidate if Excalibur not already created, success bless/rustproof/clear erosion; other cases water damage, curse, water demon/nymph/snakes, gush/dryup. G2/G8 after every dip: if dangerous monster stop, prioritize west retreat/Elbereth (reverify; gush may alter terrain), controlled melee/range for isolated snakes (poison resistance), avoid nymph theft, demon evaluate exact speed/attacks/wish prompt; dig wand s 0:1 if ordinary level permits. Full HP, healing z, jump boots, no encumbrance. No guarantee path or artifact; no dip Minetown. Keep sword wielded if cursed.",
@@ -1759,7 +1761,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Restored full HP on D7; descend D8 when safe, observe fresh monster positions and prioritize isolated control. Then use doorless (43,8) and south corridor route to (62,9) and exact open door (62,8) toward Sokoban. Do not push boulder at (54,9).",
+  "next_action": "Resume native save [nh367-hdf] under same account, verify D7(69,6) T18340 HP106; descend only after fresh G3. Address D8 remaining hill orcs one at a time; approach branch via southern (43,8) doorless corridor, east y11, north to (62,9) and open door (62,8). Verify actual Sokoban progress before any puzzle action.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3592,6 +3594,12 @@
       "observed_at": "2026-12-22T18:23:56.020Z",
       "turn": 18312,
       "summary": "Door explosion despite prior check, horn cured Stun; tactical ascent and checked rest restored 106/106 HP, Wi15, normal status."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:26:03.816Z",
+      "turn": 18340,
+      "summary": "Full HP106 at D7 stair room; exact Elbereth; native save yes, signed-in launcher r Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
