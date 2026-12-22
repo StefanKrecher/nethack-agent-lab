@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 543,
+  "sequence": 544,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T22:24:44.900Z",
-  "checkpointed_at": "2026-12-22T22:24:44.900Z",
-  "base_revision": "527175dd7118d2c4ad651599b28c46bfca0a4887",
+  "observed_at": "2026-12-22T22:25:41.354Z",
+  "checkpointed_at": "2026-12-22T22:25:41.354Z",
+  "base_revision": "48dc67ad7eaf48cf46aafd5eb7299c715c8e04b5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 4,
+    "dungeon_level": 1,
     "max_dungeon_level": 21,
-    "turn": 20430,
-    "x": 12,
-    "y": 5
+    "turn": 20431,
+    "x": 58,
+    "y": 15
   },
   "stats": {
     "hp": 148,
@@ -895,7 +895,7 @@
       "quantity": 0,
       "buc": "uncursed (source-proven remove curse while wielded; no cursed prefix in fully identified inventory T12258)",
       "charges": 0,
-      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion. | T15210 direct exact (0:8). | T15295,15311,15372 exact lit field effects at D17 start, middle, ring rooms; 3 charges used from 8, 5 inferred remaining, confirm inventory. | T15459 and T15478 exact lit fields D18 east and southeast rooms; 2 spent, 3 inferred remaining. | T15488 exact light field D19 south room, 1 additional spent, 2 inferred remaining. | T15529 direct inventory (0:2). T15557 exact light field D19 north room, 1 inferred remaining. | T15786 last counted light charge lit room; (0:0) inferred, do not depend on remaining charges. | T15793 exact (0:0), no normal charges. | T15802 exact stowed in x, no normal charges."
+      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion. | T15210 direct exact (0:8). | T15295,15311,15372 exact lit field effects at D17 start, middle, ring rooms; 3 charges used from 8, 5 inferred remaining, confirm inventory. | T15459 and T15478 exact lit fields D18 east and southeast rooms; 2 spent, 3 inferred remaining. | T15488 exact light field D19 south room, 1 additional spent, 2 inferred remaining. | T15529 direct inventory (0:2). T15557 exact light field D19 north room, 1 inferred remaining. | T15786 last counted light charge lit room; (0:0) inferred, do not depend on remaining charges. | T15793 exact (0:0), no normal charges. | T15802 exact stowed in x, no normal charges. | T20430 bag attempt explicitly rejected 'The silver bell cannot be confined in such trappings'; exterior retained, no charge used."
     },
     {
       "letter": null,
@@ -1435,7 +1435,7 @@
       "identity": "The Orb of Fate",
       "quantity": 1,
       "buc": "blessed by source initial spawn; current BUC not formally identified",
-      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive."
+      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive. | T20431 #invoke F positive Quest target 1, exact Home1 arrival (58,15) HP148, cooldown now active (don't repeat without source/time)."
     },
     {
       "letter": "G",
@@ -1923,6 +1923,7 @@
     "Home5 telepathic observation T20418: inner H at (33,10),(37,10),(32,11),(36,11),(37,11),(32,12),(36,12),(37,12),(39,12),(47,12),(33,13),(45,13); inner a at (37,8),(32,10),(39,10),(38,11),(32,13),(36,13),(37,13),(33,14). No mind-bearing foe seen y15–16. Towel removed T20419, full sight. Source Val-goal raw y12 map x13..21 dry => actual (35..43,16), target (39,16) on dry floor 4 squares S of nominal Surtur and no adjacent detected enemy."
   ],
   "known_risks": [
+    "T20431 Orb invoked positive Quest 1, same run Home1 (58,15) full HP, Burdened. Bell cannot be bagged; exterior, no charges used. Norn formal completion pending; actual Home1 route source +2,+2 and color-aware dry floor. Do not reuse Orb during cooldown.",
     "T20428 third Excalibur strike killed Lord Surtur exact; death narrative. T20430 Orb of Fate F and silver Bell G acquired, hero full HP148, Burdened from weight. No artifact claimed before direct pickup; formal quest return to Norn pending. Keep Orb outside bag for carried effects. No spending bell charges. Use direct positive quest level teleport via Orb #invoke when safe and verify landing; no negative/zero/random target.",
     "T20425 Surtur teleported outside, magic missile and quest taunt. Two precise Excalibur blows T20426/20427, no HP loss, explicit Surtur escapes upstairs. Hero followed exact clear (67,14)→Home4(13,5); Surtur directly W (12,5), exact farlook. Down stair retreat available, no nearby other foes. G2 direct finishing strike conditional on current live frame.",
     "T20419 controlled z landing exact (39,16), no HP loss; explicit Lord Surtur picks up a glass orb and zaps maple wand, magic missile whizzed by twice. E was noncursed and controlled evacuation to exact (60,15) T20420 full HP. Surtur active and armed, both scrolls consumed. No reliable teleport left; prior stairs and dry route retained.",
@@ -2201,7 +2202,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Lord Surtur killed; Orb of Fate and Bell of Opening recovered. Return to Norn to formally complete quest, maintain Orb exterior and secure Bell, restore unencumbered mobility. Then prepare for Medusa/Castle gates, MR/reflection and permanent water crossing.",
-  "next_action": "Stow G Bell safely, keep F Orb exterior. Restore unencumbered by discarding/temporarily stashing low-value spare books/exhausted tools only if needed. Source #invoke Orb level teleport positive Quest 1 (#level display), use from safe dry tile and verify target prompt, actual Home1 arrival. Return to Norn via fixed dry paths only; no new combat or lava/ice exposure unnecessary.",
+  "next_action": "Home1 (58,15) via Orb invocation, full HP Burdened. Norn return: use fixed dry source Home1 path + live color/farlook, east door (45,12) previously broken by fire giant, Norn (37,12) #chat adjacent and verify quest complete. Nearby o unknown, reassess; no stepping on ice voluntarily, avoid lava. Keep Bell and Orb exterior. Native save safely by episode boundary.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4418,6 +4419,12 @@
       "observed_at": "2026-12-22T22:24:44.900Z",
       "turn": 20430,
       "summary": "You kill Lord Surtur! exact game message and death narrative; three Excalibur hits total, no HP loss. Corpse x12,5 Home4 loot exact glass orb named The Orb of Fate and silver bell, both picked up F/G; Norn return quest narrative. 148/148 HP, Burdened, Satiated."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T22:25:41.354Z",
+      "turn": 20431,
+      "summary": "G7 controlled Orb invocation F with exact positive level 1, Home1 arrival (58,15) full HP, no status except Satiated Burdened. Bell bag attempt refused safely."
     }
   ],
   "model_metadata": {
