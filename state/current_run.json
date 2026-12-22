@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 541,
+  "sequence": 542,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T22:22:00.124Z",
-  "checkpointed_at": "2026-12-22T22:22:00.124Z",
-  "base_revision": "3b2dcedaf058eab4cd42377123286b3d58e81ea3",
+  "observed_at": "2026-12-22T22:23:31.379Z",
+  "checkpointed_at": "2026-12-22T22:23:31.379Z",
+  "base_revision": "ed735fc23ea96bb96d146a4fdcf01674d3e2a271",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 5,
+    "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 20420,
-    "x": 60,
-    "y": 15
+    "turn": 20428,
+    "x": 13,
+    "y": 5
   },
   "stats": {
     "hp": 148,
@@ -1908,6 +1908,7 @@
     "Home5 telepathic observation T20418: inner H at (33,10),(37,10),(32,11),(36,11),(37,11),(32,12),(36,12),(37,12),(39,12),(47,12),(33,13),(45,13); inner a at (37,8),(32,10),(39,10),(38,11),(32,13),(36,13),(37,13),(33,14). No mind-bearing foe seen y15–16. Towel removed T20419, full sight. Source Val-goal raw y12 map x13..21 dry => actual (35..43,16), target (39,16) on dry floor 4 squares S of nominal Surtur and no adjacent detected enemy."
   ],
   "known_risks": [
+    "T20425 Surtur teleported outside, magic missile and quest taunt. Two precise Excalibur blows T20426/20427, no HP loss, explicit Surtur escapes upstairs. Hero followed exact clear (67,14)→Home4(13,5); Surtur directly W (12,5), exact farlook. Down stair retreat available, no nearby other foes. G2 direct finishing strike conditional on current live frame.",
     "T20419 controlled z landing exact (39,16), no HP loss; explicit Lord Surtur picks up a glass orb and zaps maple wand, magic missile whizzed by twice. E was noncursed and controlled evacuation to exact (60,15) T20420 full HP. Surtur active and armed, both scrolls consumed. No reliable teleport left; prior stairs and dry route retained.",
     "T20419 G7 telepathy-assisted entry plan, two scrolls confirmed, one exact uncursed z, E unknown BUC (source read.c cursed leveltele, control positive quest level). Fixed dry (39,16) validated source; no adjacent minded foe T20418, but traps/changes unknown; teleport fallback safe terrain not guaranteed combat safety. Full HP, no status, no burden. Do not stand on bridge.",
     "T20408–14 G4/G6 legitimate bounded separated-scroll polymorph gave two surviving scrolls: KO BATE and identify (other two vanished). Identify B consumed, exact z uncursed teleportation. Earlier identical KO BATE in bag known type now, BUC unknown. Local JS helper TypeError after first red book stash (no subsequent input); exact approved control and CI re-read, terminal matches T20414 (23,10), HP148/Satiated, Burdened, red book stowed.",
@@ -2184,7 +2185,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "Surtur activated, carrying Orb of Fate, zapped maple wand magic missile; both controlled teleportations worked, now outer court (60,15) full HP. No teleport scroll left. Wait/advance to up stair (67,14) with actual dry route x61..66,15→67,14; actively assess every new hostile/HP and avoid straight magic missile line. Surtur may teleport beside hero or heal near stairs; identify before strike. Fight on dry broad floor, keep exit, retreat if HP<110 or plausible damage exceeds margin. Need retrieve Orb and Bell promptly on safe floor once dead. No crossing bridge. No MR/reflection; magic missile ray known, don't wait aligned. If Surtur stays inside, use nearby known room to lure/observe; no new risky teleport.",
+  "next_action": "G2 PASS conditional direct attack west once: Lord Surtur exact farlook (12,5) next to hero (13,5) down stair, two Excalibur hits already inflicted T20426–27, then escaped upstairs. Hero HP148 AC−4 displacement regen, no nearby other foes (a far east x36,y7). Surtur speed12 physical max2x20+12 before weapon bonuses, known magic missile wand, no MR/reflection; single west strike and verify; if flee/teleport check new position, don’t step on lava or follow blindly; retreat down stair if HP<110 or plausible severe threat. Collect Orb and Bell promptly on safe floor once confirmed slain.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4389,6 +4390,12 @@
       "observed_at": "2026-12-22T22:22:00.124Z",
       "turn": 20420,
       "summary": "G7 two-scroll tactic succeeded: actual controlled teleport to (39,16), explicit Surtur picked glass orb and zapped magic missile, hero unharmed. Second controlled teleport exact dry exterior (60,15), full HP148 XL14 AC−4 Satiated. No consumed scroll remains."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T22:23:31.379Z",
+      "turn": 20428,
+      "summary": "Surtur appeared on outside dry court, two Excalibur blows and no HP loss; escaped upstairs. Followed through known stair; now Home4 down (13,5), HP148, exact Lord Surtur W (12,5), other a far east. Source tactics flee/heal stairs verified. No Orb claimed yet."
     }
   ],
   "model_metadata": {
