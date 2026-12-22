@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 286,
+  "sequence": 287,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T07:17:14.342Z",
-  "checkpointed_at": "2026-12-22T07:17:14.342Z",
-  "base_revision": "40841b4cebf622d83bd6ba54003ea45632d090f0",
+  "observed_at": "2026-12-22T07:24:15.106Z",
+  "checkpointed_at": "2026-12-22T07:24:15.106Z",
+  "base_revision": "d3bc8784f3e1f342ad123f4784d72bc12b726a40",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "branch": "Gnomish Mines",
+    "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 12034,
-    "x": 71,
-    "y": 5
+    "turn": 12072,
+    "x": 34,
+    "y": 14
   },
   "stats": {
     "hp": 88,
@@ -685,7 +685,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use the involuntary return to D5 as a preparation opportunity: secure sustainable light, poison protection, reliable escape and other kit before returning to depth.",
-  "next_action": "D4 (71,5), full HP, normal status, no visible hostile. Use previously verified ordinary open doors (61,7),(36,9), then D4 branch down to Mines at (35,7) after exact confirmation. Revisit Minetown for sustainable light and improved protection, assess inventory and available shop/altar resources. No blind magic.",
+  "next_action": "Mine1 (34,14), full HP, normal status, no visible hostile. Verify route toward actual down (75,12) from historical map, avoid marked traps and nonhostiles, prioritize Minetown shop/altar for lamp oil and defenses. One action at a time when glyph appears.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1360,6 +1360,12 @@
       "observed_at": "2026-12-22T07:17:14.342Z",
       "turn": 12034,
       "summary": "D5 return through x41,19 -> exact open door (36,19), corridor x35,17 -> southwest room (27,16) -> x24,14 -> x20,14 -> x20,8 -> x19,6 -> exact open door (18,6), stair (16,6). Heard distant crashing rock at T12020, checked fresh terrain, no foe, not pursued. Unmarked illegible old dust not relied on. Actual ': There is a staircase up here' T12033, then regular ascent, exact D4 (71,5) T12034 HP88/88, no ailment or visible monster, no further action before checkpoint. Original Attempt 24."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T07:24:15.106Z",
+      "turn": 12072,
+      "summary": "D4 known cleared corridor route from (71,5) via exact open doors (61,7),(36,9), x58,5 and x54,6 west corridor. All checked single steps, no attacks or conditions. Reached actual branch down at (35,7), confirmed exact staircase description, then descend and exact More. Actual classic Mines1 D5 (34,14) T12072 HP88/88, AC−2, XL9, normal status, no visible enemy. No further input before checkpoint."
     }
   ],
   "model_metadata": {
