@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 491,
+  "sequence": 492,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T19:44:38.950Z",
-  "checkpointed_at": "2026-12-22T19:44:38.950Z",
-  "base_revision": "1a616501f24ad62c410cedb77dbea585a41e82a7",
+  "observed_at": "2026-12-22T19:45:35.828Z",
+  "checkpointed_at": "2026-12-22T19:45:35.828Z",
+  "base_revision": "77923be4d88e9805c8adfaa7ac4789523ca159fc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 4,
+    "dungeon_level": 6,
     "max_dungeon_level": 21,
-    "turn": 18465,
-    "x": 27,
-    "y": 5
+    "turn": 18478,
+    "x": 47,
+    "y": 10
   },
   "stats": {
     "hp": 106,
@@ -1372,6 +1372,7 @@
     }
   ],
   "map_summary": [
+    "After exact recovery T18465, Soko top down (27,5)→D5 (45,12) T18466, bypassed known stationary spotted jelly (46,9), traversed broken door (48,16) and filled y17, down (36,17)→D6 (47,10) T18478. HP106 AC−6, no damage. D6 quivering blob (43,13) remains distant, route reverse via (51,15), y16 west, northern room, down(35,8).",
     "Sokoban top D4 exact telepathy survey T18464, towel removed T18465 (normal vision restored), HP106. B(32,14) farlook statue of bat; old I(30,12) remembered creature. Critical invisible nalfeshnee exact (33,9) via cursor farlook, directly blocks route to pushing corridor. Giant mimic exact (42,5) mimics banded mail over hole. Zoo telepathy reveals dense crowd with multiple c, a, n, N, O and others (identities not individually verified), so no exposure. Calculated complete 443-push candidate solving all 15 observed holes; separate cardinal-reachability simulation verified 1055 minimum cardinal actions, spare (29,16), assumes boulders are genuine/terrain unchanged; do not execute while hostile demon remains. Source 3.6.7 monst.c nalfeshnee LVL(11,9,-1,65,-11), two 1d4 claws, 2d4 bite, AT_MAGC AD_SPEL, hostile nasty demon. No MR/see-invisible/reflection. G7/G2 FAIL for further top exploration; avoid irreversible push or confrontation, descend safely.",
     "Sokoban top D4 actual soko1-1 origin (26,4); down (27,5). #terrain b exact known traps without objects/monsters: 15 contiguous holes x35..49,y5 (objects [ at42, / at44 had obscured traps), x34 already filled. Visible boulders: [[29,9],[31,9],[37,9],[28,11],[31,11],[37,11],[29,14],[34,14],[31,15],[36,15],[29,16],[32,16],[35,16],[28,18],[30,18],[32,18]]. One B at (32,14) exact unknown, I at(30,12) remembered creature. No immediate threats, HP106 AC−6. Source dat/sokoban.des map verified; two giant mimics can disguise as boulders, account for new observations. No push until validated plan, no hole stepping.",
     "Sokoban D5 soko2-2 T18448–62 safe east along former holes y17. Exact wolf (48,16) approached and killed one hit, no HP harm. Actual (48,16) broken door with orcish helm left. Exact spotted jelly (46,9) avoided, up (45,12). Full HP106 AC−6, unburdened.",
@@ -1862,7 +1863,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Descend exact current staircase and backtrack pre-solved Sokoban floors. Pursue safer XP/armor/MR/see-invisible opportunities; consider Mines Catacombs luckstone with new drain defense, verify all actual threats. Return top only after appropriate preparation or different reflection acquisition path.",
+  "next_action": "Backtrack solved floors via verified map, avoid quivering blob and human zombie if still present, descend to Main D8; pursue XP/gear and capabilities before any G7.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3767,6 +3768,12 @@
       "observed_at": "2026-12-22T19:44:38.950Z",
       "turn": 18465,
       "summary": "Original Hardfought EU account logged in, native restore same exact character/position/T18465 HP106/106; session recovered no new game."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T19:45:35.828Z",
+      "turn": 18478,
+      "summary": "Actual Soko D6 (47,10), HP106, no new threat, safely withdrew from top."
     }
   ],
   "model_metadata": {
