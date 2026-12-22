@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 325,
+  "sequence": 326,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T09:33:36.089Z",
-  "checkpointed_at": "2026-12-22T09:33:36.089Z",
-  "base_revision": "a303e56eb9546c384a73c269c4c276d319662085",
+  "observed_at": "2026-12-22T09:36:10.840Z",
+  "checkpointed_at": "2026-12-22T09:36:10.840Z",
+  "base_revision": "232b7dafa7b93d9f20697df7d3183a49f52c5818",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 15,
+    "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 12957,
-    "x": 62,
-    "y": 6
+    "turn": 13095,
+    "x": 5,
+    "y": 15
   },
   "stats": {
     "hp": 88,
@@ -681,6 +681,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 return T13095 (5,15), Hallu remains, HP88/88. Hallucinated q at (6,16) same coordinate as & before descending. It did not damage hero, identity/peacefulness unresolved; do not attack based on hallucination. D15 T13094 approaching glyph at (60,8) from (59,9), avoided via up. D15 distant I(49,9), sounds.c General MacArthur is Hallu barracks clue, avoid barracks. Hallu recovery on stairs maintained full HP and no hunger status through 138 turns; expected ~47 turns remain. D14 known route to west/north up if safe; do not assume adjacent creature hostile or safe.",
     "D15 arrival T12957 (62,6) after unidentified Hallu glyph approached adjacent at D14 down. HP88/88, no near creature, distant I(49,9) may be stale; Hallu remains. Known D15 up (62,6), down (43,4) not confirmed at present; don't advance while Hallu. D14 attempted dust was garbled ('6|s+r}xZ') due Hallu; no ward relied on. No PR confirmed.",
     "D14 (10,15) Hallu T12942 HP88/88, no nearby observed monster premeal; distant e(70,14) unclassified/stale. Violet fungus SP1, no poison or acid flags, killed one hit, fresh corpse eaten. Unexpected known source-specific +200 Hallu not considered on corpse assessment; no poison resistance message. Do not rely on creature identities while Hallu. Seek safe ward/corridor and monitor safe recovery; no further tactical advancement until normal sight. No verified horn or Hallu cure.",
     "D14 exact landing (7,3) HP88/88, e(70,14) distant unclassified. No other visible creature, lamp o turned off explicitly T12925, no dim warning. Prior D14 unicorn/elemental/ward positions are stale until reobserved; no voluntary water crossing without capability. Quest still XL9, not ready. No poison/stone/MR/reflection or reliable initiating escape; i empty, p teleport control verified, r free action, existing two lizards and carrot supply. New engagement ring/hiking boots unknown BUC. Do not descent solely for depth; choose safer PR/BUC/equipment opportunities when available.",
@@ -772,7 +773,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Recover Hallu at observed D15 up stairs (62,6) with constant monitoring for new glyphs or damage, avoid combat based on hallucinated identities. If threatened, reassess exact nearby route/escape. Source cpostfx +200 Hallu expected; no reliable known cure. Verify end then inspect D15 equipment opportunities.",
+  "next_action": "Assess adjacent hallucinatory glyph (6,16) without turn; if demonstrably peaceful or stationary nonaggressive, monitored safe rest or retreat along known room away from it. Avoid optional melee/level advance while Hallu. Verify end then replan D14/D15 route.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1681,6 +1682,12 @@
       "observed_at": "2026-12-22T09:33:36.089Z",
       "turn": 12957,
       "summary": "Hallu caused malformed dust despite exact typed Elbereth. Moved verified western room to down(5,15), monitored rest stopped on newly adjacent hallucinated & (6,16), no damage; G8 escape via confirmed stairs to D15 (62,6) T12957 HP88/88; no near creatures. Distant I(49,9) uncertain. Do not rely on temporary glyph identity."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:36:10.840Z",
+      "turn": 13095,
+      "summary": "D15 monitored single rest actions on verified up stair (62,6), stopped for genuine new monster at (59,9), then (60,8), retreated upstairs T13095 full HP. Two local known object cells randomized display due Hallu; exact rest guards stop any monster/status/HP/message/map change except those fixed object cells. T13044 Hallu barracks noise, verified sounds.c. D14 current adjacent unknown glyph at (6,16) unchanged position from before passage, no damage."
     }
   ],
   "model_metadata": {
