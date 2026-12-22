@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 383,
+  "sequence": 384,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T14:00:31.235Z",
-  "checkpointed_at": "2026-12-22T14:00:31.235Z",
-  "base_revision": "d036b318addfe3c1f8fe44b572cfc810a14f7f62",
+  "observed_at": "2026-12-22T14:12:45.116Z",
+  "checkpointed_at": "2026-12-22T14:12:45.116Z",
+  "base_revision": "a6166d035050092e4eea0bad8b96675b1340bfff",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 18,
+    "dungeon_level": 19,
     "max_dungeon_level": 21,
-    "turn": 15529,
-    "x": 72,
-    "y": 14
+    "turn": 15617,
+    "x": 55,
+    "y": 13
   },
   "stats": {
     "hp": 96,
@@ -37,7 +37,7 @@
     "wisdom": 13
   },
   "confirmed_protections": [
-    "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
+    "Innate cold resistance (Valkyrie), confirmed intrinsic fire resistance since T11332, AND confirmed intrinsic poison resistance T15615 (blue jelly corpse, exact 'You feel healthy.', 3.6.7 eat.c givit POISON_RES sets HPoison_resistance FROMOUTSIDE). No proof of stone, MR, reflection or other elemental resistances.",
     "Intrinsic telepathy gained from verified fresh floating eye corpse T2945; message: You feel a strange mental acuity. In ordinary 3.6.7 intrinsic-only mode exploit this as information when blind, not passive protection from monsters while sighted.",
     "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message.",
     "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity.",
@@ -538,8 +538,8 @@
       "appearance": "curved wand",
       "quantity": 1,
       "buc": "uncursed (source-proven remove curse while wielded; no cursed prefix in fully identified inventory T12258)",
-      "charges": 2,
-      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion. | T15210 direct exact (0:8). | T15295,15311,15372 exact lit field effects at D17 start, middle, ring rooms; 3 charges used from 8, 5 inferred remaining, confirm inventory. | T15459 and T15478 exact lit fields D18 east and southeast rooms; 2 spent, 3 inferred remaining. | T15488 exact light field D19 south room, 1 additional spent, 2 inferred remaining."
+      "charges": 1,
+      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion. | T15210 direct exact (0:8). | T15295,15311,15372 exact lit field effects at D17 start, middle, ring rooms; 3 charges used from 8, 5 inferred remaining, confirm inventory. | T15459 and T15478 exact lit fields D18 east and southeast rooms; 2 spent, 3 inferred remaining. | T15488 exact light field D19 south room, 1 additional spent, 2 inferred remaining. | T15529 direct inventory (0:2). T15557 exact light field D19 north room, 1 inferred remaining."
     },
     {
       "letter": "w",
@@ -670,7 +670,7 @@
       "identity": "unicorn horn",
       "quantity": 1,
       "buc": "uncursed inferred from fresh-drop initialization + safe test",
-      "notes": "T14597 confirmed gray unicorn slain; T14600 directly picked up horn. BUC unknown; source 3.6.7 cursed horn can cause adverse symptoms so safe test/altar before emergency use; do not assume guaranteed cure. | T14788 exact 'Nothing happens' no adverse. mon.c make_corpse and mkobj.c TOOL_CLASS guarantee default noncursed fresh horn at generation; no subsequent curse event observed. apply.c uncursed horn can restore 0–3 troubles per use, repeated checks needed."
+      "notes": "T14597 confirmed gray unicorn slain; T14600 directly picked up horn. BUC unknown; source 3.6.7 cursed horn can cause adverse symptoms so safe test/altar before emergency use; do not assume guaranteed cure. | T14788 exact 'Nothing happens' no adverse. mon.c make_corpse and mkobj.c TOOL_CLASS guarantee default noncursed fresh horn at generation; no subsequent curse event observed. apply.c uncursed horn can restore 0–3 troubles per use, repeated checks needed. | T15539/15585 actual Conf cured, T15584 no effect on first try; T15616 restored Dx17→18, T15617 exact sight restoration (rotten-food blindness)."
     },
     {
       "letter": null,
@@ -836,6 +836,7 @@
     }
   ],
   "map_summary": [
+    "D19 T15530–15617: Reentered blind with towel P q. U x30,19, went north (28,18)→open door(28,17), blind search tactually revealed (28,16),(29,16). Closed door from (28,16), east(29,16), removed towel; U opened/tunneled and gaze caused Conf T15538 at (31,14), immediately P q, horn h exact cured T15539, no damage. Tactile search and verified corridor steps (31,13)→(31,12)→(32,12)→(33,12)→(33,11)→(33,10)→(33,9)→(32,9), blocked LOS and towel removed T15549. West y9 to (29,9), door (29,8) checked no traps, locked, J unlocked T15554, opened, north room x29–35 y3–7; closed door, G light T15557. Hulk followed; towel on, avoided via (29,5)→(30,4)→(31,3) east along y3 to x35,3. Applied mirror f west from (35,4) at U(31,4) T15570 while blind; source apply.c use_mirror can set mconf=1 for umber hulk even while blind, no direct message so not confirmed, observed U moved away from hero into north wall. Tactile verified path x35,y5–7→(36,7) doorway→(37,7), towel removed outside LOS, east x40,7 then south (40,9). West loop to (36,9) reexposed U directly, moved east x37,9 with unexpected Conf T15583; stop, horn first no effect T15584 second cured T15585. East x44,9 observed boulder(45,9), avoided via x41,9→(41,10),(41,11) east to (45,11) south (45,13). Towel telepathy confirmed c cockatrice (47,9) T15601, U (33,6) then far. Towel off, Dx17 from exercise message T15602. Door (46,13) no traps, locked, lockpick successful T15603, opened T15605. New lit southeast room x47–58 y12–15, fountain (51,13) untouched, north closed door(48,11), doorless (51,11), south doorless (48,16) (verify actual indices). Blue jelly exact (55,13) speed0/passive cold; full HP throughout 3 attacks, dead T15614, fresh corpse eaten T15615, random rotten food blind THEN exact 'You feel healthy.' means permanent intrinsic PR via source eat.c. Horn restored Dex18 T15616 and sight T15617. Current (55,13) HP96/96 AC-7 Pw15/15 XL8, all normal, no near visible foe; telepathy U last (30,3), c approx(49,10), avoid. D19 down known glyph (21,6), not connected yet.",
     "D19 T15486–15528 first regular visit via D18 down(72,14), up(28,19) exact, start room x28–37 y18–19, west opening (27,19) to corridor x26,19, north door (28,17) opened by elf zombie then killed T15492. G light T15488. Violet fungus (33,19) speed1, physical+grab, two checked sword hits killed T15496 no corpse, exact diamond ring e picked T15498/bagged T15499. NO poison resistance gained. Umber hulk exact (26,19) T15502, avoids historical death: at east edge (37,18) exact Elbereth T15505, P q towel worn T15506 (blind telepathy), source mhitu.c gaze requires canseemon and couldsee, blindness mitigates confusion gaze; source monst.c speed6, 3d4/3d4/2d5 + gaze. Telepathy showed swarm a x3–8 y4–7 and c (51,16) later x47/48,y13/14; unverified types, avoid. Bounded search east no exit, hulk approached x34,19. From x37,19 threw z orcish dagger T15522 and s elven dagger T15523 at exact hulk, both hit; both left intentionally, probable (34,19). Safe verified bypass while still blind via (36,18)→35,18→34,18→33,18→32,18→31,18→30,18→29,19→28,19; no damage/confusion, hulk followed to (31,19) at T15528 distance3. Ascended D18 exact down (72,14) without follower at T15528, telepathy T at (60,10) approx, only distant ordinary troll previously identified, removed towel immediately T15529 exact 'You can see again.' Exact dust Elbereth at staircase read T15529. Full HP96/96 AC-7, normal hunger, no local visible foe. Native save exact signed-in EU Ensslin launcher Resume last save [nh367-hdf] after verified T15529. No further moves.",
     "D18 regular down FOUND (72,14), T15484 exact same-tile look; T15485 exact Elbereth, descended to D19(28,19) T15486, full HP96 AC-7. D18 known up(12,17) ward T15401. Route north via (11,11),(14,6),(14,5),(14,4),(14,3) east y3 to (20,3)→(20,4)→x28,4→(28,3)→(32,3)→(32,4)→(32,5)→(33,5)→(33,6). Freezing sphere exploded T15429 harmless. Southeast door(33,7) opened after no traps, but alternate east room route from (33,6) through (38,6) open door→(39,6) south y7–11, x40..42,y11 then straight east y11 to (53,11). Heard chugging; towel worn (P q), telepathy exact ordinary troll (49,16), towel removed immediately (R q); no damage. North x53 to y7, checked/opened east door (54,7) into dark NE room, G light T15459. East x61,7→(61,6); checked/opened east door (62,6); x63,6 south to (63,10). Apparent two diagonal tight gaps solved by 2 searches: exact hidden passage (63,11) found T15471, no item drop/armor removal/jump. East along y11 to (69,11), south doorway (69,12) and chamber (69,13); light T15478 revealed ordinary down (72,14), potion clear (69,15), closed door (72,12) not investigated. Water stored T15481, no blind consumption. D19 arrival visible remembered-looking separate down glyph (21,6) and fountain (20,4), no mapped connecting route yet, current room (28,19) no local foe. Never use shaft(30,15) or old poly tile(16,4).",
     "D17 T15294–15400: lit start room G at T15295, gray ooze (13,17) avoided; acquired orcish dagger z (5,16). West corridor (5,15)→(5,13)→(16,13)→(16,12)→(16,11), lit middle room T15311. NW route (19,9)→doorway(19,8)→(19,7)→(18,7)→door(18,6) then (18,5),(17,5),(18,4),(18,3),(19,3) avoids traps (15,3),(16,4). Dwarf zombies killed in isolated corridor (21,3),(25,2), human mummy at (26,2), 4 attacks, HP minimum87. North room at (26,2) revealed Z adjacent, B, Q×2, A behind, avoided immediately west; food at (30,4) not acquired. Retreat via known route; carnivorous ape blocked (18,6), z throw and two sword attacks killed no HP loss, z recovered. Middle room east door (22,11)→(23,11) third dwarf zombie, killed, ape killed at (38,9); lit ring room T15372, free action duplicate left. South (49,13)→(49,14)→x36 via ape (46,14) killed; down (36,18), exact Elbereth T15391, checked again T15400 after monitored natural regen HP96. D18 arrival (12,17) exact HP96/96 AC-7, no close visible monsters. D18 traps (30,15) shaft and one-shot polymorph (16,4) remain avoided. No new items other than z.",
@@ -1014,6 +1015,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D19 umber hulk gaze can still reach around open bends/door after early sight restoration; two actual Conf events T15538 and T15583, both cured with h before directions, HP96. Mirror f applied while blind and observed U movement away, effect inferred not confirmed. Cockatrice (47,9) exact telepathy T15601, last near (49,10); no stone resistance, lizard backup, never touch corpse intentionally without gloves. D19 blue jelly corpse provided permanent PR T15615; not blanket poison-gas/stoning immunity. Boulder (45,9) avoided.",
     "D19 U (31,19) when left, historical danger: speed6, 3d4+3d4+2d5 plus confusion gaze. Blind via P q blocks gaze based on canseemon, tested no confusion or damage during bypass. R q remove only when safe; applying a q merely cleans. D19 a swarm NW and c eastern telepathic unknown; no deliberate exposure. Two thrown daggers left x34,19 probable, never chase while unsafe.",
     "D18 troll (49,16) telepathy T15453, avoid south branch x53,12 until planned and no unneeded contact. D19 map sparse, down glyph (21,6) visible but route and level-specific hazards unknown.",
     "D17 north middle room (26,2) G2/G8 FAIL group Z/B/Q/Q/A; don't reenter solely for ration. D17 visible : (30,4) historical food but current not verified. D18 shaft at (30,15) can skip levels; use known alternate route and preserve return stair. G light 5 inferred.",
@@ -1158,7 +1160,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Equip uncursed towel on verified safe D18 staircase, check live telepathy and descent, take known short north D19 exit if clear; remove only out of Hulk LOS. Avoid optional combat and unknown blind terrain.",
+  "next_action": "D19(55,13), new PR and full HP, normal sight after horn. Seek resource/route via safely mapped southeast room; avoid cockatrice north (49,10) and U remote; south doorway at (48,16) verify exact, explore alternate south/east before north. Do not enter dangerous depth gate. Light wand only 1 inferred charge, reserve lamps.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2415,6 +2417,12 @@
       "observed_at": "2026-12-22T14:00:31.235Z",
       "turn": 15529,
       "summary": "Native same signed-in EU Ensslin launcher exact Resume last save nh367-hdf; restored version 3.6.7-1, dwarven Valkyrie, D18 (72,14), HP96/96 AC-7 Pw15/15 XL8 T15529, exact Elbereth, normal sight/hunger, no visible nearby enemy. No further inputs."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T14:12:45.116Z",
+      "turn": 15617,
+      "summary": "D19 bypassed Hulk north using blind telepathy and horn recovery, repeated gaze confusion cured promptly. Mirror f applied on aligned hulk, effect not direct. Boulder and cockatrice avoided. Blue jelly killed no damage, cold resistance verified, fresh corpse consumed T15615 with exact 'You feel healthy.' (eat.c POISON_RES sets permanent outside intrinsic). Horn restored Dx18 and sight by T15617. Current D19(55,13) full96, AC-7, normal status, PR newly verified."
     }
   ],
   "model_metadata": {
