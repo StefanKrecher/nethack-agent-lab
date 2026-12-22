@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 446,
+  "sequence": 447,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:18:15.298Z",
-  "checkpointed_at": "2026-12-22T17:18:15.298Z",
-  "base_revision": "e9bd371ac5465c3e777de80f0b844b52b8285dfa",
+  "observed_at": "2026-12-22T17:18:58.917Z",
+  "checkpointed_at": "2026-12-22T17:18:58.917Z",
+  "base_revision": "98c2bc1b1c28a376b22b46b53d3c74db223137b4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 10,
+    "dungeon_level": 9,
     "max_dungeon_level": 21,
     "turn": 17636,
-    "x": 4,
-    "y": 4
+    "x": 25,
+    "y": 14
   },
   "stats": {
     "hp": 106,
@@ -1244,6 +1244,7 @@
     }
   ],
   "map_summary": [
+    "D9 down stair exact (25,14), verified by climbing from D10(4,4) and look 'There is a staircase down here.' D9 previously unobserved central chamber now visible, ordinary connection to east via (34–39,18). Observed map route from down: (26–29,14),(30,15),(31,16),(32,17),(33,17),(34–37,18),(38,17),(39,16),(40,15),(41,14),(42,13),(43–45,12),(46–61,11),(62,10),(63,9),(64,8),(65,7) up. This is path over observed terrain, not fully traversed; reassess monsters/traps. Boulder (30,19) avoid. D10 down (37,16), up (4,4) confirmed.",
     "D10 both staircases directly verified: up (4,4) at T17636, down (37,16) at T17557. Safe traversed route west→east: (4,4),(3,5),(3,6) east to (9,6),(9,5),(9,4),(10,3),(12,3),(12,4),(13,5),(14,5),(15,6),(16,7),(17,7),(17,8),(18,9),(19,10),(19,11),(20,12),(21,12),(22,13),(23,13),(24,14),(25,15),(26,16/17),(27,16),(27,15),(27,14),(28,13),(28,12),(29,11),(30,11) north to (30,7),(31,6),(31,5),(31,4),(32,3),(33,3),(34,3),(35,4),(36,4),(37,5) south along x37 to (37,9),(38,10),(39,11),(39,12),(38,13),(38,14),(38,15),(37,16). No need to traverse exact path if new obstacle; validate current terrain. D10 dog last observed tame near 38,12; noises afterwards, current whereabouts unknown. D9 down stair still not verified; traverse up from current D10 and identify exact D9 arrival down for future return before descending again.",
     "D10 Mines arrival via one dig down from D9(69,18); exact current (54,14) ordinary narrow passage, visible G x51 y9 and x52 y7, x51 y4; unknown + south (56,16), no stairs yet visible. D9 hole remains at (69,18) but do not assume future relocation. Locate D10 up first.",
     "D9 terrain-only map (#terrain option a) exact T17529 shows only up at (65,7), no known down; one previously known southern dead end checked T17533. #overview T17533 lists explored Mines D5–9; official 3.6.7 dungeon.def total 8 or 9 branch levels, D9 fifth, so further depth expected, not yet observed.",
@@ -1473,6 +1474,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G3: no down seen D9 initially because central room unobserved, not absent. Single known dig charge and tested reverse up exposed exact staircase and ordinary connection; do not spend additional charges to return. D9(25,14) current HP106 and no nearby hostile, native stairs give reversible next step. D10 tame dog whereabouts unknown on current D9; investigate on return, don't assume follows.",
     "G2 giant spider 3.6.7 monst.c speed15, poisonous bite2d4, PR confirmed. Two checked sword strokes killed T17542 HP103, healed naturally. Ogre lord LV7 speed12 attack weapon2d6 + weapon; dagger hit from distance7 with verified clear ray, two checked sword blows when adjacent; one club hit −14 HP, recovered to full. Dust Elbereth erodes, inspected 'Elbere?n', do not rely. T17565 exact domestic large dog tamed via uncursed pancake (dog.c dogfood ACCFOOD, tamedog; exact tame farlook), protect and don't attack; whereabouts now unknown. Gnomish wizard crackle exact peaceful farlook, avoid friendly fire. Cloth spellbook pickup would burden, declined no pickup. Unknown uranium wand f external, not in holding bag, no charge/BUC tests. New bubbly potion stowed for formal ID.",
     "G3 verified successful dig arrival D10 T17533, full HP; source dig.c one deeper within branch. Return up staircase not yet located; prioritize it. G2 G glyphs not individually verified and no blind attack; ordinary movement from immediate vicinity only after current threat check. Potential + at (56,16) unknown.",
     "G3: Extensive D9 exploration, no verified down even terrain-only map. Source 3.6.7 dig.c digactualhole makes hole and leads one level deeper in present branch, if diggable; random landing, return stairs must be found. Full HP106 AC−6, max strength, two lights, food, healing, free action, teleport control, PR/FR/CR; no active threats near current dead end. Consider controlled known digging wand s (3 charges) down from observed safe ordinary floor, then immediate G2/return route assessment; no assumption of fair landing.",
@@ -1668,7 +1670,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "G3 verify D9 arrival stair from D10 up (4,4), obtain exact D9 down coordinate, then return D10 using it if safe. Continue south branch via proven D10 down (37,16) only after confirming return and local threats. Find Mines End luckstone, do not overextend.",
+  "next_action": "Return via exact D9 down at (25,14) to D10 up (4,4); verify arrival, evaluate tame dog, follow traversed D10 return route toward (37,16) down and assess D11 readiness.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3303,6 +3305,12 @@
       "observed_at": "2026-12-22T17:18:15.298Z",
       "turn": 17636,
       "summary": "D10(4,4) exact staircase up, HP106/106 AC−6 XP9 Satiated. Down exact at (37,16). Giant spider and ogre lord killed with no lasting damage; tame dog obtained, wand and potion obtained. No current visible hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:18:58.917Z",
+      "turn": 17636,
+      "summary": "You climb up the stairs from D10 (4,4). D9 arrival (25,14) full HP; exact look 'There is a staircase down here.' Newly visible central room connected to known east via y18. No hostile in view."
     }
   ],
   "model_metadata": {
