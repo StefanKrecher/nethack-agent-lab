@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 292,
+  "sequence": 293,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T07:44:07.658Z",
-  "checkpointed_at": "2026-12-22T07:44:07.658Z",
-  "base_revision": "6b3da0b1c5f22a37a56949237772c5241198e45b",
+  "observed_at": "2026-12-22T07:48:19.546Z",
+  "checkpointed_at": "2026-12-22T07:48:19.546Z",
+  "base_revision": "579454228c5ed8a0e4b9105b3f0dfc4b90fa3c46",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 12184,
-    "x": 29,
-    "y": 11
+    "turn": 12221,
+    "x": 55,
+    "y": 17
   },
   "stats": {
     "hp": 88,
@@ -32,8 +32,8 @@
     "ac": -2,
     "xl": 9,
     "hunger": "normal; Hungry T11980, safely retrieved and fully consumed one bagged food ration T11985, normal status thereafter. One additional ration and 13 apples in bag; 7 carrots carried.",
-    "encumbrance": "unburdened T12184 after rebagging all five potions",
-    "gold": 117
+    "encumbrance": "unburdened T12221, gold and two BUC-verified potions and cursed H ring rebagged",
+    "gold": 0
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
@@ -93,7 +93,8 @@
       "letter": "h",
       "identity": "scroll of earth (deterministic Sokoban fixed placement; observed VELOX NEB)",
       "quantity": 1,
-      "buc": null
+      "buc": "cursed",
+      "notes": " T12217 altar drop and selective pickup directly established cursed."
     },
     {
       "letter": "p",
@@ -126,9 +127,10 @@
     {
       "letter": "t",
       "identity": "wand of polymorph (oak appearance)",
-      "buc": null,
+      "buc": "uncursed",
       "quantity": 1,
-      "known_charges_spent": 3
+      "known_charges_spent": 3,
+      "notes": " T12217 altar drop and selective pickup directly established uncursed."
     },
     {
       "letter": "l",
@@ -152,7 +154,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -194,16 +196,16 @@
           "identity": null,
           "appearance": "golden potion",
           "quantity": 1,
-          "buc": null,
-          "notes": "T9506 'You put a golden potion into the bag'; exact exterior slot s removed. Original B golden instance destroyed earlier; type unknown."
+          "buc": "uncursed",
+          "notes": "T9506 'You put a golden potion into the bag'; exact exterior slot s removed. Original B golden instance destroyed earlier; type unknown. T12220 no flash plus pickup verified uncursed; rebagged T12221."
         },
         {
           "appearance": "emerald potion",
           "identity": null,
-          "buc": null,
+          "buc": "blessed",
           "quantity": 1,
           "prior_letter": "s",
-          "notes": "D12 (44,14) found T9570, picked up T9571, exact 'You put an emerald potion into the bag' T9572."
+          "notes": "D12 (44,14) found T9570, picked up T9571, exact 'You put an emerald potion into the bag' T9572. T12220 amber flash and pickup verified blessed; rebagged T12221."
         },
         {
           "identity": "apple",
@@ -232,6 +234,18 @@
           "buc": "uncursed",
           "prior_letter": "m",
           "notes": "Known owned spare, selected stowed T9768."
+        },
+        {
+          "identity": "gold pieces",
+          "quantity": 117,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0."
+        },
+        {
+          "appearance": "moonstone ring",
+          "identity": null,
+          "buc": "cursed",
+          "quantity": 1,
+          "notes": "Black flash T12216 on neutral altar and exact cursed pickup, stowed T12221; do not wear."
         }
       ]
     },
@@ -276,8 +290,8 @@
       "identity": null,
       "appearance": "XOR OTA",
       "quantity": 1,
-      "buc": null,
-      "notes": "T7970 known protected D8 room (76,17), positively farlooked and picked up, unread."
+      "buc": "uncursed",
+      "notes": "T7970 known protected D8 room (76,17), positively farlooked and picked up, unread. T12217 altar drop and selective pickup directly established uncursed."
     },
     {
       "letter": "b",
@@ -385,14 +399,6 @@
       "quantity": 5,
       "buc": null,
       "notes": "Five separately carried spare candles paid to Izchak 65 T12175; no longer unpaid; do not confuse with seven invocation candles bagged. Actual type and remaining fuel unverified."
-    },
-    {
-      "letter": "H",
-      "appearance": "moonstone ring",
-      "identity": null,
-      "buc": null,
-      "quantity": 1,
-      "notes": "T12181 extracted from bag, not worn, still unidentified and BUC unknown as directly seen T12184. Use altar BUC and lawful price/identify before possible use."
     }
   ],
   "identified_items": [
@@ -666,7 +672,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sustainable light secured; use Minetown to identify high-value unknowns and improve poison/escape/defensive readiness before return to main dungeon.",
-  "next_action": "Minetown Izchak shop (29,11), HP88, 117 loose gold, new working lantern OFF and five separate candles. Teleport control confirmed worn right, free action worn left. Exit via verified south door without colliding with peaceful shopkeeper. Consider known neutral altar for H moonstone ring BUC, evaluate useful protection and healing, then plan main progress. No unsafely forced teleport or assumption it overrides special level restrictions.",
+  "next_action": "Minetown neutral Odin altar (55,17), exact peaceful priest and gnome; old cursed mithril stays untouched. New durable light and teleport control; t uncursed polymorph wand confirmed, h cursed earth, k uncursed unknown XOR OTA. 117 gold bagged. Consider price-identification/shop supplies, then return to main dungeon through known route; need poison resistance, reliable emergency resources, MR/reflection and equipment. Do not zap in temple or ingest unknown potions. No prayer/offering at this neutral altar.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1377,6 +1383,12 @@
       "observed_at": "2026-12-22T07:44:07.658Z",
       "turn": 12184,
       "summary": "At secure Izchak shop retrieved five unknown potions and one moonstone ring H to maximize possible identify-all; temporarily Burdened, no threat. 3.6.7 read.c L1418–42 verified known identify scroll even cursed identifies one when not confused, blessed/uncursed may identify more. Read only known s, selected p (uncursed silver ring) first. Exact T12182 'p - an uncursed ring of teleport control.' Equipped T12183 right. Returned all five potions to bag via selected only potion category, T12184 explicit unencumbered. Inventory confirms p uncursed ring of teleport control right, r uncursed free action left, H moonstone ring external, x bag 10 items. HP88 unchanged. New capability can help future teleport and level teleport control; no voluntary test or universal claim."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T07:48:19.546Z",
+      "turn": 12221,
+      "summary": "Exited Izchak without outstanding bill. City cursor/map parser verified hero even with multiple @; individually identified friendly citizens and green mold, avoided rock mole. Actual neutral Odin altar at (55,17) T12215, old cursed elven mithril deliberately not picked. H black flash and exact selective pickup cursed T12216. Separate three selected items T12217: h VELOX NEB black flash cursed, k XOR OTA no flash uncursed, t wand of polymorph no flash uncursed; all selectively retrieved, no other items. Two bagged unknown potions selectively extracted, T12220 emerald amber flash blessed, golden no flash uncursed, exact selective pickup T12221. Rebagged only 117 coins, both tested potions and cursed H, verified unencumbered, HUD0, HP88/88, both rings retained. No prayer, sacrifice, wand zap, unknown wear or quaff."
     }
   ],
   "model_metadata": {
