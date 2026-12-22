@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 516,
+  "sequence": 517,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:05:52.001Z",
-  "checkpointed_at": "2026-12-22T21:05:52.001Z",
-  "base_revision": "4922fa72672297f76314537090d12a5ee01598cf",
+  "observed_at": "2026-12-22T21:08:31.674Z",
+  "checkpointed_at": "2026-12-22T21:08:31.674Z",
+  "base_revision": "d0302128f36af921dd731908d6f02856a39d6ffc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 21,
-    "turn": 19348,
+    "turn": 19423,
     "x": 27,
     "y": 19
   },
@@ -1748,6 +1748,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T19423 G6/G7 fifth W transported without risky ghoul adjacency, no corpse (2/5). Two W (60,6),(62,6) remain beyond ghoul (59,6); no FA. For ghoul: official 3.6.7 monst.c LVL(3,6,10,0,-2), claws AD_PLYS1d2 + physical1d3; zap.c resist formula MR0 cannot resist cancellation, cancel_monst mcan=1; mhitu.c AD_PLYS needs uncancelled. Cancellation immediate ray, if exact visible target line and charge confirmed, suppress ghoul; still prioritize retreat/ranged and do not assume invisible effect unless verified line and spent charge. W may wake too; isolate as feasible. k exhausted; b single fresh candle on, 9 bagged (7 reserve).",
     "T19348 G7 fourth W isolated from D13, defeated D12 no corpse (2/4). Three original W likely remain: (58,5),(60,6),(62,6); ghoul (59,6), no free action. Daggers D13(57,5),(57,6). Candle k short; replace before dark. Fresh kobold lord consumed T19288 with explicit poison resistance, no damage.",
     "T19265 G7 successful third controlled wraith lure: 2 corpses in 3 kills, XL12. Four original W likely remain, ghoul at (59,6); dagger E last D13(57,6). Food none, normal hunger.",
     "G0 PASS T19213 original EU launcher logged Ensslin, r [nh367-hdf] restored exact 3.6.7-1 D13(54,6), full HP127, XL11, exact Elbereth. Prior runtime HEAD and validate green verified.",
@@ -4057,6 +4058,12 @@
       "observed_at": "2026-12-22T21:05:52.001Z",
       "turn": 19348,
       "summary": "Kobold lord killed T19280, exact fresh corpse consumed T19288, explicit unaffected by poison, spare E dagger picked. Fourth W hit T19309 from (55,7) NE, followed upstairs T19347, destroyed T19348; no corpse. Elf mummy on route slain, minor damage healed. D12(27,19) full HP134, normal hunger/load, candle k short."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:08:31.674Z",
+      "turn": 19423,
+      "summary": "Fifth W woke despite missed green gem T19381, followed stairs T19422, one strike T19423, no corpse. Prior target (58,5) removed; 2/5 corpse successes. Single b candle extracted and lit before k consumed T19413. D12(27,19) HP134/134, XL12, no hunger/ailments/burden."
     }
   ],
   "model_metadata": {
