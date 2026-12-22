@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 259,
+  "sequence": 260,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:09:00.691Z",
-  "checkpointed_at": "2026-12-22T02:09:00.691Z",
-  "base_revision": "9064a5dd0e2998cecbac92e8e994573c503669ce",
+  "observed_at": "2026-12-22T02:10:11.184Z",
+  "checkpointed_at": "2026-12-22T02:10:11.184Z",
+  "base_revision": "ad30fbc9875eb3cc8f83a9bd889ce29d44a1047d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 16,
-    "turn": 11510,
-    "x": 63,
-    "y": 19
+    "turn": 11519,
+    "x": 58,
+    "y": 14
   },
   "stats": {
     "hp": 88,
@@ -33,7 +33,7 @@
     "xl": 9,
     "hunger": "normal; D15 room (23,11) exact new food ration picked up T11424, stowed T11425, so two rations in x as last reconciled, plus previously known 13 apples and 8 carried carrots.",
     "encumbrance": "unburdened confirmed after ration",
-    "gold": 98
+    "gold": 0
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
@@ -167,8 +167,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 94,
-          "notes": "61+33 confirmed stowed T9506; HUD $0. No open bill."
+          "quantity": 192,
+          "notes": "Prior 94 stowed T9506 and exact additional 98 T11510, $0 HUD. No open bill or withdrawal logged."
         },
         {
           "identity": null,
@@ -454,6 +454,7 @@
     }
   ],
   "map_summary": [
+    "D16 exact up (63,19), l near (63,18) positively leprechaun. All 98 HUD gold stashed in bag x T11510 before moving, exact confirmation and HUD zero; 192 assumed total via prior confirmed bag balance, no intervening withdrawal. Left leprechaun alive. Room x58–64,y18–19, doorless N (58,17)→# x58 y16…13. At (58,14) first exact cockatrice (58,12), retreat south known and clear; no close action yet.",
     "D16 conventional stair arrival at (63,19) with 88/88 Pw16/16 AC−2 XL9 $98, nearby l (63,18), actual HP intact, no level-specific alert or condition. No off-stair turn. D15 regular down (43,4) verified and new runed wand i acquired from (43,3) without using or claiming identity, return to step and ordinary descent T11510. Last D15 room safely mapped and readiness actual, two rations bagged, lizards, known fire/cold, free action, cloak, no guaranteed magical escape.",
     "Current D15 north center room x40–44,y3–7 (exact limits partly visible), confirmed ordinary down (43,4), unidentified wand glyph (43,3). Exit only verified (40,8) doorless→(40,9), west via (38,9) to NW map or east along y9 to (42,9), then y10–12 connects western return route. Two separate boulders at (45,9),(50,9) with stale I(49,9) are not used in descent plan. D15 lower y12 route east to (51,11) via (50,12) then known corridor to up (62,6). Western whole loop from (40,12) via x30–26 and opened x25,11 door into room x20–24, separate west exit (19,9)→(18,9) and north to y5, then east all along y5 to (38,5) and south to (38,9), central room accessible without barracks. Additional NW room accessible y5 via (13,5), its (12,10) doorway reconnects to (18,9). D15 (34,16) and (17,12) no secret found after bounded search. D15 red mold (24,8) avoided, Python still alive last observed (23,7), speed3 with nonpoisonous grab; no prey pursuit. Western large box (24,11) untouched.",
     "Native save T11359 at D15 (42,15), Main, HP88/88 Pw16/16 AC−2 XL9 $98 unburdened, no ailment, exact Elbereth dust at save tile (read twice). New lower west access bypasses blocked x50,9 boulder: from (51,11) to (50,12) then west along y12 through x49…39; e floating eye identified at (33,12) left undisturbed. D15 x42,13 doorway to separate south room x39–44 y14–17, no stairs known yet. q leocrotta identified (42,11), came to (42,13), then exact 'The leocrotta turns to flee' and (40,14) while hero stayed on verified ward. o last (42,11), not classified. Save confirmed original logged-in Ensslin EU and exact Resume last save [nh367-hdf], no game input afterward.",
@@ -562,6 +563,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D16 current cockatrice (58,12), 3.6.7 monst.c SP6, bite1d3 and active/passive stoning, no stone resistance. Two lizard corpses A carried, no bare-handed contact, no eating/pickup/falling onto corpse; safe range priority. Known clear south fallback. D16 leprechaun alive in room, coin protection is stowed x not universal immunity.",
     "D15 leocrotta SP18, AC4, 3 x 2d6 physical (36 per full sequence, more than one can be possible); no blind chase even at full HP. Exact ward repel T11359 but ordinary dust can erode; own attack may invalidate. Unclassified orc x42,11 and unengaged floating eye x33,12. x50,9 boulder not moved. Warhorse dead, no known reliable emergency wand or healing, no proven poison/MR/reflection.",
     "D15 (61,6) HP76/88 after exact giant zombie, jaguar and yeti kills. Empty visible near zone except known boulder; fresh threats may approach from west or barracks and must be checked. Red hands exhausted exact before T11250. Trapped chest at (61,6) unopened.",
     "D15 expansive barracks connected from (59,13) northwest and (65,15) east. One lieutenant dead, multiple others including stronger ranks may remain. Real 22-HP turn proves need avoid adjacent weapon elites in future, even one isolated; deliberate enemy contact fails G2 at current HP57. Normal humans not ward-repelled. D15 chest (61,6) still actually trapped.",
@@ -608,7 +610,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D16 arrival at (63,19) full 88/88, visible l (63,18) adjacent, species not yet reverified; no further movement taken. Zero-time farlook, verify actual up underfoot and room layout; decide controlled retreat, avoidance or bounded action. Loose gold possible risk; no assumption about exact enemy or its peacefulness. Stairs to D15 (43,4) planned and clear before crossing; inspect reversal outcome if needed.",
+  "next_action": "D16 (58,14), HP88, exact cockatrice at (58,12) with one empty corridor square (58,13), no other nearby enemy. G2/G8: do not advance voluntarily into melee; choose one checked ranged dagger z from clear straight line then verify and retreat on clear south connector (58,15/16) to spacious stair room if needed. No touching corpse/foot collision or blind uses. Two proven lizard corpses A for emergency stoning; free action does not prevent petrification. Can safely sidestep or deploy checked dry ward beyond melee range for future control.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1121,6 +1123,12 @@
       "observed_at": "2026-12-22T02:09:00.691Z",
       "turn": 11510,
       "summary": "G4/6: exact farlook runed wand, only picked up as i on D15 (43,3), no use and unburdened. G3: verified known D15 ordinary down (43,4) at HP88, two food rations reserve plus carrots, lizards, active light, fire/cold, free action/displacement, no nearby threat and cleared D15 return geometry. 3.6.7 dungeon.def permits Rogue 15–18 but observed D16 current ordinary map/status and no special banner. Crossed one conventional stair, acknowledged exact descent, observed D16 (63,19) with l at (63,18) and no HP loss; stopped before any action off landing. New deepest level for original attempt."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:10:11.184Z",
+      "turn": 11519,
+      "summary": "On D16 up at (63,19) positively farlooked adjacent leprechaun; 3.6.7 steal.c stealgold->findgold(invent) only selects loose inventory gold, not inside bag. Exact stashed all 98 with no loss/ailment, HUD0; verified exact 'There is a staircase up here'. Bypassed without combat. Mapped room and N corridor x58 to (58,14) before first unknown c. Exact farlook cockatrice (58,12), versioned 3.6.7 monst.c movement6 and 1d3 bite plus AD_STON contact/passive. G2/G8: voluntary adjacency blocked, distance2, clear ranged line and three steps known south, two lizards available. No further turn after identity."
     }
   ],
   "model_metadata": {
