@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 441,
+  "sequence": 442,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:02:10.052Z",
-  "checkpointed_at": "2026-12-22T17:02:10.052Z",
-  "base_revision": "45fcb190d083bdb0842a8017f78959c1855ee2dd",
+  "observed_at": "2026-12-22T17:03:18.065Z",
+  "checkpointed_at": "2026-12-22T17:03:18.065Z",
+  "base_revision": "a55e8724dc8ae5034565e7dd8c95976a12ed848f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 17371,
+    "turn": 17374,
     "x": 12,
-    "y": 3
+    "y": 5
   },
   "stats": {
     "hp": 106,
@@ -1214,6 +1214,7 @@
     }
   ],
   "map_summary": [
+    "D9 (12,5) previously hidden level teleport trap triggered T17373, exact control prompt. 3.6.7 src/teleport.c level_tele_trap deletes trap then level_tele; Escape cancels when not Confused. Actual Esc at T17374 remained same D9 (12,5), full HP, no status effects; trap removed by source and actual result. Lamp J ON T17372.",
     "D9 Mines5 T17254–17370 explored east to west: up(62,7) via row8 west x54, (53,9) to x48,9 then (47,10) west x35,11; north via (38,9) to (38,3), corridor row4 west x17 (peaceful G blocked, bounded search/move follow), south x17,y5–20 then (16,20),(15,19),(13,18) west x7,18. New west vertical corridor x9,y17–8, peaceful G blocked, bounded waiting succeeded. Key (9,15) duplicate left. At (10,7), wood nymph (9,6) exact identified, killed one sword blow T17349, no theft or damage. At (9,6) exact corpse, Identify and looking glass; tried fresh corpse for possible teleport but random rotten sleep, woke T17357, partly eaten corpse left, no intrinsic claimed, identify L picked T17358 and full exterior ID T17359–60. Wi14 via exercise. Explored west small room (7,4)→(12,3), dead end not known onward. Down stair NOT found; return east via previous route, investigate southern/eastern unexplored areas. Lamp J off T17369, exact dust Elbereth T17370 (12,3), native save menu EU Ensslin Resume last save nh367-hdf.",
     "D8 Mines4 up (63,10) -> via (62,10),(61,10),(60,9), quasit followed and adjacent (61,10) exact one +6 sword strike kill T17245, HP106 unchanged. Peaceful Green-elf exact at (57,12), avoided, peaceful dwarf near (57,16) exact; route west from (60,9) via (59,9),(58,10),(57,10),(56,11), x56 y12–15, (55,16),(56,17),(56,18) exact down. D9 Mines5 arrived (62,7) T17254, HP106 AC-6 St25, normal hunger, no obvious traps on current tile; adjacent G UNKNOWN (61,7) and several distant G/h. Identify before any move, do not attack peaceful. Down not yet visible.",
     "Minetown D7 actual down (64,4) exact look T17241. Safe eastern route from temple via (49,17),(49,15),(50,14)..(57,14),(58,13)..(58,8),(59,7),(60,7),(61,6),(62,5),(63,4),(64,4) bypassed gray ooze and peaceful residents. Gray ooze exact T17228 'oozes under the door', never assume doors contain ooze. D8 Mines4 arrival (63,10) at T17242, HP106 AC-6 St25; surroundings lit, nearby i at approx (64,13) UNKNOWN, distant h west approx (46,14); down visible southern room around (56,18), exact validate. Return via current upstairs and eastern Minetown route.",
@@ -1438,6 +1439,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G8 critical trap unexpectedly at (12,5). Control ring p gave exact prompt 'To what level do you want to teleport?'. Source 3.6.7 level_tele nonconfused ESC returns; did so, no relocation. Do not select 0 or negative or random. Keep p worn on lower mines and verify prompts. Hidden traps can exist on previously remembered floor; previous route not guarantee all adjacent tiles safe.",
     "T17371 direct safe prayer confirmation current moment and no urgent trouble. Conserve prayer for emergency; do not assume future safe timing. No teleportation intrinsic gained from interrupted nymph corpse. Need MR/reflection and other crucial resistances; no gratuitous threat exposure.",
     "T17370 no nearby hostile, exact new native save confirmed. Nymph intended theft neutralized one +6 sword strike; fresh corpse random rotten/unconscious (T17357), no harm, partly eaten left, do not assume telepathy/teleport gained. Identified blessed levitation potion is temporary; plan actual duration and return route, don't cross water blindly. Genocide uncursed targets single species, save for verified endgame threat or blessing; no dwarven own-race genocide. Polymorph control not worn, two poly charges not tested routinely; no unsafe polymorph. MR/reflection still missing. Exact digging3/fire2 usable if level permits. Remember maps are observed; no hidden-state guesses.",
     "D8 G2 quasit source speed15, claw dex drain and bite, high HP, known PR and +6 sword with power gloves. Attempted avoidance then when i adjacent one checked strike exact kill, no damage/stat loss. Green-elf exact peaceful, dwarf peaceful, never attacked. D9 immediate G unknown; no action except read before assessment. G3 ordinary layer, native escape via up.",
@@ -1628,7 +1630,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Backtrack observed D9 western corridor and search remaining unvisited east/south regions for actual down, use oil lamp J if dark. All confirmed intrinsic list in CP441. Preserve prayer for urgent need; no optional risky test. Keep known weapon armor rings.",
+  "next_action": "Return via previously used exact route (11,4),(10,5),(10,6),(10,7),(9,8)..., then rest of known corridor toward unexplored portions. Lamp on. Monitor peace G and hidden traps; avoid blind level teleport, no input under ambiguous prompt.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3233,6 +3235,12 @@
       "observed_at": "2026-12-22T17:02:10.052Z",
       "turn": 17371,
       "summary": "Uncursed enlightenment potion exact quaff T17371. Full attributes displayed: piously aligned; fire/cold/poison resistance; telepathy; infravision; stealth; jumping; teleport control; guarded; fast; free action; can safely pray. Unencumbered and expert long sword. No additional unlisted resistances assumed, no active teleportation."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:03:18.065Z",
+      "turn": 17374,
+      "summary": "At T17373 D9(12,5) stepped on hidden level teleport trap; normal HP106, effective control gave exact selection prompt. Source read and ESC directly verified cancellation, T17374 same branch/level/position, no injury/status. No arbitrary destination entered. Lamp J on."
     }
   ],
   "model_metadata": {
