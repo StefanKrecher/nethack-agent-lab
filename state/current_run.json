@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 276,
+  "sequence": 277,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:45:00.434Z",
-  "checkpointed_at": "2026-12-22T02:45:00.434Z",
-  "base_revision": "35e0cedf3bd9393b9b23d41abc03ce36e5178e8e",
+  "observed_at": "2026-12-22T02:46:52.152Z",
+  "checkpointed_at": "2026-12-22T02:46:52.152Z",
+  "base_revision": "a15f98226c1a861d547be5afa056629c98de3cb4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 18,
-    "max_dungeon_level": 18,
-    "turn": 11855,
-    "x": 30,
-    "y": 6
+    "dungeon_level": 21,
+    "max_dungeon_level": 21,
+    "turn": 11872,
+    "x": 58,
+    "y": 7
   },
   "stats": {
     "hp": 88,
@@ -400,10 +400,10 @@
     {
       "letter": "o",
       "appearance": "LOREM IPSUM",
-      "identity": null,
+      "identity": "scroll of light",
       "buc": null,
-      "quantity": 1,
-      "notes": "T11842 D18 (31,6) exact picked labeled scroll. D14 Glenbeigh exact quoted LOREM IPSUM prices 67/89 consistent same base50; 3.6.7 objects.c light is unique generated scroll base50, pricing inference high not formal identification until read. BUC unknown; cursed light scroll darkens. Not yet read."
+      "quantity": 0,
+      "notes": "T11842 D18 (31,6) exact picked labeled scroll. D14 Glenbeigh exact quoted LOREM IPSUM prices 67/89 consistent same base50; 3.6.7 objects.c light is unique generated scroll base50, pricing inference high not formal identification until read. BUC unknown; cursed light scroll darkens. Not yet read. Consumed at (30,6) D18 T11855; exact 'A lit field surrounds you!' in normal sight, no new effect adverse. D18 area now lit, no portable light gained."
     }
   ],
   "identified_items": [
@@ -473,9 +473,16 @@
       "appearance": "runed wand",
       "identity": "wand of cancellation",
       "evidence": "Owned from D15 (43,3); found another preidentified scroll of identify in D16 (58,7) T11534, used exact selection i at (57,6), read T11535 i - a wand of cancellation (0:6). No charge spent."
+    },
+    {
+      "appearance": "LOREM IPSUM",
+      "identity": "scroll of light",
+      "evidence": "Read owned o after prior calibrated D14 price, exact lit field effect T11855, no ailment. 3.6.7 read.c SCR_LIGHT."
     }
   ],
   "map_summary": [
+    "D18 (30,6) read estimated LOREM IPSUM and exact 'A lit field surrounds you!' T11855; consumed, local fixed light. D18 south via (30,7) open door, x30 y8..11 then eastern x31,12 short no discovered route, back to west (29,11..14). Exact freezing sphere x33,10→x29,12 avoided with visible reprioritization, cold resilience existing. South at (30,15) unmarked trapdoor fell three depths. D18 known up (12,17), D19/D20 unmapped, do not claim clean back route.",
+    "Current D21 (58,7) involuntary direct trapdoor/deep shaft from D18 (30,15), full HP, visible immediate room fragments x57–59 y6–7 and doorless-looking x58,y8, no true return stair or threat verified. Dark because primary lantern exhausted. No next movement; no evidence neither for nor against Medusa yet. This is not voluntary skipping D19/D20.",
     "D18 north route from up (12,17) through (11,11) and # through (14,6), NW room x11–20,y3/4, east (21,4) and long # y3 via x28..42. East x42,3 no secret from ~14 checked searches. Encountered living ettin x31,5, avoided, not dead, and isolated rock mole slain with two checked hits T11830. Returned west and entered off # x32,3 to actual side room x30..34 y5/6 via (32,4). Scroll o LOREM IPSUM picked at (31,6), known exhausted digging wand left here. Ward not established. South-east door (33,7) exact closed, untouched; south-west (30,7) exact open, corridor (30,8) where m ran out T11853, back two verified moves into room at (30,6). E corridor x33,8 dead-end or elsewhere not pursued. Other exit (29,6)/# and south branch via (30,9) not yet explored.",
     "D17 after naga: confirmed south doorless (18,6) to east (19,7) and south (19,8) in west-middle room. East doorway (22,11)→y11 tunnel x31, then north x31,y9 and east to doorway (45,9). Ring room: duplicate free action at (46,9) left, unidentified ring (46,12) and coin pile (48,12) left. South doorless at (49,13) then # y14 west to x36; bounded search exposes doorless (36,15). Bottom-middle room with exact D17 down (36,18), scale mail (35,18) left (known class not upgrade). Other eastern door (38,17) likely joins earlier y17 dark hallway but not traversed. No poison, sleep, or magic-resistance assumptions.",
     "D18 regular landing (12,17) HP88/88 Pw16/16 AC−2 XL9 $0, no nearby visible foe. Local room roughly x11–14,y12–17, potion glyph (11,13), exits apparently to north (11,11) and east on y17 pending exact confirmation. D17 down came from (36,18) confirmed exact both farlook and same-tile '%' Rogue, ventured no extra steps in D18 before checkpoint.",
@@ -601,6 +608,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D21 involuntary landing unverified special-level identity, possible Medusa by official 3.6.7 depth range. No confirmed stone resistance, reflection, or water movement. Do not light increases at unidentified shoreline or accept gaze/contact risks. Short known conditional lizard counter to delayed stoning not a cure for instant gaze.",
     "D18 m fuel zero, e and M only short reserves. Ettin last (31,5), weapon-claws source SP12 AC3 2d8+3d6 attack base, potentially more with weapon. No actual current nearby threat after retreat, do not claim undead behavior for living giant. Potion emerald left D18 (11,13), unverified identity.",
     "Red naga exact D17 (18,6), SP12, 2d4 bite, fire breath. Fire resistance on hero, exposure can still threaten inventory; no blind melee into unknown south. Explicit pit x15,3 and sleeping gas x16,4, leave avoided.",
     "D17 current hidden ordinary pit (15,3), 5HP initial, no nearby visible adversaries; preserve adjacent safe path and do not assume freed until exact movement/escape. Lantern has limited fuel; main m now on since T11704, reserve M off with approximately eight ticks based on 25-T countdown and original remaining bagged w is still unverified.",
@@ -655,7 +663,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 in D18; replenish fuel reliably, improve defenses/escape and locate sustainable route toward Medusa without confusing depth and readiness.",
-  "next_action": "D18 (30,6) HP88, no nearby visible foe, m actually exhausted. Current known room with real return via (32,4→32,3) north or open S (30,7) wall hook; don't chase Ettin (last seen (31,5), no longer visible) or push into dark unobserved ground. Prospective scroll of light o LOREM IPSUM inferred unique base50 from two D14 prices (67/89) and objects.c; BUC unverified. Consider one controlled read in this known/no-threat room since BUC failure means more darkness, then verify exact identity/effect; small e carried (~5 fuel) and M stowed (~8) can relight as last resort. No indiscriminate potion testing or spending invocation candles as routine. Seek sustainable new lamp/oil/actual ambient-light path before deeper commitment. Empty u left at (31,6) not carried.",
+  "next_action": "D21 unexpected deep shaft from D18 (30,15), HP88/88, dusk range1, no foe seen yet. Before activating any light or moving, G7/G8: recognize Medusa candidate at D21 by versioned dungeon.def; do not extend unprotected line of sight or approach water/unknown room. Prefer zero-turn allowed #overview/terrain/stair info first; if safe and needed, brief reversible towel telepathy while stationary to detect Medusa and actual threats, no blind chase, preserve short light reserves e/M. No known stair in D21. Priority safe exit back upward to regain preparations and reliable fuel; no assumed progress gate or safe map. Stow m empty and only replace legitimately.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1270,6 +1278,12 @@
       "observed_at": "2026-12-22T02:45:00.434Z",
       "turn": 11855,
       "summary": "D18 exact up (12,17), unidentified emerald potion (11,13) left, no automatic use. Followed north/east corridors with repeat dim warnings; last at T11828 matched 25 at actual T11853 full depletion ('Your lantern has run out of power.'). Known slow nonpoisonous rock mole blocked y3 return, isolated kill T11830 no damage. Living ettin exact farlook earlier moved out of sight, not pursued. Lamp-safe two confirmed return steps after actual exhaustion, arrived (30,6) HP88, no foe. D18 LOREM IPSUM o picked T11842, temporarily burdened; only known empty digging u dropped T11843 to restore mobility. Price/source suggest light, untested BUC. Current action halted before unknown surroundings."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:46:52.152Z",
+      "turn": 11872,
+      "summary": "At cleared D18 room (30,6), read uniquely price-inferred LOREM IPSUM unconfused for emergency fixed light; exact lit field, no harm. Followed visibly connected south corridor at normal status one move each; checked prior hidden dead end and exact freezing sphere avoided, never intentionally engaged it. At (30,15) previously ordinary corridor exact 'A trap door opens up under you! You fall down a deep shaft!' Acknowledged only that displayed more. Immediate live D21 (58,7), HP88, normal status, no near threat visible in small dark radius. No further input; D19/20 bypassed without exploration. Potential Medusa range source dungeon.def demands G7 conservative identification before any light, movement, or water."
     }
   ],
   "model_metadata": {
