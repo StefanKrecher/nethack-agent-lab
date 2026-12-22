@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 358,
+  "sequence": 359,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T11:30:22.761Z",
-  "checkpointed_at": "2026-12-22T11:30:22.761Z",
-  "base_revision": "162c692cf4ab4790e38f2f3be50f53f4ebc6ebdc",
+  "observed_at": "2026-12-22T11:33:15.999Z",
+  "checkpointed_at": "2026-12-22T11:33:15.999Z",
+  "base_revision": "b2b87933b6eff5fb05f5b8192af525077e68423e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 14451,
-    "x": 7,
-    "y": 3
+    "turn": 14494,
+    "x": 45,
+    "y": 9
   },
   "stats": {
-    "hp": 77,
+    "hp": 76,
     "hp_max": 77,
     "power": 11,
     "power_max": 11,
@@ -853,6 +853,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 succubus (52,9) visible at T14494. G2/G6/G8: source 3.6.7 monst.c and mhitu.c same-sex SSEX ineffective if SEDUCE enabled (claws 1d3 twice); server option unknown, disabled variant can drain levels. Do not voluntarily enter melee based on sex alone. Known west exit via 45,10→44,10→43,10 (pit 42,10 avoid); establish ward then ranged control/retreat. Gnome king peaceful verified, acid blob killed without valuable sword corrosion, corroded knife recovered.",
     "D14 native save T14451 on exact Elbereth at up (7,3), HP77/77 Pw11/11 AC−2 XL7, normal hunger, +6 long sword, h extra healing ready and another bagged, 3 lizards, 396 gold bagged. Lantern dim twice and OFF; exact remaining unknown, use reserve lamp/light wand, don't assume permanent illumination. D14 bookstore opportunity to price-check unknown scrolls GHOTI/TEMOV, maybe identify/escape. No poison/stone/MR/reflection or reliable initiating teleport. Stop only for real hazard or scheduled handoff, automatic continuation authorized.",
     "D12 nutrition restored T14390 by safe fresh ape; no prayer needed. Lamp dim T14306 then OFF T14313, exact fuel unknown <=150; use light wand if needed, reserve bag lamp. Two extra healing verified (h ready, second bagged), unknown BUC, even cursed source heals. Gold396. Shop debt paid. D10 crowd still requires alternate plan; next target D14 known bookstore for price-test GHOTI/TEMOV and seek identify/escape scroll. No further positive enchant +6 sword.",
     "D12 shop now located with verified safe entrance and trade square. Three mimics remain disguised, do not step on (13,13),(14,13),(15,14); x15,14 and x14,13 small mimic confirmed, x13,13 size unverified. Ensure no adjacent hostile when experimenting. Hungry, old apples rot; seek substantial food, prayer eligibility source and likelihood assess. Health77/77 and separate extra healing known inside bag; prioritize carrying known emergency healing within capacity, not unidentified dangerous potions.",
@@ -974,7 +975,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D14 bookstore using observed route, identify scrolls by price. Preserve full HP and lamp fuel; verify each move.",
+  "next_action": "Verify live succubus distance and create Elbereth at (45,9) if safe; use verified ranged attacks, plan avoidance. Continue toward bookstore after danger resolved.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2081,6 +2082,12 @@
       "observed_at": "2026-12-22T11:30:22.761Z",
       "turn": 14451,
       "summary": "Recovery: exact EU signed-in Ensslin Resume last save nh367-hdf; restored version 3.6.7-1; dwarven Valkyrie D14 (7,3) T14451 HP77/77 Pw11/11 AC-2 XL7 exact dust Elbereth. Distant e(70,14). No turn advanced."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T11:33:15.999Z",
+      "turn": 14494,
+      "summary": "T14494 D14 x45 y9 HP76/77, Pw11/11 AC-2 XL7. Acid blob at x23,9 corroded thrown knife; barehanded kill after 5 HP acid damage, +6 sword rewielded verified, knife recovered. Peaceful gnome king verified. Pit avoided via northern room route. Succubus exact farlook at 52,9; no combat yet. G2/G6 blocked immediate advance due drain variant uncertainty."
     }
   ],
   "model_metadata": {
