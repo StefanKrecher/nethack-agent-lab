@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 519,
+  "sequence": 520,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:16:07.418Z",
-  "checkpointed_at": "2026-12-22T21:16:07.418Z",
-  "base_revision": "e4a432f46f3f29ed4ceaa51018002b0ce98baed6",
+  "observed_at": "2026-12-22T21:19:15.769Z",
+  "checkpointed_at": "2026-12-22T21:19:15.769Z",
+  "base_revision": "e18542203e70274d5d98d5be01f0dcb65dcf86f7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,17 +20,17 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 19605,
-    "x": 22,
-    "y": 10
+    "turn": 19645,
+    "x": 58,
+    "y": 6
   },
   "stats": {
-    "hp": 134,
-    "hp_max": 134,
-    "power": 30,
-    "power_max": 30,
+    "hp": 141,
+    "hp_max": 141,
+    "power": 31,
+    "power_max": 31,
     "ac": -6,
-    "xl": 12,
+    "xl": 13,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 0,
@@ -687,10 +687,10 @@
         {
           "identity": "potion of gain level",
           "appearance": "yellow potion",
-          "quantity": 1,
-          "buc": null,
+          "quantity": 0,
+          "buc": "blessed",
           "prior_letter": "b",
-          "notes": "T18783 direct farlook of (13,12) exact 'a potion of gain level'; T18786 floor quote400, T18787–88 exact purchase400 gold and unencumbered; T18789 exact stowed in bag; T18790 no debts. Do NOT quaff until verified noncursed (3.6.7 potion.c cursed can cause involuntary upward level transition); retain preferably toward XL14 quest."
+          "notes": "T18783 direct farlook of (13,12) exact 'a potion of gain level'; T18786 floor quote400, T18787–88 exact purchase400 gold and unencumbered; T18789 exact stowed in bag; T18790 no debts. Do NOT quaff until verified noncursed (3.6.7 potion.c cursed can cause involuntary upward level transition); retain preferably toward XL14 quest. | T19645 scroll of identify verified blessed; exact quaff raised XL12→13, consumed. 3.6.7 potion.c blessed also random XP toward next level."
         },
         {
           "identity": "wand of digging",
@@ -1748,6 +1748,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T19645 G6: first large box at58,6 four independent no-trap results, key unlock, no damage. Exact identify scroll, white potion and polymorph wand retrieved; white and poly stowed, temporary bubbly extraction rebagged. Gain level u directly BLESSED via identify, used for XL13 and random XP toward XL14 per verified 3.6.7 potion.c/exper.c. No food from first box. Second box59,5 pending.",
     "T19605 G4/G5/G7: seventh W transported to D12, first Excalibur strike T19581 caused escape downstairs; still alive and fleeing D13 at telepathic (28,6) T19604. Source monmove.c mon_regen every 20 turns, dochug untimed mflee may clear only full HP 1/25; do not waste indefinite hunger waiting. Ghoul killed T19510 after cancellation and isolation, Jon's ghost T19520, all 3 ordinary orc zombies slain T19534. Morgue room now cleared except escaped W elsewhere. No normal food, normal status.",
     "T19498 G6/G7 sixth W woke with cancellation at D13(56,6), ghoul exact (59,6) then (55,7), deliberately outran/separated, no adjacency after wake. Sixth killed on D12, no corpse; white potion unknown stowed. One W original (62,6) remains plus mobile ghoul and orc zombies. Need exact identity before combat; ghoul cancelled by source-grounded inference, not visible stat. Reconfirm no new threat, maintain ranged posture. No ordinary food reserve, normal hunger.",
     "T19423 G6/G7 fifth W transported without risky ghoul adjacency, no corpse (2/5). Two W (60,6),(62,6) remain beyond ghoul (59,6); no FA. For ghoul: official 3.6.7 monst.c LVL(3,6,10,0,-2), claws AD_PLYS1d2 + physical1d3; zap.c resist formula MR0 cannot resist cancellation, cancel_monst mcan=1; mhitu.c AD_PLYS needs uncancelled. Cancellation immediate ray, if exact visible target line and charge confirmed, suppress ghoul; still prioritize retreat/ranged and do not assume invisible effect unless verified line and spent charge. W may wake too; isolate as feasible. k exhausted; b single fresh candle on, 9 bagged (7 reserve).",
@@ -2004,8 +2005,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Obtain XL14 and quest readiness: six transported W defeated, two actual corpse levels (XL10→12), seventh fled downstairs after first hit, leave to heal while obtaining loot/food and identifying gain-level BUC. Need MR/reflection/shock/water crossing; no premature Medusa.",
-  "next_action": "D13 safe up (22,10) at T19605, full HP, b snuffed and short. Extract a single spare candle if needed (9 bagged, 7 invocation reserve); inspect cleared morgue containers only with source-confirmed trap/key safety, seek safe food. Last W fleeing telepathy (28,6), not chasing; allow natural heal during other tasks, not endless wait. BUC gain-level must be verified before quaff.",
+  "objective": "Acquire final XL14 for quest access; escaped Wraith can recover while seeking resources, or natural XP/another gain-level. Obtain defensive capabilities before Medusa/Castle; current full HP141 and XL13.",
+  "next_action": "D13 morgue first large box (58,6) safely opened; second (59,5) not checked. Investigate with bounded independent #untrap and key, seek food. Exact normal hunger/no ordinary food verified bag only 3 lizards plus exterior. Fresh candle k lit, 8 bagged (7 invocation reserve). Last W escaped and fleeing; do not assume back in room. Keep Exit route west known. Native save and validated checkpoint at actual session end.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4078,6 +4079,12 @@
       "observed_at": "2026-12-22T21:16:07.418Z",
       "turn": 19605,
       "summary": "Ghoul isolated exact at (34,10) and destroyed in one Excalibur strike T19510, no status/damage; Jon's ghost located via exact farlook on blank (48,6), destroyed T19520. Three exact orc zombies slain, E dart awakened last W; transported upstairs T19580, hit T19581, explicit escaped downstairs. D13 telepathy T19584 at (21,7), T19591 x25,6, T19604 x28,6 fleeing. Immediate towel removal clear sight. Actual D13(22,10) T19605 full HP134/134 XP12, normal hunger/load, b snuffed, no foe adjacent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:19:15.769Z",
+      "turn": 19645,
+      "summary": "T19636–39 four #untrap no traps on first large box, key unlocked and opened. T19640 r identify, white potion, poly wand recovered. White/poly stowed. T19644 u potion of gain level extracted and r read, exact T19645 u — blessed potion of gain level. Quaff u yielded Welcome to experience level 13; D13(58,6) full HP141/141 Pw31/31 AC−6, unencumbered normal hunger. No nearby foe."
     }
   ],
   "model_metadata": {
