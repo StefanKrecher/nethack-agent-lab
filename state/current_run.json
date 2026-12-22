@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 277,
+  "sequence": 278,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:46:52.152Z",
-  "checkpointed_at": "2026-12-22T02:46:52.152Z",
-  "base_revision": "a15f98226c1a861d547be5afa056629c98de3cb4",
+  "observed_at": "2026-12-22T02:49:27.939Z",
+  "checkpointed_at": "2026-12-22T02:49:27.939Z",
+  "base_revision": "8274e5eb235c2fa3663294d207ec5c74d28cc0a4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 11872,
-    "x": 58,
-    "y": 7
+    "turn": 11879,
+    "x": 60,
+    "y": 5
   },
   "stats": {
     "hp": 88,
@@ -395,7 +395,8 @@
       "appearance": "lamp",
       "quantity": 1,
       "buc": null,
-      "notes": "T11713 exact older saved w oil lamp removed from bag as e, confirmed lit T11714, only active light now; historically it had 50 fuel T10616 and was turned off within ~17 turns, so reserve is limited. Do not ignore warnings. Exact 'Your lamp seems about to go out' T11724, 25 ticks, turned off at T11744 after brass m activated T11743; brief remaining fuel only (~5). Not the active light."
+      "notes": "T11713 exact older saved w oil lamp removed from bag as e, confirmed lit T11714, only active light now; historically it had 50 fuel T10616 and was turned off within ~17 turns, so reserve is limited. Do not ignore warnings. Exact 'Your lamp seems about to go out' T11724, 25 ticks, turned off at T11744 after brass m activated T11743; brief remaining fuel only (~5). Not the active light. Relit D21 T11874, exact 'Your lamp has gone out.' T11879. Empty; no further use without legitimate refill.",
+      "fuel": 0
     },
     {
       "letter": "o",
@@ -481,6 +482,7 @@
     }
   ],
   "map_summary": [
+    "Current D21 room x55–60 y4–7, (60,5) HP88, east closed (61,5), south doorless-looking (58,8)→# y9, gold (58,4) not taken. At arrival D21, zero-turn overview only showed ordinary level line, afterwards brief stationary towel showed far i/a/n and no @ or nearby foe; exact towel removed promptly. No water visible and no confirmed Medusa. Lit e just to map local geometry. Large box (60,6) exact no traps, opened with known J and inspected, empty and left. E reserve burned out exact T11879, main lantern also empty; M in bag with ~8 estimated ticks from earlier. No next stair seen.",
     "D18 (30,6) read estimated LOREM IPSUM and exact 'A lit field surrounds you!' T11855; consumed, local fixed light. D18 south via (30,7) open door, x30 y8..11 then eastern x31,12 short no discovered route, back to west (29,11..14). Exact freezing sphere x33,10→x29,12 avoided with visible reprioritization, cold resilience existing. South at (30,15) unmarked trapdoor fell three depths. D18 known up (12,17), D19/D20 unmapped, do not claim clean back route.",
     "Current D21 (58,7) involuntary direct trapdoor/deep shaft from D18 (30,15), full HP, visible immediate room fragments x57–59 y6–7 and doorless-looking x58,y8, no true return stair or threat verified. Dark because primary lantern exhausted. No next movement; no evidence neither for nor against Medusa yet. This is not voluntary skipping D19/D20.",
     "D18 north route from up (12,17) through (11,11) and # through (14,6), NW room x11–20,y3/4, east (21,4) and long # y3 via x28..42. East x42,3 no secret from ~14 checked searches. Encountered living ettin x31,5, avoided, not dead, and isolated rock mole slain with two checked hits T11830. Returned west and entered off # x32,3 to actual side room x30..34 y5/6 via (32,4). Scroll o LOREM IPSUM picked at (31,6), known exhausted digging wand left here. Ward not established. South-east door (33,7) exact closed, untouched; south-west (30,7) exact open, corridor (30,8) where m ran out T11853, back two verified moves into room at (30,6). E corridor x33,8 dead-end or elsewhere not pursued. Other exit (29,6)/# and south branch via (30,9) not yet explored.",
@@ -663,7 +665,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 in D18; replenish fuel reliably, improve defenses/escape and locate sustainable route toward Medusa without confusing depth and readiness.",
-  "next_action": "D21 unexpected deep shaft from D18 (30,15), HP88/88, dusk range1, no foe seen yet. Before activating any light or moving, G7/G8: recognize Medusa candidate at D21 by versioned dungeon.def; do not extend unprotected line of sight or approach water/unknown room. Prefer zero-turn allowed #overview/terrain/stair info first; if safe and needed, brief reversible towel telepathy while stationary to detect Medusa and actual threats, no blind chase, preserve short light reserves e/M. No known stair in D21. Priority safe exit back upward to regain preparations and reliable fuel; no assumed progress gate or safe map. Stow m empty and only replace legitimately.",
+  "next_action": "D21 (60,5), HP88, east (61,5) confirmed closed door; south (58,8) doorless. Normal sight (not blind), no nearby foes. m empty, e just extinguished, M stowed and tested with only about eight burn ticks. D21 overview no special marker and controlled towel telepathy showed i/a/n far, no humanoid @ in level scan, no water/special visible from room; likelihood ordinary, still prohibit dangerous Medusa/water assumptions. Prefer cautious actual adjacent observation/known corridor and secure a regular up or commerce; do not burn M in cleared room without necessity. Check east door for traps if attempting, or choose readily available south exit. No uncontrolled unknown readings/charges.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1284,6 +1286,12 @@
       "observed_at": "2026-12-22T02:46:52.152Z",
       "turn": 11872,
       "summary": "At cleared D18 room (30,6), read uniquely price-inferred LOREM IPSUM unconfused for emergency fixed light; exact lit field, no harm. Followed visibly connected south corridor at normal status one move each; checked prior hidden dead end and exact freezing sphere avoided, never intentionally engaged it. At (30,15) previously ordinary corridor exact 'A trap door opens up under you! You fall down a deep shaft!' Acknowledged only that displayed more. Immediate live D21 (58,7), HP88, normal status, no near threat visible in small dark radius. No further input; D19/20 bypassed without exploration. Potential Medusa range source dungeon.def demands G7 conservative identification before any light, movement, or water."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:49:27.939Z",
+      "turn": 11879,
+      "summary": "G7/G8 D21: used legitimate #overview without taking a turn, line 'Level 21: <- You are here.' no seen special label. With HP88 and no immediate foe, stationary towel brief physical blindness with verified telepathy; far i/a/n shown (and door sound), no humanoid @ in observed map. Promptly removed towel and exact sight restored. Safe short e lighting showed normal local room and no water; not a global layout proof. Inspected large box at (60,6) after exact no traps then deliberate picklock J; empty, menu closed and nothing taken. East (61,5) confirmed closed. At (60,5) exact 'Your lamp has gone out.' T11879; e empty, primary m previously empty, short verified M reserve stowed. HP88, no visible threat."
     }
   ],
   "model_metadata": {
