@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 448,
+  "sequence": 449,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:19:31.575Z",
-  "checkpointed_at": "2026-12-22T17:19:31.575Z",
-  "base_revision": "d3348e9ffc00638e2454ba8c3d615ddb092f2b6f",
+  "observed_at": "2026-12-22T17:21:50.413Z",
+  "checkpointed_at": "2026-12-22T17:21:50.413Z",
+  "base_revision": "4d7465472bef392578b7da9ec91d618daae81b84",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 10,
+    "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 17637,
-    "x": 4,
-    "y": 4
+    "turn": 17687,
+    "x": 21,
+    "y": 9
   },
   "stats": {
     "hp": 106,
@@ -1244,6 +1244,7 @@
     }
   ],
   "map_summary": [
+    "D11 Mines normal cavern arrival from D10 down (37,16). Exact up D11(21,9), confirmed standing look. Initial east adjacent Z farlook exact peaceful gnome zombie; other G at approx (27,7),(20,14),(17,17), not individually verified. No down yet. D10 tame large dog last seen (30,9) eating wolf corpse T17662; bounded whistle/wait near D10 down T17677–86 did not bring visible dog; no dog on D11 arrival, likely stayed D10, not verified dead or lost permanently.",
     "D9 down stair exact (25,14), verified by climbing from D10(4,4) and look 'There is a staircase down here.' D9 previously unobserved central chamber now visible, ordinary connection to east via (34–39,18). Observed map route from down: (26–29,14),(30,15),(31,16),(32,17),(33,17),(34–37,18),(38,17),(39,16),(40,15),(41,14),(42,13),(43–45,12),(46–61,11),(62,10),(63,9),(64,8),(65,7) up. This is path over observed terrain, not fully traversed; reassess monsters/traps. Boulder (30,19) avoid. D10 down (37,16), up (4,4) confirmed.",
     "D10 both staircases directly verified: up (4,4) at T17636, down (37,16) at T17557. Safe traversed route west→east: (4,4),(3,5),(3,6) east to (9,6),(9,5),(9,4),(10,3),(12,3),(12,4),(13,5),(14,5),(15,6),(16,7),(17,7),(17,8),(18,9),(19,10),(19,11),(20,12),(21,12),(22,13),(23,13),(24,14),(25,15),(26,16/17),(27,16),(27,15),(27,14),(28,13),(28,12),(29,11),(30,11) north to (30,7),(31,6),(31,5),(31,4),(32,3),(33,3),(34,3),(35,4),(36,4),(37,5) south along x37 to (37,9),(38,10),(39,11),(39,12),(38,13),(38,14),(38,15),(37,16). No need to traverse exact path if new obstacle; validate current terrain. D10 dog last observed tame near 38,12; noises afterwards, current whereabouts unknown. D9 down stair still not verified; traverse up from current D10 and identify exact D9 arrival down for future return before descending again.",
     "D10 Mines arrival via one dig down from D9(69,18); exact current (54,14) ordinary narrow passage, visible G x51 y9 and x52 y7, x51 y4; unknown + south (56,16), no stairs yet visible. D9 hole remains at (69,18) but do not assume future relocation. Locate D10 up first.",
@@ -1474,6 +1475,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G2 D10 two wolves attacked on return, speed12 bite2d4 source. Farlook differentiated adjacent wolf from tame dog before each attack; two sword strikes per wolf, 3 HP and 2 HP losses, fully naturally recovered, dog fed exact wolf corpse. Peaceful gnome wizard and peaceful gnome zombie explicitly farlook verified, no attack. G3 D11 fresh ordinary cavern, HP106, no hunger/encumbrance, two dig charges, lamp lit, emergency healing, safe up exact. Do not blindly advance beyond this gate or assume all G peaceful.",
     "G3 reversible stair connection D9(25,14)⇄D10(4,4) directly demonstrated full HP. T17637 returned to D10, distant noises only, no visible hostile. Preserve remaining dig charges. Tame dog not visible, avoid guessing location; use tin whistle only when safe and nearby, verify tame status.",
     "G3: no down seen D9 initially because central room unobserved, not absent. Single known dig charge and tested reverse up exposed exact staircase and ordinary connection; do not spend additional charges to return. D9(25,14) current HP106 and no nearby hostile, native stairs give reversible next step. D10 tame dog whereabouts unknown on current D9; investigate on return, don't assume follows.",
     "G2 giant spider 3.6.7 monst.c speed15, poisonous bite2d4, PR confirmed. Two checked sword strokes killed T17542 HP103, healed naturally. Ogre lord LV7 speed12 attack weapon2d6 + weapon; dagger hit from distance7 with verified clear ray, two checked sword blows when adjacent; one club hit −14 HP, recovered to full. Dust Elbereth erodes, inspected 'Elbere?n', do not rely. T17565 exact domestic large dog tamed via uncursed pancake (dog.c dogfood ACCFOOD, tamedog; exact tame farlook), protect and don't attack; whereabouts now unknown. Gnomish wizard crackle exact peaceful farlook, avoid friendly fire. Cloth spellbook pickup would burden, declined no pickup. Unknown uranium wand f external, not in holding bag, no charge/BUC tests. New bubbly potion stowed for formal ID.",
@@ -1671,7 +1673,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Follow previously explored D10 floor toward down (37,16), observe and protect tame dog if encountered. Recheck G3 for D11; no blind bypass of threats.",
+  "next_action": "Assess D11 visible terrain, nearby G/Z, map from verified up (21,9); identify and handle new hostiles one action at a time. Find down toward Mines End and secure luckstone; if dog not with hero, don't wait indefinitely; revisit D10 on return.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3318,6 +3320,12 @@
       "observed_at": "2026-12-22T17:19:31.575Z",
       "turn": 17637,
       "summary": "You descend the stairs from exact D9(25,14), arrives D10(4,4) HP106/106 AC−6 Satiated. Connection is bidirectionally demonstrated."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:21:50.413Z",
+      "turn": 17687,
+      "summary": "D10 down→D11 arrival (21,8), full 106/106 AC−6, Satiated. Exact peaceful gnome zombie adjacent via farlook; moved onto D11 up (21,9), looked 'There is a staircase up here.' Two wolves defeated on D10, no lasting harm. Tame dog last observed eating wolf T17662."
     }
   ],
   "model_metadata": {
