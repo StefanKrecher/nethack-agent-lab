@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 291,
+  "sequence": 292,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T07:42:11.302Z",
-  "checkpointed_at": "2026-12-22T07:42:11.302Z",
-  "base_revision": "68a00766b630f29b3c6e3c4605677b219e054b0f",
+  "observed_at": "2026-12-22T07:44:07.658Z",
+  "checkpointed_at": "2026-12-22T07:44:07.658Z",
+  "base_revision": "6b3da0b1c5f22a37a56949237772c5241198e45b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 12181,
+    "turn": 12184,
     "x": 29,
     "y": 11
   },
@@ -32,7 +32,7 @@
     "ac": -2,
     "xl": 9,
     "hunger": "normal; Hungry T11980, safely retrieved and fully consumed one bagged food ration T11985, normal status thereafter. One additional ration and 13 apples in bag; 7 carrots carried.",
-    "encumbrance": "unburdened confirmed upon selling exhausted lantern",
+    "encumbrance": "unburdened T12184 after rebagging all five potions",
     "gold": 117
   },
   "confirmed_protections": [
@@ -40,7 +40,8 @@
     "Intrinsic telepathy gained from verified fresh floating eye corpse T2945; message: You feel a strange mental acuity. In ordinary 3.6.7 intrinsic-only mode exploit this as information when blind, not passive protection from monsters while sighted.",
     "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message.",
     "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity.",
-    "Displacement from worn verified cloak w; directly observed two enemy strikes at displaced image T11179. Not invulnerability. MC lower than oilskin."
+    "Displacement from worn verified cloak w; directly observed two enemy strikes at displaced image T11179. Not invulnerability. MC lower than oilskin.",
+    "Extrinsic teleport control: T12182 identify p = uncursed ring of teleport control; T12183 equipped right, T12184 inventory confirms worn and free action still on left. Does not itself enable teleport; no claim it overrides level restrictions or Amulet effects."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -96,12 +97,13 @@
     },
     {
       "letter": "p",
-      "identity": "silver ring (appearance only, identity and BUC unknown)",
+      "identity": "ring of teleport control",
       "buc": "uncursed",
       "quantity": 1,
       "shop_offer": 113,
       "inferred_base_price": 300,
-      "notes": "T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered."
+      "notes": "Exact identify T12182; worn right T12183 and inventory T12184.",
+      "appearance": "silver ring"
     },
     {
       "letter": "j",
@@ -150,7 +152,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -230,14 +232,6 @@
           "buc": "uncursed",
           "prior_letter": "m",
           "notes": "Known owned spare, selected stowed T9768."
-        },
-        {
-          "appearance": "moonstone ring",
-          "identity": null,
-          "buc": null,
-          "quantity": 1,
-          "prior_letter": "H",
-          "notes": "D12 NE room pickup T9927 and exact stowed T9928; not worn."
         }
       ]
     },
@@ -366,9 +360,9 @@
     {
       "letter": "s",
       "identity": "scroll of identify",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T11906 exact pickup D21 (47,18) after giant ant kill, intact and no burden. Unread. Choose strategic capability such as likely useful potion/ring after threats cleared; do not casually equip or use unverified magic."
+      "notes": "T11906 exact pickup D21 (47,18) after giant ant kill, intact and no burden. Unread. Choose strategic capability such as likely useful potion/ring after threats cleared; do not casually equip or use unverified magic. Consumed exact identify scroll T12182, chose p."
     },
     {
       "letter": "M",
@@ -391,6 +385,14 @@
       "quantity": 5,
       "buc": null,
       "notes": "Five separately carried spare candles paid to Izchak 65 T12175; no longer unpaid; do not confuse with seven invocation candles bagged. Actual type and remaining fuel unverified."
+    },
+    {
+      "letter": "H",
+      "appearance": "moonstone ring",
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "notes": "T12181 extracted from bag, not worn, still unidentified and BUC unknown as directly seen T12184. Use altar BUC and lawful price/identify before possible use."
     }
   ],
   "identified_items": [
@@ -664,7 +666,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sustainable light secured; use Minetown to identify high-value unknowns and improve poison/escape/defensive readiness before return to main dungeon.",
-  "next_action": "Inside Izchak at (29,11), HP88/88, peaceful Izchak, no debt, 117 loose gold. Newly tested o brass lantern OFF, five spare paid candles e outside seven invocation candles in bag. M reserve low. Read identify scroll s only in safe clear setting after weighing BUC and prioritize unknown uncursed silver ring p; consider extracting and BUC-checking moonstone ring and potions via neutral altar. Explore useful shop opportunities without overspending, repair encumbrance, consider prayer/alignment history. Do not use any poisoned weapon routinely.",
+  "next_action": "Minetown Izchak shop (29,11), HP88, 117 loose gold, new working lantern OFF and five separate candles. Teleport control confirmed worn right, free action worn left. Exit via verified south door without colliding with peaceful shopkeeper. Consider known neutral altar for H moonstone ring BUC, evaluate useful protection and healing, then plan main progress. No unsafely forced teleport or assumption it overrides special level restrictions.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1369,6 +1371,12 @@
       "observed_at": "2026-12-22T07:42:11.302Z",
       "turn": 12181,
       "summary": "Minetown returned via north path from up (9,14), verified peaceful gnomes and green mold, no wrong-target hits or damage; T12158 actual wisdom increase Wi13. Found multiple @ glyphs in town and corrected parser to require live cursor position plus map hero glyph instead of last @, identified peaceful Izchak and watchman. T12171 exact Izchak welcome via south open door (30,14). At (29,12) five candles quoted 65; exact bag 192 gold withdrawn and paid, $127. At (29,11) brass lantern quoted 16; safely accepted temporary Burdened in shop, exact paid $111, o acquired. T12179 exact lamp on, T12180 off. Sold verified old depleted brass lantern m for 6, $117 and explicit unencumbered T12181. Inventory verified e 5 candles, M lamp, o brass lantern, x bag 11 items, p silver ring uncursed and s identify. No debt, no HP harm, no game action after verification before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T07:44:07.658Z",
+      "turn": 12184,
+      "summary": "At secure Izchak shop retrieved five unknown potions and one moonstone ring H to maximize possible identify-all; temporarily Burdened, no threat. 3.6.7 read.c L1418–42 verified known identify scroll even cursed identifies one when not confused, blessed/uncursed may identify more. Read only known s, selected p (uncursed silver ring) first. Exact T12182 'p - an uncursed ring of teleport control.' Equipped T12183 right. Returned all five potions to bag via selected only potion category, T12184 explicit unencumbered. Inventory confirms p uncursed ring of teleport control right, r uncursed free action left, H moonstone ring external, x bag 10 items. HP88 unchanged. New capability can help future teleport and level teleport control; no voluntary test or universal claim."
     }
   ],
   "model_metadata": {
