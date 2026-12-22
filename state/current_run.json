@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 332,
+  "sequence": 333,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T09:45:39.092Z",
-  "checkpointed_at": "2026-12-22T09:45:39.092Z",
-  "base_revision": "3fa11f5d00a56c054215ad2c784fff9d237ced1c",
+  "observed_at": "2026-12-22T09:50:47.432Z",
+  "checkpointed_at": "2026-12-22T09:50:47.432Z",
+  "base_revision": "18adb317d965e6a68c6f10a5593b3a7d70b87812",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 13243,
-    "x": 47,
-    "y": 9
+    "turn": 13284,
+    "x": 71,
+    "y": 15
   },
   "stats": {
     "hp": 88,
@@ -31,7 +31,7 @@
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "Normal HUD T13243 after protected second stale apple; 3 apples s external, 8 bagged, 3 carrots v, 2 lizards A. No ration.",
+    "hunger": "Hungry HUD T13279 onward; 3 apples s external, 8 bagged; 2 carrots v after one rotten consumed, 2 lizards A; no ration. Need substantial safe food.",
     "encumbrance": "Unencumbered T12925 native save",
     "gold": 0
   },
@@ -342,7 +342,7 @@
     {
       "letter": "v",
       "identity": "carrot",
-      "quantity": 3,
+      "quantity": 2,
       "buc": null,
       "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots. T12663 one of five carrots thrown at large cat; exact miss, cat farlook peaceful. Carrot floor not retrieved, now 4 by direct counted depletion pending inventory confirmation. T12668 inventory confirmed exactly 4 carrots. T12688 one eaten, exact rotten food and light headed, confusion ended T12693, direct T12695 inventory 3. T12887 one carrot thrown NE at actual dog, exact miss/farlook peaceful. Not recovered; 2 by counted depletion pending next inventory. T12888 recovered exact carrot thrown to peaceful dog; 3 by verified pickup/depletion."
     },
@@ -447,6 +447,14 @@
       "buc": null,
       "wear": null,
       "notes": "T12738 exact selective pickup after werewolf corpse left behind. No BUC/identity or price known; never blind wear, candidate for identify/altar. Current confirmed free action and teleport control stay worn."
+    },
+    {
+      "letter": "z",
+      "appearance": "brilliant blue potion",
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "notes": "T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption."
     }
   ],
   "identified_items": [
@@ -680,6 +688,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 southeastern room (71,15) T13284 HP88/88 Hungry, z brilliant blue potion unknown, e(70,14) exact statue of floating eye (not a creature), peaceful gnomish wizard last x73,14, no nearby hostile. Successfully passed live gargoyle and gray unicorn with scare floor scroll and precisely verified dust at (53,10),(60,10), not killed, left behind east room. No PR/MR/reflection or working intentional escape. Lantern ON, fuel unknown. Gold425 bagged; shop known NE via east corridor row15/x73 north. Nutrition low, prefer robust safe food; one carrot rotten Conf safely cured while on ward. Avoid blind consumption and unsupported prayer.",
     "D14 (47,9) T13243, HP88/88, normal hunger, verified dust Elbereth at same cell T13216 (first misspelled, second exact). Protected second rotten apple caused sleep, woke without HP loss. Gecko last (52,9), hobgoblin last (54,9), new g at (58,9) unclassified, distant e(70,14). No reliable identity of new gargoyle/gremlin; source verify before voluntary engagement. Peaceful gnome king behind, left alone. Lantern o ON and fuel unknown. No PR/MR/reflection; gold425 bagged. Need better food than rotten apples, seek safe fresh nutrition or known shop food.",
     "D14 central-west room (21,9) T13195 HP88/88, Hunger resolved but apple rotten caused ~20-turn sleep, woke no injury, no local visible foe. 5 of 13 apples retrieved via exact selection, 1 eaten, 4 external s, 8 bagged. Lantern o ON. Straw golem killed T13155, no corpse; distant gnome G(34,9) shortly visible then gone, identity/peacefulness unresolved; distant e(70,14) stale. No poison resistance. Before another meal establish real protection and safer context; avoid unbounded rest.",
     "D14 (7,3) T13152 HP86/88, Hunger resolved with s cookie. Actual hostile reconnoiteress shifted joshu then reconnoiteress, strong evidence doppelganger, killed exact T13151 after controlled hits on verified up stair. No new hostile nearby, e(70,14) distant. No poison resistance; no corpse consumption from shapechanger. Source monarch forms can become nasty; never generalize encounter. Lantern o ON, no warning.",
@@ -778,7 +787,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "On ward in D14 east corridor, identify new g and assess gecko/hobgoblin; use alternate if gargoyle high risk, avoid unknown threats. Explore to shop only when actual geometry and safety permit; no more routine old apple meals outside protected location. Prefer safe fresh food and gear identification.",
+  "next_action": "D14 (71,15) in clear southeast room, proceed east through open doorway to x73 corridor, then north to known NE book/scroll shop if safe. Exact peaceful gnomish wizard leave alone, statue e not threat. Need take gold and inspect shop identify/food. Don't wear unknown items; can use safe purchase and identify priorities. Food 3 apples +8 bagged, 2 carrots, 2 lizards reserved. Seek fresh substantial safe food. Lantern active.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1729,6 +1738,12 @@
       "observed_at": "2026-12-22T09:45:39.092Z",
       "turn": 13243,
       "summary": "D14 T13197 farlook peaceful gnome king (35,9), passed without combat. Avoided marked trap (42,10) via (43,9)-(43,10), east door. Hobgoblin source SP9 physical1d6, gecko exact farlook (52,9). Hunger T13215; dust first actual 'Elb6reth', second exact Elbereth T13216. Ate one old apple under verified ward, rotten-food sleep, woke T13243 HP88, normal hunger. New g(58,9), identity unresolved; gecko at (52,9). No HP loss."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:50:47.432Z",
+      "turn": 13284,
+      "summary": "D14 g exact gargoyle (SP10 AC−4, claw2d6 twice bite2d4), u exact gray unicorn SP24. T13246 old VAS CORP BET MANI floor ward at (51,9); gecko killed one stroke, no corpse; exact gargoyle and hobgoblin fled T13248, two carefully verified attacks from durable floor scroll while adjacent, no HP loss; gargoyle withdrew, not pursued. Successfully crossed large east room using two exact dust wards (53,10 and 60,10), one stale carrot induced brief Conf, monitored expiration T13259. All threats left behind, no damage in crossing. E-shaped glyph (70,14) exact statue of floating eye, not monster. Peaceful gnomish wizard farlook, did not attack. At (71,15) collected z brilliant blue potion, unknown, T13284 HP88 Hungry."
     }
   ],
   "model_metadata": {
