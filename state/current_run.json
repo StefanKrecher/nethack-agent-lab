@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 315,
+  "sequence": 316,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T09:04:44.326Z",
-  "checkpointed_at": "2026-12-22T09:04:44.326Z",
-  "base_revision": "edfe84c48a981db22de4d90c7d31df34967ccf6d",
+  "observed_at": "2026-12-22T09:07:00.251Z",
+  "checkpointed_at": "2026-12-22T09:07:00.251Z",
+  "base_revision": "c830e997480d8fc3c99916ca588e895089f9581a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,19 +20,19 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 12738,
-    "x": 37,
-    "y": 4
+    "turn": 12764,
+    "x": 9,
+    "y": 16
   },
   "stats": {
-    "hp": 77,
+    "hp": 83,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
     "ac": -2,
     "xl": 9,
     "hunger": "Normal HUD after confirmed food ration fully eaten T12710; temporary Blind resolved T12716, 3 carrots, 2 lizard corpses, 1 fortune cookie external and 13 apples bagged (verified T12707); no food ration remaining.",
-    "encumbrance": "Unencumbered T12738",
+    "encumbrance": "Unencumbered T12764",
     "gold": 0
   },
   "confirmed_protections": [
@@ -41,7 +41,8 @@
     "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message.",
     "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity.",
     "Displacement from worn verified cloak w; directly observed two enemy strikes at displaced image T11179. Not invulnerability. MC lower than oilskin.",
-    "Extrinsic teleport control: T12182 identify p = uncursed ring of teleport control; T12183 equipped right, T12184 inventory confirms worn and free action still on left. Does not itself enable teleport; no claim it overrides level restrictions or Amulet effects."
+    "Extrinsic teleport control: T12182 identify p = uncursed ring of teleport control; T12183 equipped right, T12184 inventory confirms worn and free action still on left. Does not itself enable teleport; no claim it overrides level restrictions or Amulet effects.",
+    "T12764 actual hostile quantum mechanic AD_TLPT activated ring of teleport control; direct target prompt and cursor selection (9,16) yielded exact actual D9 arrival. Does not itself enable initiating teleport or guarantee level restrictions."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -103,7 +104,7 @@
       "quantity": 1,
       "shop_offer": 113,
       "inferred_base_price": 300,
-      "notes": "Exact identify T12182; worn right T12183 and inventory T12184.",
+      "notes": "Exact identify T12182; worn right T12183 and inventory T12184. T12763–64 direct controlled teleport activated by hostile quantum mechanic, exact destination selection (9,16) down staircase, actual arrival same level/target HP83, no harm. Demonstrated control, not ability to initiate voluntary teleport.",
       "appearance": "silver ring"
     },
     {
@@ -527,6 +528,7 @@
     }
   ],
   "map_summary": [
+    "Current D9 (9,16) known ordinary down after actual controlled teleport from (13,12) caused by quantum mechanic at (13,13), exact cursor-selected target. No visible current monster; old stair dust E|| ? ?n malformed. Chest (7,17) known prior spellbooks left, not needed. D9 west route from x37,4 via x36..26 y5 -> room x25..19 y5–6, actual open door (18,6), west x17..13,y6 -> x12,5 -> x11..10,5 -> x9,6 -> x8,7 -> x7,8 -> x6,9 -> x7..9,10 -> x10..12,11 -> x13,12. Q remains unfought beyond initial hit, no death or cancellation claim.",
     "Current D9 western corridor (37,4) at T12738, exact killed human werewolf at (37,4); dangerous corpse left, engagement ring k acquired. West continuation south/west (36,5) then x35..26,y5, room x19..25 y4–7, south/east exit and closed door x18,6 to western corridor; reverify actual. D9 duplicate hiking boots left (47,3).",
     "Current D9 western corridor (48,3) T12726, standing on directly observed soldier ant corpse (do not ingest/collect), door (50,3) now open after targeted #untrap exact negative T12721. Third distinct soldier ant and pursuing gelatinous cube from room both exact killed; local no visible foe. West continuation # x47..41 along y3 (item stack near 41,3), then bends west/south toward central-left room. Prior werewolf beyond doorway not confirmed now.",
     "Current D9 (51,3) room x51..54,y3..6, west closed door (50,3), cube b (53,3) observed at distance2; prior werewolf beyond west door last historical (46,3), not assumed present. Actual path into room from (53,9) via (52,8),(52,7) open doorway,(52,6),(51,5),(51,4). T12705 exact killed cockatrice at (52,6), do not touch/eat corpse; floor later clear, no dagger recovered. Cube previously ate visible floor items by slurping inference, final (53,3) alive, no kill claim. D9 southern/west alternate known door (50,6) to x49 corridor, evaluate before optional opening (50,3). Verified dust Elbereth (53,9) T12707, may be smeared after departure. Natived save exact T12720.",
@@ -671,6 +673,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T12763 adjacent quantum mechanic at (13,13), source 3.6.7 monst.c SP12 AC3 1d4 AD_TLPT, poisonous corpse no intrinsic conveyance and speed-toggle risk; one sword hit then exact hostile teleport prompt, p ring gave controlled target. Actual arrival D9 (9,16) HP83 unchanged, no ailments. Q not killed; do not assume future voluntary teleport or always valid destination. Current D9 stair dust malformed, no protective claim; D10 previous historical mixed hazards must be reobserved and gate assessed.",
     "T12732 werewolf farlook @35,5 humanoid, SP12 weapon2d4, animal form SP12 bite2d6 + lycanthropy/summoning. Exact isolated human killed T12736 after two checked sword hits; no transformation, fever or hero damage. Corpse poisonous/lycanthropy risk left. Unknown engagement ring k untested; no blind equipping. No visible foe at T12738 HP77. Cancellation depleted; maintain caution for further poison threats.",
     "T12723 third soldier ant at (48,3) adjacent and cube approaching behind in narrow corridor. Immediate last cancellation on clear line, i 0:0, no usable charges. Two sword strikes exact ant killed, cube then exact killed T12726; HP74/88, no poison, no paralysis. Do not rely on cancellation again. Need seek safer PR corpse/escape and improved protection, not voluntary melee with live poison threat. Soldier ant corpse at current location poisonous; no eating by default. Ambient werewolf still possible west, reverify. Previous cube no longer pursuing (direct kill), new b must be classified.",
     "T12705 cockatrice exact killed after dagger hit + 3 checked sword hits, two lizards available in inventory; no petrification or HP loss. Cube still alive (53,3), prior two hits and Free_action actual momentary stiffen; no need to pursue if safer route. T12710 ration rotten -> Blind, all food consumed and Hungry cleared, observed safe stationary waits on last exact Elbereth until T12716 sight returned. No claim blind telepathy sees mindless cube or mummy. Gold 159 bagged, HUD0, leprechaun no exposed gold. West door (50,3) closed, historical werewolf beyond, newer a seen telepathic at (42,3) while blind T12715 unclassified, not local sight at save. No poison/stone/MR/reflection; last cancellation 0:1.",
@@ -749,7 +752,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue west from D9 safely toward known down(9,16), prioritize poison resistance and actual equipment upgrade without sacrificing +4 sword, seek reliable escape/reflection/MR before deeper progression. Preserve Attempt 24.",
-  "next_action": "D9 western corridor (37,4) HP77/88, unburdened, no visible threat. Human werewolf exact dead, corpse left; engagement ring k selectively picked, no identity/BUC. Follow observed corridor x36..26 y5 toward western room, recover naturally while walking. Reverify closed door x18,6 before opening, proceed to actual down(9,16) if readiness. Seek safe PR corpse and genuine escape resources, not fountain gamble with no PR; do not wear unknown ring/boots till BUC. Current rings retained; i cancellation empty.",
+  "next_action": "D9 actual (9,16) down-arrival target T12764, HP83/88, unburdened, no visible hostile. Confirm precise staircase via ':'. Need G3 bounded re-entry D10 from ordinary down to known (22,8) up; historic fire ants/rust/dust vortex/cockatrice, now fire resistance, free action, two lizards, teleport control verified, +4 sword, no poison resistance/escape wand. Only descend as controlled scout with immediate reversible staircase; inspect actual arrival and threats, retreat if fast/poison or combined danger before progress. Don't assume old Elbereth intact. Consider restoring full HP in currently clear room first through bounded safe actions if needed; avoid extra hunger or optional loot. Current Q not killed elsewhere D9. Seek safe PR corpse/escape/BUC ring/boots when genuinely available.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1598,6 +1601,12 @@
       "observed_at": "2026-12-22T09:04:44.326Z",
       "turn": 12738,
       "summary": "T12726–32 west path around former ant/cube through (47,3) exact duplicate hiking boots left, then x46..41,y3 and diagonal x40,4 to (39,4); HP regenerated 74→76. New @35,5 exact farlook werewolf human form. 3.6.7 monst.c L2135–40 SP12 AC10 weapon2d4 human, L252–57 animal SP12 bite2d6 AD_WERE, were.c L9–39 transformation odds, mhitu L1310–18 uncancelled infection 1/4 on hit. G2: sole enemy at distance4, known retreat east, established fresh dust Elbereth at (38,4) exact T12733 as contingent animal defense (human not deterred), one settled wait human @37,4 T12734. Two individually checked sword hits T12735–36, first human missed, second exact 'You kill the werewolf!' HP77 unchanged from recovery, no transformation or fever. T12737 stepped west on exact corpse+engagement ring menu; chose only ring, exact T12738 'k - an engagement ring.' No burden, corpse left untouched, no visible foe. No further input before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:07:00.251Z",
+      "turn": 12764,
+      "summary": "T12738–63 safe west traversals: (37,4)→x36..26,y5, room x25..19,y5–6 (old dust L|b ? ?? malformed, fountain ignored without PR), actual open (18,6), western x17..13,y6→x12..10,y5→(9,6),(8,7),(7,8),(6,9), x7..9,10→x10..12,11→(13,12). HP77→83, no damage/hostile until Q(13,13), exact farlook quantum mechanic. Source 3.6.7 monst.c SP12, AC3, claw1d4 AD_TLPT and M1_POIS corpse no MR conveyance; mhitu AD_TLPT attempts teleport, position prompt if Teleport_control. G2 isolated single foe, actual p ring confirmed; one sword hit then exact 'The quantum mechanic hits! Your position suddenly seems uncertain! Where do you want to be teleported?--More--'. Acknowledged exact More; target mode cursor (13,12), actual remembered staircase down at (9,16), four SW cursor moves individually verified, final actual cursor (9,16) exact staircase down and period selection. Actual hero arrived D9 (9,16), HP83/88 same, normal status, no visible foe, T12764, old dust 'E|| ? ?n' malformed. Q not killed; no voluntary teleport capability claim. No further inputs before checkpoint."
     }
   ],
   "model_metadata": {
