@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 212,
+  "sequence": 213,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:17:23.337Z",
-  "checkpointed_at": "2026-12-22T00:17:23.337Z",
-  "base_revision": "c2f89fb0105cb5fec7e08c12cbc197e0c62652ea",
+  "observed_at": "2026-12-22T00:21:13.975Z",
+  "checkpointed_at": "2026-12-22T00:21:13.975Z",
+  "base_revision": "65f1b9e63d0c256a9288c7b216e2afde28684715",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9895,
-    "x": 61,
-    "y": 5
+    "turn": 9945,
+    "x": 50,
+    "y": 15
   },
   "stats": {
     "hp": 79,
@@ -32,7 +32,7 @@
     "ac": -2,
     "xl": 8,
     "hunger": "normal; last ate T9705. New 3 food rations, 13 apples stowed and 9 carrots outside bag after one used; unknown BUC from bones",
-    "encumbrance": "unburdened confirmed 'Your movements are now unencumbered'",
+    "encumbrance": "unburdened confirmed again by stowing ring and unused old lamp",
     "gold": 78
   },
   "confirmed_protections": [
@@ -258,6 +258,21 @@
           "buc": "uncursed",
           "prior_letter": "m",
           "notes": "Known owned spare, selected stowed T9768."
+        },
+        {
+          "appearance": "moonstone ring",
+          "identity": null,
+          "buc": null,
+          "quantity": 1,
+          "prior_letter": "H",
+          "notes": "D12 NE room pickup T9927 and exact stowed T9928; not worn."
+        },
+        {
+          "identity": "old lamp",
+          "quantity": 1,
+          "buc": null,
+          "prior_letter": "M",
+          "notes": "Exact 'You put a lamp into the bag' T9928; w active outside, M previously limited fuel, unlit."
         }
       ]
     },
@@ -286,14 +301,6 @@
       "buc": null,
       "quantity": 1,
       "notes": "Confirmed pickup at public fountain. No picking Minetown property or forcing doors."
-    },
-    {
-      "letter": "M",
-      "identity": "lamp (ordinary oil lamp inferred from price; fuel and BUC unknown)",
-      "quantity": 1,
-      "buc": null,
-      "notes": "Paid 13 in Ymla hardware, no balance due. Lit successfully on Minetown downstairs before transit; active. BUC/fuel still unknown. Extinguished in lit Minetown at T7353; ready to relight when needed. Relit with explicit lamp-on on Minetown up at (9,14), in use in Mine 2 T7499. Observed 'Your lamp flickers' T8411, then intentionally applied to turn it off at T8448 in known clear east room. Limited remaining fuel; confirm controlled relight only when needed, do not casually burn ritual candles.",
-      "wear": null
     },
     {
       "letter": "N",
@@ -440,6 +447,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9945 (50,15) corridor westbound with tame horse following last (54,15), full HP79/79 AC−2 unburdened, no status. Direct farlook quivering blob (47,15), an ordinary physical-only slow blob, not gelatinous cube. Previous o at (48–49,15) no longer visible; not declared dead. West earlier (40,15) actual upstairs, north room corridor loops already checked, southwest (33,17) likely distinct unexplored connection. Both old dust wards (55,15),(52,15) confirmed BAD on current return.",
     "Main D12 T9895 (61,5) Northeast room's open west door, HP79/79 AC−2 unburdened not hungry, lamp w active. Dead chickatrice corpse '%' (62,5) intentionally unhandled; don't pick it up or eat. Horse u last (66,6) tamed, alive; red gem drop(s) in room untracked exact quantity. Corridor west x57–60,y5 dead ends; correct dust at x58 T9869 (scuffs if left/reentered). Farthest west alternatives outside this room still north weight pinch / southwest y17; shop remains unlocated.",
     "Main D12 T9866 (57,5) guarded dead-end on exact dust Elbereth T9855, HP79/79 AC−2, w lamp lit. West branch from northeast room (61,5)->(60..57,5) dead end after verified bounded searches; no open west/north/south adjacent tile. Chickatrice individually identified, now on east door (61,5) distance4, alive. Tame saddled warhorse last (63,5) beyond it; observed picked up a red gem, no petrification evidence. Northern alternate corridor y3 x36–61 thoroughly mapped, via (36,4) ends (34,4); three blank cardinal farlooks at deadend said stone, 12 searches had none, older x37,5 diagonal fails while carrying current kit. No confirmed D12 down yet. Heard explicit shoplifter line T9791/T9829 but shop not found.",
     "Main D12 T9783 (67,4), north-east room x62–68,y3–6. South open door (63,7) to corridor and D12 east cache; west open door (61,5) and possible open passage (61,3) unify towards unverified area. Room no hostile visible after pet killed gremlin. Horse u(65,5) tame & saddled; no rider attempt. Leather armor (64,4) not taken (inferior) and warg corpse (64,5) dropped by pet, no eating. Warg at choke (62,9) killed after three verified attacks with one 4 HP bite; no pack observed. HP77 recovered naturally.",
@@ -545,7 +553,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use the new supplies and tame warhorse to secure the new northeastern D12 route, then find down and strengthen defensive/escape capabilities.",
-  "next_action": "Avoid touching or picking up exact fresh chickatrice corpse, particularly under blindness; ordinary sighted walk with pickup off only if needed. Rejoin own horse safely and use mapped southeast corridor to reach remaining western frontier around (33,17), checking cardinal blanks by farlook. Prefer safe confirmed routes or D11 strategic break over more repetitive blocked actions.",
+  "next_action": "Prefer G2 controlled single sword attack against exact isolated quivering blob if it blocks actual path; HP79, free reverse corridor, horse behind, 1d8 max with speed1, source-confirmed freshly killed corpse safe if no poison/aging evidence and not satiated. Verify exact corpse/freshness and any intrinsic message. Then seek alternate D12 western cardinal passage around (33,17).",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -776,6 +784,12 @@
       "observed_at": "2026-12-22T00:17:23.337Z",
       "turn": 9895,
       "summary": "At x58,5 T9869 exact dusty Elbereth after first malformed ElHereth; in verified waiting the chickatrice retreated from distance1 to3 but repeatedly blocked the narrow exit over about 20 displayed turns. G2/G6 reassessed vs repeated unproductive safe maneuver: exact 3.6.7 ordinary chickatrice speed4, 1d2 bite, active hiss may start 5-turn stoning; uhitm.c permits a wielded blade to prevent passive touch stoning, not immunity to hiss or body contact; eat.c confirms fresh verified inventory A=2 lizard corpses cures on eating. Full 79, one isolated target, confirmed ordinary sword a +4 wielded, actual west retreat corridor/good ward and an unobstructed single target. T9892 chickatrice missed twice; three individually checked weapon hits T9893–95 produced exact 'You kill the chickatrice!' at HP79 no stoning or status. No hand, kick, corpse interaction, or offensive action from ward. Horse survived and was not in target line."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:21:13.975Z",
+      "turn": 9945,
+      "summary": "Safely stepped past fresh chickatrice corpse via verified NetHack m direction (no pickup/opportunity contact) and no damage. Hostile housecat approached and fought saddle horse; two player single sword strikes killed after two actual bites (79→72). Horse alive, no known change to tame status. Recovered with horse on guard; two separate Mordor orcs entered from south, one cursed welded lance and one cursed welded long sword. Horse explicitly killed each (T9916/T9924), player took no damage from orcs and recovered to 79 while moving. Moonstone ring picked up as H, then exact put moonstone ring and old lamp into bag T9928, unencumbered; not worn. Verified same tame horse cardinal swap again T9932. Returned through east corridor; stale dust twice scuffed, no protection assumed. T9945 farlook confirmed quivering blob (47,15); 3.6.7 monst.c speed1 and physical touch 1d8 only, no passive. Fresh natural corpse if verified may confer poison resistance (mconveys flag, eat.c probability), not assumed guaranteed or safe when aged."
     }
   ],
   "model_metadata": {
