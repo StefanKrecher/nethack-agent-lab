@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 232,
+  "sequence": 233,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:01:15.489Z",
-  "checkpointed_at": "2026-12-22T01:01:15.489Z",
-  "base_revision": "2806973f1f54cdd6529acbeb14db03c62dd21cab",
+  "observed_at": "2026-12-22T01:02:26.360Z",
+  "checkpointed_at": "2026-12-22T01:02:26.360Z",
+  "base_revision": "8fabb0b4e7df26f22fcd31b4b16b7e41dc4a6d79",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 14,
-    "max_dungeon_level": 14,
-    "turn": 10665,
-    "x": 7,
-    "y": 3
+    "dungeon_level": 15,
+    "max_dungeon_level": 15,
+    "turn": 10685,
+    "x": 62,
+    "y": 6
   },
   "stats": {
     "hp": 79,
@@ -445,6 +445,7 @@
     }
   ],
   "map_summary": [
+    "Main D15 at T10685 (62,6) exact regular upstairs; return anchor is D14 (5,15). Arrival 79/79 HP, no state changes, companion u (62,4). Normal glyphs, no Rogue level banner, closed door (63,4), open southern route (61,7), tool-like glyph (61,6) unidentified, no nearby hostile visible. D14 approach traversed safely; ordinary whistle and a few checks let horse catch up.",
     "Native save T10633 D13 West Room (4,13), HP79/79 AC−2 XL8 Pw12/12, 111 HUD gold, satiation normal/unburdened/no ailments. Brass lantern m verified lit (replacement for oil lamp w which flickered considerably at T10616, turned off and stowed in x). Exhausted wand of slow monster o left at save tile (4,13), not active escape. Same tame saddled horse last (5,13), adjacent, visible. No hostile in room. Original Hardfought EU browser returned to Ensslin logged-in launcher and 'r) Resume last save [nh367-hdf]'. D14 highest reached; D14 down (5,15), confirmed route, cash register not yet mapped; known pit D14 (42,10) avoid. D13 West Room open east door (8,15) with imp figurine on it, (7,15) 11 rocks, use observed no-pick m as appropriate.",
     "Main D13 T10595 arrived back (33,17) through ordinary D14 up with pet u (33,16) adjacent. 79 HP, 111 HUD, no condition. D14 progress preserved. Retrieve brass lantern D13 West Room (4,13) along mapped route, then refit to stay Unburdened. Official 3.6.7 timeout.c: oil lamp ordinary flickers at 150 and 100 fuel, 'considerably' at 50; exact T10516/T10566 normal flicker 50 turns apart strongly indicates present w about 71 lit game turns left at T10595, not guaranteed if timing/effects vary. Preserve until spare ready.",
     "Main D14 T10595 (7,3) exact known ordinary upstairs. Own tame saddled horse (7,4) adjacent after earlier pit self-escape and regrouping, no hostile visible, HP79/79 AC−2 XL8 Pw12/12 HUD111, normal status. Lit oil lamp w flickered T10516 and T10566, reliable remaining duration not yet measured. D13 brass lantern known (4,13) left previously over carrying threshold; alternative old lamp M in x also low earlier. D14 shop still not located (repeat register/cursing confirms only existence); D14 down (5,15) reliable. Safe route back known D13 down (33,17), onward route to D13 brass via regular D13 upstairs room (22,10) and western locked door now open (8,15).",
@@ -572,7 +573,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "D14 known (7,3) upstairs anchor. T10665 full HP, working brass light, clear frame and horse (8,3). Verify D14 ordinary down (5,15), avoiding known pit at (42,10); seek equipment and reversible preparation for D15. Strong combat kit still lacks verified emergency control; no blind special-level exploration.",
+  "next_action": "Scout local D15 with actual compass, checked horse and clear up staircase. Farlook tool and nearby exits, seek defensive items and experience. Don't rely on unidentified tools or on perfect lighting for hidden monsters. No special level assumed until evidence.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -923,6 +924,12 @@
       "observed_at": "2026-12-22T01:01:15.489Z",
       "turn": 10665,
       "summary": "D13 route traversed without harm, crossed items with move-without-pickup and verified cardinal tame-horse swaps. Confirmed actual down, full HP, pet adjacent. Re-entered D14 at known (7,3), 79/79 HP, no state changes, companion u (8,3), no hostile visible. No further input before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:02:26.360Z",
+      "turn": 10685,
+      "summary": "At D14 (5,15) actual ordinary down, exact adjacent own tame horse (4,15) confirmed after regrouping; full health, ready confirmed weapon, working lantern, food and lizards, verified back route. G3 chose a single reversible stair step from clear D14 room; no special level visually indicated in D15 immediate frame. Normal map, D15 (62,6) exact 'There is a staircase up here', horse nearby, no visible opponent, full HP. No further turn before checkpoint."
     }
   ],
   "model_metadata": {
