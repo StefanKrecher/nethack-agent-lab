@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 293,
+  "sequence": 294,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T07:48:19.546Z",
-  "checkpointed_at": "2026-12-22T07:48:19.546Z",
-  "base_revision": "579454228c5ed8a0e4b9105b3f0dfc4b90fa3c46",
+  "observed_at": "2026-12-22T07:51:42.006Z",
+  "checkpointed_at": "2026-12-22T07:51:42.006Z",
+  "base_revision": "10385b9c9ce1d6d23b11b3129204c4285704042d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 12221,
-    "x": 55,
-    "y": 17
+    "turn": 12237,
+    "x": 47,
+    "y": 19
   },
   "stats": {
-    "hp": 88,
+    "hp": 83,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -33,7 +33,7 @@
     "xl": 9,
     "hunger": "normal; Hungry T11980, safely retrieved and fully consumed one bagged food ration T11985, normal status thereafter. One additional ration and 13 apples in bag; 7 carrots carried.",
     "encumbrance": "unburdened T12221, gold and two BUC-verified potions and cursed H ring rebagged",
-    "gold": 0
+    "gold": 135
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
@@ -611,6 +611,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Golem class glyph apostrophe was omitted from old parser, detected by exact attack message at T12226 and farlook (47,16). Add punctuation monster classes, e.g. apostrophe, and verify all map symbols before input. Rock mole in town actually damaged terrain; former wall/hall assumptions must be checked, not reused blindly.",
     "Light bottleneck materially improved: new o lantern verified on/off, five spare candles outside bag. No tested exact fuel count; use only in darkness. Old m empty sold for 6, e newly candles not old dropped lamp. Avoid unnecessary cursed wand use. Current shop no debt, BUC on new light unknown.",
     "T12085 poisoned dart used against monkey: exact lawful alignment warning. Preventive rule: no discretionary poisoned weapons for lawful hero, even when individual damage benefits seem high; check alignment prior to special quest. Dart spent, not presumed recoverable. Cancellation i exact 0:3 after one use. Dust 'EXbereth' at Mine1 (47,16) malformed, not protection.",
     "D19 hidden level teleport trap (21,3) proved active. Forced ascent to D5, no harm. No current visible hostile, but no guarantee on rest of shallow level. D5 fountain on (40,17), avoid voluntary use. Preserve lamp M pending secure access to durable light.",
@@ -672,7 +673,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sustainable light secured; use Minetown to identify high-value unknowns and improve poison/escape/defensive readiness before return to main dungeon.",
-  "next_action": "Minetown neutral Odin altar (55,17), exact peaceful priest and gnome; old cursed mithril stays untouched. New durable light and teleport control; t uncursed polymorph wand confirmed, h cursed earth, k uncursed unknown XOR OTA. 117 gold bagged. Consider price-identification/shop supplies, then return to main dungeon through known route; need poison resistance, reliable emergency resources, MR/reflection and equipment. Do not zap in temple or ingest unknown potions. No prayer/offering at this neutral altar.",
+  "next_action": "Minetown (47,19), HP83/88, two isolated threats killed, 135 loose +117 bag gold. Confirm gnomes peaceful, recover naturally while using known south/west path then north toward Annootok store (44,8) only if clear. Survey stock for genuinely valuable healing, defensive or identification resource, no blind purchase. If session end approaching choose safe native boundary with no debt. Continue after green CI.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1389,6 +1390,12 @@
       "observed_at": "2026-12-22T07:48:19.546Z",
       "turn": 12221,
       "summary": "Exited Izchak without outstanding bill. City cursor/map parser verified hero even with multiple @; individually identified friendly citizens and green mold, avoided rock mole. Actual neutral Odin altar at (55,17) T12215, old cursed elven mithril deliberately not picked. H black flash and exact selective pickup cursed T12216. Separate three selected items T12217: h VELOX NEB black flash cursed, k XOR OTA no flash uncursed, t wand of polymorph no flash uncursed; all selectively retrieved, no other items. Two bagged unknown potions selectively extracted, T12220 emerald amber flash blessed, golden no flash uncursed, exact selective pickup T12221. Rebagged only 117 coins, both tested potions and cursed H, verified unencumbered, HUD0, HP88/88, both rings retained. No prayer, sacrifice, wand zap, unknown wear or quaff."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T07:51:42.006Z",
+      "turn": 12237,
+      "summary": "Left neutral altar without incident, peaceful priest and gnome untouched. T12226 gold golem hit displaced image from west. Apostrophe glyph was absent from previous hostile parser; actual (47,16) farlook confirmed, parser expanded. Source 3.6.7 monst.c L2053–58 SP9 AC6 two physical 2d3 claws, no special effect. Controlled wait from (49,17) drew it to (48,17), four observed sword hits killed T12231, HP84 from88. T12233 collected exact 135 gold; prior 117 remains bagged. Rock mole positively identified and tried to avoid, adjacent bite T12235 HP85→82; shopkeeper repaired wall after mole dig. Three checked sword blows killed rock mole T12237 HP83, no poison, no peaceful attack. Current D7 (47,19), G at (51,17),(30,19), no immediate hostile. No gameplay after kill before checkpoint."
     }
   ],
   "model_metadata": {
