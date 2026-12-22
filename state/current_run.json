@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 537,
+  "sequence": 538,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T22:06:53.144Z",
-  "checkpointed_at": "2026-12-22T22:06:53.144Z",
-  "base_revision": "a30c019d54d31d4b29bb7899e79523f1ab584135",
+  "observed_at": "2026-12-22T22:15:00.965Z",
+  "checkpointed_at": "2026-12-22T22:15:00.965Z",
+  "base_revision": "90d5c124a9a7271fcfb63fdbb952b24f7bd9805d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 20307,
-    "x": 67,
-    "y": 14
+    "turn": 20393,
+    "x": 25,
+    "y": 11
   },
   "stats": {
     "hp": 148,
@@ -31,7 +31,7 @@
     "power_max": 37,
     "ac": -4,
     "xl": 14,
-    "hunger": "normal",
+    "hunger": "satiated",
     "encumbrance": "unencumbered",
     "gold": 0,
     "wisdom": 16,
@@ -558,7 +558,7 @@
           "buc": "blessed",
           "shop_offer": 75,
           "inferred_base_price": 150,
-          "notes": "T16521 no-effect engraving existing text, T16828 Kabalebo offer 75, half base price. Cancellation (base200, removes engraving) excluded; one charge spent; candidates opening/locking/undead turning, probing known copper. T16830 safely bagged. Do not zap unknown. | T17157 exact BUC blessed, T17168 rebagged, no new charge."
+          "notes": "T16521 no-effect engraving existing text, T16828 Kabalebo offer 75, half base price. Cancellation (base200, removes engraving) excluded; one charge spent; candidates opening/locking/undead turning, probing known copper. T16830 safely bagged. Do not zap unknown. | T17157 exact BUC blessed, T17168 rebagged, no new charge. | T20330 extracted s, G4 controlled north zap from dry (39,20) toward raised south drawbridge(39,17), exact remains raised, no known identity; one use spent, then rebagged T20332. Opening not supported by this test, do not repeat blindly."
         },
         {
           "identity": "lichen corpse",
@@ -777,6 +777,19 @@
           "quantity": 1,
           "buc": "uncursed",
           "notes": "T20277 stowed."
+        },
+        {
+          "identity": "wand of fire (new giant loot)",
+          "quantity": 1,
+          "buc": null,
+          "notes": "Recovered T20273, one exact ward charged use T20281; stowed T20387, remaining unknown."
+        },
+        {
+          "appearance": "silver spellbook",
+          "identity": null,
+          "quantity": 1,
+          "buc": null,
+          "notes": "T20380–86 chest (23,11) four no-trap checks, unlocked and exact extraction, stowed; no blind reading."
         }
       ]
     },
@@ -1357,9 +1370,9 @@
     {
       "letter": "k",
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T20058 exact acquired from fire giant; still in exterior inventory T20135."
+      "notes": "T20058 exact acquired from fire giant; still in exterior inventory T20135. | T20392 consumed, Satiated/unencumbered; four bagged."
     },
     {
       "letter": "w",
@@ -1373,10 +1386,10 @@
     {
       "letter": "r",
       "identity": "wand of fire",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
       "charges": null,
-      "notes": "T20272-73 recovered from giant; fired multiple times before recovery. T20281 burned verified Elbereth at (36,5), at least one successful charge spent. Remaining unknown; no assumption."
+      "notes": "T20272-73 recovered from giant; fired multiple times before recovery. T20281 burned verified Elbereth at (36,5), at least one successful charge spent. Remaining unknown; no assumption. | T20387 stowed exact; remaining charge unknown."
     }
   ],
   "identified_items": [
@@ -1837,9 +1850,11 @@
     "Home4 Val-filb: up (34,4) and down (13,5), initial visible lava background } with winding dry corridors, H near NW and SW; no lava crossing without verified protection.",
     "Home4: landmine (35,6) converted to pit T20230; after recovery, three fire giants killed near it (T20269). Fire trap (35,3) discovered. Exact burned Elbereth (36,5) T20281. Dry path around pit via (36,6),(35,7),(34,7)… to down(13,5).",
     "Home4 route from ward (36,5) via (37,6),(36,7),(35..30,7),(29,6),(28,5),(27,4),(26,4),(25,5) then west along y5 to (13,5) staircase down, no HP loss; yellow light neutralized by towel and stationary waiting.",
-    "Home5 Val-goal: up (67,14) exact arrival; source offset +22,+4 from raw STAIRS(45,10). Initial visible outer dry area x51..67 y14 and south/east, moat } and fortress east wall x47..48, central bridge/Orb not yet observed."
+    "Home5 Val-goal: up (67,14) exact arrival; source offset +22,+4 from raw STAIRS(45,10). Initial visible outer dry area x51..67 y14 and south/east, moat } and fortress east wall x47..48, central bridge/Orb not yet observed.",
+    "Home5: east/south/north dry outer route inspected, both raised bridges direct farlook south(39,17) lava span(39,18), north(39,7) lava span(39,6). Western dry area chest(23,11) unlocked, silver spellbook stowed; unknown sky blue potion(26,11); potion(55,5), spellbook(48,19), whistle(55,12), create monster scroll(51,15) remain. Two outer giants (fire became invisible T20345, killed T20347; hill T20364) and killer bee slain. Surtur not seen/woken; actual no passage through bridges."
   ],
   "known_risks": [
+    "G7 FAIL bridge crossing: both raised, no Lev and no opening capability confirmed. Aluminum wand bounded test failed to open; don't try to cross/destroy without plan. Current safe west area, no local hostile. G6 candidate: legitimate separated-tile polymorph of surplus scrolls (create monster, cursed earth, excess enchant weapon, light), wand poly known 0:2, only one charge authorized by tactical rationale; no important items or actor on ray; source zap.c poly_obj preserves BUC and charge, obj_shudders risk; separate items one per tile prevents golem creation. Seek known identify ZLORFIK or formal teleportation/charging, do not blind-read. If not useful, retreat safely for opening/teleport capability, no risky self-poly or lava crossing.",
     "T20230 landmine at (35,6) caused HP139 and wounded legs/Burdened; climbed out T20234, exact legs recovered T20270 Dx18 weight normal. Three fire giants killed T20269, fire wand rays no HP loss but shield and displacement cloak thoroughly burnt; AC−4. Loot 4 rations bagged, 1 exterior, new unknown purple-red potion bagged, fire wand r tested burned Elbereth with one charge (remaining unknown).",
     "T20228 controlled > ended blessed Lev on dry Home3 down stair; second > exact Home4 arrival (34,4), no HP loss; no Lev remains. Home4 lava filler, floor maze, no stepping on } regardless of fire resistance.",
     "T20227 native save on dry central down stair (40,12). Hardfought launcher exact Logged in as Ensslin, r [nh367-hdf]. Six unidentified H east ~10+ squares; no immediate adjacency. No game turns after save.",
@@ -2112,7 +2127,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "Val-goal arrival on verified up stair (67,14), full HP. Offset +22,+4 from source confirmed; fortress east wall x47–48, Orb/Surtur nominal (39,12), southern drawbridge nominal (39,18), actual bridge must be observed. Explore dry east outer area (row14 x51–67), avoid } and walls, identify any H before approach. Clear isolated giants; Surtur can teleport, keep exit via up stair. No optional bridge crossing until actual state and projectile lines clear. Assume no reliable MR, no fire wand remaining charge until proven. Abort titan or critical multiple threats; preserve character.",
+  "next_action": "Resolve closed bridges without hazardous crossing. Prefer one bounded safe separated-tile scroll polymorph test to get known identify (ZLORFIK), identify resources, then reassess. If unavailable, return to main dungeon via known route and acquire wand opening or teleport control resource, keep viable character.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4293,6 +4308,12 @@
       "observed_at": "2026-12-22T22:06:53.144Z",
       "turn": 20307,
       "summary": "Home5 arrival after explicit lair of Lord Surtur text. Exact (67,14) up stair, HP148/148 AC−4 XL14, no burden/ailment, no visible hostile initially. G7 conditional entry succeeded."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T22:15:00.965Z",
+      "turn": 20393,
+      "summary": "Both raised bridges confirmed by farlook. Aluminum blessed test no opening, rebag. East fire giant became invisible from dark green potion, killed with 3 direct attacks; hill giant killed 2 hits, no HP loss. West chest checked, silver book obtained and bagged, one ration eaten, HP full/Satiated. G7 crossing fails; evidence-based alternative preparation planned."
     }
   ],
   "model_metadata": {
