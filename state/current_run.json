@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 312,
+  "sequence": 313,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T08:52:09.916Z",
-  "checkpointed_at": "2026-12-22T08:52:09.916Z",
-  "base_revision": "06b9743051db3513420e84ddc0b77b3aae4158d6",
+  "status": "paused",
+  "observed_at": "2026-12-22T08:56:57.196Z",
+  "checkpointed_at": "2026-12-22T08:56:57.196Z",
+  "base_revision": "a347939cd095e3874d8c6d1d21e01c22a3079db8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 12700,
-    "x": 52,
-    "y": 8
+    "turn": 12720,
+    "x": 51,
+    "y": 3
   },
   "stats": {
     "hp": 88,
@@ -31,9 +31,9 @@
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "Normal after one carrot T12688; rotten-food confusion resolved T12693. Direct inventory 3 carrots T12695, two lizards and fortune cookie, 13 apples and 1 ration recorded bagged. Prefer ration in safe place soon.",
-    "encumbrance": "Unencumbered T12700",
-    "gold": 42
+    "hunger": "Normal HUD after confirmed food ration fully eaten T12710; temporary Blind resolved T12716, 3 carrots, 2 lizard corpses, 1 fortune cookie external and 13 apples bagged (verified T12707); no food ration remaining.",
+    "encumbrance": "Unencumbered T12720 native save",
+    "gold": 0
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
@@ -154,7 +154,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -216,10 +216,10 @@
         },
         {
           "identity": "food ration",
-          "quantity": 1,
+          "quantity": 0,
           "buc": null,
           "prior_letter": "F",
-          "notes": "Exact put 3 food rations into bag T9768."
+          "notes": "Exact put 3 food rations into bag T9768. T12707 menu exact one ration; extracted F T12708, consumed T12710, exact finish. Rotten-food blindness cleared T12716."
         },
         {
           "identity": "leather gloves",
@@ -237,8 +237,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 117,
-          "notes": "T12221 exact 117 coins put back into bag; HUD0."
+          "quantity": 159,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0."
         },
         {
           "appearance": "moonstone ring",
@@ -427,6 +427,14 @@
       "shop_price": 93,
       "notes": "T12623 exact floor quote 93; T12624 payment confirmed, no debt T12625. Do not equate price to ID. Potential speed/water/jump group only as 3.6.7 objects.c base-price inference, price/enchantment uncertainty. Existing uncursed low boots b still worn. New boots add Burdened. Resolve load by securely stowing compatible boots into probable holding bag or appropriate safe weight reduction, then confirm normal HUD; BUC before wearing. T12626 safely put into x bag; not external.",
       "prior_letter": "u"
+    },
+    {
+      "letter": null,
+      "identity": "food ration",
+      "quantity": 0,
+      "prior_letter": "F",
+      "buc": null,
+      "notes": "T12708 extracted from bag, T12710 exact finished eating; caused temporary blindness, T12716 sight restored."
     }
   ],
   "identified_items": [
@@ -509,6 +517,7 @@
     }
   ],
   "map_summary": [
+    "Current D9 (51,3) room x51..54,y3..6, west closed door (50,3), cube b (53,3) observed at distance2; prior werewolf beyond west door last historical (46,3), not assumed present. Actual path into room from (53,9) via (52,8),(52,7) open doorway,(52,6),(51,5),(51,4). T12705 exact killed cockatrice at (52,6), do not touch/eat corpse; floor later clear, no dagger recovered. Cube previously ate visible floor items by slurping inference, final (53,3) alive, no kill claim. D9 southern/west alternate known door (50,6) to x49 corridor, evaluate before optional opening (50,3). Verified dust Elbereth (53,9) T12707, may be smeared after departure. Natived save exact T12720.",
     "Current D9 (52,8), door (52,7) exact open with rust monster corpse T12696. Main middle room x51..54,y3..6; cube last (53,6) still alive, cockatrice (52,6) seen at range2, one dagger hit, not killed. Route from east to here via (62,8) (61,8)..(59,8) (58,9)..(54,10) (53,9) (52,8); mummy fled at (61,9) then out of sight, not killed. Flaming sphere exact exploded, unaffected. Existing Elbereth at (62,8) previously verified, later walked off, not assumed intact.",
     "Current D9 western corridor (63,7), two separate hostile kills at (62,8): newt and second soldier ant T12667–69, no creature visible after. Northward room (63,6)->64,6 known, no pet. West path x62,8 then x61..59,y8 onward; check glyph of potential corpse before moving and no ingestion of old/poisonous items.",
     "Current D9 (63,6) after opening route west from room via (68,7) (67,7) (66,7) (65,6) (64,6). White unicorn last inside room, confirmed previously peaceful. Actual T12666 pet killed in animal conflict; no visible creature in corridor on screen. Cat earlier peaceful at (66,8). North/east stairs (68,6), west route from x63 down to y8 then x62..60 onward toward x60,y9; verify live terrain, avoid x67,9 magic trap.",
@@ -650,6 +659,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T12705 cockatrice exact killed after dagger hit + 3 checked sword hits, two lizards available in inventory; no petrification or HP loss. Cube still alive (53,3), prior two hits and Free_action actual momentary stiffen; no need to pursue if safer route. T12710 ration rotten -> Blind, all food consumed and Hungry cleared, observed safe stationary waits on last exact Elbereth until T12716 sight returned. No claim blind telepathy sees mindless cube or mummy. Gold 159 bagged, HUD0, leprechaun no exposed gold. West door (50,3) closed, historical werewolf beyond, newer a seen telepathic at (42,3) while blind T12715 unclassified, not local sight at save. No poison/stone/MR/reflection; last cancellation 0:1.",
     "T12700 cockatrice (52,6), one dagger hit, still alive; cube last (53,6), two sword hits, free action confirmed and actual momentary stiffen. Both SP6, never use bare hands against cockatrice. Source 3.6.7 monst.c and mhitu.c AD_STON: attack bite1d3/touch0 with possible 5-turn stoning; wielded weapon protects passive per uhitm, not active hiss. Two lizard corpses outside bag verified; use immediate one on any stoning. Retreat if both enemies approach together. Do not fetch thrown dagger blindly if cockatrice corpse later appears. No poison/stone resistance. Rust monster killed unarmed, sword re-equipped +4 exact before any cube/cockatrice contact. T12688 carrot caused temporary Conf, cleared T12693, no damage.",
     "T12667 newt (62,8) exact killed, immediately DIFFERENT a same tile, exact farlook soldier ant. G2/G8 adjacent no speed escape; scoped last-but-one cancellation i SW, source MR0 + poison gate, direct 0:1. Two checked attacks killed second soldier ant T12669 HP83/88; no poison symptom. Only one cancellation charge remains; group generation means more a possible, never assume all one kind or all cancelled. Do not spend final charge on optional target. D9 ambient wolf howl, no actual werewolf current; remain vigilant.",
     "T12666 tame pony definitively killed by previously peaceful white unicorn after pony attacked first. No hero attack or HP loss. Do not retaliate against lawful peaceful unicorn, no claim of alignment damage. Pony no longer available as ally, do not assume future tame pets can safely coexist with high-speed unicorns. Large cat pacified via one carrot T12663, exact farlook peaceful; no other seen hostile at current corridor (63,6).",
@@ -700,6 +710,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D9 native save (51,3), full HP, closed west door (50,3) with historical werewolf, actual current cube two east at (53,3), speed6 and free action blocks paralysis but 2d4 physical. Safe known return via (51,4),(51,5),(52,6),(52,7) open door to corridor (52,8),(53,9); reverify live threats, mummy previously south. Alternate door (50,6) to west corridor known. No confirmed teleport/dig emergency charges beyond one cancellation for specific threats.",
     "D9 native save (70,17) inside peaceful merchant's shop, sole west door (68,17) to corridor x68..70; no debt (explicit). Reverify live shop and load. Corridor north toward prior D9 up (68,6) had soldier ant and pony, not a confirmed safe route; west route to down unknown live. No immediate actual hostile at save.",
     "D18 ordinary arrival (12,17), expected up; verify before moving, rollback to D17 confirmed ordinary down (36,18) and mapped northern-room path. Not assumed to stop enemies. D17 deliberate return north via (36,15) doorless.",
     "D17 ordinary arrival (9,17), exact up staircase to reverify via look with Rogue glyph; D16 prior safe down (59,6) with c last (59,9). No alternative exit known in D17 yet.",
@@ -723,8 +734,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Improve armor/weight safely and acquire capability (boots BUC, poison resistance, reliable escape, reflection/MR) while retaining existing character; use observed routes toward ascension. Keep native save at each necessary execution boundary.",
-  "next_action": "D9 corridor (52,8), HP88/88, +4 sword wielded, r free action left and p teleport control right verified T12695; c cockatrice (52,6) speed6 one ranged hit, cube last in room (53,6) two sword hits, no poison/stone resistance. Hold/retreat on safe corridor if both approach; never attack cockatrice without weapon (passive instant stoning) or step onto ambiguous corpse. G2: if isolated and unavoidable, wielded sword protects passive, active hiss may start 5-turn Stoned; immediately eat accessible lizard A if status appears (two verified). Prefer exact dust ward and avoid, or single controlled sword strike if isolated and safer than prolonged obstruction, observe each. One cancellation charge remaining, cockatrice MR30 not guaranteed cancel. Cube paralysis blocked by confirmed free action, max physical 2d4; safe isolated sword response only. Need ration in secure place soon, avoid confusion from old foods. Continue west via actual room and routes once clear.",
+  "objective": "Continue west from D9 safely toward known down(9,16), prioritize poison resistance and actual equipment upgrade without sacrificing +4 sword, seek reliable escape/reflection/MR before deeper progression. Preserve Attempt 24.",
+  "next_action": "Resume original Hardfought EU Ensslin [nh367-hdf] T12720,D9 (51,3), HP88/88, XL9 AC−2 unburdened normal status, HUD0 gold 159 bagged. x probable holding bag contains 13 apples, last ration consumed; 3 carrots, 2 lizards, fortune cookie external. Cube (53,3) last alive, exact free action r left, teleport control p right, +4 long sword intact; G2 isolated cube only if necessary, don't chase. Cockatrice exact killed (52,6), corpse/throwing dagger not recovered, don't touch unknown corpse. West (50,3) closed; prior werewolf west and new telepathic a (42,3) last T12715 not classified. Before opening check trap, exact version, threat and retreat; consider alternate (50,6) if route viable. No forced progression, safe BUC opportunity for boots still stowed. One cancellation charge, no poison/stone/MR/reflection. Native save occurred for scheduler boundary, not owner pause; continue when next wake validates exact HEAD+CI.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1555,6 +1566,12 @@
       "observed_at": "2026-12-22T08:52:09.916Z",
       "turn": 12700,
       "summary": "T12670 ettin mummy (61,8) hit displaced image, no hero injury; full HP83. G2/G8 exact dust Elbereth written (62,8), actual mummy turns to flee and verified inscription, waited two checked turns then passed once no visible mummy, not dead. T12674 exact farlook flaming sphere; 3.6.7 monst.c SP13 AT_EXPL AD_FIRE4d6, mhitu.c explmu recognizes Fire_resistance and no inventory destroy calls in this branch. Existing intrinsic fire resistance verified before; one safe west step, exact 'The flaming sphere explodes! You seem unaffected by it.' HP84 unchanged. T12679 R (53,5) exact rust monster; source SP18 two AD_RUST touches 0d0 and passive erosion only with weapon (uhitm.c AD_RUST), current cape/bronze/nonrustable and helm already max rust. Deliberate w-minus T12680, exact empty-handed, waited for isolated approach at (52,7), monitored all individual bare-hand attacks and rust messages. Farlook distant leprechaun (55,14) avoided. T12688 Hungry, ate one known carrot v; exact rotten food/light headed -> Conf, waited in place only against non-damaging rust until T12693 'You feel less confused now', HP88. T12694 new b exact gelatinous cube (52,6), remained behind rust; T12695 exact killed rust monster with bare hands, immediately rewielded a, direct '+4 long sword (weapon in hand)' and inventory confirms no erosion, ring free action r left, teleport control p right, 3 carrots and bag13 items. T12696 stepped onto actual open doorway (52,7), rust monster corpse left. 3.6.7 cube SP6 2d4 paralysis touch/1d4 passive, mhitu.c AD_PLYS and uhitm.c Free_action block paralysis. Two checked sword hits T12697–98, exact 'You momentarily stiffen.' Hero HP88 no paralysis. New c (50,6) farlook cockatrice, advanced to (51,6), G8 immediate retreat to (52,8) T12699. T12700 exact throw of ordinary dagger m north at c (52,6) with no ally on line: 'The dagger hits the cockatrice.' It remains alive in view, HP88 unchanged, cube last (53,6) not proven dead. No further input before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:56:57.196Z",
+      "turn": 12720,
+      "summary": "T12700–01 actual inventory a +4 sword in hand, A two lizard corpses outside bag, r free action left, p right. Cockatrice slow at (52,6), dagger prior hit. Exact farlook leprechaun (54,11), secure storage only $42 into x T12701, HUD0 (prior117 bagged, now159 recorded). G2 controlled isolated doorway attack with wielded sword (3.6.7 uhitm.c passive AD_STON weapon protects; mhitu.c active hiss can start 5-turn stoning; eat.c cprefx lizard cures immediately). T12702–03 first hit, cockatrice touch and hiss; acknowledged exact More, no Stoned or damage. T12704 second checked strike, bite/touch but HP88 and no stoning; Hungry meant stop and reassess. Brief immediate third strike T12705 exact 'You kill the cockatrice!', HP88. Cube last (53,5) alive. Backed to (52,8) then (53,9) T12706, exact farlook ettin mummy (54,14), no contact. First dust E~hereth malformed, overwritten, exact Elbereth T12707. Both cube (52,5) and mummy (54,15) far. G5 protected food: x single category and exact menu 13 apples and one food ration, selected only ration, F T12708. E F T12710 actual rotten-food blindness and exact 'You finish eating the food ration.' Hunger cleared; telepathy showed live distant sentient creatures, not mindless threats. Stayed stationary only, full HP88, monitored exact status; T12716 'You can see again.' Cube (51,5) visible, mummy not visible nor declared dead. Returned to room via (52,8),(52,7),(52,6),(51,5),(51,4),(51,3) T12720, no new attack, no pickup or corpse contact action, room floor now clear where rust/cockatrice were. Cube b (53,3) alive distance2, free action worn, no other actual visible threat, west door (50,3) closed. Native Shift+S, 'Really save? [yn] (n)', y, exact original Hardfought Europe 'Logged in as: Ensslin' and 'Resume last save [nh367-hdf]'. No subsequent input. Native save at actual time boundary, production authorization unchanged."
     }
   ],
   "model_metadata": {
