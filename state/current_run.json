@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 272,
+  "sequence": 273,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:34:12.153Z",
-  "checkpointed_at": "2026-12-22T02:34:12.153Z",
-  "base_revision": "7cf322bcfcc7fb499125f596812d0a987f33431d",
+  "observed_at": "2026-12-22T02:35:59.980Z",
+  "checkpointed_at": "2026-12-22T02:35:59.980Z",
+  "base_revision": "f864426d2cdefb6b42a0214d5835178ef8fb37bc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11710,
-    "x": 15,
-    "y": 3
+    "turn": 11718,
+    "x": 17,
+    "y": 5
   },
   "stats": {
-    "hp": 83,
+    "hp": 85,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -157,7 +157,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -255,7 +255,7 @@
           "identity": "lamp",
           "quantity": 1,
           "buc": null,
-          "notes": "Exactly two 'a lamp' lines before M extraction T11636, second one still in bag. Exact fuel unknown; historically former oil lamp turned off/stowed at T10633."
+          "notes": "Previously external tested M, off since T11705, put inside exact T11715. Approximately eight fuel ticks, last 25 warning T11688; reserve only."
         }
       ]
     },
@@ -360,7 +360,7 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame. Confirmed off via 'Your lamp is now off.' T11639 after reserve M verified off. Active protection was preserved, no tick of lantern burn while unlit. At most ~28 displayed turns consumed after last dim warning before switched off; if 50 warning, roughly ~21 turns left; exact fuel unknown. Relit T11704 (exact lantern/lamp on response tied to m) and active, actual old dim warning margin unknown."
+      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame. Confirmed off via 'Your lamp is now off.' T11639 after reserve M verified off. Active protection was preserved, no tick of lantern burn while unlit. At most ~28 displayed turns consumed after last dim warning before switched off; if 50 warning, roughly ~21 turns left; exact fuel unknown. Relit T11704 (exact lantern/lamp on response tied to m) and active, actual old dim warning margin unknown. Confirmed lit again T11704, turned off at T11714 to preserve unknown remaining fuel, e lit."
     },
     {
       "letter": "w",
@@ -389,12 +389,12 @@
       "recharges": 0
     },
     {
-      "letter": "M",
+      "letter": "e",
       "identity": "lamp (type not formally identified)",
       "appearance": "lamp",
       "quantity": 1,
       "buc": null,
-      "notes": "Directly extracted older of two exact lamps from bag T11637; native message 'M - a lamp.' no burden. Applied M T11638 exact 'Your lamp is now on.' and turned it off T11639 exact. External readily usable reserve; duration now unverified. Separate former oil lamp remains in bag. Relit alone at T11651 before new north passage. Considerably flickers T11663 at 50; 'Your lamp seems about to go out.' T11688 exact threshold25, on at checkpoint. Main lantern m deliberately remained off since T11639. Switched off T11705 on exact letter M; ~8 burn ticks remaining from T11688 exact 25-counter, do not treat as long reserve."
+      "notes": "T11713 exact older saved w oil lamp removed from bag as e, confirmed lit T11714, only active light now; historically it had 50 fuel T10616 and was turned off within ~17 turns, so reserve is limited. Do not ignore warnings."
     }
   ],
   "identified_items": [
@@ -467,6 +467,7 @@
     }
   ],
   "map_summary": [
+    "D17 NW room escaped pit x15,3; exact edge then successful east T11712 to (16,3), trap marked ^. Replaced active light with e, third saved lamp, left brass m off and stowed weaker nonlit M; normal load restored. NW room hidden sleep gas x16,4 triggered despite ordinary floor, actual 'The combat suddenly awakens you' displayed without visible foe or damage; exact look gas and next diagonal move to (17,5) succeeded, no lingering effect. At (17,5) exact red naga x18,6 in south doorway, do not advance blindly or step on either known trap.",
     "D17 N-middle room crossed west, rations (30,4) left untouched, verified exit (26,2), west y2 via x21 and short south/left to doorway (19,3). Switched to main m at T11704 then M off T11705 in safe tunnel, never both off. NW room x12..18,y3..5, coins at (17,4), weapon glyph (13,5), plus south doorway (18,6) not checked. While west on visually clear floor exact hidden pit at (15,3) T11710 caused 5 damage; stopped immediately. No creature in view. Current actual pit anchor, unladen and no new other effect displayed.",
     "D17 cleared north connector from lit eastern middle room: search at (68,9) revealed doorless (68,8), lit reserve M then went N(68,7), W along y7→(56,7), N through (56,6) to NE room. Studded leather (59,3) left. Verified west (55,3) doorway, # x54..53 y3→(53,4) west # to (50,4), bounded search exposed doorless (49,4) to N-middle room. Exact isolated hostile ettin zombie (46,3) baited out and killed from (50,4) T11682 without damage. Current (42,4) 88/88 and no visible monsters. Old lamp M is lit and at 25 fuel ticks T11688, lantern m and other bag lamp off. No observed descent yet.",
     "Native boundary D17 (65,9), HP84/88, XL9 AC−2, unburdened, no ailment, fully ambient-lit current room despite both lamps off. No local foe. Northern part x65–68 y9–12, (65,13) doorway from safe south corridor; no secret found from x65,9 after eight bounded searches. Bow/possible corpse x66,11 after viper, not picked up. Screen exactly returned to signed-in Ensslin original EU launcher with matching Resume nh367-hdf. D17 max, +288 displayed turns this window from T11359, alive, not ascended.",
@@ -587,6 +588,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Red naga exact D17 (18,6), SP12, 2d4 bite, fire breath. Fire resistance on hero, exposure can still threaten inventory; no blind melee into unknown south. Explicit pit x15,3 and sleeping gas x16,4, leave avoided.",
     "D17 current hidden ordinary pit (15,3), 5HP initial, no nearby visible adversaries; preserve adjacent safe path and do not assume freed until exact movement/escape. Lantern has limited fuel; main m now on since T11704, reserve M off with approximately eight ticks based on 25-T countdown and original remaining bagged w is still unverified.",
     "D17 pit viper exact killed T11636, no poison or condition observed after successful contact. Lantern urgent. No newly established poison resistance or guaranteed safety of unlabeled potions/loot.",
     "D17 current isolated dark passage (54,17), one HP damage and uncontrolled same-level teleport. Stale old hostile positions after teleport, no nearby visible foe. Confirm route and any new room, not safe to test unknown teleport methods.",
@@ -638,7 +640,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original attempt from Rogue D17, preserve known working light and avoid surprise poison; secure actual route to D18 and maintain emergency options.",
-  "next_action": "D17 (15,3), HP83, exact ordinary pit fall (no spikes/poison shown), no visible monsters. G8: one checked east movement toward known traversed floor at (16,3) to begin climbing, verify exact trap state and position after each. Do not batch and never step onto known pit later. Lamp m active, M off from T11705 to preserve ~8 ticks; brass warning prior T11610 uncertain and m now on since T11704, monitor; untested bagged oil lamp if needed. After free, consider south door (18,6) after exact look or other explored geometry; dark off-path areas only with light and actual observed safe state.",
+  "next_action": "D17 (17,5) HP85 and normal status, exact red naga in south Rogue doorway (18,6), physical bite 2d4, ranged fire 2d6 SP12 in 3.6.7. Intrinsic fire resistance verified but not blanket item cover; avoid a lined-up shot and never go onto known pit (15,3) or sleep gas (16,4). Clear observed west (16,5) then (15,5) are off-line and help isolate; reassess after one safe sidestep or controlled attack only when solitary with rollback. New e lamp on, m off, M in bag. No sleep or poison resistance implied.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1229,6 +1231,12 @@
       "observed_at": "2026-12-22T02:34:12.153Z",
       "turn": 11710,
       "summary": "Safely crossed west edge of N-middle room via verified (26,2) doorway, through actual y2 west hall. Known m relit T11704, then M off T11705, no item or curse changes. (19,3) verified doorway to NW room. Fourth observed plain-floor move west entered hidden pit at (15,3), exact 'You fall into a pit!' HP88→83, no poison, no visible threat. Halted further travel and checkpointed. Safe rollback floor (16,3) already traversed, use checked climb attempts."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:35:59.980Z",
+      "turn": 11718,
+      "summary": "Completed eastward pit recovery at T11712 after exact edge-of-pit message, not guessed from time; marked pit ^(15,3). Tested e lamp after exact controlled extraction, turned off m, stowed M only, no burden. At T11717 attractive floor x16,4 unexpectedly triggered sleeping gas, then exact awakening text; no nearby monster observed, no HP harm (natural recovery), exact look matches trap. One checked move to (17,5) verified freedom. Fresh farlook identified red naga x18,6, source 3.6.7 monst.c red naga SP12 AC4 bite2d4 and fire breath2d6; active fire resistance is not blanket inventory protection. No advance after identity."
     }
   ],
   "model_metadata": {
