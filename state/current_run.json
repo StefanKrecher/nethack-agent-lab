@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 340,
+  "sequence": 341,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T10:21:47.605Z",
-  "checkpointed_at": "2026-12-22T10:21:47.605Z",
-  "base_revision": "f6dcd85c1b790e74c80a3e11204ddd9669e94fcb",
+  "observed_at": "2026-12-22T10:22:34.750Z",
+  "checkpointed_at": "2026-12-22T10:22:34.750Z",
+  "base_revision": "039506c4b45590717c2bc7a8b6fa212386572f6c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 15,
+    "dungeon_level": 16,
     "max_dungeon_level": 21,
-    "turn": 13605,
-    "x": 40,
-    "y": 7
+    "turn": 13608,
+    "x": 63,
+    "y": 19
   },
   "stats": {
     "hp": 88,
@@ -797,6 +797,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D16 ordinary up (63,19) T13608 HP88/88, normal hunger after Tyr prayer, unburdened. Adjacent l(63,18) exact farlook leprechaun; HUD0 and 283 gold in bag, mitigate direct theft. No other visible creature. No PR/MR/reflection or reliable initiating escape; lantern ON, no warning. D16 previous down (59,6), map restricted to known southeast and north room. Explore verified opportunities for safe food/identify/gear, do not rush if new danger.",
     "D15 northern room (40,7), T13605 HP88/88, prayer succeeded: shimmering light, 'You feel that Tyr is well-pleased. Your stomach feels content. Your movements are now unencumbered.' Source pray.c hunger fix, actual major hunger resolved. Last prayer T13602–13605, do not repeat prematurely; exact timeout randomized, luck/alignment changes possible. Current sight normal and no local visible creature; I(49,9) distant. Known D15 down (43,4), scout next with actual arrival and no blind combat. 283 gold bagged, 3 lizards, 1 carrot, 2 apples, 8 bagged, new knife, violet gem. No PR/MR/reflection or reliable initiating escape.",
     "D15 northern down room (40,7), T13602 HP88/88, Weak Burdened due STR14 hunger, no local visible creature; I(49,9) stale. Down (43,4) mapped but G3 FAIL until hunger fixed. Source 3.6.7 pray.c in_trouble class Weak+ starvation major, fix worst trouble; can_pray requires blessing timeout <=200, nonnegative luck/alignment, no anger, not Gehennom. Read-only attributes confirms lawful mission Tyr and 4221 XP T13344; recent evidence back to T9393 does not show any prayer, no known deity anger/negative luck, no luckstone, but old prayer history and actual hidden luck/anger/timeout unresolved. Current situation clear, no altar. Prayer considered based on major hunger and long recorded non-use; alternative nonrotting lizard provides ~40 nutrition but preserves for stoning (3 carried). Decide least-risk in safe room, do not claim hidden eligibility confirmed. D15 leocrotta live behind west region, locked door did not stop alternative opening; far behind last. Red mold killed no corpse. 283 gold bagged. Knife u and 3 lizards A exterior, violet gem C; all scrolls and unidentified rings/potions bagged. Lantern ON, no warning.",
     "D15 west corridor (57,9) T13467 HP77/88 after leocrotta hit 11 when two intended dust inscriptions were malformed; third exact Elbereth T13466, actual leocrotta turns to flee T13467 q(54,9), distance3. Distant I(49,9) unresolved, no other creature. On verified ward, no attacks from dust; monitored healing until safe. Barracks sound 'loud snoring' T13464 corroborates old south room, avoid. Lantern active. Normal hunger, no PR/MR/reflection or reliable initiating escape. High-risk SP18 and 3x2d6, don't pursue into contact.",
@@ -902,7 +903,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D15 full HP and normal hunger restored by verified successful prayer, T13605. Proceed through safe room to (43,4) down, verify stairs and D16 arrival before action. Prior D16 known resources/route; no unnecessary combat, no repeat prayer until eligibility. Prioritize BUC/protections and safe resources. Last prayer T13605; keep explicit.",
+  "next_action": "D16 (63,19), full HP, normal hunger. Leprechaun adjacent exact farlook; no loose gold; leave it alone if possible, don't chase. Verify known route via x58 corridor to ordinary down (59,6), check actual resources and traps; seek safe equipment/PR and identification. Last successful prayer T13605, preserve timeout. No PR or major defenses; avoid special-level entry without capabilities.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1901,6 +1902,12 @@
       "observed_at": "2026-12-22T10:21:47.605Z",
       "turn": 13605,
       "summary": "Weak Hunger T13602, room clear and not altar, lawful Valkyrie for Tyr, source can_pray major trouble <=200 cooldown, no evidence of recent prayer/anger/negative luck in available recent history, hidden values unknown. Compared repeated unreliable rotten food and limited lizard cure, assessed prayer as justified major-trouble relief. #pray exact confirmation y, actual 'You begin praying to Tyr. You are surrounded by a shimmering light.' Completed T13605 exact Tyr well-pleased, stomach feels content, unencumbered; HP88 intact, normal hunger. This directly confirms successful prayer; do not assume future cooldown eligibility."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T10:22:34.750Z",
+      "turn": 13608,
+      "summary": "Post-prayer returned normal hunger and HP88, took three checked steps to D15 (43,4), exact ordinary stair down. Actual D16 (63,19) at T13608, HP88/88, normal sight/hunger, no encumbrance, adjacent leprechaun confirmed farlook (63,18), no other enemy visible. HUD0, all gold bagged."
     }
   ],
   "model_metadata": {
