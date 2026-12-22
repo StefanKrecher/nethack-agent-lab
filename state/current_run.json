@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 270,
+  "sequence": 271,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:30:07.669Z",
-  "checkpointed_at": "2026-12-22T02:30:07.669Z",
-  "base_revision": "0f0881fb83933e9baf352ce35e4cc54af3c8848b",
+  "observed_at": "2026-12-22T02:32:44.557Z",
+  "checkpointed_at": "2026-12-22T02:32:44.557Z",
+  "base_revision": "a35b4a04e14318c60c41b2fa88bc29c98b819d12",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11647,
-    "x": 65,
-    "y": 9
+    "turn": 11688,
+    "x": 42,
+    "y": 4
   },
   "stats": {
-    "hp": 84,
+    "hp": 88,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -394,7 +394,7 @@
       "appearance": "lamp",
       "quantity": 1,
       "buc": null,
-      "notes": "Directly extracted older of two exact lamps from bag T11637; native message 'M - a lamp.' no burden. Applied M T11638 exact 'Your lamp is now on.' and turned it off T11639 exact. External readily usable reserve; duration now unverified. Separate former oil lamp remains in bag."
+      "notes": "Directly extracted older of two exact lamps from bag T11637; native message 'M - a lamp.' no burden. Applied M T11638 exact 'Your lamp is now on.' and turned it off T11639 exact. External readily usable reserve; duration now unverified. Separate former oil lamp remains in bag. Relit alone at T11651 before new north passage. Considerably flickers T11663 at 50; 'Your lamp seems about to go out.' T11688 exact threshold25, on at checkpoint. Main lantern m deliberately remained off since T11639."
     }
   ],
   "identified_items": [
@@ -467,6 +467,7 @@
     }
   ],
   "map_summary": [
+    "D17 cleared north connector from lit eastern middle room: search at (68,9) revealed doorless (68,8), lit reserve M then went N(68,7), W along y7→(56,7), N through (56,6) to NE room. Studded leather (59,3) left. Verified west (55,3) doorway, # x54..53 y3→(53,4) west # to (50,4), bounded search exposed doorless (49,4) to N-middle room. Exact isolated hostile ettin zombie (46,3) baited out and killed from (50,4) T11682 without damage. Current (42,4) 88/88 and no visible monsters. Old lamp M is lit and at 25 fuel ticks T11688, lantern m and other bag lamp off. No observed descent yet.",
     "Native boundary D17 (65,9), HP84/88, XL9 AC−2, unburdened, no ailment, fully ambient-lit current room despite both lamps off. No local foe. Northern part x65–68 y9–12, (65,13) doorway from safe south corridor; no secret found from x65,9 after eight bounded searches. Bow/possible corpse x66,11 after viper, not picked up. Screen exactly returned to signed-in Ensslin original EU launcher with matching Resume nh367-hdf. D17 max, +288 displayed turns this window from T11359, alive, not ascended.",
     "At D17 room (65,12) HP82/88, no living foe in current view after exact pit-viper death. Northwest corner position (64,11) gave real straight lane to viper (66,11), one source-backed cancellation charge (exact inventory i (0:4) after). Kept cardinal clear exit (65,13), used individual verified diagonally aimed sword strikes from (65,12) only against lone viper. Following bites were physical only, no loss of Strength, poison/illness/other condition observed. Bow and floor corpse untouched. Ward (64,12) last exact at T11626, remains subject to verify. Need light contingency before next route.",
     "D17 east from y17 to x68 north until y14 then west x65, exact secret door revealed (65,13); #untrap exact 'You see no door there' then farlook 'doorway', normal cardinal entrance into room x64–68 y9–12. A bow at (66,11) concealed verified pit viper, surprise attacks gave 4HP loss on approach, exact no illness/poison message. G8 moved southwest to (64,12), no further damage. Two malformed dust attempts explicitly rejected, third exact Elbereth read T11626. Watched on ward, rest only controlled with viper staying (66,11), recovered HP86. No marks/recovery assumed from diagonal key that changed neither position nor turn.",
@@ -635,7 +636,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original attempt from Rogue D17, preserve known working light and avoid surprise poison; secure actual route to D18 and maintain emergency options.",
-  "next_action": "D17 (65,9) T11647 HP84, no hostile, ambient room lit. Inspect rest of walls briefly only if promising; use verified reserve M or primary m (dim) before leaving via (65,13). West of mapped y17 corridor beyond x54 is the next productive alternative. Do not treat viper's bow as safely uncursed or eat concealed monster corpse; no new entry into dark without active light and direct room check.",
+  "next_action": "D17 (42,4) HP88, single ettin zombie killed, clear local N-middle room. Old lamp M active, exact 'seems about to go out' at T11688 maps to 25 burn turns (3.6.7 timeout.c); do not waste or run out in tunnel. Before entering extended unlit route, either keep controlled short exploration with reserve lantern m accessible or switch to confirmed m in safe terrain, preserving M and remaining bagged w lamp. D17 down not yet seen. Inspect current room and other exits, stay off unknown loot as concealers.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1214,6 +1215,12 @@
       "observed_at": "2026-12-22T02:30:07.669Z",
       "turn": 11647,
       "summary": "Original Hardfought EU browser Ensslin logged in and exact Resume nh367-hdf, 3.6.7-1 reverified. Actual welcome returned D17 (65,9), HP84/88 Pw16/16 AC−2 XL9 *, normal status, no hostile, room visible with both lights deliberately off. No gameplay action after restoration before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:32:44.557Z",
+      "turn": 11688,
+      "summary": "Discovered north doorway in last small unexplored segment of lit starting room at (68,9); confirmed doorless, lit known M before dark, found NE room and north-west connection using bounded secret-door checks, not relying on notation. M flickers considerably T11663, then exact 'Your lamp seems about to go out.' T11688, published 3.6.7 timeout.c L1168 supports exact 25 remaining. Ettin zombie verified by farlook, source SP8, 2x1d10 melee; isolated from east retreat corridor and three checked undamaging strikes gave exact kill. No new threat from room at (42,4). Keep dim m and bagged reserve and resolve light before exhausting."
     }
   ],
   "model_metadata": {
