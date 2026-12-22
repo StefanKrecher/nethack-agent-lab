@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 489,
+  "sequence": 490,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T18:40:09.241Z",
-  "checkpointed_at": "2026-12-22T18:40:09.241Z",
-  "base_revision": "b608872b6b4873214595ed23a3ae60b896d1110c",
+  "observed_at": "2026-12-22T18:41:49.896Z",
+  "checkpointed_at": "2026-12-22T18:41:49.896Z",
+  "base_revision": "8b0cd9cc64a69a4ac11be09b2cb065d60e49e088",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Sokoban",
     "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 18463,
+    "turn": 18465,
     "x": 27,
     "y": 5
   },
@@ -1372,6 +1372,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban top D4 exact telepathy survey T18464, towel removed T18465 (normal vision restored), HP106. B(32,14) farlook statue of bat; old I(30,12) remembered creature. Critical invisible nalfeshnee exact (33,9) via cursor farlook, directly blocks route to pushing corridor. Giant mimic exact (42,5) mimics banded mail over hole. Zoo telepathy reveals dense crowd with multiple c, a, n, N, O and others (identities not individually verified), so no exposure. Calculated complete 443-push candidate solving all 15 observed holes; separate cardinal-reachability simulation verified 1055 minimum cardinal actions, spare (29,16), assumes boulders are genuine/terrain unchanged; do not execute while hostile demon remains. Source 3.6.7 monst.c nalfeshnee LVL(11,9,-1,65,-11), two 1d4 claws, 2d4 bite, AT_MAGC AD_SPEL, hostile nasty demon. No MR/see-invisible/reflection. G7/G2 FAIL for further top exploration; avoid irreversible push or confrontation, descend safely.",
     "Sokoban top D4 actual soko1-1 origin (26,4); down (27,5). #terrain b exact known traps without objects/monsters: 15 contiguous holes x35..49,y5 (objects [ at42, / at44 had obscured traps), x34 already filled. Visible boulders: [[29,9],[31,9],[37,9],[28,11],[31,11],[37,11],[29,14],[34,14],[31,15],[36,15],[29,16],[32,16],[35,16],[28,18],[30,18],[32,18]]. One B at (32,14) exact unknown, I at(30,12) remembered creature. No immediate threats, HP106 AC−6. Source dat/sokoban.des map verified; two giant mimics can disguise as boulders, account for new observations. No push until validated plan, no hole stepping.",
     "Sokoban D5 soko2-2 T18448–62 safe east along former holes y17. Exact wolf (48,16) approached and killed one hit, no HP harm. Actual (48,16) broken door with orcish helm left. Exact spotted jelly (46,9) avoided, up (45,12). Full HP106 AC−6, unburdened.",
     "Sokoban D6 soko3-1 T18414–47: traversed pre-filled former hole y16 via x35..50, past (51,15) doorless. Exact human zombie (25,9) avoided, exact quivering blob (43,13) avoided via east/north, no damage. Exact up(47,10), ascended to Sokoban D5 (36,17) T18448; layout soko2-2 origin (30,6), prior holes y17 filled, exact visible up (45,12). Armor glyph at original door (48,16), verify actual passability before entering. No monsters visible on arrival.",
@@ -1632,6 +1633,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Critical invisible nalfeshnee (33,9) telepathically confirmed, major demon spellcaster, AC−1 MR65, speed9. Excalibur drain defense not MR or see invisible. Zoo contains high-density uncertain enemies incl c and n; reward 50% duplicate BoH, no guarantee reflection. G7 FAIL stop optional advance now. Safe retreat current down (27,5), full HP. This is strategic choice, not technical blocker.",
     "G6 UNKNOWN until solver/verified plan from ACTUAL partially altered layout; not safe to copy initial-layout sequence. #terrain mode b resolves item-over-trap ambiguity. Source soko1-1 top reward only after hole corridor and zoo. Need identify monster B before approaching, and unknown I not assumed enemy or absent.",
     "G7 conditional PASS for reversible entry to top Sokoban floor only: source dat/sokoban.des soko1-1/1-2, two giant mimics disguised as boulders, zoo behind locked door, reward one 50% bag of holding/amulet reflection with burnt Elbereth and cursed scare scroll, nondiggable/nonteleport. No blind opening of zoo or pushing before actual map; approach only if safe return and clear threats. Avoid acid passive spotted jelly behind.",
     "G3/G7 conditional PASS for reversible entry to Sokoban from distinct D8 up (64,6): full HP, basic recovery and escape ready, actual branch exit map verified. Sokoban no assumption of puzzle layout/prize or old progress; inspect actual entire layout, threats and return on arrival. No boulder push without G6 solver or verified solution. Two remembered I marks distant, hobgoblin trailing west but not visible near stair.",
@@ -1859,7 +1861,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Solve remaining top Sokoban using observed terrain and boulders, compute complete plan with legal cardinal pushes, check every actual action against planned state and stop for monsters/mimics. First evaluate threats on route.",
+  "next_action": "Descend exact current staircase and backtrack pre-solved Sokoban floors. Pursue safer XP/armor/MR/see-invisible opportunities; consider Mines Catacombs luckstone with new drain defense, verify all actual threats. Return top only after appropriate preparation or different reflection acquisition path.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3752,6 +3754,12 @@
       "observed_at": "2026-12-22T18:40:09.241Z",
       "turn": 18463,
       "summary": "Top Sokoban D4 (27,5), full HP106; terrain b reveals exactly x35..49 y5 holes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:41:49.896Z",
+      "turn": 18465,
+      "summary": "Telepathy exact invisible nalfeshnee (33,9), giant mimic (42,5); towel removed, no HP harm. G7 fails optional deeper Sokoban."
     }
   ],
   "model_metadata": {
