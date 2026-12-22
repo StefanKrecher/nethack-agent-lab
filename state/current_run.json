@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 369,
+  "sequence": 370,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T12:06:43.274Z",
-  "checkpointed_at": "2026-12-22T12:06:43.274Z",
-  "base_revision": "e02b3e035fc5e087607046fa26e5b1df42a6ea03",
+  "observed_at": "2026-12-22T12:08:34.309Z",
+  "checkpointed_at": "2026-12-22T12:08:34.309Z",
+  "base_revision": "bfca2d22000c24273c7d821546db5e71ade96722",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 10,
+    "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 14777,
-    "x": 58,
-    "y": 18
+    "turn": 14780,
+    "x": 21,
+    "y": 16
   },
   "stats": {
     "hp": 91,
@@ -938,6 +938,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D10 T14777–79: one adjacent Woodland-elf killed in two individually verified sword hits, second adjacent Woodland-elf wounded one hit. HP91/91 throughout. G8 triggered retreat when nymph54,14 distance4 and bee53,16 distance5, wraith50,17; native descent to D11 (21,16) T14780 HP91/91, exact Elbereth. New source-verified plan, not blind retry: mon.c setmangry only penalizes hypocritical attacks from Elbereth if target onscary or peaceful; monmove.c onscary explicitly excludes S_HUMAN (elves). Therefore exact Elbereth on D10 down stair can protect against orc captain, killer bee, nymph, wraith while attacking only known hostile elves that ignore it. Verify inscription after every attack, do not attack vulnerable monsters from ward, do not rely on ward until exact readback and observed flight, retreat immediately on malformed ward + close poison/theft/drain or HP fall; no advance away from down until local crowd cleared. If ward approach fails, stop repeating and pursue different prep.",
     "D10 bounded reconnaissance G3: actual arrival exact down (58,18), HP91/91 AC−6, Satiated, no damage, immediate known D11 rollback. G2/G7 FAIL for leaving stair west/north: Woodland-elves at 57,18 adjacent, 56,18 and 56,16 (confirmed farlook) and orc-captain at57,17 adjacent plus 54,16; killer bee49,16, wraith48,16, gecko52,16. Other distant monsters. Elves see invis and ignore Elbereth. G2 conditional one defensive attack on adjacent single elf from actual stair with +6 expert sword, full HP, monitor every attack; if meaningful HP loss (<80), poison/stone/drain threat within4, new troop adjacency or reduced clear rollback, immediately take down stair. Avoid optional leave of anchor. No assumption one strike kills or that foes cannot follow. If unable to safely reduce crowd, retreat and develop alternate way across/level teleport test; no repeated reckless retries.",
     "G3/G7 D10 new readiness: exact +2 jumping boots (AC−6), tested jump to clear visible floor and return to stairs, full 91 HP, St16 Satiated, extra healing accessible, 2 lizards, +6 sword, displacement. No PR/MR/reflection or reliable self-teleport. Invisibility ineffective versus known elves. One bounded reconnaissance D10 from D11 up only with immediate rollback, inspect arrival before any action, stop on crowd, poison threat, high damage/special hazard. Do not auto-reenter after failed gate. Use jump only clear visible route (including intermediate tiles), confirm actual result; can jump back to stair if path clear and distance²≤9. Current Q22,15 fled under exact Elbereth T14777, no immediate damage.",
     "G4 bounded hiking boots test: established original D9 armor shop stock quote 93 at Ch9 (T8037/T12623). 3.6.7 shk.c getprice/get_cost: 93 implies effective pre-multiplier70 with normal 4/3 charisma, or ~52.3 if additional 4/3 surcharge; possible shuffled boot cost 50/30/8 plus 10 per positive enchant means only70 possible (cost50 +2 or cost30 +4; 8 + n*10 cannot). Thus positive enchantment strongly inferred, generated armor positive spe branch mkobj.c not cursed; BUC remains unknown (later curse/bones not impossible). Cost50 types speed/water walking/jumping, cost30 fumble/levitation +4 extremely uncommon but removable if original generated positive. G4 controlled test only on full HP, verified exact Elbereth, no adjacent enemies, existing low boots uncursed keep backup. If unexpected harmful result, remove immediately. Q22,12 distance4, exact ward last T14769, stop if danger approaches.",
@@ -1070,7 +1071,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Current D10 (58,18) down exact, immediate retreat remains reachable. Conditional controlled adjacent elf attack only from stair if G2 conservative physical margin holds and all existing high threats observed; check every result and retreat promptly if dynamic conditions fail. Do not jump into blocked path.",
+  "next_action": "Bounded second D10 operation using new source-backed exact ward to isolate elf group; enter on known down, inspect arrival, write/read exact Elbereth if safe one turn, target only verified hostile elves, check HP/threats/ward every action. Immediate descent if unable to maintain safety.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2243,6 +2244,12 @@
       "observed_at": "2026-12-22T12:06:43.274Z",
       "turn": 14777,
       "summary": "D11 ordinary up→D10 ordinary down (58,18) at T14777 unchanged HP91/91 AC−6. Actual frame: adjacent @57,18 exact Woodland-elf, @56,18 Woodland-elf, o57,17 exact orc-captain, @56,16 Woodland-elf, o54,16 orc-captain, distant a49,16 killer bee and W48,16 wraith; farlook no game turns. G2/G7 blocked advancing off stair; consider one controlled adjacent elf attack and immediate escape on worsening frame. No D10 combat yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T12:08:34.309Z",
+      "turn": 14780,
+      "summary": "On D10 down (58,18), first adjacent Woodland-elf slain T14779 after 2 +6 hits; second Woodland-elf hit once and its broadsword missed. No HP loss. Nymph d4 and killer bee d5 closed, G8 rollback to D11 at T14780, exact Elbereth, Q23,14, HP91/91. Read mon.c setmangry and monmove.c onscary: only vulnerable or peaceful attacked from Elbereth causes penalty; hostile elves S_HUMAN are immune, so proposed new ward segregation is source-backed, not yet tested on D10."
     }
   ],
   "model_metadata": {
