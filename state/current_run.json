@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 483,
+  "sequence": 484,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T18:32:48.068Z",
-  "checkpointed_at": "2026-12-22T18:32:48.068Z",
-  "base_revision": "9d5754fbf6ba661d0f78ca2e256b20140e2514b1",
+  "observed_at": "2026-12-22T18:34:49.940Z",
+  "checkpointed_at": "2026-12-22T18:34:49.940Z",
+  "base_revision": "3dcfd14b520d65ad5ff2a8bed6a24bc54d6aa9e6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 21,
-    "turn": 18368,
-    "x": 43,
-    "y": 9
+    "turn": 18389,
+    "x": 64,
+    "y": 6
   },
   "stats": {
     "hp": 106,
@@ -1360,6 +1360,7 @@
     }
   ],
   "map_summary": [
+    "Main D8 T18368–89: south corridor (43,10),(43,11) cleared two hobgoblins (one killed, one slow pursuer later left behind), bugbear and hostile gnome; all confirmed individual kills, no HP loss. East path via (44..57,11), Excalibur passive search revealed hidden passage at (58,11); (58,11),(59,11),(60,10),(61,9),(62,9), exact open door (62,8), (62,7),(63,7),(64,6). Exact up staircase, no hostiles visible in room, HP106 AC−6. D8 branch relative location confirmed by #overview (Sokoban level 7).",
     "Main D8 T18341–68: arrived at full health; hill orc and hobgoblin killed one at a time at door (43,8). Loot exact healing, extra healing, full healing; all picked, brief burden, y and i bagged. Additional gnome king, hill orc, 3 bugbears, plains centaur, kobold lord and hobgoblin killed at chokepoint in observed separate fights, no HP loss; Excalibur strong. Restored unencumbered by stowing E/u, OFF reserve lamp M, fire G0, speed f, violet glass k, poly t2; primary J remains off. Javelin b at (43,9) left due burden, v ready. Status HP106 AC−6, no visible moving foe, current (43,9). Distant I markers unchanged.",
     "Main D8 T18313–23: descended at full HP, gnomish wizard cast 'brain is on fire' on arrival, HP99. Identified adjacent wizard (43,8), one Excalibur attack killed. From doorless (43,8), exact plains centaur (42,9) killed one Excalibur hit, exact snake (43,9) killed one hit with poison resistance, hobgoblin (43,10) killed with single javelin b at range, recovered exact b. Orc shaman (44,11) cast then cursed (no other damage/status), exact isolated one Excalibur hit killed. Hill orc (45,11) next, deliberate retreat via (43,9),(43,8),(43,7),(44,7) up→D7(69,6) T18323. HP101, checked rest T18324–40 restored 106, exact Elbereth T18340, lamp off; native save confirmed signed-in EU Ensslin launcher 'Resume last save [nh367-hdf]'. No subsequent game input.",
     "Main D8 T18256–86: exact two old I markers (32,8),(70,18) remembered unseen creature, not confirmed current. East route (47,6) then (48,6): picked E dagger and u orcish dagger, third declined at burden prompt; remained unencumbered. North corridor x54,y6..8 blocked by boulder (54,9), wall (55,6) exact. Alternative eastern room access open door (62,8) from (62,9), accessible via southern corridors. Returned to central room. D8 south door (43,8) exact closed, #untrap said 'You find no traps on the door' T18272, unlocking with key I triggered trap KABOOM T18273 10 HP and Stun; horn h immediately cleared Stun T18274. Door now destroyed/doorless. On verified ward recovered HP99, Wi15, but hobgoblin (43,9) and gnomish wizard (42,9) exact hostile/unconfirmed peaceful, avoided engaging two. Up (44,7) T18285→D7(69,6) T18286. Exact dust Elbereth T18287, checked rest to full HP106 T18312. No monster followed, no other status, Excalibur retained.",
@@ -1614,6 +1615,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G3/G7 conditional PASS for reversible entry to Sokoban from distinct D8 up (64,6): full HP, basic recovery and escape ready, actual branch exit map verified. Sokoban no assumption of puzzle layout/prize or old progress; inspect actual entire layout, threats and return on arrival. No boulder push without G6 solver or verified solution. Two remembered I marks distant, hobgoblin trailing west but not visible near stair.",
     "G1/G2 isolated group at D8 chokepoint: repeated full-frame checks, exact identities, retreat route via door (43,8), no fight on ward; 10 confirmed kills no damage. G6 picked high-value potions, accepted temporary burden then dropped/packed optional gear before advancing. Actual w full healing unknown BUC, z uncursed healing at ready; i/y in bag. Never rely on bagged wands (s digging1 remains exterior).",
     "G0 PASS at T18340: same EU Ensslin launcher r [nh367-hdf] resumed, version banner 3.6.7-1 Unix post-release; actual D7 (69,6) HP106 AC−6 XL9, exact Elbereth, normal hunger and unencumbered. Previous episode fully saved, only one owner.",
     "CP480 erroneously serialized status 'saved', disallowed by approved schema. CI failure 51135804822 diagnosed $.status not in enum. Native save evidence unchanged. Corrected status to approved 'paused' (technical handoff between authorized automated episodes, not owner pause); no gameplay since save.",
@@ -1838,7 +1840,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Continue south through (43,10),(43,11) and east y11 toward (62,9), avoid corpse/item piles unless valuable and preserve mobility; actual G2 for any newly visible foe. Verify eastern Sokoban staircase.",
+  "next_action": "Ascend exact staircase (64,6), verify actual Sokoban floor and previous puzzle progress, then plan without blind boulder push.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3695,6 +3697,12 @@
       "observed_at": "2026-12-22T18:32:48.068Z",
       "turn": 18368,
       "summary": "D8 (43,9) exact inventory shows w full healing and z uncursed healing, wielded +6 Excalibur, HP106 AC−6 and unencumbered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T18:34:49.940Z",
+      "turn": 18389,
+      "summary": "Actual D8 (64,6) exact staircase up, HP106, no nearby visible foe, route clear."
     }
   ],
   "model_metadata": {
