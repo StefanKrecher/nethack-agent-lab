@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 495,
+  "sequence": 496,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T19:50:36.003Z",
-  "checkpointed_at": "2026-12-22T19:50:36.003Z",
-  "base_revision": "a2321d1023f9c963dd7fe44ae968e83629da4063",
+  "observed_at": "2026-12-22T19:53:12.501Z",
+  "checkpointed_at": "2026-12-22T19:53:12.501Z",
+  "base_revision": "d638253501c1b43134c6f50094dce85f9aac3800",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 18545,
-    "x": 68,
-    "y": 6
+    "turn": 18559,
+    "x": 70,
+    "y": 8
   },
   "stats": {
     "hp": 106,
@@ -612,9 +612,9 @@
         },
         {
           "identity": "dagger",
-          "quantity": 0,
+          "quantity": 1,
           "buc": null,
-          "notes": "T18258 exact pickup, no wield or BUC ID; spare ranged. | T18353 stowed exact",
+          "notes": "T18258 exact pickup, no wield or BUC ID; spare ranged. | T18353 stowed exact | T18559 rebagged.",
           "prior_letter": "E"
         },
         {
@@ -761,8 +761,8 @@
       "appearance": "scroll of enchant weapon",
       "identity": "scroll of enchant weapon",
       "buc": null,
-      "quantity": 1,
-      "notes": "T13309 bought Glenbeigh D14 for80 gold, fully paid, exact separate inventory T13316; not merged with B, BUC unknown, do not blindly read. | T18520 recovered from bag for emergency ranged."
+      "quantity": 0,
+      "notes": "T13309 bought Glenbeigh D14 for80 gold, fully paid, exact separate inventory T13316; not merged with B, BUC unknown, do not blindly read. | T18520 recovered from bag for emergency ranged. | T18559 rebagged exact after acquisition of wand, unencumbered."
     },
     {
       "letter": null,
@@ -1196,6 +1196,15 @@
       "quantity": 1,
       "buc": null,
       "notes": "T18346 acquired, exact inventory T18368, emergency available. BUC unknown."
+    },
+    {
+      "letter": "d",
+      "identity": "wand of cancellation",
+      "quantity": 1,
+      "buc": "uncursed inferred from full identify absence of blessed/cursed prefix",
+      "charges": 5,
+      "recharges": 0,
+      "notes": "T18558 full identify exact wand of cancellation (0:5), external. NEVER put in bag of holding; never self-zap. Source zap.c cancel_monst: targeted monster may resist via MR, otherwise mcan=1; no automatic visibility restoration and no claim guaranteed on demon. Important tactical control."
     }
   ],
   "identified_items": [
@@ -1373,6 +1382,7 @@
     }
   ],
   "map_summary": [
+    "Main D9 T18545–59: peaceful white unicorn moved out of clear aligned throw, no gift after bounded reposition; peaceful cat not attacked. East door (69,7) open, chest exact (70,8) in corridor. Six negative #untrap checks T18552–55 (source trap.c probabilistic 10/(MAXULEV+1−XL)=10/22, not guarantee), #loot locked, skeleton key I successfully unlocked T18556 no damage. Contents scroll identify and cancellation wand, two spellbooks and slime mold/booze left. Took b identify and d cancellation T18558, read identify and chose d, actual full ID (0:5), no cursed/blessed prefix. Rebagged E dagger T18559 restored unencumbered. HP106; no new visible threats current. NEVER bag d cancellation.",
     "Main D8 T18531–44 from Sokoban exit via (68,7),(69,8),(70,10..14), temporary towel check T18540 showed no telepathic enemy at old I(70,18), actual other threats distant. Removed towel T18541 and proceeded (71,15),(72,16),(73,17) to down(75,17), exact T18544. D9(68,6) T18545 HP106 AC−6, faded ward. Exact peaceful white unicorn (65,4), peaceful large cat (68,7), leprechaun (70,8). Avoid magic trap (67,9), avoid peaceful attacks.",
     "Sokoban D7 T18523–31: uncursed scroll of genocide directly verified H from bag; T18524 exact 'Wiped out all chickatrices.' Source 3.6.7 read.c and monst.c confirm successful species genocide, not class. Four current threats removed without contact or damage; toy opportunity spent deliberately. Recovered exact dagger v at (40,13), E/u still at hand, unencumbered; traversed former threat locations and exact down(38,10) T18531→Main D8 (64,6). Full HP106 AC−6, no hostile in arrival room. No changes to puzzle boulders or top reward.",
     "Sokoban return D6 T18478–18506, blob and human zombie bypassed no damage; D7(38,12), south through soldier pile. Hungry T18513, exact one C-ration withdrawn and consumed T18514; 2 C +1 K remain bagged. At (40,15) chickatrice (40,13) exact, threw v hit T18517, withdrew via (39,16),(38,16). Extracted E dagger/u orcish dagger T18520. T18521 stationary towel telepathy exact four chickatrices at (33,8),(39,9),(38,10),(40,14), all confirmed species individually, then removed towel T18522, HP106. Exit (38,10) blocked and other chicks distributed along route. Prior hit v located (40,13).",
@@ -1638,6 +1648,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Critical logistics: ready d wand of cancellation 5 normal charges explicitly identified, NEVER bag it or self-zap. Source zap.c cancel_monst resist check then mcan=1; no guaranteed success against MR65 nalfeshnee, no invisibility removal, may disable some special attacks (version-specific). Retain as tactical control and research before use. Former E external rebagged; v and u ready, w full healing and z uncursed heal ready.",
     "G6 PASS for consuming explicitly uncursed scroll of genocide on exact 'chickatrice' species: four current chickatrices block escape path, no stone resistance, only two ready low-power daggers, no fire charges. Source read.c SCR_GENOCIDE unconfused uncursed do_genocide(REALLY) and monst.c G_GENO chickatrice, not own role/race; removes all current/future chickatrices (not cockatrices). Opportunity cost lost single genocide for another species, but current lethal cluster/escape route justifies. Verify BUC exact after extraction, no confusion/Blind/Hallu, exact prompt spelling, one action then evaluate. No class genocide unless blessed confirmed. No melee.",
     "G0 PASS recovery following inactivity: optional separate candidate plan publication triggered approval and did not complete; runtime HEAD CP490 verified unchanged and green. Hardfought original tab connection closed; normal reconnect and authorized login to same EU Ensslin succeeded. Native server save r restored 3.6.7-1 at exactly D4 Sokoban (27,5) T18465 HP106 AC−6 with same map/attributes. No duplicate game or lost turns observed. Candidate plan publication is optional, no retry blindly; branch lease before each checkpoint.",
     "Critical invisible nalfeshnee (33,9) telepathically confirmed, major demon spellcaster, AC−1 MR65, speed9. Excalibur drain defense not MR or see invisible. Zoo contains high-density uncertain enemies incl c and n; reward 50% duplicate BoH, no guarantee reflection. G7 FAIL stop optional advance now. Safe retreat current down (27,5), full HP. This is strategic choice, not technical blocker.",
@@ -1868,7 +1879,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Evaluate lawful unicorn gem gift of unused green gem o if clear exact throw line and peaceful verified (source dothrow.c safe unknown gem); then continue toward D9 armor shop or west main down. No blind equipping. Ready full/healing, focus capability gaps.",
+  "next_action": "Continue south along D9 x70 corridor to armor shop, assess actual stock and prioritize MR/reflection/AC; avoid magic trap (67,9), retain external cancellation, never blind equip.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3797,6 +3808,12 @@
       "observed_at": "2026-12-22T19:50:36.003Z",
       "turn": 18545,
       "summary": "Actual Main D9 (68,6), HP106, peaceful white unicorn and large cat, leprechaun exact; no damage."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T19:53:12.501Z",
+      "turn": 18559,
+      "summary": "Exact chest loot and d wand cancellation (0:5) via identify, normal HP106 unencumbered, no trap triggered."
     }
   ],
   "model_metadata": {
