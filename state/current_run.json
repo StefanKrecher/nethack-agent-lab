@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 252,
+  "sequence": 253,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:51:10.339Z",
-  "checkpointed_at": "2026-12-22T01:51:10.339Z",
-  "base_revision": "04e9b17e5ec7e323d7f9ba82b6d75cfb1ce7e74d",
+  "observed_at": "2026-12-22T01:52:00.464Z",
+  "checkpointed_at": "2026-12-22T01:52:00.464Z",
+  "base_revision": "e277189afe5da291b80d7d3ccd538f395f4b8571",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 15,
-    "turn": 11311,
-    "x": 51,
+    "turn": 11332,
+    "x": 52,
     "y": 9
   },
   "stats": {
@@ -31,12 +31,12 @@
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "normal; consumed one fresh level-15 jaguar corpse T11266, rotten food message; actual nutrition gained unknown. Remaining one ration and 13 apples in bag as last verified, eight carrots carried as last verified.",
+    "hunger": "normal; exact flesh golem corpse meal completed T11332, no adverse status. Previous fresh jaguar gave transient Conf; remaining carried reserve one ration/13 apples in bag and 8 carrots as last checked.",
     "encumbrance": "unburdened confirmed after ration",
     "gold": 98
   },
   "confirmed_protections": [
-    "Innate cold resistance (Valkyrie); other resistances not verified.",
+    "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
     "Intrinsic telepathy gained from verified fresh floating eye corpse T2945; message: You feel a strange mental acuity. In ordinary 3.6.7 intrinsic-only mode exploit this as information when blind, not passive protection from monsters while sighted.",
     "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message.",
     "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity.",
@@ -445,6 +445,7 @@
     }
   ],
   "map_summary": [
+    "D15 west corridor at (52,9): ate exact flesh golem corpse one action after death, lower and eastern approaches in view with no hostile. Exact 'You finish eating the flesh golem corpse. You feel a momentary chill.' T11332. 3.6.7 eat.c givit FIRE_RES L812–816 maps to FROMOUTSIDE fire resistance; not cold, shock, sleep or poison. HP88, no illness or hunger warning.",
     "D15 west branch isolated confirmed flesh golem: one controlled orcish dagger hit T11301 from 3 tiles. Drew back from (51,11) through (51,10) to (51,9) known open east rollback. Full HP regained before approach. Golem finally moved (51,10), three checked sword hits; then moved to (52,9), verified alternate clear tile south (51,10) before final exact kill. No hero damage. Corpse not yet verified; saddle remains at (51,9), boulder x50 did not move.",
     "D15 NE supply walk safe, arrows around landing and a second longsword (73,3) left; no launcher found. D15 western hallway retraversed clear to (51,9): exact old saddle left; dagger at (51,10) picked up as z; knife, helm and old lizard left. At (51,11) confirmed flesh golem (54,11) with clear n/e retreat; west boulder still (50,9) untouched.",
     "At D15 (61,7) T11263 exact floor list yeti+jaguar corpses. With local approach empty chose one fresh non-poisonous smaller jaguar, declined yeti; exact 'Blecch! Rotten food!' and Conf despite four elapsed turns at most. Stopped directional moves and checked each stationary search until exact 'You feel less confused now' and cleared status at T11268, HP78. Yeti corpse not eaten; do not rely on freshness alone to exclude short random adverse effects.",
@@ -591,7 +592,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve original Attempt 24 and scout the western D15 route with checked single actions; no active pet. Seek verified escape and stronger defenses; avoid grouped barracks.",
-  "next_action": "D15 (51,9) HP88, exact flesh-golem kill east at (52,9), no new close foe, boulder (50,9) still untouched. Verify fresh exact corpse at (52,9) and absolutely safe approach or abandon meal if threats, no 'satiated' and no other edible item; exact 3.6.7 corpse physical risks and possible conveyed resistance verified before use. Then west through actual lower branch, no assault on grouped soldiers.",
+  "next_action": "D15 (52,9), HP88/88, fire resistance confirmed. Clear visible corridor, no displayed status. Still no magic resistance/reflection/poison proof. Continue toward west fork via saddle (51,9) without pickup and lower tunnel; avoid barracks, known trap and unnecessary unwinding from true EU native save state later.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1062,6 +1063,12 @@
       "observed_at": "2026-12-22T01:51:10.339Z",
       "turn": 11311,
       "summary": "G2/G4 allowed known orcish dagger horizontal at confirmed flesh golem, BUC unknown but 3.6.7 dothrow.c bounds cursed/greased slip; no ally, no friendly target, enemy initially three away and exact north escape. Exact hit. Back north and drew enemy to junction, natural HP88. Sword strikes individually checked; displaced image actually attacked, no reliance. After enemy moved east the previous retreat line was occupied, independently checked south tile before final round. Exact 'You destroy the flesh golem!' T11311 at (51,9), HP88, no other adversary in visible radius. No corpse/resistance claim yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:52:00.464Z",
+      "turn": 11332,
+      "summary": "G4/G5: exact flesh golem corpse at (52,9) T11312 one displayed turn after kill; healthy unburdened not-satiated, mconveys verified, 600 nutrition safe headroom, source eat.c occupation estimate via cwt (24 action ticks for 1400), allmain.c occupancy stops on nearby observed threats but not presumed invulnerability. Clear long east corridor and no nearby foe, selected only exact corpse. T11332 finished, normal status HP88, exact 'You feel a momentary chill.' 3.6.7 eat.c givit case FIRE_RES sets HFire_resistance FROMOUTSIDE, exact primary-source match; no other gain inferred."
     }
   ],
   "model_metadata": {
