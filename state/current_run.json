@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 330,
+  "sequence": 331,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T09:41:48.948Z",
-  "checkpointed_at": "2026-12-22T09:41:48.948Z",
-  "base_revision": "47ff0c444d754a5f19cfa105803b2972a4305e1d",
+  "observed_at": "2026-12-22T09:43:28.600Z",
+  "checkpointed_at": "2026-12-22T09:43:28.600Z",
+  "base_revision": "9631da49603acc040cca26c399e2f43a0738122e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 13152,
-    "x": 7,
-    "y": 3
+    "turn": 13195,
+    "x": 21,
+    "y": 9
   },
   "stats": {
-    "hp": 86,
+    "hp": 88,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "Normal HUD T13152 after fortune cookie s consumed; 3 carrots, 2 lizards, 13 bagged apples.",
+    "hunger": "Normal HUD T13195 after 1 apple; 4 apples s external, 8 apples bagged, 3 carrots v, 2 lizards A. Apple was rotten and induced 20-turn sleep but woke unharmed. No ration.",
     "encumbrance": "Unencumbered T12925 native save",
     "gold": 0
   },
@@ -414,10 +414,11 @@
     },
     {
       "letter": "s",
-      "identity": "fortune cookie",
-      "quantity": 0,
+      "identity": "apple",
+      "quantity": 4,
       "buc": null,
-      "notes": "T12555 selectively acquired in D8 corridor stack (48,6), lightweight."
+      "notes": "T12555 selectively acquired in D8 corridor stack (48,6), lightweight.",
+      "appearance": "apple"
     },
     {
       "letter": null,
@@ -679,6 +680,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 central-west room (21,9) T13195 HP88/88, Hunger resolved but apple rotten caused ~20-turn sleep, woke no injury, no local visible foe. 5 of 13 apples retrieved via exact selection, 1 eaten, 4 external s, 8 bagged. Lantern o ON. Straw golem killed T13155, no corpse; distant gnome G(34,9) shortly visible then gone, identity/peacefulness unresolved; distant e(70,14) stale. No poison resistance. Before another meal establish real protection and safer context; avoid unbounded rest.",
     "D14 (7,3) T13152 HP86/88, Hunger resolved with s cookie. Actual hostile reconnoiteress shifted joshu then reconnoiteress, strong evidence doppelganger, killed exact T13151 after controlled hits on verified up stair. No new hostile nearby, e(70,14) distant. No poison resistance; no corpse consumption from shapechanger. Source monarch forms can become nasty; never generalize encounter. Lantern o ON, no warning.",
     "D14 return from D13 T13142 (7,3), no nearby visible creature, distant e(70,14) uncertain/stale. HP88/88, normal status, lantern o ON. D14 previous unknown hallucinated pursuer(s) not proven gone; identify before engagement. No PR, no reliable initiating escape or MR/reflection. Western route known; deliberate search of safe resources vs west-room combat.",
     "D13 T13141 (33,17), exact Hallu ended 'Everything looks SO boring now.', HP88/88, no visible monster, normal hunger, AC−2. No poison resistance acquired. D14 previous unknown attacker(s) and possible werecreature; use direct farlook now sight restored. Lantern o ON, no warning. D14 up landing can be contested despite clean prior frame; check before any onward steps. Avoid violet fungus corpse (200 Hallu) in future.",
@@ -775,7 +777,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D14 now clear near upstairs. Scout x10 south, consider central/eastern shop/identification opportunity versus west stair. Use known safe food and no blind corpse tests. Gold425 recorded bagged, no PR/MR/reflection or reliable initiating escape. Identify every new foe.",
+  "next_action": "Scout east via x22..30 row9 central room to shop, verify all glyphs and local threats. Use exact dust ward for meals as feasible; no claim old food safe. 425 bagged gold (shop purchases if safe, verify price). Do not eat violet fungus, use source eat.c special effects before corpse consumption.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1714,6 +1716,12 @@
       "observed_at": "2026-12-22T09:41:48.948Z",
       "turn": 13152,
       "summary": "At D14 T13143 reconnoiteress struck for 2 at doorway, retreat to verified up, changed to joshu and back to reconnoiteress. Source 3.6.7 role.c ranger rank and monst.c role physical attack; mon.c doppelganger forms strongly suggest shapeshifter. Isolated at adjacent (8,3) on up stair (7,3), controlled individual sword attacks while current form and HP stable, exact kill T13151 at HP85/88. No corpse visible. Known fortune cookie consumed T13152, normal hunger, HP86/88; s removed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T09:43:28.600Z",
+      "turn": 13195,
+      "summary": "Straw golem SP12 two 1d2 claw, no corpse, two checked hits destroyed T13155. Recovered HP88 while path x10 east via x16,7 into (21,9) room. Hunger returned T13174 after low-nutrition cookie. Bag menu exact 13 apples, selected count5, T13175 s - 5 apples, 8 bagged; consumed one, rotten food sleep immediate T13195 'You wake up', HP88, normal hunger. No nearby monster detected at waking; G previously far, no identity claim. 4 apples outside."
     }
   ],
   "model_metadata": {
