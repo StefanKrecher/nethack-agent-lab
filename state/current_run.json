@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 381,
+  "sequence": 382,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T13:50:42.162Z",
-  "checkpointed_at": "2026-12-22T13:50:42.162Z",
-  "base_revision": "c2ffa5a9968478a7a5de39dd953a343d50369db6",
+  "status": "paused",
+  "observed_at": "2026-12-22T13:57:02.706Z",
+  "checkpointed_at": "2026-12-22T13:57:02.706Z",
+  "base_revision": "2e2386db5ec72aafc3a99c632b4c4553a83f43da",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 19,
+    "dungeon_level": 18,
     "max_dungeon_level": 21,
-    "turn": 15486,
-    "x": 28,
-    "y": 19
+    "turn": 15529,
+    "x": 72,
+    "y": 14
   },
   "stats": {
     "hp": 96,
@@ -31,8 +31,8 @@
     "power_max": 15,
     "ac": -7,
     "xl": 8,
-    "hunger": "Normal T15210",
-    "encumbrance": "Unencumbered T15210; actual load above 600 even after temporary stowing of plate",
+    "hunger": "Normal T15529",
+    "encumbrance": "Unencumbered T15529",
     "gold": 0,
     "wisdom": 13
   },
@@ -168,7 +168,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items. | T14559 direct inventory 20 items, 386 gold, GHOTI consumed, TEMOV bagged, no debt. | T15016 new milky potion bagged; 426 gold unchanged, all previous contents confirmed retained by actions. | T15210 direct 21 items, armor restored exterior after test; no discard/stash outside, 426 gold unchanged. | T15292 exact 55 gold put into bag; total481, HUD0. | T15481 clear potion added, 481 gold unchanged.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside. Last alternate e removed, previously external M now stowed off, no wands put in bag. T12173 exact 192 gold withdrawn; one food ration consumed T11985. T12181 bag contains 11 items; seven reserved candles still kept separate. T12181–84 extracted H and five potions for identify, all five potions rebagged, H external. Actual bag 10 items. T12221 117 gold, blessed emerald, uncursed golden and cursed moonstone ring stowed without changing worn rings. T12626 exact hiking boots stowed, normal load restored. No other objects selected. T12701 stored 42 coins, 159 total by recorded addition; T12708 one remaining food ration extracted and eaten T12710. T12707 menu confirmed 13 apples. No wands stowed. T12808 exact additional109 gold stowed, value268 recorded. T12867 +157 coins stored, current recorded total425, other contents unchanged. T13175 removed five apples, 8 remain. T13297 withdrew exact 425 coins, no gold left bag. Inventory T13316 x uncursed bag containing 11 items. | T14559 direct inventory 20 items, 386 gold, GHOTI consumed, TEMOV bagged, no debt. | T15016 new milky potion bagged; 426 gold unchanged, all previous contents confirmed retained by actions. | T15210 direct 21 items, armor restored exterior after test; no discard/stash outside, 426 gold unchanged. | T15292 exact 55 gold put into bag; total481, HUD0. | T15481 clear potion added, 481 gold unchanged. | T15499 additional diamond ring stowed; 481 gold, water and all other contents retained.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -430,6 +430,13 @@
           "quantity": 1,
           "buc": null,
           "notes": "T15480 at D18(69,15) picked b; source objects.c water fixed clear appearance; BUC unverified. Exact bagging T15481. Potential holy water for cursed gloves after altar blessing."
+        },
+        {
+          "appearance": "diamond ring",
+          "identity": null,
+          "quantity": 1,
+          "buc": null,
+          "notes": "T15498 e picked from underneath violet fungus (33,19); T15499 exact stowed. Separate instance of existing appearance; BUC/identity unknown, never wear blindly."
         }
       ]
     },
@@ -531,8 +538,8 @@
       "appearance": "curved wand",
       "quantity": 1,
       "buc": "uncursed (source-proven remove curse while wielded; no cursed prefix in fully identified inventory T12258)",
-      "charges": 3,
-      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion. | T15210 direct exact (0:8). | T15295,15311,15372 exact lit field effects at D17 start, middle, ring rooms; 3 charges used from 8, 5 inferred remaining, confirm inventory. | T15459 and T15478 exact lit fields D18 east and southeast rooms; 2 spent, 3 inferred remaining."
+      "charges": 2,
+      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item. T12256 held G as wielded item without zapping (wield.c will_weld excludes wands). T12257 exact remove curse effect while wielded, re-wielded sword T12258. Direct inventory G 'a wand of light (0:14)' no cursed prefix, no charge used. Verify BUC again at altar if needed before use. | T14797,14831,14836,14866,14868 five observed light zaps, exact inventory T14874 (0:9). | T14995 one confirmed light zap inside dark D12 NW room, now 8 by counted depletion. | T15210 direct exact (0:8). | T15295,15311,15372 exact lit field effects at D17 start, middle, ring rooms; 3 charges used from 8, 5 inferred remaining, confirm inventory. | T15459 and T15478 exact lit fields D18 east and southeast rooms; 2 spent, 3 inferred remaining. | T15488 exact light field D19 south room, 1 additional spent, 2 inferred remaining."
     },
     {
       "letter": "w",
@@ -546,9 +553,9 @@
     {
       "letter": "z",
       "identity": "orcish dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T15298 direct z pickup at D17(5,16); T15340 throw hit carnivorous ape; exact recovery T15343 (18,6), ready additional projectile, BUC/enchantment unknown."
+      "notes": "T15298 direct z pickup at D17(5,16); T15340 throw hit carnivorous ape; exact recovery T15343 (18,6), ready additional projectile, BUC/enchantment unknown. | D19 T15522/15523 thrown at umber hulk from (37,19), exact hits both; landed at (34,19) inferred, not recovered to preserve survival. No longer in exterior inventory."
     },
     {
       "letter": "i",
@@ -695,10 +702,10 @@
     {
       "letter": "s",
       "identity": "elven dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
       "wear": null,
-      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court. | T14906 hit chickatrice, recovered T14914; T14999 hit wolf cub, recovered T15015. | T15049 thrown at sphere, recovered T15057, T15097 hit leocrotta, recovered T15099. T15172 hit giant bat west from D16 (58,6); no recovery yet, projectile likely x53,6. Must not claim carried until recovered. | T15179 both dagger and violet gem recovered exactly (s at ready), T15210 direct inventory verified. "
+      "notes": "T14864 recovered projectile thrown by Elvenking at x64,13. T14887 hit hobgoblin, T14890 recovered. Only verified carried dagger; prior orcish dagger and knife left in court. | T14906 hit chickatrice, recovered T14914; T14999 hit wolf cub, recovered T15015. | T15049 thrown at sphere, recovered T15057, T15097 hit leocrotta, recovered T15099. T15172 hit giant bat west from D16 (58,6); no recovery yet, projectile likely x53,6. Must not claim carried until recovered. | T15179 both dagger and violet gem recovered exactly (s at ready), T15210 direct inventory verified.  | D19 T15522/15523 thrown at umber hulk from (37,19), exact hits both; landed at (34,19) inferred, not recovered to preserve survival. No longer in exterior inventory."
     },
     {
       "letter": "m",
@@ -829,6 +836,7 @@
     }
   ],
   "map_summary": [
+    "D19 T15486–15528 first regular visit via D18 down(72,14), up(28,19) exact, start room x28–37 y18–19, west opening (27,19) to corridor x26,19, north door (28,17) opened by elf zombie then killed T15492. G light T15488. Violet fungus (33,19) speed1, physical+grab, two checked sword hits killed T15496 no corpse, exact diamond ring e picked T15498/bagged T15499. NO poison resistance gained. Umber hulk exact (26,19) T15502, avoids historical death: at east edge (37,18) exact Elbereth T15505, P q towel worn T15506 (blind telepathy), source mhitu.c gaze requires canseemon and couldsee, blindness mitigates confusion gaze; source monst.c speed6, 3d4/3d4/2d5 + gaze. Telepathy showed swarm a x3–8 y4–7 and c (51,16) later x47/48,y13/14; unverified types, avoid. Bounded search east no exit, hulk approached x34,19. From x37,19 threw z orcish dagger T15522 and s elven dagger T15523 at exact hulk, both hit; both left intentionally, probable (34,19). Safe verified bypass while still blind via (36,18)→35,18→34,18→33,18→32,18→31,18→30,18→29,19→28,19; no damage/confusion, hulk followed to (31,19) at T15528 distance3. Ascended D18 exact down (72,14) without follower at T15528, telepathy T at (60,10) approx, only distant ordinary troll previously identified, removed towel immediately T15529 exact 'You can see again.' Exact dust Elbereth at staircase read T15529. Full HP96/96 AC-7, normal hunger, no local visible foe. Native save exact signed-in EU Ensslin launcher Resume last save [nh367-hdf] after verified T15529. No further moves.",
     "D18 regular down FOUND (72,14), T15484 exact same-tile look; T15485 exact Elbereth, descended to D19(28,19) T15486, full HP96 AC-7. D18 known up(12,17) ward T15401. Route north via (11,11),(14,6),(14,5),(14,4),(14,3) east y3 to (20,3)→(20,4)→x28,4→(28,3)→(32,3)→(32,4)→(32,5)→(33,5)→(33,6). Freezing sphere exploded T15429 harmless. Southeast door(33,7) opened after no traps, but alternate east room route from (33,6) through (38,6) open door→(39,6) south y7–11, x40..42,y11 then straight east y11 to (53,11). Heard chugging; towel worn (P q), telepathy exact ordinary troll (49,16), towel removed immediately (R q); no damage. North x53 to y7, checked/opened east door (54,7) into dark NE room, G light T15459. East x61,7→(61,6); checked/opened east door (62,6); x63,6 south to (63,10). Apparent two diagonal tight gaps solved by 2 searches: exact hidden passage (63,11) found T15471, no item drop/armor removal/jump. East along y11 to (69,11), south doorway (69,12) and chamber (69,13); light T15478 revealed ordinary down (72,14), potion clear (69,15), closed door (72,12) not investigated. Water stored T15481, no blind consumption. D19 arrival visible remembered-looking separate down glyph (21,6) and fountain (20,4), no mapped connecting route yet, current room (28,19) no local foe. Never use shaft(30,15) or old poly tile(16,4).",
     "D17 T15294–15400: lit start room G at T15295, gray ooze (13,17) avoided; acquired orcish dagger z (5,16). West corridor (5,15)→(5,13)→(16,13)→(16,12)→(16,11), lit middle room T15311. NW route (19,9)→doorway(19,8)→(19,7)→(18,7)→door(18,6) then (18,5),(17,5),(18,4),(18,3),(19,3) avoids traps (15,3),(16,4). Dwarf zombies killed in isolated corridor (21,3),(25,2), human mummy at (26,2), 4 attacks, HP minimum87. North room at (26,2) revealed Z adjacent, B, Q×2, A behind, avoided immediately west; food at (30,4) not acquired. Retreat via known route; carnivorous ape blocked (18,6), z throw and two sword attacks killed no HP loss, z recovered. Middle room east door (22,11)→(23,11) third dwarf zombie, killed, ape killed at (38,9); lit ring room T15372, free action duplicate left. South (49,13)→(49,14)→x36 via ape (46,14) killed; down (36,18), exact Elbereth T15391, checked again T15400 after monitored natural regen HP96. D18 arrival (12,17) exact HP96/96 AC-7, no close visible monsters. D18 traps (30,15) shaft and one-shot polymorph (16,4) remain avoided. No new items other than z.",
     "D17 T15294 direct descent from D16 (59,6), previous staircase up (9,17), exact arrival full HP96 AC-7, normal hunger, dark current room with no local visible foe. Far : at (30,4), unidentified; other old map monsters not confirmed absent globally. Prior D16 ward corrected and exact read T15293. D17 ward decayed, rewrite before relying. Strategic route to known down via northwest doorway, western middle room and south shortcut, alternate safe exploration only.",
@@ -1006,6 +1014,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D19 U (31,19) when left, historical danger: speed6, 3d4+3d4+2d5 plus confusion gaze. Blind via P q blocks gaze based on canseemon, tested no confusion or damage during bypass. R q remove only when safe; applying a q merely cleans. D19 a swarm NW and c eastern telepathic unknown; no deliberate exposure. Two thrown daggers left x34,19 probable, never chase while unsafe.",
     "D18 troll (49,16) telepathy T15453, avoid south branch x53,12 until planned and no unneeded contact. D19 map sparse, down glyph (21,6) visible but route and level-specific hazards unknown.",
     "D17 north middle room (26,2) G2/G8 FAIL group Z/B/Q/Q/A; don't reenter solely for ration. D17 visible : (30,4) historical food but current not verified. D18 shaft at (30,15) can skip levels; use known alternate route and preserve return stair. G light 5 inferred.",
     "G2/G6/G8 western tight gap blocked by >600 load and clay golem (speed7, 3d10 physical, AC7) beyond plus court shout; never remove defensive armor near it, avoid elective engagement; jump through gap also fails/damages per source. D16 rock trap (72,6).",
@@ -1149,7 +1158,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D19(28,19) verify exact up and ward, identify threats and map safe connected route to displayed distant down at (21,6) rather than blindly descending or searching. Preserve full armor; G light 3 inferred, lantern low reserve. Do not enter Medusa/Castle without G7.",
+  "next_action": "Resume exact native save D18(72,14) T15529 HP96/96 AC-7. Plan safe D19 reentry: equip towel P q in D18 only if safe, verify live telepathy on arrival then consider known short north path (28,18)→door(28,17) if clear and no nearby monsters. Remove towel only after breaking line of sight; never blindly explore unknown terrain or pursue thrown daggers. Alternative wait/research if hulk blocks stairs. D19 visible down (21,6), no verified route. G light2 inferred; lantern OFF low reserve. G7 stays binding.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2394,6 +2403,12 @@
       "observed_at": "2026-12-22T13:50:42.162Z",
       "turn": 15486,
       "summary": "D18 newly mapped east route and normal staircase down at (72,14), avoided historical shaft, telepathic troll avoided, freezing sphere harmless, hidden corridor found by two searches, clear water obtained/bagged. Exact D19 arrival (28,19) T15486 full HP96/96 AC-7 Pw15/15 XL8 normal hunger, no local visible foe. Actual down glyph displayed (21,6), not visited."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T13:57:02.706Z",
+      "turn": 15529,
+      "summary": "D19 explored start room, elf zombie and violet fungus slain, no corpse/PR, diamond ring bagged. U appeared, verified blindfold telepathy and controlled bypass, two ranged hits; no HP loss or confusion. Left daggers intentionally, ascended D18, towel removed, exact ward read and original same signed-in launcher after save. T15529 HP96(96) AC-7 Pw15(15) XL8 normal hunger. No death/ascension."
     }
   ],
   "model_metadata": {
