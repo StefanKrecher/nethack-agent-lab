@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 517,
+  "sequence": 518,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:08:31.674Z",
-  "checkpointed_at": "2026-12-22T21:08:31.674Z",
-  "base_revision": "d0302128f36af921dd731908d6f02856a39d6ffc",
+  "observed_at": "2026-12-22T21:11:28.852Z",
+  "checkpointed_at": "2026-12-22T21:11:28.852Z",
+  "base_revision": "acd0aed5663f7aca0b0603fd5023284e6ea0aa8e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 21,
-    "turn": 19423,
-    "x": 27,
+    "turn": 19498,
+    "x": 26,
     "y": 19
   },
   "stats": {
@@ -844,8 +844,8 @@
       "identity": "wand of cancellation",
       "buc": "uncursed (fully identified, exact no cursed/blessed prefix, 3.6.7 objnam.c L955-985)",
       "quantity": 0,
-      "charges": 0,
-      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly. T11589 one verified directional zap toward Q via one confirmed direction prompt, no returned effect text, 5 remaining by count pending inventory read. Not assumed neutralized. T11632 second aimed cancellation from (64,11) east along x65 clear toward lone identified MR0 pit viper at (66,11). Inventory direct shows (0:4). No ambiguity in charge; poison suppression consistent with source and observed normal bites, no explicit effect text. T12085 used toward isolated monkey; direct inventory now (0:3). T12662 targeted direct SW at verified adjacent soldier ant (68,8) from (69,7), no friendly on ray; exact inventory (0:2). 3.6.7 zap.c L2730–74 and L5160–5204 support MR0 cancellation; mhitu.c L1126–39 poison requires uncancelled. Effect inferred from verified targeting/charge and source, not direct status read. Immediately exact one sword hit killed ant T12662; no HP loss. Keep remaining two charges for serious threats. T12668 second distinct soldier ant at (62,8) directly targeted from (63,7) SW after farlook; exact 0:1 in inventory. No independent cancel status message; same version/source rationale MR0. Two checked sword strokes killed T12669, 5HP physical bite loss, no poison message. LAST charge now, reserve for urgent high-value target. T12723 adjacent third distinct soldier ant west at (48,3), cube behind. Last confirmed charge targeted west from (49,3) on clear ray; direct inventory 0:0. No direct monster status, source MR0 + poison gate rationale. Two checked sword strokes killed T12725, then cube killed T12726, hero HP74 no poison symptoms. Last charge consumed; new priority escape/poison resistance. | T15932 exact dropped 0:0 at D21(37,18) to restore unencumbered after acquiring healing and dagger; pet may relocate it. Never bag cancellation, even when empty.",
+      "charges": 4,
+      "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly. T11589 one verified directional zap toward Q via one confirmed direction prompt, no returned effect text, 5 remaining by count pending inventory read. Not assumed neutralized. T11632 second aimed cancellation from (64,11) east along x65 clear toward lone identified MR0 pit viper at (66,11). Inventory direct shows (0:4). No ambiguity in charge; poison suppression consistent with source and observed normal bites, no explicit effect text. T12085 used toward isolated monkey; direct inventory now (0:3). T12662 targeted direct SW at verified adjacent soldier ant (68,8) from (69,7), no friendly on ray; exact inventory (0:2). 3.6.7 zap.c L2730–74 and L5160–5204 support MR0 cancellation; mhitu.c L1126–39 poison requires uncancelled. Effect inferred from verified targeting/charge and source, not direct status read. Immediately exact one sword hit killed ant T12662; no HP loss. Keep remaining two charges for serious threats. T12668 second distinct soldier ant at (62,8) directly targeted from (63,7) SW after farlook; exact 0:1 in inventory. No independent cancel status message; same version/source rationale MR0. Two checked sword strokes killed T12669, 5HP physical bite loss, no poison message. LAST charge now, reserve for urgent high-value target. T12723 adjacent third distinct soldier ant west at (48,3), cube behind. Last confirmed charge targeted west from (49,3) on clear ray; direct inventory 0:0. No direct monster status, source MR0 + poison gate rationale. Two checked sword strokes killed T12725, then cube killed T12726, hero HP74 no poison symptoms. Last charge consumed; new priority escape/poison resistance. | T15932 exact dropped 0:0 at D21(37,18) to restore unencumbered after acquiring healing and dagger; pet may relocate it. Never bag cancellation, even when empty. | T19454 exact d (0:4) after east from56,6 through ghoul59,6; MR0 source prevents resistance. No direct mcan prompt, inferred from verified clear line/charge. Never self-zap.",
       "recharges": 0,
       "charge_status": "No usable charges; exact 0:0 T12723 inventory. Do not rely on repeated zap or wrest for routine threats."
     },
@@ -1748,6 +1748,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T19498 G6/G7 sixth W woke with cancellation at D13(56,6), ghoul exact (59,6) then (55,7), deliberately outran/separated, no adjacency after wake. Sixth killed on D12, no corpse; white potion unknown stowed. One W original (62,6) remains plus mobile ghoul and orc zombies. Need exact identity before combat; ghoul cancelled by source-grounded inference, not visible stat. Reconfirm no new threat, maintain ranged posture. No ordinary food reserve, normal hunger.",
     "T19423 G6/G7 fifth W transported without risky ghoul adjacency, no corpse (2/5). Two W (60,6),(62,6) remain beyond ghoul (59,6); no FA. For ghoul: official 3.6.7 monst.c LVL(3,6,10,0,-2), claws AD_PLYS1d2 + physical1d3; zap.c resist formula MR0 cannot resist cancellation, cancel_monst mcan=1; mhitu.c AD_PLYS needs uncancelled. Cancellation immediate ray, if exact visible target line and charge confirmed, suppress ghoul; still prioritize retreat/ranged and do not assume invisible effect unless verified line and spent charge. W may wake too; isolate as feasible. k exhausted; b single fresh candle on, 9 bagged (7 reserve).",
     "T19348 G7 fourth W isolated from D13, defeated D12 no corpse (2/4). Three original W likely remain: (58,5),(60,6),(62,6); ghoul (59,6), no free action. Daggers D13(57,5),(57,6). Candle k short; replace before dark. Fresh kobold lord consumed T19288 with explicit poison resistance, no damage.",
     "T19265 G7 successful third controlled wraith lure: 2 corpses in 3 kills, XL12. Four original W likely remain, ghoul at (59,6); dagger E last D13(57,6). Food none, normal hunger.",
@@ -4064,6 +4065,12 @@
       "observed_at": "2026-12-22T21:08:31.674Z",
       "turn": 19423,
       "summary": "Fifth W woke despite missed green gem T19381, followed stairs T19422, one strike T19423, no corpse. Prior target (58,5) removed; 2/5 corpse successes. Single b candle extracted and lit before k consumed T19413. D12(27,19) HP134/134, XL12, no hunger/ailments/burden."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:11:28.852Z",
+      "turn": 19498,
+      "summary": "At T19453 farlook ghoul59,6, ordinary wraith60,6, orc zombie61,6, ordinary wraith62,6. East cancellation z d T19454 from56,6, exact inventory 0:4. Active W and ghoul split by speed, ghoul last exact55,7 T19460. Sixth W followed stairs T19495, two strikes destroyed, produced white potion stowed T19498. D12(26,19) HP134/134 XP12, AC−6, normal load/hunger."
     }
   ],
   "model_metadata": {
