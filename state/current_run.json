@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 239,
+  "sequence": 240,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T01:21:17.995Z",
-  "checkpointed_at": "2026-12-22T01:21:17.995Z",
-  "base_revision": "8db2dc340c1eb302ba9a59fde1cdc22ed859a7f8",
+  "status": "paused",
+  "observed_at": "2026-12-22T01:28:29.671Z",
+  "checkpointed_at": "2026-12-22T01:28:29.671Z",
+  "base_revision": "bed5dfd54c88d656e696b6b045074ed9ff2c6929",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 15,
-    "turn": 10972,
-    "x": 10,
-    "y": 9
+    "turn": 11113,
+    "x": 70,
+    "y": 8
   },
   "stats": {
     "hp": 79,
@@ -31,9 +31,9 @@
     "power_max": 12,
     "ac": -2,
     "xl": 8,
-    "hunger": "normal; one outside carrot consumed T10963, initial rotten-food message but no status or damage",
-    "encumbrance": "unburdened confirmed after dropping spent slow wand",
-    "gold": 142
+    "hunger": "normal; second ration extracted and finished T10985; one ration plus 13 apples remain in bag, eight carrots carried as last known",
+    "encumbrance": "unburdened confirmed after ration",
+    "gold": 161
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie); other resistances not verified.",
@@ -339,14 +339,6 @@
       "notes": "T8611 safe apply at quiet D6 (22,7), explicit 'You produce a high whistling sound.' Source 3.6.7 use_whistle high for noncursed tin and shrill for cursed; not magical recall. Sound may wake nearby monsters."
     },
     {
-      "letter": "B",
-      "appearance": "yellowish brown gem",
-      "identity": null,
-      "buc": null,
-      "quantity": 1,
-      "notes": "T8996 Mine2 after shaman, real value unknown; new B is not old golden potion (destroyed earlier). Two thrown on D11 T9552–53, one miss and one hit; not retrieved."
-    },
-    {
       "letter": "E",
       "appearance": "red gems",
       "identity": null,
@@ -437,6 +429,7 @@
     }
   ],
   "map_summary": [
+    "Native save T11113 D14 (70,8), 79/79 HP, unburdened, no ailment, 161 loose gold plus last-known 94 in bag, brass lantern m fine. No visible hostile within 5 at save (distant e(70,14) is a statue of a floating eye, not a monster). Original Hardfought EU browser returned to signed-in Ensslin with r) Resume last save [nh367-hdf]. No turn after save. Same Attempt 24, maximum D15, original horse confirmed dead. D14 east half now truly accessible: med room x31..43 y6..10, pit (42,10); secret door (44,10) found from (43,10), untrap no trigger and opened. Corridor (45,10)→(46,9)→(50,9)→(51,9) doorway, E room x52–61 y5..10 exit (62,6). Water elemental lured around room to known pit (42,10), exact T11053 pit fall, not dead. Door closure resisted and remained open, don't rely on pet/ward/pit state on return. Exit (62,6)→(63,6–11), (64,11–16),(65,16),(66,16), room x67..71,y14..17, 19 gold at (68,16). Avoid statue (70,14), brilliant blue potion x71,15 left untouched, door (72,15) untrap no trap observed/opened. Corridor through x73,15 to x73,8 then west to x70,8 and north x70,4, open doorway (71,4) of Glenbeigh's second-hand bookstore, exact greeting T11096. Shopkeeper peaceful Glenbeigh, observed peaceful gnomish wizard on first farlook, mage later crackled without player harm. Shop scroll DAIYEN FOOELS 267 zorkmids x73,3, not bought. Two mimics among merchandise: small (73,6), giant (72,6) with confirmed sticky grab. Both were explicitly killed by single checked sword blows without injury, no merchandise acquired/damaged and no bill triggered on exit. Other mimic risk remains; don't assume tile glyph is stock. No verified identification scroll purchased.",
     "Main D14 (5,15) safe withdrawal at T10962, HP79/79, 142 loose gold, Hungry only, no visible enemy within 9 on arrival. D15 original west boulder (58,9) moved with controlled checks west to (50,9), remained stationary there at withdrawal, opening true side exit (51,10) and lower connection. D15 tame saddled warhorse explicitly killed by two claws of identified giant zombie at T10953, near (51,9); no other pet currently confirmed. D15 western pursuit giant zombie last (58,9) T10960, unidentified feline f last (54,9), did not appear on D14 landing. Don't assume dead or safely absent on return. Giant zombie vulnerable only via physical verified resources, 3.6.7 monst.c: speed8, two 2d8, mindless so telepathy cannot detect it. Further west had multiple orcs and unknown creatures in telepathy; one lizard and two distinct hill orcs confirmed killed with no player damage, cat species unknown. Possible healing clue Ruby potion 'looks better' after orc quaff; not obtained or formally identified.",
     "D15 recovered to 79/79 T10915 by safe routes and bounded searching while rechecking horse from eastern fountain chamber and actual upstairs. Secret second door at (70,7) revealed by search, still closed, connects only back to known (69,7). Horse brought and dropped a long sword; left redundant weapons. At D15 (59,9), horse last (62,6), no visible hostile. Boulder (58,9) confirmed stationary, western square (57,9) unexplored and side tiles not revealed. Existing secret/barracks alternatives checked; closed loop east, grouped soldiers on south.",
     "D15 NE trap (70,3) successfully disarmed T10786, opened without injury. Room x71–74 y3–7 (fountain near x72,y5 untouched), 31 gold collected x71,4 T10790. Alternate south connection through (70,5) to x69,y5–11, then (68,12),(67,12–15), opening at (65,15) that is the east-side entrance into same crowded barracks. Step (67,14) revealed many @; withdrew first. Lieutenant tracked locally and armed with long sword; blocked by horse and later approached x67,13. Player's attempt to hit once missed; 22 physical HP lost in one exchange, 79→57. Immediately broke NE to (68,11), exact 'The lieutenant is killed!' while previously confirmed tame horse engaged. Moved further to (69,10), HP57, other soldiers not assumed gone, horse (66,13) visible alive, no enemy visible within 9 at T10807. Thrown violet gem z landed in corridor (67,14), not recovered. Source confirms humans disregard Elbereth and lieutenant double weapon attacks dangerous; no fight while current HP reduced.",
@@ -530,6 +523,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D14 beyond hidden east door (44,10) water elemental SP6, 5d6, mindless; drawn into actual known pit (42,10) at T11053. Not dead, might free itself/follow. Shop: normal-looking ? revealed small and giant mimics; giant held player even without prior HP loss, exact escape attempt failed; slowly killed with +4 sword, no damage in this instance. Remaining merchandise may disguise others; verify each motion and no unknown use merely due proximity. Gnomish wizard initially peaceful, recent air crackles needs recheck.",
     "D15 warhorse dead; do not assume any current ally, don't substitute unverified pet following. At D15 west branch giant zombie caught and killed companion in two successful attacks in one exchange, and chased player before upstairs exit. Telepathy doesn't report mindless giant zombie. D14 arrival no visible enemies, current hunger must address before preparation.",
     "D15 expansive barracks connected from (59,13) northwest and (65,15) east. One lieutenant dead, multiple others including stronger ranks may remain. Real 22-HP turn proves need avoid adjacent weapon elites in future, even one isolated; deliberate enemy contact fails G2 at current HP57. Normal humans not ward-repelled. D15 chest (61,6) still actually trapped.",
     "D14 east room actual pit x42,y10. Horse can remain trapped over many turns and may not follow stairs. T10440 exact trapped; visible T10461. Do not push into it or assume a known glyph is safe because blocked by pet. Player has not fallen.",
@@ -572,7 +566,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "D14 junction (10,9), 79HP and normal hunger, exact Elbereth dust. Don't use unknown bones wand G until positive BUC or otherwise proven safe. Explore genuine uncharted D14 shop leads rather than returning to contested D15; check maps and verifiable escape improvements. Do not rely on any ally, previous horse died.",
+  "next_action": "Authorized scheduled handoff, not explicit user stop. Restore exact Ensslin nh367-hdf NetHack 3.6.7-1 T11113 D14 (70,8). North # (70,4–8), open door (71,4) leads to Glenbeigh bookstore. Look for modest-price identify scroll (confirm version shop math and label at actual square; no item removing across doorway before payment), use verified identify safely to resolve critical survival item(s) / BUC. Existing gold 161+94 last known. Beware disguised mimics; no blind sweeps, prior giant actually grabbed. Reassess peaceful wizard. Do not rely on unknown bones wand until BUC. D15 original horse dead, avoid re-entry without meaningful defense/preparation. Avoid existing D14 pit and water elemental. No additional account/session.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -965,6 +959,12 @@
       "observed_at": "2026-12-22T01:21:17.995Z",
       "turn": 10972,
       "summary": "Ate one accessible known carrot T10963, hunger cleared, no damage/condition. At quiet known D14 junction (10,9) reached with full HP, verified actual dust Elbereth by read-back. Considered engraving test of retained unknown curved bones wand G but withheld before item use: 3.6.7 engrave.c consumes charge then may invoke read.c wand_explode for cursed wand; mkobj.c nondir wands can start at 15 charges, giving ordinary 16d6 max96 after one charge, enough to die at 79. G4 FAIL without BUC proof. No unidentified wand charge consumed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:28:29.671Z",
+      "turn": 11113,
+      "summary": "Consumed exactly one more bagged food ration T10985 after carrot gave only brief relief; no ailment, Finished and no burden. Found D14 hidden room connector (44,10), verified water elemental, threw yellowish brown gem B hit and did not retrieve; lured slow 5d6 threat into larger room, circled around with spacing, exact fall into known pit (42,10) and unsuccessful door close left exit open. Enemy was bypassed, not killed. D14 previously uncharted east passage led to verified Glenbeigh bookstore, 19 gold gained, no purchases or unrelated loss. Small mimic killed, giant mimic stuck player (explicit cannot escape), four separately checked hits killed giant, player 79 HP. Exited without picking up shop goods, corridor (70,8) no visible hostile. Native save confirmed after exact prompt, same original EU account and Resume. Window ran from T10633 to11113 (480 displayed turns); D15 max and no ascension. Horse loss separately reported."
     }
   ],
   "model_metadata": {
