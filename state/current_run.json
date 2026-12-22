@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 444,
+  "sequence": 445,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:12:06.286Z",
-  "checkpointed_at": "2026-12-22T17:12:06.286Z",
-  "base_revision": "f09bd0bac91af7caf0e4f5d3d53e4720f906cf3e",
+  "observed_at": "2026-12-22T17:12:53.747Z",
+  "checkpointed_at": "2026-12-22T17:12:53.747Z",
+  "base_revision": "10320e4807ba3decdff763c6d0b2eacf58179b59",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 9,
+    "dungeon_level": 10,
     "max_dungeon_level": 21,
     "turn": 17533,
-    "x": 69,
-    "y": 18
+    "x": 54,
+    "y": 14
   },
   "stats": {
     "hp": 106,
@@ -906,8 +906,8 @@
       "appearance": "marble wand (known run identity)",
       "quantity": 1,
       "buc": "uncursed",
-      "charges": 3,
-      "notes": "T16049 exact pickup after red naga kill. Unknown charges/BUC; no blind use, keep outside bag for future tested escape, verify restrictions before relying. | T17157 exact uncursed BUC, T17163 engraved exact Elbereth at D7(56,16), gravel flies; one verified use since acquisition. Remaining charges unknown; don't assert escape guaranteed. | T17359 direct (0:3), three confirmed remaining now; restrictions remain."
+      "charges": 2,
+      "notes": "T16049 exact pickup after red naga kill. Unknown charges/BUC; no blind use, keep outside bag for future tested escape, verify restrictions before relying. | T17157 exact uncursed BUC, T17163 engraved exact Elbereth at D7(56,16), gravel flies; one verified use since acquisition. Remaining charges unknown; don't assert escape guaranteed. | T17359 direct (0:3), three confirmed remaining now; restrictions remain. | T17533 exact zap downward D9 (69,18), hole/fall message, arrived D10(54,14) HP106. Two charges inferred by one confirmed zap."
     },
     {
       "letter": null,
@@ -1228,6 +1228,7 @@
     }
   ],
   "map_summary": [
+    "D10 Mines arrival via one dig down from D9(69,18); exact current (54,14) ordinary narrow passage, visible G x51 y9 and x52 y7, x51 y4; unknown + south (56,16), no stairs yet visible. D9 hole remains at (69,18) but do not assume future relocation. Locate D10 up first.",
     "D9 terrain-only map (#terrain option a) exact T17529 shows only up at (65,7), no known down; one previously known southern dead end checked T17533. #overview T17533 lists explored Mines D5–9; official 3.6.7 dungeon.def total 8 or 9 branch levels, D9 fifth, so further depth expected, not yet observed.",
     "D9 return from west chamber: after levelport trap cancellation (12,5), through (11,4),(10,5–7),(9,8), west narrow x9 south to y17; peaceful G blocked, bounded wait-follow safely. Through (8,18)...(13,18),(14,19),(15,19),(16,20),(17,20), north x17,y4. Long y4 corridor east: peaceful G between hero and hostile yeti Y; initial ward (25,4) scuffed, exact new wards (26,4),(33,4) + controlled wait/movement enabled G to move ahead without attacking it. Yeti hit by dagger at (39,4) T17462 after G clear; yeti adjacent (37,5) killed one sword strike T17463, full HP. Fresh yeti corpse eaten T17464–90 to satiated, no adverse effects. Dagger v recovered exactly at (39,4) T17493 (at the ready). Current G nearby peaceful, no other observed threats. Lamp J ON. Down not yet found; unexplored southeast/east remaining.",
     "D9 (12,5) previously hidden level teleport trap triggered T17373, exact control prompt. 3.6.7 src/teleport.c level_tele_trap deletes trap then level_tele; Escape cancels when not Confused. Actual Esc at T17374 remained same D9 (12,5), full HP, no status effects; trap removed by source and actual result. Lamp J ON T17372.",
@@ -1455,6 +1456,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G3 verified successful dig arrival D10 T17533, full HP; source dig.c one deeper within branch. Return up staircase not yet located; prioritize it. G2 G glyphs not individually verified and no blind attack; ordinary movement from immediate vicinity only after current threat check. Potential + at (56,16) unknown.",
     "G3: Extensive D9 exploration, no verified down even terrain-only map. Source 3.6.7 dig.c digactualhole makes hole and leads one level deeper in present branch, if diggable; random landing, return stairs must be found. Full HP106 AC−6, max strength, two lights, food, healing, free action, teleport control, PR/FR/CR; no active threats near current dead end. Consider controlled known digging wand s (3 charges) down from observed safe ordinary floor, then immediate G2/return route assessment; no assumption of fair landing.",
     "G2 Yeti source speed15, claw1d6 x2 bite1d4 (max16 base), cold resistant; safely separated peaceful G via checked waits/wards; no ranged input through bystander. Dagger hit and one sword killed; no HP or gear loss. Source dothrow.c hurtle_step says jumping into monster wakes/angers it, so do not jump over peaceful. Exact fresh yeti corpse ate T17490, satiation. Ward not permanent; don't assume old dust valid.",
     "G8 critical trap unexpectedly at (12,5). Control ring p gave exact prompt 'To what level do you want to teleport?'. Source 3.6.7 level_tele nonconfused ESC returns; did so, no relocation. Do not select 0 or negative or random. Keep p worn on lower mines and verify prompts. Hidden traps can exist on previously remembered floor; previous route not guarantee all adjacent tiles safe.",
@@ -1648,7 +1650,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Verify exact local no threat and current floor; if safe, use known digging wand down once to progress to D10, verify arrival and locate up before further exploration. Avoid prolonged futile D9 circling.",
+  "next_action": "Assess nearby G and south/east corridor; find D10 up and safe retreat, then map for stair down. Preserve 2 digging charges for emergencies.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3271,6 +3273,12 @@
       "observed_at": "2026-12-22T17:12:06.286Z",
       "turn": 17533,
       "summary": "D9 southeast; HP106/106 AC−6 XL9 Satiated, no hostiles. Centaur avoided, brown mold avoided, red spellbook and 2 slime molds acquired. Terrain-only map and overview read, no down staircase revealed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:12:53.747Z",
+      "turn": 17533,
+      "summary": "You dig a hole through the floor. You fall through... D10 exact HUD full HP106/106, AC−6, Satiated, x54 y14. No nearby adjacent hostile."
     }
   ],
   "model_metadata": {
