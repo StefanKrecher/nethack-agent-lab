@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 362,
+  "sequence": 363,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T11:43:06.142Z",
-  "checkpointed_at": "2026-12-22T11:43:06.142Z",
-  "base_revision": "e66a4a6253b1388544505fe00631b9885c7b96cb",
+  "observed_at": "2026-12-22T11:47:40.545Z",
+  "checkpointed_at": "2026-12-22T11:47:40.545Z",
+  "base_revision": "2a035c493a82ba3b70bbe8cb5f73ed84b3d9b495",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 21,
-    "turn": 14559,
-    "x": 73,
-    "y": 4
+    "turn": 14619,
+    "x": 60,
+    "y": 5
   },
   "stats": {
     "hp": 86,
-    "hp_max": 86,
+    "hp_max": 91,
     "power": 15,
     "power_max": 15,
     "ac": -4,
     "xl": 8,
-    "hunger": "Normal HUD T14542; 4 lizard corpses A, old carrot/8 old apples as previously. Last prayer T13605.",
+    "hunger": "Normal HUD T14619, fresh gray unicorn corpse 300 nutrition completely eaten; no poison resistance message.",
     "encumbrance": "Unencumbered T14087",
     "gold": 0,
     "wisdom": 13
@@ -94,12 +94,13 @@
       "buc": null
     },
     {
-      "letter": "h",
+      "letter": null,
       "identity": "potion of extra healing",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T14296 exact h - a potion of extra healing, BUC unknown, ready. 3.6.7 potion.c heals 4d8 if cursed,6d8 uncursed,8d8 blessed and can increase maxHP, cures Hallu and blindness per source, do not waste.",
-      "appearance": "emerald"
+      "notes": "T14296 exact h - a potion of extra healing, BUC unknown, ready. 3.6.7 potion.c heals 4d8 if cursed,6d8 uncursed,8d8 blessed and can increase maxHP, cures Hallu and blindness per source, do not waste. | T14593 consumed extra healing; exact HP68/86→91/91; item slot reused for unicorn horn.",
+      "appearance": "emerald",
+      "prior_letter": "h"
     },
     {
       "letter": "p",
@@ -372,9 +373,16 @@
         {
           "identity": "potion of extra healing",
           "appearance": "emerald",
+          "quantity": 0,
+          "buc": null,
+          "notes": "Purchased exactly133 T14302 from Gliwice D12, k separate from h; exact stowed T14313, protection against cold and theft. No debt. | T14594 extracted to slot k, currently immediately held."
+        },
+        {
+          "appearance": "ornamental cope",
+          "identity": null,
           "quantity": 1,
           "buc": null,
-          "notes": "Purchased exactly133 T14302 from Gliwice D12, k separate from h; exact stowed T14313, protection against cold and theft. No debt."
+          "notes": "Gray unicorn loot T14598, picked up T14599, bagged T14601 restored unencumbered. 3.6.7 objects.c shuffled magical cloaks; displacement already game-identified, so plausible protection, invisibility, magic resistance. No subtype or BUC verified. Source do_wear.c protection/invisibility auto-identify, magic resistance no immediate message. Controlled test only safe placement, consider curse/can't remove."
         }
       ]
     },
@@ -520,12 +528,13 @@
       "notes": "T12178 bought from Izchak for 16; T12179 exact lit, T12180 off. No warning, working; exact fuel unknown. Replaces empty m sold. T12778 applied at D11 (48,5), exact 'Your lamp is now on.' Active light while exploring D11 east passages, last on T12808, fuel count unknown; turn OFF when ambient room suffices or when native saving. Lamp remained ON from T12778 through T12887 D12 arrival, no dim warning observed; exact fuel unknown. Turn off when ambient adequate or native save. Active across D12 and current D13 T12913, no dim warning. Preserve fuel when not needed, confirm switch before save. T12925 D14 exact 'Your lamp is now off.' No dim warning. Room and remembered map remain visible, preserve remaining fuel; actual count unknown. T13103 switched ON, no warning; T13344 exact OFF, native save. T13365 verified on; T13633 exact off before native save, no fuel warning. | T14087 exact 'Your lamp is now off.' | T14306 first observed 'Your lantern is getting dim'; 3.6.7 timeout.c warnings 150/100/50/25 fuel, exact threshold unknown; T14313 off. Reserve lamp in bag and 14-charge light wand. Use sparingly. | T14435 second observed dim warning. T14450 exact lamp off. First warning 14306 and source 150/100/50/25 fuel, threshold unknown. Reserve lamp in bag and 14-charge wand of light; use conservatively."
     },
     {
-      "letter": "e",
+      "letter": null,
       "identity": "orcish dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead. | T14393 and T14425 controlled throw; exact recovered T14399/T14432. | T14502 recovered dagger after succubus throw; at ready. | T14551 re-purchased for5 from shop after bee dagger throw; paid and directly verified.",
-      "wear": null
+      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead. | T14393 and T14425 controlled throw; exact recovered T14399/T14432. | T14502 recovered dagger after succubus throw; at ready. | T14551 re-purchased for5 from shop after bee dagger throw; paid and directly verified. | T14572 recovered after ranged unicorn hit earlier; killed hobgoblin with dagger and recovered T14577. T14594 thrown NW at succubus, game confirmed hit, dagger now on floor x61,5 adjacent on observed map. Slot e was ornamental cope now bagged.",
+      "wear": null,
+      "prior_letter": "e"
     },
     {
       "letter": null,
@@ -596,6 +605,20 @@
       "notes": "T13488 picked exact knife at D15 (51,10). T13619 threw knife hit cockatrice; T13622 select only knife from corpse pile, exact u at the ready, corpse untouched. | T14369 thrown at ape, T14391 exact picked up u at ready. | T14392 and T14426 controlled throw, exact retrieved T14400/T14432, now at ready. | T14470 acid blob corroded knife, retrieved T14476; thrown at succubus and recovered T14503. | T14551 re-purchased for5 from shop after thrown knife landed on shop floor; directly verified.",
       "wear": "at ready",
       "erosion": "corroded"
+    },
+    {
+      "letter": "h",
+      "identity": "unicorn horn",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T14597 confirmed gray unicorn slain; T14600 directly picked up horn. BUC unknown; source 3.6.7 cursed horn can cause adverse symptoms so safe test/altar before emergency use; do not assume guaranteed cure."
+    },
+    {
+      "letter": "k",
+      "identity": "potion of extra healing",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T14594 extracted remaining purchased potion from bag, ready. First h consumed T14593; no other known healing potion."
     }
   ],
   "identified_items": [
@@ -864,6 +887,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Gray unicorn slain T14597 in controlled fight after range hit and 3 sword blows; HP briefly68/86, succubus entered and ward verified; quaff extra healing T14593 HP91/91. Unicorn horn acquired h and ornamental cope bagged; corpse consumed T14619, no poison resistance message; normal hunger. Remaining succubus at53,10, avoid close. Dagger floor 61,5; recover and then evaluate cloak at safe ward. Current ward exact last read T14601, verify again. Cannot assert installed MR from appearance or untested cloak. G4 bounded test alternative: all possible un-IDed shuffled cloak types have useful properties but cursed item can lock, may have negative enchant; if risk unacceptable keep bagged until altar or identify.",
     "T14547 killed third bee at narrow door using +6 sword, no HP/poison, no additional bees visible. Peaceful gnomish wizard and Glenbeigh confirmed. Purchases paid; all three bee corpses not consumed. TEMOV base100 remains unknown, no risky blind read. Shop no identify or new armor. Current no local hostile. Safe return route to x70,4 via x72,4 and x71,4; never bump peaceful shopkeeper. Consider gray unicorn horn and potential safe poison resistance only isolated with verified terrain/escape; source confirmed high speed24 and 1d12+1d6, no poison, maximum two attacks per round. Do not pursuit herd or risk multiple enemies.",
     "T14543 ranged dagger killed first killer bee outside bookstore; ward readback corrupted and re-engraving yielded '7lbereth', second bee adjacent (71,4) at T14543. G8 exception: immediate +6 expert sword attack killed second bee, XL8 86/86 Pw15/15 T14544, no poison/damage. At least one bee unresolved, do not presume shop clear. Dagger e on shop floor near (73,4) or carried by shopkeeper unknown; knife u and gem C remain. Re-establish exact ward before advancing, no bee corpse consumption.",
     "G8 critical poison-susceptible killer bee swarm newly observed in Glenbeigh bookstore T14541. Immediate west retreat and exact Elbereth at corridor (70,4) T14542, all attacks missed via displacement, HP77/77. At least 3 bees sighted, now two visible a(73,4),(73,5), peaceful shopkeeper @73,3 and G75,6 (identity unverified). G2 FAIL melee, attempt ranged from protected corridor (east line clear of peaceful figures), verify ward after every action; withdraw if line unsafe or bees close. 3.6.7 monst.c: speed18, poison 1d3 sting. No poison resistance. Do not rely on displacement.",
@@ -989,7 +1013,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Exit bookstore safely; next objective find safe poison resistance and useful unicorn horn or seek new safe equipment opportunities. D14 scare monster floor (51,9) confirmed repeated effect, do not pick up. Keep AC-4, +6 sword, full HP, two healing and four lizards. No risky Big Room retry.",
+  "next_action": "Recover dagger if safe; test ornamental cope only after source-backed risk evaluation and exact protection, or defer until BUC. Horn h unknown BUC available but not guaranteed. Retrieve and preserve current strong gear and move toward safe resource objectives.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2120,6 +2144,12 @@
       "observed_at": "2026-12-22T11:43:06.142Z",
       "turn": 14559,
       "summary": "Third bee isolated outside door, exact kill T14547, no poison. Reentered; both thrown weapons became for sale 5 each, purchased and paid T14551, gold90 rebagged T14558. Merchant prices GHOTI40, TEMOV50; both declined/recovered. Stock six scrolls known no identify: DAIYEN 267×3, light67×2, confuse133; novel27. GHOTI base80, previous confirmed remove curse XOR OTA excludes; source read.c safe enchant on worn armor all spe<=3, BUC uncertain bounded downside. Actual +2 orcish helm exact inventory, AC-4, T14559 HP86/86 Pw15/15 XL8. Bag20, no debt."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T11:47:40.545Z",
+      "turn": 14619,
+      "summary": "T14567 ranged dagger hit gray unicorn and escaped, recovered. Hobgoblin killed T14574 by ranged hit, recovered. T14590 first actual unicorn exchange, T14591 sword hit HP68/86 after two unicorn rounds, next hit withdrew, exact ward with succubus fleeing T14592, quaff extra healing HP91/91 T14593, remaining extra healing k extracted T14594. Dagger thrown at succubus and left 61,5. T14597 final sword strike killed gray unicorn, HP82/91. T14598 corpse/horn/ornamental cope observed. Exact ward T14599/14601. Horn h picked up, cloak bagged restored unencumbered. Fresh gray unicorn corpse eaten from floor T14602–14619, tasted okay, finished, HP86/91, no poison resistance message. Current x60,5, succubus far 53,10, statue e70,14."
     }
   ],
   "model_metadata": {
