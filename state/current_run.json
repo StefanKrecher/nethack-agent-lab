@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 245,
+  "sequence": 246,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:37:19.214Z",
-  "checkpointed_at": "2026-12-22T01:37:19.214Z",
-  "base_revision": "f2dfde17e524bd9f2c659ff5b7d050fb507e9280",
+  "observed_at": "2026-12-22T01:39:55.906Z",
+  "checkpointed_at": "2026-12-22T01:39:55.906Z",
+  "base_revision": "6e5cdd47b2ae0a80a2eb39acf017df244c8ea0ff",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 15,
-    "turn": 11179,
-    "x": 62,
-    "y": 6
+    "turn": 11203,
+    "x": 44,
+    "y": 10
   },
   "stats": {
     "hp": 88,
@@ -358,14 +358,6 @@
       "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item."
     },
     {
-      "letter": "i",
-      "appearance": "VAS CORP BET MANI",
-      "identity": null,
-      "buc": null,
-      "quantity": 1,
-      "notes": "T10345 D14 floor at (15,19), picked up normally. Tame horse visibly turned to flee when Ensslin stepped onto the scroll, consistent with scare monster as 3.6.7 monmove.c, but species behavior alone not formal identity proof or BUC. Do not read/drop/rely on until justified; documented risk that scare scroll can turn into dust on later pickups."
-    },
-    {
       "letter": "m",
       "identity": "brass lantern",
       "quantity": 1,
@@ -439,9 +431,15 @@
       "appearance": "twisted ring",
       "identity": "ring of free action",
       "evidence": "T11153 identify, T11154 explicitly equipped left; no unverified immunity assumed."
+    },
+    {
+      "appearance": "VAS CORP BET MANI",
+      "identity": "scroll of scare monster (source-backed floor effect, appearance not formally auto-added to Discoveries)",
+      "evidence": "At D14 51,9 exact drop, immediately gray unicorn turns to flee; at T11193 exact water elemental turns to flee while standing on that scroll. Source monmove.c onscary handles SCR_SCARE_MONSTER; previous same effect with stock/floor verified. BUC unknown. Leave at this anchor rather than risk crumbling when picked up."
     }
   ],
   "map_summary": [
+    "D14 direct retreat from bookstore across eastern rooms included hostile gray unicorn. One Expert strike visibly confused it (red hand dimmed); it self-cured using horn and was bypassed unharmed. D14 (51,9) dropped owned VAS CORP BET MANI, exact gray unicorn fled then water elemental fled, verified floor protection while there. Scroll stays at (51,9), not carried, no pickup read. At T11203 returned west to open door (44,10), full HP88, water elemental (43,9), straw golem (42,8) heard miss displaced image, unknown G distant (34,8), pit (42,10) avoid. East escape (45,10)->(46,9)->known scare scroll (51,9). Door and pit aren't permanent barriers.",
     "D14 (70,8) no visible hostile, HP88/88 Pw16/16 XL9 AC−2, 98 HUD gold. Second exact scroll of identify (ZLORFIK) bought at (73,5) for 27, T11147 verified paid. Used safely outside at T11153, identified uncursed ring of free action r and put on left hand T11154. Blessed confuse monster O consumed T11139 at safe corridor, exact brilliant red hands, temporary count 2–9 qualifying nonlethal hits per 3.6.7 read.c; no count inferred, gloves/health unchanged. Source u_init.c uses role PM_VALKYRIE and monst.c S_HUMAN for unpolymorphed hero even if dwarf race, so observed right effect. All purchases paid; no shop debt.",
     "Main D14 bookstore: additional two small mimics (76,4),(74,6) were killed; second raised Ensslin to XL9, HP88/88 Pw16/16. East row known enchant weapon scrolls (75,3) and (76,5) 80 each, both left; LOREM IPSUM 67/89 consistent same base50; VAS CORP BET MANI (75,6) 133 and exact nearby peaceful gnome turned to flee again, reinforcing floor scare effect of same appearance in inventory i but not BUC. Bought one ZLORFIK labeled scroll from (74,5) for 36, exact confirmation, gold161→125. No debt. D14 current (70,8), safe corridor and known statue (70,14) only nearby glyph outside combat radius.",
     "Native save T11113 D14 (70,8), 79/79 HP, unburdened, no ailment, 161 loose gold plus last-known 94 in bag, brass lantern m fine. No visible hostile within 5 at save (distant e(70,14) is a statue of a floating eye, not a monster). Original Hardfought EU browser returned to signed-in Ensslin with r) Resume last save [nh367-hdf]. No turn after save. Same Attempt 24, maximum D15, original horse confirmed dead. D14 east half now truly accessible: med room x31..43 y6..10, pit (42,10); secret door (44,10) found from (43,10), untrap no trigger and opened. Corridor (45,10)→(46,9)→(50,9)→(51,9) doorway, E room x52–61 y5..10 exit (62,6). Water elemental lured around room to known pit (42,10), exact T11053 pit fall, not dead. Door closure resisted and remained open, don't rely on pet/ward/pit state on return. Exit (62,6)→(63,6–11), (64,11–16),(65,16),(66,16), room x67..71,y14..17, 19 gold at (68,16). Avoid statue (70,14), brilliant blue potion x71,15 left untouched, door (72,15) untrap no trap observed/opened. Corridor through x73,15 to x73,8 then west to x70,8 and north x70,4, open doorway (71,4) of Glenbeigh's second-hand bookstore, exact greeting T11096. Shopkeeper peaceful Glenbeigh, observed peaceful gnomish wizard on first farlook, mage later crackled without player harm. Shop scroll DAIYEN FOOELS 267 zorkmids x73,3, not bought. Two mimics among merchandise: small (73,6), giant (72,6) with confirmed sticky grab. Both were explicitly killed by single checked sword blows without injury, no merchandise acquired/damaged and no bill triggered on exit. Other mimic risk remains; don't assume tile glyph is stock. No verified identification scroll purchased.",
@@ -582,7 +580,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "Assess exact live (62,6), hostile gray unicorn (61,7), HP88, no other threat. Running faster monster is not a guaranteed escape. Consider single controlled swing only while full and isolated, maintain actual east rollback and observe after every input. Don't count on confusion through high MR70, displacement or presumed kill. If monster breaks away don't chase blindly; only verify real corpse/horn or poison acquisition if appropriate and safe.",
+  "next_action": "D14 (44,10) current near slow confirmed water elemental (43,9) and weak confirmed straw golem (42,8). Avoid pit (42,10); actual east retreat open to verified floor scare at (51,9). Consider only a single checked sword attack if HP full and essentially same monster positions, not entering melee if group closes. Water elemental speed6, maximum direct damage30 per attack and straw golem max4 per sequence; pivot east if significant hit/extra strong foe. Otherwise safe alternate escape/observe. Do not recover dropped scare scroll blindly; preserve current character.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1011,6 +1009,12 @@
       "observed_at": "2026-12-22T01:37:19.214Z",
       "turn": 11179,
       "summary": "Quiet D14 corridor verified garment in bag, took actual uncursed +0 cloak of displacement w out, removed oilskin and wore displacement T11156, oilskin stowed, AC restored −2. Returned along bookstore circuit, no side effects; on reaching (62,6) exact gray unicorn (61,7) hit displaced image twice without damage. G2 source exact 3.6.7 SP24, AC2, MR70, one 1d12 butt and one 1d6 kick/attack sequence, raw max18 per such sequence before repeats by speed. Not depicted as peaceful. At full HP one controlled single action with observed rollback and stop-on-HP drop preferred to blind escape from faster foe; no promise of confusion or protective immunity."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:39:55.906Z",
+      "turn": 11203,
+      "summary": "At T11179+ one sword hit on gray unicorn triggered actual red-hand counter and confusion; it cured itself with horn. Displacement repeatedly redirected actual strikes, withdrew unharmed. At T11190 dropped VAS CORP BET MANI at D14 (51,9): immediate exact gray unicorn fled, then exact water elemental fled T11193; source-on-floor association corroborated twice. Worked through west corridor behind fleeing E with spacing; at actual (44,10) straw golem missed image and E current (43,9), HP88. G2 bounded possible next single attack only in controlled doorway: actual east rollback and proven fear anchor, water speed6 5d6 and straw golem speed12 two 1d2 claws only; no reliance on killing, confuse or absence of other monsters. Do not walk into old pit or batch."
     }
   ],
   "model_metadata": {
