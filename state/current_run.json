@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 273,
+  "sequence": 274,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:35:59.980Z",
-  "checkpointed_at": "2026-12-22T02:35:59.980Z",
-  "base_revision": "f864426d2cdefb6b42a0214d5835178ef8fb37bc",
+  "observed_at": "2026-12-22T02:36:58.909Z",
+  "checkpointed_at": "2026-12-22T02:36:58.909Z",
+  "base_revision": "62a7ba662dfed528f564401d6c01e5b1faa3c2dd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11718,
-    "x": 17,
+    "turn": 11721,
+    "x": 16,
     "y": 5
   },
   "stats": {
-    "hp": 85,
+    "hp": 80,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -467,6 +467,7 @@
     }
   ],
   "map_summary": [
+    "At (16,5), pulled red naga into room after distinct trap escape; one wait allowed it into (17,5), hit and bit once (86 to80) then exact kill T11721, no crossfire or unusual status. Path to south doorway (18,6) should use already seen east y5, don't step x16,4 gas or x15,3 pit. No visible enemies at confirmed kill.",
     "D17 NW room escaped pit x15,3; exact edge then successful east T11712 to (16,3), trap marked ^. Replaced active light with e, third saved lamp, left brass m off and stowed weaker nonlit M; normal load restored. NW room hidden sleep gas x16,4 triggered despite ordinary floor, actual 'The combat suddenly awakens you' displayed without visible foe or damage; exact look gas and next diagonal move to (17,5) succeeded, no lingering effect. At (17,5) exact red naga x18,6 in south doorway, do not advance blindly or step on either known trap.",
     "D17 N-middle room crossed west, rations (30,4) left untouched, verified exit (26,2), west y2 via x21 and short south/left to doorway (19,3). Switched to main m at T11704 then M off T11705 in safe tunnel, never both off. NW room x12..18,y3..5, coins at (17,4), weapon glyph (13,5), plus south doorway (18,6) not checked. While west on visually clear floor exact hidden pit at (15,3) T11710 caused 5 damage; stopped immediately. No creature in view. Current actual pit anchor, unladen and no new other effect displayed.",
     "D17 cleared north connector from lit eastern middle room: search at (68,9) revealed doorless (68,8), lit reserve M then went N(68,7), W along y7→(56,7), N through (56,6) to NE room. Studded leather (59,3) left. Verified west (55,3) doorway, # x54..53 y3→(53,4) west # to (50,4), bounded search exposed doorless (49,4) to N-middle room. Exact isolated hostile ettin zombie (46,3) baited out and killed from (50,4) T11682 without damage. Current (42,4) 88/88 and no visible monsters. Old lamp M is lit and at 25 fuel ticks T11688, lantern m and other bag lamp off. No observed descent yet.",
@@ -640,7 +641,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original attempt from Rogue D17, preserve known working light and avoid surprise poison; secure actual route to D18 and maintain emergency options.",
-  "next_action": "D17 (17,5) HP85 and normal status, exact red naga in south Rogue doorway (18,6), physical bite 2d4, ranged fire 2d6 SP12 in 3.6.7. Intrinsic fire resistance verified but not blanket item cover; avoid a lined-up shot and never go onto known pit (15,3) or sleep gas (16,4). Clear observed west (16,5) then (15,5) are off-line and help isolate; reassess after one safe sidestep or controlled attack only when solitary with rollback. New e lamp on, m off, M in bag. No sleep or poison resistance implied.",
+  "next_action": "D17 (16,5) HP80/88 after exact naga kill, no visible threat. Regain HP via productive safe local steps or briefly verified stationary search, keep e lamp fuel budget short. Known gas x16,4 and pit x15,3; safe east along y5 to previously observed (17,5),(18,5) then confirm south Rogue '+' at (18,6), possible useful alternate. Corpses optional; hold shop budget safe, no unknown magic or chase. Confirm current light warnings; only one worn/wielded unstructured hazard at a time.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1237,6 +1238,12 @@
       "observed_at": "2026-12-22T02:35:59.980Z",
       "turn": 11718,
       "summary": "Completed eastward pit recovery at T11712 after exact edge-of-pit message, not guessed from time; marked pit ^(15,3). Tested e lamp after exact controlled extraction, turned off m, stowed M only, no burden. At T11717 attractive floor x16,4 unexpectedly triggered sleeping gas, then exact awakening text; no nearby monster observed, no HP harm (natural recovery), exact look matches trap. One checked move to (17,5) verified freedom. Fresh farlook identified red naga x18,6, source 3.6.7 monst.c red naga SP12 AC4 bite2d4 and fire breath2d6; active fire resistance is not blanket inventory protection. No advance after identity."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:36:58.909Z",
+      "turn": 11721,
+      "summary": "G2 red naga identified, sidestepped during doorway approach without entering its unknown area or triggering the known traps. It approached as sole foe at (17,5), known source bite, safe west back line, hero fire resistance. One checked hit and exact one bite 86→80, no breath or item damage. One separately assessed follow-up exact 'You kill the red naga!' at same T11721 (speed action), HP80/88, no visible threat/ailment. Left corpse alone."
     }
   ],
   "model_metadata": {
