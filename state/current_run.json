@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 227,
+  "sequence": 228,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:50:51.462Z",
-  "checkpointed_at": "2026-12-22T00:50:51.462Z",
-  "base_revision": "63947bd0470c7390bc3edd6613f907a5a1caa88d",
+  "observed_at": "2026-12-22T00:54:30.916Z",
+  "checkpointed_at": "2026-12-22T00:54:30.916Z",
+  "base_revision": "7af32941b4e3b4ca5ac4bb9522213851dcc99527",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 14,
-    "turn": 10461,
-    "x": 37,
-    "y": 6
+    "turn": 10595,
+    "x": 7,
+    "y": 3
   },
   "stats": {
     "hp": 79,
@@ -31,8 +31,8 @@
     "power_max": 12,
     "ac": -2,
     "xl": 8,
-    "hunger": "normal; ration T9705 and finished fresh quivering blob corpse T9958, supplies in bag and 9 carrots outside as last inventory",
-    "encumbrance": "unburdened",
+    "hunger": "normal; one ration from bag x eaten T10575, initial rotten-food message but completed, no displayed ailment, hunger cleared; two rations plus 13 apples still in x",
+    "encumbrance": "unburdened after finishing ration; verify live before moving",
     "gold": 111
   },
   "confirmed_protections": [
@@ -455,6 +455,7 @@
     }
   ],
   "map_summary": [
+    "Main D14 T10595 (7,3) exact known ordinary upstairs. Own tame saddled horse (7,4) adjacent after earlier pit self-escape and regrouping, no hostile visible, HP79/79 AC−2 XL8 Pw12/12 HUD111, normal status. Lit oil lamp w flickered T10516 and T10566, reliable remaining duration not yet measured. D13 brass lantern known (4,13) left previously over carrying threshold; alternative old lamp M in x also low earlier. D14 shop still not located (repeat register/cursing confirms only existence); D14 down (5,15) reliable. Safe route back known D13 down (33,17), onward route to D13 brass via regular D13 upstairs room (22,10) and western locked door now open (8,15).",
     "Main D14 T10461 east room (37,6), HP79/79 AC−2 XL8, no condition. Own horse fell into ordinary pit (42,10) at T10417, exact tame/trapped farlook repeated T10440; glyph remains there T10461, alive last sighting. Avoid pit cardinal/diagonal entry and displacing trapped pet. Bounded searches at x43,8/x43,6/x40,6/x37,6 found no new exit. D14 west stair (5,15) safe approach; north spur (7,14) 14 searches no pass. Corridor x10,y18→x12,y18→x12,y19→x13,y19→(14,19) door (checked and opened) links West to same South Room, a shorter return alternative once pet safe. Spur x12,17→x13,17 to x13–18,y16→(18,15): bounded searches no connection. Shop cash register and curses heard twice thereafter, actual shop still unlocated. Scroll VAS CORP BET MANI picked up at (15,19) as i; hypothesis only.",
     "Main D14 T10319 standing on confirmed down (5,15), 79 HP, 111 HUD gold, no status. From up (7,3), (9,3) initially hidden east door found by bounded search at (8,4); correct trap check no discovery, opened with no damage. Corridor x10 y3–18, splits at y9 east in y9 to (16,9) north (16,7), doorless (17,7) into middle room. East exit (22,9) → x23–29,y9 corridor → small east room x31–43 y6..10. Lizard (31,8) killed with 3 separately checked sword attacks, one bite for 2, restored full hp by walking. Corpse left. Middle room south open door (21,10), not (22,10) which is wall. Leads down x21,y11–14 then x23,y14–16 through open | (23,17) to south room. Opened south room east door x24,y18 after trap check; follows y18 to x32 then y17 to x35,17 dead end despite 18 bounded searches. Cash register heard T10293 while back at (21,10), shop location unknown. Direct D14 stairs connection after x10,y18 via # x9–7,y18, doorless (6,18), West Room x2–5 y13–18 then (5,15). West Room also visibly has exits (6,14) and (6,16); unexplored southeast branch x11–13,y18/19. Pet last seen (10,11) at T10313, no known injury/death, not within immediate radius after entering West Room. Find/reverify pet and look for the actual shop before optional descent.",
     "Main D14 T10178 (7,3) exact regular upstairs. HP79/79, AC−2, XL8, Pw12/12, 111 HUD gold, unburdened, no ailment. Landing room x5–8 y3–5, undiscovered exit toward west or south; safe visible frame, no hostile. Own tame saddled horse (8,5), exact farlook, followed.",
@@ -579,7 +580,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Explore the newly revealed southwest D12 passage for preparations and actual down stair; keep verified route back and pet.",
-  "next_action": "G8 protect tame horse. D14 known PIT (42,10), monitor actual farlook from safe floor and avoid stepping on it. 3.6.7 trap.c mintrap gives repeated ordinary monster escape chance; horse weight 1800 makes bodily pulling an unsuitable option. Productive adjacent perimeter search or one known safe preparation action with fresh checks while it can free itself. No descent without pet; verify dark square and safe native save before scheduled handoff.",
+  "next_action": "Prefer restoring dependable portable light before D15; current w has twice flickered. Verify exact horse at (7,4) and G3 before optional up to D13 (33,17), full health + food and verified known rollback. Brass lantern on floor D13 west room (4,13); if retrieving, avoid lingering burden, safely stow harmless gear or switch depleted lamp after checking. If time window ends first, native save and verify Resume in original EU tab.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -900,6 +901,12 @@
       "observed_at": "2026-12-22T00:50:51.462Z",
       "turn": 10461,
       "summary": "Found W/S connector via x14,19 verified door, trapped no proof and opened after one resisted attempt. Own horse rejoined and repeatedly swapped visibly. T10345 when stepping onto unowned VAS CORP BET MANI scroll, horse turned to flee, possible floor scare monster per monmove.c onscary; exact pickup i but no proof of identity/blessing. No reading. T10417 horse suddenly fell into pit at (42,10); halted batch and repeated exact tame trapped farlook T10440, player no harm. Checked north/east walls from safe tiles and held pet in visible room. 3.6.7 trap.c allows random self-freeing and attempts lift use monster weight; 1800 cwt warhorse not relied on for lifting. No shop location established from sounds."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:54:30.916Z",
+      "turn": 10595,
+      "summary": "At T10477 horse confirmed visibly free by exact tame farlook (41,9), pit exact (42,10); no lifting/teleport, normal escape while productive searching and safe movements. Regrouped twice as horse wandered between room and corners, ordinary whistle gives high note but does not teleport. No descent without pet. w 'Your lamp flickers' T10516, T10566. D14 Hungry T10570; in checked safe middle room removed precisely one food ration from x (count selection then exact confirmation; brief Burdened), ate exact F to finish T10575. Exact rotten-food message but no blind/confused state, unencumbered and Hungry cleared. Returned to literal D14 up with own horse adjacent and full health. No further equipment effects inferred."
     }
   ],
   "model_metadata": {
