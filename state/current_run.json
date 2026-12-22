@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 300,
+  "sequence": 301,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T08:07:05.876Z",
-  "checkpointed_at": "2026-12-22T08:07:05.876Z",
-  "base_revision": "aa4b6d598dcbf901a281eb950c8d3ca05712e019",
+  "observed_at": "2026-12-22T08:09:20.171Z",
+  "checkpointed_at": "2026-12-22T08:09:20.171Z",
+  "base_revision": "edc97872ff668bc5b9c84b7d439eaf1d8b36016b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 21,
-    "turn": 12418,
-    "x": 16,
-    "y": 6
+    "turn": 12463,
+    "x": 46,
+    "y": 16
   },
   "stats": {
     "hp": 88,
@@ -680,7 +680,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use new verified safe light resources and teleport control to prepare remaining kit (poison resistance, escape, MR/reflection) and advance toward ascension.",
-  "next_action": "Main D5 (16,6) after exact normal descent. HP88/88, cash135 outer and 117 bagged. Known safe route ordinary D5 down (57,5), check actual open doors (18,6),(23,4),(32,7),(48,4) and all new foes. Seek useful safe resistant corpses and identified healing when found; no poisonous gamble.",
+  "next_action": "Main D6 (46,16) HP88/88, cash135 outer plus117 stowed. Traverse known verified route west to D6 down (22,7), check all new threats. No poison resistance yet; seek safe intrinsic opportunities. Main objective remains ascension, no arbitrary stopping.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1439,6 +1439,12 @@
       "observed_at": "2026-12-22T08:07:05.876Z",
       "turn": 12418,
       "summary": "Main D4 return via previously verified route D4 (35,7) -> actual open door (36,9), northern corridor -> exact open (61,7). One h farlook peaceful hobbit, avoided all occupied squares. Confirmed main down (71,5) T12417, not branch. Actual main D5 (16,6) T12418, HP88/88, no ailment or visible monster. No further input before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:09:20.171Z",
+      "turn": 12463,
+      "summary": "D5 return through known open doors (18,6),(23,4),(32,7),(48,4). T12431 exact dog at (32,8) blocked south corridor. Source 3.6.7 mondata.h L216–28 and dothrow.c L1656–63 domestic dogs may be pacified by food even if not tame/eaten. Threw one carrot down clear line: 'The carrot misses the dog', farlook confirmed peaceful. Recovered carrot at (32,8) v, no food cost, no damage or hostile behavior. Followed verified route to down (57,5), exact staircase, one descent. Actual main D6 (46,16), T12463, HP88/88, normal status, no local hostile. No further input before checkpoint."
     }
   ],
   "model_metadata": {
