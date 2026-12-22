@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 353,
+  "sequence": 354,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T11:04:01.264Z",
-  "checkpointed_at": "2026-12-22T11:04:01.264Z",
-  "base_revision": "cf774e0506fe5017e399267587c90c2ab55b027e",
+  "observed_at": "2026-12-22T11:09:26.176Z",
+  "checkpointed_at": "2026-12-22T11:09:26.176Z",
+  "base_revision": "c07f1572e46093c1f7abaa16581c6781c1c231e1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 21,
-    "turn": 14120,
-    "x": 40,
-    "y": 15
+    "turn": 14244,
+    "x": 16,
+    "y": 6
   },
   "stats": {
     "hp": 72,
@@ -31,7 +31,7 @@
     "power_max": 11,
     "ac": -2,
     "xl": 7,
-    "hunger": "Normal HUD T14087 after newman reset T13825 (source 500–999, exact unknown); last prayer T13605, eligibility must revalidate.",
+    "hunger": "Normal HUD T14244. Old apple T14194–14216 caused rotten food and sleep, 22 world turns, no damage in isolated dead-end. Hungry again T14237, ate one reserve lizard T14240, normal hunger; new fresh lizard recovered T14243, total three. Last prayer T13605, eligibility must revalidate.",
     "encumbrance": "Unencumbered T14087",
     "gold": 0,
     "wisdom": 12
@@ -243,8 +243,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 478,
-          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0."
+          "quantity": 529,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0."
         },
         {
           "appearance": "moonstone ring",
@@ -385,7 +385,7 @@
       "identity": "lizard corpse",
       "buc": null,
       "quantity": 3,
-      "notes": "Full inventory at T8447 confirms two lizard corpses outside bag; reserve at least one for stoning, no direct stone resistance."
+      "notes": "Full inventory at T8447 confirms two lizard corpses outside bag; reserve at least one for stoning, no direct stone resistance. | T14240 consumed one of 3 reserve lizards (2 left); T14243 fresh killed lizard recovered, count3 again."
     },
     {
       "letter": "J",
@@ -512,7 +512,7 @@
       "identity": "orcish dagger",
       "quantity": 1,
       "buc": null,
-      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC.",
+      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile.",
       "wear": "at the ready"
     },
     {
@@ -526,7 +526,7 @@
     {
       "letter": "s",
       "identity": "apple",
-      "quantity": 2,
+      "quantity": 1,
       "buc": null,
       "notes": "T13175 took 5 of 13 apples from bag, T13195 and T13243 consumed 2 rotten; 3 remain outside, 8 bagged. T13317+ third apple consumed, rotten sleep, woke T13337 no harm, still Hungry.",
       "appearance": "apple"
@@ -664,6 +664,7 @@
     }
   ],
   "map_summary": [
+    "D12 genuine shop identified: telepathy T14121 @ (16,13), farlook exact 'peaceful Gliwice', 3 mimics at 11,13/14,13/15,14, eye e17,13, lizard :14,14; T14157 non-Hallu 'You hear the chime of a cash register.' Source 3.6.7 sounds.c tended_shop confirms current shop. Approach unknown but two new secret doors discovered. From down room x25..31,y16–19 searched west/north, hidden door (30,15) revealed T14176, #untrap exact negative, open. New winding corridor north x30,10→x29,10/9→x28,9/8→x25,8→x25,7 west x22,7, hidden north door (22,6) revealed T14220 after safe food delay; checked no traps, opened. NW dark room x18..25/26,y3..5, acid blob at(23,5) avoided, 51 gold acquired/stowed. West door (17,5) checked and opened; lizard plus rope golem fighting each other, controlled retreat and exact ward. Isolated lizard killed one +6 sword strike T14242, recovered dagger e and fresh lizard T14243. Current x16,6 toward south corridor; e(18,7), golem '(18,8) new visible, unknown until farlook; likely previously rope golem but reverify. Shop west at x16,13 still not reached.",
     "D12 T14120 actual up (40,15) full72HP, dog (43,16) prior peaceful, reverify. D11 new alternate east from up room (21,16) via x22,16→x23,15→x25,15 north x25,13→x26,13 north x26,9→x28,9→x28,7→x30,7 x30,6→x31,6. D11 pile (26,10) dagger e at ready recovered, blue and yellowish brown gems left due load. Telepathy T14104 briefly showed c/Q west (11/12,6), e at (37,11), mostly orcish dense group southeastern x63–72,18/19, not engaged; towel off immediately. Brown pudding exact x36,5 blocked east room, bypassed west. Q isolated at x23,6, controlled contact from x24,6 T14118 exact prompt, destination (23,4) staircase down label, T14119 HP71/72, immediately descended. No other foe on arrival except dog.",
     "D11 T14087 native save at ordinary up (21,16); exact `You read: \"Elbereth\"` pre-save, ochre jelly at doorway (22,13) following but three tiles away, no contact, no other actual visible monster. Native launcher exact Logged in as Ensslin and Resume last save [nh367-hdf]. Healed 66→72 on checked searches, took and used two exact enchant weapon scrolls singly; a +6 verified T14086. Lamp off T14087. Bag exact 24 items post consumption, gold478.",
     "D11 native ordinary up (21,16), T14056 HP66/72; D10 actual down (58,18) reached from here T14044. D10 south path x58→x56,y18→x55,y17→x53,y17, mob rapidly pursued from north, two woodland elves farlooked, one extra @ likely but unconfirmed, water nymph turned to flee from exact ward T14051. Elf hit on correct ward, so Elbereth cannot protect versus elves. Retreated x54,17→x55,18→x58,18 and descended; no pursuit visible at landing. D11 ochre jelly last x22,4 via prior D12 return, bypassed south x21,7→x21/22,y10 then x22,13 into lower room. D12 (27,19) through west room x31,17 +31gold stowed, regular east doorway x32,18, north corridor around x33..38,y8, east to x46,8 then south x46..42 via y11 and x42,13 doorway to up (40,15); dog explicitly peaceful. D13 normal up (22,10) from (33,17), no harm.",
@@ -825,6 +826,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D12 hunger cycling with old apples; seek fresh food in confirmed shop, avoid rotten food incapacitation near monsters. Current HP72/72, e and golem ahead, do not assume glyph identity/peacefulness. Source 3.6.7 uhitm.c Free_action prevents floating eye passive paralysis if exact ring worn, verify. Rope golem source SP9 claws1d4×2 and hugs6d1, max14 before weapon/other foes; avoid simultaneous fights. Current D12 secret route verified no traps on doors via #untrap, not guarantee other traps absent.",
     "D11 no need to enter Big Room or crowded southeastern room. Brown pudding remains x35,6 last; Q x23,6 alive; c west unverified species; ochre jelly followed earlier. D12 investigate actual upper east gear, avoid gremlin/fountain crowd and dangerous corpses, evaluate BUC before wearing.",
     "Native save on D11 ordinary up (21,16) T14087 exactly HP72/72, Pw11/11 AC−2 XL7, normal hunger, +6 long sword expert, lamp off, exact dust Elbereth on same tile. Ochre jelly last (22,13) farlook confirmed, slow SP3 but acid/paralysis/bump risk; no other visible foe. D10 actual down (58,18) crowd 3 @/water nymph/orc-captain and more, not safe merely because ward. Do not retry without a new robust bypass plan, use lower-risk D11–D12 item/experience opportunities or investigate controlled teleport resources. This pause is only native safe handoff between authorized automatic episodes; no owner pause.",
     "D10 Big Room retreat blocked by dense live mob incl woodland elves (ignore verified Elbereth), water nymph (explicit fled), orc captain (scimitar), wraith, ants, cockatrices, unidentified orcs incl message poisoned dart pickup. D10 down accurately (58,18), immediate rollback to D11 up (21,16) successful HP66/72; no local foe on D11 arrival. Do not retry unprepared crossing without reliable escape or threat dispersal plan. Ward near D10 (53,17) exact T14049 but left, no protection now. G2/G3 rejected further D10 approach, G8 retreat. Seek local safe prep (known enchant weapon source check, bounded risk) before another attempt.",
@@ -942,7 +944,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D12 known up (40,15), peaceful dog reverify; north route x42,13→x46,y11→x46,9→north room and upper north corridor x36..61,y3. Inspect armor opportunities and safe loot, avoid unknown BUC wear without G4, preserve unencumbered. Do not retry unsafe D10 crowd.",
+  "next_action": "Farlook e(18,7) and '(18,8) before movement; if floating eye confirmed and ring r Free_action worn, isolated kill is safe re passive gaze (uhitm.c). Rope golem confirm exact, isolate at choke or avoid; no blind double combat. Continue shop route south toward actual peaceful Gliwice (16,13), beware mimics; purchase fresh food and identify/upgrade items when available; gold529 bagged.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2019,6 +2021,12 @@
       "observed_at": "2026-12-22T11:04:01.264Z",
       "turn": 14120,
       "summary": "T14088 lamp on, D11 alternate east exit and corridor to (26,10) pile exact orcish dagger e at ready acquired, declined blue gem burden prompt so both gems left. D11 brief towel reconnaissance T14104 sight restored same turn, known distant c/Q, e, dense southeast group. Brown pudding farlook exact (36,5), avoided and retreated west. Q at (21,5) farlook exact, approached x23,6; one isolated controlled search sequence from x24,6 led exact teleport prompt T14118, selected verified stair down (23,4), T14119 exact arrival HP71, descended T14120 D12 up(40,15) HP72, only d(43,16) visible. No gear harm."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T11:09:26.176Z",
+      "turn": 14244,
+      "summary": "D12 dog explicitly peaceful. Towel brief telepathy T14121, exact peaceful Gliwice at(16,13), several mimics; T14157 cash register exact corroborates actual shop (3.6.7 sounds.c shop exists/tended). Giant beetle farlook avoided. SW room targeted bounded search revealed hidden north door (30,15) T14176, verified #untrap negative and opened; winding corridor to x22,7, old apple eaten in safe dead-end T14194→14216 rotten sleep but full HP and no foe on wake. Hidden door (22,6) found T14220, checked/opened. New dark room acid blob bypassed, 51 gold stowed T14226. West door (17,5) trap negative then open; lizard and rope golem seen fighting T14234, retreated to ward (second attempt exact T14236). Hungry T14237, consumed one lizard T14240, hunger normal. Dagger thrown west, then isolated lizard killed T14242, exact fresh corpse + dagger e recovered T14243, dagger at ready. Actual D12 (16,6) T14244 HP72/72, normal hunger and load, e(18,7) and '(18,8) visible, not yet identified. All other gear intact."
     }
   ],
   "model_metadata": {
