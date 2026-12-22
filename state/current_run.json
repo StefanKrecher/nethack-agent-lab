@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 526,
+  "sequence": 527,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:38:37.658Z",
-  "checkpointed_at": "2026-12-22T21:38:37.658Z",
-  "base_revision": "52b325f566d1ce7b78cf4814384685e5329867f1",
+  "observed_at": "2026-12-22T21:39:41.617Z",
+  "checkpointed_at": "2026-12-22T21:39:41.617Z",
+  "base_revision": "4711f48c5b18f095e41336d083b1013a26e5eeb2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 13,
+    "branch": "The Quest",
+    "dungeon_level": 1,
     "max_dungeon_level": 21,
-    "turn": 19955,
-    "x": 66,
-    "y": 18
+    "turn": 19961,
+    "x": 68,
+    "y": 19
   },
   "stats": {
     "hp": 148,
@@ -1779,6 +1779,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T19961 G7: exact portal found D13(61,17), automatically triggered on moving into unknown trap, full HP arrival Home1(68,19), no turn discrepancy. Source dat/Valkyrie.des Home noteleport/hardfloor/icedpools, fixed dry floor paths amidst randomized ice/pools/lava, six fire traps and ten fire ants + giants. At Home use source fixed floor mask + live farlook/visibility; fire resistance does not prevent drowning from melted ice; never cross lava or water. Nearby unknown a/o; assess. Quest.h XL14 and align20 required; actual level14 and recent well-pleased Tyr, leader approval pending.",
     "T19955 G7: new southeast room via Morgue south corridor discovered, no portal yet. Rust monster exact at42,5 T19908; advancing before accounting speed18 let it rust power gloves twice, AC−6→−5. Sword rustproof held and killed one strike; fresh corpse ate T19925, 250 nutrition source no special effect. Future rust monster avoid until ranged/ward or kill without entry, no avoidable erosion. Quest access XL14, pious alignment latest prayer well-pleased; exact portal not yet located. i fresh candle, 7 invocation reserve.",
     "G0 correction: post-consumption frame initially parsed (21,15); subsequent stable AX and posCursor prove actual T19806 D11(22,15), no added turn. Hill orc at25,15 exact farlook. No input after correction except read-only look.",
     "T19806 G7: Big Room ascent D10(58,18) conditional with exact retreat; ordinary W at50,17, cockatrice49,11 and crowd far. Controlled single action waiting at D10 stair, when W adjacent T19802 stepped downstairs before other foes closed. D11 W arrived on up stair, moved off to21,15, two Excalibur blows killed T19805; exact fresh corpse consumed T19806, level14 confirmed. 148/148 HP. Hero no longer on stair, new orc o x24,15 investigate. E projectile fell short D10, not recovered.",
@@ -2042,8 +2043,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Locate D13 actual quest portal; XL14 reached, source 3.6.7 quest.h MIN_QUEST_LEVEL14 MIN_QUEST_ALIGN20 (pious), dat/Valkyrie.des home safe fixed floor maze amidst random ice/lava/pools and fire traps. Enter only on actual portal, stay solid floor, seek Norn; do not enter lava/pools/ice if unsafe. Need stronger MR/reflection and safe route before deeper hazards/titans/goal drawbridges.",
-  "next_action": "D13 x66,18 at new southeast branch, HP148/148 AC−5 XL14, i fresh single candle ON, k exhausted, 7 invocation candles reserved. Explore west x65,18 toward partly revealed new fountain room x60–64; unknown contents/portal, observe and stop for threats. New route from Morgue exit (56,8) south56,9→59,9→59,12→67,12→67,14→66,15..18, can reverse. First room north corridor dead end29,6 no hidden after10 searches, start and middle room largely covered no portal. Continue methodical new areas.",
+  "objective": "Complete Valkyrie Quest after XL14. Actual Home1 portal reached, fixed floor path only, no ice/lava/pool exposure; obtain authorization from Norn. Do not approach Titan without reliable magic defense; no attacking peaceful guardians. Secure safe exit and consider food/loot before fillers.",
+  "next_action": "Home1 portal arrival (68,19), T19961 HP148/148 AC−5 XL14. D13 portal exact (61,17), automatic on step. 3.6.7 dat/Valkyrie.des fixed layout map offset +2,+2 verified by source portal(66,17)→actual(68,19) and fountain(53,2)→actual(55,4). Nearby a65,19 distance3, o72,19 distance4, o64,18 dist4, others farther. Identify each; stay fixed '.' path verified from actual map and source (ice uses ambiguous '.' too). Fire resistance present; no levitation active. No untested lava/ice/pool stepping. Need Norn at source35,10→37,12, locked east door source43,10→45,12. Verify path and guards. i candle lit, Home lit; snuff when safe.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4158,6 +4159,12 @@
       "observed_at": "2026-12-22T21:38:37.658Z",
       "turn": 19955,
       "summary": "T19841 D13 returned with XL14. First room north corridor x26–29 y6 discovered dead end; ten checked searches no trap/door. North-room mostly covered. Orc mummy slain; rust monster twice eroded power gloves and AC worsened to−5, no HP harm; rustproof Excalibur kill and verified fresh corpse consumed T19925. k expired, i lit last spare, seven bagged. From Morgue south exit x56,8 uncovered corridor east to59,9 south59,12 east67,12 south67,14 SW66,15..18. New fountain room west, current x66,18 full HP148, normal hunger/load."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:39:41.617Z",
+      "turn": 19961,
+      "summary": "New D13 southeast fountain room at x60–64 y17–19 reached, x60,17 stale inscription; step east61,17 explicit activated magic portal, story Shrine of Destiny/Norn. Actual Home1 at (68,19), HP148/148 Pw37/37 AC−5 XL14 no ailments/hunger, nearby a65,19 and o72,19/64,18, no adjacent foe. Quest source exact map offset confirmed by portal and fountain."
     }
   ],
   "model_metadata": {
