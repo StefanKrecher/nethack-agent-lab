@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 297,
+  "sequence": 298,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T08:03:12.632Z",
-  "checkpointed_at": "2026-12-22T08:03:12.632Z",
-  "base_revision": "f01b4dd1780b8352ef324fa758ddd64efc440c07",
+  "observed_at": "2026-12-22T08:04:26.515Z",
+  "checkpointed_at": "2026-12-22T08:04:26.515Z",
+  "base_revision": "ea9061a9d82d7c58d129e3bccf9f11ca719f9d3b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 6,
+    "dungeon_level": 5,
     "max_dungeon_level": 21,
-    "turn": 12304,
-    "x": 37,
-    "y": 6
+    "turn": 12335,
+    "x": 75,
+    "y": 12
   },
   "stats": {
     "hp": 88,
@@ -616,6 +616,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Mine2 T12317 gnome triggered land mine and fell into fresh pit, location not positively mapped (possible far west). No harm; safely bypassed via x22 corridor and row18, avoid revisiting uncertain former floor until reverified.",
     "Formerly cursed G light now verified effect of remove curse while wielded, no cursed prefix at T12258 and all 14 charges retained. If BUC uncertainty persists, reconfirm at altar before zapping; don't repeat old catastrophic explosive-wand assumption. No unknown items bought. Gold 135 loose, 117 bagged.",
     "Golem class glyph apostrophe was omitted from old parser, detected by exact attack message at T12226 and farlook (47,16). Add punctuation monster classes, e.g. apostrophe, and verify all map symbols before input. Rock mole in town actually damaged terrain; former wall/hall assumptions must be checked, not reused blindly.",
     "Light bottleneck materially improved: new o lantern verified on/off, five spare candles outside bag. No tested exact fuel count; use only in darkness. Old m empty sold for 6, e newly candles not old dropped lamp. Avoid unnecessary cursed wand use. Current shop no debt, BUC on new light unknown.",
@@ -679,7 +680,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use new verified safe light resources and teleport control to prepare remaining kit (poison resistance, escape, MR/reflection) and advance toward ascension.",
-  "next_action": "Mine2 D6 at (37,6), HP88/88, cash135 outer plus117 stowed. G(38,8),(38,13) visible; identify before moving. Return to Mine1 via mapped row18 bypass of gas trap x15,19 and actual up (12,19), then main D4. Minetown preparations complete; seek poison/escape and progression to main branch, avoid rushing dangerous D19+ areas. Light available from o/E reserve and previously entflucht G.",
+  "next_action": "Mine1 D5 at (75,12), HP88/88, cash135 outer plus117 stowed. h(73,5) unclassified as of restore, farlook before movement. Known west route avoiding (61,7) and yellow mold at (61,6), then southern route to up (34,14). Preserve light and both rings. No contact with peaceful inhabitants; avoid all newly identified traps.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1420,6 +1421,12 @@
       "observed_at": "2026-12-22T08:03:12.632Z",
       "turn": 12304,
       "summary": "Left Annootok with no extra purchases; statue a43,7 left. Chose not to buy banded armor despite weight benefit (same base AC and MC, iron rust), no known higher-priority stock. Methodical northern then western Minetown route: checked each floor step and newly visible G/h/@ by farlook, all peaceful; old green mold left untouched. Reached actual Minetown up (9,14), full HP, exact staircase, one up. Actual Mine2 D6 (37,6), T12304, HP88/88, no ailment, two G visible (38,8),(38,13). No further input before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:04:26.515Z",
+      "turn": 12335,
+      "summary": "Mine2 return from (37,6), checked all new glyphs by farlook, peaceful gnomes; T12317 exact landmine blast and gnome fell into pit while hero at (25,8), HP88, prior floor geometry reevaluated. No actual known pit tile claimed; chose east-of-glyphs x22 corridor and row18 (avoids x15,19 sleeping gas). Reached (12,19) T12334, exact up and one ascent. Actual Mine1 D5 (75,12), T12335, full HP88, no condition, h(73,5) distant and not yet classified. No further input before checkpoint."
     }
   ],
   "model_metadata": {
