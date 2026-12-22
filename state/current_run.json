@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 364,
+  "sequence": 365,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T11:51:18.053Z",
-  "checkpointed_at": "2026-12-22T11:51:18.053Z",
-  "base_revision": "c41837da0f7fdb4fd6404b2bc4fe2f75e1d3aacf",
+  "status": "paused",
+  "observed_at": "2026-12-22T11:56:14.375Z",
+  "checkpointed_at": "2026-12-22T11:56:14.375Z",
+  "base_revision": "9abfc7120bc64a27fdcfab54fb9c8e7e6ca0f7c3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,21 +18,21 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 13,
+    "dungeon_level": 11,
     "max_dungeon_level": 21,
-    "turn": 14675,
-    "x": 33,
-    "y": 17
+    "turn": 14763,
+    "x": 21,
+    "y": 16
   },
   "stats": {
-    "hp": 91,
+    "hp": 88,
     "hp_max": 91,
     "power": 15,
     "power_max": 15,
     "ac": -4,
     "xl": 8,
-    "hunger": "Normal HUD T14619, fresh gray unicorn corpse 300 nutrition completely eaten; no poison resistance message.",
-    "encumbrance": "Unencumbered T14629–14675",
+    "hunger": "Satiated T14756–14763; exact fresh forest centaur corpse 600 nutrition consumed, after prior unicorn 300 nutrition. St16 explicitly observed after exercising at T14756; no further food until hunger returns.",
+    "encumbrance": "Unencumbered T14722–14763",
     "gold": 0,
     "wisdom": 13
   },
@@ -246,8 +246,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 386,
-          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0. | T14301 removed exactly133, T14302 paid exactly133 for extra healing; total396 bagged, $0. | T14550 withdrew100, paid10 to recover thrown dagger/knife in bookstore (5 each), T14558 stowed90; 386 total."
+          "quantity": 426,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0. T13625 stored exact D16 +31, previous283=314 bagged. T13690 stored exact133 D17; 314+133=447 bagged. | T14009 exact +31 bagged from D12 (31,17), total478, HUD0. | T14226 exact +51 from newly found D12 northwestern dark room (23,3); total529, HUD0. | T14301 removed exactly133, T14302 paid exactly133 for extra healing; total396 bagged, $0. | T14550 withdrew100, paid10 to recover thrown dagger/knife in bookstore (5 each), T14558 stowed90; 386 total. | T14720 exact +40 gold stowed from D12 forest centaur, total426."
         },
         {
           "appearance": "moonstone ring",
@@ -390,6 +390,18 @@
           "quantity": 2,
           "buc": null,
           "notes": "T14623 exact partial stash to keep total carrying weight manageable; 2 outside, 2 inside."
+        },
+        {
+          "identity": "slime mold",
+          "quantity": 1,
+          "buc": null,
+          "notes": "T14719 picked up from centaur loot, T14721 stowed, age uncertain."
+        },
+        {
+          "identity": "carrot",
+          "quantity": 1,
+          "buc": null,
+          "notes": "T14722 old exterior carrot stowed to restore unencumbered; food age uncertain."
         }
       ]
     },
@@ -477,11 +489,12 @@
       "prior_letter": "u"
     },
     {
-      "letter": "v",
+      "letter": null,
       "identity": "carrot",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots. T12663 one of five carrots thrown at large cat; exact miss, cat farlook peaceful. Carrot floor not retrieved, now 4 by direct counted depletion pending inventory confirmation. T12668 inventory confirmed exactly 4 carrots. T12688 one eaten, exact rotten food and light headed, confusion ended T12693, direct T12695 inventory 3. T12887 one carrot thrown NE at actual dog, exact miss/farlook peaceful. Not recovered; 2 by counted depletion pending next inventory. T12888 recovered exact carrot thrown to peaceful dog; 3 by verified pickup/depletion. T13257 and T13338 consumed two rotten carrots, Conf cleared T13259 and T13344; one remains."
+      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots. T12663 one of five carrots thrown at large cat; exact miss, cat farlook peaceful. Carrot floor not retrieved, now 4 by direct counted depletion pending inventory confirmation. T12668 inventory confirmed exactly 4 carrots. T12688 one eaten, exact rotten food and light headed, confusion ended T12693, direct T12695 inventory 3. T12887 one carrot thrown NE at actual dog, exact miss/farlook peaceful. Not recovered; 2 by counted depletion pending next inventory. T12888 recovered exact carrot thrown to peaceful dog; 3 by verified pickup/depletion. T13257 and T13338 consumed two rotten carrots, Conf cleared T13259 and T13344; one remains. | T14722 bagged last carrot.",
+      "prior_letter": "v"
     },
     {
       "letter": "G",
@@ -539,8 +552,8 @@
       "identity": "orcish dagger",
       "quantity": 1,
       "buc": null,
-      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead. | T14393 and T14425 controlled throw; exact recovered T14399/T14432. | T14502 recovered dagger after succubus throw; at ready. | T14551 re-purchased for5 from shop after bee dagger throw; paid and directly verified. | T14572 recovered after ranged unicorn hit earlier; killed hobgoblin with dagger and recovered T14577. T14594 thrown NW at succubus, game confirmed hit, dagger now on floor x61,5 adjacent on observed map. Slot e was ornamental cope now bagged. | T14621 recovered, initially burdened; T14623 stowed 2 lizards, restored normal load.",
-      "wear": null,
+      "notes": "T14095 pickup D11 (26,10) exact e at the ready; gems declined when blue gem would cause load. Useful steel projectile, do not wield unknown BUC. | T14240 fired at lizard, T14243 exact e at the ready recovered from same corpse pile. | T14369 hit ape, exact recovered e T14391; knife now ready instead. | T14393 and T14425 controlled throw; exact recovered T14399/T14432. | T14502 recovered dagger after succubus throw; at ready. | T14551 re-purchased for5 from shop after bee dagger throw; paid and directly verified. | T14572 recovered after ranged unicorn hit earlier; killed hobgoblin with dagger and recovered T14577. T14594 thrown NW at succubus, game confirmed hit, dagger now on floor x61,5 adjacent on observed map. Slot e was ornamental cope now bagged. | T14621 recovered, initially burdened; T14623 stowed 2 lizards, restored normal load. | D12 T14689 throw hit wererat, thrown back at hero and missed, recovered T14695, at ready.",
+      "wear": "at ready",
       "prior_letter": "e"
     },
     {
@@ -610,8 +623,8 @@
       "appearance": "knife",
       "buc": null,
       "quantity": 1,
-      "notes": "T13488 picked exact knife at D15 (51,10). T13619 threw knife hit cockatrice; T13622 select only knife from corpse pile, exact u at the ready, corpse untouched. | T14369 thrown at ape, T14391 exact picked up u at ready. | T14392 and T14426 controlled throw, exact retrieved T14400/T14432, now at ready. | T14470 acid blob corroded knife, retrieved T14476; thrown at succubus and recovered T14503. | T14551 re-purchased for5 from shop after thrown knife landed on shop floor; directly verified.",
-      "wear": "at ready",
+      "notes": "T13488 picked exact knife at D15 (51,10). T13619 threw knife hit cockatrice; T13622 select only knife from corpse pile, exact u at the ready, corpse untouched. | T14369 thrown at ape, T14391 exact picked up u at ready. | T14392 and T14426 controlled throw, exact retrieved T14400/T14432, now at ready. | T14470 acid blob corroded knife, retrieved T14476; thrown at succubus and recovered T14503. | T14551 re-purchased for5 from shop after thrown knife landed on shop floor; directly verified. | T14690 hit wererat, recovered T14698. No longer at ready; dagger e ready.",
+      "wear": null,
       "erosion": "corroded"
     },
     {
@@ -734,6 +747,7 @@
     }
   ],
   "map_summary": [
+    "D13 safe transit from down(33,17) through x32,18, x30,18 north x30,17→x26,14–10→x25,10→x22,10 up; peaceful gnome left. D12 T14687 down(27,19) wererat human farlook @32,18, two projectiles then two checked sword blows killed T14693 without harm or transformation; both projectiles recovered. D12 north route x32,18→x33,16→x34,15–13→x35,12→x36,11→x37,10–8→x46,8→x46,10→x43,11. Forest centaur isolated, peaceful dog avoided, two strikes killed T14718 HP84/91. Loot on x42,12 includes cursed lance/sword and standard armor, not collected; +40 gold, slime mold bagged and carrot stowed. Fresh corpse consumed T14756 health91 and St16, Satiated. Exact open vertical door x42,13 and x42,14→x40,15 up. D11 T14759 landed x23,4 with isolated Q(23,5); three single search actions HP90 after hit, prompt T14761, exact cursor to x21,16 actual T14762 HP88/91. Exact Elbereth and up stair read T14763; native save confirmed same EU signed-in Ensslin and Resume last save nh367-hdf.",
     "D13 ordinary down (33,17), exact T14675 arrival HP91/91 AC-4; Norn pleading, no visible foe. D14 return all routes verified via x60,5 south-west to x51,9 scare scroll left intact→west x45,9 then x45,10 west x44,10→x43,10 bypass pit via x43,9 x42,8 x41,7 then north room row7 and x31,9→x30–22 y9→x17,7→x16,7 south→x10,9→x10,3→D14 up x7,3. Peaceful gnome king verified. D13 known route to up (22,10) via x32,18 x31,18/17→x30,17 x29,16 x28,15 x27,15 x26,y14..10 x25,10 west.",
     "D14 full east transit T14542: central north path around pit (42,10), ward (45,9), possible scare monster scroll VAS CORP BET MANI remains FLOOR x51,9 (succubus and hobgoblin turned to flee upon stepping, no inscription, not identified by game, do not pick until verified reason). Succubus and hobgoblin evaded, gray unicorn hostile miss at displaced image, cornered route out east x63,6 down x63→64,12 to x64,16→x67,16→x71,15→x72,15→73,15 north x73,8 west x70,8 north x70,4. Statue of floating eye at (70,14) exact farlook. Lizard corpse recovered at (69,15). Glenbeigh peaceful shopkeeper verified; three killer bees block optional trade.",
     "D14 ordinary up (7,3) T14451 exact native save after return from discovered D12 shop. D12 blocking acid blob (18,12) took dagger/knife hits, gem missed; sheath +6 sword then one barehanded punch destroyed T14396 no HP/armor loss. Sword +6 exactly re-equipped T14397, all dagger/gem/knife recovered. Secret route retraced via x18,7→x16,7→x16,5→west door (17,5)→x22,5→x22,6 door→x22,7 east winding path→x30,10–14. Isolated giant beetle in south secret corridor: dagger hit, knife missed, three checked sword strikes killed T14428 no damage. Picked single corpse accidentally via comma, immediately dropped (30,14) T14430 without eating; recovered both projectiles separately (30,15) T14432. Avoided distant @ (33,18), down(27,19) T14435 with lamp dim warning. D13 peaceful gnome exact and known east corridor to down(33,17), T14449 D14 up(7,3) full77. D14 distant e(70,14) old actual farlook statue floating eye, reverify if approaching. T14450 lamp off, exact dust Elbereth T14451, native save rather than owner pause; same Ensslin EU launcher exact Resume last save nh367-hdf.",
@@ -901,6 +915,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T14763 native saved on D11 ordinary up 21,16 HP88/91, XL8 AC-4 St16 Satiated, no visible hostile. No poison/stone/MR/reflection or self-initiated teleport. New noncursed +0 invisibility cloak bagged affords tactical option versus monsters lacking SEE_INVIS but not reliable against adjacency or area effects; wearing removes @ on terminal, so verify visible UI cursor on safe D11 before using in dangerous level. At D10 previous dense crowds, elves ignore Elbereth, reliable rollback mandatory; no blind retry. Source monst.c orc captain, water nymph, wraith, soldier ant, cockatrice lack M1_SEE_INVIS but can still guess/attack or apply passive/hazards; do not infer universal safety. G2/G3/G7 explicit before entry. Horn unknown BUC, not safe cure until verified.",
     "D13 returned from D14 upstairs T14675 full91/91; normal sight/hunger, no visible creatures. D14 succubus alive avoided, gray unicorn/hobgoblin killed. New optional cloak invisibility can help Big Room, but prior @-based parser fails, adapt cursor-based verified location and do not assume invisible vs all monsters. Before Big Room renewed G3/G7 assessment: crowd, no poison, no self-teleport, use cloak only if safe route/see-invis knowledge and cursor verified. Horn BUC uncertain; safe BUC/identify needed.",
     "Gray unicorn slain T14597 in controlled fight after range hit and 3 sword blows; HP briefly68/86, succubus entered and ward verified; quaff extra healing T14593 HP91/91. Unicorn horn acquired h and ornamental cope bagged; corpse consumed T14619, no poison resistance message; normal hunger. Remaining succubus at53,10, avoid close. Dagger floor 61,5; recover and then evaluate cloak at safe ward. Current ward exact last read T14601, verify again. Cannot assert installed MR from appearance or untested cloak. G4 bounded test alternative: all possible un-IDed shuffled cloak types have useful properties but cursed item can lock, may have negative enchant; if risk unacceptable keep bagged until altar or identify.",
     "T14547 killed third bee at narrow door using +6 sword, no HP/poison, no additional bees visible. Peaceful gnomish wizard and Glenbeigh confirmed. Purchases paid; all three bee corpses not consumed. TEMOV base100 remains unknown, no risky blind read. Shop no identify or new armor. Current no local hostile. Safe return route to x70,4 via x72,4 and x71,4; never bump peaceful shopkeeper. Consider gray unicorn horn and potential safe poison resistance only isolated with verified terrain/escape; source confirmed high speed24 and 1d12+1d6, no poison, maximum two attacks per round. Do not pursuit herd or risk multiple enemies.",
@@ -998,6 +1013,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D11 regular up (21,16) exact T14763 native save: fourth controlled quantum teleport T14761–62 from identified Q at down (23,4), exact cursor x21,16 on observed '<', actual arrival HP88/91. D10 down (58,18) known preceding, immediate rollback D11 if unsafe; G3/G7 D10 entry not yet approved by evidence. Optional noncursed invisibility cloak could alter enemies' tracking, not guarantee escape or immunity; confirm actual cursor and source-visible monster capabilities on safe D11 tiles first.",
     "D17 controlled teleport from actual isolated quantum mechanic via worn p again demonstrated T13927. Not self-initiated nor guaranteed; only consider when isolated and conservative health/movement margin, stop at failed damaging contact or new threat. D17 up (9,17) reverses to D16 down (59,6) verified.",
     "D14 actual up(7,3) ⇄ D13 down(33,17) verified T12924–25. Current room has east doorway (9,3) and previously mapped west/down route via x10 corridor to D14 ordinary down (5,15). New local threat-free observation only; distant e70,14 unknown, reverify. Native save safe with full HP, no further inputs.",
     "D13 (22,10) actual normal up to D12 known down(27,19); D12 adjacent room was clear, dust not protective. Previously confirmed D13 normal down(33,17), exact route via east x25/26,y10, south y11–15 then x29,15→down room, use fresh observations. No quest at XL9.",
@@ -1028,7 +1044,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D13 toward up (22,10), then D12/D11, seek safe preparation for strategic return toward Minetown/BUC and equipment. No D10 Big Room entry until new invisibility-based route/control and danger plan validated. Do not lose current character.",
+  "next_action": "Authorized continuation: restore exact Attempt24 T14763 D11(21,16), native save. Validate current checkpoint/CI. Develop/test cursor-based observation with newly confirmed noncursed cloak of invisibility on safe D11 room and verify ability to remove/re-wear displacement; analyze D10 Big Room known route and actual threats, only attempt if G2/G3/G7 pass with immediate rollback and tactical alternatives. Aim return toward Minetown neutral altar for BUC/identify and safe poison resistance; assess Sokoban history and possible remaining reward. If new plan insufficient seek other resource options. Never automatically enter D10 while unprepared.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2171,6 +2187,12 @@
       "observed_at": "2026-12-22T11:51:18.053Z",
       "turn": 14675,
       "summary": "T14621 dagger retrieved and T14623 exactly two lizards stowed (2 ready). Cloak j extraction and exact safe test: T14627 wear gave invisibility, T14628 removed +0 noncursed, T14629 displacement restored and invisibility bagged. AC-4, no burden. Crossed east room avoiding succubus, stepped onto old scare monster scroll (not collected); traversed central room avoiding pit, peaceful gnome king and old acid corpse. Up at D14(7,3) T14674, actual D13(33,17) T14675, HP91/91 Pw15/15 XL8 AC-4, normal sight/hunger, no local glyph. No poison resistance acquired."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T11:56:14.375Z",
+      "turn": 14763,
+      "summary": "D12 isolated human wererat T14687, two ranged hits; missed dagger throw back; two sword hits killed T14693, no disease/damage. Both weapons recovered. Forest centaur T14716 cursed lance, separated peaceful dog, two attacks killed T14718 HP84/91. 40 gold and slime mold acquired, stowed; old carrot stowed unburdened T14722. Fresh 600-nutrition corpse eaten T14723–14756 from exact ward, HP91, St16 from exercise, Satiated, no condition. D11 T14759 arrival x23,4, Q exact, searched individually three times, control prompt T14761, selected observed staircase coordinate x21,16 and exact actual landing T14762 HP88/91. T14763 exact up and dust Elbereth; native save approved via exact prompt, signed-in same Ensslin EU launcher Resume last save [nh367-hdf]. No turn after save. Lamp was OFF throughout. Scheduled operational handoff not owner pause."
     }
   ],
   "model_metadata": {
