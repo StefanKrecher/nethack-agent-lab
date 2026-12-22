@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 243,
+  "sequence": 244,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:33:23.864Z",
-  "checkpointed_at": "2026-12-22T01:33:23.864Z",
-  "base_revision": "62e887ae9391ccb073e4656ed2e0fb5999b30c6e",
+  "observed_at": "2026-12-22T01:35:16.232Z",
+  "checkpointed_at": "2026-12-22T01:35:16.232Z",
+  "base_revision": "e5cbbf5855f4a2893e7209d6b73f70934916dcf6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 15,
-    "turn": 11138,
+    "turn": 11154,
     "x": 70,
     "y": 8
   },
@@ -33,12 +33,13 @@
     "xl": 9,
     "hunger": "normal; second ration extracted and finished T10985; one ration plus 13 apples remain in bag, eight carrots carried as last known",
     "encumbrance": "unburdened confirmed after ration",
-    "gold": 125
+    "gold": 98
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie); other resistances not verified.",
     "Intrinsic telepathy gained from verified fresh floating eye corpse T2945; message: You feel a strange mental acuity. In ordinary 3.6.7 intrinsic-only mode exploit this as information when blind, not passive protection from monsters while sighted.",
-    "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message."
+    "Intrinsic speed verified at XL7 T5804 ('You feel quick!'); a player action may complete without an increase in displayed T; verify actual position, map and message.",
+    "Uncursed ring of free action r confirmed worn left T11154. Provides Free Action; not blanket status immunity."
   ],
   "hypotheses": [
     "The known slow monster wand has unknown remaining charges and BUC. Do not count it as a guaranteed escape.",
@@ -112,12 +113,13 @@
     },
     {
       "letter": "r",
-      "identity": "twisted ring (appearance only, identity and BUC unknown)",
+      "identity": "ring of free action",
       "buc": "uncursed",
       "quantity": 1,
       "shop_offer": 75,
       "inferred_base_price": 200,
-      "notes": "T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered."
+      "notes": "T11153 explicit identify, T11154 exact worn on left. Protection versus paralysis and free-action effects, not reflection, poison resistance, stunning or physical damage.",
+      "wear": "on left hand"
     },
     {
       "letter": "t",
@@ -304,16 +306,6 @@
       "notes": "T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered."
     },
     {
-      "letter": "O",
-      "appearance": "MAPIRO MAHAMA DIROMAT",
-      "identity": "scroll of confuse monster",
-      "buc": "blessed",
-      "quantity": 1,
-      "shop_offer": 38,
-      "inferred_base_price": 100,
-      "notes": "T11138 actual identify. Consider source-verified preparation before an isolated, non-resistant foe, not as immediate escape after taking damage."
-    },
-    {
       "letter": "k",
       "identity": null,
       "appearance": "XOR OTA",
@@ -441,9 +433,15 @@
       "appearance": "MAPIRO MAHAMA DIROMAT",
       "identity": "scroll of confuse monster",
       "evidence": "T11138 actual identify exact blessed scroll of confuse monster."
+    },
+    {
+      "appearance": "twisted ring",
+      "identity": "ring of free action",
+      "evidence": "T11153 identify, T11154 explicitly equipped left; no unverified immunity assumed."
     }
   ],
   "map_summary": [
+    "D14 (70,8) no visible hostile, HP88/88 Pw16/16 XL9 AC−2, 98 HUD gold. Second exact scroll of identify (ZLORFIK) bought at (73,5) for 27, T11147 verified paid. Used safely outside at T11153, identified uncursed ring of free action r and put on left hand T11154. Blessed confuse monster O consumed T11139 at safe corridor, exact brilliant red hands, temporary count 2–9 qualifying nonlethal hits per 3.6.7 read.c; no count inferred, gloves/health unchanged. Source u_init.c uses role PM_VALKYRIE and monst.c S_HUMAN for unpolymorphed hero even if dwarf race, so observed right effect. All purchases paid; no shop debt.",
     "Main D14 bookstore: additional two small mimics (76,4),(74,6) were killed; second raised Ensslin to XL9, HP88/88 Pw16/16. East row known enchant weapon scrolls (75,3) and (76,5) 80 each, both left; LOREM IPSUM 67/89 consistent same base50; VAS CORP BET MANI (75,6) 133 and exact nearby peaceful gnome turned to flee again, reinforcing floor scare effect of same appearance in inventory i but not BUC. Bought one ZLORFIK labeled scroll from (74,5) for 36, exact confirmation, gold161→125. No debt. D14 current (70,8), safe corridor and known statue (70,14) only nearby glyph outside combat radius.",
     "Native save T11113 D14 (70,8), 79/79 HP, unburdened, no ailment, 161 loose gold plus last-known 94 in bag, brass lantern m fine. No visible hostile within 5 at save (distant e(70,14) is a statue of a floating eye, not a monster). Original Hardfought EU browser returned to signed-in Ensslin with r) Resume last save [nh367-hdf]. No turn after save. Same Attempt 24, maximum D15, original horse confirmed dead. D14 east half now truly accessible: med room x31..43 y6..10, pit (42,10); secret door (44,10) found from (43,10), untrap no trigger and opened. Corridor (45,10)→(46,9)→(50,9)→(51,9) doorway, E room x52–61 y5..10 exit (62,6). Water elemental lured around room to known pit (42,10), exact T11053 pit fall, not dead. Door closure resisted and remained open, don't rely on pet/ward/pit state on return. Exit (62,6)→(63,6–11), (64,11–16),(65,16),(66,16), room x67..71,y14..17, 19 gold at (68,16). Avoid statue (70,14), brilliant blue potion x71,15 left untouched, door (72,15) untrap no trap observed/opened. Corridor through x73,15 to x73,8 then west to x70,8 and north x70,4, open doorway (71,4) of Glenbeigh's second-hand bookstore, exact greeting T11096. Shopkeeper peaceful Glenbeigh, observed peaceful gnomish wizard on first farlook, mage later crackled without player harm. Shop scroll DAIYEN FOOELS 267 zorkmids x73,3, not bought. Two mimics among merchandise: small (73,6), giant (72,6) with confirmed sticky grab. Both were explicitly killed by single checked sword blows without injury, no merchandise acquired/damaged and no bill triggered on exit. Other mimic risk remains; don't assume tile glyph is stock. No verified identification scroll purchased.",
     "Main D14 (5,15) safe withdrawal at T10962, HP79/79, 142 loose gold, Hungry only, no visible enemy within 9 on arrival. D15 original west boulder (58,9) moved with controlled checks west to (50,9), remained stationary there at withdrawal, opening true side exit (51,10) and lower connection. D15 tame saddled warhorse explicitly killed by two claws of identified giant zombie at T10953, near (51,9); no other pet currently confirmed. D15 western pursuit giant zombie last (58,9) T10960, unidentified feline f last (54,9), did not appear on D14 landing. Don't assume dead or safely absent on return. Giant zombie vulnerable only via physical verified resources, 3.6.7 monst.c: speed8, two 2d8, mindless so telepathy cannot detect it. Further west had multiple orcs and unknown creatures in telepathy; one lizard and two distinct hill orcs confirmed killed with no player damage, cat species unknown. Possible healing clue Ruby potion 'looks better' after orc quaff; not obtained or formally identified.",
@@ -582,7 +580,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "D14 (70,8), 88HP, 125 gold, controlled. Cursed light wand G not useful; never zap until verified uncursed. Blessed confuse monster O is confirmed; cache it until appropriate. Inspect last unpriced bookstore scroll at (73,5) if actual opportunity, budget 125 plus prior stowed gold, avoid mimics, then pursue safe resistance/escape/armor. Consider known owned VAS floor clue but not blind reading. No goal to stockpile optional items.",
+  "next_action": "D14 now has verified Free Action and confirmed combat preparation. Avoid equating this with protection from physical attacks, poison, or stoning. Plan controlled return toward known D15 if routes clear. D14 water elemental last pit (42,10) not dead, bypass or retreat, never melee without verified recovery. Inspect alternative actual exits before entering D15 crowded barracks; do not fight bare-handed or depend on an empty wand. D15 north tactical route and real stairs known; additional shop inventory mostly assessed, book + (74,3) unknown; no need to buy arbitrary scrolls.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -999,6 +997,12 @@
       "observed_at": "2026-12-22T01:33:23.864Z",
       "turn": 11138,
       "summary": "From verified safe D14 corridor read paid ZLORFIK; exact 'This is an identify scroll.' Via two actual inventory selections identified G cursed wand of light (0:14) and O blessed scroll of confuse monster. Identify consumed; no other item used. The earlier G4 rejection was materially correct: confirmed curse and 14 charges, engrave/zap charge-before-backfire can reach 15d6=90 > current 88. No assumed new resistance or escape. Player 88/88 without condition."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:35:16.232Z",
+      "turn": 11154,
+      "summary": "T11139 source-backed blessed confuse monster O read in safe place, exact brilliant red hands (primed, not an already confused foe). T11146 found second exact identify scroll, paid 27 T11147 (125→98), safely exited and read T11153; selected r, exact 'an uncursed ring of free action.' Put r on left at T11154, verified inventory message. No harm, no debts, player not confused. No new ring assumption or use of cursed wand."
     }
   ],
   "model_metadata": {
