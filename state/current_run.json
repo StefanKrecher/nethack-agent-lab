@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 404,
+  "sequence": 405,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T15:22:23.826Z",
-  "checkpointed_at": "2026-12-22T15:22:23.826Z",
-  "base_revision": "c7978066bfda2f4b1edaacb8415d4b9abc481bdd",
+  "observed_at": "2026-12-22T15:23:19.425Z",
+  "checkpointed_at": "2026-12-22T15:23:19.425Z",
+  "base_revision": "eab72ee9cbb9dbbdf0b52f328662229076cf7f0a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 14,
+    "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 16365,
-    "x": 5,
-    "y": 15
+    "turn": 16384,
+    "x": 33,
+    "y": 17
   },
   "stats": {
     "hp": 106,
@@ -31,8 +31,8 @@
     "power_max": 18,
     "ac": -4,
     "xl": 9,
-    "hunger": "Normal T16365",
-    "encumbrance": "Unencumbered T16365",
+    "hunger": "Normal T16384",
+    "encumbrance": "Unencumbered T16384",
     "gold": 0,
     "wisdom": 13
   },
@@ -914,6 +914,7 @@
     }
   ],
   "map_summary": [
+    "D14 T16365–84: safe west from down(5,15)→(5,16),(6,16) east # to x10,16 via x7..9, north x10 y15..3 through west open door(9,3)→(8,3),(7,3) up. No hostile contact; old distant e(70,14) left. Exact ward and climb T16383. D13 arrived(33,17) T16384 full HP106 AC−4, exact 'You again sense the Norn pleading for help.' No local visible foe. XL9 still below normal quest minimum14; no quest entry.",
     "D15 T16318–65: leocrotta exact (41,6), immediate exact Elbereth and flight, moved away via(42,4),(41,4),(40,5..9)→(42,9..12), no battle. Along east y12 Hungry T16332; backtracked to known south room (42,14) behind bend, exact ward, extracted slime mold m T16340, consumed T16341, rotten-food Conf only, two checked horn uses cured T16342, normal hunger, no damage. Retraced to(42,12) then east x50,12, NE(51,11), north via(51,10) orc helm/past(51,9) saddle left. Invisible I(49,9) behind boulder not touched, leocrotta distant/fleeing. East x52..60,y9→NE(61,8)→(61,7) diagonal(62,6), bypass chest (61,6) untouched. Exact ward after rewrite, climb T16364. D14 arrival (5,15) T16365 full HP106 AC−4, no near hostile; visible e(70,14) historical statue, not needed.",
     "D16 T16302–18 direct south shortcut from down(59,6): x59,y7..12→(58,12) south to room doorway(58,17)→(58,18) then (59,19) diagonal and east x60..63 y19, bypass east loop/falling rock/west clay golem. Farlook l (63,18) exact leprechaun; no loose gold, avoided and no damage. Exact ward and up(63,19) after one malformed rewrite. D15 arrived (43,4) T16318 full HP106 AC−4, q(41,6) visible in current room, identity unverified. No game moves after observation.",
     "D17 T16282–16302: from down(36,18), north x36,y17..14, east x37..49,y14, north (49,13) door to ring room where Q(48,11) exact isolated, full HP. Two bounded search opportunities while following planned route (49,12),(48,12),(47,11); Q moved (46,11); T16300 hit and exact teleport control prompt. Cursor navigated stepwise to (9,17) exact menu 'staircase up', selected and arrived T16301 HP105. Zombies/ooze far east, no damage from them. Exact ward and climb T16302; D16 arrival(59,6) HP105 AC−4, exact previous Elbereth, no local visible foe. Distinct from enabling self-teleport; only opportunistic Q contact.",
@@ -1111,6 +1112,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D13 quest call is not readiness, preserve current XL9 until gear/level gain. D14 distant bookstore known stock identify exhausted last check, deliberately prioritized nearer D12 potion shop/general later. No healing, G7 not met. D13 up(22,10) verified via x30,18 north x30,17→x26,14..10→x25,10 and eastern doorway.",
     "D15 leocrotta alive and avoided via actual ward/route, no damage; old invisible I ignored behind boulder; south barracks avoided. Rotten food hazard repeated in stored slime mold, this time ate only on exact ward behind bend and horn cured before directional input; now 7 apples remain, none ready exterior. D14 earlier shops distant, e(70,14) prior statue, pit(42,10), southern routes known. No known healing, G7 not met.",
     "D15 q glyph in room near(41,6), reidentify before movement, possible leocrotta (historical encounter), avoid high-speed multihits. Prior barracks south group; current known up toward east x62,6. D16 leprechaun harmless with loose gold0, left; no pet.",
     "D17 Q(46,11) remains, opportunistic T16300 controlled AD_TLPT to known up saved transit; no guarantee next teleport. D16 known up(63,19), use direct south corridor if observed or verified east loop x61,8→x66 y8..19, avoid falling rock (72,6) and west clay golem/tight gap. HP105/106; no healing, no pet, G7 preparation.",
@@ -1274,7 +1276,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D14 regular down(5,15) T16365 full HP, normal. Strategically prioritize lower-risk known D13 up path toward D12 potion shop and D9 armor/general store/altar; D14 distant bookstore may support scroll price ID but prior known identify stock exhausted, consider if efficient or further opportunities. From D14 down use (9,16),(10,15), x10 north to x9,3 and (7,3) up while reobserving; do not fight optional eastern groups.",
+  "next_action": "D13 ordinary down(33,17) T16384 full HP, normal. Reobserve and traverse known path west via (32,18),(31,18),(30,18), north (30,17..16), corridor x29..26 toward up(22,10), then D12. Seek actual shop stock of known extra healing/full healing plus price-ID of stored potions; avoid dangerous mimic squares, respect all debt. Quest later when eligible. Do not rashly dip in high-depth fountains.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -2657,6 +2659,12 @@
       "observed_at": "2026-12-22T15:22:23.826Z",
       "turn": 16365,
       "summary": "Leocrotta D15 identified, exact ward triggered flee, safely bypassed via southern corridor. Hunger treated in sheltered known room under exact ward, slime mold random Conf, horn cleared T16342; no directional inputs confused. Used boulder bypass and known eastern route, exact up and ward, D14(5,15) arrival T16365 HP106/106 Pw18 AC−4 XL9 normal. No damage."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T15:23:19.425Z",
+      "turn": 16384,
+      "summary": "D14 down to up via verified west corridor, no enemies or damage; exact ward/climb T16383. D13 actual (33,17) T16384, HP106 Pw18 AC−4 XL9 normal and Norn message, no local visible opponent. Continued preparation, not quest entrance."
     }
   ],
   "model_metadata": {
