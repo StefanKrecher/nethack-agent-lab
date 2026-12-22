@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 513,
+  "sequence": 514,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T20:55:44.948Z",
-  "checkpointed_at": "2026-12-22T20:55:44.948Z",
-  "base_revision": "61485d5b9b729d8f64c8f798a9039964360f93d4",
+  "status": "active",
+  "observed_at": "2026-12-22T21:01:10.217Z",
+  "checkpointed_at": "2026-12-22T21:01:10.217Z",
+  "base_revision": "92129c069702b2dbe50952a8c8e87a1059bef496",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1748,6 +1748,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G0 PASS T19213 original EU launcher logged Ensslin, r [nh367-hdf] restored exact 3.6.7-1 D13(54,6), full HP127, XL11, exact Elbereth. Prior runtime HEAD and validate green verified.",
     "G0 native save confirmed T19213 on exact D13(54,6) dust Elbereth, HP127/127, XL11, normal hunger/load/sight, original EU account menu resume. Technical handoff only. G2 next step near room mouth: reobserve actual current monsters; ghoul last (59,6), no free action, never adjacent. E dagger last D13(56,5) after second wake, could retrieve if all relevant threats known asleep and safe distance, otherwise use green gem or alternative safe ranged wake; avoid unnecessary risk. No ordinary ration left, nutrition normal after final C-ration, ring regen removed for conservation; manage food proactively. H old short candle OFF, new k unlit, 10 bagged (7 reserve). Primary J near-depleted OFF, M exhausted. G2 oilskin cloak explicitly prevented rope golem grab T19181 (maintain, no universal drowning immunity).",
     "G2/G3/G6 validated repeat wraith lure: second actual W followed to D12, dropped real corpse, ate fresh after safe direct check; XL10→11, HPmax127, power27, no drain. 1 successful corpse out of 2 actual kills outside graveyard (small sample). Ghoul in morgue remains critical paralysis threat without free action; no greedy recovery if awake or close. Candle short T19143, normal hunger but regeneration costs, one C ration remains. E on D13(56,5) after deliberate ranged wake, not held. Mummy corpse D12(28,20) left, peaceful dwarf lord in room. No gain-level potion use until BUC checked.",
     "G2/G3 confirmed first wraith lure works: T19057 seven individually exact ordinary wraiths (56,5),(57,5),(58,5),(56,6),(57,6),(60,6),(62,6), and visible Z three orc zombies plus GHoul (59,6); ghoul speed6, paralysis AD_PLYS, no free action now, do not allow adjacent. Source hack.c morgue entry wakes random sleepers only if !Stealth; Valkyrie stealth confirmed, but no guarantee others stay asleep. T19059 from room edge (55,7) dagger E thrown NE at specific W(56,6), one hit, woke. Immediate retreat through corridor, confirmed solitary follower, two garter snakes killed on route without injury. W touch no drain, small regen-healed damage only. At D13 up(22,10) exact malformed ward; W adjacent east (23,10) nonfleeing. T19098–99 ordinary up verified wraith followed D12(28,18) and missed. T19100 one Excalibur strike destroyed W, no corpse (KO BATE scroll only); human mummy (28,20) opened southern door and two strikes killed T19101, 6 HP total and regened117. G2/3 plan proven feasible, corpse drop uncertain each kill. Six W may remain D13, actual count must reverify. Never assume other hidden/mindless foes absent or take on ghoul; if it approaches, retreat, use appropriate d cancellation only if verified clear target (MR0, source AD_PLYS depends uncancelled) and then reassess, not blanket safe. Current last peaceful dwarf lord h (28,19) avoid attacking.",
@@ -4036,6 +4037,12 @@
       "observed_at": "2026-12-22T20:55:44.948Z",
       "turn": 19213,
       "summary": "Actual D13 (54,6), XL11 HP127/127 Pw27/27 AC−6 Wi16, normal hunger/load. Exact Elbereth, old H candle OFF and new k unlit, last C eaten, regen ring removed. Native save verified EU Ensslin r [nh367-hdf]. No pending game input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:01:10.217Z",
+      "turn": 19213,
+      "summary": "Native r restored same Ensslin dwarven Valkyrie, 3.6.7-1, D13(54,6), HP127/127 Pw27/27 AC−6 XL11, exact Elbereth, normal load/hunger."
     }
   ],
   "model_metadata": {
