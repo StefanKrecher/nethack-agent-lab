@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 443,
+  "sequence": 444,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T17:07:43.164Z",
-  "checkpointed_at": "2026-12-22T17:07:43.164Z",
-  "base_revision": "95659175ddcce7f57f82006e16c6699dd80e6704",
+  "observed_at": "2026-12-22T17:12:06.286Z",
+  "checkpointed_at": "2026-12-22T17:12:06.286Z",
+  "base_revision": "f09bd0bac91af7caf0e4f5d3d53e4720f906cf3e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 17493,
-    "x": 39,
-    "y": 4
+    "turn": 17533,
+    "x": 69,
+    "y": 18
   },
   "stats": {
     "hp": 106,
@@ -31,8 +31,8 @@
     "power_max": 18,
     "ac": -6,
     "xl": 9,
-    "hunger": "Satiated T17490 (fresh yeti corpse 700 nutrition)",
-    "encumbrance": "Unencumbered T17493",
+    "hunger": "Satiated",
+    "encumbrance": "unencumbered",
     "gold": 1,
     "wisdom": 14,
     "strength": 25
@@ -587,6 +587,13 @@
           "buc": "uncursed",
           "quantity": 1,
           "notes": "Near-exhausted, OFF, exact T17222 stowed."
+        },
+        {
+          "appearance": "red spellbook",
+          "identity": null,
+          "buc": null,
+          "quantity": 1,
+          "notes": "T17513 exact pickup b, T17514 direct stowed. Do not blind read at In9."
         }
       ]
     },
@@ -1037,6 +1044,13 @@
       "identity": "scroll of identify",
       "quantity": 0,
       "notes": "T17358 exact L picked from wood nymph loot, T17359–60 read, full identify all exterior, consumed. BUC unknown before use; no specific BUC claim."
+    },
+    {
+      "letter": "d",
+      "identity": "slime mold",
+      "quantity": 2,
+      "buc": null,
+      "notes": "T17529 exact 2 slime molds pickup; age/BUC unknown, eat safely only."
     }
   ],
   "identified_items": [
@@ -1214,6 +1228,7 @@
     }
   ],
   "map_summary": [
+    "D9 terrain-only map (#terrain option a) exact T17529 shows only up at (65,7), no known down; one previously known southern dead end checked T17533. #overview T17533 lists explored Mines D5–9; official 3.6.7 dungeon.def total 8 or 9 branch levels, D9 fifth, so further depth expected, not yet observed.",
     "D9 return from west chamber: after levelport trap cancellation (12,5), through (11,4),(10,5–7),(9,8), west narrow x9 south to y17; peaceful G blocked, bounded wait-follow safely. Through (8,18)...(13,18),(14,19),(15,19),(16,20),(17,20), north x17,y4. Long y4 corridor east: peaceful G between hero and hostile yeti Y; initial ward (25,4) scuffed, exact new wards (26,4),(33,4) + controlled wait/movement enabled G to move ahead without attacking it. Yeti hit by dagger at (39,4) T17462 after G clear; yeti adjacent (37,5) killed one sword strike T17463, full HP. Fresh yeti corpse eaten T17464–90 to satiated, no adverse effects. Dagger v recovered exactly at (39,4) T17493 (at the ready). Current G nearby peaceful, no other observed threats. Lamp J ON. Down not yet found; unexplored southeast/east remaining.",
     "D9 (12,5) previously hidden level teleport trap triggered T17373, exact control prompt. 3.6.7 src/teleport.c level_tele_trap deletes trap then level_tele; Escape cancels when not Confused. Actual Esc at T17374 remained same D9 (12,5), full HP, no status effects; trap removed by source and actual result. Lamp J ON T17372.",
     "D9 Mines5 T17254–17370 explored east to west: up(62,7) via row8 west x54, (53,9) to x48,9 then (47,10) west x35,11; north via (38,9) to (38,3), corridor row4 west x17 (peaceful G blocked, bounded search/move follow), south x17,y5–20 then (16,20),(15,19),(13,18) west x7,18. New west vertical corridor x9,y17–8, peaceful G blocked, bounded waiting succeeded. Key (9,15) duplicate left. At (10,7), wood nymph (9,6) exact identified, killed one sword blow T17349, no theft or damage. At (9,6) exact corpse, Identify and looking glass; tried fresh corpse for possible teleport but random rotten sleep, woke T17357, partly eaten corpse left, no intrinsic claimed, identify L picked T17358 and full exterior ID T17359–60. Wi14 via exercise. Explored west small room (7,4)→(12,3), dead end not known onward. Down stair NOT found; return east via previous route, investigate southern/eastern unexplored areas. Lamp J off T17369, exact dust Elbereth T17370 (12,3), native save menu EU Ensslin Resume last save nh367-hdf.",
@@ -1440,6 +1455,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G3: Extensive D9 exploration, no verified down even terrain-only map. Source 3.6.7 dig.c digactualhole makes hole and leads one level deeper in present branch, if diggable; random landing, return stairs must be found. Full HP106 AC−6, max strength, two lights, food, healing, free action, teleport control, PR/FR/CR; no active threats near current dead end. Consider controlled known digging wand s (3 charges) down from observed safe ordinary floor, then immediate G2/return route assessment; no assumption of fair landing.",
     "G2 Yeti source speed15, claw1d6 x2 bite1d4 (max16 base), cold resistant; safely separated peaceful G via checked waits/wards; no ranged input through bystander. Dagger hit and one sword killed; no HP or gear loss. Source dothrow.c hurtle_step says jumping into monster wakes/angers it, so do not jump over peaceful. Exact fresh yeti corpse ate T17490, satiation. Ward not permanent; don't assume old dust valid.",
     "G8 critical trap unexpectedly at (12,5). Control ring p gave exact prompt 'To what level do you want to teleport?'. Source 3.6.7 level_tele nonconfused ESC returns; did so, no relocation. Do not select 0 or negative or random. Keep p worn on lower mines and verify prompts. Hidden traps can exist on previously remembered floor; previous route not guarantee all adjacent tiles safe.",
     "T17371 direct safe prayer confirmation current moment and no urgent trouble. Conserve prayer for emergency; do not assume future safe timing. No teleportation intrinsic gained from interrupted nymph corpse. Need MR/reflection and other crucial resistances; no gratuitous threat exposure.",
@@ -1632,7 +1648,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue deeper Mines for luckstone/gems/XP while protecting new concrete resources; then prepare Medusa/Castle capability gates incl reflection/MR and reliable water/return.",
-  "next_action": "Search unexplored east and southeast of D9 for down, keep lamp while exploring; route from (39,4) via (38,4) south to known main cave, inspect east edge and southern room/trap before moving. Leave peaceful G and dwarves. If no visible down consider systematic searching and ring searching only when G2/G8 safe (keep teleport control on known trap level).",
+  "next_action": "Verify exact local no threat and current floor; if safe, use known digging wand down once to progress to D10, verify arrival and locate up before further exploration. Avoid prolonged futile D9 circling.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3249,6 +3265,12 @@
       "observed_at": "2026-12-22T17:07:43.164Z",
       "turn": 17493,
       "summary": "Backtracked exact safe western circuits, peaceful gnome yielding verified. Yeti identified, safe corridor tactics and new ward, dagger hit T17462 and sword kill T17463. Ate fresh corpse T17490, satiated, no HP harm. Dagger recovered T17493, at ready. Actual D9(39,4), HP106/106 AC−6 St25, no debuffs."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T17:12:06.286Z",
+      "turn": 17533,
+      "summary": "D9 southeast; HP106/106 AC−6 XL9 Satiated, no hostiles. Centaur avoided, brown mold avoided, red spellbook and 2 slime molds acquired. Terrain-only map and overview read, no down staircase revealed."
     }
   ],
   "model_metadata": {
