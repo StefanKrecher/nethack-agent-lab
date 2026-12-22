@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 309,
+  "sequence": 310,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T08:40:50.177Z",
-  "checkpointed_at": "2026-12-22T08:40:50.177Z",
-  "base_revision": "d3eaa2bafcd10d567d393b0ce4fbee4056b752a3",
+  "observed_at": "2026-12-22T08:42:19.450Z",
+  "checkpointed_at": "2026-12-22T08:42:19.450Z",
+  "base_revision": "485341c56fa1625eb9e6611667f47f23a87aca65",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 12662,
-    "x": 69,
-    "y": 7
+    "turn": 12666,
+    "x": 63,
+    "y": 6
   },
   "stats": {
     "hp": 88,
@@ -31,8 +31,8 @@
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "Normal HUD T12625; 5 carrots, 2 lizard corpses, 1 fortune cookie external; 13 apples and 1 ration recorded in probable holding bag.",
-    "encumbrance": "Unencumbered T12662",
+    "hunger": "Normal HUD, 4 carrots by observed depletion (verify inventory), 2 lizard corpses, 1 fortune cookie external; 13 apples and 1 ration recorded bagged.",
+    "encumbrance": "Unencumbered T12666",
     "gold": 42
   },
   "confirmed_protections": [
@@ -341,9 +341,9 @@
     {
       "letter": "v",
       "identity": "carrot",
-      "quantity": 5,
+      "quantity": 4,
       "buc": null,
-      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots."
+      "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food. T12467 one carrot thrown to housecat, not recovered; T12469 another consumed by tame pony. Last inventory before D5 dog offer seven (dog carrot recovered); estimated five pending direct inventory. T12624 direct inventory confirms exactly 5 carrots. T12663 one of five carrots thrown at large cat; exact miss, cat farlook peaceful. Carrot floor not retrieved, now 4 by direct counted depletion pending inventory confirmation."
     },
     {
       "letter": "G",
@@ -508,6 +508,7 @@
     }
   ],
   "map_summary": [
+    "Current D9 (63,6) after opening route west from room via (68,7) (67,7) (66,7) (65,6) (64,6). White unicorn last inside room, confirmed previously peaceful. Actual T12666 pet killed in animal conflict; no visible creature in corridor on screen. Cat earlier peaceful at (66,8). North/east stairs (68,6), west route from x63 down to y8 then x62..60 onward toward x60,y9; verify live terrain, avoid x67,9 magic trap.",
     "Current D9 (69,7) doorway between room x64–68 y4–8 and east corridor x70 y7..15. Exact soldier ant killed at (68,8) T12662; tame pony (68,8) now moved onto former target tile, white unicorn (64,6) previously peaceful, large cat (67,8) previously hostile at 65,7, reverify live. Chest now (70,8) after pet dropped it (not opened); unknown contents/trap. Prior ward at (70,7) last exact Elbereth T12660, leave no guarantee after walking. D9 up(68,6), west route from x64..63 toward y8 corridor, magic trap (67,9) avoid. Main down (9,16) remains eventual objective.",
     "D9 shop stock inspected T12626: splint mail 107 at (71,17), ring mail 133 realized near (70,18), iron shoes 21 at (70,19), leather cloak 53 at (69,18). No new purchases. The doorway at (68,17) is open; rope golem was adjacent west (67,17), destroyed T12630. Actual corridor beyond doorway may differ from earlier map; check each step.",
     "Current D9 secure Iskenderun's used armor shop (70,17), exact entry (68,17) via known east corridor x70 y7..16 and x68,y16..17; shopkeeper peaceful @69,18. New boots bought at (70,17), remaining stock glyphs (71,17),(70,18),(70,19), weapon (71,19), identities unverified. D9 up (68,6), chest (67,5) not opened, east door (69,7) and prior graffiti (70,7); no claim ant or pony died. Known west downstairs (9,16) from prior map, reverify live route.",
@@ -646,6 +647,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T12666 tame pony definitively killed by previously peaceful white unicorn after pony attacked first. No hero attack or HP loss. Do not retaliate against lawful peaceful unicorn, no claim of alignment damage. Pony no longer available as ally, do not assume future tame pets can safely coexist with high-speed unicorns. Large cat pacified via one carrot T12663, exact farlook peaceful; no other seen hostile at current corridor (63,6).",
     "D9 soldier ant that blocked northern room now exact killed T12662 after targeted cancellation and pet combat; don't assume any future ant is cancelled/poison resistance acquired. Large cat (67,8) previously farlook hostile, can consider scoped carrot pacification if clear line no pet/peaceful target. Tame pony alive confirmed after combat; white unicorn peaceful and untouched. Hero full HP. Existing dust wards wear when traversed; multiple malformed attempts not protection. Prior ant corpse not on visible floor yet, no eating unknown aged corpse; poisonous soldier ant corpse is 4/5 STR loss/1–15 HP, 20% PR, avoid while STR15 unless strategic risk assessed.",
     "D9 T12627 surprise rope golem at (67,17) attacked twice at shop exit, HP88→81. Isolated, source SP9 claw1d4 twice + conditional hug6d1; three individually checked +4 sword strikes, exact destroyed T12630 at HP80, no grab or new hostile. Shopkeeper peaceful (69,18). Recover fully before further contested corridor; ant/pet fate remains unverified.",
     "T12626 unencumbered restored; bought hiking boots now bagged, identity/BUC unresolved. No nearby hostile; ant and tame pony still last out of sight.",
@@ -717,7 +719,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve armor/weight safely and acquire capability (boots BUC, poison resistance, reliable escape, reflection/MR) while retaining existing character; use observed routes toward ascension. Keep native save at each necessary execution boundary.",
-  "next_action": "D9 door (69,7), HP88/88, sword +4, AC−2; soldier ant exact killed, cancellation i 0:2. Pony last (68,8), large cat (67,8) exact f hostile and white unicorn (64,6) peaceful. Verify current frame; pacify large cat with carrot only if clear trajectory, otherwise avoid. Proceed west through cleared north row (avoid magic trap 67,9), retain pet and use stairs only after readiness. Chest dropped by pony at (70,8) optional; no need to reopen uncertain loot before clear route. Seek safe fresh PR corpses per 3.6.7 monst.c (cave spider, shrieker, quivering blob, nonacid mold/jelly/hatchlings with verified protections). Do not rely on every ant being cancelled or dust ward stable; no actual poison resistance. Do not wear untested boots.",
+  "next_action": "D9 western corridor (63,6), HP88/88, unburdened, no visible creatures. Soldier ant killed, confirmed pony killed when it attacked white unicorn; do not retaliate or return for animal corpses. Cat peaceful after carrot. Follow observed corridor x63,y7–8 west via y8–9, map actual downstairs (9,16). Reclassify newly visible every foe, use safe PR corpse opportunities only if freshly observed/verified (shrieker/cave spider/quivering blob). Seek meaningful equipment improvement; cancellation 0:2 outside bag; unknown hiking boots remain stowed. No wait for lost pet; preserve full HP and advance.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1530,6 +1532,12 @@
       "observed_at": "2026-12-22T08:40:50.177Z",
       "turn": 12662,
       "summary": "Recovered full HP while returning from shop via x67,y16..15 to x70 corridor. T12640 exact farlook tame pony (70,7), alive; T12644 pony fighting still living soldier ant (68,6), no hero hit. Retreat and dust ward at (70,9), exact Elbereth T12646, later smeared E?|e?cth T12649 and next Elberet} malformed, not relied on. Whistle T12651 and checked swap T12652, reached (70,7) T12653; exact pony drops chest at corridor, no chest action. White unicorn farlook peaceful. At door T12654 ant (67,8) visible, swapped back with pony, no poison exposure. Renewed (70,7) dust after malformed flbe=eXh, exact 'Elbereth' T12656 and reread T12660. Large cat directly farlooked (65,7), not peaceful. Held guarded corridor while pony fought, did not fire through pet (3.6.7 zap.c L459–62 wakeup via attack can anger peaceful target, L3406 wand continues and loses3 range). T12661 clear first step into doorway (69,7), ant now adjacent southwest (68,8), struck displaced image missed. G2/G4/G8 emergency: known uncursed cancellation i, exact ray SW from hero to ant through unobstructed floor, pet (68,7) off ray, no other visible target in same line. 3.6.7 monst.c L119–21 MR0; zap.c L2730–74,L5160–5204 cancels MR0; mhitu.c L1126–39 poison conditional on uncancelled. Exact one zap, no observable cancel status text; inventory directly confirms i 0:2 from 0:3, G 0:14 and x13 items. Ant stung pony, not hero. One checked SW sword attack T12662 exact 'You kill the soldier ant!' at unchanged HP88/88, no ailment. Pony visible (68,8), large cat (67,8), peaceful unicorn (64,6); no other game input before checkpoint. No claim acquired poison resistance or direct independent monster-cancel flag."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T08:42:19.450Z",
+      "turn": 12666,
+      "summary": "T12663 moved one tile into D9 room (68,7); source monst.c large cat M2_DOMESTIC, SP15 bite2d4 only. From x68,7 to cat x67,8 diagonal clear, pony x67,7 off line, threw one carrot v. Exact 'The carrot misses the large cat', direct farlook (66,8) 'peaceful large cat'. No HP or status loss, no item retrieved. West path (67,7)→(66,7)→(65,6)→(64,6)→(63,6), avoided peaceful beings/trap. At T12666 exact unexpected inter-creature combat 'The pony misses the white unicorn. The pony bites the white unicorn. The white unicorn butts the pony. The white unicorn hits the pony.--More--', after acknowledging exact message next actual 'The pony is killed!' Hero never attacked unicorn, full HP88/88. No creature visible in current corridor. Confirmed pet death (not hero); no further game action before checkpoint."
     }
   ],
   "model_metadata": {
