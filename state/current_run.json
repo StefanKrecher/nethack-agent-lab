@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 518,
+  "sequence": 519,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:11:28.852Z",
-  "checkpointed_at": "2026-12-22T21:11:28.852Z",
-  "base_revision": "acd0aed5663f7aca0b0603fd5023284e6ea0aa8e",
+  "observed_at": "2026-12-22T21:16:07.418Z",
+  "checkpointed_at": "2026-12-22T21:16:07.418Z",
+  "base_revision": "e4a432f46f3f29ed4ceaa51018002b0ce98baed6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 12,
+    "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 19498,
-    "x": 26,
-    "y": 19
+    "turn": 19605,
+    "x": 22,
+    "y": 10
   },
   "stats": {
     "hp": 134,
@@ -1748,6 +1748,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T19605 G4/G5/G7: seventh W transported to D12, first Excalibur strike T19581 caused escape downstairs; still alive and fleeing D13 at telepathic (28,6) T19604. Source monmove.c mon_regen every 20 turns, dochug untimed mflee may clear only full HP 1/25; do not waste indefinite hunger waiting. Ghoul killed T19510 after cancellation and isolation, Jon's ghost T19520, all 3 ordinary orc zombies slain T19534. Morgue room now cleared except escaped W elsewhere. No normal food, normal status.",
     "T19498 G6/G7 sixth W woke with cancellation at D13(56,6), ghoul exact (59,6) then (55,7), deliberately outran/separated, no adjacency after wake. Sixth killed on D12, no corpse; white potion unknown stowed. One W original (62,6) remains plus mobile ghoul and orc zombies. Need exact identity before combat; ghoul cancelled by source-grounded inference, not visible stat. Reconfirm no new threat, maintain ranged posture. No ordinary food reserve, normal hunger.",
     "T19423 G6/G7 fifth W transported without risky ghoul adjacency, no corpse (2/5). Two W (60,6),(62,6) remain beyond ghoul (59,6); no FA. For ghoul: official 3.6.7 monst.c LVL(3,6,10,0,-2), claws AD_PLYS1d2 + physical1d3; zap.c resist formula MR0 cannot resist cancellation, cancel_monst mcan=1; mhitu.c AD_PLYS needs uncancelled. Cancellation immediate ray, if exact visible target line and charge confirmed, suppress ghoul; still prioritize retreat/ranged and do not assume invisible effect unless verified line and spent charge. W may wake too; isolate as feasible. k exhausted; b single fresh candle on, 9 bagged (7 reserve).",
     "T19348 G7 fourth W isolated from D13, defeated D12 no corpse (2/4). Three original W likely remain: (58,5),(60,6),(62,6); ghoul (59,6), no free action. Daggers D13(57,5),(57,6). Candle k short; replace before dark. Fresh kobold lord consumed T19288 with explicit poison resistance, no damage.",
@@ -2003,8 +2004,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Acquire quest-ready XL14 via controlled wraith opportunities discovered D13 and verified gain-level potion (BUC pending), protect character against armed troll/lightning and acquire needed MR/reflection/shock/water-crossing, then legitimate quest/Medusa/Castle gates. No premature entry.",
-  "next_action": "Resume original D13 native r, verify exact T19213, HP127/127, ward, identity and current threats. Light single k candle if necessary, reassess five likely remaining ordinary wraiths and ghoul before another isolated lure. Continue validated route to D12, kill fresh exact W then eat if safe. Need sustainable food before prolonged activity; no ordinary ration, normal hunger, regen ring off. If no safe corpse/recovery route, seek food and defenses. Continue autonomous production.",
+  "objective": "Obtain XL14 and quest readiness: six transported W defeated, two actual corpse levels (XL10→12), seventh fled downstairs after first hit, leave to heal while obtaining loot/food and identifying gain-level BUC. Need MR/reflection/shock/water crossing; no premature Medusa.",
+  "next_action": "D13 safe up (22,10) at T19605, full HP, b snuffed and short. Extract a single spare candle if needed (9 bagged, 7 invocation reserve); inspect cleared morgue containers only with source-confirmed trap/key safety, seek safe food. Last W fleeing telepathy (28,6), not chasing; allow natural heal during other tasks, not endless wait. BUC gain-level must be verified before quaff.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4071,6 +4072,12 @@
       "observed_at": "2026-12-22T21:11:28.852Z",
       "turn": 19498,
       "summary": "At T19453 farlook ghoul59,6, ordinary wraith60,6, orc zombie61,6, ordinary wraith62,6. East cancellation z d T19454 from56,6, exact inventory 0:4. Active W and ghoul split by speed, ghoul last exact55,7 T19460. Sixth W followed stairs T19495, two strikes destroyed, produced white potion stowed T19498. D12(26,19) HP134/134 XP12, AC−6, normal load/hunger."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:16:07.418Z",
+      "turn": 19605,
+      "summary": "Ghoul isolated exact at (34,10) and destroyed in one Excalibur strike T19510, no status/damage; Jon's ghost located via exact farlook on blank (48,6), destroyed T19520. Three exact orc zombies slain, E dart awakened last W; transported upstairs T19580, hit T19581, explicit escaped downstairs. D13 telepathy T19584 at (21,7), T19591 x25,6, T19604 x28,6 fleeing. Immediate towel removal clear sight. Actual D13(22,10) T19605 full HP134/134 XP12, normal hunger/load, b snuffed, no foe adjacent."
     }
   ],
   "model_metadata": {
