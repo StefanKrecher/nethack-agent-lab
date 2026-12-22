@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 548,
+  "sequence": 549,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T23:05:03.363Z",
-  "checkpointed_at": "2026-12-22T23:05:03.363Z",
-  "base_revision": "8192d81ef821e24e0cbc180a0b8be5325ef1b494",
+  "status": "blocked",
+  "observed_at": "2026-12-22T23:06:39.945Z",
+  "checkpointed_at": "2026-12-22T23:06:39.945Z",
+  "base_revision": "e3a2f761a66a59d8d292e9b375e24ac7ae5709bf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1924,6 +1924,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T20526 browser websocket Connection closed while actual game was active. Authorized reconnect/login succeeded, but launcher r [none]; spectator list still showed Ensslin nh367 D13 (start 2026-12-22 23:00:23 UTC, idle increasing). Passive spectator matched same T20526. Last native save T20456 was consumed on restore. No death, no native save since T20456, do not misreport persistence or start new game.",
     "T20456 native save inside Home1 shrine (44,12), actual cursor verified, full HP, peaceful warriors/Norn only visible; fire trap hit warrior remotely, hero safe on dry fixed path. Ensslin launcher r [nh367-hdf] confirmed. Norn formal chat remains pending, no claim of completion. Burdened; artifact and Bell retained exterior.",
     "T20431 Orb invoked positive Quest 1, same run Home1 (58,15) full HP, Burdened. Bell cannot be bagged; exterior, no charges used. Norn formal completion pending; actual Home1 route source +2,+2 and color-aware dry floor. Do not reuse Orb during cooldown.",
     "T20428 third Excalibur strike killed Lord Surtur exact; death narrative. T20430 Orb of Fate F and silver Bell G acquired, hero full HP148, Burdened from weight. No artifact claimed before direct pickup; formal quest return to Norn pending. Keep Orb outside bag for carried effects. No spending bell charges. Use direct positive quest level teleport via Orb #invoke when safe and verify landing; no negative/zero/random target.",
@@ -2204,8 +2205,8 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "D13 portal room on (61,17), exact arrival; no hostile, HP full. Avoid stepping immediately back onto portal. Inspect safe southern room and confirmed routes; exit toward main dungeon upstairs, evaluate actual stash/altar and Sokoban options.",
-  "pending_prompt": null,
+  "next_action": "G0/G8 BLOCKED: existing Ensslin nh367 game started 23:00:23 UTC remains listed in Games in progress at D13. Passive watcher confirms same T20526 HP148/148 D13(61,17), no death. Recheck original launcher and watch list at next wake; only use matching native Resume when available or an explicitly verified non-destructive reconnection procedure. Do not select Play last game, force recovery, terminate or overwrite existing process. No new game; if unresolved after bounded checks inform owner, no admin contact.",
+  "pending_prompt": "Hardfought EU original hterm launcher, logged in Ensslin; r Resume last save [none], p Play last game [nh367-hdf] must NOT be used to create/replace a character.",
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
     {
@@ -4451,6 +4452,12 @@
       "observed_at": "2026-12-22T23:05:03.363Z",
       "turn": 20526,
       "summary": "Post-quest exact inventory: exterior F blessed Orb of Fate (0:5), G silver bell; precious gear intact. Removed low-value items from bag (41→28 stacks), dropped at Home1(26,11). Still Burdened, no lost core capabilities. Single fire ant killed with Excalibur on dry path, no HP loss. G3/G7 exit confirmed farlook magic portal (68,19); actual D13 (61,17) HP148/148 Pw37, AC−4 XL14 Satiated Burdened. No visible adjacent hostile. Hidden-door message, exact new door not yet examined."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T23:06:39.945Z",
+      "turn": 20526,
+      "summary": "G0/G8 technical block: after green CP548, original hterm reported Connection closed. One normal reconnect and login succeeded; r Resume last save [none]. Watch list displayed Ensslin nh367 D13 start 23:00:23 UTC idle increasing, passive watched game frame shows same T20526 HP148/148 AC−4 XL14 Satiated Burdened, no turn changes. Exited watch/list to launcher, r still none. No playable terminal owner; no game moves or native save possible. Hardfought official crash advice prohibits starting fresh if recovery wanted."
     }
   ],
   "model_metadata": {
