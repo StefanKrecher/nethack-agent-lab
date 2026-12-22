@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 504,
+  "sequence": 505,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T20:17:47.563Z",
-  "checkpointed_at": "2026-12-22T20:17:47.563Z",
-  "base_revision": "b67ff4bce30f43bc7501e23ba059aa0797ef83de",
+  "status": "paused",
+  "observed_at": "2026-12-22T20:24:09.735Z",
+  "checkpointed_at": "2026-12-22T20:24:09.735Z",
+  "base_revision": "0c7c090e72130f0aafb334864f0483c74cd7ad41",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 12,
+    "dungeon_level": 13,
     "max_dungeon_level": 21,
-    "turn": 18794,
-    "x": 18,
-    "y": 13
+    "turn": 18908,
+    "x": 22,
+    "y": 10
   },
   "stats": {
-    "hp": 116,
+    "hp": 95,
     "hp_max": 116,
     "power": 21,
     "power_max": 21,
@@ -77,7 +77,7 @@
       "quantity": 1,
       "wear": "wielded",
       "skill": "Expert: explicit 'You are now most skilled in long sword.' at T7325",
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged. | T18155–59 first fountain: rust, further rust, complete rust, chill, then curse (actual inventory cursed thoroughly rusty +6 still wielded). Fountain then dried up at observed T18159 (may settle T18160); no HP loss, no hostile spawned. Excalibur CAUTION continue only on fresh cleared fountain; success bless/rustproof/reset erosion per source; do not unwield or enchant. | T18171 exact hand bless/fountain disappears, inventory: 'the blessed rustproof +6 Excalibur (weapon in hand)'; artifact success after two attempts at second fountain, eight overall, no HP loss. Erosion cleared and curse removed. 3.6.7 include/artilist.h PHYS(5,10), SPFX_DEFN/DRLI(0,0), SPFX_SEARCH, SPFX_INTEL; drain resistance while wielded, searching, additional physical combat bonuses. Do not enchant beyond +6."
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged. | T18155–59 first fountain: rust, further rust, complete rust, chill, then curse (actual inventory cursed thoroughly rusty +6 still wielded). Fountain then dried up at observed T18159 (may settle T18160); no HP loss, no hostile spawned. Excalibur CAUTION continue only on fresh cleared fountain; success bless/rustproof/reset erosion per source; do not unwield or enchant. | T18171 exact hand bless/fountain disappears, inventory: 'the blessed rustproof +6 Excalibur (weapon in hand)'; artifact success after two attempts at second fountain, eight overall, no HP loss. Erosion cleared and curse removed. 3.6.7 include/artilist.h PHYS(5,10), SPFX_DEFN/DRLI(0,0), SPFX_SEARCH, SPFX_INTEL; drain resistance while wielded, searching, additional physical combat bonuses. Do not enchant beyond +6. | T18906 post-lightning direct inventory confirms blessed rustproof +6 wielded."
     },
     {
       "letter": "c",
@@ -103,7 +103,7 @@
       "buc": "uncursed",
       "quantity": 1,
       "wear": null,
-      "notes": "T6555 intentionally induced blindness; intrinsic telepathy located eye. T6556 immediately removed; sight restored. Do not rely on telepathy for mindless monsters. T9620–23 verified wearing/reversible against yellow light, removed promptly; currently not worn."
+      "notes": "T6555 intentionally induced blindness; intrinsic telepathy located eye. T6556 immediately removed; sight restored. Do not rely on telepathy for mindless monsters. T9620–23 verified wearing/reversible against yellow light, removed promptly; currently not worn. | T18876–78 controlled telepathic scout twice on safe stair, exact towel uncursed removed and sight restored; never use during live threat."
     },
     {
       "letter": null,
@@ -1055,7 +1055,7 @@
       "letter": "e",
       "identity": "oilskin cloak +0",
       "enchantment": 0,
-      "buc": "not cursed inferred from earlier successful removal, BUC formally unknown",
+      "buc": "uncursed",
       "quantity": 1,
       "wear": "worn",
       "notes": "T16793 exact 'The oilskin cloak fits very tightly. You are now wearing an oilskin cloak.' AC−5, visible. Source shk.c invisible customers not welcome, chosen for trade. Protects inventory from water in relevant cases, NOT water crossing capability."
@@ -1124,7 +1124,7 @@
       "identity": "oil lamp",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "T17196 paid13 in Ymla, separate reserve J, BUC and fuel unknown. Existing M previously verified on/off. Test BUC/fuel before dark mines. | T17217 exact neutral altar BUC and pickup. T17219 on, T17220 off, working, actual fuel unknown. Primary new light ready. | T17360 full identify oil lamp, T17369 OFF after exploration, fuel unknown. | T17372 on, direct no dim warning throughout D9–11. T17747 exact 'Your lamp is now off.' Native save confirmed. | T17748 exact ON, no dim warning. | T17987 exact switched OFF at D7(58,4) before native save, fuel unknown. | T18709 exact lamp now ON, no dim warning."
+      "notes": "T17196 paid13 in Ymla, separate reserve J, BUC and fuel unknown. Existing M previously verified on/off. Test BUC/fuel before dark mines. | T17217 exact neutral altar BUC and pickup. T17219 on, T17220 off, working, actual fuel unknown. Primary new light ready. | T17360 full identify oil lamp, T17369 OFF after exploration, fuel unknown. | T17372 on, direct no dim warning throughout D9–11. T17747 exact 'Your lamp is now off.' Native save confirmed. | T17748 exact ON, no dim warning. | T17987 exact switched OFF at D7(58,4) before native save, fuel unknown. | T18709 exact lamp now ON, no dim warning. | T18907 explicit OFF, unknown fuel."
     },
     {
       "letter": null,
@@ -1154,13 +1154,14 @@
       "notes": "T17529 exact 2 slime molds pickup; age/BUC unknown, eat safely only. | T18408 dropped both old slime molds after replacing with 3 C-rations and 1 K-ration; unencumbered."
     },
     {
-      "letter": "f",
+      "letter": null,
       "appearance": "uranium wand",
       "identity": "wand of speed monster",
       "buc": "uncursed",
       "quantity": 0,
       "charges": null,
-      "notes": "T17552 direct pickup D10(42,14), external. No blind zap or bagging; BUC/ID before use. | T18011 neutral altar exact uncursed, selected own item recovered. | T18013 controlled engrave on existing test in temple, exact 'The bugs on the floor speed up!' unique WAN_SPEED_MONSTER in 3.6.7 engrave.c; one charge used from unknown original. Game formal name may remain uranium, source-confirmed identity; no benefit presumed for already intrinsically fast hero, consider pet or after speed loss only. | T18364 stowed exact uncursed uranium source-confirmed; not cancellation"
+      "notes": "T17552 direct pickup D10(42,14), external. No blind zap or bagging; BUC/ID before use. | T18011 neutral altar exact uncursed, selected own item recovered. | T18013 controlled engrave on existing test in temple, exact 'The bugs on the floor speed up!' unique WAN_SPEED_MONSTER in 3.6.7 engrave.c; one charge used from unknown original. Game formal name may remain uranium, source-confirmed identity; no benefit presumed for already intrinsically fast hero, consider pet or after speed loss only. | T18364 stowed exact uncursed uranium source-confirmed; not cancellation",
+      "prior_letter": "f"
     },
     {
       "letter": "b",
@@ -1213,6 +1214,14 @@
       "charges": 5,
       "recharges": 0,
       "notes": "T18558 full identify exact wand of cancellation (0:5), external. NEVER put in bag of holding; never self-zap. Source zap.c cancel_monst: targeted monster may resist via MR, otherwise mcan=1; no automatic visibility restoration and no claim guaranteed on demon. Important tactical control."
+    },
+    {
+      "letter": "f",
+      "identity": "wand of slow monster",
+      "quantity": 1,
+      "buc": null,
+      "charges": null,
+      "notes": "T18847 direct floor D13(4,13), T18848 exact pickup, T18906 post-lightning inventory still carries f. BUC/charges unverified. 3.6.7 zap.c WAN_SLOW_MONSTER checks resist then mon_adjust_speed(-1); may expel whirly swallower; not guaranteed. Never self-zap (loses intrinsic fast), not immediate reliable escape until verified."
     }
   ],
   "identified_items": [
@@ -1390,6 +1399,7 @@
     }
   ],
   "map_summary": [
+    "D13 T18829–18908: ordinary up(22,10) exact Elbereth; killed hill orc one hit after 1 HP, peaceful gnome avoided. West corridor to D13(4,13) verified wand slow monster acquired f, 8 bounded searches north wall no door, returned safe. T18867 morgue ambient clue, T18876–78 telepathy seven W in unvisited NE (three exact wraiths), T near north room. New corridor (25,8)..(31,8),(31,9),(31,10)..(35,10) connects initial room to north door(35,9); T18892 entering door exposed troll lightning for 26HP and blindness. Immediate reverse through cover, horn cured, back to up(22,10). At T18908 HP95/116, exact Elbereth, lamp J OFF. Native save confirmed original signed-in EU launcher. D13 quest portal unlocated/unentered, XL10 gate remains.",
     "D12 T18783–94 direct Gliwice upper row through (17,13),(16,13),(15,12)→(13,12) formal potion of gain level paid400, bagged, no debt. Left same route via (16,12),(16,13),(17,13) to outside (18,13); full HP and normal load.",
     "D12 T18708–83: known up(40,15) safe, J lamp on; discovered extra closed secret door(40,13), left untouched. Used known open (42,13) corridor north, peaceful dog avoided, west through x37 y8–11, x34 y12–15, (33,18) then open (32,18), peaceful dwarf lord not attacked. Three isolated ogres killed T18736,18749,18772, second inflicted 6 damage which fully healed, third dagger recovered, 35 gold selective pickup. A fourth ogre north room last (25,4) at T18777; no pursuing glyph on shop approach. D12(18,13) outside Gliwice, full HP, old dust malformed.",
     "D10 T18670–18704 successful west/north/east disengagement: verified jumps (17,13),(19,11),(21,9),(24,9),(27,9),(30,9), then Hungry, walked single-step north ridge (31,8)..(34,8), (35,9)..(58,9), then south to exact down(58,18). No HP loss, fully healed. Various orcs (two became invisible), c/wraith/nymph/elf crowd behind. D11 up(21,16) exact Elbereth T18704, K-ration extracted and consumed T18705; Q isolated north. T18706–07 controlled teleport triggered by Q hit, exact known down(23,4) and HP115. No other visible monsters at new position.",
@@ -1663,6 +1673,8 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "Strategic opportunity G7 conditional: source sounds.c 'unnaturally quiet' is actual morgue undead clue; telepathy T18876–78 observed seven W at east x56..62,y5–6, THREE directly confirmed wraiths (56,5),(58,5),(62,6); no graveyard entry or exact layout. 3.6.7 monst.c wraith SP12, AC4 MR15, 1d6 drain touch, M2_STALK; Excalibur wielded supplies drain resistance (mhitu.c AD_DRLI checks !Drain_resistance). eat.c PM_WRAITH -> pluslvl(FALSE) if fresh actual corpse consumed. mon.c LEVEL_SPECIFIC_NOCORPSE and mklev.c morgue marks entire level graveyard; corpse chance ~1/6 on graveyard vs 1/2 on normal other level. dog.c keepdogs and mondata.c levl_follower allow adjacent stalking nonfleeing mobile wraiths to follow stairs; conditional strategy lure ONE at a time to D12, not from Elbereth if fleeing, verify actual follow/landing and safe kill, then eat fresh exact wraith corpse. No class-wide identity claim; beware Nazgul sleep breath and barrow wight, other threats. Do not risk multiple or armed troll to reach reward. Need safe access corridor first (unexplored east dead ends x43,7/x44,15); do not consume last digging charge without G6. Current actual safe D13 up, heal naturally or use known potion if justified before reengagement.",
+    "G8 CRITICAL: T18892 entering D13 north room at (35,9), troll at (34,8) immediately zapped platinum wand of lightning, 26 HP loss to90/116 and Blind. Bolt also hit troll; do NOT assume exhausted or dead. No shock resistance/reflection. Retreat (35,10) west behind wall to (31,10), exact uncursed horn use T18898 cured blindness, then west via (31,9),(30,8)..(25,8),(24,8),(23,9),(22,10). HP95, no further harm, sight normal. Post-hit direct T18906 inventory confirms cancellation (0:5), digging (0:1), slow wand, rings, healing w/z, Excalibur +6/armor/lizard intact. G2 FAIL further approach to armed troll until heal, safer cover, reliable mitigation/counter or alternate route. Cancellation affects monster abilities but does not neutralize wand item; do not assume it solves ranged lightning. Lightning threat must be treated even with HP full; avoid line, don't enter blind door next to known but uninspected armed T. G0 safe native save at exact D13 up and Elbereth T18908, original EU Ensslin launcher r [nh367-hdf] shown; status paused technical handoff only.",
     "G4/G6 PASS acquired formally identified gain-level potion for 400 in-game gold, no debt, stowed; BUC still UNKNOWN, use blocked until safe verified noncursed. Temporary burden resolved by payment. Historical shop mimic tiles avoided; no shopkeeper attacked. 259 bagged gold. Ogres one still north room; reverify on return.",
     "G4/G6 candidate targeted shop acquisition: D12 Gliwice yellow potion at prior (13,12) quote 400 and direct T16603–04 monster gain-level effect uniquely confirmed by versioned muse.c. 3.6.7 potion.c POT_GAIN_LEVEL cursed can force up one level; noncursed pluslvl(FALSE), blessed extra XP. Buy only if exact yellow appearance/price/current stock verified, use solely after BUC confirmed noncursed and safe position, ideally hold until higher XP threshold. Current bag624 and loose35; plan extract 365 after verifying item quote and safe room, exact pay. Avoid historical mimic positions and accidental merchant assault. Need XL14 for Quest, currently10.",
     "G3 PASS D10 to D11 normal stair after crowd bypass at full HP, Hungry only; exact ward arrival and K-ration consumed, hunger normal. G2 Q provoked controlled teleport from D11(22,15) to actual down(23,4) with one HP cost, ring control demonstrated, not self-initiated emergency resource. Avoid treating D10 crowd as cleared; c remains, nymph and two invisible orcs. Jumping hungry unsafe/guard blocked; use steps and safe ration, don't overuse jumps. Current D11 down is known ordinary route D12 with actual immediate retreat; check fresh arrival.",
@@ -1868,6 +1880,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D13 current known upstairs (22,10) ⇄ D12 down(27,19), full mapped reverse, native save. If troll approaches, no lightning line assumptions, immediate upstairs if necessary. New north room approach via y8 x25–31 then x31,y9–10 and x35,y10, but (35,9) currently G2 FAIL armed lightning troll. Safe other route via old south corridor when checked. D12 had peaceful dwarf lord and no last hostiles near stair; confirm arrival, potentially lure exact isolated wraith then kill on non-graveyard level only if G2/G3 pass.",
     "D11 T18707 actual down(23,4) via controlled quantum mechanic teleport; known reverse from D12 ordinary up(40,15). Current room clear; fresh arrival observations before leaving stair. D11 northern east room historical sleep trap, not on normal descent.",
     "D15 lamps enable jumping in darkness: x60,9→57/58,9 rejected because target not visible, no turn. Lantern ON under exact ward T15106 enabled confirmed jumps; straight clear paths work, diagonal through doorway may be rejected (x41,9→40,7) despite visible landing. Actual x40,9→40,6 straight doorway succeeded, x42,4→down(43,4) evaded leocrotta, no follower D16.",
     "D11 T14917–18 Q induced controlled teleport from (42,7) to exact known down(23,4) under worn teleport control with HP96→95, avoided adjacent ochre jelly. Only bounded favorable case, not reliable self-escape. D12 T14996 verified 3-square jump x22,3→19,3 to withdraw from wolf pack (prechecked clear path); four wolves moved in response but corridor reached without HP loss.",
@@ -1901,8 +1914,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Return via known west→north room corridor; last ogre isolated if needed, verify nearby threats. Proceed to D13 and strategic readiness, retain gain-level potion until safe BUC evidence. No new special level entry without G7.",
+  "objective": "Acquire quest-ready XL14 via controlled wraith opportunities discovered D13 and verified gain-level potion (BUC pending), protect character against armed troll/lightning and acquire needed MR/reflection/shock/water-crossing, then legitimate quest/Medusa/Castle gates. No premature entry.",
+  "next_action": "Resume original native save r; verify D13(22,10) exact HP95/116, ward and no ailments, check inventory. Restore HP to safe margin before further dangerous combat. Plan safe access to D13 morgue, avoid lightning troll via alternative corridor or verified mitigation with adequate ready healing. Wraith lure only isolated, nonfleeing, with actual safe D12 arrival. No further mandatory user confirmation; continue production.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3885,6 +3898,12 @@
       "observed_at": "2026-12-22T20:17:47.563Z",
       "turn": 18794,
       "summary": "Actual D12(18,13), full HP116, AC−6, XL10, normal load/hunger. Potion of gain level explicitly purchased400 and stowed, exact no debt, 259 gold bagged."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T20:24:09.735Z",
+      "turn": 18908,
+      "summary": "Actual D13 (22,10), HP95/116 XL10 AC−6, sight clear, normal hunger/load, exact dust Elbereth, lamp off, native server save verified EU Ensslin r [nh367-hdf]. Three exact wraiths via telepathy; troll lightning 26HP and Blind successfully disengaged/cured. New slow wand carried; inventory post hit intact."
     }
   ],
   "model_metadata": {
