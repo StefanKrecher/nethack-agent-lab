@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 337,
+  "sequence": 338,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T10:11:47.828Z",
-  "checkpointed_at": "2026-12-22T10:11:47.828Z",
-  "base_revision": "b502e930813ca354a2d8f3d811289e4d109501f9",
+  "observed_at": "2026-12-22T10:13:34.050Z",
+  "checkpointed_at": "2026-12-22T10:13:34.050Z",
+  "base_revision": "a1e7ad088b0817e68379f409238bea1d495b5e44",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 21,
-    "turn": 13458,
-    "x": 62,
-    "y": 6
+    "turn": 13467,
+    "x": 57,
+    "y": 9
   },
   "stats": {
-    "hp": 88,
+    "hp": 77,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -710,6 +710,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D15 west corridor (57,9) T13467 HP77/88 after leocrotta hit 11 when two intended dust inscriptions were malformed; third exact Elbereth T13466, actual leocrotta turns to flee T13467 q(54,9), distance3. Distant I(49,9) unresolved, no other creature. On verified ward, no attacks from dust; monitored healing until safe. Barracks sound 'loud snoring' T13464 corroborates old south room, avoid. Lantern active. Normal hunger, no PR/MR/reflection or reliable initiating escape. High-risk SP18 and 3x2d6, don't pursue into contact.",
     "D15 ordinary up (62,6) T13458 HP88/88, adjacent leocrotta (61,7) exact farlook, SP18 three physical 2d6 attacks (max36/round, potentially two enemy actions; HIGH). No attack received yet. Distant I(49,9) remembered/unknown. Retreat D14 stairs verified full HP on exit, but monster follow possible. G2 direct attack fails high multiattack + speed; use verified dust from stair or retreat if uncertain. No poison/stone/MR/reflection or reliable initiating escape. Lantern ON. Normal hunger after Gargoyle corpse, $132 loose. D14 giant beetle killed T13418, poisonous corpse avoided; acid blob passed without sword damage; two orc zombies killed without harm, third bypassed. Unicorn and succubus alive behind east room.",
     "D14 east room (61,6) T13406 HP88/88, Hunger resolved by fresh source-screened Gargoyle corpse T13401, fully eaten no ailment. Gargoyle killed T13381 after controlled isolated attacks, historic threat resolved. Gray unicorn (56,5), hobgoblin (59,8), succubus (61,9) still alive; exact Elbereth under hero (61,6) T13402, (61,7),(62,6),(63,7),(63,11),(65,16) last exact at earlier turns, stale if revisited. Lantern o ON since T13365 no warning. Riding gloves unknown picked T13403, stowed; older lamp M stowed, exact unencumbered T13406. No PR/MR/reflection or working intentional escape. Need route west via known durable VAS CORP BET MANI (51,9); avoid unnecessary unicorn and succubus encounters, if safe isolated fight use actual stats and ward.",
     "D14 native save T13344 (76,4) inside Glenbeigh second-hand bookstore, no hostile visible, peaceful wizard G(74,5), shopkeeper @(72,5), e(70,14) statue. HP88/88, Hunger (not Weak), unencumbered, HUD132 gold, no debt. 2 purchased enchant weapon scrolls B/E separately listed, unknown BUC. VAS CORP BET MANI shop copy crumbled on pickup; 133 debt paid, no item gained. Prior floor scare scroll (51,9) left intact at last observation; do not casually pick up (blessing/pickup history). Lantern o OFF. Old food 2 apples and 1 carrot external, 8 apples bagged, 2 lizards reserved. Repeated rotten food causes sleep/confusion; current nutrition a strategic bottleneck. Need safe fresh substantial food before further deep progression; exact prayer eligibility only when applicable and safe. No PR/MR/reflection or reliable initiating escape.",
@@ -812,7 +813,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "D15 immediate leocrotta (61,7) adjacent, HP88/88 and on up escape. High-risk 18 speed 3×2d6; no direct melee. Verify dust Elbereth to repel from stair, if uncertain or damage severe retreat actual up before next attacks. Use source-safe control and alternate route (NE door then corridor if clear), avoid optional barracks. Maintain legitimate single steps and HP monitoring.",
+  "next_action": "Recover HP to ≥84 on verified Elbereth at (57,9) with individual observed waiting actions, stopping on any new HP drop/status/prompt/threat or Hunger. Once leocrotta at safe distance, use established lower corridor route x51,11→50,12 west to (40,12), avoid boulders/I and barracks. Alternate retreat to D15 up if ward fails. Don't attack from dust.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1793,6 +1794,12 @@
       "observed_at": "2026-12-22T10:11:47.828Z",
       "turn": 13458,
       "summary": "D14 T13414 regained actual old scare scroll (51,9), unicorn turned to flee. Giant beetle SP6 physical3d6, poison corpse flagged, two hits from scroll, third isolated attack killed T13418 HP88; corpse not eaten. Succubus fled after one hit on actual scroll, not pursued. Acid blob exact farlook (45,9), passed diagonally via (45,10) without contact; peaceful king left alone, two orc zombies killed and third bypassed. T13457 exact D14 ordinary down (5,15), D15 T13458 actual up (62,6), HP88/88 normal hunger; new adjacent q(61,7) exact leocrotta, official monst.c SP18 three 2d6 physical attacks. G2 no direct melee, establish safe control or retreat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T10:13:34.050Z",
+      "turn": 13467,
+      "summary": "D15 stairs exact dust T13459 caused leocrotta to flee; moved via (61,7),(60,8),(59,9), saw q(55,9), proceeded west only checked. At (57,9) T13465 first 'E5bereth' malformed; q adjacent. Second '*lbereth' malformed and 11 physical damage; instead of melee or futile outrunning, emergency third attempt while HP77 robust to one possible maximum cycle, exact Elbereth T13466. Actual T13467 'The leocrotta turns to flee' q(54,9), HP77 no further damage. Do not rely on typed text; engage recovery and reconsider approach."
     }
   ],
   "model_metadata": {
