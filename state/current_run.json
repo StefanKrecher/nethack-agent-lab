@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 213,
+  "sequence": 214,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:21:13.975Z",
-  "checkpointed_at": "2026-12-22T00:21:13.975Z",
-  "base_revision": "65f1b9e63d0c256a9288c7b216e2afde28684715",
+  "observed_at": "2026-12-22T00:23:17.793Z",
+  "checkpointed_at": "2026-12-22T00:23:17.793Z",
+  "base_revision": "ab90237eaac24a61ed33b5792e8cdff749147da4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 9945,
-    "x": 50,
+    "turn": 9958,
+    "x": 48,
     "y": 15
   },
   "stats": {
-    "hp": 79,
+    "hp": 78,
     "hp_max": 79,
     "power": 12,
     "power_max": 12,
     "ac": -2,
     "xl": 8,
-    "hunger": "normal; last ate T9705. New 3 food rations, 13 apples stowed and 9 carrots outside bag after one used; unknown BUC from bones",
+    "hunger": "normal; ration T9705 and finished fresh quivering blob corpse T9958, supplies in bag and 9 carrots outside as last inventory",
     "encumbrance": "unburdened confirmed again by stowing ring and unused old lamp",
     "gold": 78
   },
@@ -447,6 +447,7 @@
     }
   ],
   "map_summary": [
+    "Main D12 T9958 (48,15) west bend, HP78/79 AC−2, unburdened, lamp active. Warhorse tame u(49,15) adjacent east. Last visible c(44,14), not yet re-farlooked since earlier confirmed chickatrice at (45,14). One Mordor orc at (47,14) killed with confirmed player actions; blob corpse at (48,15) consumed. West via (47,15),(47,14),(46..45,14) to main room/fountain then northern known (42,13) door. Beware exact tile state under corpses and hostile or unknown glyphs.",
     "Main D12 T9945 (50,15) corridor westbound with tame horse following last (54,15), full HP79/79 AC−2 unburdened, no status. Direct farlook quivering blob (47,15), an ordinary physical-only slow blob, not gelatinous cube. Previous o at (48–49,15) no longer visible; not declared dead. West earlier (40,15) actual upstairs, north room corridor loops already checked, southwest (33,17) likely distinct unexplored connection. Both old dust wards (55,15),(52,15) confirmed BAD on current return.",
     "Main D12 T9895 (61,5) Northeast room's open west door, HP79/79 AC−2 unburdened not hungry, lamp w active. Dead chickatrice corpse '%' (62,5) intentionally unhandled; don't pick it up or eat. Horse u last (66,6) tamed, alive; red gem drop(s) in room untracked exact quantity. Corridor west x57–60,y5 dead ends; correct dust at x58 T9869 (scuffs if left/reentered). Farthest west alternatives outside this room still north weight pinch / southwest y17; shop remains unlocated.",
     "Main D12 T9866 (57,5) guarded dead-end on exact dust Elbereth T9855, HP79/79 AC−2, w lamp lit. West branch from northeast room (61,5)->(60..57,5) dead end after verified bounded searches; no open west/north/south adjacent tile. Chickatrice individually identified, now on east door (61,5) distance4, alive. Tame saddled warhorse last (63,5) beyond it; observed picked up a red gem, no petrification evidence. Northern alternate corridor y3 x36–61 thoroughly mapped, via (36,4) ends (34,4); three blank cardinal farlooks at deadend said stone, 12 searches had none, older x37,5 diagonal fails while carrying current kit. No confirmed D12 down yet. Heard explicit shoplifter line T9791/T9829 but shop not found.",
@@ -553,7 +554,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Use the new supplies and tame warhorse to secure the new northeastern D12 route, then find down and strengthen defensive/escape capabilities.",
-  "next_action": "Prefer G2 controlled single sword attack against exact isolated quivering blob if it blocks actual path; HP79, free reverse corridor, horse behind, 1d8 max with speed1, source-confirmed freshly killed corpse safe if no poison/aging evidence and not satiated. Verify exact corpse/freshness and any intrinsic message. Then seek alternate D12 western cardinal passage around (33,17).",
+  "next_action": "Freshly identify c and continuously track retreat and pet. Proceed around/protect from a chickatrice without barehanded contact; only known verified sword + available lizards if controller determines fight justified. Scout far southwest D12 route through actual cardinal blanks; if passage not verified, choose a real route or native save before session end.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -790,6 +791,12 @@
       "observed_at": "2026-12-22T00:21:13.975Z",
       "turn": 9945,
       "summary": "Safely stepped past fresh chickatrice corpse via verified NetHack m direction (no pickup/opportunity contact) and no damage. Hostile housecat approached and fought saddle horse; two player single sword strikes killed after two actual bites (79→72). Horse alive, no known change to tame status. Recovered with horse on guard; two separate Mordor orcs entered from south, one cursed welded lance and one cursed welded long sword. Horse explicitly killed each (T9916/T9924), player took no damage from orcs and recovered to 79 while moving. Moonstone ring picked up as H, then exact put moonstone ring and old lamp into bag T9928, unencumbered; not worn. Verified same tame horse cardinal swap again T9932. Returned through east corridor; stale dust twice scuffed, no protection assumed. T9945 farlook confirmed quivering blob (47,15); 3.6.7 monst.c speed1 and physical touch 1d8 only, no passive. Fresh natural corpse if verified may confer poison resistance (mconveys flag, eat.c probability), not assumed guaranteed or safe when aged."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:23:17.793Z",
+      "turn": 9958,
+      "summary": "T9946 farlook previous c(45,14) confirmed chickatrice. Two threats made original blob melee fail G2; withdrew and swapped safely to let own horse engage, exact T9948 'The quivering blob is killed!' with pet. Fresh kill at (48,15), no uncertain corpse source. A Mordor orc hit for 2 at T9950, one then second tightly checked strike killed T9952, no further harm. Source-backed fresh quivering blob crop no poisonous flag and possible poison conveyance. First safe floor prompt exactly selected blob, was interrupted by a nearby threat, then re-checked exact partly eaten corpse and finished at T9958 after observing actual enemy distance and no other hostile nearby. No poison-resistance acquisition message, so still not verified. Current creature c west last (44,14), distance4, horse East."
     }
   ],
   "model_metadata": {
