@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 530,
+  "sequence": 531,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T21:49:48.934Z",
-  "checkpointed_at": "2026-12-22T21:49:48.934Z",
-  "base_revision": "24f625b6cc771ac2078d31443484d4e0c8df7ef5",
+  "observed_at": "2026-12-22T21:53:31.614Z",
+  "checkpointed_at": "2026-12-22T21:53:31.614Z",
+  "base_revision": "a6f15e786d2b2cf909dc6ba211ec375d1a1b05e0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 3,
     "max_dungeon_level": 21,
-    "turn": 20099,
-    "x": 68,
-    "y": 20
+    "turn": 20178,
+    "x": 18,
+    "y": 17
   },
   "stats": {
     "hp": 148,
@@ -31,7 +31,7 @@
     "power_max": 37,
     "ac": -5,
     "xl": 14,
-    "hunger": "normal",
+    "hunger": "satiated",
     "encumbrance": "unencumbered",
     "gold": 0,
     "wisdom": 16,
@@ -63,7 +63,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Levitation (blessed potion begun T20137, minimum 250 turns source; plan land on safe dry ground before T20320)"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -344,9 +346,9 @@
         {
           "identity": "potion of levitation",
           "appearance": "brilliant blue potion",
-          "quantity": 1,
+          "quantity": 0,
           "buc": "blessed",
-          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter z, T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption. | T14978 Gliwice offered 100 on floor x15,12, sale declined and exact own item recovered T14979. Source shk.c set_cost half or 3/8, objects.c candidate potion base 200 (alternative 250/300 cannot round to100). Full healing brown known, so speed/levitation/enlightenment/polymorph possible; BUC unknown, no blind consumption. Rebagged T14993. | T17112–14 direct neutral altar BUC and selective pickup: blessed. T17122 #dip violet gem C into d exactly 'Interesting...' with potion retained, excludes POLYMORPH per 3.6.7 potion.c (poly branch always responds Nothing happens / Nothing seems to happen / transformation), base200 remaining speed/levitation/enlightenment, full healing appearance brown known. T17123 rebagged. | T17359–60 full identify exact potion of levitation, T17360–64 rebagged.",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter z, T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption. | T14978 Gliwice offered 100 on floor x15,12, sale declined and exact own item recovered T14979. Source shk.c set_cost half or 3/8, objects.c candidate potion base 200 (alternative 250/300 cannot round to100). Full healing brown known, so speed/levitation/enlightenment/polymorph possible; BUC unknown, no blind consumption. Rebagged T14993. | T17112–14 direct neutral altar BUC and selective pickup: blessed. T17122 #dip violet gem C into d exactly 'Interesting...' with potion retained, excludes POLYMORPH per 3.6.7 potion.c (poly branch always responds Nothing happens / Nothing seems to happen / transformation), base200 remaining speed/levitation/enlightenment, full healing appearance brown known. T17123 rebagged. | T17359–60 full identify exact potion of levitation, T17360–64 rebagged. | T20137 extracted blessed r and quaffed, direct Lev status; consumed.",
           "shop_offer": 100,
           "inferred_base_price": 200
         },
@@ -1227,7 +1229,7 @@
       "identity": "worthless piece of violet glass",
       "quantity": 0,
       "buc": "uncursed",
-      "notes": "T17879 picked exact spare piece D11(45,6) after earlier C projectile thrown and left. Useful disposable projectile; not genuine gem. | T18011 neutral altar exact uncursed, selected own item recovered. | T18365 stowed exact"
+      "notes": "T17879 picked exact spare piece D11(45,6) after earlier C projectile thrown and left. Useful disposable projectile; not genuine gem. | T18011 neutral altar exact uncursed, selected own item recovered. | T18365 stowed exact | Slot freed earlier by candle expiration."
     },
     {
       "letter": "o",
@@ -1280,9 +1282,9 @@
     {
       "letter": "y",
       "identity": "potion of healing",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T18952 exact extraction from bag, ready. BUC unknown, heals all BUC per 3.6.7 potion.c, preserve for emergency."
+      "notes": "T18952 exact extraction from bag, ready. BUC unknown, heals all BUC per 3.6.7 potion.c, preserve for emergency. | T20166 fire ant boiled and destroyed, no known healing potion exterior."
     },
     {
       "letter": null,
@@ -1305,8 +1307,8 @@
       "identity": "ring of regeneration",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": null,
-      "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action. | T19194 removed exactly from left at full HP due hunger cost, exterior ready for reversible rewear as appropriate. Right p teleport control remains. Left empty; no free action."
+      "wear": "left hand",
+      "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action. | T19194 removed exactly from left at full HP due hunger cost, exterior ready for reversible rewear as appropriate. Right p teleport control remains. Left empty; no free action. | T20136 exact put on left, healing."
     },
     {
       "letter": "H",
@@ -1321,6 +1323,13 @@
       "quantity": 1,
       "buc": null,
       "notes": "T19213 exact extracted single from 11, UNLIT, 10 bagged incl seven invocation. Use k in next episode if needed after checking current inventory and safety; do not light stack."
+    },
+    {
+      "letter": "k",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T20058 exact acquired from fire giant; still in exterior inventory T20135."
     }
   ],
   "identified_items": [
@@ -1779,6 +1788,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "T20166 fire ant destroyed y potion of healing despite fire resistance (protect consumables in bag, lose instant access tradeoff); no known healing potion, regen active. T20125 giant threw sleeping potion at 7 squares along row; disabled ~5 turns, no lasting injury; don't wait in aligned ranged line, use cover.",
     "Home3 Val-loca source: titan spellcaster possible without MR, fire giants and fast fire ants, ice and lava. No blind contact.",
     "Quest ice filler: rendered dots ambiguous without color; farlook agrees cyan color-6 ice / plain dry; verify terrain and safe route.",
     "T19999 G7: Quest leader Norn formally accepted XL14/pious alignment; exact directive defeat Lord Surtur, return Orb. Home east door broken by fire giant, killed both isolated with Excalibur, no lasting damage; six+ fire ants and giant spider killed. On fixed dry path actual remote fire ant fire trap melted ice and it drowned T19965, direct demonstration not to step off dry floor even with fire resistance. No aggression toward guards/Norn, chest never touched. Normal hunger, food may be taken from freshly slain giant if safe.",
@@ -2047,7 +2057,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "Home3 Val-loca: approach on dry floor only using source and live colors; verify all H (titan critical); avoid lava and fire-melted ice, preserve return route. Exit is central cave descending stairs, exact observed location to establish.",
+  "next_action": "Home3 Val-loca (18,17) currently Lev and regeneration; kill approaching fire ants individually, identify H at20,5 before contact (possible titan); avoid aligned giant ranged attacks. Locate central cave stairs via west entrance; do not descend without safe route and emergency planning. Save on confirmed dry floor if episode deadline.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4186,6 +4196,12 @@
       "observed_at": "2026-12-22T21:49:48.934Z",
       "turn": 20099,
       "summary": "Home2 crossed via plain rendered dry floor confirmed by farlook; x19,8 trap bypass; isolated ants and giant killed; k food ration acquired; fresh giant corpse partially eaten (Satiated); no HP loss remaining. Jump (51,4)→down stair(52,2) verified; descended Home3 (68,20) HP148/148 AC-5 XL14 Satiated."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:53:31.614Z",
+      "turn": 20178,
+      "summary": "Home3 dry corridor blocked by wide ice gaps; blessed levitation quaffed T20137 on dry; regen ring on L, crossed southern row to west edge. Multiple fire ants/killer bees killed, one healing potion destroyed. HP full, Lev, satiated, unencumbered."
     }
   ],
   "model_metadata": {
