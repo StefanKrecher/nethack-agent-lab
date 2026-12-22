@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 269,
+  "sequence": 270,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-22T02:26:59.829Z",
-  "checkpointed_at": "2026-12-22T02:26:59.829Z",
-  "base_revision": "2f9f224429cd4663686939c6847236a9781b5481",
+  "status": "active",
+  "observed_at": "2026-12-22T02:30:07.669Z",
+  "checkpointed_at": "2026-12-22T02:30:07.669Z",
+  "base_revision": "0f0881fb83933e9baf352ce35e4cc54af3c8848b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -635,7 +635,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original attempt from Rogue D17, preserve known working light and avoid surprise poison; secure actual route to D18 and maintain emergency options.",
-  "next_action": "Resume original EU Ensslin nh367-hdf, verify observed D17 T11647 (65,9) HP84, both light sources OFF by design in truly ambient lit room, no threat; recovery checkpoint + CI. Lantern m still worked before switch-off but dim warning at T11610, earliest old deadline T11660 minus saved unlit period; verified usable reserve M unlit, one additional old lamp in bag with untested fuel. Light one verified lamp before dark corridor, monitor warning and use clinical risk checks. Bounded northeast wall search or return via (65,13) doorless→(65,14)→(68,14)→(68,17)→y17 corridor west past x54 (unexplored further west); do not rely on previous Q/cancellation, don't inspect bow/corpse by stepping adjacent to unverified glyphs. Actual D17 down not found.",
+  "next_action": "D17 (65,9) T11647 HP84, no hostile, ambient room lit. Inspect rest of walls briefly only if promising; use verified reserve M or primary m (dim) before leaving via (65,13). West of mapped y17 corridor beyond x54 is the next productive alternative. Do not treat viper's bow as safely uncursed or eat concealed monster corpse; no new entry into dark without active light and direct room check.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1208,6 +1208,12 @@
       "observed_at": "2026-12-22T02:26:59.829Z",
       "turn": 11647,
       "summary": "At safe ambient room after viper, inspected bag exact 192 gold, two food rations, 13 apples, 7 candles and two separate lamps; chose only older lamp, exact M pickup T11637 with no burden. Verified M lights, then M off, then dim lantern m off T11639; room remained fully visible, no new threat. Three safe room moves and 8 bounded searches, HP84. Saved natively on (65,9) T11647 with both lights deliberately off. Shift+S, exact 'Really save?', y, original Hardfought Europe 'Logged in as: Ensslin' and 'Resume last save [nh367-hdf]' confirmed. No subsequent game key. Same alive Attempt 24, no ascension. Next automatic window verify and resume."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:30:07.669Z",
+      "turn": 11647,
+      "summary": "Original Hardfought EU browser Ensslin logged in and exact Resume nh367-hdf, 3.6.7-1 reverified. Actual welcome returned D17 (65,9), HP84/88 Pw16/16 AC−2 XL9 *, normal status, no hostile, room visible with both lights deliberately off. No gameplay action after restoration before checkpoint."
     }
   ],
   "model_metadata": {
