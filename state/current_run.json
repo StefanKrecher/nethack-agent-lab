@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 338,
+  "sequence": 339,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T10:13:34.050Z",
-  "checkpointed_at": "2026-12-22T10:13:34.050Z",
-  "base_revision": "a1e7ad088b0817e68379f409238bea1d495b5e44",
+  "observed_at": "2026-12-22T10:20:58.261Z",
+  "checkpointed_at": "2026-12-22T10:20:58.261Z",
+  "base_revision": "be5d8e0279c62c0244b4e67fe3a58a9f74c413be",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,20 +20,20 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 21,
-    "turn": 13467,
-    "x": 57,
-    "y": 9
+    "turn": 13602,
+    "x": 40,
+    "y": 7
   },
   "stats": {
-    "hp": 77,
+    "hp": 88,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "Normal HUD T13406 after fresh gargoyle corpse (200 nutrition) safely fully eaten T13401; 2 apples, 1 carrot, 8 bagged apples, 2 lizards reserve.",
-    "encumbrance": "Unencumbered T13406 after stowing riding gloves and lamp M.",
-    "gold": 132
+    "hunger": "Weak T13602 exact 'Valkyrie needs food, badly!', STR14 due Weak, previously normal then Hungry T13512. Need immediate nutrition.",
+    "encumbrance": "Burdened due Weak T13602, previously unencumbered.",
+    "gold": 0
   },
   "confirmed_protections": [
     "Innate cold resistance (Valkyrie), and independent confirmed intrinsic fire resistance since T11332; no proof of other elemental, poison or stone resistance.",
@@ -48,7 +48,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Weak hunger; burden from lowered STR14"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -93,7 +95,7 @@
     {
       "letter": "h",
       "identity": "scroll of earth (deterministic Sokoban fixed placement; observed VELOX NEB)",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "cursed",
       "notes": " T12217 altar drop and selective pickup directly established cursed."
     },
@@ -238,8 +240,8 @@
         },
         {
           "identity": "gold pieces",
-          "quantity": 0,
-          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose."
+          "quantity": 283,
+          "notes": "T12221 exact 117 coins put back into bag; HUD0. T12701 exact 42 additional gold pieces into bag, 117 prior, HUD0. T12797 picked 109 in D11 eastern room, exact stored T12808, total 159+109=268 recorded, HUD0. T12867 exact +157 coins placed into bag, 268+157=425 recorded, HUD0. T13297 all 425 exact removed, HUD425; spent 2×80 paid scrolls and 133 destroyed scare scroll; HUD132 loose. T13489 exact 132 placed, T13502 exact 151 added; total 283 bagged, HUD0."
         },
         {
           "appearance": "moonstone ring",
@@ -268,26 +270,105 @@
           "buc": null,
           "quantity": 1,
           "notes": "Older external M reserve lamp, low estimated fuel, exact T13406 put lamp into bag, active brass lantern o remains outside."
+        },
+        {
+          "identity": null,
+          "appearance": "EIRIS SAZUN IDISI",
+          "quantity": 1,
+          "buc": "uncursed",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter N, T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered."
+        },
+        {
+          "identity": "scroll of earth (deterministic Sokoban fixed placement; observed VELOX NEB)",
+          "appearance": "scroll of earth",
+          "quantity": 1,
+          "buc": "cursed",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter h,  T12217 altar drop and selective pickup directly established cursed."
+        },
+        {
+          "identity": "scroll of blank paper (unlabeled appearance)",
+          "appearance": "blessed blank paper",
+          "quantity": 1,
+          "buc": "blessed",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter C, "
+        },
+        {
+          "identity": "scroll of blank paper (unlabeled appearance)",
+          "appearance": "uncursed blank paper",
+          "quantity": 1,
+          "buc": "uncursed",
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter D, "
+        },
+        {
+          "identity": "scroll of enchant weapon",
+          "appearance": "scroll of enchant weapon",
+          "quantity": 1,
+          "buc": null,
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter B, T13305 bought from Glenbeigh D14 for80 gold, fully paid; exact separate inventory T13316. Unknown BUC, do not read before G4 or source-based risk assessment."
+        },
+        {
+          "identity": "scroll of enchant weapon",
+          "appearance": "scroll of enchant weapon",
+          "quantity": 1,
+          "buc": null,
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter E, T13309 bought Glenbeigh D14 for80 gold, fully paid, exact separate inventory T13316; not merged with B, BUC unknown, do not blindly read."
+        },
+        {
+          "identity": null,
+          "appearance": "brilliant blue potion",
+          "quantity": 1,
+          "buc": null,
+          "notes": "Stored D15 T13489 via exact selective bag menu; prior letter z, T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption."
+        },
+        {
+          "identity": null,
+          "appearance": "engagement ring",
+          "quantity": 1,
+          "buc": null,
+          "notes": "Stored D15 T13522 via exact selective bag menu; prior letter k, T12738 exact selective pickup after werewolf corpse left behind. No BUC/identity or price known; never blind wear, candidate for identify/altar. Current confirmed free action and teleport control stay worn."
+        },
+        {
+          "appearance": "scroll labeled GHOTI",
+          "identity": null,
+          "buc": null,
+          "quantity": 1,
+          "notes": "T13521 from tested box, T13522 stored, unknown."
+        },
+        {
+          "appearance": "scroll labeled TEMOV",
+          "identity": null,
+          "buc": null,
+          "quantity": 1,
+          "notes": "T13521 from tested box, T13522 stored, unknown."
+        },
+        {
+          "appearance": "diamond ring",
+          "identity": null,
+          "buc": null,
+          "quantity": 1,
+          "notes": "T13521 from tested box, T13522 stored, unknown."
         }
       ]
     },
     {
       "letter": "C",
-      "identity": "scroll of blank paper (unlabeled appearance)",
-      "buc": "blessed",
-      "quantity": 1
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "appearance": "violet gem",
+      "notes": "T13521 exact large box loot, outside bag, identity unknown."
     },
     {
       "letter": "D",
       "identity": "scroll of blank paper (unlabeled appearance)",
       "buc": "uncursed",
-      "quantity": 1
+      "quantity": 0
     },
     {
       "letter": "A",
       "identity": "lizard corpse",
       "buc": null,
-      "quantity": 2,
+      "quantity": 3,
       "notes": "Full inventory at T8447 confirms two lizard corpses outside bag; reserve at least one for stoning, no direct stone resistance."
     },
     {
@@ -302,7 +383,7 @@
       "appearance": "EIRIS SAZUN IDISI",
       "identity": null,
       "buc": "uncursed",
-      "quantity": 1,
+      "quantity": 0,
       "shop_offer": 75,
       "inferred_base_price": 200,
       "notes": "T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered."
@@ -337,7 +418,7 @@
       "appearance": "scroll of enchant weapon",
       "identity": "scroll of enchant weapon",
       "buc": null,
-      "quantity": 1,
+      "quantity": 0,
       "notes": "T13309 bought Glenbeigh D14 for80 gold, fully paid, exact separate inventory T13316; not merged with B, BUC unknown, do not blindly read."
     },
     {
@@ -456,7 +537,7 @@
       "letter": "k",
       "identity": null,
       "appearance": "engagement ring",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
       "wear": null,
       "notes": "T12738 exact selective pickup after werewolf corpse left behind. No BUC/identity or price known; never blind wear, candidate for identify/altar. Current confirmed free action and teleport control stay worn."
@@ -466,16 +547,24 @@
       "appearance": "brilliant blue potion",
       "identity": null,
       "buc": null,
-      "quantity": 1,
+      "quantity": 0,
       "notes": "T13284 picked up at D14 (71,15); identity and BUC unknown, no consumption."
     },
     {
       "letter": "B",
       "identity": "scroll of enchant weapon",
       "appearance": "scroll of enchant weapon",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
       "notes": "T13305 bought from Glenbeigh D14 for80 gold, fully paid; exact separate inventory T13316. Unknown BUC, do not read before G4 or source-based risk assessment."
+    },
+    {
+      "letter": "u",
+      "identity": "knife",
+      "appearance": "knife",
+      "buc": null,
+      "quantity": 1,
+      "notes": "T13488 picked exact knife at D15 (51,10)."
     }
   ],
   "identified_items": [
@@ -710,6 +799,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D15 northern down room (40,7), T13602 HP88/88, Weak Burdened due STR14 hunger, no local visible creature; I(49,9) stale. Down (43,4) mapped but G3 FAIL until hunger fixed. Source 3.6.7 pray.c in_trouble class Weak+ starvation major, fix worst trouble; can_pray requires blessing timeout <=200, nonnegative luck/alignment, no anger, not Gehennom. Read-only attributes confirms lawful mission Tyr and 4221 XP T13344; recent evidence back to T9393 does not show any prayer, no known deity anger/negative luck, no luckstone, but old prayer history and actual hidden luck/anger/timeout unresolved. Current situation clear, no altar. Prayer considered based on major hunger and long recorded non-use; alternative nonrotting lizard provides ~40 nutrition but preserves for stoning (3 carried). Decide least-risk in safe room, do not claim hidden eligibility confirmed. D15 leocrotta live behind west region, locked door did not stop alternative opening; far behind last. Red mold killed no corpse. 283 gold bagged. Knife u and 3 lizards A exterior, violet gem C; all scrolls and unidentified rings/potions bagged. Lantern ON, no warning.",
     "D15 west corridor (57,9) T13467 HP77/88 after leocrotta hit 11 when two intended dust inscriptions were malformed; third exact Elbereth T13466, actual leocrotta turns to flee T13467 q(54,9), distance3. Distant I(49,9) unresolved, no other creature. On verified ward, no attacks from dust; monitored healing until safe. Barracks sound 'loud snoring' T13464 corroborates old south room, avoid. Lantern active. Normal hunger, no PR/MR/reflection or reliable initiating escape. High-risk SP18 and 3x2d6, don't pursue into contact.",
     "D15 ordinary up (62,6) T13458 HP88/88, adjacent leocrotta (61,7) exact farlook, SP18 three physical 2d6 attacks (max36/round, potentially two enemy actions; HIGH). No attack received yet. Distant I(49,9) remembered/unknown. Retreat D14 stairs verified full HP on exit, but monster follow possible. G2 direct attack fails high multiattack + speed; use verified dust from stair or retreat if uncertain. No poison/stone/MR/reflection or reliable initiating escape. Lantern ON. Normal hunger after Gargoyle corpse, $132 loose. D14 giant beetle killed T13418, poisonous corpse avoided; acid blob passed without sword damage; two orc zombies killed without harm, third bypassed. Unicorn and succubus alive behind east room.",
     "D14 east room (61,6) T13406 HP88/88, Hunger resolved by fresh source-screened Gargoyle corpse T13401, fully eaten no ailment. Gargoyle killed T13381 after controlled isolated attacks, historic threat resolved. Gray unicorn (56,5), hobgoblin (59,8), succubus (61,9) still alive; exact Elbereth under hero (61,6) T13402, (61,7),(62,6),(63,7),(63,11),(65,16) last exact at earlier turns, stale if revisited. Lantern o ON since T13365 no warning. Riding gloves unknown picked T13403, stowed; older lamp M stowed, exact unencumbered T13406. No PR/MR/reflection or working intentional escape. Need route west via known durable VAS CORP BET MANI (51,9); avoid unnecessary unicorn and succubus encounters, if safe isolated fight use actual stats and ward.",
@@ -813,7 +903,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue D14 onward with capability-based preparation, seek safe PR/BUC/escape and improved armor/reflection/MR before deeper special levels. Preserve Attempt 24.",
-  "next_action": "Recover HP to ≥84 on verified Elbereth at (57,9) with individual observed waiting actions, stopping on any new HP drop/status/prompt/threat or Hunger. Once leocrotta at safe distance, use established lower corridor route x51,11→50,12 west to (40,12), avoid boulders/I and barracks. Alternate retreat to D15 up if ward fails. Don't attack from dust.",
+  "next_action": "D15 (40,7) T13602 Weak, full HP, room clear. G8 nutrition urgently before descent; inspect actual live surroundings. 3 nonrotting lizard corpses A can provide immediate nutrition if required (preserve ≥2); evaluate safe prayer using 3.6.7 pray.c, no known recent prayer, lawful Tyr, no altar, but hidden luck/anger uncertain. Do not pray if adverse evidence. Prefer reliable relief; verify status restored and unencumbered. Then exact D15 down (43,4), arrival G3. Avoid all depth progress while Weak.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1800,6 +1890,12 @@
       "observed_at": "2026-12-22T10:13:34.050Z",
       "turn": 13467,
       "summary": "D15 stairs exact dust T13459 caused leocrotta to flee; moved via (61,7),(60,8),(59,9), saw q(55,9), proceeded west only checked. At (57,9) T13465 first 'E5bereth' malformed; q adjacent. Second '*lbereth' malformed and 11 physical damage; instead of melee or futile outrunning, emergency third attempt while HP77 robust to one possible maximum cycle, exact Elbereth T13466. Actual T13467 'The leocrotta turns to flee' q(54,9), HP77 no further damage. Do not rely on typed text; engage recovery and reconsider approach."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T10:20:58.261Z",
+      "turn": 13602,
+      "summary": "D15 recovery on ward T13467–83, HP81; reached west corridor (51,10), source-confirmed python slow and leocrotta repelled from verified ward. Selectively picked u knife and third lizard corpse A T13488; exact bag menu stored 132 gold, N/h/C/D/B/E and z potion T13489, unencumbered. Took fresh 151 gold from D15 (40,12) under verified ward, stored T13502, total283. Recovered HP88; west room (24,11) closed and locked east door, checked large box no trap, lockpicked successfully, contents GHOTI, TEMOV, diamond ring, violet gem; took all, stored scrolls + ring + engagement ring T13522, kept gem C. Leocrotta entered via distinct east opening (25,9), dealt17 HP T13523; exact dust at (24,10) and monitored recovered84; killed red mold with confirmed fire resistance, no corpse at T13574. Escaped north route without further injury, recovered88. T13602 entered D15 northern room (40,7), exact 'Valkyrie needs food, badly!', Weak and Burdened; no visible local foe. Nutrition critical, halt descent."
     }
   ],
   "model_metadata": {
