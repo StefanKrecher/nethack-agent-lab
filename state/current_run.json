@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 262,
+  "sequence": 263,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:13:31.553Z",
-  "checkpointed_at": "2026-12-22T02:13:31.553Z",
-  "base_revision": "20d08dd3b525d5b8c636a684ac950ad084f57ed7",
+  "observed_at": "2026-12-22T02:15:32.237Z",
+  "checkpointed_at": "2026-12-22T02:15:32.237Z",
+  "base_revision": "7a02a65be6486f4a9eb52532ff965dbfb84722a8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11537,
-    "x": 9,
-    "y": 17
+    "turn": 11578,
+    "x": 10,
+    "y": 16
   },
   "stats": {
     "hp": 88,
@@ -460,6 +460,7 @@
     }
   ],
   "map_summary": [
+    "D17 entry room observed x6–22,y16–17; Rogue stairs use % (up at x9,y17, exact look). Room east wall x23, no secret found from x22,17 in 10 attempted searches or northern x14,x11,y16 bounded so far. Distinct enemies outside west visible by infravision first around T11578: Q quantum mechanic at (5,16), Y ape at (5,15). Farlook x6,16 says floor of a room despite blank on actual rendering. No loot, no branch progress elsewhere. Verified loading and no apparent harm.",
     "D17 arrival at (9,17) ordinary step, exact 'You enter what seems to be an older, more primitive world.' confirms Rogue variant of the main level, status gold glyph * instead of $, same 88/88 Pw16/16 AC−2 XL9. No ‘movement off stairs’ before checkpoint. D16 down (59,6) individually verified (c three tiles south at 59,9), no chase, no touch, no casting. Expected D16 landing on reversal (59,6), previous c presence to verify. Upper D16 map minimal and not fully cleared.",
     "Current D16 upstairs-side path to second room (north: x58,13→x58,12→(59,12)→x59,11..9 doorless). Ordinary down at (59,6) farlook exact, currently (57,6) HP88. Scroll at (58,7) exact identify, picked up only briefly Burdened, consumed for i; weight returned normal. c last (60,8) in same room, wounded earlier c fled north and remained alive; identity as cockatrice reverified but do not assume same health or current fleeing. Gold pile (56,7) not picked up. Stashed gold remains 192 known.",
     "D16 exact up (63,19), l near (63,18) positively leprechaun. All 98 HUD gold stashed in bag x T11510 before moving, exact confirmation and HUD zero; 192 assumed total via prior confirmed bag balance, no intervening withdrawal. Left leprechaun alive. Room x58–64,y18–19, doorless N (58,17)→# x58 y16…13. At (58,14) first exact cockatrice (58,12), retreat south known and clear; no close action yet.",
@@ -619,7 +620,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D17 Rogue screen exact older, more primitive world. (9,17) HP88, no enemies seen, no action off landing. G7 before exploration: verify up (rogue stair glyph differs) and source 3.6.7 glyphs, own movement defaults, trap/ghost/bones; confirm normal usable return D16 (59,6), and no contact with unknown letter or item. Only bounded individual moves as observation resolves. Do not rely on complete map or teleport resources.",
+  "next_action": "D17 (10,16) HP88, exact Quantum mechanic Q (5,16), ape Y (5,15), return stairs (9,17) exact and adjacent diagonal. Q can teleport hero on hit (3.6.7 monst.c SP12 AC3 MR10 claw AD_TLPT1d4 and mhitu.c conditional); no teleport control. Avoid both in melee, consider one ordinary dagger throw along inspected y16 or ward/retreat to known up, no unknown item use or relying on cancellation through resistance. D16 rollback last c distant, still reobserve. Don't treat blank lit-map cells or Q capitalization as terrain/identity.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1150,6 +1151,12 @@
       "observed_at": "2026-12-22T02:13:31.553Z",
       "turn": 11537,
       "summary": "G3/G7: true D16 stairs (59,6), two checked east steps from (57,6) away from c last (59,9); no close threat, exact look 'There is a staircase down here', HP88, solid sword and armor, two lizards and fully normal mobility, known food, lit lantern, clear D16 fallback in north room. Versioned dungeon.def places Rogue level 15–18 with normal stair generation in mklev.c. One ordinary down at T11537, exact Rogue banner, new D17 (9,17); no foe visible, no damage or extra move on landing. G7 holds exploration until glyph/route reconciliation. Fully identified cancellation (0:6) no prefix matches verified uncursed via 3.6.7 objnam.c."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:15:32.237Z",
+      "turn": 11578,
+      "summary": "G7 Rogue mapping confirmed actual up from (9,17), shown by % on departure; dark sparse render explored with verified dots, stairs remain close. Limited searches E/N no hidden route seen. New Q exact quantum mechanic and Y exact ape at >4 distance, no HP loss. A read-only versioned search expression failed before any browser input; re-read pinned control and exact previous CI then reobserved same terminal before one checked retreat-adjacent move. Current Q5,16 Y5,15; G2 blocks routine melee because source AD_TLPT. Floor x6,16 checked. Full HP and no conditions."
     }
   ],
   "model_metadata": {
