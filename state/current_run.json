@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 531,
+  "sequence": 532,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T21:53:31.614Z",
-  "checkpointed_at": "2026-12-22T21:53:31.614Z",
-  "base_revision": "a6f15e786d2b2cf909dc6ba211ec375d1a1b05e0",
+  "status": "paused",
+  "observed_at": "2026-12-22T21:56:08.114Z",
+  "checkpointed_at": "2026-12-22T21:56:08.114Z",
+  "base_revision": "9e6a96622530a07c84e597997ea9a07a56b14595",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 3,
     "max_dungeon_level": 21,
-    "turn": 20178,
-    "x": 18,
-    "y": 17
+    "turn": 20227,
+    "x": 40,
+    "y": 12
   },
   "stats": {
     "hp": 148,
@@ -1785,9 +1785,11 @@
     "Main D9 native save T7999 (68,6), on up, HP69/69 AC−2 XL7, unburdened. Wallet $0, 53 coins confirmed in bag. Immediate room clear. Optional unprobed chest (67,5), keep untouched without safety. East closed door (69,7) not opened and potential alternative to western soldier corridor. Mapped west route via (63,6),(62,8),(60,10..14),(55,14). One leprechaun at (56,13), loose floor money (54,13) left; hostile soldier confirmed at (54,10), seen later at (55,13), not confronted. None were seen on fresh safe starting-room frame after withdrawal.",
     "Main D9 (68,6) T7971 on verified upstairs from D8 (75,17). Full HP, no immediate moving creature, lamp working. Visible gold $ around (66,7) and a tool glyph around (67,5), not yet ID; east door (69,7) closed, verify true route. This is separate from known Mine 5 D9. D8 solved western→east via safe southern y11 bypass; path from (57,11) via (58,10),(59,10),(60,10),(61,9),(62,8) door, east over y7, y14 x70, then (71,15),(72,16),(73,17) to (75,17). Actual remembered I (70,18) kept beyond wall; no poison encounter.",
     "Main D8 T7901 (45,6) inside northwest room. Active hidden snake (48,6) physically verified by probing: HP23/25, scared, slow, hiding on northern-choke weapon pile. Last blue gem and adornment ring remain somewhere east, not carried. Cookie thrown missed hidden serpent and I revealed; don't enter y6 pile. Other I markers at (32,8) and (70,18) unverified. Southern y11 bypass now worth retrying promptly because snake exact location is northern and hidden, not physically on southern corridor; nearby second S not ruled out.",
-    "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
+    "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east.",
+    "Home3 Val-loca: up (68,20); arrival and southern route across wide ice; verified dry (62,19/20),(56..51,19),(52,18); blessed Lev allowed y19 west x51→20, west rim (18..20,11..18) cleared many ants and fire/hill giants, west entrance via (19,11)→(20,12), center dry row12 at down (40,12). 6 H clustered east x50..55,y15..16. Source dat/Valkyrie.des potential titan; don't fight unknown H. Actual native save at center down stair."
   ],
   "known_risks": [
+    "T20227 native save on dry central down stair (40,12). Hardfought launcher exact Logged in as Ensslin, r [nh367-hdf]. Six unidentified H east ~10+ squares; no immediate adjacency. No game turns after save.",
     "T20166 fire ant destroyed y potion of healing despite fire resistance (protect consumables in bag, lose instant access tradeoff); no known healing potion, regen active. T20125 giant threw sleeping potion at 7 squares along row; disabled ~5 turns, no lasting injury; don't wait in aligned ranged line, use cover.",
     "Home3 Val-loca source: titan spellcaster possible without MR, fire giants and fast fire ants, ice and lava. No blind contact.",
     "Quest ice filler: rendered dots ambiguous without color; farlook agrees cyan color-6 ice / plain dry; verify terrain and safe route.",
@@ -2057,7 +2059,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest formally accepted by Norn. Obtain Orb of Fate and Bell of Opening from Lord Surtur; next home stairs source18,1→actual20,3 along fixed dry floor only. Secure food, maintain route and safe retreat; avoid lava/ice/pool and examine each filler. No titans or drawbridge exposure without proven countermeasures.",
-  "next_action": "Home3 Val-loca (18,17) currently Lev and regeneration; kill approaching fire ants individually, identify H at20,5 before contact (possible titan); avoid aligned giant ranged attacks. Locate central cave stairs via west entrance; do not descend without safe route and emergency planning. Save on confirmed dry floor if episode deadline.",
+  "next_action": "Authorized next wake: resume existing r [nh367-hdf] Ensslin, compare exact Home3 (40,12) T20227 full HP AC−5 XL14 Satiated Lev, regen left. On central DOWN stair; 6 clustered H east (nearest x50,y15/16), each identify before contact; source Val-loca offset +20,+6 confirmed by down stair. Prefer descend if safe, blessed Lev `>` first lands on dry stair (may need second `>` to descend); check prompt, live threat/turn. Use quest filler dry route and avoid lava; no healing potion, no MR/reflection, regen ready. Consider retrieving nearby unknown amulet x34,y8, ring x53,y9, wand x45,y14 only if safe; do not fight titan without defenses. Lev guaranteed ~160 turns remaining at save, no movement over lava if expiration uncertain.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4202,6 +4204,12 @@
       "observed_at": "2026-12-22T21:53:31.614Z",
       "turn": 20178,
       "summary": "Home3 dry corridor blocked by wide ice gaps; blessed levitation quaffed T20137 on dry; regen ring on L, crossed southern row to west edge. Multiple fire ants/killer bees killed, one healing potion destroyed. HP full, Lev, satiated, unencumbered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T21:56:08.114Z",
+      "turn": 20227,
+      "summary": "Home3 central down stair reached via west approach, full HP, XL14 AC−5 Satiated Lev. T20194 boulder missed; one hill giant two hits killed, regeneration restored. More fire ants killed. Native save confirmed by Hardfought EU Ensslin r [nh367-hdf] menu."
     }
   ],
   "model_metadata": {
