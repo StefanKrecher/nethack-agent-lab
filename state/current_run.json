@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 221,
+  "sequence": 222,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T00:36:22.897Z",
-  "checkpointed_at": "2026-12-22T00:36:22.897Z",
-  "base_revision": "e65808eaaef23bde989e274ceeed1068e46a6c96",
+  "observed_at": "2026-12-22T00:37:31.732Z",
+  "checkpointed_at": "2026-12-22T00:37:31.732Z",
+  "base_revision": "3c448b00500c6a1f1557f1cdc1b5a8f92c683515",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 12,
+    "dungeon_level": 13,
     "max_dungeon_level": 13,
-    "turn": 10047,
-    "x": 30,
-    "y": 17
+    "turn": 10053,
+    "x": 22,
+    "y": 10
   },
   "stats": {
     "hp": 79,
@@ -447,6 +447,7 @@
     }
   ],
   "map_summary": [
+    "Main D13 T10053 stable landing (22,10) directly verified regular upstairs. Own tame saddled horse visible adjacent (23,10). Arrival without injury; last I (22,11) immediately cleared by controlled manual search. Fountain (22,7), observed west corridor (# at 19,10) and east room not yet mapped. Norn calls here; do not enter Quest at XL8 (3.6.7 requires XL14).",
     "D12 southwest room T10047: invisible stalker confirmed using stationary towel with existing telepathy at distance3 and safe removal; pet killed with exact alert. Known previous I at (26,17)/(26,19) may be stale; fresh % at (27,17), not eaten. Horse alive at (26,18), 79/79 player.",
     "Main D13 T10043 arrived (22,10) at actual verified ordinary upstairs; messages from Norn mentioning Shrine of Destiny and transporter; Quest branch entry likely on D13, portal location unknown, not entered. D13 starting room visible x21–24 y7–11, fountain near (22,7), western #, east unobserved, unknown unseen creature acted (I 22,11). Original tame horse confirmed at (21,10). Reversed successfully to D12 actual down (27,19), horse and unseen follower came too, now D12 SW Room (28,18) HP79, pet x26,18, I x26,19. No quest entry attempted.",
     "Main D12 SW Room x25–31 y16–19. Secret corridor (33,18) -> cardinal open door (32,18) -> clear room. Actual regular staircase down (27,19) confirmed via look here; current player on it, no special stair description. T10043 tame saddled horse exact farlook adjacent (28,19), no other nearby visible monsters. Failed dust read E.bereth; no ward reliance.",
@@ -547,6 +548,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D13 real upstairs (22,10) -> D12 (27,19), previously verified reversible with pet; don't assume all foes stay behind. D12 East exit via x32,18, native secret #33,18, known stairs to D11.",
     "D12 proven immediate rollback from ordinary depth below, ordinarily same D12 down stair (27,19) and east through door (32,18) then # (33,18) north to North Room; verify actual alignment/arrival and local threats. D12 dust at (27,19) malformed, not protection.",
     "Native save (52,15) on verified actual dust. Reobserve both directions with lit lamp; west g (47,15) last seen at distance5 before save, not cleared; east Gremlin fled toward (56,15) then out of view, not dead. No crossing a grease/fountain room on stale positions. At most one meaningful step per active threat.",
     "D12 East Room (58–64,12–15) clear at T9686; earlier path to home through door (57,15) and east–west corridor. Don't assume landing room safe: at least two gremlins near fountain after verified cloning T9669, independent horse and gnome nearby. South of north door room plentiful maneuver; no source of guaranteed healing or escape charges.",
@@ -562,7 +564,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Explore the newly revealed southwest D12 passage for preparations and actual down stair; keep verified route back and pet.",
-  "next_action": "Reverify stale I markers without consuming turns from afar; safe southeast path back to known (27,19) avoiding fresh corpse. Tame horse adjacency before D13 staircase, reobserve arrival and verify opponent absent. Prior D13 audible Norn; do not enter quest prematurely at XL8.",
+  "next_action": "Explore D13 ordinary terrain from verified stair with brisk safe single-actions and short gated routes. Avoid fountain, unseen hostiles, and Quest portal if discovered; establish equipment/XP/escape readiness. Use known return route; don't assume I markers represent live threats or are harmless without testing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -847,6 +849,12 @@
       "observed_at": "2026-12-22T00:36:22.897Z",
       "turn": 10047,
       "summary": "At T10045 player (29,17), enemy distance3, horse engaged; G2/G4/G8 PASS bounded stationary towel q with reversible known effect, full HP, verified position, no unknown visible enemy within close range and actual east retreat. Blind telepathy farlook exactly 'an elemental (invisible stalker) [seen: telepathy]' (26,17). Removed towel promptly with exact sight restored, no blind move. 3.6.7 monst.c stalker speed12 and one 4d4 claw, warhorse speed24, kick 1d10 plus bite 1d4. Another safe step east at range, controlled acknowledgment showed 'It is killed!' after its bites, fresh corpse glyph (27,17), horse still visible (26,18), player 79/79. Retained recorded I positions until checked, not proof of extra creatures."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T00:37:31.732Z",
+      "turn": 10053,
+      "summary": "On D12 manual adjacent search at (27,18) removed both remembered I glyphs at (26,17),(26,19) at HP79, as 3.6.7 detect.c dosearch0 unmaps invisible markers when no monster on tile. Confirmed adjacent tame saddled warhorse before second descent. Reached actual D13 up at (22,10) with pet, exact 'You again sense the Norn pleading for help.' Same earlier I at (22,11) cleared on one bounded adjacent search, no harm. No other visible enemy at landing. Quest entry not attempted: 3.6.7 quest.c not_capable compares against quest.h MIN_QUEST_LEVEL 14; current XL8."
     }
   ],
   "model_metadata": {
