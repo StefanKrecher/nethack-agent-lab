@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 283,
+  "sequence": 284,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T07:07:03.442Z",
-  "checkpointed_at": "2026-12-22T07:07:03.442Z",
-  "base_revision": "64a94ec7cc3379553f025af4952e57946bb78c7b",
+  "observed_at": "2026-12-22T07:10:39.218Z",
+  "checkpointed_at": "2026-12-22T07:10:39.218Z",
+  "base_revision": "733ad3205bfd69e4dd70877ec58047d977fddfa9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 20,
+    "dungeon_level": 19,
     "max_dungeon_level": 21,
-    "turn": 11978,
-    "x": 11,
+    "turn": 12001,
+    "x": 21,
     "y": 6
   },
   "stats": {
@@ -31,7 +31,7 @@
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "normal; Hungry T11958, one carrot v eaten T11959, exact rotten-food message but HP83 and no displayed confusion/ailment, temporary nutrition. Approx seven carrots remain; two rations in bag as last read.",
+    "hunger": "normal; Hungry T11980, safely retrieved and fully consumed one bagged food ration T11985, normal status thereafter. One additional ration and 13 apples in bag; 7 carrots carried.",
     "encumbrance": "unburdened confirmed after ration",
     "gold": 0
   },
@@ -491,6 +491,7 @@
     }
   ],
   "map_summary": [
+    "D20 verified down (11,6), northern west room (8..12,y3..6), south exit (10,7), corridor x10 y8..14 then x11 y14..16, actual staircase up (12,16) to D19. Statue hill giant (11,17) confirmed farlook, potion (10,17) left. Iron piercer (9,3) dropped; helm protected from impact, left alive. D19 arrived (21,6) after exact up.",
     "D21 retreat from mummy to NW: (24,13) via (24,12) then x25 y12..6, deliberate unlock and open western (24,6) no traps found. Entered (24,6)→west along y6 x21 room, exact peaceful tengu on left. D21 upstairs (21,4) positively confirmed, important recovery after forced fall; no inferred map from orientation. High-waterline left only max D21, now current D20.",
     "Current D20 (11,6) @ on ordinary transition from verified D21 upstairs, HP88/88, adjacent a(12,6) not yet classified; few dark room tiles, no turn off landing. D21 west upstairs found exactly (21,4), north room x20–23 y3–8, peaceful tengu last (19,7). D21 room can be a safe reversal if still clear. No monster followed on observed normal upward landing. No actual durable light found yet.",
     "Current D21 (24,13) HP83, hunger clear following one carrot, no other status and no visible monsters. D21 after staying on verified x45,19 ward to recover, left ~77 HP while mummy fled. Recovered known unlit M, dropped only empty e, then traversed west y17 x45→x24 via long ambient-lit room x25..37 y16..18. No stairs there, gold (29,17) untouched; M pursued slowly without getting adjacent again. West door (24,17) open and # x23 y14…17 then x24,14→(24,13), new continuation north. M not visible in current corridor.",
@@ -624,6 +625,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D19 presently dark, tiny local visible patch, unknown global level layout. No durable light; preserve M for specific need. D20 iron piercer alive last (9,3), avoided; unidentified potion and ring left behind. No claim protected from all ceiling attacks.",
     "D20 dark; primary m and reserve e exhausted; M unlit short emergency fuel only. D21 west up traversed, previously seen ettin mummy is not dead. D19 entirely unreached. No proven reflection, poison/stone/magic resistance, or controlled water travel.",
     "D21 nearby ettin mummy just repelled, source 3.6.7 two 2d6 claws SP12, mindless, exact 17 HP in one exchange. Recover at exact dust ward and avoid letting it close again; no guarantee against hostile humans, worn dust or blindness. Current recovery location (45,19) is not stair; don't assume a safe south exit.",
     "D21 involuntary landing unverified special-level identity, possible Medusa by official 3.6.7 depth range. No confirmed stone resistance, reflection, or water movement. Do not light increases at unidentified shoreline or accept gaze/contact risks. Short known conditional lizard counter to delayed stoning not a cure for instant gaze.",
@@ -681,7 +683,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, reconnect upward to known D18 and secure sustainable light and defensive capabilities.",
-  "next_action": "D20 (11,6) after exact restored character and turn. Inspect nearby alphabetic monsters and route per G0–G8, known down here to D21 as fallback, prioritize D20 up toward known D18 and new illumination. M short reserve. No blind magic.",
+  "next_action": "D19 (21,6), HP88/88, no visible hostile, tiny dark local room. Confirm down underfoot, find upward route to D18, replenish portable light. Short reserve M only, no blind magic. G0–G8.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1338,6 +1340,12 @@
       "observed_at": "2026-12-22T07:07:03.442Z",
       "turn": 11978,
       "summary": "Original Hardfought EU browser had disconnected. Ordinary reconnect and login on same account; original Resume [nh367-hdf] shown. Exact restoring save file and 3.6.7-1 version; actual Ensslin dwarf lawful Valkyrie status exactly D20 (11,6), HP88/88 Pw16/16 AC−2 Xp9 T11978, no ailments and no local hostile visible. No turn consumed or new instance created."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T07:10:39.218Z",
+      "turn": 12001,
+      "summary": "D20 T11980 hungry; exact inventory 7 carrots, 2 lizards, bag contained 13 apples and two distinct rations. Retrieved only one confirmed ration e and finished it T11985; no hunger or harm. West room ambush T11988 'An iron piercer suddenly drops from the ceiling! Its blow glances off your helm.' HP88 unchanged. Avoided it via checked south route. At T11996 identified H(11,17) as a statue of a hill giant, not foe. Actual path to D20 upstairs (12,16), HP88 throughout, confirmed ': There is a staircase up here.' then '<' and acknowledged exact climb message. D19 (21,6) T12001 HP88/88 no visible foe, unburdened, no ailment. No further game action before checkpoint."
     }
   ],
   "model_metadata": {
