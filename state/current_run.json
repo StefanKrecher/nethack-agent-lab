@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 242,
+  "sequence": 243,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:32:15.079Z",
-  "checkpointed_at": "2026-12-22T01:32:15.079Z",
-  "base_revision": "400edfb020bfe3d8270c8d29f7757a54807bf104",
+  "observed_at": "2026-12-22T01:33:23.864Z",
+  "checkpointed_at": "2026-12-22T01:33:23.864Z",
+  "base_revision": "62e887ae9391ccb073e4656ed2e0fb5999b30c6e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -306,12 +306,12 @@
     {
       "letter": "O",
       "appearance": "MAPIRO MAHAMA DIROMAT",
-      "identity": null,
+      "identity": "scroll of confuse monster",
       "buc": "blessed",
       "quantity": 1,
       "shop_offer": 38,
       "inferred_base_price": 100,
-      "notes": "T7412–7421 Annootok calibrated 3/8 price (using H and known Earth earlier). Clearly not an identity. Offer declined and verified own item recovered."
+      "notes": "T11138 actual identify. Consider source-verified preparation before an isolated, non-resistant foe, not as immediate escape after taking damage."
     },
     {
       "letter": "k",
@@ -366,12 +366,12 @@
     },
     {
       "letter": "G",
-      "identity": null,
+      "identity": "wand of light",
       "appearance": "curved wand",
       "quantity": 1,
-      "buc": null,
-      "charges": null,
-      "notes": "Acquired from ghost's recovered D12 cache, explicit inventory T9767. Kept outside bag; no use or identity inferred. G4 FAIL after source check: unknown BUC/capacity, bones may be cursed; some initial wand classes have 15 charges (mkobj.c). On attempted engrave charge removed then rare backfire, read.c wand_explode can produce 16d6 (max96) for normally high-charge types, not bounded below current HP79. Unused, no power/identity assumed."
+      "buc": "cursed",
+      "charges": 14,
+      "notes": "T11138 direct identify 'G - a cursed wand of light (0:14).' Never use while cursed (15d6 max90 on cursed zapping/engraving after charge loss at present, HP88). No charge spent; not a control/escape item."
     },
     {
       "letter": "i",
@@ -387,14 +387,6 @@
       "quantity": 1,
       "buc": null,
       "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen."
-    },
-    {
-      "letter": "o",
-      "appearance": "ZLORFIK",
-      "identity": null,
-      "buc": null,
-      "quantity": 1,
-      "notes": "T11132–33 paid Glenbeigh 36 gold. Strong exact price identification hypothesis: source 3.6.7 objects.c identify base20, next randomized scroll cost≥50, shk.c C9 ×4/3 + unidentified surcharge ×4/3 rounds to36. Read safely to prove name; use first identification on curved unknown G unless inventory changes."
     }
   ],
   "identified_items": [
@@ -434,6 +426,21 @@
       "appearance": "marble wand",
       "identity": "wand of digging",
       "evidence": "T9505 exact in-game engraving identification; readback exact letter; one usable demonstrated charge consumed."
+    },
+    {
+      "appearance": "ZLORFIK",
+      "identity": "scroll of identify",
+      "evidence": "At T11138 direct read 'This is an identify scroll' confirmed earlier 36 gold price hypothesis; consumed."
+    },
+    {
+      "appearance": "curved wand",
+      "identity": "wand of light",
+      "evidence": "T11138 uncensored inventory identify exact cursed wand of light (0:14), untouched."
+    },
+    {
+      "appearance": "MAPIRO MAHAMA DIROMAT",
+      "identity": "scroll of confuse monster",
+      "evidence": "T11138 actual identify exact blessed scroll of confuse monster."
     }
   ],
   "map_summary": [
@@ -575,7 +582,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "At D14 (70,8), verify full HP88, normal state, paid ZLORFIK o and no danger. G4 read on exact price inference (source excludes alternatives at 36 for labeled scroll with Ch9), then only select actual inventory items seen; first G curved wand to resolve BUC + identity. Do not zap unknown or infer protections. Look for useful further same-label or a safe BUC/escape plan.",
+  "next_action": "D14 (70,8), 88HP, 125 gold, controlled. Cursed light wand G not useful; never zap until verified uncursed. Blessed confuse monster O is confirmed; cache it until appropriate. Inspect last unpriced bookstore scroll at (73,5) if actual opportunity, budget 125 plus prior stowed gold, avoid mimics, then pursue safe resistance/escape/armor. Consider known owned VAS floor clue but not blind reading. No goal to stockpile optional items.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -986,6 +993,12 @@
       "observed_at": "2026-12-22T01:32:15.079Z",
       "turn": 11138,
       "summary": "At Glenbeigh shop additional small mimics killed with direct checked attacks, no damage to hero or shop. Exact welcome to XL9, HP88/88 Pw16/16. Price shelves: DAIYEN FOOELS 267, LOREM IPSUM 67/89, enchant weapon 80, VAS CORP BET MANI 133 accompanied by peaceful wizard fleeing, and ZLORFIK 36. 3.6.7 objects.c and shk.c show base20 identify is unique for randomized labels at exact CHA9 price 36 (double 4/3 surcharge); source-checked inference, not name known until reading. Picked exact one as o, paid confirmed prompt 36, exact purchase and gratitude, HUD 125. Exited peacefully to clear (70,8), no debt or injury."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:33:23.864Z",
+      "turn": 11138,
+      "summary": "From verified safe D14 corridor read paid ZLORFIK; exact 'This is an identify scroll.' Via two actual inventory selections identified G cursed wand of light (0:14) and O blessed scroll of confuse monster. Identify consumed; no other item used. The earlier G4 rejection was materially correct: confirmed curse and 14 charges, engrave/zap charge-before-backfire can reach 15d6=90 > current 88. No assumed new resistance or escape. Player 88/88 without condition."
     }
   ],
   "model_metadata": {
