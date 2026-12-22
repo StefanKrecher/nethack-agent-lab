@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 279,
+  "sequence": 280,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:52:51.792Z",
-  "checkpointed_at": "2026-12-22T02:52:51.792Z",
-  "base_revision": "5075ae5281b9a694cfc9330808fc9eb6bbbced49",
+  "observed_at": "2026-12-22T02:55:09.922Z",
+  "checkpointed_at": "2026-12-22T02:55:09.922Z",
+  "base_revision": "240def48e74caba64070c135290846446ec4ba91",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 11912,
-    "x": 45,
-    "y": 19
+    "turn": 11959,
+    "x": 24,
+    "y": 13
   },
   "stats": {
-    "hp": 72,
+    "hp": 83,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
     "ac": -2,
     "xl": 9,
-    "hunger": "normal; D15 room (23,11) exact new food ration picked up T11424, stowed T11425, so two rations in x as last reconciled, plus previously known 13 apples and 8 carried carrots.",
+    "hunger": "normal; Hungry T11958, one carrot v eaten T11959, exact rotten-food message but HP83 and no displayed confusion/ailment, temporary nutrition. Approx seven carrots remain; two rations in bag as last read.",
     "encumbrance": "unburdened confirmed after ration",
     "gold": 0
   },
@@ -250,12 +250,6 @@
           "quantity": 1,
           "prior_letter": "H",
           "notes": "D12 NE room pickup T9927 and exact stowed T9928; not worn."
-        },
-        {
-          "identity": "lamp",
-          "quantity": 1,
-          "buc": null,
-          "notes": "Previously external tested M, off since T11705, put inside exact T11715. Approximately eight fuel ticks, last 25 warning T11688; reserve only."
         }
       ]
     },
@@ -342,7 +336,7 @@
     {
       "letter": "v",
       "identity": "carrot",
-      "quantity": 8,
+      "quantity": 7,
       "buc": null,
       "notes": "T9767 inventory exact 10 carrots; one thrown and devoured T9769. Outside bag for pet/food."
     },
@@ -390,15 +384,6 @@
       "recharges": 0
     },
     {
-      "letter": "e",
-      "identity": "lamp (type not formally identified)",
-      "appearance": "lamp",
-      "quantity": 1,
-      "buc": null,
-      "notes": "T11713 exact older saved w oil lamp removed from bag as e, confirmed lit T11714, only active light now; historically it had 50 fuel T10616 and was turned off within ~17 turns, so reserve is limited. Do not ignore warnings. Exact 'Your lamp seems about to go out' T11724, 25 ticks, turned off at T11744 after brass m activated T11743; brief remaining fuel only (~5). Not the active light. Relit D21 T11874, exact 'Your lamp has gone out.' T11879. Empty; no further use without legitimate refill.",
-      "fuel": 0
-    },
-    {
       "letter": "o",
       "appearance": "LOREM IPSUM",
       "identity": "scroll of light",
@@ -412,6 +397,23 @@
       "quantity": 1,
       "buc": null,
       "notes": "T11906 exact pickup D21 (47,18) after giant ant kill, intact and no burden. Unread. Choose strategic capability such as likely useful potion/ring after threats cleared; do not casually equip or use unverified magic."
+    },
+    {
+      "letter": "e",
+      "identity": "lamp (type not formally identified)",
+      "appearance": "lamp",
+      "fuel": 0,
+      "buc": null,
+      "quantity": 0,
+      "notes": "Empty; deliberately dropped D21 (45,19) T11913, not carried."
+    },
+    {
+      "letter": "M",
+      "identity": "lamp (type not formally identified)",
+      "appearance": "lamp",
+      "buc": null,
+      "quantity": 1,
+      "notes": "The tested reserve M again external after verified extraction T11914, unlit. Estimated ~8 fuel ticks, previous T11705 turn off. Only portable light known usable. Kept apart from i cancellation as appropriate; no wand put in bag."
     }
   ],
   "identified_items": [
@@ -489,6 +491,7 @@
     }
   ],
   "map_summary": [
+    "Current D21 (24,13) HP83, hunger clear following one carrot, no other status and no visible monsters. D21 after staying on verified x45,19 ward to recover, left ~77 HP while mummy fled. Recovered known unlit M, dropped only empty e, then traversed west y17 x45→x24 via long ambient-lit room x25..37 y16..18. No stairs there, gold (29,17) untouched; M pursued slowly without getting adjacent again. West door (24,17) open and # x23 y14…17 then x24,14→(24,13), new continuation north. M not visible in current corridor.",
     "D21 initial east door (61,5) checked and opened on 2nd attempt but darkness made next tile unconfirmed; returned to south doorway (58,8), confirmed cleared route # via x57,y9–11 west via x54 to x53,y13 and intersection (51,13); their south # to x51,y19. Exact peaceful tengu in lower corridor left alone. Small room (47–49,y15–19) got one genuine giant ant (single bite1d4) confirmed kill, identified scroll s at (47,18), later exact ettin mummy from east right came while avoiding combat. West exit (46,17) to corridor (45,17).",
     "Current D21 (45,19) HP72, exact Elbereth verified T11912; ettin mummy from east room inflicted 17 in one round from adjacent (45,18), exact fled T11912 after fresh dust ward. (45,20) dark corridor ends as seen, no additional exit known. D21 west of this region a lighted-looking room x25–38,y15–18 visible via ambient from edge, not yet reachable from known corridor. (45,17) y17 west branch only visible # through x44, length uncertain. Keep ward credible and scout cautiously when recovered.",
     "Current D21 room x55–60 y4–7, (60,5) HP88, east closed (61,5), south doorless-looking (58,8)→# y9, gold (58,4) not taken. At arrival D21, zero-turn overview only showed ordinary level line, afterwards brief stationary towel showed far i/a/n and no @ or nearby foe; exact towel removed promptly. No water visible and no confirmed Medusa. Lit e just to map local geometry. Large box (60,6) exact no traps, opened with known J and inspected, empty and left. E reserve burned out exact T11879, main lantern also empty; M in bag with ~8 estimated ticks from earlier. No next stair seen.",
@@ -675,7 +678,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 in D18; replenish fuel reliably, improve defenses/escape and locate sustainable route toward Medusa without confusing depth and readiness.",
-  "next_action": "D21 (45,19) HP72/88 and no visible foe, exact fresh Elbereth read underfoot; source SP12 ettin mummy two 2d6, caused 17 hit points in same turn (88→71) before exact retreat. Do not rely on flight persistence, no dark chase; one stationary verified search at a time for recovery on ward if clear, or recheck real north/south corridor with latest perception. Current south at (45,20) known monitored dead end. Desired exit past (45,17) west only when actually visible and safe. s known identify scroll obtained, don't read while endangered; m and e empty with short M in bag. Light/up still open objectives.",
+  "next_action": "D21 current (24,13) HP83/88, fresh Hungry cleared, verify unconfused/no foes then inspect # north/west along known (24,12). Keep mobility in unlit simple corridors; reserve portable M outside bag ~8 ticks, only activate if needed to identify immediate route and verify new risk. Do not lose track of mummy (last behind southwest lit-room path, no kill). Target true upstairs and lamp/merchant. Known s identify scroll unspent. Avoid southwards trapdoor or dark commitment needing durable light.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1308,6 +1311,12 @@
       "observed_at": "2026-12-22T02:52:51.792Z",
       "turn": 11912,
       "summary": "Followed verified D21 south corridor in darkness one observed # at a time. Peaceful tengu bypassed; giant ant exact kill in lower room with no loss, exact s scroll of identify pickup. Then confirmed ettin mummy, source monst.c SP12 AC4 two 2d6 and mindless. Tried to pass south-west corridor not entering combat deliberately; next return from dead end y20, mummy rounded corner and hit twice in one action at (45,19), HP88→71. G8 no attack, wrote with finger; exact Elbereth T11912 and separately observed 'The ettin mummy turns to flee.' HP72 now, no visible threat. Keep no false safety/kill claim and verify recovery."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:55:09.922Z",
+      "turn": 11959,
+      "summary": "Ward on x45,19 exact after recent flight; deliberately dropped empty e only and pulled tested unlit M from bag, no burden. Checked passive recovery HP72→77, confirmed M fled again without damage, left Ward only while area visibly clear. Pursuer reappeared at safe distance; moved through actually ambient lit west room and through old door without combat. M last behind x27 area and is alive, not claimed contained. D21 (24,13) HP83 Hungry T11958; ate exact known carrot v, rotten-food message but Hungry cleared and no other status or harm. No visible foe, unlit, practical recovery route north and safe use of small light reserve if needed. No stair or light acquired in route."
     }
   ],
   "model_metadata": {
