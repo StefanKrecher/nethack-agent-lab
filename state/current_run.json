@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 275,
+  "sequence": 276,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:40:16.303Z",
-  "checkpointed_at": "2026-12-22T02:40:16.303Z",
-  "base_revision": "dd9b745d4e9d96e7a5b2906a42d9fe9bd09d06e9",
+  "observed_at": "2026-12-22T02:45:00.434Z",
+  "checkpointed_at": "2026-12-22T02:45:00.434Z",
+  "base_revision": "35e0cedf3bd9393b9b23d41abc03ce36e5178e8e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 18,
     "max_dungeon_level": 18,
-    "turn": 11779,
-    "x": 12,
-    "y": 17
+    "turn": 11855,
+    "x": 30,
+    "y": 6
   },
   "stats": {
     "hp": 88,
@@ -335,8 +335,8 @@
       "buc": null,
       "charges": null,
       "known_charges_spent": 5,
-      "quantity": 1,
-      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed. T9693 exact 'The wand is too worn out to engrave.' Operationally exhausted; no repeated checks or emergency dependence, recharge before relying.",
+      "quantity": 0,
+      "notes": "Exact 3.6.7 digging identification T9505 and second verified use T9508 D10 staircase ENGRAVE Elbereth. Remaining charges unverified. From versioned dig.c: no downward zap on stairs (bounce damage); useful on normal floor subject to level restrictions and can free non-whirly swallowing. Never put in probable holding bag. T9519 verified third use to carve Elbereth at D10 (21,7); no guaranteed charge left. T9520 fourth verified effect opening ordinary dry D10 floor hole. Remaining charges unknown; generated ray wands start 4–8 in 3.6.7 mkobj.c, so after four observed uses zero remaining is possible; never rely without direct effect. Fifth verified use T9649 made exact durable ward on D12 (49,8), remaining unknown, not guaranteed. T9693 exact 'The wand is too worn out to engrave.' Operationally exhausted; no repeated checks or emergency dependence, recharge before relying. Explicitly dropped gear for weight at D18 (31,6) T11843, confirmed unburdened. Still empty; not carried.",
       "charge_status": "operationally depleted; precise numeric value not independently observed"
     },
     {
@@ -360,7 +360,8 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame. Confirmed off via 'Your lamp is now off.' T11639 after reserve M verified off. Active protection was preserved, no tick of lantern burn while unlit. At most ~28 displayed turns consumed after last dim warning before switched off; if 50 warning, roughly ~21 turns left; exact fuel unknown. Relit T11704 (exact lantern/lamp on response tied to m) and active, actual old dim warning margin unknown. Confirmed lit again T11704, turned off at T11714 to preserve unknown remaining fuel, e lit. Relit with exact on T11743, e off T11744. Active on D18 arrival. Dim exact T11753; brass wording can be ambiguous 150/100/50/25 (see timeout.c), inferred interval from prior warning roughly 50 active burns but treat as low and replenish soon."
+      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame. Confirmed off via 'Your lamp is now off.' T11639 after reserve M verified off. Active protection was preserved, no tick of lantern burn while unlit. At most ~28 displayed turns consumed after last dim warning before switched off; if 50 warning, roughly ~21 turns left; exact fuel unknown. Relit T11704 (exact lantern/lamp on response tied to m) and active, actual old dim warning margin unknown. Confirmed lit again T11704, turned off at T11714 to preserve unknown remaining fuel, e lit. Relit with exact on T11743, e off T11744. Active on D18 arrival. Dim exact T11753; brass wording can be ambiguous 150/100/50/25 (see timeout.c), inferred interval from prior warning roughly 50 active burns but treat as low and replenish soon. Actual 'Your lantern has run out of power.' at T11853 exact; unlit and operationally empty. Only use after a legitimate verified refill.",
+      "fuel": 0
     },
     {
       "letter": "w",
@@ -395,6 +396,14 @@
       "quantity": 1,
       "buc": null,
       "notes": "T11713 exact older saved w oil lamp removed from bag as e, confirmed lit T11714, only active light now; historically it had 50 fuel T10616 and was turned off within ~17 turns, so reserve is limited. Do not ignore warnings. Exact 'Your lamp seems about to go out' T11724, 25 ticks, turned off at T11744 after brass m activated T11743; brief remaining fuel only (~5). Not the active light."
+    },
+    {
+      "letter": "o",
+      "appearance": "LOREM IPSUM",
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "notes": "T11842 D18 (31,6) exact picked labeled scroll. D14 Glenbeigh exact quoted LOREM IPSUM prices 67/89 consistent same base50; 3.6.7 objects.c light is unique generated scroll base50, pricing inference high not formal identification until read. BUC unknown; cursed light scroll darkens. Not yet read."
     }
   ],
   "identified_items": [
@@ -467,6 +476,7 @@
     }
   ],
   "map_summary": [
+    "D18 north route from up (12,17) through (11,11) and # through (14,6), NW room x11–20,y3/4, east (21,4) and long # y3 via x28..42. East x42,3 no secret from ~14 checked searches. Encountered living ettin x31,5, avoided, not dead, and isolated rock mole slain with two checked hits T11830. Returned west and entered off # x32,3 to actual side room x30..34 y5/6 via (32,4). Scroll o LOREM IPSUM picked at (31,6), known exhausted digging wand left here. Ward not established. South-east door (33,7) exact closed, untouched; south-west (30,7) exact open, corridor (30,8) where m ran out T11853, back two verified moves into room at (30,6). E corridor x33,8 dead-end or elsewhere not pursued. Other exit (29,6)/# and south branch via (30,9) not yet explored.",
     "D17 after naga: confirmed south doorless (18,6) to east (19,7) and south (19,8) in west-middle room. East doorway (22,11)→y11 tunnel x31, then north x31,y9 and east to doorway (45,9). Ring room: duplicate free action at (46,9) left, unidentified ring (46,12) and coin pile (48,12) left. South doorless at (49,13) then # y14 west to x36; bounded search exposes doorless (36,15). Bottom-middle room with exact D17 down (36,18), scale mail (35,18) left (known class not upgrade). Other eastern door (38,17) likely joins earlier y17 dark hallway but not traversed. No poison, sleep, or magic-resistance assumptions.",
     "D18 regular landing (12,17) HP88/88 Pw16/16 AC−2 XL9 $0, no nearby visible foe. Local room roughly x11–14,y12–17, potion glyph (11,13), exits apparently to north (11,11) and east on y17 pending exact confirmation. D17 down came from (36,18) confirmed exact both farlook and same-tile '%' Rogue, ventured no extra steps in D18 before checkpoint.",
     "At (16,5), pulled red naga into room after distinct trap escape; one wait allowed it into (17,5), hit and bit once (86 to80) then exact kill T11721, no crossfire or unusual status. Path to south doorway (18,6) should use already seen east y5, don't step x16,4 gas or x15,3 pit. No visible enemies at confirmed kill.",
@@ -591,6 +601,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D18 m fuel zero, e and M only short reserves. Ettin last (31,5), weapon-claws source SP12 AC3 2d8+3d6 attack base, potentially more with weapon. No actual current nearby threat after retreat, do not claim undead behavior for living giant. Potion emerald left D18 (11,13), unverified identity.",
     "Red naga exact D17 (18,6), SP12, 2d4 bite, fire breath. Fire resistance on hero, exposure can still threaten inventory; no blind melee into unknown south. Explicit pit x15,3 and sleeping gas x16,4, leave avoided.",
     "D17 current hidden ordinary pit (15,3), 5HP initial, no nearby visible adversaries; preserve adjacent safe path and do not assume freed until exact movement/escape. Lantern has limited fuel; main m now on since T11704, reserve M off with approximately eight ticks based on 25-T countdown and original remaining bagged w is still unverified.",
     "D17 pit viper exact killed T11636, no poison or condition observed after successful contact. Lantern urgent. No newly established poison resistance or guaranteed safety of unlabeled potions/loot.",
@@ -644,7 +655,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Continue original Attempt 24 in D18; replenish fuel reliably, improve defenses/escape and locate sustainable route toward Medusa without confusing depth and readiness.",
-  "next_action": "D18 (12,17), exact arrival 88/88, no visible foe. Verify staircase up and actual return D17 (36,18), clear room, look at potion (11,13) with no assumption/use. Main brass m lit since T11743 after the older oil-light transfer; exact dim T11753, remaining fuel at least ~24 only if last warning was 50 (may be 25 under exact indistinguishable phrasing if lantern_message at 25; no exact promise). Two very short unlit lamp reserves e outside and M stowed. Prioritize a verified refill/lighting route and safe room by exploring only visible terrain. Don't use unknown potions, candles only if needed for immediate survival and within readiness.",
+  "next_action": "D18 (30,6) HP88, no nearby visible foe, m actually exhausted. Current known room with real return via (32,4→32,3) north or open S (30,7) wall hook; don't chase Ettin (last seen (31,5), no longer visible) or push into dark unobserved ground. Prospective scroll of light o LOREM IPSUM inferred unique base50 from two D14 prices (67/89) and objects.c; BUC unverified. Consider one controlled read in this known/no-threat room since BUC failure means more darkness, then verify exact identity/effect; small e carried (~5 fuel) and M stowed (~8) can relight as last resort. No indiscriminate potion testing or spending invocation candles as routine. Seek sustainable new lamp/oil/actual ambient-light path before deeper commitment. Empty u left at (31,6) not carried.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1253,6 +1264,12 @@
       "observed_at": "2026-12-22T02:40:16.303Z",
       "turn": 11779,
       "summary": "Safely found D17 ordinary down (36,18) via western-middle -> ring room -> hidden doorway (36,15), avoiding both marked traps. Rogue % interpretation explicitly confirmed. e warned 25 fuel T11724, switched m on before e off (T11743/T11744), m warned dim T11753 but still lit. D17 scale mail and duplicate ring free action not taken. At D17 stairs full HP88, two lizards, backed return geography, ready weapon and food, limited live light. G3 chose a single reversible normal descent; actual D18 (12,17) HP88, potion and room, no foe, no extra turn. D18 is new max depth and Rogue level is behind current route; not an ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:45:00.434Z",
+      "turn": 11855,
+      "summary": "D18 exact up (12,17), unidentified emerald potion (11,13) left, no automatic use. Followed north/east corridors with repeat dim warnings; last at T11828 matched 25 at actual T11853 full depletion ('Your lantern has run out of power.'). Known slow nonpoisonous rock mole blocked y3 return, isolated kill T11830 no damage. Living ettin exact farlook earlier moved out of sight, not pursued. Lamp-safe two confirmed return steps after actual exhaustion, arrived (30,6) HP88, no foe. D18 LOREM IPSUM o picked T11842, temporarily burdened; only known empty digging u dropped T11843 to restore mobility. Price/source suggest light, untested BUC. Current action halted before unknown surroundings."
     }
   ],
   "model_metadata": {
