@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 268,
+  "sequence": 269,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-22T02:24:56.300Z",
-  "checkpointed_at": "2026-12-22T02:24:56.300Z",
-  "base_revision": "eb4792c850004ea7ea05b4f7bfce57179d8ecb32",
+  "status": "paused",
+  "observed_at": "2026-12-22T02:26:59.829Z",
+  "checkpointed_at": "2026-12-22T02:26:59.829Z",
+  "base_revision": "2f9f224429cd4663686939c6847236a9781b5481",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11636,
+    "turn": 11647,
     "x": 65,
-    "y": 12
+    "y": 9
   },
   "stats": {
-    "hp": 82,
+    "hp": 84,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -157,7 +157,7 @@
       "appearance": "bag",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Uncursed at Minetown altar. Two owned food rations inside at T7130, immediately eliminated Burdened without other inventory change: strong evidence for bag of holding, not formally identified. No wands, containers or emergency items inside. T10633: 2 rations remain after eating one on D14, 13 apples as observed bag menu, and additionally former oil lamp w off and stowed with earlier lamp M. Treat retained in-bag identifiers as pre-stow only.",
+      "notes": "Probable holding bag, uncursed on altar, verified lighten loads. Direct T11636 list before M extraction: 192 gold, gloves, +0 oilskin cloak, 13 apples, two food rations, listed potions, moonstone ring, seven candles, two lamps. Extracted older M only; one lamp remains. No cancellation wand or other wand inside.",
       "contents": [
         {
           "identity": "candles (tallow inferred from 13 retail; exact type/BUC not tested)",
@@ -224,7 +224,7 @@
         },
         {
           "identity": "food ration",
-          "quantity": 3,
+          "quantity": 2,
           "buc": null,
           "prior_letter": "F",
           "notes": "Exact put 3 food rations into bag T9768."
@@ -252,11 +252,10 @@
           "notes": "D12 NE room pickup T9927 and exact stowed T9928; not worn."
         },
         {
-          "identity": "old lamp",
+          "identity": "lamp",
           "quantity": 1,
           "buc": null,
-          "prior_letter": "M",
-          "notes": "Exact 'You put a lamp into the bag' T9928; w active outside, M previously limited fuel, unlit."
+          "notes": "Exactly two 'a lamp' lines before M extraction T11636, second one still in bag. Exact fuel unknown; historically former oil lamp turned off/stowed at T10633."
         }
       ]
     },
@@ -361,7 +360,7 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": null,
-      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame."
+      "notes": "T10629 picked up D13 (4,13), T10630 exact lamp on, T10633 inventory explicitly 'm - a brass lantern (lit)'. Remaining exact fuel unknown; working and no dimming seen. Actual 'Your lantern is getting dim.' T11610, source threshold shared 150/100/50; strategic warning, functional on frame. Confirmed off via 'Your lamp is now off.' T11639 after reserve M verified off. Active protection was preserved, no tick of lantern burn while unlit. At most ~28 displayed turns consumed after last dim warning before switched off; if 50 warning, roughly ~21 turns left; exact fuel unknown."
     },
     {
       "letter": "w",
@@ -388,6 +387,14 @@
       "charges": 4,
       "notes": "Exact identify T11535 'i - a wand of cancellation (0:6)'. No use, keep outside probable bag of holding; never zap at self or in adjacent risk blindly. T11589 one verified directional zap toward Q via one confirmed direction prompt, no returned effect text, 5 remaining by count pending inventory read. Not assumed neutralized. T11632 second aimed cancellation from (64,11) east along x65 clear toward lone identified MR0 pit viper at (66,11). Inventory direct shows (0:4). No ambiguity in charge; poison suppression consistent with source and observed normal bites, no explicit effect text.",
       "recharges": 0
+    },
+    {
+      "letter": "M",
+      "identity": "lamp (type not formally identified)",
+      "appearance": "lamp",
+      "quantity": 1,
+      "buc": null,
+      "notes": "Directly extracted older of two exact lamps from bag T11637; native message 'M - a lamp.' no burden. Applied M T11638 exact 'Your lamp is now on.' and turned it off T11639 exact. External readily usable reserve; duration now unverified. Separate former oil lamp remains in bag."
     }
   ],
   "identified_items": [
@@ -460,6 +467,7 @@
     }
   ],
   "map_summary": [
+    "Native boundary D17 (65,9), HP84/88, XL9 AC−2, unburdened, no ailment, fully ambient-lit current room despite both lamps off. No local foe. Northern part x65–68 y9–12, (65,13) doorway from safe south corridor; no secret found from x65,9 after eight bounded searches. Bow/possible corpse x66,11 after viper, not picked up. Screen exactly returned to signed-in Ensslin original EU launcher with matching Resume nh367-hdf. D17 max, +288 displayed turns this window from T11359, alive, not ascended.",
     "At D17 room (65,12) HP82/88, no living foe in current view after exact pit-viper death. Northwest corner position (64,11) gave real straight lane to viper (66,11), one source-backed cancellation charge (exact inventory i (0:4) after). Kept cardinal clear exit (65,13), used individual verified diagonally aimed sword strikes from (65,12) only against lone viper. Following bites were physical only, no loss of Strength, poison/illness/other condition observed. Bow and floor corpse untouched. Ward (64,12) last exact at T11626, remains subject to verify. Need light contingency before next route.",
     "D17 east from y17 to x68 north until y14 then west x65, exact secret door revealed (65,13); #untrap exact 'You see no door there' then farlook 'doorway', normal cardinal entrance into room x64–68 y9–12. A bow at (66,11) concealed verified pit viper, surprise attacks gave 4HP loss on approach, exact no illness/poison message. G8 moved southwest to (64,12), no further damage. Two malformed dust attempts explicitly rejected, third exact Elbereth read T11626. Watched on ward, rest only controlled with viper staying (66,11), recovered HP86. No marks/recovery assumed from diagonal key that changed neither position nor turn.",
     "D17 after teleport full HP recovered. Direct y17 east route to x64 apparent dead-end; two checked searches gave exact 'You find a hidden passage.' and new # (65,17). Followed to (67,17); first observed lantern getting dim on this window, no current foe, path west back to (54,17) mapped and east (68,17) with turn at (68,16). No full exit or next staircase may be assumed.",
@@ -626,8 +634,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D17 (65,12) HP82/88, exact pit viper kill at (66,11), no threat visible. Do not eat poison corpse. Urgently verify reserve oil lamp(s) in bag x without handling i, estimate active lantern lives only within conservative deadline T11660 from first dim. Check existing light before another area. Fresh exact ward nearby (64,12) last read T11626, might be scuffed if moved over, room locally suitable for recovery/native boundary. Bow on (66,11) left alone until exact owner/BUC and actual tactical benefit.",
+  "objective": "Continue original attempt from Rogue D17, preserve known working light and avoid surprise poison; secure actual route to D18 and maintain emergency options.",
+  "next_action": "Resume original EU Ensslin nh367-hdf, verify observed D17 T11647 (65,9) HP84, both light sources OFF by design in truly ambient lit room, no threat; recovery checkpoint + CI. Lantern m still worked before switch-off but dim warning at T11610, earliest old deadline T11660 minus saved unlit period; verified usable reserve M unlit, one additional old lamp in bag with untested fuel. Light one verified lamp before dark corridor, monitor warning and use clinical risk checks. Bounded northeast wall search or return via (65,13) doorless→(65,14)→(68,14)→(68,17)→y17 corridor west past x54 (unexplored further west); do not rely on previous Q/cancellation, don't inspect bow/corpse by stepping adjacent to unverified glyphs. Actual D17 down not found.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1194,6 +1202,12 @@
       "observed_at": "2026-12-22T02:24:56.300Z",
       "turn": 11636,
       "summary": "G2/G4/G8 bounded north step (64,11) from ward gave exact clear line to S(66,11), enemy stayed 2 tiles and hit image. Confirmed uncursed i selected and east only, known viper MR0 by monst.c and resistance formula zap.c, AD_DRST poison conditional on uncancelled per mhitu.c; charge use verified directly in inventory (0:4), still +4 sword in hand. From (65,12) with verified cardinal door clear, individual strikes with fresh survival checks; some multi-hit rounds, no displayed poison and exact 'You kill the pit viper!' T11636, HP82/88. No corpse or bow contact. Active lantern still working but explicit earlier deadline. No gameplay action after confirmed kill before checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:26:59.829Z",
+      "turn": 11647,
+      "summary": "At safe ambient room after viper, inspected bag exact 192 gold, two food rations, 13 apples, 7 candles and two separate lamps; chose only older lamp, exact M pickup T11637 with no burden. Verified M lights, then M off, then dim lantern m off T11639; room remained fully visible, no new threat. Three safe room moves and 8 bounded searches, HP84. Saved natively on (65,9) T11647 with both lights deliberately off. Shift+S, exact 'Really save?', y, original Hardfought Europe 'Logged in as: Ensslin' and 'Resume last save [nh367-hdf]' confirmed. No subsequent game key. Same alive Attempt 24, no ascension. Next automatic window verify and resume."
     }
   ],
   "model_metadata": {
