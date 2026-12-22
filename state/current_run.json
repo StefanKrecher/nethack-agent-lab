@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 499,
+  "sequence": 500,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T20:02:51.329Z",
-  "checkpointed_at": "2026-12-22T20:02:51.329Z",
-  "base_revision": "48e8b082411b9604c86c959239cee241c1b2f22b",
+  "observed_at": "2026-12-22T20:05:39.687Z",
+  "checkpointed_at": "2026-12-22T20:05:39.687Z",
+  "base_revision": "4f6f487aee80f95818a965f9fa791affee3e5079",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 9,
+    "dungeon_level": 10,
     "max_dungeon_level": 21,
-    "turn": 18650,
-    "x": 9,
+    "turn": 18656,
+    "x": 22,
     "y": 16
   },
   "stats": {
-    "hp": 106,
+    "hp": 100,
     "hp_max": 106,
     "power": 18,
     "power_max": 18,
@@ -1382,6 +1382,7 @@
     }
   ],
   "map_summary": [
+    "Main D10 Big Room T18650 exact up(22,8) on engraved Elbereth, many monsters. Nearest: peaceful dwarf king (20,7), peaceful dwarf (25,10), leprechaun(20,9), orc captain (29,9), giant ant (24,11), rock mole(28,11), gray ooze(19,12). First jump (22,11) succeeded, second (22,14) triggered previously hidden poisoned spiked pit, HP99, intrinsic poison resist prevented poison consequence. Killed giant ant (22,13) from pit exactly; south attempts still pit then crawled edge T18655, escaped diagonal to(23,15) then (22,16) T18656 HP100. Nearby dust vortex (current (25,16); exact prior (26,15)), kobold shaman, killer bee, pony and kitten, flaming sphere and ooze. C glyphs further east not chickatrices (genocided), do not assume species. Current retreat west/south clear, correct cursor distinguishes other @.",
     "Main D9 T18591–18650 safe west route: (52,6)→(51,6), actual open door(50,6), (49,6)→(48,7..8)→(47,9),(46,9),(45,10..12), exact open door(44,12), through room (43,12),(42,12),(41,13),(40,14),(39,15),(38,16), avoided leprechaun (43,16), west to (34,16..18), exact open door(33,18), (32,18) west through room, hidden doors (30,17),(28,20) revealed but not used, (28,19) through exact open door(27,19)→(26,19) north x26 y18..11→(25,10),(24,9..7),(24,6),(23,5),(22,5)..(19,6), exact west open door(18,6), (17,6) quantum mechanic approached and missed, two Excalibur blows killed T18631, no HP harm. West through (13,6),(12,5)..(9,6),(8,7),(7,8),(6,9) then x7..9 y10→x10..12,y11→x13,y12..14→x12..10,y15→(9,16). Peaceful white unicorn passed, no gift/attack. D9 regular down exact T18650 HP106, no visible nearby threat, dust worn.",
     "Main D9 T18559–91: left chest unlocked, four items remain. South x70 to (69,15) cursed spear pile passed, leprechaun hit for 1HP and stole only loose 1 gold (624 bagged unchanged). Iskenderun shop visit exact peace; splint mail 107 and ring mail 133, no MR/reflection, no purchase or debt. Source objects.c bronze plate 450 wt AC6 MC1 and splint 400 wt AC6 MC1; 50 wt reduction alone not worth BUC/armor swap and rust risk. Returned via x70 north, ettin mummy (69,7) exact one Excalibur attack destroyed without damage; no corpse consumption. West through peaceful cat/unicorn room, unicorn moved before gift could align, no throw; (65,4) passive search found hidden north door not opened. West via (64,6),(63,7),(62,8),(58,9),(55,10),(53,9),(52,8), exact open door (52,7), orc shaman pointed/cursed then killed one hit with no HP loss. Safe room (52,6) T18591, 4 gold pieces on floor left, exact dust Elbereth. Native save yes, same signed-in EU Ensslin launcher Resume last save [nh367-hdf]. No turn after save.",
     "Main D9 T18545–59: peaceful white unicorn moved out of clear aligned throw, no gift after bounded reposition; peaceful cat not attacked. East door (69,7) open, chest exact (70,8) in corridor. Six negative #untrap checks T18552–55 (source trap.c probabilistic 10/(MAXULEV+1−XL)=10/22, not guarantee), #loot locked, skeleton key I successfully unlocked T18556 no damage. Contents scroll identify and cancellation wand, two spellbooks and slime mold/booze left. Took b identify and d cancellation T18558, read identify and chose d, actual full ID (0:5), no cursed/blessed prefix. Rebagged E dagger T18559 restored unencumbered. HP106; no new visible threats current. NEVER bag d cancellation.",
@@ -1650,6 +1651,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "G8 pit recovery: known map floor can hide traps; jumping does not ensure safe landing. D10 (22,14) poisoned spiked pit mapped, poison resistance verified, gained no additional ailment. HP100. G2 dust vortex speed20 MR30 blind engulf (source monst.c), killer bee speed18 poison (resist), pony16, shaman spells; retreat cannot outrun faster enemies indefinitely. Prefer isolated ranged vortex/escape; no unchecked east advance through crowd. Source mhitu.c gulpmu AD_BLND lacks direct mcan condition, cancellation not assumed to prevent blindness. Horn/health available. Avoid cockatrice melee and gray ooze passive.",
     "G3/G7 conditional for known D10 Big Room return route: last traversed from up(22,8) to down(58,18), prior multiple threats including rust/vortex, elf see invis, cockatrices (chickatrice only genocided), big room exposed; full HP106, healing w/z, jump boots and external cancellation 5, exact return stairs. Verify actual arrival, do not cross if dangerous mob pressure; ring teleport control no teleport initiation; no forced special-level progression.",
     "G0 PASS T18591: original EU Ensslin launcher r [nh367-hdf] restored exact 3.6.7-1 D9(52,6) HP106 AC−6, exact Elbereth and same attributes, no visible hostile. Single execution owner; runtime status/CI verified.",
     "Critical logistics: ready d wand of cancellation 5 normal charges explicitly identified, NEVER bag it or self-zap. Source zap.c cancel_monst resist check then mcan=1; no guaranteed success against MR65 nalfeshnee, no invisibility removal, may disable some special attacks (version-specific). Retain as tactical control and research before use. Former E external rebagged; v and u ready, w full healing and z uncursed heal ready.",
@@ -1883,7 +1885,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Improve actual ascension capabilities after Excalibur: check unresolved Sokoban prize opportunity (reflection; BoH already owned), then prioritize appropriate XP/armor/MR and conditional Mines luckstone before Medusa/Castle gates.",
-  "next_action": "Descend D10 only after exact gate check; observe actual Big Room and immediately verify current threats/retreat. Use known safe jumping/positioning when actual tile/path permits; avoid optional fights and cockatrices. Consider armor/XP opportunities without unnecessary depth.",
+  "next_action": "Respond to approaching faster dust vortex by ranged or verified isolated melee if needed, use retreat and horn if swallowed/blind. Re-evaluate current screen, seek clear path or return up (22,8) rather than crowd. Map hidden pit (22,14) and avoid.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -3836,6 +3838,12 @@
       "observed_at": "2026-12-22T20:02:51.329Z",
       "turn": 18650,
       "summary": "Actual D9 (9,16) exact down; HP106 AC−6, quantum mechanic killed with no damage, unencumbered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T20:05:39.687Z",
+      "turn": 18656,
+      "summary": "D10 (22,16) pit escaped, HP100, visible dust vortex and group nearby, G8 response."
     }
   ],
   "model_metadata": {
