@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 246,
+  "sequence": 247,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T01:39:55.906Z",
-  "checkpointed_at": "2026-12-22T01:39:55.906Z",
-  "base_revision": "6e5cdd47b2ae0a80a2eb39acf017df244c8ea0ff",
+  "observed_at": "2026-12-22T01:43:07.701Z",
+  "checkpointed_at": "2026-12-22T01:43:07.701Z",
+  "base_revision": "99415df54c74c4f00296bf036c510e06a7f3889a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 14,
+    "dungeon_level": 15,
     "max_dungeon_level": 15,
-    "turn": 11203,
-    "x": 44,
-    "y": 10
+    "turn": 11243,
+    "x": 62,
+    "y": 6
   },
   "stats": {
     "hp": 88,
@@ -43,7 +43,6 @@
     "Displacement from worn verified cloak w; directly observed two enemy strikes at displaced image T11179. Not invulnerability. MC lower than oilskin."
   ],
   "hypotheses": [
-    "The known slow monster wand has unknown remaining charges and BUC. Do not count it as a guaranteed escape.",
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
@@ -439,6 +438,7 @@
     }
   ],
   "map_summary": [
+    "Current D15 reentry (62,6) T11243 full HP, visible Z (60,8), old boulder (63,8), no movement off landing. D14 east no longer needed: exact water elemental kill at T11206 without damage from D14 (44,10); straw golem fell in D14 (42,10) pit, bypassed north. Gray unicorn alive at last observation. D14 (51,9) scare scroll left on floor; dust ward (10,9) scuffed E|bereth, not relied on. D14 (5,15) down reconfirmed before descent.",
     "D14 direct retreat from bookstore across eastern rooms included hostile gray unicorn. One Expert strike visibly confused it (red hand dimmed); it self-cured using horn and was bypassed unharmed. D14 (51,9) dropped owned VAS CORP BET MANI, exact gray unicorn fled then water elemental fled, verified floor protection while there. Scroll stays at (51,9), not carried, no pickup read. At T11203 returned west to open door (44,10), full HP88, water elemental (43,9), straw golem (42,8) heard miss displaced image, unknown G distant (34,8), pit (42,10) avoid. East escape (45,10)->(46,9)->known scare scroll (51,9). Door and pit aren't permanent barriers.",
     "D14 (70,8) no visible hostile, HP88/88 Pw16/16 XL9 AC−2, 98 HUD gold. Second exact scroll of identify (ZLORFIK) bought at (73,5) for 27, T11147 verified paid. Used safely outside at T11153, identified uncursed ring of free action r and put on left hand T11154. Blessed confuse monster O consumed T11139 at safe corridor, exact brilliant red hands, temporary count 2–9 qualifying nonlethal hits per 3.6.7 read.c; no count inferred, gloves/health unchanged. Source u_init.c uses role PM_VALKYRIE and monst.c S_HUMAN for unpolymorphed hero even if dwarf race, so observed right effect. All purchases paid; no shop debt.",
     "Main D14 bookstore: additional two small mimics (76,4),(74,6) were killed; second raised Ensslin to XL9, HP88/88 Pw16/16. East row known enchant weapon scrolls (75,3) and (76,5) 80 each, both left; LOREM IPSUM 67/89 consistent same base50; VAS CORP BET MANI (75,6) 133 and exact nearby peaceful gnome turned to flee again, reinforcing floor scare effect of same appearance in inventory i but not BUC. Bought one ZLORFIK labeled scroll from (74,5) for 36, exact confirmation, gold161→125. No debt. D14 current (70,8), safe corridor and known statue (70,14) only nearby glyph outside combat radius.",
@@ -579,8 +579,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Continue original Attempt 24 with working brass lantern and tame saddled warhorse, seek stronger equipment/resistance/control and progress to verified D15 when ready.",
-  "next_action": "D14 (44,10) current near slow confirmed water elemental (43,9) and weak confirmed straw golem (42,8). Avoid pit (42,10); actual east retreat open to verified floor scare at (51,9). Consider only a single checked sword attack if HP full and essentially same monster positions, not entering melee if group closes. Water elemental speed6, maximum direct damage30 per attack and straw golem max4 per sequence; pivot east if significant hit/extra strong foe. Otherwise safe alternate escape/observe. Do not recover dropped scare scroll blindly; preserve current character.",
+  "objective": "Preserve original Attempt 24 and scout the western D15 route with checked single actions; no active pet. Seek verified escape and stronger defenses; avoid grouped barracks.",
+  "next_action": "At D15 (62,6) exact known up with 88/88 and visible Z(60,8), identity not yet reverified. No forward move into choke before zero-turn identity/threat check and assess reversal or controlled isolation; chest (61,6) trapped. Do not expect stairs alone to stop a pursuer.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1015,6 +1015,12 @@
       "observed_at": "2026-12-22T01:39:55.906Z",
       "turn": 11203,
       "summary": "At T11179+ one sword hit on gray unicorn triggered actual red-hand counter and confusion; it cured itself with horn. Displacement repeatedly redirected actual strikes, withdrew unharmed. At T11190 dropped VAS CORP BET MANI at D14 (51,9): immediate exact gray unicorn fled, then exact water elemental fled T11193; source-on-floor association corroborated twice. Worked through west corridor behind fleeing E with spacing; at actual (44,10) straw golem missed image and E current (43,9), HP88. G2 bounded possible next single attack only in controlled doorway: actual east rollback and proven fear anchor, water speed6 5d6 and straw golem speed12 two 1d2 claws only; no reliance on killing, confuse or absence of other monsters. Do not walk into old pit or batch."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T01:43:07.701Z",
+      "turn": 11243,
+      "summary": "Four individually verified attacks from controlled D14 doorway killed exact water elemental by T11206; observed confusion before death and no HP loss. Straw golem fell into exact pit (42,10), bypassed north instead of stepping on trap. D14 old dust E|bereth invalid. G3 chose a known ordinary reversible descent from (5,15) at full HP, known back route, shield/ring/displacement, known food and lizards. Actual D15 arrival (62,6) at T11243 HP88/88 AC−2, Z (60,8) in sight near the western route; exact species not yet reverified. No further game action before checkpoint."
     }
   ],
   "model_metadata": {
