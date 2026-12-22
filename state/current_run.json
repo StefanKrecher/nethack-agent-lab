@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 266,
+  "sequence": 267,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-22T02:20:25.194Z",
-  "checkpointed_at": "2026-12-22T02:20:25.194Z",
-  "base_revision": "48df9c5ca181d9f8c7fa42de76f55ab764c7f6be",
+  "observed_at": "2026-12-22T02:23:25.006Z",
+  "checkpointed_at": "2026-12-22T02:23:25.006Z",
+  "base_revision": "532e09fb8f7c8fed5888bc23e475374669905b42",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 11610,
-    "x": 67,
-    "y": 17
+    "turn": 11630,
+    "x": 64,
+    "y": 12
   },
   "stats": {
-    "hp": 88,
+    "hp": 86,
     "hp_max": 88,
     "power": 16,
     "power_max": 16,
@@ -460,6 +460,7 @@
     }
   ],
   "map_summary": [
+    "D17 east from y17 to x68 north until y14 then west x65, exact secret door revealed (65,13); #untrap exact 'You see no door there' then farlook 'doorway', normal cardinal entrance into room x64–68 y9–12. A bow at (66,11) concealed verified pit viper, surprise attacks gave 4HP loss on approach, exact no illness/poison message. G8 moved southwest to (64,12), no further damage. Two malformed dust attempts explicitly rejected, third exact Elbereth read T11626. Watched on ward, rest only controlled with viper staying (66,11), recovered HP86. No marks/recovery assumed from diagonal key that changed neither position nor turn.",
     "D17 after teleport full HP recovered. Direct y17 east route to x64 apparent dead-end; two checked searches gave exact 'You find a hidden passage.' and new # (65,17). Followed to (67,17); first observed lantern getting dim on this window, no current foe, path west back to (54,17) mapped and east (68,17) with turn at (68,16). No full exit or next staircase may be assumed.",
     "D17 actual single Q claw triggered uncontrolled teleport from (7,16) to (54,17) T11597; exact 'Your position suddenly seems very uncertain!' and HP88→87. Same level, narrow dark #@# horizontal, no visible creature, unexplored around anchor. Old south-west up now remote. Q took one sword hit but survives, previously targeted cancellation did not yield observed prevention; do not assume why.",
     "D17 entrance room actually extends farther west (x3…22 confirmed y16/17) and (5,15) '+' farlook exact doorway, not closed door. Q, ape, and distinct carnivorous ape verified; at (9,17) exact dust Elbereth repelled all three across separate observed messages, later scuffed. A second exact ward at (7,16) later scuffed too. Used known cancellation i once (9,16) west toward known Q three away, no outcome text, do not assume cancel. Current (7,16), Q (6,16) sole adjacent, Y x4,16 and x5,17, full HP. Dagger floor (5,16) not acquired. Stay away from multi-foe proximity.",
@@ -575,6 +576,7 @@
     "Main D8 T7842 stationary on exact MARK Elbereth (53,11). Snake reliably identified by farlook, ignored second mirror, approached (54,11), then fled east to (55,11) upon marker inscription. No poison/HP loss. Don't stay in same east passage after this second interception; known northwest spur x39,y9..11 may connect via search to north room (hypothesis, verify) while snake is south-east."
   ],
   "known_risks": [
+    "D17 current pit viper (66,11) 3.6.7 SP15, two poison bites1d4 each, hidden beneath objects including weapon glyph on prior frame, murderous poison not prevented by free action or HP. Exact ward D17 (64,12) presently verified as a fallback, not across the room. True doorway (65,13) cardinal return. Lantern dim.",
     "D17 current isolated dark passage (54,17), one HP damage and uncontrolled same-level teleport. Stale old hostile positions after teleport, no nearby visible foe. Confirm route and any new room, not safe to test unknown teleport methods.",
     "D16 upper room live cockatrice last (60,8), SP6 AD_STON, may no longer be fleeing. Release route south doorless (59,9), usable only as observed. Two actual corpses A and +4 sword in hand directly confirmed. Cancellation i destructive to probable holding bag, keep outside; does not justify ignoring stoning. D16 ordinary down (59,6) not entered yet.",
     "D15 leocrotta SP18, AC4, 3 x 2d6 physical (36 per full sequence, more than one can be possible); no blind chase even at full HP. Exact ward repel T11359 but ordinary dust can erode; own attack may invalidate. Unclassified orc x42,11 and unengaged floating eye x33,12. x50,9 boulder not moved. Warhorse dead, no known reliable emergency wand or healing, no proven poison/MR/reflection.",
@@ -624,7 +626,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Preserve Attempt 24, observe and secure new D16 landing, route with confirmed alternatives; no risk from optional unknown item use.",
-  "next_action": "D17 (67,17) HP88, exact lantern dim warning at T11610. Source 3.6.7 timeout.c same phrase at 150/100/50, safest assume at most 50 turns for planning until proven otherwise; no more aimless searches. Explore one short clear bend N around x68 only toward useful light/room, recover verified reserve oil lamp from bag in safe terrain soon. Move back via long y17 east–west confirmed corridor if needed; no new descent with no dependable light. Known old lamp described inside bag e.g. one turned off during pre-D14 replacement at known near-depletion, another older M with unknown fuel; carry if possible, don't assume reliable and don't use a wrong item. Keep cancellation wand outside bag.",
+  "next_action": "D17 (64,12) HP86/88, exact dust Elbereth verified T11626 and undisturbed, pit viper S (66,11), bow same tile not ordinary loot. Death from poison still possible on attacks; no poison resistance. Do not rely on displacement or malformed dust. Rogue '+' (65,13) doorway but diagonal exit from (64,12) took no turn/no move; use cardinal only. To get out or open room safely, can take one west-side checked step N to (64,11) at distance≥2 and line up known uncursed i cancellation toward (66,11) if exact empty horizontal lane and only verified pit viper (its MR0, source AD_DRST requires uncancelled; do not assume result solely from input). If it closes or other threat appears, immediately check ready ward/rollback rather than gambles. Lantern dim T11610, inspect reserve in truly safe position.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -1179,6 +1181,12 @@
       "observed_at": "2026-12-22T02:20:25.194Z",
       "turn": 11610,
       "summary": "G8 from actual dark corridor tested one checked east step at causal teleport boundary, no danger; recovered HP88. At x64 east ended. Two bounded searches revealed exact secret # x65, verified through x67. Exact 'Your lantern is getting dim.' T11610, active lantern m still working. NetHack 3.6.7 timeout.c checks remaining 150,100,50 with same line, plan using conservative 50-turn lower bound from observed warning. No further action before strategic resource checkpoint. Still same D17."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-22T02:23:25.006Z",
+      "turn": 11630,
+      "summary": "Opened Rogue connection from dark y14 corridor via actual doorless '+' (65,13), not a physical door. At (65,11) T11622 apparently ordinary bow tile concealed a pit viper, four attack events (three bites and one miss) in one engagement showed speed/compound threat. 88→84 HP, no further displayed ailment, exact retreat southwest to (64,12), viper in (66,11) struck a displaced image. G8 prioritized immediate distance and verified real protection. Dust Elbere6h and Elberet] were invalid; exact Elbereth third time T11626 from (64,12), stationary observed HP86. Confirmed no unverified 'successful diagonal exit'. Source 3.6.7 monst.c viper speed15 two AD_DRST bites MR0; mhitu.c poisoning gated by uncancelled; ordinary wand effects still require correct alignment and outcome verification. No charge spent here yet."
     }
   ],
   "model_metadata": {
