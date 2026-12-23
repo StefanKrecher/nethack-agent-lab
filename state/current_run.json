@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 856,
+  "sequence": 857,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T21:14:18.628Z",
-  "checkpointed_at": "2026-12-23T21:14:18.628Z",
-  "base_revision": "b664972f8e123d3285d3494065b047ce097cfdc2",
+  "observed_at": "2026-12-23T21:16:24.068Z",
+  "checkpointed_at": "2026-12-23T21:16:24.068Z",
+  "base_revision": "ba5b6bcac353b464816e2b4b3de4dcfc2f05d1f3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Gehennom",
     "dungeon_level": 28,
     "max_dungeon_level": 28,
-    "turn": 30261,
-    "x": 63,
+    "turn": 30266,
+    "x": 59,
     "y": 3
   },
   "stats": {
@@ -1466,8 +1466,8 @@
       "letter": "F",
       "identity": "The Orb of Fate",
       "quantity": 1,
-      "buc": "blessed by source initial spawn; current BUC not formally identified",
-      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive. | T20431 #invoke F positive Quest target 1, exact Home1 arrival (58,15) HP148, cooldown now active (don't repeat without source/time)."
+      "buc": "unknown",
+      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive. | T20431 #invoke F positive Quest target 1, exact Home1 arrival (58,15) HP148, cooldown now active (don't repeat without source/time). | T30266 exact F (0:5), BUC prefix absent; recheck before specific BUC-dependent action."
     },
     {
       "letter": "G",
@@ -2392,12 +2392,12 @@
       "identity": "ring of levitation",
       "appearance": "gold ring",
       "quantity": 1,
-      "buc": "blessed",
+      "buc": "uncursed",
       "location": "inventory",
       "wear": null,
       "charges": null,
       "enchantment": null,
-      "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional."
+      "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional. | T30266 exact uncursed after lich malignant aura, off."
     },
     {
       "letter": "X",
@@ -2657,6 +2657,7 @@
     }
   ],
   "map_summary": [
+    "D28 north T30262–66: #untrap62,3 directly succeeded, 40 darts; passage from63,3 west62→61→60→59. Elf mummy destroyed. Lich followed, killed in three observed attacks; malignant aura T30265, full inventory readback no cursed core, W levitation downgraded uncursed. M at56,4. Current59,3 clear west floor.",
     "Valley T30181–30261: exact ':' up68,19; south-west detour via y18/20,x34..44 blind branch ends at wall39,16. Full loop back east along y18→54,17→64,17→65,18..67→68,17→69,16. North route verified x69,15→69,14→68,13→67,12→66,11→55,11→55,8→56,7→62,7→63,6→64,5→63,4→63,3. Actual dart trap62,3 confirmed by devil hit; barbed devil killed, mummy west. Full191. Source general map route west top, beware randomized variations.",
     "D28 T30167–80: arrived73,16; killed disenchanter via n death ray; equipped V conflict right; west through73→72→71→70→69,16, then69,17,69,18→68,19 upstairs. On actual exposed '<'; direct route now known through corpse/gear piles, monster occupancy changes rapidly. Full191. Invisible ordinary lich destroyed, umber hulk killed during conflict; cure confusion immediately. Continue west via observed geometry.",
     "Mines1 T28227–46 source-backed stalker intrinsic: T remove w, W n cloak invisibility exact 'cannot see yourself', move40,15 corpse exact, e/y fresh stalker T28229–43 exact 'You feel hidden!' Satiated Stun, unicorn horn immediately cured, removed n and donned w, confirmed AC−7 and hero @ visible, stowed n. Mines1 route east row15, row16 bypass eye54,15 then north x57..61 and y8 bypass known traps; down75,12 T28273. D6 up12,19→14,19→15,18 bypass sleep trap→20,18→21,17..14→x26..30,y9→31,8→32,7→37,6, peaceful G avoided, rabid rat avoided. Minetown up9,14 T28296. West/south route to temple avoided citizens, green mold30,18 and tree26,16; naga hatchling attacked at entrance killed single blow no HP loss. Peaceful priest and dwarf verified. Actual neutral Odin altar55,17 T28335. P/J extracted, dropped separately, own exact uncursed genocide and enchant armor picked T28339, old cursed blindness/studded armor left.",
@@ -3466,7 +3467,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D28 Valley hero63,3 T30261 full HP191 AC−15. Actual dart trap62,3 exposed after barbed devil hit by dart; killed exact devil two Excalibur blows, mummy moved west. G2/G6: avoid optional combat; unavoidable dart trap single crossing with verified poison resistance and 191 HP (trap.c dart direct damage and occasional poison), prefer #untrap if successful without hazard; no blind action. Next inspect exact trap, disarm if safe or cross with protection, then west along y3 (source fixed map, actual route verify) towards x55,5, x49,3 etc. Southern detour from up68,19 to x38,16 was dead-end at actual wall39,16; backtracked safely to x69,16 and north. Route x69,15→69,14→68,13→67,12→66,11→55,11→55,8→56,7→62,7→63,6→64,5→63,4→63,3. No new resource charges spent; V conflict remains right, t left; n death3. Olog-hai corpse resurrected behind; no reliance on cleared route. Prior hungry T30233 one K-ration v rotten Conf, h cured immediately T30234; normal hunger. Lowest this block 176, now full. Source G3/G7 down3,3 ultimately, avoid Moloch priest and prepare next level after actual stairs. No ascension.",
+  "next_action": "D28 Valley hero59,3 T30266 HP191 AC−15. Exact #untrap west at63,3 succeeded T30262, left 40 darts; actual passage62,3 now clear. Elf mummy destroyed; second ordinary lich identified, pursued, destroyed in three attacks, but T30265 cast malignant aura. Full i T30266: a blessed rustproof+6 Excalibur, X blessed pyramidal life saving provenance, U blessed greased+0 GDSM, s blessed+2 reflection, Z blessed+2 protection, M blessed fireproof+2 speed boots, g uncursed rusty+2 helm, m uncursed rusty+0 GoP, t free action LEFT and V conflict RIGHT both uncursed, p TC uncursed OFF, W levitation NOW uncursed OFF (was blessed), O+4/f uncursed OFF. x uncursed BoH37 items, F Orb0:5/Bell0:3 no BUC prefix, wand n3,A7,E4,c/Y1 no BUC prefix; T blessed lit, P blessed11, h +0 unknown BUC (cures proven). 5 C-rations i, 3 K-rations v, 2 molds; J lizard. No known cursed equipped gear; no AC or health loss. F BUC uncertain; do not assume blessing. W remains usable verified uncursed. Continue west via 58,3→57,3→56,4 toward x55,5; M at56,4, classify. Need actual route to3,3 from source and observed terrain; continue with G2/G8, preserve conflict until safe. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7561,6 +7562,12 @@
       "observed_at": "2026-12-23T21:14:18.628Z",
       "turn": 30261,
       "summary": "Standing up verified T30181. Southern cul-de-sac explored and safely abandoned. Olog-hai, wolf-to-vampire lord, wraith, ghost, rock troll, vampire bat, Elvenking and horned devil defeated along necessary routes; K-ration rot confusion cured by horn. Northeast route reached63,3 full HP; dart trap62,3 directly exposed by barbed devil hit and kill."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T21:16:24.068Z",
+      "turn": 30266,
+      "summary": "Disarmed confirmed dart trap62,3; exact 40 darts. Second lich destroyed after aura; complete exterior inventory verified core blessings/enchantments, W uncursed, x uncursed, V and t uncursed, death3 fire7 striking4 tele1 each, markers etc. Full191. No game turn during inventory."
     }
   ],
   "model_metadata": {
