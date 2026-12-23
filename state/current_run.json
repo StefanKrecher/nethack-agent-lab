@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 701,
+  "sequence": 702,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T07:16:18.048Z",
-  "checkpointed_at": "2026-12-23T07:16:18.048Z",
-  "base_revision": "bf3800fe6eefa91710ea523cd592ea4d6e9ee6cb",
+  "observed_at": "2026-12-23T07:21:17.459Z",
+  "checkpointed_at": "2026-12-23T07:21:17.459Z",
+  "base_revision": "c48bdcc575bd74f48268818247bfa6198a6a7a18",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 25579,
-    "x": 72,
-    "y": 20
+    "turn": 25600,
+    "x": 71,
+    "y": 19
   },
   "stats": {
-    "hp": 188,
+    "hp": 107,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -2096,6 +2096,7 @@
     }
   ],
   "map_summary": [
+    "D27 T25599 after purple worm engulfed then freed, hero moved from72,20 to71,19 dry breach. T25600 exact Elbereth at71,19, no items on floor; 72,20 boulder glyph, x70,19 moat terrain seen earlier. New surroundings fully crowded. Never infer clear escape.",
     "T25525 #terrain exact known terrain view: current dry corner72,20, northwest71,19 opened floor but west70,19 moat; west beyond unknown, no safe jumping target. North/east dry area completely crowded; no alternate verified route. #terrain fails while Conf, non-turn, use only sighted clear.",
     "D27 (72,20) exact corner dry floor with 209 gold and verified intact Elbereth dust at T25496. T25470 east 73,19 then SW 72,20 escaped gas and regained sight; east elf killed, ward renewed. Current not safe for travel, only stationary protection verified.",
     "T25237–57 held exact scare scroll55,12, T lamp OFF; brief q scouts confirmed invisible arch lich north/east, hit him from scroll then thin air (not killed). Lev warnings T25253/55, actual 'You float gently to the floor' T25257, no trap. L summoned T25256: exact Aleax56,12, Olog-hai55,11, elf-lord55,13. Olog/elf fled scroll, Aleax attacked through it (lawful-minion exception), three checked sword blows T25258–60 killed; lowest HP180, random potion confusion immediately cleared. T25262 acid blast reflected (Olog and invisible enemy hit), further summon barbed devil56,12 identified, Olog55,11, L western warning5; exact scroll still present, latest checked T25263 HP191 restored, no direct attacks. Native S/y verified EU Ensslin launcher r Resume [nh367-hdf], T25263, no further input. Grounded, full protections, no Lev, no light/towel.",
@@ -2502,6 +2503,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T25581 full HP191; silver dragon blinded by venom T25583 ignored ward despite intact engraving, persistent attack attrition to151. F invoked T25592/93 (fifth failure), +3d10 cooldown. T25597 targeted silver dragon melee wiped ward and purple worm engulfed, revealing severe uncontrolled consequences; repeated Excalibur blows ended engulfed T25599, exact kill not observed in final message. Arrival new71,19 HP106, no Conf, ward written immediately and verified at T25600 HP107. Black dragon west, guardian naga east, horned devil north, xorn south, warning5 northeast; reverify. Never voluntary melee from dust ward against even individually blind opponent if crowd contains engulfer: source uhitm.c u_wipe_engr(3) unconditionally. Select verified nonoffensive alternative whenever possible.",
     "T25579 recovered 188/191 on existing Elbereth, after recurring gas blind, confusion, whip and attacks; new master mind flayer h (71,18 previously) faster, couatl A identified, repeated summons continue. Shield explicitly reflected disintegration T25564/568 and poison/fire/acid/sleep. Horned devil/gremlins can hit on valid ward when gas-blinded; don't assume perfect immunity. A ward check queued during ray animation at T25569 consumed one accidental blind colon turn T25570; must require actual stable avatar @ at fixed coord, no Blind & no pending More before ':'. Recent condition clear no Conf T25579, no valid movement path. Orb timer T25579 (~54% conditional chance) continue purposeful cooldown on intact ward to T25650+ unless worsening actual danger.",
     "T25524 HP79, dust ward intact at prior T25523, confusion renewed; storm giant adjacent73,20 direct farlook (susceptible to Elbereth but boulders erode it), repeated gas/Blind and thrown rocks. Dust vortex destroyed T25504. Last white speed effect ended T25515. l lightning now explicitly exhausted; no verified durable ward option. Orb timer research 3.6.7 rnz(100) max999 at XL16, four previous failures add up to120; conditional rough Monte Carlo (not hidden state): by T25600 ~64%, T25650 ~79%, T25800 ~93%, T26276 max bound if no further failures. Need cure Conf before controlled level teleport (source teleport.c randomizes when Conf).",
     "T25496 sustained Castle southeast siege: gremlin clones, multiple dangerous enemies, umber gaze Conf, reflected acid/sleep/disintegration rays; ward deters susceptible enemies only. Elvenking killed T25473; another elf at range previously seen. Ward may scuff after combat; do not rely on blind inscription read. HP minimum6 survived by successful dust inscription T25475–76; current HP62, no known healing potion or charged escape. No teleportation on Castle.",
@@ -2810,6 +2812,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "T25600: F fifth cooldown failure T25593 after continued blinded silver dragon attrition; do not repeat prematurely. Current new dry breach71,19, exact fresh dust Elbereth. Old corner72,20 now has boulder(s); do not infer clear return. Need actual reobserve threats, recover on ward; no known immediate reliable escape. Consider cooldown T25800+ if ward stable or only genuine lethal danger exception; Conf must be cured for controlled levelport.",
     "T25496 native save exact on intact dust Elbereth (72,20), sight restored, HP62/191 after nadir6. NO currently verified route out, do not move/attack or risk ward. Stationary regeneration one action at a time; visually re-read exact ward every action when sighted, handle More explicitly, cure confusion with horn only when needed. Orb cooldown not ready by observation; no speculative retries. Evaluate food and HP, safe source-backed escape only.",
     "T25469 emergency: no currently verified immediately reliable escape. Native save actual (not user pause), no turn loss. Need evaluate source and exact possibly only-t1 action. Don't blindly resume or start new attempt.",
     "T25430 south exterior maze ward72,19 reached; F ignored third time T25408 (cooldown extended). Use later readiness only. Castle Can_fall_thru true even bottom; trap.c find_hell sends to Valley but unknown landing, no voluntary fall without G3/G7 alternative evaluation.",
@@ -2867,7 +2870,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T25579 HP188/191 clear sight & no Conf, exact ward read at25578. Re-verify ward & stationary checks; purpose wait for Orb cooldown (prefer T25650 or later, earlier only if imminent increased risk), then cure Conf and use controlled positive D9 or known safe shallow floor. No direction while confused, no blind colon or actions in ray animation. Stop on any ward damage/HP decrease, menu, hunger or immune threat; re-evaluate. Food lichen eaten T25568, A cursed lizard remains and bag rations. Preserve gear.",
+  "next_action": "T25600 exact ward at71,19, HP107/191, sighted no Conf. No moves or combat while ward holds; reverify after every stationary action including new position and safe frames, use horn for status. F fifth failure T25593, further cooldown; only attempt materially later (prefer T25800+) or genuine emergency. Record earlier combat tradeoff; do not repeat ward-breaking melee in mob.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6032,6 +6035,12 @@
       "observed_at": "2026-12-23T07:16:18.048Z",
       "turn": 25579,
       "summary": "T25525 #terrain view confirms D27 southeast corner west70 moat, northwest71,19 dry breach but no visible safe west landing; cannot view terrain while Conf. Checked single wards/stationary waits with intermittent horn treatments and observed every response. T25533 faster master mind flayer seen and T25542 exact h71,18, A couatl exact73,17/74,20; fear ward maintained, no brain drain observed. T25561 HP158, exact inventory core armor, blessed +6 Excalibur wielded, f regen/p cursed control and F Orb(0:5) present, T lantern OFF, h horn. T25564/68 black dragon disintegration explicitly reflected. T25565 Hungry; T25568 finished y lichen, HP177, normal hunger. Mid-poison animation T25569 prior queued colon led actual blind colon T25570 (one extra turn); source-backed correction: require actual hero @, settled frame before any colon. T25571–77 gas and horned devil minor attacks, h treatments; full sight regained T25577 exact Elbereth; T25578 horned devil hit, HP187; ward read exact; T25579 horn cured Conf, actual HP188/191 AC−4, no effects. No death/ascension. G5/G8 emergency recovery and planned cooldown."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T07:21:17.459Z",
+      "turn": 25600,
+      "summary": "T25581 full HP191/191, exact ward earlier; T25583 venom blinded adjacent silver dragon (thus ignores ward) continued attacks despite exact Elbereth, HP151 at T25592, no Conf just cured. G8 attrition and no route prompted fifth F attempt T25592–93; direct 'Orb of Fate is ignoring you', +3d10 penalty, HP158 Blind. Sight restored T25596, ward read exact, HP151 T25597. Direct farlook (73,20) silver dragon; chose one targeted sword attack due decline, actual subsequent purple worm engulfing and HP137, previous dust lost. Four directional Excalibur attacks inside resulted in release by T25599 (explicit three hits, final kill not captured; do not assert). New live p(71,19), HP106/191 following adjacent black dragon/unknown spell. At T25600 immediate dust 'Elbereth' exactly re-read, floor no objects, HP107/191 AC−4, no effects. G2/G6 adverse tactical outcome, future ward-breaking attack forbidden except truly unavoidable. No death/ascension."
     }
   ],
   "model_metadata": {
