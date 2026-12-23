@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 849,
+  "sequence": 850,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:20:43.558Z",
-  "checkpointed_at": "2026-12-23T20:20:43.558Z",
-  "base_revision": "b600d2e8ecf2135df3661ef361038d5ee3087ad2",
+  "observed_at": "2026-12-23T20:21:37.505Z",
+  "checkpointed_at": "2026-12-23T20:21:37.505Z",
+  "base_revision": "d1093d8a28d639927579a78dfa77ae23b051d908",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 6,
+    "dungeon_level": 5,
     "max_dungeon_level": 28,
-    "turn": 30116,
-    "x": 37,
-    "y": 6
+    "turn": 30134,
+    "x": 75,
+    "y": 12
   },
   "stats": {
     "hp": 191,
@@ -3451,7 +3451,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D6 Mines2 @37,6 T30116 after safe Minetown exit. p uncursed teleport control RIGHT, t free action LEFT, V off. Reverse known path 37,7→36,8→35,8→34,8→33,7→32,7→31,8→30..26,y9→25,10→24,11→23,12→22,13→21,14..17→20,18..15,18→14,19→12,19 up. Avoid sleep gas15,19 and peaceful G. Then Mines1 up34,14 and main D4. Source dungeon.c get_level clamps levels within branch when deeper; must leave Mines before F target28. Source teleport.c main level >=max triggers Valley; confirmed previous T25157 F positive28 landed68,20 near actual known up68,19; Valley special noteleport/hardfloor/nommap, need local threat plan. F last T29895, elapsed221. Source artifact.c if tired adds3d10; don't repeat spam. One planned controlled attempt from main after return when safe reasonable based rne/rnz100. If ready, aim positive28 direct Valley under G7 checklist: HP191, AC−15, MR, reflection, free action, t/p, speed, levitation W, life saving, Excalibur+6, death4/fire7/striking4/teleports1ea, 9 rations, lizard, horn, F/Bell/Candles. Gaps healing/shock/sleep/disintegration not confirmed, monitor. Read Valley layout source and verify actual arrival, no optional priest conflict. Never use bad/zero/negative level.",
+  "next_action": "D5 Mines1 @75,12, full191. Return known safe route via74,11/73,10/72,9/71,8→x68,y8→67..63,y7→62,8→61,9→60,10→59,11→58,12→57,13→56,13→55,14→54,14→53,14→52,15→51,16→x49,16→48..39,y15→38,16→37,16→36,16→35,15→34,14 up. Avoid traps61,7/72,7/53,15 and live eye54,16; t free action. D4 main arrival branch35,7. G7 planned one F levelport positive28 from main when safe, source-documented Valley previous arrival68,20, known up68,19; no h mind flayers now, preserve c/Y monster relocation, light source and safe route. If F ignores, cooldown +3d10; no repeated spamming, use ordinary travel/actual other known options.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7504,6 +7504,12 @@
       "observed_at": "2026-12-23T20:20:43.558Z",
       "turn": 30116,
       "summary": "Attributes confirmed 603227 XP XL16, lawful Tyr, base St15+power gauntlets, Int9, expert long sword. p uncursed TC re-worn right T30089. Minetown route returned via known south path, avoided green mold and peaceful gnomes; no HP loss. Up9,14, D6 actual37,6 HP191 AC−15. Source-backed F route constraint from Mines → main first."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:21:37.505Z",
+      "turn": 30134,
+      "summary": "Mines2 from37,6 to12,19 safely, exact prior path, no HP loss, bypassed sleep gas at15,19. Ascended Mines1 D5 @75,12 full191 AC−15. No hostile immediate in arrival."
     }
   ],
   "model_metadata": {
