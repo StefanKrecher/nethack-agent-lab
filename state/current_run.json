@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 833,
+  "sequence": 834,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T19:49:00.961Z",
-  "checkpointed_at": "2026-12-23T19:49:00.961Z",
-  "base_revision": "9e52efe60f620354cbc9e0e699317f9360d6dcdd",
+  "observed_at": "2026-12-23T19:50:14.340Z",
+  "checkpointed_at": "2026-12-23T19:50:14.340Z",
+  "base_revision": "0f01e79b7d4ee76d400fe24cd95733478cd96710",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "branch": "Gnomish Mines",
+    "dungeon_level": 5,
     "max_dungeon_level": 28,
-    "turn": 29895,
-    "x": 22,
-    "y": 6
+    "turn": 29906,
+    "x": 34,
+    "y": 14
   },
   "stats": {
     "hp": 191,
@@ -3352,7 +3352,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D4 actual levelport arrival @22,6 full191, normal/unencumbered. F cooldown reset at T29895/6; don't rely on until verified bound. East door23,6, floor corridor to room30–35; e eye30,6, G19,8 unverified peaceful. Confirm exact threats, use free action against paralysis only if needed (t worn left); avoid peaceful. Mines branch down35,7 known. Plan BUC test K on Minetown temple altar55,17 then return to deep game; n death wand unknown charges/BUC. No wish yet.",
+  "next_action": "Mines1 actual @34,14 D5, full191. No visible adjacent foe. Known down75,12. Past safe route east row15, row16 bypass eye54,15 then north x57..61 and y8, avoid known x61,7 and suspected53,15 traps. Reobserve every move. Then Mines2 D6 up12,19 -> down37,6 bypass sleep trap15,19 by row18 -> Minetown altar55,17. Free action worn left, conflict OFF. F invoked T29895, cooldown; c0:1, no direct wish zap before BUC. K long wand in inventory.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7309,6 +7309,12 @@
       "observed_at": "2026-12-23T19:49:00.961Z",
       "turn": 29895,
       "summary": "G3/G6 preflight CP832 then #invoke F, exact 'To what level do you want to teleport? 4', actual D4 @22,6, HP191/191 AC-8 XL16. No immediate damage. G7 return to Minetown altar for K BUC, not voluntary dangerous zap."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T19:50:14.340Z",
+      "turn": 29906,
+      "summary": "D4 traveled east22,6→29,6, identified floating eye, isolated with t free action active, one confirmed kill, no paralysis or damage. D4 branch35,7 descended, actual Mines1 D5 @34,14, full191 and no visible local foe. Goal Minetown."
     }
   ],
   "model_metadata": {
