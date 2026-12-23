@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 644,
+  "sequence": 645,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T03:51:21.612Z",
-  "checkpointed_at": "2026-12-23T03:51:21.612Z",
-  "base_revision": "5c4aeb9164af4f1302aeafa977d72b077ad3535a",
+  "status": "paused",
+  "observed_at": "2026-12-23T03:55:03.548Z",
+  "checkpointed_at": "2026-12-23T03:55:03.548Z",
+  "base_revision": "6d791e68ba98a61b2a18b5e984ebcb1ebb75ed1a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines / Mines6",
     "dungeon_level": 10,
     "max_dungeon_level": 26,
-    "turn": 23820,
-    "x": 4,
-    "y": 4
+    "turn": 23885,
+    "x": 37,
+    "y": 16
   },
   "stats": {
     "hp": 191,
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T23827 actual tame large dog after food ration thrown; last telepathy T23884 (30,10), not adjacent to hero (37,16); no presumed follow or protection.",
     "T22282 exact tame little dog, T22329 confirmed both kitten and little dog alive/tame, T22334 d/f nearby. No assumption of later follow.",
     "T22247 exact tame kitten via tripe throw, currently observed within zoo; may change, verify survival and location before relying.",
     "T18969 uncursed ring of regeneration on LEFT, HP+1 per world turn demonstrably; free action ring destroyed by T18951 lightning, no current free-action protection. Right teleport control remains directly verified T18967.",
@@ -1540,9 +1541,9 @@
     {
       "letter": "o",
       "identity": "food ration",
-      "quantity": 2,
+      "quantity": 1,
       "buc": null,
-      "notes": "T22287 from python pile, reserved exterior. | T22692 exact o - a food ration picked up; at least one exterior, total stack to reverify after resume. | T23660 one ration consumed, hunger normal; exterior two from recorded three."
+      "notes": "T22287 from python pile, reserved exterior. | T22692 exact o - a food ration picked up; at least one exterior, total stack to reverify after resume. | T23660 one ration consumed, hunger normal; exterior two from recorded three. | T23762 exact 2; T23827 one fed to tame large dog, 1 remains."
     },
     {
       "letter": "s",
@@ -1701,7 +1702,7 @@
       "identity": "brass lantern",
       "buc": "blessed",
       "quantity": 1,
-      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown."
+      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown. | T23820 ON, T23885 OFF, no dim warning, remaining fuel unknown."
     },
     {
       "letter": "Q",
@@ -1903,6 +1904,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "D10 Mines6 down37,16 native S/y at T23885, exact EU Ensslin menu r Resume [nh367-hdf]. Durable Elbereth P engrave T23874 exact; rechecked T23885. T lantern ON T23820, OFF T23885. Tool15,9 exact leash (left); potion37,15 known invisibility (left). Large dog tamed via 1 ration thrown south from12,3 T23827; exact tame at12,4, swap T23830. Two grid bugs killed T23845/48. Mindless warning1 approached and exploded kaleidoscopic light T23856 (black light), hallucination cured once horn T23857, no movement while status. Peaceful wizard confirmed; no attack. Gnome lord vanished via trap, ^45,19 avoid. Dog in maze x30,8 T23874, x30,10 T23884 after bounded wait, not adjacent. No HP damage. Direct bag inventory T23875: 4482 gold, cloak invis, 3 rations, lizard, DAIYEN, 2 blank scrolls (one blessed), confuse monster, blessed and unknown bubbly, 2 clear, milky, 2 white, restore ability, blessed aluminum, uncursed uranium, 7 candles, exhausted marker; no whistle. Current exterior one remaining ration after taming plus slime/lizard.",
     "Mines5 up62,7 → northern short route, exact rock mole44,6 moved through rock; bypassed south at49,9→45,10→41,14→35,18→25,14. Peaceful dwarf lord, hobbit and gnome untouched. D10 Mines6 up4,4 T23820 full191. Visible ( tool near16,9 and !35,15; neither identified. Down37,16 visible.",
     "Mines4 actual peaceful Green-elf and queen bee, peaceful hobbit, dwarf lord statue. No attacks or traps. Down56,18→Mines5 up62,7 T23793, full HP. Known down25,14.",
     "Minetown neutral temple exited via50,17→49,17, east route x49,15→50,14→56,9→64,4, peaceful dwarf confirmed and avoided, full HP. D8 Mines4 up63,10 at T23780, exact other @57,9 and h46,14 not yet classified. Down56,18 historically verified. Q now 8 shuriken from direct T23762 inventory; armor and Excalibur worn exactly, 2 food rations, full HP.",
@@ -2268,6 +2270,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "D10 Mines6 black light mindless warning1 persisted under telepathy; blast caused Hallu even after lateral movement while sighted. Horn cleared on first attempt T23857. Next mindless approaching warning: consider towel with verified safe surroundings, no directional action under hallucination.",
     "Jade R cursed; no wear. K digging cursed, avoid explosion risk; N uncursed preferred. No MR/reflection acquired. Raven melee can blind despite Orb warning/telepathy; ranged prioritized, no follow-up movement blind unless safety proven.",
     "D26 master lich confirmed via attack message, teleports adjacent and summons many dangerous mobs, not safe even behind walls. No MR/reflection; prevent re-entry until countermeasure or route/escape established. F now cooldown reset. Current D7 actual no immediately visible hostile.",
     "Olog-hai corpse revived during meal (16 world turns after start); normal hunger and HP buffer, no death, but eating is not guaranteed permanent removal; avoid repeat meal. D26 L moved northeast near x35,4, do not advance into it.",
@@ -2602,7 +2605,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "Mines6 known tool glyph near16,9; verify exact identity. Known down37,16, verify path and fresh threats. Continue resource search toward Mines End with controlled escape.",
+  "next_action": "Resume exact EU Ensslin nh367-hdf save at Mines6 down37,16. Full HP and durable Elbereth. Dog last T23884 at30,10 via telepathy, tame T23827, not adjacent; bounded wait moved little, no assumption it follows. Decide whether worthwhile to retrieve or descend Mines7; no indefinite waiting. T lantern blessed functional OFF; switch on when necessary. Seek safe tool/striking or MR/reflection; no voluntary master lich exposure. Research controlled Castle bypass only if readiness gates pass.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5425,6 +5428,12 @@
       "observed_at": "2026-12-23T03:51:21.612Z",
       "turn": 23820,
       "summary": "Mines6 D10 arrival (4,4), full191/191 Pw51 AC−3 XL16 $30, no adverse status. No combat or resource usage since Mines4 save check."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T03:55:03.548Z",
+      "turn": 23885,
+      "summary": "Direct pre-save D10 down37,16, full191/191 Pw51 AC−3 XL16 $30 no adverse status, T off, q off, durable exact Elbereth. S/y returned exact EU logged-in Ensslin with r Resume [nh367-hdf]; no gameplay after save."
     }
   ],
   "model_metadata": {
