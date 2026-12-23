@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 829,
+  "sequence": 830,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T19:39:14.606Z",
-  "checkpointed_at": "2026-12-23T19:39:14.606Z",
-  "base_revision": "8799884db362b7e07a8e0129f7fec7324ec3aea3",
+  "observed_at": "2026-12-23T19:42:48.238Z",
+  "checkpointed_at": "2026-12-23T19:42:48.238Z",
+  "base_revision": "8bae02e1cd1857cfacf35006cfed3bc22439e9b8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29862,
-    "x": 37,
-    "y": 17
+    "turn": 29893,
+    "x": 66,
+    "y": 6
   },
   "stats": {
     "hp": 191,
@@ -2299,6 +2299,17 @@
       "buc": "unknown",
       "location": "inventory",
       "notes": "T29792 exact pickup from soldier missile."
+    },
+    {
+      "letter": "n",
+      "identity": "wand of death",
+      "quantity": 1,
+      "buc": "unknown",
+      "location": "inventory",
+      "wear": null,
+      "charges": null,
+      "enchantment": null,
+      "notes": "T29862 exact n pickup; previous two uses by soldier, BUC and remaining charges unknown, G4 no blind use."
     }
   ],
   "identified_items": [
@@ -3318,7 +3329,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T29862 @37,17 after returning from empty southwest tower. n wand of death obtained from soldier who fired twice and was killed or removed by reflected ray (direct reflected shield message; wand on ground). BUC and charge count unknown, do not zap before G4 verification, preserve for later endgame. Approach40,17 and north40,16 into throne, then north40,8 and west y7 toward NW candidate12,6. SE low priority floor only. c0:1/F reserve. Avoid dangerous unknowns. HP191/191.",
+  "next_action": "T29893 @66,6 NE tower, exact chest + scroll VAS CORP BET MANI + burned Elbereth. Source NetHack3.6.7_Released dat/castle.des gives wishing chest not_trapped on randomized tower candidate and cursed scare scroll. G6/G4: do not pick scroll, observe no local threats; reverify actual inventory I key, attempt safe loot first (if locked, apply known key to chest at own square; examine exact prompts, check traps if necessary). Do not use any wish until source/objective/inventory capability gaps assessed. n death wand unknown charges/BUC. Preserve MR/reflection and c0:1/F independent. Return west via known north hall to throne then exit west or plan Gehennom after kit. Peaceful tengu avoided at37,7, g at40,7 behind.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7251,6 +7262,12 @@
       "observed_at": "2026-12-23T19:39:14.606Z",
       "turn": 29862,
       "summary": "Retreated east from SW tower, killed sergeant T29850 (HP184 min recovered). T29857-60 soldier zapped death wand twice, first whizzed by, second hit/reflected from shield, no HP loss; soldier vanished. At37,17 pickup menu exact wand of death o, selected only it, obtained n atT29862, unencumbered. BUC and charges unknown."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T19:42:48.238Z",
+      "turn": 29893,
+      "summary": "Crossed throne north from southern doorway40,16 to40,8 and y7; purple worm and elemental avoided, peaceful tengu blocked NW and was not attacked; chose NE. At66,6 T29892 actual 'Things that are here: a scroll labeled VAS CORP BET MANI; a chest'; T29893 burned 'Elbereth'. Verified exact general source wishing chest configuration and no-trap parameter; no hidden-state read. Full HP191; no wish acquired yet."
     }
   ],
   "model_metadata": {
