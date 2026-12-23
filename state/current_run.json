@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 581,
+  "sequence": 582,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T01:16:47.693Z",
-  "checkpointed_at": "2026-12-23T01:16:47.693Z",
-  "base_revision": "0913445fbe0b640f67c2d853b5566071cbe93662",
+  "observed_at": "2026-12-23T01:19:55.902Z",
+  "checkpointed_at": "2026-12-23T01:19:55.902Z",
+  "base_revision": "695bba7c18d786b9bbf861a92bb76af5acc7f06a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Sokoban, top",
     "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 21928,
-    "x": 45,
+    "turn": 21998,
+    "x": 46,
     "y": 5
   },
   "stats": {
@@ -1693,6 +1693,7 @@
     }
   ],
   "map_summary": [
+    "T21998 GROUP13 complete, 347/443 pushes done; 96 remain; holes x35..47 filled, two holes x48..49. Three boulders (29,16),(32,16),(35,16). Corpse fire ant (32,8), baby black dragon corpse +72 gold (35,8), not collected. Peaceful dwarf king (32,5). Group14 ESss etc from32,16; use full validated plan records.",
     "T21928 GROUPS 11-12 complete, holes x35..46 filled (305/443 plan pushes, 138 remain); three holes x47..49. Four boulders (29,9),(29,16),(32,16),(35,16). Player (45,5) full HP. Peaceful dwarf king x31,5 moves near west stairs; when it blocked push, no attack; towel on T21916 confirmed peaceful via telepathy then removed T21917. Zoo telepathy T21916 many ants, ogres, nymph etc; walls/doors remain as observed. Do not enter until assessed.",
     "T21809 Sokoban group10 complete: holes x35..44 filled (228/443 plan pushes, 215 remain); five holes x45..49. Terrain b verified wand on hole x44 before push; wand disappeared, not recovered. Iguana confirmed and killed from filled x44 with F+6; hero remains x44,5. Six boulders (29,9),(31,9),(37,9),(29,16),(32,16),(35,16). Distant warning2 behind closed zoo.",
     "T21739 Sokoban top GROUP9 complete, holes x35..43,5 filled (193/443 planned pushes; 250 remain). Six holes x44..49; wand / on x44 and confirmed iguana : x45. Remaining boulders (29,9),(31,9),(37,9),(29,16),(32,16),(35,16),(28,18). Gnome mummy killed at T21687; wrapping (33,16), wumpus corpse (33,15) both verified floor and safe to pass. Current (42,5), full HP. Distant warning2 behind zoo x45,14.",
@@ -2008,6 +2009,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "Baby black dragon isolated T21974 via telepathy; 3.6.7 monst.c LVL12 speed9 2d6 physical bite only (adult has disintegration); killed T21979 two checked attacks at full HP. Fire ant speed18 physical2d4+fire2d4, current fire resist yes; identified by towel and isolated near boulder; killed T21986 one attack no HP or observed equipment loss. Do not equate warning level with exact danger.",
     "Dx fell to 17 T21696 from inactivity; no HP danger. Gnome mummy standard 3.6.7 speed10 one 1d6 claw; destroyed with two Excalibur blows T21687. Do not eat aged mummy corpse.",
     "Gnome mummy identified at T21686, approaching; Wumpus killed after single 3 HP bite and two checked Excalibur blows.",
     "T21602 giant mimic killed at42,5, no grab or HP loss. Corpse glyph % masks unfilled hole; terrain b confirmed ^42..49. Elven dagger thrown and may remain there; recover only after plug. Known iguana x45,5 (speed6 physical bite1d4) behind holes; no blind stepping/attacks. Wand x44,5 lies over hole. Food ration exterior consumed, two slime molds still exterior.",
@@ -2322,7 +2324,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Group13 boulder (29,9) to x47,5; 3 holes remain. Preserve neutral dwarf king; closed zoo remains separate.",
+  "next_action": "Group14 start boulder (32,16) to hole48, then group15 (35,16) to hole49. Verify remaining geometry and threats.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4767,6 +4769,12 @@
       "observed_at": "2026-12-23T01:16:47.693Z",
       "turn": 21928,
       "summary": "Groups11–12 completed 38+39 pushes T21867/T21928; preserved peace with dwarf king when blocking boulder, used reversible towel telepathy, checked actual position, waited until clear. No loss of HP or equipment. G0/G2/G3 review after every interrupted approach and push."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:19:55.902Z",
+      "turn": 21998,
+      "summary": "Group13 42 pushes verified; G2 stopped at warning3, researched baby black dragon in version 3.6.7 source, killed after confirmed identity. G2 stopped at warning1, exact fire ant verified via towel, preserved vision, killed after isolation. T21998 exact plug x47,5; 148/148."
     }
   ],
   "model_metadata": {
