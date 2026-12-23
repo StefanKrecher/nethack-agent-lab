@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 846,
+  "sequence": 847,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:12:26.818Z",
-  "checkpointed_at": "2026-12-23T20:12:26.818Z",
-  "base_revision": "4a20dc96ac1827256fa5192d07a7c950d02f3bac",
+  "observed_at": "2026-12-23T20:16:00.196Z",
+  "checkpointed_at": "2026-12-23T20:16:00.196Z",
+  "base_revision": "72dbff0ef1f21b062fa570a5a2c82d163d9ab466",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 30026,
+    "turn": 30087,
     "x": 55,
     "y": 17
   },
@@ -2332,13 +2332,13 @@
       "letter": "K",
       "identity": "wand of wishing",
       "appearance": "long wand",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "location": "inventory",
       "wear": null,
       "charges": 0,
       "enchantment": null,
-      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again. | T30018 exact full identify. | T30019 one recharged wish used, charge2 inferred. | T30021 fifth wish; exact1:1 in put-in menu. | T30024 sixth successful ordinary wish. T30026 actual1:0, never recharge."
+      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again. | T30018 exact full identify. | T30019 one recharged wish used, charge2 inferred. | T30021 fifth wish; exact1:1 in put-in menu. | T30024 sixth successful ordinary wish. T30026 actual1:0, never recharge. | T30085 final wrest wish, wand turned to dust."
     },
     {
       "letter": "e",
@@ -2421,6 +2421,17 @@
       "charges": null,
       "enchantment": 2,
       "notes": "T30024 exact wish blessed fireproof+2, altar amber and blessed pickup, swapped w→Z, actual cloak protection and AC−15, exact +2 worn. Fireproof requested not formal ID."
+    },
+    {
+      "letter": "b",
+      "identity": "scroll of genocide",
+      "quantity": 2,
+      "buc": "uncursed",
+      "location": "inventory",
+      "wear": null,
+      "charges": null,
+      "enchantment": null,
+      "notes": "T30085 seventh exact wish 2 uncursed scrolls of genocide, both altar checked, exact b pickup T30087. G6 single named species only."
     }
   ],
   "identified_items": [
@@ -3440,7 +3451,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T30026 full191 AC−15 Minetown altar55,17, priest peaceful and conflict off. Sixth wish yielded Z opera cloak exact blessed altar, swap w→Z: actual cloak of protection and exact blessed+2 worn, AC−10→−15, MC3 source objects.c. K actual1:0, no recharge ever; optional final wrest via source zap.c zappable(0) 1/121 per zap, only if locally safe, bounded per-action fresh prompt and observation, stop on threat/warning/HP/status/hunger changes; if wish success request '2 uncursed scrolls of genocide' targeting master mind flayer then mind flayer (own race h, never blessed class h). Full kit now strong; source read.c exact uncursed genocide per species. Can use a safe altar with priest peaceful to verify BUC. No need force quest artifact cooldown; use remaining productive preparation, shop/blank identification, fireproof armor and resistances. Then return to D26/27/28, G7 validate. Cursed ring resolved; equip p right before Orb when available, V right when crowd, W for water; t free action left. N consumed. No prayer at neutral altar.",
+  "next_action": "T30087 @55,17 neutral altar full191, no Conf/Hallu/Blind. Final wrest achieved T30084 after bounded checked attempts, one jaguar killed safely, no HP harm. Exact seventh wish '2 uncursed scrolls of genocide' yielded b 2 scrolls, K turned to dust (no further wishing). Both b verified uncursed by neutral altar and exact pickup. G6/G4 preflight: NetHack3.6.7_Released read.c SCR_GENOCIDE normal uncursed/nonconfused calls do_genocide(REALLY) by exact species name; source monst.c master mind flayer and mind flayer G_GENO, distinct from hero dwarf/female Valkyrie. DO NOT use h class, never choose own role/race, never confused. First read one b, confirm exact 'What monster do you want to genocide? [type the name]', enter exact 'master mind flayer', verify text and then Return, exact Wiped out all master mind flayers. Second read b and same procedure exact 'mind flayer'. If says already gone, can choose high threat alternate master lich (not arch already genocided) only with exact source and prompt. No broad class genocide. Prior Int9, master mind flayer 5 AD_DRIN tentacles, ordinary3; removal of both materially improves survival. Keep protective kit, no rush. Then prepare final route.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7475,6 +7486,12 @@
       "observed_at": "2026-12-23T20:12:26.818Z",
       "turn": 30026,
       "summary": "K sixth wish blessed fireproof+2 cloak of protection → Z opera cloak, altar amber, retrieved blessed. Removed burnt w, donned Z, exact cloak protection, AC−15. Inventory Z blessed+2, X blessed pyramidal worn, M blessed fireproof+2, W levitation off, p uncursed off, t on, K1:0, P0:25, n0:4 A0:7 E0:4 c/Y0:1, x38 items. No burden. Source-backed optional final wrest only on safe ground, never second recharge."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:16:00.196Z",
+      "turn": 30087,
+      "summary": "T30026–84 bounded individual K zap checks, only Nothing happens until last charge wrest at T30084. Local tame kitten and peaceful dwarf/priest confirmed; one hostile jaguar exact killed in two blows no damage. Seventh wish gave b2 scrolls of genocide, K dust. Drop no aura and pickup menu exact 2 uncursed scrolls, retrieved b. Full191 AC−15. Source normal genocide single species G_GENO confirmed, preflight master mind flayer & mind flayer."
     }
   ],
   "model_metadata": {
