@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 598,
+  "sequence": 599,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T01:59:33.106Z",
-  "checkpointed_at": "2026-12-23T01:59:33.106Z",
-  "base_revision": "72acb1799dc0dd063cd5c38421734406a31c3918",
+  "observed_at": "2026-12-23T02:02:42.942Z",
+  "checkpointed_at": "2026-12-23T02:02:42.942Z",
+  "base_revision": "5862e3333052d6ab9b9ce28c2ac220e07bf663fd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 22499,
-    "x": 58,
-    "y": 4
+    "turn": 22531,
+    "x": 64,
+    "y": 17
   },
   "stats": {
     "hp": 148,
@@ -36,7 +36,7 @@
     "gold": 0,
     "wisdom": 16,
     "strength": 25,
-    "dexterity": 17
+    "dexterity": 18
   },
   "confirmed_protections": [
     "T22282 exact tame little dog, T22329 confirmed both kitten and little dog alive/tame, T22334 d/f nearby. No assumption of later follow.",
@@ -1584,6 +1584,28 @@
       "quantity": 1,
       "buc": null,
       "notes": "T22497 picked, unknown actual identity; ranged spare."
+    },
+    {
+      "letter": "n",
+      "identity": "potion of levitation",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T22529 exact selective pickup after Grey-elf killed; BUC and duration unknown. Not consumed; protect from elemental damage; verify BUC/known duration and dry return before use."
+    },
+    {
+      "letter": "e",
+      "identity": "elven dagger",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T22529 exact selective pickup, backup ranged."
+    },
+    {
+      "letter": "C",
+      "identity": "dagger",
+      "quantity": 1,
+      "buc": null,
+      "wear": "at the ready",
+      "notes": "T22526 thrown at Grey-elf, T22531 recovered exact ready."
     }
   ],
   "identified_items": [
@@ -1773,9 +1795,11 @@
       "appearance": "maple wand",
       "identity": "wand of magic missile",
       "evidence": "T20419 Lord Surtur zaps maple wand, exact magic missile ray message."
-    }
+    },
+    "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T22531 D21 x64,17 HP148 Dx18. Newly discovered hidden corridor from room east door61,5→x62,y5..13→61,13→60,14..15→open61,15→62,15. Telepathy T22511 two Grey-elves east, xorn confirmed T22520. T22522 elf threw purple-red potion, 1HP & blindness; exact existing unicorn horn h cured T22525, regen restored full. Xorn repelled by exact second dust Elbereth and fled west; no kill. Elf dagger hit then two sword blows killed T22528, no further HP loss. Corpse pile63,16 exact potion of levitation n and elven dagger e picked; old dagger C recovered ready at64,17. Second elf last remote warning near eastern down, not confirmed killed. BUC of n unknown, no consumption; stronger candidate for Medusa crossing combined with controlled poly flight and source plan.",
     "T22499 D21 x58,4 verified exact dust Elbereth and no objects, full HP148. Blue gem y picked T22497, B uncursed ring of polymorph control/t wand of polymorph (0:1)/z looking glass extracted T22499, unencumbered. Bag x now 23 stacks inferred from prior26 minus3, second bag k never nested. No form change, no item use. Native S→y exact EU launcher logged Ensslin, Resume last save [nh367-hdf]. No turn after save.",
     "T22495 D21 exact Orb teleport from D9 x65,4: #invoke F, prompt 'To what level do you want to teleport? 21', actual arrival x57,5, 148/148, no visible hostile, * x58,4 and adjacent unknown room tiles, east door (61,5), south aisle same known previously visited room. Prior up21,4 / down72,8 known on actual map. No claim current squares safe beyond view. G3 observed arrival before movement.",
     "T22494 D9 (65,4) exact peaceful large cat x68,7 avoided. Previously found secret north door x65,3 checked untrap negative, unlocked by I and opened T22487; corridor ends x65,2, 5 bounded searches no path, returned without damage. D9 known chest previously looted T18558; no additional useful loot identified. T22485 direct inventory confirms current equipment, F blessed Orb of Fate (0:5), I key, f regeneration/p teleport control, x 26 items, k separate bag, d cancellation0:2, q towel OFF. No known healing.",
@@ -2425,7 +2449,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "Resume verified exact T22499 D21 x58,4. Use established dry route toward known down72,8, observe local threats. G7 planning: investigate robust controlled flight candidate vs Medusa bypass; no new special entry until prerequisites. Current character unchanged, B/t/z held, Orb cooldown active.",
+  "next_action": "D21 route toward down72,8, new potion of levitation n (BUC unknown) is major mobility candidate; protect in x when safe and keep exact. Current C dagger ready, e elven dagger extra. Reassess G7 after checking potion duration/BUC and flight/return fallback. One Grey-elf killed T22528; second last east D21, xorn fled west warning2 x56,17. Do not follow or descend yet. Native recovery and CP green.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4972,6 +4996,12 @@
       "observed_at": "2026-12-23T01:59:33.106Z",
       "turn": 22499,
       "summary": "Production wake: same signed-in EU launcher and exact r Resume, intro Version 3.6.7-1 Unix post-release; actual restored Ensslin dwarven Valkyrie at D21(58,4) T22499, 148/148, no hunger/encumbrance. Exact Elbereth message. No new action before CP CI."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T02:02:42.942Z",
+      "turn": 22531,
+      "summary": "G2/G8 sudden thrown potion blindness and 1HP damage, stop; exact unicorn horn cured, full HP verified. T22525 xorn explicitly fled ward; isolated armed Grey-elf identified, dagger and 2 single sword strikes killed T22528. Potion of levitation n acquired T22529; G4 BUC/temporary duration unverified, no drinking; old dagger C returned. D21, HP148/148, no status effects."
     }
   ],
   "model_metadata": {
