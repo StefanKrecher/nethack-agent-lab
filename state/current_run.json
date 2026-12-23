@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 796,
+  "sequence": 797,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T16:52:00.242Z",
-  "checkpointed_at": "2026-12-23T16:52:00.242Z",
-  "base_revision": "bf522cca586321430750daa3e36bbd39c514d335",
+  "observed_at": "2026-12-23T16:53:24.130Z",
+  "checkpointed_at": "2026-12-23T16:53:24.130Z",
+  "base_revision": "8edb35e65f4e17a46665864df3413d3321e7618b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 7,
+    "dungeon_level": 26,
     "max_dungeon_level": 28,
-    "turn": 28607,
-    "x": 50,
-    "y": 5
+    "turn": 28615,
+    "x": 68,
+    "y": 9
   },
   "stats": {
     "hp": 191,
@@ -3218,7 +3218,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Ordinary D7 north corridor50,5 full191, no local hostile. G3 F bounded test elapsed206 since T28401. Target positive26 ordinary D26 maze (known up21,17 and down65,6, normal local teleport, c known 0:3 and u2 uncursed, Y unknown charges), priority preparation near Castle rather than direct Castle entry. On failure do not repeat, proceed ordinary D8. G7 still not passed; require cooldown and reliable independent escape, assess drawbridge/jump and conflict. Source mon.c/mhitm.c/eat.c conflict depends on monster cansee, couldsee & BOLT_LIM, resist, first action not guaranteed; food cost every even turn, avoid friendly residents, do not use around lone foes or assume immunity.",
+  "next_action": "D26 ordinary maze at68,9, full191 AC−8 XL16. F last success T28607, cooldown reset; no early retry or Castle entry. Telepathy showed minotaur49,8, jabberwock44,7, purple worm9,8, dragons central/west, all distant. Current east corridor actual x68..69 y8..17, x66,9 known passage on opposite side of one rock x67,9. G6 pickaxe shortcut only after verifying no nearby threat and precise direction, extract X known pickaxe, one lateral dig west, verify tile and restore Excalibur immediately, no downward digging. Then approach down65,6 as staging only, don't enter until G7. Need independent escape and cooldown. Conflict V OFF.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6953,6 +6953,12 @@
       "observed_at": "2026-12-23T16:52:00.242Z",
       "turn": 28607,
       "summary": "189 gold safely stowed T28559 (HUD $0). New SW door11,18 no traps then opened T28560, shortcut to corridor12,18. Guardian naga hatchling exact at13,14, three ranged hits then sword kill T28569, full191; all three daggers recovered T28571. No corpse eaten. Return via known west/north corridor, visible mold avoided. Current north corridor50,5 full191 AC−8 XL16, no adjacent foe or adverse status. F T28401 last success, elapsed206 bounded test intended; not yet invoked. G3 target ordinary D26 with known prior exits and conditional actual tele resources, no Castle entry. V conflict OFF, source read of 3.6.7 mon.c/mhitm.c/eat.c verified conditional limited effect."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T16:53:24.130Z",
+      "turn": 28615,
+      "summary": "F T28607 elapsed206 actual prompt positive26 success, ordinary D26 x67,16 T28608, full191. Verified telepathy all monsters: orange dragon, silver dragon, invisible gray dragon, two red dragons, black dragon, jabberwock, purple worm, glass piercer, minotaur, couatl, sasquatch, jaguar; nearest distant ≥20 tiles, no local hostile. q removed sight restored T28609. Single checked moves along east corridor x68 y16→9, full191 no warnings. At x68,9 exact visible x67,9 blank rock between known x66,9 and own tile; one lateral excavation can reconnect to old Castle access route, not yet performed. No new Castle entry, no ascension."
     }
   ],
   "model_metadata": {
