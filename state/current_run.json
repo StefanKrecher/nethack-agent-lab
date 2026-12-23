@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 802,
+  "sequence": 803,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:11:36.848Z",
-  "checkpointed_at": "2026-12-23T17:11:36.848Z",
-  "base_revision": "05b2650f90872fdda06e257e50a747aa186f344a",
+  "observed_at": "2026-12-23T17:17:24.918Z",
+  "checkpointed_at": "2026-12-23T17:17:24.918Z",
+  "base_revision": "1207c665ff12b0abb83bbf768166d02833e24e5c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 25,
     "max_dungeon_level": 28,
-    "turn": 28665,
+    "turn": 28808,
     "x": 38,
     "y": 12
   },
@@ -3219,7 +3219,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D25 down38,12 full191, exact durable Elbereth T28665. G5 bounded stationary individually observed wait/search for Orb cooldown (F T28607, earliest ordinary check T28807, maximum rnz100 age delay999 at XL16; 87.5% readiness around200 not guaranteed). North door at40,10 confirmed locked by 'Unlock it?' declined; south door40,13 broken (cannot close). Actual mind flayer north, silver dragon, ogre king, pit viper, unknown3; source monst.c mind flayer MR90 + intelligence drain, conflict not reliable; don't open locked north voluntarily. Kobold shaman south last x41,14 no contact. Stop on any new local threat, warning within3, HP decrease, hunger, adverse effect or messages; do not assume Elbereth blocks humans/minotaur or psychic. Down exit to D26 (reobserve before action), c monster relocation emergency only. No local self teleport D25. Target F readiness and safer entry approach, not purposeless rest. Food ration n if Hungry.",
+  "next_action": "D25 down38,12 full191 AC−8, durable exact Elbereth last T28728. F T28607 elapsed201; don't spend F on test, retain for Castle fallback. Source rnd.c rne(4) cap5 at XL16 and rnz100 upper delay999 world turns; conservative no-failure bound T29606 plus margin; purposeful controlled cooldown on safe ward, monitor food and HP, stop on any new local threat. Source zap.c bhit and dbridge.c striking may destroy raised portcullis from line, leaves one moat tile and empty doorway; can try safely from dry tile away from debris only with actual geometry & resource, no assumption success. apply.c/dothrow.c short physical jump needs visible dry unobstructed target, ≤3, no monster/boulder; intermediate eel blocking before water leaves dry, target obstruction after water risks drowning. Verify actual court and jump target in one no-turn targeting sequence, use F independent escape when ready. t free action restored T28808, f regen OFF to conserve nutrition. No north door opening, no Castle entry yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6990,6 +6990,12 @@
       "observed_at": "2026-12-23T17:11:36.848Z",
       "turn": 28665,
       "summary": "D25 telepathy all: northern silver dragon and mind flayer (source MR90, 3 tentacle AD_DRIN), pit viper, ogre king, unknown3, water trolls/eels distant, kobold shaman south41,14. All objects no useful immediate armor beyond mummy wrapping (K already owned) and random empty statues; no food on dry room. G6 declined north confrontation: key I from39,11 directed NE actual 'Unlock it?' proves closed locked, canceled (n then Escape after unchanged prompt; not unlocked). South door diagonal close exact 'This door is broken.' Back to stair38,12 T28665, exact engraved Elbereth and full191, no adjacent foe or adverse status. G5 purposeful bounded safe time advancement for F cooldown, monitor each action, no blind batches. No new Castle entry."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:17:24.918Z",
+      "turn": 28808,
+      "summary": "G5 purposeful individual wait on actual engraved Elbereth at D25 down38,12 from T28665 to T28807; stop/reassess each new adjacent shaman, repeated exact 'turns to flee', no attack or pursuit, no ward erosion from combat. Source known mind flayer psychic messages, observed min184/191 and full recovery; f uncursed regen temporarily LEFT T28720, t OFF; later min184 and 186 healed to191, actual t free action restored T28808, f OFF. No adverse status/hunger yet. Exact : Elbereth at T28728. North door locked and not opened; no direct sight/attack by mind flayer. Source rnd.c/artifact.c supplies max999 cooldown at XL16; source jump/dbridge illustrates conditional bridge plan and failure risk. F not invoked, still last T28607. Wait is game-turn activity for readiness, not real-time idle; no claim exact hidden age. Full kit intact."
     }
   ],
   "model_metadata": {
