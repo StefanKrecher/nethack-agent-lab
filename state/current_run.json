@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 629,
+  "sequence": 630,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T03:16:57.561Z",
-  "checkpointed_at": "2026-12-23T03:16:57.561Z",
-  "base_revision": "cb67f8170b2c17d0233ad9225a0b84d84fb20fe7",
+  "observed_at": "2026-12-23T03:18:05.318Z",
+  "checkpointed_at": "2026-12-23T03:18:05.318Z",
+  "base_revision": "1c7dcf115f06e26a776c696aafabbe40c687006e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom / D26 maze (not Castle)",
     "dungeon_level": 26,
     "max_dungeon_level": 26,
-    "turn": 23325,
+    "turn": 23363,
     "x": 21,
     "y": 17
   },
   "stats": {
-    "hp": 42,
-    "hp_max": 42,
+    "hp": 191,
+    "hp_max": 191,
     "power": 51,
     "power_max": 51,
-    "ac": -10,
+    "ac": -3,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -70,10 +70,7 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [
-    "polymorphed: Winged Gargoyle",
-    "Fly"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -1875,6 +1872,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "D26 up21,17 now durable engraved Elbereth exact T23335. Natural reversion T23362 on same dry tile; r and w restored at T23363. D25 down38,12 also durable ward.",
     "Eastern island wand54,18 recovered K digging. Successful water route from48,16→49,15→50,16→51,17→52,17→53,17→54,18 and back same, full42, avoided red naga and trolls. Returned south dry y16 west, to31,15 then inner hall via32,14 and down38,12.",
     "D25 lower hall x33..47 y14 dead end east at48,14; actual source confirms upper hall east door48,9, lower hall west32,14. D25 south dry strip32..48 y16 explored, eel killed near34,17; east island exact wand54,18.",
     "T22922 D25 returned dry down38,12, Elbereth exact, Perseus intact. D26 loop explored central portion, no down/tool; up21,17 known.",
@@ -2230,6 +2228,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "Natural base no Fly/stone resistance/breathlessness, 191HP and AC−3 after restore r/w. Protect against water and special attacks. No MR/reflection/free action.",
     "D25 mind flayer exact h40,6 T23322 (avoid, intelligence drain/psychic), and new warning outside east. D26 previous H/L/E/T stale; no near visible at arrival. D25 ward durable, D26 ward degraded.",
     "T22986 form still full42, remaining conservative deadline71 turns, no optional further water. Actual dust ward degraded on D25 down. Ice vortex engulfed from dry, destroyed with one attack no HP loss; verify n after encounter.",
     "T22956 red naga59,12, peaceful dwarf king66,18, distant trolls and vortices; water reversion remains severe, n backup confirmed. No optional fight at water.",
@@ -2558,8 +2557,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Re-establish durable dry ward and prepare natural form; find confirmed statue-breaking tool, prepare Castle",
-  "next_action": "D26 dry up21,17 full42, Fly, exact dust ward degraded E|| ?eth. G2 D25 exact mind flayer40,6 T23322 behind north walls, avoided before possible approach; p restored right, B left, f off, q off. Establish durable Elbereth using P searching ring, proven nonconsumptive engraving. Check threats before 8-turn engraving. Then continue purposeful dry natural reversion, prior H46,16/E35,13/L57,5/Olog-hai9,11 stale, use telepathy and verify. No optional water after deadline; actual upper bound T23556 if unchanged. Once natural re-equip r and w/E, seek safe down and tool; no MR/reflection yet.",
+  "objective": "Explore D26 with restored dwarf health and mobility, locate down and confirmed statue tool; prepare Castle",
+  "next_action": "D26 dry up21,17 exact durable Elbereth via P T23335. T23362 actual natural reversion, dwarf Warrior XL16 HP191/191 PW51 AC2, T23363 r elven mithril worn AC−3 and w displacement worn, actual cloak effect. Fly gone; never cross water without verified independent mobility. B polycontrol left/p teleport control right, f OFF, O +4 accuracy/P hard ring OFF, E oilskin exterior, n levitation exterior. D26 telepathy T23326 H42,17 E35,11 L56,9 Y35,7 T10,10 far; no immediate threats, avoid lich/minotaur unless controlled justified. Seek safe west/north alternate route or known digging tools, no optional Castle entry before G7. D25 mind flayer now behind; Perseus intact, no confirmed striking/pickaxe/mattock.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5292,6 +5291,12 @@
       "observed_at": "2026-12-23T03:16:57.561Z",
       "turn": 23325,
       "summary": "G5 checked waits to T23321 full42. New warning3 north D25 x40,6; towel q and farlook exact mind flayer (not dwarf). G2 strategy changed to earlier exit rather than waiting risk intelligence drain. q removed, f removed and p teleport control restored right, B left. G3 dry down from D25 T23324, actual D26 up21,17 T23325 full42, no immediate hostile observed; degraded dust ward. Avoid known H/L/E, no input before CI."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T03:18:05.318Z",
+      "turn": 23363,
+      "summary": "G0 D26 telepathy T23326 confirmed distant H/E/L/T/Y, no near threat. q off. P searching ring engraved exact Elbereth T23335 with no wand expenditure. G5 checked individual waits until T23362 actual 'You return to dwarven form!' full HP191/191 Pw51 AC2 XL16, no Fly; T23363 r mithril worn AC−3, w cloak displacement actual effect and worn. No damage during preparations. Form-specific properties removed; dry only. G2/3 advance from restored safe position after green CI."
     }
   ],
   "model_metadata": {
