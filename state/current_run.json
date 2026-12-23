@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 627,
+  "sequence": 628,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T03:14:05.033Z",
-  "checkpointed_at": "2026-12-23T03:14:05.033Z",
-  "base_revision": "c636bdd73b354a2776ca0519ea386d136f4a997f",
+  "observed_at": "2026-12-23T03:15:34.667Z",
+  "checkpointed_at": "2026-12-23T03:15:34.667Z",
+  "base_revision": "3896bcf6e10a295966ace02c33acff66e396f3ce",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom / Medusa's Lair",
     "dungeon_level": 25,
     "max_dungeon_level": 26,
-    "turn": 23127,
+    "turn": 23265,
     "x": 38,
     "y": 12
   },
@@ -2558,7 +2558,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Re-establish durable dry ward and prepare natural form; find confirmed statue-breaking tool, prepare Castle",
-  "next_action": "D25 dry down38,12 engraved exact Elbereth verified T23127, max formHP42 unchanged. Purposeful G5 waiting for natural reversion, not wall-clock; earliest T23057 elapsed so no water. Form duration upper bound T23556 if source unaffected; not yet reverted. Continue bounded single observed waits, stop on any new credible threat, HP/status/prompt change. Warnings2/3 y9 separated by locked door, warning1 moves on remote water; no new near hostiles. Ice troll corpse39,11 rotted revealing leather jacket (farlook). O +4 accuracy/P searching exterior, no charges for P engraving; B+f worn. On natural form equip r then E/w on land and progress D26; avoid premature minotaur combat. n still present.",
+  "next_action": "D25 dry down38,12 engraved exact Elbereth verified T23265, health42/42, Fly, normal hunger. G5 purposeful waiting for natural reversion, no further water. Source upper bound T23556 if unchanged; actual timer unknown. Continue only checked individual waits on dry, stop on any credible new threat/message/status. Once base restored, immediately re-equip r then E/w on land; resume D26, no Minotaur/lich elective combat while fragile, no MR/reflection.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5279,6 +5279,12 @@
       "observed_at": "2026-12-23T03:14:05.033Z",
       "turn": 23127,
       "summary": "G5 purposeful safe single-action waits T23007→23127, checked after each, HP42 and no status change. Distant warning changes assessed, water1 and north hall2/3 separated by walls; stop on unexpected near changes. Earliest conservative form expiry T23057 passed while dry, no further water. T23127 corpse changed to armor; exact farlook leather jacket, no enemy. Colon verifies engraved Elbereth exact, Perseus intact. No reversion yet; cannot infer actual later expiry."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T03:15:34.667Z",
+      "turn": 23265,
+      "summary": "G5 138 world turns since CP627, individually observed waits on dry permanent ward. One distant 'You hear a chugging sound' T23156, reassessed; no nearby hostile, HP/status unchanged. Exact engraved Elbereth and Perseus statue verified by colon T23265. No reversion yet; preserving life and preparing return to base health is the purpose, not arbitrary delay."
     }
   ],
   "model_metadata": {
