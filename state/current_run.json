@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 790,
+  "sequence": 791,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T16:39:12.133Z",
-  "checkpointed_at": "2026-12-23T16:39:12.133Z",
-  "base_revision": "50059a6612f9473ffd9956001fc5ce1c234f8e51",
+  "observed_at": "2026-12-23T16:40:18.339Z",
+  "checkpointed_at": "2026-12-23T16:40:18.339Z",
+  "base_revision": "d1c122ba016c5131c470ccfba362122968056a4e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 28,
-    "turn": 28401,
-    "x": 49,
-    "y": 12
+    "turn": 28423,
+    "x": 17,
+    "y": 6
   },
   "stats": {
     "hp": 191,
@@ -2170,6 +2170,13 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "T28346 exact altar pickup."
+    },
+    {
+      "letter": "K",
+      "identity": "mummy wrapping",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "D4 door61,7 exact pickup T28416. Use to suppress invisibility for shops only after noncursed confirmed. No claim MR/displacement protection."
     }
   ],
   "identified_items": [
@@ -3184,7 +3191,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D4 main (49,12) full191 AC−8. F levelport success T28401, cooldown reset; no test before T28601. Use known D4 ordinary down at71,5 (branch down35,7 is Mines, don't reenter). Prior D7 main mummy wrapping (40,7): target BUC/price ID and other resources. Explore only known or validated safe path, food1 exterior, u2/c proven conditional ordinary teleport. Keep G7 Castle gated.",
+  "next_action": "D5 main up17,6, full191 AC−8. Dust ward illegible; do not rely. D4 mummy wrapping K obtained, BUC unknown, seek altar/pet verification before wear. Known D5 down58,5, route via east door19,6 and corridors. Store southeastern D5 potential resources if safe entry, but do not wear K blindly. Can investigate uncompleted D5 rooms. F last T28401, keep cooldown.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6883,6 +6890,12 @@
       "observed_at": "2026-12-23T16:39:12.133Z",
       "turn": 28401,
       "summary": "At Mines2 down37,6 full191 and no adjacent hostile, G3/G4 F invoked after210 turns. Actual 'To what level do you want to teleport?' positive4, result D4 main status and observed room49,12, full191 HP51 AC−8, no adverse status. Exact prior same ordinary destination route. No user confirmation required under production. F cooldown reset."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T16:40:18.339Z",
+      "turn": 28423,
+      "summary": "D4 controlled known room/corridor route (49,12→50,9→55,9→57,7→60,7), direct open door61,7 mummy wrapping K pickup T28416 unencumbered. Ordinary down71,5 reached T28422 bypassing boulder and loot. D5 arrival up17,6 T28423 exact full191 AC−8; malformed dust inscription '  b   ?n' not protective. No adjacent hostile observation, normal status. No wish or ascension."
     }
   ],
   "model_metadata": {
