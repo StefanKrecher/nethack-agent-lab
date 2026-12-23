@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 652,
+  "sequence": 653,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T04:17:56.322Z",
-  "checkpointed_at": "2026-12-23T04:17:56.322Z",
-  "base_revision": "f38287129d6fa7ecd767bd6e6e9e499e32af711d",
+  "observed_at": "2026-12-23T04:18:33.901Z",
+  "checkpointed_at": "2026-12-23T04:18:33.901Z",
+  "base_revision": "319cb99784ef86471b1b0edc5b3071d4bb7e2259",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines / Mines End Catacombs",
-    "dungeon_level": 12,
+    "branch": "Dungeons of Doom / main",
+    "dungeon_level": 4,
     "max_dungeon_level": 26,
-    "turn": 24057,
-    "x": 3,
-    "y": 17
+    "turn": 24058,
+    "x": 5,
+    "y": 14
   },
   "stats": {
     "hp": 64,
@@ -1957,6 +1957,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "D12 west Catacombs vaults explored and gems safely secured, then #invoke F T24057 produced actual controlled level prompt. Chose 4 (3.6.7 dungeon.c get_level upward from Mines to main parent); actual Main D4 x5,14 T24058 HP64/64 Pw41/51 AC−13 Fly. No injury; no MR/reflection yet. D uncursed teleport retained. Known up5,13, ordinary down71,5, Mines branch35,7 (do not enter). Nearby F3,16 and armor10,15 not yet identified.",
     "D12 T24021–57 northwestern maze x13,4→12,5→14,7→10,8→10,10→6,10→6,12→10,12→10,16→8,20→5,19→5,17. Scroll confuse monster at7,20 refused due burden; Y plaid book stowed T24044, unencumbered. Secret doors4,19 and4,17 discovered, negative trap checks/open; x3,19 empty; x3,17 two yellow gems + gray stone. Second levelport trap3,17 triggered despite Fly, controlled same level12 kept x3,17 T24056. Two yellow gems selectively acquired U T24057; gray stone left. Nurse warning distant, no HP harm. No required tool or MR/reflection. Third east vault possible but marginal value vs time.",
     "Catacombs central room east door49,12 discovered T23943, untrap negative, opened T23944. East maze x50,12→50,4→west44,4 (orc mummy killed T23965, two shuriken recovered T23969)→41,4→40,5→40,8→34,8→34,10→west to18,10→18,16→14,16→14,10 fountain room→14,6→12,6→12,4→13,4. Gnome/elf mummy and orc/kobold zombies killed without damage; nurse exact avoided; floating eye16,13 exact avoided, vampire bat east remote. Antimagic traps35,8 T23985 and30,10 T23991 diminished Pw to33, no HP harm; do not rely on flight for these. W green gem47,10, X white gem50,8, Y plaid spellbook21,10, Z VAS scroll15,10 picked. T24020 unseen levelport13,4 triggered despite Fly; p control exact prompted, entered 12 and T24021 same coordinates/depth confirmed, no damage. Previous map retained.",
     "D12 central room arrival M ettin mummy killed T23928 after 3 shuriken and one Excalibur strike; B vampire bat killed T23930 but rose as vampire, destroyed T23932; Excalibur drain protection and Orb, min baseHP184/191, full191 T23934. V red gem acquired at40,10 T23937. Hidden polymorph trap triggered at46,10 T23940 despite floor glyph; B control prompted form. 3.6.7 polyself.c escape means random, own race means newman; unavoidable select form preserve equipment. Actual Master Mind Flayer Fly HD13 HP64/64 AC−13; all armor and Excalibur direct inventory preserved, no loss; not MR despite monster MR90. East gem47,10 still on floor. Up44,12 dry retreat. No actual magical protection beyond prior/base and verified form traits.",
@@ -2329,6 +2330,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "F Orb successfully invoked T24057; cooldown reset, no immediate retry or guaranteed use. Current form HP64, base191, earliest expiry T24440. Main D4 arrival verify threats near western room.",
     "D12 anti-magic traps35,8 and30,10 drain power despite Fly; level teleport trap13,4 consumed via controlled same-level selection T24021. Never assume flight avoids arbitrary trap type. New spellbook/scroll and gems un-IDed; low Int9 no blind read.",
     "T23940 uncontrollable hidden trap → controlled form; HP current64 not base191. Reversion earliest conservative T24440 (polyself.c rn1(500,500)). Do not deliberately use water/phase where reversion can kill; no MR or reflection granted by MMF. Never blindly cancel ordinary controlled poly (random).",
     "D10 Mines6 black light mindless warning1 persisted under telepathy; blast caused Hallu even after lateral movement while sighted. Horn cleared on first attempt T23857. Next mindless approaching warning: consider towel with verified safe surroundings, no directional action under hallucination.",
@@ -2666,7 +2668,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "Mines End marginal remaining known treasure third vault; two west closets checked. No required tool observed. G8 controlled same-level teleport preserved position. Strategic withdrawal via F Orb controlled levelport to Main D4 if available, safe current position; fallback D uncursed local teleport to central up44,12 or known route. Source dungeon.c get_level upward from branch. Preserve form armor and base HP; next seek shop/gem sale, formal BUC/ID and armor shop, no deep MR/reflection gate bypass.",
+  "next_action": "Main D4 return via Orb exact safe. F invoked T24057, cooldown unknown/reset; do not rely immediately. D teleport uncursed retained. Verify adjacent fungus/armor, route to D5 general shop for price ID/gem sale or D9 armor shop; use safe equipment acquisition. Maintain dry-floor plan for form reversion earliest T24440.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5537,6 +5539,12 @@
       "observed_at": "2026-12-23T04:17:56.322Z",
       "turn": 24057,
       "summary": "D12 x3,17 after second levelport trap; prompt→12 exact, same tile/depth, HP64/64 Pw41/51 AC−13 Fly. Gray stone intentionally left and two yellow gems recovered. Y book safely stowed. Prior VAS appearance source-backed scare scroll."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T04:18:33.901Z",
+      "turn": 24058,
+      "summary": "G6 controlled F invoke after 600 world turns since prior use; prompt target4 exact, Main D4 actual x5,14 HP64/64 Pw41 AC−13 HD13 Fly. D scroll remains. No combat on arrival."
     }
   ],
   "model_metadata": {
