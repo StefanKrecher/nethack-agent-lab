@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 559,
+  "sequence": 560,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T00:21:50.703Z",
-  "checkpointed_at": "2026-12-23T00:21:50.703Z",
-  "base_revision": "3a853876c390c21ab26188cc1b6a0ddb0ca325cb",
+  "status": "paused",
+  "observed_at": "2026-12-23T00:27:50.225Z",
+  "checkpointed_at": "2026-12-23T00:27:50.225Z",
+  "base_revision": "63e5c9447fa682b5a71c3c22f10a739a56754418",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines, Minetown",
     "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 21026,
-    "x": 9,
-    "y": 14
+    "turn": 21099,
+    "x": 51,
+    "y": 17
   },
   "stats": {
     "hp": 148,
@@ -31,7 +31,7 @@
     "power_max": 37,
     "ac": -4,
     "xl": 14,
-    "hunger": "satiated",
+    "hunger": "normal",
     "encumbrance": "burdened",
     "gold": 0,
     "wisdom": 16,
@@ -1667,6 +1667,7 @@
     }
   ],
   "map_summary": [
+    "Minetown D7 temple entered at (50,17), safe native save at (51,17); neutral altar (55,17) under old cursed armor; up stairs (9,14), down stairs (64,4). Northwest route avoided gray ooze; wolf/gargoyle killed on northern corridor.",
     "Mine2 T20993–21026: from up12,19 via row18 to20,18 then21,17..14,22,13,23,12,24,11,25,10,26..30,y9 then31,8 32,7 33,7 34..36,y8 37,7,37,6 down. Three gnomes exact peaceful, none harmed, no HP loss. > burden fall, actual Minetown D7(9,14) HP148/148. Route temple historical as notes.",
     "Mine1 T20943–20993: dog at47,15 received thrown ration e from40,15; exact peaceful dog farlook T20950 (not tame), found ration uneaten at47,15 and picked back e T20958. Gnome(s) and hobbit exactly peaceful, floating eye57,16 bypassed north, mapped traps avoided. Verified > at75,12, burden fall; Mine2 arrival (12,19) T20993 HP148/148 Satiated Burdened, no nearby hostile, G x14,14 unknown, trap15,19. Actual bag30 items confirmed exterior inventory T20950.",
     "D4 T20867–20943: landed6,16; retreated from Woodland-elf at25,15 along west corridor to covered tile8,14, after weapon wielded it entered door9,15, two diagonal attacks killed T20891. Fresh corpse consumed T20909 no sleep message; n dagger and r elven mithril recovered, armor bagged T20911. Green mold not attacked; known y15, x26 to y12, x24 north and y9 route to Mines stair35,7; discovered door36,7 not opened. > actual burden fall, Mine1 D5(34,14) T20943 full HP, visible mapped traps and downstairs. Exact no nearby threat in arrival frame.",
@@ -1964,6 +1965,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "Neutral Odin temple: avoid prayer/sacrifice/conversion; peaceful priest and gnome must not be attacked. Distinguish own mithril from old cursed altar armor; no wearing untested armor. Slow gray ooze west, possible shop mimics/unknown warnings north; avoid needless fights.",
     "T21026 Mine2 sleep-gas trap15,19 avoided via row18; only peaceful gnomes identified and avoided. Native > again produced burden fall with no HP loss; Minetown arrival full HP. Unknown warning1 and h, avoid attacking until exact ID. Neutral Odin altar, priest and watch are peaceful; no prayer/sacrifice/conversion there.",
     "T20993 Mine2 arrival full HP after burden stair fall. Known poison-sleep gas trap (15,19) to avoid, no sleep resistance confirmed. Mines1 peaceful dog after thrown ration, retrieved same ration, not confirmed tame; avoid striking any friendly. Floating eye avoided; don't melee without free action. Darts discovered without damage, do not linger.",
     "T20943 still Burdened, actual 'You fall down the stairs' when Mines1 descent, no HP harm observed (HP148/148). Need armor swap and weight triage, no repeated unnecessary descent while loaded. D4 Woodland-elf isolated around doorway after long straight line avoided; two Excalibur blows without damage. Fresh corpse consumed T20909 no explicit sleep resistance grant, not confirmed. Armor elven mithril BUC unknown.",
@@ -2261,8 +2263,8 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Minetown arrival up (9,14), full HP after burden stair fall. h(10,13) and warning1(11,7) unknown, identify before exposure. Known southern route to neutral Odin altar (55,17) via (16,11),(24,10),(25,11),(26,12),(27,14),(30,15),(31,16),(32,17),(36,18),(37,19),(46,19),(47,18),(46,17),(46,16) then across south to temple. Verify every door and peaceful resident. BUC-check mithril/studded and clear potions; no prayer at neutral altar.",
-  "pending_prompt": null,
+  "next_action": "Authorized automated continuation: resume exact native save using r only after verifying identity, checkpoint and CI; reevaluate live state. At Odin's neutral temple, BUC-test own bagged new elven mithril and studded leather armor plus clear potions; older cursed mithril already on altar is not ours. Never pray, sacrifice, or convert here. Compare noncursed armor and reduce burden safely. Avoid gray ooze and water nymph. Continue toward MR/reflection and next progression gate.",
+  "pending_prompt": "Hardfought EU original launcher: Logged in as Ensslin; r) Resume last save [nh367-hdf]",
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
     {
@@ -4574,6 +4576,12 @@
       "observed_at": "2026-12-23T00:21:50.703Z",
       "turn": 21026,
       "summary": "G1/G2/G3: Mines2 crossed via observed mapped row18 bypass of trap15,19; gnome x14,14,13,3,39,9 each exact peaceful and avoided. Stair down37,6 confirmed by look. > produced burden fall but Minetown D7(9,14) T21026 full HP148/148, no status change. Unknown h and warning1 remain to assess."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T00:27:50.225Z",
+      "turn": 21099,
+      "summary": "At T21049 towel telepathy identified wolf and gargoyle; detoured north, isolated wolf killed one Excalibur strike T21074 and gargoyle killed one strike T21075, no HP loss; removed towel after scout. Avoided gray ooze, peaceful gnome identified, entered temple at T21098. T21099 HUD HP148/148 PW37/37 AC-4 XL14 normal hunger Burdened, (51,17) confirmed. S then observed Really save? [yn] (n), y confirmed launcher Logged in as Ensslin and r Resume last save [nh367-hdf]. No BUC testing or armor change yet; time boundary save."
     }
   ],
   "model_metadata": {
