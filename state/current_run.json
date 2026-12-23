@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 817,
+  "sequence": 818,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:45:42.078Z",
-  "checkpointed_at": "2026-12-23T17:45:42.078Z",
-  "base_revision": "7b75ecdf9764db887f928ec1cafd5fd8711d4d8e",
+  "observed_at": "2026-12-23T17:46:37.029Z",
+  "checkpointed_at": "2026-12-23T17:46:37.029Z",
+  "base_revision": "b27c622aaf0a280e141f33bcbafca172975e9626",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29656,
+    "turn": 29657,
     "x": 9,
     "y": 12
   },
@@ -2057,7 +2057,7 @@
       "identity": "wand of striking",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "D16 Mordor orc drop T27675; observed exact identity, charges unknown, NOT opening wand; no guaranteed use. | T28355–56 exact altar and pickup E uncursed, charges unknown."
+      "notes": "D16 Mordor orc drop T27675; observed exact identity, charges unknown, NOT opening wand; no guaranteed use. | T28355–56 exact altar and pickup E uncursed, charges unknown. | T29657 one live charge spent east destroying Castle gate; remaining charges unknown."
     },
     {
       "letter": "H",
@@ -3232,7 +3232,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G6/G7 preflight PASS only for safe distant strike, not crossing. Actual D27 front west x9,12 dry unencumbered full191. Farlook exact x13,12 water, x14,12 raised drawbridge, x15,12 dark floor, x12,12 dry room. Beam east along dry10–12 and moat13 to gate14, distance4/5 from bridge/portcullis, outside source dbridge.c scatter radius1 (chains) and fatal bridge tiles. Source NetHack-3.6.7_Released zap.c bhit: WAN_STRIKING skips DRAWBRIDGE_UP itself but destroys when find_drawbridge identifies non-UP portcullis; dbridge.c find_drawbridge resolves gate to adjacent bridge; destruction sets moat and D_NODOOR, wakes enemies. E uncursed striking charge unknown: one justified safe test from this exact dry position, no assumption success. Observe actual destruction and threats; c inferred2, F ready independent, dry route9,12→8,11→7,10→6,9→5,8→5,7→5,6 up. V on crowd control, t off. Warning3 x15,12 beyond gate and others beyond moat, no adjacent. Do NOT cross until dry empty gate, safe path and actual threat assessment. C-ration i, y2; health/hunger normal.",
+  "next_action": "Castle gate SUCCESS: T29657 z E east from dry9,12 exact portcullis falls into moat, gate14,12 open dry doorway/floor, water13,12 unchanged, no HP loss; now broad LOS into courtyard. Rock troll15,12 adjacent invisible golden naga16,12 under conflict, O and soldiers beyond. G7 crossing NOT yet passed; no jumping until actual unobstructed empty landing14,12 and approach12,12, water13,12 clear of aquatic monsters, threats assessed and F ready. Stay dry and use conflict from range (known actual rock troll hits naga and vice versa), ranged attack/monster relocation selectively if needed. c inferred2, E now proven one charge used (balance unknown), F ready, V on, t off, exact retreat route via8,11→7,10→6,9→5,8→5,7→5,6 up. Watch hunger, use i C-ration or y. No Castle wish yet. Source proof dbridge.c actual result agrees.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7093,6 +7093,12 @@
       "observed_at": "2026-12-23T17:45:42.078Z",
       "turn": 29656,
       "summary": "T29653–29656 exact lizard6,9 adjacent one controlled sword kill T29654, no losses. Followed observed dry x6,9→7,10→8,11→9,12, full191. Farlook from6,9 exact water13,12, raised drawbridge14,12, dark floor15,12, room floor12,12. Current dry x9,12 and warning3 beyond bridge, no adjacent. Source zap.c/dbridge.c loaded exact 3.6.7; safe distant striking preflight, crossing remains gated."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:46:37.029Z",
+      "turn": 29657,
+      "summary": "G6 controlled strike from dry9,12: z E and direction numeric6, exact 'The portcullis of the drawbridge falls into the moat!' T29657. Map shows open dry gate14,12 and water13,12 unchanged, courtyard LOS restored. Exact rock troll hits/bites invisible golden naga, naga bites troll under conflict; no injury HP191/191 AC−8. No crossing or wish. F unspent."
     }
   ],
   "model_metadata": {
