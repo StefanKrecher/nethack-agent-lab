@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 847,
+  "sequence": 848,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:16:00.196Z",
-  "checkpointed_at": "2026-12-23T20:16:00.196Z",
-  "base_revision": "72dbff0ef1f21b062fa570a5a2c82d163d9ab466",
+  "observed_at": "2026-12-23T20:17:07.581Z",
+  "checkpointed_at": "2026-12-23T20:17:07.581Z",
+  "base_revision": "954798cb7ca258549b0a43f027a548cd22093c6e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 30087,
+    "turn": 30088,
     "x": 55,
     "y": 17
   },
@@ -2425,13 +2425,13 @@
     {
       "letter": "b",
       "identity": "scroll of genocide",
-      "quantity": 2,
+      "quantity": 0,
       "buc": "uncursed",
       "location": "inventory",
       "wear": null,
       "charges": null,
       "enchantment": null,
-      "notes": "T30085 seventh exact wish 2 uncursed scrolls of genocide, both altar checked, exact b pickup T30087. G6 single named species only."
+      "notes": "T30085 seventh exact wish 2 uncursed scrolls of genocide, both altar checked, exact b pickup T30087. G6 single named species only. | T30088 consumed both; exact wiped out all master mind flayers and all mind flayers."
     }
   ],
   "identified_items": [
@@ -3451,7 +3451,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T30087 @55,17 neutral altar full191, no Conf/Hallu/Blind. Final wrest achieved T30084 after bounded checked attempts, one jaguar killed safely, no HP harm. Exact seventh wish '2 uncursed scrolls of genocide' yielded b 2 scrolls, K turned to dust (no further wishing). Both b verified uncursed by neutral altar and exact pickup. G6/G4 preflight: NetHack3.6.7_Released read.c SCR_GENOCIDE normal uncursed/nonconfused calls do_genocide(REALLY) by exact species name; source monst.c master mind flayer and mind flayer G_GENO, distinct from hero dwarf/female Valkyrie. DO NOT use h class, never choose own role/race, never confused. First read one b, confirm exact 'What monster do you want to genocide? [type the name]', enter exact 'master mind flayer', verify text and then Return, exact Wiped out all master mind flayers. Second read b and same procedure exact 'mind flayer'. If says already gone, can choose high threat alternate master lich (not arch already genocided) only with exact source and prompt. No broad class genocide. Prior Int9, master mind flayer 5 AD_DRIN tentacles, ordinary3; removal of both materially improves survival. Keep protective kit, no rush. Then prepare final route.",
+  "next_action": "T30088 Minetown altar55,17, full191. Seven wishes total, K dust. Exact uncursed b two scrolls used separately with explicit named targets, Wiped out all master mind flayers AND Wiped out all mind flayers. Arch liches previously genocided; master liches remain. Gear now M very fast blessed fireproof+2, Z blessed+2 cloak protection MC3, X life saving (wish provenance, BUC verified worn), U blessed greased+0 GDSM MR, s reflection, Excalibur+6, AC−15. W levitation functional removable, t free action, p uncursed control, V conflict. n death4, A fire7 E striking4 c/Y tele1 each, P marker25, x assets/7 candles and Bell3 Orb. Next read-only #attributes to identify actual resistances; consider remaining priorities (shock/sleep/disintegration, sliming, healing, portal detection, holy water for Bell). Productive use of marker with water-blanking only known expendable scrolls, possible shop ID/scrolls if justified; avoid perfect-kit delays. Orb cooldown T29895, conservative max >999, currently ~193 world turns since. Route return efficiently via controlled ordinary-level teleport and traversed dungeon; evaluate F actual cooldown before retry, don't spam. Need safe G7 prep & route to Valley; no need repeat castle if already reached D28. Treat life saving as backup, not permission to risk death.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7492,6 +7492,12 @@
       "observed_at": "2026-12-23T20:16:00.196Z",
       "turn": 30087,
       "summary": "T30026–84 bounded individual K zap checks, only Nothing happens until last charge wrest at T30084. Local tame kitten and peaceful dwarf/priest confirmed; one hostile jaguar exact killed in two blows no damage. Seventh wish gave b2 scrolls of genocide, K dust. Drop no aura and pickup menu exact 2 uncursed scrolls, retrieved b. Full191 AC−15. Source normal genocide single species G_GENO confirmed, preflight master mind flayer & mind flayer."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:17:07.581Z",
+      "turn": 30088,
+      "summary": "Both b uncurssed genocide scrolls read nonconfused, exact individual name prompts, 'master mind flayer' verified then Return -> Wiped out all master mind flayers. Second exact 'mind flayer' -> Wiped out all mind flayers. No self race/class target. Full191 AC−15. Seven castle wishes utilized, key late-game intelligence-drain risk removed."
     }
   ],
   "model_metadata": {
