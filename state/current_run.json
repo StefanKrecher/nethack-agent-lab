@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 873,
+  "sequence": 874,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T22:32:29.052Z",
-  "checkpointed_at": "2026-12-23T22:32:29.052Z",
-  "base_revision": "ad9bbdae0802f6f762c090a0d41525400a2d07e9",
+  "observed_at": "2026-12-23T22:36:46.704Z",
+  "checkpointed_at": "2026-12-23T22:36:46.704Z",
+  "base_revision": "f502439ec51817b238d5ccbf2e0dc66266378b56",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Gehennom",
     "dungeon_level": 34,
     "max_dungeon_level": 34,
-    "turn": 30812,
-    "x": 59,
+    "turn": 30855,
+    "x": 40,
     "y": 16
   },
   "stats": {
@@ -91,7 +91,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "levitation"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -2327,9 +2329,9 @@
       "buc": "uncursed",
       "location": "inventory",
       "wear": null,
-      "charges": 1,
+      "charges": 0,
       "enchantment": null,
-      "notes": "T29862 exact n pickup; previous two uses by soldier, BUC and remaining charges unknown, G4 no blind use. | T30018 exact full identify. | T30167 death ray killed identified disenchanter directly. | T30351 second counted use purple worm killed directly. | T30724 killed adjacent minotaur D33 by directed north death ray; reflection/MR available, ray whizzed by; one charge remains."
+      "notes": "T29862 exact n pickup; previous two uses by soldier, BUC and remaining charges unknown, G4 no blind use. | T30018 exact full identify. | T30167 death ray killed identified disenchanter directly. | T30351 second counted use purple worm killed directly. | T30724 killed adjacent minotaur D33 by directed north death ray; reflection/MR available, ray whizzed by; one charge remains. | T30855 last charge directed north at adjacent disenchanter40,15; exact killed, no equipment drain, n0:0."
     },
     {
       "letter": "K",
@@ -2396,7 +2398,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "location": "inventory",
-      "wear": null,
+      "wear": "right hand",
       "charges": null,
       "enchantment": null,
       "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional. | T30266 exact uncursed after lich malignant aura, off. | T30316 worn RIGHT floats out of pit; off T30332 gentle landing. | T30401 direct levitation after forced shaft."
@@ -2670,6 +2672,7 @@
     }
   ],
   "map_summary": [
+    "D34 up59,16 direct confirmed. W Lev restored. Two minotaurs identified; initially avoided via east y16 to72,16 north72,13, west70,13; dug wall69,13, killed giant spider 2 strikes, dart trap72,12 revealed. West along y13 then southwest61,14→58,14, dug57,14, dwarf mummy killed2. West50,14, dug49,14, west47,14→46,15→46,16→40,16. R disenchanter followed west and reached40,15 north adjacent; last death ray killed. Both H pursuing in eastern rooms, not currently visible locally. Source geometry not identified; likely cavern/filler not Baalzebub up left. No D34 down yet.",
     "D33 @30,6 resumed exact; statue captain30,7 reverified, avoided via west wall29,6 pickaxe, sword restored. West26,6 north26,4, second west wall25,4 dug, sword restored, along y4 to14,4. Actual down16,4 became visible after hero passed it; backtrack and ':' confirmed. W removed on dry stair, > arrival D34 @59,16 full191. Actual D33 up72,5 mapped previous CP; return route down16,4 east along y4→26,4 south26,6 east30,6→34,6 and previous map. D34 new open room around59,16, warning4 x54,14, no visible adjacent foe; variant not yet identified.",
     "D33 native save T30794 @30,6. Unknown maze variant; actual up72,5. Minotaur killed north with death wand. Route via72,6→70,6→70,8→66,8→66,6→68,6→68,4→62,4→62,5/6..10→58,10→58,12→56,12→56,8; first lateral wall55,8 dug, sword restored, tiger killed. 54,8→54,10→52,10→52,12→48,12→48,13 dust vortex engulf, killed, horn cured and lamp relit; 48,14→46,14→46,16 (board) west44,16→44,12, lizard killed; lateral wall43,12 dug; west36,12→36,8→34,8→34,6, third lateral wall33,6 dug; west32,6 lemure killed and to30,6. Adjacent south30,7 exact statue of captain (possible statue trap, not hostile yet). D33 exits not found; source previous historical statue trap awakened troll, avoid crossing statue unless necessary. W right active, t left. Native save signed Ensslin resume nh367-hdf.",
     "D32 confirmed down8,15, after northwest region search found from @5,15, route via4,14→5,15→6,16→7,15→8,15. Actual ':' down, remove W only at stair, > arrival D33 @72,5. D32 native up68,13, Juiblex dead, west return route (from8,15 to7,15→6,16→5,15 then across to11,13 and south route) requires Lev W. Known sleep gas67,14 avoid. D33 map newly revealed H72,4 adjacent, walls around72,5, terrain dry; no level variant confirmed.",
@@ -3499,7 +3502,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D34 @59,16 T30812 HP191/191 AC−15 no Lev, t worn. G0 verify arrival, ':' confirm up. W right re-equip before unknown floor after immediate threat check. Warning4 northwest, exact identity via safe towel if needed. No confirmed special level, assess #overview and map. Search actual down/branch; Vlad branch can occur D36–40 (not yet). Both teleport wands exhausted, death1, fire6, striking1, d pickaxe, h horn, F Orb potentially ready but not assume. No ascension.",
+  "next_action": "D34 @40,16 T30855 full191 AC−15 Lev. R disenchanter just killed north40,15, no drain. Death wand depleted; all known teleport wands exhausted. A fire6 E striking1, h horn, F Orb, t free action W lev; preserve viable equipment. Two minotaurs pursuing from east, not adjacent; continue west along y16/17 as observed, avoid optional combat. If safe isolated dry tile and adequate health later, examine bag for known charging/blank scroll and possible marker11, research charging cost/recharge before use. Unknown iron wand b only safe controlled identification on dry safe floor; never put in bag until known noncancellation. No direct stair/branch yet. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7696,6 +7699,12 @@
       "observed_at": "2026-12-23T22:32:29.052Z",
       "turn": 30812,
       "summary": "EU signed exact native save resumed T30794 D33 @30,6 3.6.7-1. South statue captain exact reverified, G1 avoided possible statue trap via lateral west29,6 excavation, a sword restored. West26,6 north26,4, second lateral excavation25,4, a restored. Along y4 to14,4, actual down16,4 then revealed, returned and ':' staircase down. W removed, > actual D34 @59,16 T30812 HP191/191 PW51/51 AC−15 XL16, no adverse status; warning4 northwest. No HP loss/ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T22:36:46.704Z",
+      "turn": 30855,
+      "summary": "D34 up confirmed; W Lev right restored. Telepathy directly identified minotaur56,13 and visible second near70,8, avoided. Three safe lateral wall openings69,13/57,14/49,14, a restored each. Giant spider2 and dwarf mummy2 killed, full HP. Gelatinous cube identified and avoided (t worn). R telepathically exact disenchanter west then actual adjacent north40,15 T30854; last n death directed north T30855 exact 'You kill the disenchanter!' HP191, no enchant drain; n0:0. @40,16 full191 Lev, minotaurs not adjacent. No ascension."
     }
   ],
   "model_metadata": {
