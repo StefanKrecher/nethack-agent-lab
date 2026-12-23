@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 816,
+  "sequence": 817,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:43:57.811Z",
-  "checkpointed_at": "2026-12-23T17:43:57.811Z",
-  "base_revision": "5207dd89ecf430bb65420158e9c169c2d2e5d3e8",
+  "observed_at": "2026-12-23T17:45:42.078Z",
+  "checkpointed_at": "2026-12-23T17:45:42.078Z",
+  "base_revision": "7b75ecdf9764db887f928ec1cafd5fd8711d4d8e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29652,
-    "x": 6,
-    "y": 7
+    "turn": 29656,
+    "x": 9,
+    "y": 12
   },
   "stats": {
     "hp": 191,
@@ -3232,7 +3232,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D27 front x6,7 full191, upstairs5,6 unobstructed. V left, t off, F ready and c inferred2. Actual conflict confirmed xan repeatedly stings lizard. Xan eventually adjacent; two separately observed sword hits killed T29648 no leg injury. Ogre king blocked upstairs, two ranged hits then two individual sword hits killed T29650 no HP loss; upstairs retested clear, all two projectiles recovered and C-ration i from ogre pile T29652. Corpse orange dragon (WT_DRAGON, 1500 nutrition, MR_SLEEP, huge weight and long eating) and ogre corpse left, no prolonged exposed eating or heavy loot. Warning1 x6,9 likely lizard not assumed, warning3 x15,10. Visible moat boundary starts x8–14 y9–16; actual middle approach at x14,y12 # beyond water. Continue on observed dry tiles, verify identities and bridge geometry from dry distance, no optional jump while threats or target uncertain. C-ration i and two slime molds, D fortune cookie/H garlic/J lizard outside; prioritize further food.",
+  "next_action": "G6/G7 preflight PASS only for safe distant strike, not crossing. Actual D27 front west x9,12 dry unencumbered full191. Farlook exact x13,12 water, x14,12 raised drawbridge, x15,12 dark floor, x12,12 dry room. Beam east along dry10–12 and moat13 to gate14, distance4/5 from bridge/portcullis, outside source dbridge.c scatter radius1 (chains) and fatal bridge tiles. Source NetHack-3.6.7_Released zap.c bhit: WAN_STRIKING skips DRAWBRIDGE_UP itself but destroys when find_drawbridge identifies non-UP portcullis; dbridge.c find_drawbridge resolves gate to adjacent bridge; destruction sets moat and D_NODOOR, wakes enemies. E uncursed striking charge unknown: one justified safe test from this exact dry position, no assumption success. Observe actual destruction and threats; c inferred2, F ready independent, dry route9,12→8,11→7,10→6,9→5,8→5,7→5,6 up. V on crowd control, t off. Warning3 x15,12 beyond gate and others beyond moat, no adjacent. Do NOT cross until dry empty gate, safe path and actual threat assessment. C-ration i, y2; health/hunger normal.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7087,6 +7087,12 @@
       "observed_at": "2026-12-23T17:43:57.811Z",
       "turn": 29652,
       "summary": "T29640–29652 Castle front conflict fight: exact visible xan and lizard, xan repeatedly stung lizard, no damage to hero. Ogre king exact5,6; f R and t e both hit. Xan approached6,8 then6,9; two single sword hits killed T29648 (no wounds), then ogre at6,7 picked orange scales, two single sword hits killed T29650. Returned to exact upstairs5,6 no hostile, moved6,7. Pickup menu exact a dagger, b elven dagger, j C-ration. R dagger at ready, e elven dagger and i C-ration confirmed. Dragon scales, corpses, gold and heavy gear left; HP191 throughout. No wish/crossing."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:45:42.078Z",
+      "turn": 29656,
+      "summary": "T29653–29656 exact lizard6,9 adjacent one controlled sword kill T29654, no losses. Followed observed dry x6,9→7,10→8,11→9,12, full191. Farlook from6,9 exact water13,12, raised drawbridge14,12, dark floor15,12, room floor12,12. Current dry x9,12 and warning3 beyond bridge, no adjacent. Source zap.c/dbridge.c loaded exact 3.6.7; safe distant striking preflight, crossing remains gated."
     }
   ],
   "model_metadata": {
