@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 706,
+  "sequence": 707,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T07:38:33.860Z",
-  "checkpointed_at": "2026-12-23T07:38:33.860Z",
-  "base_revision": "398923d56964d037aaaa124e3f8bcaaf9fa2dbab",
+  "observed_at": "2026-12-23T07:40:00.163Z",
+  "checkpointed_at": "2026-12-23T07:40:00.163Z",
+  "base_revision": "2ac73d072af7ec7b499d83765ec5177f6d9c5858",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom / main",
-    "dungeon_level": 9,
+    "dungeon_level": 8,
     "max_dungeon_level": 28,
-    "turn": 25689,
-    "x": 65,
-    "y": 6
+    "turn": 25691,
+    "x": 75,
+    "y": 17
   },
   "stats": {
     "hp": 191,
@@ -2818,6 +2818,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D8 main arrival75,17 known D9 up68,6 verified; safe current reverse stair. Current corridor west with visible potion at70,18; stairs up44,7 and Sokoban branch64,6 known; reverify actual target.",
     "D9 T25689 full HP191 on exact dust Elbereth at65,6, peaceful large cat along east room, no hostile appeared during recovery. Known up68,6 visible, may lead D8; actual destination reverify. D9 local chest70,8, armor shop known. F cooldown reset T25653, no early re-invocation. One food ration in bag after consuming exact one T25688.",
     "T25653 successful F Orb levelport after five failures, actual prompt and positive target9; arrived D9(65,6) HP96/191, sighted no Conf. Orb cooldown reset, do NOT retry early. Current east room dry, f at (68,6) 3 tiles away, identity/stance pending; no immediate adjacent monster; verify before any motion. Known D9 stash70,8, shop, mapped stairs; recover to reliable resupply and replenish escape/defense, not Castle until G7 passes. t speed consumed, temporary very fast active.",
     "T25628 native S/y save exact, on fresh dust Elbereth71,19, HP126/191, sighted no Conf. No safe route, no charged immediate escape. F five failed cooldown attempts, last T25593; conditional source-model readiness ~42% at25650, ~79% at25800, ~89% at25850, ~96% at26000, maximum bound T26306 assuming no further attempts. Wait for materially later readiness unless genuinely lethal threat, cure Conf before control.",
@@ -2879,7 +2880,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T25689 exact D9(65,6) HP191/191 normal hunger, safe current ward. Plan deliberate resupply route to known Minetown / altars / shops / potential armor protection. Check current ability and inventory, safe travel via verified stairs and fresh checks. Do not return to Castle until substantial capability gaps addressed and F cooldown ready. No local avoidable risk.",
+  "next_action": "D8 main actual arrival from D9 up68,6 to down75,17, full HP191. No immediate visible hostile; confirm current stair and known corridor via x73..70 west, then route to main up44,7 or Sokoban branch only if strategically useful. Plan D5 general shop sales and Minetown priest protection (requires 6400–9599 at XL16, actual 5218 bagged). Need ≥1182 gold plus supply budget; no speculative donations. Prefer known route, not Castle.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6074,6 +6075,12 @@
       "observed_at": "2026-12-23T07:38:33.860Z",
       "turn": 25689,
       "summary": "D9 arrival f68,6 exact peaceful large cat via farlook; engraved dust Elbereth at65,6 T25654 then exact repeated look. Individually verified stationary recovery without attacks or new hostile, HP96→184 at T25684 Hungry. Bag menu exact 2 food rations + lizard; extracted one c with count1, ate T25688 direct 'This food really hits the spot! You finish eating the food ration.' HP189 normal hunger; remaining ration1. Exact ward remained. T25689 HP191/191 AC−4, no status effects, peaceful cat in room, up staircase visible68,6. G0/G5/G8 successful recovery. No ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T07:40:00.163Z",
+      "turn": 25691,
+      "summary": "At full HP191 on D9 ward, bag coin menu exact 5218 gold, no extraction. Priest protection source priest.c any peaceful shrine priest donation 400–<600×XL grants protection (at XL16 6400–9599); currently short ≥1182, not donated. D9 peaceful cat avoided, east steps65→68,6 exact : staircase up. < actual D8 arrival (75,17) HP191 no adjacent monster, normal hunger, no damage. G0/G1/G3 checked, no further turn."
     }
   ],
   "model_metadata": {
