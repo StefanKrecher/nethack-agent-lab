@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 673,
+  "sequence": 674,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T05:11:16.826Z",
-  "checkpointed_at": "2026-12-23T05:11:16.826Z",
-  "base_revision": "eb736252e68eefc72a54ee968f887cbbbba02aa4",
+  "observed_at": "2026-12-23T05:12:59.274Z",
+  "checkpointed_at": "2026-12-23T05:12:59.274Z",
+  "base_revision": "32d38e71b24bafe6fb2468271a2ddc053a98a19f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 25,
     "max_dungeon_level": 26,
-    "turn": 24736,
+    "turn": 24747,
     "x": 38,
     "y": 12
   },
@@ -29,7 +29,7 @@
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
-    "ac": -7,
+    "ac": -6,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T24747 direct worn s polished silver shield from Perseus, source 3.6.7 objects.c SHIELD shield of reflection/REFLECTING, dat/medusa.des medusa-1 fixed cursed +0. REFLECTION now active with U GDSM MAGIC RESISTANCE. Full191/191 AC−6; sword a +6 restored. No shock intrinsic/free action claim.",
     "T24723 actual natural reversion to dwarven form, full191/191 HP51/51 Pw AC−7 XL16; U greased +0 GDSM directly confirmed still worn (MR), Excalibur +6 blessed rustproof still wielded, all armor preserved. MMF flight and telepathy no longer active; no reflection or free action.",
     "T24338 direct worn U greased +0 gray dragon scale mail (being worn), source NetHack 3.6.7 objects.c DRGN_ARMR ANTIMAGIC, grants actual extrinsic magic resistance, base armor9. AC−17 actual MMF, no reflection. BUC unknown despite requested blessing. Ordinary reversion should preserve human-sized armor but reverify. Worn displacement w restored and unencumbered.",
     "T23940 actual Master Mind Flayer HD13 Fly, AC−13, all previously worn armor and Excalibur preserved per inventory; intrinsic telepathy and see-invisible from source M1 and set_uasmon, flight verified HUD. No MR despite monster spell resistance score90. Base HP191 prior, form HP64. Duration at least500 world turns from T23940 unless premature change; must validate actual.",
@@ -87,13 +88,13 @@
       "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged. | T18155–59 first fountain: rust, further rust, complete rust, chill, then curse (actual inventory cursed thoroughly rusty +6 still wielded). Fountain then dried up at observed T18159 (may settle T18160); no HP loss, no hostile spawned. Excalibur CAUTION continue only on fresh cleared fountain; success bless/rustproof/reset erosion per source; do not unwield or enchant. | T18171 exact hand bless/fountain disappears, inventory: 'the blessed rustproof +6 Excalibur (weapon in hand)'; artifact success after two attempts at second fountain, eight overall, no HP loss. Erosion cleared and curse removed. 3.6.7 include/artilist.h PHYS(5,10), SPFX_DEFN/DRLI(0,0), SPFX_SEARCH, SPFX_INTEL; drain resistance while wielded, searching, additional physical combat bonuses. Do not enchant beyond +6. | T18906 post-lightning direct inventory confirms blessed rustproof +6 wielded."
     },
     {
-      "letter": "c",
+      "letter": null,
       "identity": "small shield",
       "enchantment": 3,
       "buc": "uncursed",
       "quantity": 1,
-      "wear": "worn",
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T16043 fire breath caused 'wooden shield smoulders' AC−5→−4; T16067 direct uncursed burnt +3 small shield worn. | T20267 exact shield smoulders completely, inventory T20271 confirms worn.",
+      "wear": null,
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T16043 fire breath caused 'wooden shield smoulders' AC−5→−4; T16067 direct uncursed burnt +3 small shield worn. | T20267 exact shield smoulders completely, inventory T20271 confirms worn. T24747 removed and stowed x after fitting reflection shield.",
       "erosion": "thoroughly burnt"
     },
     {
@@ -1840,9 +1841,9 @@
       "letter": null,
       "identity": "pick-axe",
       "quantity": 1,
-      "buc": null,
+      "buc": "not cursed, demonstrated unwield",
       "wear": null,
-      "notes": "T24728 acquired o from hostile dwarf king corpse; stowed x bag T24729; exact unencumbered. Do not wield until BUC checked or avoid removing cursed pickaxe risk; apply downward at Perseus statue on cleared dry stair only after source check."
+      "notes": "T24728 acquired o from hostile dwarf king corpse; stowed x bag T24729; exact unencumbered. Do not wield until BUC checked or avoid removing cursed pickaxe risk; apply downward at Perseus statue on cleared dry stair only after source check. T24741 exact statue shattered; T24742 Excalibur wielded again, T24743 safely stowed."
     },
     {
       "letter": "r",
@@ -1851,6 +1852,16 @@
       "buc": null,
       "wear": null,
       "notes": "T24732 direct pickup after killing Q, charges unknown (not a confirmed working escape). Keep exterior, with control p and independent D."
+    },
+    {
+      "letter": "s",
+      "identity": "shield of reflection",
+      "appearance": "polished silver shield",
+      "quantity": 1,
+      "buc": "cursed by fixed medusa-1 source generation; no altar confirmation",
+      "enchantment": 0,
+      "wear": "worn",
+      "notes": "T24744 exact polished silver shield from Perseus; T24745 picked, T24747 direct worn, source objects.c REFLECTING. Accept expected cursed lock as long-term high-value protection; remove curse when available. AC−6, unencumbered."
     }
   ],
   "identified_items": [
@@ -2044,6 +2055,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T24738 stepped west37,12, applied extraction o pickaxe (not welded) toward east statue; actual T24741 'The statue shatters.' Restored a Excalibur T24742, stowed pickaxe T24743, exact returned dry down38,12 T24744. Ground 63 rocks, polished silver shield, scimitar; selected s shield only T24745, T24746 removed old uncursed burnt +3 small shield, T24747 wore polished silver shield and bagged old shield. AC−6, full191 and unencumbered, exact Elbereth still. Source objects.c confirms appearance/REFLECTING, medusa.des fixed +0 cursed shield. MR+reflection achieved, no loss, no water crossing. Other statues intact.",
     "T24734 F controlled D26 arrival36,5 master lich adjacent, missed displaced image, cast at thin air. G2/G8 immediately D uncursed scroll targeted exact up21,17, no combat, full191 HP on ward T24735. Up T24736 D25 down38,12 dry, exact Elbereth and statue of knight named Perseus. Four @ at38,11/40,11/41,11/40,12 directly identified as statues (Guthix, PeterQ, Anerag, Green-elf). Distant warnings north/east, none adjacent. Source medusa-1 down teleport arrival west island, route via D26 correctly bypassed water. No reflection acquired yet.",
     "T24727 one checked attack killed exact hostile tunnelling dwarf king65,9 without loss. T24728 selective pick-axe o only, briefly Burdened, stowed x T24729 exactly unencumbered. Q isolated at64,8 confirmed, killed two checked hits T24730–31 no damage. Exact r wand teleportation from Q pickup T24732, unknown charges. Returned safe D11 ward63,6 T24733, exact Elbereth. Floating eye63,7 no melee, brown pudding approx60,4. Full191/191 AC−7, MR active.",
     "T24723 direct 'You return to dwarven form!' on dry verified ward, HP191/191 AC−7, no Fly; inventory direct armor mail U still worn, other armor and weapon preserved. Floating eye x61,6 two west, Q approx x66,4, brown pudding and snake north; dwarf king last visible tunnelling north but not now visible. No damage during protected reversion.",
@@ -2777,8 +2789,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Acquire reflection from intact Perseus statue via dry D26 up→D25 down; then Castle readiness.",
-  "next_action": "D25 dry central island, standing on exact intact Perseus statue at down38,12, full191/191 AC−7, MR active. Surrounding four @ exact statues (not monsters); warnings beyond walls north/east, no imminent visible enemy. G4/G6: source 3.6.7 mkobj.c initializes TOOL_CLASS pickaxe at zeroobj and has no BUC randomization for this type, makemon.c dwarves mongets PICK_AXE (generation strongly supports uncursed unless acquired elsewhere; not direct BUC). Tool may weld if unexpectedly cursed; last known successful prayer T16581, no reliance unless actual conditions reassessed. dig.c use_pick_axe2 requires ADJACENT direction; on self would injure or dig hole, not break statue. Extract pickaxe from x, briefly burdened, step to dry39,12 (or37,12) only if clear, apply pickaxe toward statue, reverify each dig, completely stop at threat. Restore a Excalibur immediately after statue breaks, then inspect loot; source medusa.des fixed 75% cursed +0 shield of reflection/25% levitation boots independent. Do not treat generated contents as observed. If reflection shield found, plan switch preserving escape and AC; BUC known from source not necessarily exact current. G7 D26 arrival master lich adjacent; no optional fight, D consumed; no immediate return unless safe. Direct stair escape available.",
+  "objective": "With both MR and reflection active, prepare for controlled D26 maze exploration and Castle wishing; secure armor improvement, nutrition and additional emergency control first.",
+  "next_action": "D25 dry central island down38,12 exact durable Elbereth, Medusa dead, full191/191 AC−6 XL16, unencumbered. Both MR (U GDSM) and reflection (s worn) NOW confirmed from terminal and source. Old shield stowed, pickaxe stowed. Nearby warnings behind walls, no immediate actual hostile. D teleport scroll consumed; r wand of teleportation exterior unknown charges, source newly generated usually charged but verify on ordinary level when safe; F cooldown T24734. Do not rely on teleport on D25, use stairs if needed. Prior D26 master lich fled by local teleport; do NOT deliberately engage lich or crowd; when entering D26, ward up21,17, observe arrival, establish alternative escape(s). Consider recovering useful armor from known D25 other statues only if safe, no unnecessary looting. Castle gate remains separate: minotaur, crowds, dry route, food, healing and charges.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5775,6 +5787,12 @@
       "observed_at": "2026-12-23T05:11:16.826Z",
       "turn": 24736,
       "summary": "F T24734 D26 at36,5 next to master lich; D scroll controlled teleport T24735 exact up21,17, up to D25 dry staircase and intact Perseus T24736, full191. Four nearby @ verified statues, no immediate active hostile. D consumed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T05:12:59.274Z",
+      "turn": 24747,
+      "summary": "Perseus shattered T24741. Exact polished silver shield obtained T24745; 'You are now wearing a polished silver shield' T24747; old shield bagged, full191/191 AC−6 unencumbered. Source 3.6.7 objects.c unique appearance shield of reflection. U GDSM still worn. Both MR and reflection active."
     }
   ],
   "model_metadata": {
