@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 809,
+  "sequence": 810,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-23T17:28:24.757Z",
-  "checkpointed_at": "2026-12-23T17:28:24.757Z",
-  "base_revision": "4a72cdc9b238f7cad0b095fa2e04ecc984186edc",
+  "status": "active",
+  "observed_at": "2026-12-23T17:31:42.451Z",
+  "checkpointed_at": "2026-12-23T17:31:42.451Z",
+  "base_revision": "915d9244ed40ff2d7030e2b3599bbf3281f86dfa",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 26,
     "max_dungeon_level": 28,
-    "turn": 29616,
-    "x": 21,
-    "y": 17
+    "turn": 29617,
+    "x": 65,
+    "y": 6
   },
   "stats": {
     "hp": 191,
@@ -2048,9 +2048,9 @@
     {
       "letter": "u",
       "identity": "scroll of teleportation",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "uncursed",
-      "notes": "Actual selective pickup from D16 court loot 10,13 T27693; exterior. BUC unknown so conditional ordinary-level escape only, not verified usable in Castle. | T28342 dropped on altar, T28344 exact 2 uncursed scrolls retrieved as u."
+      "notes": "Actual selective pickup from D16 court loot 10,13 T27693; exterior. BUC unknown so conditional ordinary-level escape only, not verified usable in Castle. | T28342 dropped on altar, T28344 exact 2 uncursed scrolls retrieved as u. | T29617 one consumed, control targeted unique D26 downward staircase."
     },
     {
       "letter": "E",
@@ -3219,7 +3219,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Native save exact D26 up21,17 T29616 full191. Resume same character. Orb F last invoked successfully T28607, NO subsequent use or failures. T29616 elapsed1009 world turns: source 3.6.7 artifact.c/rnd.c rnz(100) maximum999 at XL16, conservative cooldown elapsed; preserve F as independent Castle levelport escape, do NOT test and reset cooldown. Use known u2 uncursed teleport scroll in ordinary D26 to unique > down65,6, verify 'staircase down' and cursor exact before period; Y proven one charge spent unknown remaining, c exact 0:3 conserved. Minotaur and dragons still in D26, confirm actual arrival and threats. Castle G7 preflight: source castle.des front west stair and raised drawbridge, zap E from dry distance≥2 avoiding debris (unknown charges, no assumption success), source zap.c bhit may blast portcullis and dbridge.c leaves one moat tile and empty gate; verify actual layout before jump. Physical jumping boots j +0 blessed, source apply.c check_jump and dothrow.c hurtle_jump temporary waterwalk; target dry gate unobstructed/seen, ≤3, same no-turn targeting; if monster blocks landing after water drowning risk, while intermediate eel blocks BEFORE water remains dry. No optional jump unless actual visible empty path/dry destination, preserve return route. F ready to levelport away after crossing; source teleport.c level_tele permits Castle before Amulet, use positive ordinary9/19, not 0/negative. c verified monster relocation on noteleport; V conflict uncursed OFF, t free action left, p cursed control right; only use conflict if threat and loss of free action justified, source no guaranteed effect esp mind flayer MR90. Avoid prior rear siege. Nutrition n consumed T29433, 2 slime molds y exterior, tripe ration bag; normal hunger, need Castle food storeroom (already open) or safe corpse. Seven candles reserved. No new Castle entry yet.",
+  "next_action": "D26 down65,6 full191, exact target by u controlled teleport, one u remaining. G0/G3/G7 front approach preflight PASS for ordinary > entry only: known D27 Castle western upstairs retreat, full HP, intrinsic fast, MR/reflection, F cooldown elapsed (>1009 turns), c 0:3 ready relocate monsters, E uncursed striking charge unknown; no adjacent hostile on D26. Immediately inspect D27 arrival, no resting or crossing unless actual geometry and separate escape verified. F stays unused as independent escape before any moat crossing. No reliance on malformed ?l ercth ward. G7 irreversible crossing remains UNKNOWN until actual visible bridge/target. Food y2 slime molds exterior, tripe ration bag.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7032,6 +7032,12 @@
       "observed_at": "2026-12-23T17:28:24.757Z",
       "turn": 29616,
       "summary": "T29543–29616 individually checked purposeful waits on D25 exact ward, shaman repeatedly fled, psychic waves no HP loss in this block, full191. F not invoked since T28607, elapsed1009 > source max999, no hidden state queried. Actual D25→D26 arrival21,17 T29616 HP191/191 AC−8 XL16, no adjacent threats. Arrival engraving malformed Elbercth not reliable. Native S/y verified same EU signed Ensslin Resume last save [nh367-hdf]. No wish/ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:31:42.451Z",
+      "turn": 29617,
+      "summary": "EU Hardfought signed Ensslin r Resume nh367-hdf; restored exact NetHack 3.6.7-1 D26 up21,17 T29616 full191. Read one known uncursed teleport scroll u, > target displayed staircase down and cursor screenshot verified65,6; period arrived exact down65,6 T29617 with HP191/191, AC−8. No adjacent hostiles. F unchanged and ready by source cooldown bound."
     }
   ],
   "model_metadata": {
