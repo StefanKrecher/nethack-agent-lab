@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 610,
+  "sequence": 611,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T02:30:30.581Z",
-  "checkpointed_at": "2026-12-23T02:30:30.581Z",
-  "base_revision": "7953dd4ca1c3910dbd37ed4c5fb93d54a35556cd",
+  "observed_at": "2026-12-23T02:35:14.290Z",
+  "checkpointed_at": "2026-12-23T02:35:14.290Z",
+  "base_revision": "b049abab5db3ad40e02623e52d76cf659e8b34ed",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom / ordinary D23",
     "dungeon_level": 23,
     "max_dungeon_level": 23,
-    "turn": 22718,
-    "x": 22,
-    "y": 15
+    "turn": 22784,
+    "x": 65,
+    "y": 6
   },
   "stats": {
     "hp": 42,
@@ -72,6 +72,7 @@
   ],
   "status_effects": [
     "Polymorphed winged gargoyle (HD9; underlying dwarf XL16 HP191/191 at T22554)",
+    "Blind (worn q)",
     "Fly"
   ],
   "inventory": [
@@ -1665,7 +1666,8 @@
       "quantity": 1,
       "buc": null,
       "charges": null,
-      "notes": "T22692 exact selective pickup from troll corpse pile. No zap, unknown BUC/charges. Lateral corridor option after verification; save for emergency if appropriate; do not dig down past G3/G7."
+      "notes": "T22692 exact selective pickup from troll corpse pile. No zap, unknown BUC/charges. Lateral corridor option after verification; save for emergency if appropriate; do not dig down past G3/G7. | T22719 one successful horizontal west zap opened x21 through x10, no HP harm. Remaining unknown.",
+      "known_charges_spent": 1
     },
     {
       "letter": "i",
@@ -1866,6 +1868,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T22784 D23 down65,6 exact; ward ElberetH case insensitive (engrave.c sengr_at), full42/42, q worn. New alternate route: N one lateral west dig T22719 from22,15 opened corridor to x10,15 via x12 gold, full HP. Fire ant identified x8,15 and bypassed north to x10,4, door11,4 trap check negative and open, found north room, fountain15,4, giant mimic19,5 exact. Used south exit14,7→y8 along x20, pushed boulder21→23, bypass south at22,9, east x33,9→33,7 up stair, east door35,7 negative check/open, north36,6→east45,6→45,5→east51,5, revealed secret door52,5, negative/untrap/open, Ostraum53..65 y3..6, down65,6. No HP damage, no combat, all significant warnings reassessed. L chased west then north in loop and now far x15,5, troll T50,5 distant. M lamp activated T22738, no extinction message, currently presumed ON until rechecked.",
     "T22718 D23 dry corridor x22,15 native save confirmed at EU launcher with identical account and resume menu. Last known L exact invisible ordinary lich at30,9 T22711, displaced west to approx25,9 warning3 when towel removed; separate by corridor corner/distance, no chase. D23 up33,7 known; new southern route x22,9→22,19→east door23,19→room x24..30 y15..19 east exit31,18→x40,18→40,17→44,17. Boulder pushed east into dead end45,17, failed push and bounded searches; backtracked. No down found. Trolls killed x25,17 T22663 (1 HP loss recovered) and x34,18 T22691 full42; corpses can revive, avoid repeated fights. Wolf killed T22645, C recovered. Box at32,7 trap checked then exact L wand magic missile T22641. N digging, o food pickup from troll pile T22692. i candle snuffed T22673, M lamp extracted from bag T22673 and lit T22674, flicker T22701 then off. q telepathy T22711 identified L, retreat 28,9→22,9→22,15; q removed at full HP, normal state, save S/y. No native save before this boundary.",
     "T22634 D23 unclassified new level arrival at33,7 after D22 down55,4. Full42/42 Fly Blind, nearby T30,4 uncertain troll type, L far southeast64,14 uncertain lich, m19,5/d30,17/a7,18 distant. No Medusa @ telepathic glyph. Geometry all unseen; exact : and farlook necessary. No turn after landing before checkpoint.",
     "T22633 D22 x55,4 exact newly discovered down, exact Elbereth T22632, q worn T22633. SE room loop mapped, then west corridor from x62,9 via59,9→58,10→57..56,10→56,9→55..51,9 (boulder55,10 bypass), north door51,8 untrap negative/open. Barrow wight exact x51,7, dagger hit then one checked strike destroyed T22625, no HP loss; C recovered at51,7 T22627. Ordinary room west wall door50,4 not needed, down55,4 reached via51,3→54,3→55,4. Up70,6 and return route verified, no nearby warning at down; horse u far west only while blind. i candle lit short, no reserve7 consumed.",
@@ -2528,7 +2531,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "G4/G6 evaluated: N known digging wand, BUC/charges unknown, controlled lateral west from dry x22,15 at full42 as safer alternate to approaching invisible lich or repeatedly fighting trolls. 3.6.7 zap.c cursed wand backfire chance 1/100 and half physical from Orb; charge unknown, if exhausted do not assume working/keep attempting. Dig.c lateral can expose unexplored terrain or cause shop wall damage, do not move until result assessed. G3 prohibits downward hole. Inventory exact 2 food rations, n levitation, worn rings as prior. CI then single zap and inspect.",
+  "next_action": "G3/G7 PASS for guarded arrival ONLY: D23 down65,6 exact, case-insensitive ElberetH ward exact 3.6.7 engrave.c; known return routes to D23 up33,7 and D22. Full42/42 AC−10 Fly stone-resist/breathless via form, q blind, n uncursed levitation backup, Orb half physical/spell, horn and lizard, known food. Form T22557 conservative dry deadline T23057 (273 remaining); no MR/reflection/shock/free action. No claim ability to cross water yet; Medusa source all variants dry stair arrival; return at once if high-risk arrival, exact layout/actual threats required before further step. D23 current telepathy L15,5, T50,5, giant mimic19,5 distant. CI before >; check new actual frame before any action.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5147,6 +5150,12 @@
       "observed_at": "2026-12-23T02:30:30.581Z",
       "turn": 22718,
       "summary": "G0 matching native restore Ensslin dwarf Valkyrie 3.6.7-1 D23 g22,15 full42, same T22718. Exact inventory 2 food rations, armor/cloaks as prior, ring B left/p right. L warning3 in y9 not approached. G4 controlled digging test intended after verified source, avoids L/troll risk, no adjacent threat, HP full half physical; G6 one lateral use only, stop on result."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T02:35:14.290Z",
+      "turn": 22784,
+      "summary": "G4/G6 single N digging zap succeeded, route safely opened, no harm. G2 fire ant and giant mimic identified with towel and bypassed, avoided L without engaging; G1 verified route and door checks. G3 exact D23 down65,6, known ordinary up33,7 return route. G7 arrival only preflight documented, actual full form42 AC−10 Fly, q blind, n known uncursed levitation backup, Orb passive; no MR/reflection. New layout/threats require separate verification before further moves."
     }
   ],
   "model_metadata": {
