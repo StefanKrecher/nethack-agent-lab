@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 638,
+  "sequence": 639,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T03:35:27.530Z",
-  "checkpointed_at": "2026-12-23T03:35:27.530Z",
-  "base_revision": "965c56b0202162fed3900db76bac67acfe38ecd6",
+  "observed_at": "2026-12-23T03:41:50.763Z",
+  "checkpointed_at": "2026-12-23T03:41:50.763Z",
+  "base_revision": "f8bfe7fc7a2eb2b732d5159d62ee20c1270376c3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines / Mines1",
-    "dungeon_level": 5,
+    "branch": "Gnomish Mines / Mines2",
+    "dungeon_level": 6,
     "max_dungeon_level": 26,
-    "turn": 23585,
-    "x": 34,
-    "y": 14
+    "turn": 23671,
+    "x": 12,
+    "y": 19
   },
   "stats": {
     "hp": 191,
@@ -33,7 +33,7 @@
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 0,
+    "gold": 30,
     "wisdom": 16,
     "strength": 25,
     "dexterity": 18,
@@ -1542,7 +1542,7 @@
       "identity": "food ration",
       "quantity": 2,
       "buc": null,
-      "notes": "T22287 from python pile, reserved exterior. | T22692 exact o - a food ration picked up; at least one exterior, total stack to reverify after resume."
+      "notes": "T22287 from python pile, reserved exterior. | T22692 exact o - a food ration picked up; at least one exterior, total stack to reverify after resume. | T23660 one ration consumed, hunger normal; exterior two from recorded three."
     },
     {
       "letter": "s",
@@ -1679,6 +1679,29 @@
       "quantity": 1,
       "buc": null,
       "notes": "T22862 exact b - a scroll, appearance not observed. Reconcile letter against actual inventory, no read while unidentified. | T22871 direct inventory after sight restored exact identity, BUC unknown."
+    },
+    {
+      "letter": "R",
+      "appearance": "jade ring",
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "notes": "T23605 exact picked Mines1; no wear."
+    },
+    {
+      "letter": "S",
+      "appearance": "scroll labeled NR 9",
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "notes": "T23625 exact acquired from hill-orc loot; no read."
+    },
+    {
+      "letter": "T",
+      "identity": "brass lantern",
+      "buc": null,
+      "quantity": 1,
+      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off."
     }
   ],
   "identified_items": [
@@ -1872,6 +1895,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "Mines1 T23605–71: towel at16,5 not pickaxe; jade R, NR9 S, brass lantern T, +30 gold acquired. Crocodile, giant beetle and five hill orcs eliminated; min HP189/191. Floating eye avoided; peaceful hobbit avoided. Ration consumed at T23660. Down75,12→Mines2 up12,19 T23671 full HP.",
     "D7 main Oracle from arrival36,14→35,10→36,9→38,8→40,8→40,7 open door mummy wrapping→40,6 west30,6→29,7→27,7→27,6→26,6→25,5→23,5 up. Peaceful Oracle39,12 exact; distant warning1 south. Durable engraved Elbereth on up23,5 T23485. Native save confirmed.",
     "D26 x33,14 lateral N opened x34,14, ape and invisible stalker killed. L followed and teleported from x36,12 to29,12 while hero30,13, summoned dragon/J/H/x near hero. Orb levelport to D7 Oracle room36,14 full HP T23457. D26 up21,17 durable ward still; no down reached.",
     "D26 west explored x21,16→17,13→17,15→14,16→13,14→11,15→10,16→7,16→3,12→6,11→6,9→5,8→6,7. Polymorph trap6,8. N dug north6,6; Olog killed7,4 then revived8,4; left corpse. North route from9,6→9,9→10,10→12,8→13,5→21,5→20,6→21,7→24,8→24,5→26,6→27,7→28,8; dug south28,9 to29,10. Q shuriken11 from24,5. No down.",
@@ -2563,7 +2587,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "Mines1 actual up34,14, full191. Warning1 x31,12 unknown; distant known trap x17,9, x60,7, x70,7. Goal inspect visible tool '(' x16,5 and ring '=' x7,12, use actual farlook; preserve peaceful inhabitants. Seek pickaxe/mattock or striking; proceed Minetown when justified. Mines down75,12 prior known. G3 arrival confirmed.",
+  "next_action": "Approach Minetown via known Mines2 route, bypass sleep-gas trap (15,19); seek safely obtainable pickaxe/mattock or striking, identify resources, no deep return before readiness.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5350,6 +5374,12 @@
       "observed_at": "2026-12-23T03:35:27.530Z",
       "turn": 23585,
       "summary": "G1 verified D4 main west route (dwarvish cloak46,12 irrelevant), gecko at Mines entrance killed one hit, full191. G3 D4 branch down35,7→Mines1 D5 up34,14. Actual map shows tool16,5, ring near7,12, warning1 x31,12. No immediate adjacent hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T03:41:50.763Z",
+      "turn": 23671,
+      "summary": "Mines2 arrival at12,19, HP191/191 Pw51 AC−3 XL16 $30 no hunger or burden. No additional excursion into deep danger."
     }
   ],
   "model_metadata": {
