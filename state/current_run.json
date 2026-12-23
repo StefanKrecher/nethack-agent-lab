@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 577,
+  "sequence": 578,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T01:05:24.083Z",
-  "checkpointed_at": "2026-12-23T01:05:24.083Z",
-  "base_revision": "f51b1f5650e0d3c3c5f8db1136e82a9dd954f1cb",
+  "observed_at": "2026-12-23T01:08:57.422Z",
+  "checkpointed_at": "2026-12-23T01:08:57.422Z",
+  "base_revision": "187c3f57550fb739a139de283806060e6f15f12a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Sokoban, top",
     "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 21602,
-    "x": 41,
-    "y": 5
+    "turn": 21686,
+    "x": 32,
+    "y": 15
   },
   "stats": {
-    "hp": 148,
+    "hp": 147,
     "hp_max": 148,
     "power": 37,
     "power_max": 37,
@@ -1493,6 +1493,13 @@
       "buc": null,
       "charges": null,
       "notes": "T21297 extracted known fire from bag, T21298 exact one successful burned Elbereth. Remaining charges unknown; no BUC assumption."
+    },
+    {
+      "letter": "e",
+      "identity": "tripe ration",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T21624 picked at x33,18 as pet food."
     }
   ],
   "identified_items": [
@@ -1685,6 +1692,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban group8 complete at T21665, holes through x42,5 filled; next seven x43..49. Wumpus corpse at (33,15), gnome mummy (33,16), player (32,15).",
     "Sokoban D4 top T21602: GROUPS 1–7 complete; 132/443 pushes, 311 remain; holes x35..41,y5 filled, eight remain x42..49. Terrain b T21602 independently confirms x42..49 traps ^ underneath corpse/wand/iguana glyphs. Actual 9 boulders (29,9),(31,9),(37,9),(29,16),(32,16),(35,16),(28,18),(30,18),(32,18). Giant mimic eliminated at42,5 from safe41,5; corpse there and thrown dagger not yet recovered; do NOT step on hole42. Current x41,5 full HP normal hunger. Group8 start32,18 pushes ENNNWWNNNNEEENNNWNNNEEEEEEEEE to hole42,5. Need verify x42 corpse floor as known hole and push final boulder on that tile only, not walking. Iguana x45,5 still unresolved. Zoo remains closed.",
     "Sokoban top T21542: GROUPS 1–6 COMPLETE; holes35..40,y5 filled, next open41,5; 105/443 pushes complete, 338 remain, 9 holes left. Remaining 10 actual boulders (29,9),(31,9),(37,9),(36,15),(29,16),(32,16),(35,16),(28,18),(30,18),(32,18). Cave spider killed T21518. Ring of searching at (28,14) left, statue of bat x32,14 confirmed passable for boulder (T21516–17 push onto then off), no inventory change. Giant mimic x42,5 exactly confirmed T21463 hiding as gold; iguana x45,5 exact. Hero (39,5), full HP. Next group7 boulder36,15 push WWWWWNNNNEEENNNWNNNEEEEEEEE to hole41,5. Group8 approaches mimic, plan tactical clearance before final pushes. Return stair27,5 exact burnt Elbereth.",
     "Sokoban D4 top T21448: GROUPS 1–4 COMPLETED out of validated 15 groups; actual holes x35,36,37,38,y5 filled, next open x39,5. 61 total planned pushes completed (12+13+17+19), 382 remain. Actual 12 boulders remaining: (29,9),(31,9),(37,9),(29,14),(34,14),(36,15),(29,16),(32,16),(35,16),(28,18),(30,18),(32,18). False boulder at30,5 was small mimic, killed and corpse left (do not eat). Cave spider south x31,19/31,18 exact, not killed. Current on down27,5 exact burned Elbereth, native save and launcher r verified. New group5 starts at (29,14) push EENNNEEENNNWNNNEEEEEE to hole39,5, full compact plan in earlier map_summary. Relevant changes: giant mimic x42,5 alternates m/$/2/^; other : at45,5 briefly seen (unknown); holes remain under object glyphs. No passage into holes.",
@@ -1996,6 +2004,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "Gnome mummy identified at T21686, approaching; Wumpus killed after single 3 HP bite and two checked Excalibur blows.",
     "T21602 giant mimic killed at42,5, no grab or HP loss. Corpse glyph % masks unfilled hole; terrain b confirmed ^42..49. Elven dagger thrown and may remain there; recover only after plug. Known iguana x45,5 (speed6 physical bite1d4) behind holes; no blind stepping/attacks. Wand x44,5 lies over hole. Food ration exterior consumed, two slime molds still exterior.",
     "T21542 giant mimic occupying hole42,5, current x39,5 distance3 with two terrain cells x40 filled/x41 hole between. Do NOT push next boulder into enemy cell or enter hole. Giant mimic speed3, two sticky 3d6 claws, Orb physical half but grab risk; ranged approach from safe western side after hole41 filled. Iguana x45,5 exact T21463, no adjacent exposure. Cave spider killed and small mimic gone, zoo remains closed.",
     "T21448 native safe return stair, no local hostile. Giant mimic x42,5 still unresolved and other transient lizard glyph x45,5 unknown; cannot count mimic gone or holes filled under visible objects. Zoo contained behind walls/doors, never open blindly; scout lower room for cave spider. Small mimic exact x30,5 killed two hits no damage; never push disguised boulder. No MR/reflection yet.",
@@ -2308,7 +2317,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Continue group8 from boulder32,18 to hole42,5, per validated plan. If final destination is % corpse, treat as hole only after immediately verifying terrain b again, then direct one controlled push from x40,5, verify exact plug message and newly free tile; recover dagger afterward only if actual menu confirms. Group9 etc follow; before hole45,5 neutralize iguana from safe filled ground or verify it left. No zoo advance without threat assessment.",
+  "next_action": "Identify and control gnome mummy at (33,16); retreat north if needed; finish verified Sokoban push plan group9 (not started).",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4729,6 +4738,12 @@
       "observed_at": "2026-12-23T01:05:24.083Z",
       "turn": 21602,
       "summary": "G1/G6/G7: group7 executed 27 verified pushes, hole41,5 exact plug T21592. G2: from x40,5 threw ready elven dagger n east T21593 exact hit giant mimic (confirmed earlier telepathy), Hungry triggered. Withdrew to x37,5, ate exterior ration e T21598 safely, hunger normal. Giant mimic remained x42; approached only actual filled tiles through41,5, exact farlook giant mimic. Two separate F+east checked Excalibur blows T21601 hit, T21602 kill, no HP harm or grab. Source 3.6.7 monst.c speed3 two sticky claws3d6; mhitu.c AD_STCK not oilskin-protected. Terrain b revealed actual holes42–49 amidst obscuring objects, Esc restored normal display same turn. Dagger no longer carrying; food e consumed. Hero41,5, full HP148 PW37 AC-3 XL14 no adverse status. No step into hole."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:08:57.422Z",
+      "turn": 21686,
+      "summary": "Group7 and 8 verified through hole42; wumpus identified, controlled and killed T21686, HP147/148. New gnome mummy verified via farlook; G1 G2 and G3 stop puzzle during hostile approach."
     }
   ],
   "model_metadata": {
