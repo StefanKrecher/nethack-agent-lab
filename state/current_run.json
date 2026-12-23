@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 696,
+  "sequence": 697,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-23T06:46:58.236Z",
-  "checkpointed_at": "2026-12-23T06:46:58.236Z",
-  "base_revision": "dfbc6f88ea8037192db220d126f2fb4d496bdac1",
+  "status": "active",
+  "observed_at": "2026-12-23T06:49:25.077Z",
+  "checkpointed_at": "2026-12-23T06:49:25.077Z",
+  "base_revision": "8fdd4be217bea48a2fd73b9b644487fa81a7ba80",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -2863,7 +2863,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "CRITICAL native save T25469 exact EU Ensslin nh367-hdf Attempt24 D27 southeast outer Maze72,19 HP53/191 AC−4 XL16 natural dwarf, Blind no Conf/encumbrance/hunger, T lantern ON, towel q OFF. DO NOT resume movement or make speculative commands without recovery plan; save r confirmed. Last terminal telepathy: north72,18 umber hulk; east73,19 clear underlying previously dug floor (not verified visible now), x74,19 gremlin, south72,20 gremlin, southeast73,20 Elvenking, x74,20 unknown warning4, x73,18 unicorn, adjacent invisible arch lich/wings etc, all can act and combined observed damage27–50/turn. Exact dust ward was damaged/failed; no proven active protection. Prayer T25467–69 well-pleased + monsters pulled back, NO actual HP restoration/cure; timeout renewed and pray again NOT safe. J polymorph now exhausted at T25461 (Nothing happens) and cursed inventory T25463; Y digging exhausted exact 'The wand is too worn out to engrave' T25469; r teleport exhausted, Castle no local teleport, l lightning attempted engraving did NOT produce verified inscription (blind afterward, uncertain charge; don't assume working), L magic missile unknown charges, d cancellation exact0:1 but cannot cancel physical attacks across all enemies. F Orb last success T25157, four ignored T25284/T25345/T25408/T25460 (age extended), next attempt now T25469 is too early likely, no long wait under attack. Current potion speed consumed T25410, one bagged, duration may be active, no known carried healing. Need source-backed emergency option that acts immediately, e.g. verified available tool, alternative path away from current adjacency, or safe gear interaction; research before any action. Native save chosen to protect remaining life, NOT death or new game. No user intervention needed; resume only when recovery decision passes gate or choose highest-confidence last-resort after exhausting alternatives with explicit risks. No restore exploit, no new attempt while alive. Last prayers earlier T19748 then exact T25469. T25459 minotaur summoned and Elvenkings; J failed, three attacks killed minotaur but floor ward degraded; trying ward failed during severe crowd/gas. T25463 HP138, T25465 HP107, T25466 HP80, after prayer T25469 HP53. Reconstruct actual inventory and exact native state without turn consumption. Source code study of possible non-turn options and escape before continuation.",
+  "next_action": "Restored exact T25469 HP53/191 AC−4 Blind D27 72,19. READ-ONLY inventory/state first (no turn-consuming blind colon or movement), then only if best emergency source-backed option exists. Research candidate spare bag polymorph wand known previous charge, break_wand mechanics and current speed/alerts; no speculative actions until current evidence assessed.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5998,6 +5998,12 @@
       "observed_at": "2026-12-23T06:46:58.236Z",
       "turn": 25469,
       "summary": "T25459 new minotaur/fire giant/Elvenkings identified. F ignored T25460 fourth cooldown failure. J Nothing happens T25461, actual exhausted; minotaur killed after three attacks T25463, HP138, dust Elbereth degraded. Gas blinded T25464, colon while blind cost turn (HP107), dust ward attempt failed HP80. T25467–69 emergency prayer actual invulnerability (attacks pull back), Tyr well-pleased but no HP/Blind benefit. Y engrave T25469 exact too worn, combined attacks HP53/191 Blind. Native S/y verified EU Ensslin same Resume, no further turn."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T06:49:25.077Z",
+      "turn": 25469,
+      "summary": "EU Ensslin native r restored exact 3.6.7-1 T25469 HP53/191 Blind, actual hostile map same; no gameplay after save/restore."
     }
   ],
   "model_metadata": {
