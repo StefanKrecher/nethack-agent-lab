@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 555,
+  "sequence": 556,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T00:12:27.030Z",
-  "checkpointed_at": "2026-12-23T00:12:27.030Z",
-  "base_revision": "609b7dfacd0ddb7b2c75e2767c92ea052c308209",
+  "observed_at": "2026-12-23T00:15:31.986Z",
+  "checkpointed_at": "2026-12-23T00:15:31.986Z",
+  "base_revision": "b61e94164ca8f0a53edb0f4e28a8ff4a37ecbc31",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 1,
+    "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 20780,
-    "x": 11,
-    "y": 14
+    "turn": 20867,
+    "x": 6,
+    "y": 16
   },
   "stats": {
     "hp": 148,
@@ -31,7 +31,7 @@
     "power_max": 37,
     "ac": -4,
     "xl": 14,
-    "hunger": "normal",
+    "hunger": "satiated",
     "encumbrance": "burdened",
     "gold": 0,
     "wisdom": 16,
@@ -1451,6 +1451,14 @@
       "quantity": 1,
       "wear": "bagged",
       "notes": "D3(28,16) k picked up T20700, exact safely stashed in bag x T20701; BUC/ench unknown; alternative to heavy bronze only after verification."
+    },
+    {
+      "letter": "e",
+      "identity": "food ration",
+      "buc": null,
+      "quantity": 1,
+      "wear": null,
+      "notes": "T20789 exact one ration removed from D1 large box, exterior ready."
     }
   ],
   "identified_items": [
@@ -1643,6 +1651,7 @@
     }
   ],
   "map_summary": [
+    "D1 T20780–20867: Large box (11,15) six checked negative traps, I key unlock, took one ration e and fortune cookie k, 2 rations and cream pie left; cookie consumed. North via x15 then x12, isolated hill orc at12,4 killed and fresh corpse ate T20821. Yeti emerged, pursued through doorway, two Excalibur blows killed T20828 (net 2 HP lost then fully healed). East room to x29,9 and fountain room open doors (35,13),(39,11); discovered trapdoor (40,13), not traversed; no exit from dungeon. Northern (41,3) exact towel not chest, left. Orb controlled levtele positive 4 T20867 D4(6,16), full HP, green mold x3,16. Goal BUC/holy water gear.",
     "D2 T20765–79: armor (51,18) exact orcish helm not useful; passed sewer rat by west open (33,15), x32 north, y10 west through doorway(26,10), exact up(25,8). D1 arrival on down (11,14) confirmed by :; one adjacent kobold exact and killed, no damage. Locked large box (11,15); another ( glyph upper room around (41,3); fountain eastern room, up (39,15) is dungeon exit — never use before Amulet.",
     "D3 T20697–20765: down (30,14) to exact studded leather (28,16), retrieved and bagged; statue of hobbit ignored. East door (32,14) via (33,14),(34,13); grid bug exact one Excalibur kill T20709. East corridor y11 to (62,11) locked chest checked six times, unlocked using I, explicitly empty. Reverse via y11 and x48,10..7 open door to up(47,4), exact. D2 arrival on (34,14), HP148, normal hunger Burdened, visible armor x52,18 and up x25,8; exact identities unverified.",
     "D4 T20579–20696 traversed from x66,7 via open doors (61,7),(36,9),(30,9), northern corridor y7 and western corridor x24,12 to boulder-blocked x15,12; bypass via x26,13/14 and y15 to open (9,15). D4 armor (46,12) exact dwarvish cloak, left as inferior to displacement; green mold (3,16) ignored. Actual up (5,13) verified. D3 ascent T20697 arrival down (30,14); room clear, statue of hobbit (28,15), studded leather (28,16); two hidden doors found at north wall. D3→D4 reverse known.",
@@ -1936,6 +1945,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T20867 controlled Orb levtele from D1 to D4 (6,16), target positive 4 exact and full HP. Cooldown restarted T20866. D1 exit avoided, trapdoor at (40,13) found and avoided, old trap (45,4) avoided. Yeti fast multi-attack, actual first strike allowed 3 attack sequences over 2 world turns; HP148→146, Orb + regeneration mitigated, second strike kill, full healing. Do not treat 1 command as 1 monster action while Burdened.",
     "T20780 D1 ordinary upstairs is dungeon exit, do not ascend it before Amulet. HP148/148, no immediate hostile after kobold kill. G6 chest traps possible; check each container independently, no loot without confirmation. D2 sewer rat followed part of route but not visible upon D1 arrival; not assumed killed.",
     "T20765 D2 as gear search; D3 grid bug killed after isolated missed attack no HP loss; D3 chest (62,11) six negative trap checks, key unlock, explicitly empty. Studded leather bagged; BUC unknown, do not wear. No verified MR/reflection yet.",
     "T20697 D3 arrival on down(30,14), full HP, same gear and load; two newly discovered hidden doors. Nearby h exact statue, [ exact studded leather. D4 green mold(3,16) bypassed. Unknown moving warning1 on D4 far southeast avoided; no combat or HP loss.",
@@ -2226,7 +2236,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "D1 down(11,14) exact; adjacent kobold killed one Excalibur strike T20780; no damage. Locked large box (11,15) exact; G6 bounded independent trap checks, key I, loot only after verification. Second chest-like object (41,3) unverified, fountain (40,13) optional. Do not use D1 upstairs (exit the dungeon).",
+  "next_action": "D4(6,16) full HP, green mold (3,16) stationary, avoid. Route via (8,15),(9,15) door, y15 east to x26 and y12, north x24 to Mines room entry (30,9), down (35,7). G3 verify current live and proceed on known Mines1 & Mines2 routes toward neutral Minetown altar for BUC of clear potions and light armor, seek lawful holy water alternative. No blind use or prayer on neutral altar.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4515,6 +4525,12 @@
       "observed_at": "2026-12-23T00:12:27.030Z",
       "turn": 20780,
       "summary": "G1/G2/G3: D2 helm at51,18 exact orcish helm, declined. Sewer rat exact x35,12 pursued, safely kept separation via west route. Verified D2 up(25,8), ascended D1(11,14), exact staircase down. Adjacent x12,14 exact kobold killed one Excalibur strike T20780, full HP, normal hunger Burdened. Large box at11,15 exact locked. D1 exit stairs must not be used."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T00:15:31.986Z",
+      "turn": 20867,
+      "summary": "G2/G4/G6: D1 large box six negative #untrap, unlocked T20787, extracted one ration and cookie T20789. Cookie T20790; isolated orc killed and fresh corpse consumed full HP. Yeti pursued, exact first sword hit provoked multiple attacks HP146 and second blow killed T20828, no further harm; regeneration restored 148. Trapdoor40,13 discovered and avoided; exit39,14 never used. Tool glyph41,3 towel not chest. #invoke F positive 4 accepted with controlled level teleport; exact D4(6,16) T20867 full HP Satiated Burdened. No rollback."
     }
   ],
   "model_metadata": {
