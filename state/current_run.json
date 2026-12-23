@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 751,
+  "sequence": 752,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T09:17:52.327Z",
-  "checkpointed_at": "2026-12-23T09:17:52.327Z",
-  "base_revision": "f6594486ea06eca07419419a557f04b46a538e65",
+  "observed_at": "2026-12-23T09:19:14.381Z",
+  "checkpointed_at": "2026-12-23T09:19:14.381Z",
+  "base_revision": "1ae8c39dec4cee28d993d1e8c2a5af1071910afe",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 28,
-    "turn": 26831,
-    "x": 22,
-    "y": 11
+    "turn": 26838,
+    "x": 46,
+    "y": 12
   },
   "stats": {
     "hp": 191,
@@ -1972,7 +1972,7 @@
       "identity": "wand of teleportation",
       "quantity": 1,
       "buc": "unknown",
-      "notes": "Actual newly picked from Grey-elf D13 T26665, separate from exhausted r; exact charges unknown and no test expended; keep exterior for emergency, likely charged but not verified. | T26677 successful south zap from D13(26,10), exact cockatrice vanished from (26,12), actual safe corridor transit proves working. One charge consumed; remaining count unknown."
+      "notes": "Actual newly picked from Grey-elf D13 T26665, separate from exhausted r; exact charges unknown and no test expended; keep exterior for emergency, likely charged but not verified. | T26677 successful south zap from D13(26,10), exact cockatrice vanished from (26,12), actual safe corridor transit proves working. One charge consumed; remaining count unknown. | T26832 controlled self-teleport from22,11 to46,9 successful, two total verified charges used, remaining unknown."
     },
     {
       "letter": "n",
@@ -1980,6 +1980,22 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "D17 dark northern room30,4 exact farlook two rations T26802; both picked T26803; one consumed safely until T26807, hunger normal, one reserve exterior n."
+    },
+    {
+      "letter": "t",
+      "identity": "ring of free action",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": null,
+      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION."
+    },
+    {
+      "letter": "u",
+      "identity": "ring of free action",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": null,
+      "notes": "Direct pickup from D17(46,12) T26838, same-run formally identified type; reserve."
     }
   ],
   "identified_items": [
@@ -2967,7 +2983,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G2 FAIL optional melee through narrow corridor: Q (29,11) and golden naga (30,11), curse/spell threat; G4/G6 controlled self-teleport with c (one prior verified working zap; charge unknown, no assertion; possible curse explosion tolerated at191HP). Target D17 (46,9) exact ring of free action farlook; prior mapped room and telepathy no sentient foe there, unknown mindless reobserve on arrival. If no charge, do not repeat or walk into dangerous pair; consider Q controlled teleport alternative under verified isolation or detour. p worn teleport control.",
+  "next_action": "G4/G6 controlled safe test known ring t: identity exact, BUC unknown explicitly; source 3.6.7 objects.c RIN_FREE_ACTION fixed FREE_ACTION, worn.c setworn extrinsic independent of curse; do_wear.c Ring_on no side effects; cursed() only blocks removal. This is desired endgame protection, empty left hand and other ring already supplies teleport control. Even cursed, t remains useful and future fountain/scroll can uncurse; cannot swap regeneration until then; acceptable compared to prior lethal paralysis risk or long return to Minetown. Wear t in currently quiet room; then test removal once if necessary to resolve BUC and rewear if noncursed. Keep u reserve, do not wear both. Reverify before continuing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6432,6 +6448,12 @@
       "observed_at": "2026-12-23T09:17:52.327Z",
       "turn": 26831,
       "summary": "Return D17 north route: batch ended with newly adjacent Z at19,3, followed chained door action wrongly before fresh glyph check; one attack destroyed orc zombie without damage. G1/G2 procedural failure recorded, from now explicitly inspect final frame before any next action. Vampire bat two attacks revealed vampire transformation, three checked blows destroyed; minHP189 full recovered, Excalibur wielded DRAIN resistance. Second isolated orc zombie destroyed. At east doorway22,11 telepathy confirms Q and golden naga in corridor, q removed. Exact nonturn farlook46,9 ring of free action. No food issue."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T09:19:14.381Z",
+      "turn": 26838,
+      "summary": "c self-zap controlled exact target46,9 (cursor displayed ring of free action), actual landing T26832 HP191. t picked T26833, dim T lamp switched OFF T26834. Second u picked T26838 at46,12. Inventory exact both rings, m uncursed, n food ration, A cursed lizard, f regen off, p cursed teleport control right. No local threat. Source-backed G4 safe test as above."
     }
   ],
   "model_metadata": {
