@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 568,
+  "sequence": 569,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T00:42:55.927Z",
-  "checkpointed_at": "2026-12-23T00:42:55.927Z",
-  "base_revision": "5034e345cef6e716dfa937b6842096922ee0b2fb",
+  "observed_at": "2026-12-23T00:44:00.241Z",
+  "checkpointed_at": "2026-12-23T00:44:00.241Z",
+  "base_revision": "1ed1da5bdbd0f6b9c8ce6f73169997997fcf18bc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Sokoban, bottom",
-    "dungeon_level": 7,
+    "branch": "Sokoban, third floor from top",
+    "dungeon_level": 6,
     "max_dungeon_level": 21,
-    "turn": 21226,
-    "x": 38,
-    "y": 10
+    "turn": 21246,
+    "x": 35,
+    "y": 8
   },
   "stats": {
     "hp": 148,
@@ -1477,6 +1477,14 @@
       "quantity": 1,
       "wear": null,
       "notes": "T20910 exact recovered from Woodland-elf on D4(9,15), exterior for controlled ranged use. BUC/enchantment unknown."
+    },
+    {
+      "letter": "u",
+      "identity": "slime mold",
+      "quantity": 2,
+      "buc": null,
+      "wear": null,
+      "notes": "T21239 exactly 2 slime molds from old discarded Sokoban bottom (34,15) stash. Noncorpse food, unencumbered."
     }
   ],
   "identified_items": [
@@ -1669,6 +1677,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban bottom D7 T21226–46: solved route via x39..41,y9→42,10..13→41,14→40,15→39..34,y16, through actual floor object at34,15 (2 slime molds recovered), x34,y14..12→row12 east to up38,12. D6 arrival down35,8, solved soko3-1; no visible monsters. Actual up47,10; verify route as before.",
     "Sokoban bottom D7 T21226 actual entrance down (38,10), prior solved soko4-1 geometry, no local visible enemies. Known upper stairs (38,12), route east around room via x42,y11..13 and south x39,y16, then western approach; recompute current safe route.",
     "Main D8 controlled Orb arrival (66,5) T21224, north-east room adjacent Sokoban up (64,6), no local visible enemies. Ordinary up (44,7), down (75,17). Distant I x32,8 and x70,18; no attempt to approach.",
     "Mines1 actual up (34,14), not 35,14; T21223 Main D4 arrival on Mines branch down (35,7), full HP. Main D4 ordinary down (71,5) known, ordinary up (5,13).",
@@ -2277,7 +2286,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Transit solved lower Sokoban levels by verified paths; no pushes needed. On top (D4) reobserve enemy location and map using towel scout from return stair before any offensive or irreversible plan.",
+  "next_action": "Transit solved D6 and D5 Sokoban levels; avoid spare boulders and avoid passive jelly. Reassess top with fresh telepathy and current monster identities. Food +2 slime molds exterior, use when Hungry in safety. No high-risk fights or pushes without G7/G2.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4644,6 +4653,12 @@
       "observed_at": "2026-12-23T00:42:55.927Z",
       "turn": 21226,
       "summary": "G3/G7: exact Main D8 up (64,6) farlook, safe step to stair, < and More acknowledgment, T21226 D7 Sokoban bottom (38,10), HP148/148 PW37 AC−3 normal hunger unencumbered. Same visible previously solved geometry and no local enemies. No further movement."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T00:44:00.241Z",
+      "turn": 21246,
+      "summary": "G1/G3: D7 solved route exact old armor orcish helm x36,16 passed, selective pickup 2 slime molds u from floor x34,15, no burden. No hostiles or changes except items. Up38,12 confirmed and < T21246 to D6(35,8), HP148/148 PW37/37 AC−3 normal hunger unencumbered. No pushes or other movement."
     }
   ],
   "model_metadata": {
