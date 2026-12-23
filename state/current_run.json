@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 648,
+  "sequence": 649,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T04:06:04.037Z",
-  "checkpointed_at": "2026-12-23T04:06:04.037Z",
-  "base_revision": "9a65357cac28f8ccc365fb21b43b524bce6958fa",
+  "observed_at": "2026-12-23T04:06:45.635Z",
+  "checkpointed_at": "2026-12-23T04:06:45.635Z",
+  "base_revision": "d0ffa391079b5e96f49772e5861a890d9038e82d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines / Mines7",
-    "dungeon_level": 11,
+    "branch": "Gnomish Mines / Mines End Catacombs",
+    "dungeon_level": 12,
     "max_dungeon_level": 26,
     "turn": 23925,
-    "x": 60,
-    "y": 3
+    "x": 44,
+    "y": 12
   },
   "stats": {
     "hp": 191,
@@ -1905,6 +1905,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "D12 Mines End Catacombs exact up44,12 T23925, full191. Ettin mummy42,12 and vampire bat46,11 exact farlook. Gems at40,10 and near47,10 unknown. Central room lit, no exits yet visible. T on. D11 return60,3. No move off stairs.",
     "D11 T23893 lizard killed two strikes; U lizard corpse acquired T23895 and used to tame kitten T23916, exact tame farlook T23916. Gelatinous cube x52,6 defeated by 3 L magic missile rays T23911–12 from46,6, no melee; shuriken recovered T23919. Sleep-gas trap51,6 bypass via50,7→51,7→52,6; peaceful gnome zombie and gnome lord avoided. M mummy chased from western room but left distant; unknown u71,3 distant. Tame kitten last T23924 x46,7, not adjacent and no assumption it follows. Down60,3 exact T23925, full191. Potion45,8 known confusion, left.",
     "D10 T23885 exact restored, T lantern on T23886, down37,16→D11 Mines7 up21,9 T23887 full191. No dog visible on arrival, no assumption follow. Known down60,3, nearby Z15,14 and G18,15 not yet identified.",
     "D10 Mines6 down37,16 native S/y at T23885, exact EU Ensslin menu r Resume [nh367-hdf]. Durable Elbereth P engrave T23874 exact; rechecked T23885. T lantern ON T23820, OFF T23885. Tool15,9 exact leash (left); potion37,15 known invisibility (left). Large dog tamed via 1 ration thrown south from12,3 T23827; exact tame at12,4, swap T23830. Two grid bugs killed T23845/48. Mindless warning1 approached and exploded kaleidoscopic light T23856 (black light), hallucination cured once horn T23857, no movement while status. Peaceful wizard confirmed; no attack. Gnome lord vanished via trap, ^45,19 avoid. Dog in maze x30,8 T23874, x30,10 T23884 after bounded wait, not adjacent. No HP damage. Direct bag inventory T23875: 4482 gold, cloak invis, 3 rations, lizard, DAIYEN, 2 blank scrolls (one blessed), confuse monster, blessed and unknown bubbly, 2 clear, milky, 2 white, restore ability, blessed aluminum, uncursed uranium, 7 candles, exhausted marker; no whistle. Current exterior one remaining ration after taming plus slime/lizard.",
@@ -2608,7 +2609,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "G3/G7 Mines End Catacombs previously verified up44,12, initial mummy/vampire bat not presumed current; full191, poison/fire/cold res, known D uncursed teleport conditional ordinary level, N digging known prior, horn + 1 ration exterior, 3 bagged, T lit; return up stair before engaging danger; no magical mapping on Catacombs. Seek gem/possible tools or other loot, no bypass of levelport traps. No cat adjacency (last x46,7, T23924).",
+  "next_action": "Two individually confirmed opponents: ettin mummy42,12 and vampire bat46,11. G2: remain on known up stair, HP191 Orb halves, cold/poison resist and Excalibur, mummy physical multiattack and bat fast poison; avoid crossing room before isolated approach, use confirmed escape up if unexpected adverse status. No cat visible. Check floor ward and controlled combat/scouting.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5455,6 +5456,12 @@
       "observed_at": "2026-12-23T04:06:04.037Z",
       "turn": 23925,
       "summary": "G3/G7 pretransition: D11 Mines7 down60,3 confirmed via colon, 191/191 and all status normal, T working, cat not nearby, return stair known. Catacombs variant previous observed up44,12, no claim current threat readiness until arrival."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T04:06:45.635Z",
+      "turn": 23925,
+      "summary": "Mines End arrival D12 x44,12 191/191 Pw51 AC−3 normal status, T lit, nearby M ettin mummy and B vampire bat exact. Gate G2 before turn-taking attack; known stair retreat."
     }
   ],
   "model_metadata": {
