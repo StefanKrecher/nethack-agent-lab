@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 601,
+  "sequence": 602,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T02:08:13.021Z",
-  "checkpointed_at": "2026-12-23T02:08:13.021Z",
-  "base_revision": "71d65d14a20717421eeeb979fb44ecd87b4df94c",
+  "observed_at": "2026-12-23T02:09:29.780Z",
+  "checkpointed_at": "2026-12-23T02:09:29.780Z",
+  "base_revision": "4b0b8814a9af1001edae6f443029523f12f6d26a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 22554,
+    "turn": 22556,
     "x": 72,
     "y": 8
   },
   "stats": {
-    "hp": 191,
-    "hp_max": 191,
+    "hp": 31,
+    "hp_max": 31,
     "power": 51,
     "power_max": 51,
-    "ac": 2,
+    "ac": -10,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -69,7 +69,10 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Polymorphed winged gargoyle",
+    "Fly"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -1825,6 +1828,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T22556 exact winged gargoyle form on dry D21(72,8), HUD 31/31 form HP HD9 AC−10 Fly, underlying dwarf XL16 HP191 before poly. Second J wand extracted T22555, self-zap controlled exact winged gargoyle T22556 successful. Worn helm/gloves/shield/boots/weapon were retained as far as no loss message (verify inventory). E/r/w not worn, intact exterior. No hunger/encumbrance. Stationary spotted jelly72,6 avoided. Source threshold proposed ≥40 form HP, actual31 below. G7 still not entered.",
     "T22554 D21(72,8) dry ordinary stair. Removed E oilskin and r mithril BEFORE self-poly T22551–52, no destruction, f regen removed B polycontrol left worn; p right remains. Exact t(0:1) self-zap and prompt entered 'winged gargoyle', actual 'You feel like a new dwarf!' New Human roll, still dwarf Valkyrie, XL14→16, HP148→191max, Pw37→51max, Co18→19 Ch9→11, AC2, full HP. NOT flying, no Stone_resistance confirmed, t0 by one charge. G7 remains blocked. Only other poly wand in x charges/BUC unknown.",
     "T22550 D21 x72,8 exact ordinary down, full HP, candle b ON, spotted jelly exact stationary x72,6; no attack. Second Grey-elf isolated and killed T22539 at68,12, D teleportation scroll acquired T22541 unknown BUC. Return path x69,y8..12 →68,12..15→67,15..17→66,17..18→65,18→62,15 region. #overview no known altar except Minetown temple; D21 still ordinary. E uncursed oilskin cloak extracted and donned T22550, AC−4, w displacement removed exterior. G7 still not entered.",
     "T22531 D21 x64,17 HP148 Dx18. Newly discovered hidden corridor from room east door61,5→x62,y5..13→61,13→60,14..15→open61,15→62,15. Telepathy T22511 two Grey-elves east, xorn confirmed T22520. T22522 elf threw purple-red potion, 1HP & blindness; exact existing unicorn horn h cured T22525, regen restored full. Xorn repelled by exact second dust Elbereth and fled west; no kill. Elf dagger hit then two sword blows killed T22528, no further HP loss. Corpse pile63,16 exact potion of levitation n and elven dagger e picked; old dagger C recovered ready at64,17. Second elf last remote warning near eastern down, not confirmed killed. BUC of n unknown, no consumption; stronger candidate for Medusa crossing combined with controlled poly flight and source plan.",
@@ -2477,7 +2481,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "First controlled poly yielded exact newman outcome: still dwarf, XL16 HP191/191, no flight or stone resistance. Torso gear intact exterior r/E/w; B polycontrol left/p teleport control right, t exhausted. G4/G6 second wand of polymorph in x known identity, unknown BUC/charges, consider one safe dry attempt only (not stat scumming) with current controls; confirm item slot and actual form before any travel. If failure, rearm and find other mobility. G7 no descent yet.",
+  "next_action": "Actual winged gargoyle Fly, HD9 HP31/31 AC−10, underlying dwarf XL16 HP191/191 before transform. HP roll below preflight 40 threshold; G7 not yet passed. One bounded dry reroll with J (if charged) may improve form safety; no stat scumming or water until reassessed. Confirm actual form, gear and status each time; keep torso armor intact exterior. Source verified 3.6.7 form stone resistance/flight/breathless amphibious. Towel backup for gaze if reverting. If reroll fails, rearm or choose verified bounded reconnaissance only; no water exposure while low form HP.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5042,6 +5046,12 @@
       "observed_at": "2026-12-23T02:08:13.021Z",
       "turn": 22554,
       "summary": "G4/G6 exact preflight CP600 green. T22553 inventory verifies B polycontrol uncursed left, p right, weapon/shield/boots/helm/gloves worn, all torso armor safely exterior. Self-zap t, name verified before Enter; source-supported 1/5 newman occurred despite controlled name. Numerically improved XL16 HP191/191 Pw51/51 Co19 Ch11, form remains dwarf; no armor lost. No claim flight. G7 fail pending verified alternative; CI before further input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T02:09:29.780Z",
+      "turn": 22556,
+      "summary": "G4/G6 second wand J exact identity, BUC/charges unknown, source zap.c cursed backfire damage d(spe+2,6) half physical via Orb, safe dry full191 HP; ring B and right p verified; one successful charge and actual 'You turn into a winged gargoyle!' Fly. HUD 31/31 HD9 AC−10; physical character is not at full underlying 191 in form, do not confuse. No gear break message. G7 explicit hold low roll and reassess; no special entry. CI prior to further input."
     }
   ],
   "model_metadata": {
