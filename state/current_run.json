@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 808,
+  "sequence": 809,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T17:26:03.285Z",
-  "checkpointed_at": "2026-12-23T17:26:03.285Z",
-  "base_revision": "e61454e43e45cc56058a8fbf0ffaa9be34137936",
+  "status": "paused",
+  "observed_at": "2026-12-23T17:28:24.757Z",
+  "checkpointed_at": "2026-12-23T17:28:24.757Z",
+  "base_revision": "4a72cdc9b238f7cad0b095fa2e04ecc984186edc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 25,
+    "dungeon_level": 26,
     "max_dungeon_level": 28,
-    "turn": 29543,
-    "x": 38,
-    "y": 12
+    "turn": 29616,
+    "x": 21,
+    "y": 17
   },
   "stats": {
     "hp": 191,
@@ -1380,7 +1380,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": null,
-      "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action. | T19194 removed exactly from left at full HP due hunger cost, exterior ready for reversible rewear as appropriate. Right p teleport control remains. Left empty; no free action. | T20136 exact put on left, healing. | T22824 exact uncursed on right claw, observed 35→42 after ring swap and checked dry actions. | T22890 removed right to restore teleport control; retained exterior. | T26754 removed left ring successfully after glove uncurse; exterior ready; no regeneration currently."
+      "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action. | T19194 removed exactly from left at full HP due hunger cost, exterior ready for reversible rewear as appropriate. Right p teleport control remains. Left empty; no free action. | T20136 exact put on left, healing. | T22824 exact uncursed on right claw, observed 35→42 after ring swap and checked dry actions. | T22890 removed right to restore teleport control; retained exterior. | T26754 removed left ring successfully after glove uncurse; exterior ready; no regeneration currently. | T28720 briefly wore, T28808 removed; OFF."
     },
     {
       "letter": "H",
@@ -1981,11 +1981,11 @@
       "charges": 3
     },
     {
-      "letter": "n",
+      "letter": null,
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "notes": "D17 dark northern room30,4 exact farlook two rations T26802; both picked T26803; one consumed safely until T26807, hunger normal, one reserve exterior n."
+      "notes": "D17 dark northern room30,4 exact farlook two rations T26802; both picked T26803; one consumed safely until T26807, hunger normal, one reserve exterior n. | T29433 last food ration consumed, no hunger."
     },
     {
       "letter": "t",
@@ -1993,7 +1993,7 @@
       "quantity": 1,
       "buc": "not cursed (successful removal; blessed vs uncursed unknown)",
       "wear": "left hand",
-      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION. | T26838 P t exact on left, R t T26839 successfully removed establishes noncursed, P t T26840 verified left. Free action restored, right p remains cursed teleport control."
+      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION. | T26838 P t exact on left, R t T26839 successfully removed establishes noncursed, P t T26840 verified left. Free action restored, right p remains cursed teleport control. | T28808 exact worn LEFT."
     },
     {
       "letter": null,
@@ -3219,7 +3219,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D25 down38,12 full191 AC−8, durable ward, F T28607 elapsed936; continue only 73 world turns to conservative max cooldown bound T29616 (incl10 margin) with individually checked turns. Last n ration consumed T29433, normal hunger now; two slime molds and tripe reserve, need Castle food storeroom or safe corpses. G7 conditional: F ready after bound, verified c local monster relocation and Y proven one charge spent/unknown remaining, u2 ordinary teleport; use one u/Y to D26 down65,6, F retained. Actual dry front approach, not rear siege. Bridge E uncursed striking unknown charge, only try from dry safe position and validate actual result, target unobstructed dry gate for jump and reverse route, no hidden map assumption. No Castle advance absent evidence.",
+  "next_action": "Native save exact D26 up21,17 T29616 full191. Resume same character. Orb F last invoked successfully T28607, NO subsequent use or failures. T29616 elapsed1009 world turns: source 3.6.7 artifact.c/rnd.c rnz(100) maximum999 at XL16, conservative cooldown elapsed; preserve F as independent Castle levelport escape, do NOT test and reset cooldown. Use known u2 uncursed teleport scroll in ordinary D26 to unique > down65,6, verify 'staircase down' and cursor exact before period; Y proven one charge spent unknown remaining, c exact 0:3 conserved. Minotaur and dragons still in D26, confirm actual arrival and threats. Castle G7 preflight: source castle.des front west stair and raised drawbridge, zap E from dry distance≥2 avoiding debris (unknown charges, no assumption success), source zap.c bhit may blast portcullis and dbridge.c leaves one moat tile and empty gate; verify actual layout before jump. Physical jumping boots j +0 blessed, source apply.c check_jump and dothrow.c hurtle_jump temporary waterwalk; target dry gate unobstructed/seen, ≤3, same no-turn targeting; if monster blocks landing after water drowning risk, while intermediate eel blocks BEFORE water remains dry. No optional jump unless actual visible empty path/dry destination, preserve return route. F ready to levelport away after crossing; source teleport.c level_tele permits Castle before Amulet, use positive ordinary9/19, not 0/negative. c verified monster relocation on noteleport; V conflict uncursed OFF, t free action left, p cursed control right; only use conflict if threat and loss of free action justified, source no guaranteed effect esp mind flayer MR90. Avoid prior rear siege. Nutrition n consumed T29433, 2 slime molds y exterior, tripe ration bag; normal hunger, need Castle food storeroom (already open) or safe corpse. Seven candles reserved. No new Castle entry yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7026,6 +7026,12 @@
       "observed_at": "2026-12-23T17:26:03.285Z",
       "turn": 29543,
       "summary": "T29396–29543 individually observed purposeful cooldown; psychic waves min190 then full; shaman flees under exact Elbereth. Hungry T29429, last exterior n food ration consumed T29433 normal 'This food really hits the spot', finished, no adverse condition and full191 despite ambient psychic effect. Remains y2 slime molds and bagged tripe, lizards (not food except cure). No F invocation, elapsed936. No new Castle entry or wish."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:28:24.757Z",
+      "turn": 29616,
+      "summary": "T29543–29616 individually checked purposeful waits on D25 exact ward, shaman repeatedly fled, psychic waves no HP loss in this block, full191. F not invoked since T28607, elapsed1009 > source max999, no hidden state queried. Actual D25→D26 arrival21,17 T29616 HP191/191 AC−8 XL16, no adjacent threats. Arrival engraving malformed Elbercth not reliable. Native S/y verified same EU signed Ensslin Resume last save [nh367-hdf]. No wish/ascension."
     }
   ],
   "model_metadata": {
