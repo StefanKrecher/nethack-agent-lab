@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 806,
+  "sequence": 807,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:23:15.103Z",
-  "checkpointed_at": "2026-12-23T17:23:15.103Z",
-  "base_revision": "d7f12b368d27708dc68f5f9f17d9c81241c71f74",
+  "observed_at": "2026-12-23T17:24:32.426Z",
+  "checkpointed_at": "2026-12-23T17:24:32.426Z",
+  "base_revision": "11818484fb584f0a5d867526d3d54a6dd48e6f94",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 25,
     "max_dungeon_level": 28,
-    "turn": 29249,
+    "turn": 29396,
     "x": 38,
     "y": 12
   },
@@ -3219,7 +3219,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D25 down38,12 full191 AC−8, ward exact last T29088; brown pudding left by oozing under locked north door T29113 (not evidence it unlocked). Kobold shaman fleeing, no active other local foe. F T28607 elapsed642, continue individually monitored until full verified cooldown bound T29606+margin if food safe; n1 and y2 outside. Stop if Hungry, new creature, damage or status; keep exact ward and t free action. Castle source geometry plan CP803.",
+  "next_action": "D25 down38,12 full191 AC−8, ward exact last T29249, no local hostile at T29396. F T28607 elapsed789; target conservative T29616 (max999 +10 margin) for independent escape; continue individually monitored in safe ward if hunger and HP permit. n last ration outside, y2 slime molds, tripe spare. Restore/verify no new threat, do not open north locked door. Prior shaman fleeing, mind flayer psychic blasts low/manageable, no melee. Castle route from D26 down via known local teleport, preserve F for emergency; do not invoke now.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7014,6 +7014,12 @@
       "observed_at": "2026-12-23T17:23:15.103Z",
       "turn": 29249,
       "summary": "T29102–29249 individually checked purposeful cooldown, no movement. Brown pudding exact oozes under locked north door T29113; no combat or gear erosion. Repeated shaman flee via intact ward. Psychic wave minimum183 HP T29195, natural regen189 next world turn and full191 before boundary. No hunger or other status currently; n ration1 exterior. F not invoked, elapsed642. No Castle entry, no wish."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:24:32.426Z",
+      "turn": 29396,
+      "summary": "T29249–29396 individually observed purposeful cooldown under exact Elbereth verified T29249. Known repeated psychic waves, min188/191 then natural recovery full. Shaman periodically turns to flee; no combat or status effects. No food consumption, normal hunger. No F activation, elapsed789 from T28607. D25 down38,12 actual, full191. No Castle entry or wish."
     }
   ],
   "model_metadata": {
