@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 835,
+  "sequence": 836,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T19:52:03.631Z",
-  "checkpointed_at": "2026-12-23T19:52:03.631Z",
-  "base_revision": "0629279418a93a9c94a5f93c7c93becaa45cda7d",
+  "observed_at": "2026-12-23T19:53:29.473Z",
+  "checkpointed_at": "2026-12-23T19:53:29.473Z",
+  "base_revision": "db3974f5bef217ce7f1059e180d1fb0bef76352c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 6,
+    "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 29938,
-    "x": 12,
-    "y": 19
+    "turn": 29962,
+    "x": 9,
+    "y": 14
   },
   "stats": {
     "hp": 191,
@@ -2221,7 +2221,7 @@
       "letter": "v",
       "identity": "K-ration",
       "appearance": null,
-      "quantity": 5,
+      "quantity": 4,
       "buc": "unknown",
       "location": "inventory",
       "wear": null,
@@ -3352,7 +3352,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Mines2 D6 @12,19, normal full191. Avoid actual sleep gas trap15,19 via row18. G near (14,15) not targeted, reobserve identity; known down37,6 route through15,18,20,18,21,17..14,x26..30,y9,31,8,32..36,y8. Then Minetown altar55,17. K wishes presumed source, BUC mandatory; Orb cooldown reset; t free action, V OFF. No new wish.",
+  "next_action": "Minetown actual @9,14 T29962 full191, no immediate hostile observed; conflict OFF, free action ON. Known neutral Odin altar55,17, priest peaceful historical, confirm actual; route south through y18/19 to x49,17, doorway50,17. Avoid peaceful G8/9,12 and trap4,14. BUC test K separately by drop, verify aura and retrieve exact item. If cursed, seek known remove curse or holy water (six uncursed water in x, neutral altar prayer unsafe; no blind use). n death wand test if safe. No wish yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7321,6 +7321,12 @@
       "observed_at": "2026-12-23T19:52:03.631Z",
       "turn": 29938,
       "summary": "Mines1 traversed from34,14 to75,12 using checked path with traps excluded, avoiding e54,16 via north and peaceful h near73,9; no combat or HP loss. Descended known stairs, D6 @12,19, full191. Visible trap15,19 excluded."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T19:53:29.473Z",
+      "turn": 29962,
+      "summary": "Mines2 safe path avoided sleep gas15,19 by row18, one rabid rat identified and killed in one attack at21,14, no damage. Hungry T29947 consumed v K-ration, normal. Avoided Gnomes, down37,6 -> Minetown actual @9,14 HP191 full. No conflict."
     }
   ],
   "model_metadata": {
