@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 676,
+  "sequence": 677,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T05:17:34.589Z",
-  "checkpointed_at": "2026-12-23T05:17:34.589Z",
-  "base_revision": "743a53c6e3ac0306b1d672ad44087e8a86a4a8b7",
+  "observed_at": "2026-12-23T05:19:03.354Z",
+  "checkpointed_at": "2026-12-23T05:19:03.354Z",
+  "base_revision": "a530e5fabf428d7813017086871d1c346fcee7a9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom / main",
-    "dungeon_level": 25,
-    "max_dungeon_level": 26,
-    "turn": 24900,
-    "x": 38,
-    "y": 12
+    "dungeon_level": 27,
+    "max_dungeon_level": 27,
+    "turn": 24935,
+    "x": 3,
+    "y": 5
   },
   "stats": {
-    "hp": 191,
+    "hp": 184,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -2056,6 +2056,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T24905 exact kobold shaman x39,12 fled D25 ward; no contact. T24934 full191, T lamp lit incurred psychic blast to183. F positive 27 invoke success T24935, actual D27 x3,5 near western dry corridor, HP184/191 (regen), no adjacent visible hostile. Warning2 east x11,6, warning3 southeast x4,10, warning1 x4,12. This is new actual maximum depth27. Ctrl+o overview 'The Dungeons of Doom: levels 1 to 27' is reached depth per source dungeon.c, not proof Castle. No move away from arrival yet. F cooldown reset.",
     "D25 T24756 lamp OFF. T24761 psychic blast latent telepathy hit183/191; T24762 swapped B polycontrol off LEFT for f regen, p remains RIGHT, verified ring. T24769 second blast minor; through individually checked waits T24900 full191, AC−6, unburdened, no hunger. Four @ remain identified statues. Warnings behind wall north/east/west, no adjacent visible monster. Nearby [39,11 exact leather jacket, left. Orb last successful T24734, elapsed166.",
     "D26 T24748 arrived up21,17 exact Elbereth, lamp ON. New dry corridor east to28,17. At T24754 master lich teleported adjacent, cold touch verified harmless by cold resistance, immediately summoned A/H/P/D/L/w/Y including silver dragon/minatures, full191. G2/G8 stopped, r local teleport wand self-zap directly verified exact target up21,17 T24755 and full191. Immediately upstairs to D25 dry down38,12, ward intact. No damage. D26 crowd remains, don't repeat. Orb last T24734; no guaranteed immediate invocation.",
     "T24738 stepped west37,12, applied extraction o pickaxe (not welded) toward east statue; actual T24741 'The statue shatters.' Restored a Excalibur T24742, stowed pickaxe T24743, exact returned dry down38,12 T24744. Ground 63 rocks, polished silver shield, scimitar; selected s shield only T24745, T24746 removed old uncursed burnt +3 small shield, T24747 wore polished silver shield and bagged old shield. AC−6, full191 and unencumbered, exact Elbereth still. Source objects.c confirms appearance/REFLECTING, medusa.des fixed +0 cursed shield. MR+reflection achieved, no loss, no water crossing. Other statues intact.",
@@ -2794,7 +2795,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "With both MR and reflection active, prepare for controlled D26 maze exploration and Castle wishing; secure armor improvement, nutrition and additional emergency control first.",
-  "next_action": "D25 dry down38,12 exact ward, T lamp OFF, f regen LEFT, p control RIGHT, HP191, no hunger. Mind flayer remote psychic damage observed 8 HP then restored; no melee enemy in room, fixed four statue @. Wait checked pressure until T24934 (~200 since Orb invocation T24734), then invoke F for positive D27 controlled alternate. If tired, adds 3d10 cooldown, do not repeat immediately. Source rnd.c rnz(100) possible 10..999, 200 is ~87.5% readiness, not guaranteed. Source castle.des downward arrival west near up, no-teleport; actual D27 may ordinary or Castle, never assume; stop immediately on arrival, verify known route, threats, resources. No healing consumable confirmed but active f and full191. Avoid adjacent h and psychic blasts by leave level when possible. Current ward prevents most ordinary melee, not mindblast. Native save if time boundary.",
+  "next_action": "D27 new actual landing x3,5, HP184/191 AC−6 MR+reflection, f regen/p control, T lamp ON. Actual D27 type not verified yet; possible Castle given west arrival corridor and source dungeon.def but do not assume. Ctrl+o overview confirms main Dungeons of Doom reached 27, not total depth. Visible dry vertical corridor x3,y5..8, at y4 junction east/open room, no adjacent actual hostile, warning2 x11,6 and warning3 x4,10, warning1 x4,12 behind rock. G3/G7: identify exact current geometry, find up stairs and safe retreat before optional deeper approach. Castle source downward arrival western region, noteleport; if Castle no reliance on wand r or orb cooldown. F successful at T24935, reset. Verify minotaur/crowd; no open moat/drawbridge experiments; source castle.des four tower wishing chest, west approach. Need known stair, food, healing, armor. No actual Castle claim yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5809,6 +5810,12 @@
       "observed_at": "2026-12-23T05:17:34.589Z",
       "turn": 24900,
       "summary": "Ward on dry D25 maintained. f regen left worn after psychic damage, p right retained, T off. T24900 HP191/191 AC−6 full, no hunger or burden. No additional dungeon progress; purposeful Orb cooldown."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T05:19:03.354Z",
+      "turn": 24935,
+      "summary": "F invocation from D25 T24934 successful positive target27. D27 actual x3,5 HP184/191, AC−6 XL16, full MR+reflection; new max depth27. Local corridor visible, no adjacent foe. Castle not yet proven."
     }
   ],
   "model_metadata": {
