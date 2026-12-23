@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 748,
+  "sequence": 749,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T09:11:50.819Z",
-  "checkpointed_at": "2026-12-23T09:11:50.819Z",
-  "base_revision": "f6950730db1dcd5b3fbd23ccdcf19caf2adc27b7",
+  "observed_at": "2026-12-23T09:13:12.319Z",
+  "checkpointed_at": "2026-12-23T09:13:12.319Z",
+  "base_revision": "a38c71cf25304a04fc7f94614ab16b6dfcb67ee4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 16,
+    "dungeon_level": 17,
     "max_dungeon_level": 28,
-    "turn": 26745,
-    "x": 63,
-    "y": 19
+    "turn": 26767,
+    "x": 9,
+    "y": 17
   },
   "stats": {
     "hp": 191,
@@ -87,7 +87,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Hungry"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -1375,8 +1377,8 @@
       "identity": "ring of regeneration",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "left hand",
-      "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action. | T19194 removed exactly from left at full HP due hunger cost, exterior ready for reversible rewear as appropriate. Right p teleport control remains. Left empty; no free action. | T20136 exact put on left, healing. | T22824 exact uncursed on right claw, observed 35→42 after ring swap and checked dry actions. | T22890 removed right to restore teleport control; retained exterior."
+      "wear": null,
+      "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action. | T19194 removed exactly from left at full HP due hunger cost, exterior ready for reversible rewear as appropriate. Right p teleport control remains. Left empty; no free action. | T20136 exact put on left, healing. | T22824 exact uncursed on right claw, observed 35→42 after ring swap and checked dry actions. | T22890 removed right to restore teleport control; retained exterior. | T26754 removed left ring successfully after glove uncurse; exterior ready; no regeneration currently."
     },
     {
       "letter": "H",
@@ -1961,11 +1963,11 @@
       "notes": "T26404 exact floor pickup D8(47,6), not worn; lightweight sale reserve."
     },
     {
-      "letter": "v",
+      "letter": null,
       "identity": "carrot",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T26445 exact picked D9(67,8), exterior emergency blindness remedy; check corpse-safe context and status first."
+      "notes": "T26445 exact picked D9(67,8), exterior emergency blindness remedy; check corpse-safe context and status first. | T26755–63 eaten rotten, brief unconsciousness recovered, still Hungry, no HP loss; no exterior carrot remains."
     },
     {
       "letter": "c",
@@ -2960,7 +2962,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D16 adjacent l assess, gold all bagged; known route north towards down59,6; then D17 twisted free action rings x46,9/46,12, BUC check. Preserve uncursed gloves.",
+  "next_action": "Hungry, no normal food; find fresh safe corpse or ration before Weak. D17 Rogue up9,17, two Z and P east, avoid. Retrieve known ring46,9/46,12 after BUC evidence, then equip left free action. Keep f exterior for future healing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6407,6 +6409,12 @@
       "observed_at": "2026-12-23T09:11:50.819Z",
       "turn": 26745,
       "summary": "D15 from fountain via NE/northern corridor, x60,9→x51,9 verified dust Elbereth repelled exact leocrotta. Avoided q via x51,10→x51,11→western y12; avoided barracks mass warnings and rock mole, no damage. D16 up63,19 exact Elbereth, adjacent l at63,18 unknown stance; full191 HP AC−7."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T09:13:12.319Z",
+      "turn": 26767,
+      "summary": "D16 l hit then bypassed, hidden door57,18 found, safe N route. Hungry T26753; f uncursed regen successfully removed T26754, left empty. v carrot consumed rotten, unconscious then conscious T26763; HP191 and no Blind/Conf, still Hungry. D17 arrival9,17 exact Elbereth T26767 Hungry, 191/191 AC−7, Z at16,16 &19,16 and P 21,17 not engaged."
     }
   ],
   "model_metadata": {
