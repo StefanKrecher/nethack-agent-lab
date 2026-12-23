@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 686,
+  "sequence": 687,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T05:50:03.465Z",
-  "checkpointed_at": "2026-12-23T05:50:03.465Z",
-  "base_revision": "8ffea1544fcc3428c1f38d4754df600bbd7f18c3",
+  "observed_at": "2026-12-23T05:53:41.479Z",
+  "checkpointed_at": "2026-12-23T05:53:41.479Z",
+  "base_revision": "692a91d9488e6fdf4268611b28551abea5358e00",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 25202,
+    "turn": 25237,
     "x": 55,
-    "y": 9
+    "y": 12
   },
   "stats": {
     "hp": 191,
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T25237 armor and rings inventory exact U GDSM and s +0 shield of reflection both worn; p/f both uncursed and worn, B uncursed off; x main bag exact uncursed after T25234 malignant aura. F blessed Orb (0:5) direct. No adverse status except Lev.",
     "Combat proof T25190–91 black dragon disintegration blast hit hero and reflected from shield; ray disintegrated gray dragon behind black. No loss of HP or armor. Do not equate reflection with disintegration intrinsic until corpse consumed safely.",
     "Direct combat proof T25006, T25013: orange dragon sleep-gas blast hit hero and exact 'But it reflects from your shield!' No sleep or damage. Reflection is observed functional, MR source-backed from worn U.",
     "T24762 f uncursed ring regeneration on left, p teleport control still right; B removed retained. D25 psychic blasts from unseen mind flayer, lowest observed183/191 then regenerated. At T24900 full191, MR+reflect active, no adverse status. B not worn, don't assume polycontrol.",
@@ -79,7 +80,7 @@
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
   "status_effects": [
-    "Lev (uncursed potion consumed T25174; actual duration unknown, source 11–150 turns; avoid stopping on trapdoors)"
+    "Lev (uncursed potion consumed T25174; actual duration still active at T25237, max ~T25324; DO NOT step on trapdoor after min timer)"
   ],
   "inventory": [
     {
@@ -1045,7 +1046,7 @@
       "identity": "unicorn horn",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T14597 confirmed gray unicorn slain; T14600 directly picked up horn. BUC unknown; source 3.6.7 cursed horn can cause adverse symptoms so safe test/altar before emergency use; do not assume guaranteed cure. | T14788 exact 'Nothing happens' no adverse. mon.c make_corpse and mkobj.c TOOL_CLASS guarantee default noncursed fresh horn at generation; no subsequent curse event observed. apply.c uncursed horn can restore 0–3 troubles per use, repeated checks needed. | T15539/15585 actual Conf cured, T15584 no effect on first try; T15616 restored Dx17→18, T15617 exact sight restoration (rotten-food blindness). | T17158 exact altar uncursed."
+      "notes": "T14597 confirmed gray unicorn slain; T14600 directly picked up horn. BUC unknown; source 3.6.7 cursed horn can cause adverse symptoms so safe test/altar before emergency use; do not assume guaranteed cure. | T14788 exact 'Nothing happens' no adverse. mon.c make_corpse and mkobj.c TOOL_CLASS guarantee default noncursed fresh horn at generation; no subsequent curse event observed. apply.c uncursed horn can restore 0–3 troubles per use, repeated checks needed. | T15539/15585 actual Conf cured, T15584 no effect on first try; T15616 restored Dx17→18, T15617 exact sight restoration (rotten-food blindness). | T17158 exact altar uncursed. T25237 after actual malignant aura, visible h +0 horn (uncursed not displayed, BUC uncertain versus earlier uncursed); reverify before emergency if possible."
     },
     {
       "letter": null,
@@ -1866,7 +1867,7 @@
       "buc": "cursed by fixed medusa-1 source generation; no altar confirmation",
       "enchantment": 0,
       "wear": "worn",
-      "notes": "T24744 exact polished silver shield from Perseus; T24745 picked, T24747 direct worn, source objects.c REFLECTING. Accept expected cursed lock as long-term high-value protection; remove curse when available. AC−6, unencumbered."
+      "notes": "T24744 exact polished silver shield from Perseus; T24745 picked, T24747 direct worn, source objects.c REFLECTING. Accept expected cursed lock as long-term high-value protection; remove curse when available. AC−6, unencumbered. T25237 direct formal identified inventory '+0 shield of reflection (being worn)' after combat reflection. BUC source cursed but still not formally known."
     },
     {
       "letter": null,
@@ -2068,6 +2069,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "Southern guard: G2 from verified scare anchor55,12, door55,13 trap checked, unlocked, opened. Exact green dragon55,13 and yellow55,15; green four checked strikes T25210 killed; yellow six checked attacks at staggered approaches, T25226 killed, both no damage. L invisible adjacent56,12 exact telepathy, force fight hit then vanished (not kill); q off. All four original castle storeroom dragons now killed (gray reflected disintegration, black shuriken, green/yellow sword). South alcove55,15 doors east and west checked/unlocked/opened T25232–34; east gems; west armor inspected no torso upgrade or speed boots: iron shoes, ring mails, visored helmet (unknown avoid), scale/banded/plate/splint/leather, ordinary helmet. No pickup due Lev. L cast at hero T25233 'malignant aura' item curse possible, returned scroll55,12 T25237. Direct I inventory: x UNCursed BoH 33 items, F blessed (0:5), I uncursed key, q uncursed towel, T blessed lamp lit; h +0 unicorn horn BUC prefix absent (uncertain), f and p uncursed worn, U greased+0 GDSM worn, s +0 shield of reflection formally identified worn, gear otherwise preserved. Full191 Lev still. Scare scroll on ground. No wish reached, no loot from storerooms acquired.",
     "T25174 n uncursed levitation drunk exact Lev. Dry rear door64,12 entered, trap doors63/60/56 triggered but 'You don't fall in'; stepped off each, full191. At55,12 exact hidden doors north/south; north55,11 trap checked negative, unlocked. L teleport adjacent, cold harmless MR weaken resisted, r sixth directional east T25184 cleared east but L came west immediately. T25185 dropped Z VAS CORP BET MANI on safe floor55,12; T25186 L explicitly fled, sword attack east hit L, it vanished (NOT killed). North door opened T25187, exact black dragon55,10 / gray dragon55,9, black fled and occupied door55,11. Four controlled sword blows T25188–91; black disintegration reflected by shield, ray hit black and disintegrated gray dragon, hero full191. Q shuriken north T25192 killed black, levitation recoil against wall south1HP then regen full, corpse55,10. Invisible arch lich north55,11 exact telepathy T25193, q restored sight, summoned elf-lord56,12; F north hit invisible L without leaving scroll, elf-lord fled and magic missile missed. Second F attack thin air, L departed; no kill. Entered alcove via55,11→55,10→55,9 T25198. Doors east56,9 and west54,9 both checked untrapped/key unlocked/opened T25199–25202; east room weapons, west food. Full191, Lev still active. Source four rooms distinct → other two armor/gems. No wish reached; no additional loot collected due Lev.",
     "T25162 r directed north at L72,16 fifth verified use, faded former ward (hypocrite), L relocated. North east corridor72,16→72,13 dead-end, Y north fifth verified use opened x72,12 T25165, advanced72,12→72,11→71,10, actual eastern courtyard dry and moat border. Arch-lich jumped adjacent72,10 T25166, cold touch harmless, attempted weaken resisted ('momentarily weakened'). Rapid verified dry moves70,10→69,11→68,12→67,12→66,12→65,12 T25171 full191. Actual Castle rear door64,12: #untrap T25172 no traps, locked, I key actual success, open T25173. Source castle.des confirms door offset (+8,+4) and immediately inside trapdoor x63,12; no step into it. Visible x62,12 floor; progress to actual Castle back entrance, no wish. F cooldown. L remained warning5 near eastern approach behind; no immediate visible enemy.",
     "T25156 lamp ON, F positive28 prompt accepted T25157: exact 'You arrive at the Valley of the Dead'. Arrival68,20 full191. Source gehennom.des branch at local66,17 offset +2,+2; #terrain b known map directly proved hidden up68,19 (red gem over it). One north T25158 reached up, no damage. Immediate up T25159 actual D27 eastern maze72,17 via castle up arrival region, max depth28 (Valley only; no exploration, no item gain). Dust Elbereth exact T25160, q scout exact arch lich L72,16 north, minotaur H74,13 and unidentified H76,17 separated wall (q off T25161). East geometry x71..73 corridor y14..20, warning4 near east. Full191. Rear approach not yet traversed.",
@@ -2818,7 +2820,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D27 inside Castle northeastern dragon alcove55,9, full191/191 AC−6 HP, Lev active since uncursed n T25174 (possible expiration anytime; no trapdoor without active Lev or verified jump). Exact dry route to protected scare scroll55,12 via55,10/11. North guard black dragon killed T25192 (corpse55,10, fresh ~10 turns, not eaten; gray dragon disintegrated by reflected breath, no corpse). Q last shuriken spent, recover only when safe and grounded. L invisible arch lich has not died, telepathy exact north55,11 T25193, hit once after q off then 'attack thin air'; may return/summon. Scare scroll on safe square55,12, direct L, black dragon and elf-lord flee; attacks from scroll did not erase it, unlike Elbereth. Remains on floor, do NOT repick. Northeast east storeroom weapons ')' actual, west room food '%' actual; no need to enter blindly. Southern two rooms therefore armor and gems by source shuffled one each; return safe scroll, check south door trap, unlock/open; exact identify dragons before combat, use scroll anchored tactics and source resistance; seek armor upgrade boots/helm/gloves/protection and possible useful food. No voluntary doorway leaving if L adjacent, stop if summons. Black corpse can yield disintegration intrinsic after safe completion (source eat.c), but Lev blocks eating from floor, freshness uncertain if >30–50 turns, and eating long while monsters nearby not allowed; do not risk death for redundancy or claim acquired. Avoid food pickup if Lev active. Castle tower access still requires north/south hallway via throne side, source route not yet safely observed. Traps x63,60,56,52,48 y12; three explicitly passed with Lev. F cooldown T25157; r and Y remaining unknown; no self teleport. T ON q OFF.",
+  "next_action": "D27 Castle interior safe dry corridor55,12 on ground scroll VAS CORP BET MANI (Scare Monster confirmed effect). HP191/191 AC−6 MR+reflection formally worn, f regen/p control uncursed, x bag now directly verified uncursed after malignant aura T25234, horn BUC possibly unknown due curse. Lev still active T25237, consumed n T25174, no safe minimum remaining; do NOT voluntarily cross trapdoors x52/48 while Lev may expire. Purposeful checked wait on confirmed scare scroll until Lev ends (source POT_LEVITATION 11–150 turns, worst T25324). T ON, q OFF, four dragons eliminated; all four storerooms opened and armor mediocre (visored helmet unidentified avoid alignment risk, no speed boots), food west north, weapons east north, gems east south, no useful armor upgrade. Xorn last51,13, warning3 etc, no adjacent actual hostile, invisible arch lich still alive and may summon, can force-fight exact adjacent identified on scroll; no blind move. Once ground, plan jump across known trapdoors x52/48 y12 with exact dry landing and no unseen blockers; then check actual door46,12 source throne room east entrance, use controlled safe position, never enter dense garrison blindly. Alternative F levelport after cooldown if trapped (last T25157). No wishing wand yet. Stay unencumbered; if hunger use safe bag rations now x uncursed. Black corpse north55,10 at T25192 now age45+, likely too old, no corpse-eating claim. Yellow/green corpses at55,13 not eaten; poison already, acid resistance temporary? no need. Avoid further unproductive stat changes.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5893,6 +5895,12 @@
       "observed_at": "2026-12-23T05:50:03.465Z",
       "turn": 25202,
       "summary": "Castle actual rear entrance and inner hallway trapdoors63/60/56 crossed safely on verified Lev; scare scroll anchor55,12 validated against arch lich and dragons. Black dragon killed; reflected disintegration destroyed gray. Opened northeastern food and weapons storerooms. HP191/191, Lev active, player55,9."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T05:53:41.479Z",
+      "turn": 25237,
+      "summary": "Green dragon killed T25210, yellow T25226 without loss, all four guards eliminated. Opened southern gem/armor storerooms, visible mediocre gear. T25234 curse aura, direct T25237 bag still uncursed, f/p both uncursed worn and U/s worn, HP191. Safe scroll55,12 Lev still."
     }
   ],
   "model_metadata": {
