@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 695,
+  "sequence": 696,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T06:38:55.427Z",
-  "checkpointed_at": "2026-12-23T06:38:55.427Z",
-  "base_revision": "137a7a7bff7ad7810190e256a2b095ef8b919423",
+  "status": "paused",
+  "observed_at": "2026-12-23T06:46:58.236Z",
+  "checkpointed_at": "2026-12-23T06:46:58.236Z",
+  "base_revision": "dfbc6f88ea8037192db220d126f2fb4d496bdac1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 25430,
+    "turn": 25469,
     "x": 72,
     "y": 19
   },
   "stats": {
-    "hp": 178,
+    "hp": 53,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T25467–69 prayer Tyr well-pleased, temporary invulnerability direct but no cure or heal; no repeat prayer. T25469 current HP53 Blind, previous ward invalid.",
     "T25410 actual temporary faster from uncursed potion speed; T25422 disintegration actually reflected again, no harm. T25430 exact dust Elbereth at72,19 after successful south movement.",
     "T25372 direct armor blessed +0 jumping boots, cursed m gauntlets, +0 reflection shield and greased +0 GDSM worn, f uncursed regen, p cursed teleport control still worn. T25393 engraved exact Elbereth72,5 verified; source excludes minotaurs/humans, no immunity to ranged potions/boulders.",
     "T25350 actual horn cures Conf; T25361 normalized hunger after rotten food loss of consciousness resolved. No Slimed after MR0 cancelled green slime. T25361 actual ward repels storm giant, unicorn, U; not enemy minotaur, elves. HP185/191, direct no impairments.",
@@ -84,7 +85,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Blind (persistent gas/illumination; telepathy actually shows local and map-wide monsters)"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -1756,7 +1759,8 @@
       "identity": null,
       "buc": null,
       "quantity": 0,
-      "notes": "T23999 exact pickup21,10; + glyph book not door; no read, low Int9. | T24044 exact safely stowed in x bag; not exterior."
+      "notes": "T23999 exact pickup21,10; + glyph book not door; no read, low Int9. | T24044 exact safely stowed in x bag; not exterior. | T25469 exact 'The wand is too worn out to engrave' after eight prior verified uses.",
+      "charges": 0
     },
     {
       "letter": null,
@@ -1885,9 +1889,9 @@
       "letter": "J",
       "identity": "wand of polymorph",
       "quantity": 1,
-      "buc": "uncursed at T25347",
-      "charges": null,
-      "notes": "T25294 storm giant→glass golem, T25312 guardian naga→barrow wight, T25352 minotaur→monkey and sasquatch→Elvenking, T25356 second minotaur→white unicorn. Four verified uses, no charge count. Ray affects floor items, transformed scare scroll NR9, possible fire scroll transformed after minotaur2. Do not self-zap unless purpose and polycontrol verified. | T25392 fifth use transformed third minotaur→red naga. Remaining unknown. | T25424 sixth confirmed use south, disenchanter→baby yellow dragon, barbed devil→woodchuck. Both killed."
+      "buc": "cursed",
+      "charges": 0,
+      "notes": "T25294 storm giant→glass golem, T25312 guardian naga→barrow wight, T25352 minotaur→monkey and sasquatch→Elvenking, T25356 second minotaur→white unicorn. Four verified uses, no charge count. Ray affects floor items, transformed scare scroll NR9, possible fire scroll transformed after minotaur2. Do not self-zap unless purpose and polycontrol verified. | T25392 fifth use transformed third minotaur→red naga. Remaining unknown. | T25424 sixth confirmed use south, disenchanter→baby yellow dragon, barbed devil→woodchuck. Both killed. | T25461 Nothing happens, direct T25463 cursed. Exhausted."
     },
     {
       "letter": null,
@@ -2498,6 +2502,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "CRITICAL T25469 HP53 surrounded and Blind; no verified ward, current damage27–50 each turn. No speculative inventory use/engraving/attack. Prayer just used, F extended 4 times, J/Y/r empty. Save preserved alive, urgent recovery research needed.",
     "T25406 gas cloud repeatedly blinded despite poison resistance; ward less safe as blind monsters cannot fear ordinary Elbereth. T25409 leave cloud after adjacent path observed to sight restored. Large gremlin swarm on telepathy, do not linger in summoning area unnecessarily.",
     "T25391 third minotaur summoned/followed on ward; J fifth observed use changed it to red naga, Y saved durable ward after dust misspelling. L summoning persists even exterior; avoid waiting unassessed. T25389 white potion monster speed observed; exact two uncursed in bag previously, source-backed temporary speed preparation. m/p cursed, remove curse priority.",
     "T25347–61 L summons green slime, two minotaurs, U etc even in northeastern maze; dust Elbereth is not enough against minotaur/humans. Use source-backed cancellation on green slime (MR0, active AD_SLIM needs uncancelled; never blindly swing), J polymorph on minotaurs, monitor curses/charges. Avoid treating protected waiting as fully safe.",
@@ -2802,6 +2807,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "T25469 emergency: no currently verified immediately reliable escape. Native save actual (not user pause), no turn loss. Need evaluate source and exact possibly only-t1 action. Don't blindly resume or start new attempt.",
     "T25430 south exterior maze ward72,19 reached; F ignored third time T25408 (cooldown extended). Use later readiness only. Castle Can_fall_thru true even bottom; trap.c find_hell sends to Valley but unknown landing, no voluntary fall without G3/G7 alternative evaluation.",
     "T25393 exact durable ward x72,5 at native save. Y eight known uses total, no reliance. J five total unknown. White potion speed now source-backed emergency option in bag, needs extraction and verify.",
     "T25327 north exterior maze boundary blocked (wall glows then fades). F ignored T25345, cumulative extended cooldown. Need wait in individually verified safe location, no local teleport on Castle. Direct travel x73,4 outside Maze to D27 courtyard established, native save available.",
@@ -2857,7 +2863,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T25430 D27 southeast outer maze72,19, HP178/191, AC−4, natural dwarf; no status impairment; unencumbered, normal hunger. New dust Elbereth exact direct readback in safe geometric corner; no adjacent hostile visible. T lantern ON, q off. F ignored third time T25408 during gas emergency, source cooldown extended again. Last successful T25157; elapsed273, three failures add 3d10 each, prefer wait in individually verified refuge to materially later T25470–25500 before invoking F, or only actual emergency. T25409 bag exact TWO uncursed potions of speed formally identified, one extracted t and quaffed T25410 'You are suddenly moving faster'; second remains bagged; temporary very fast, duration unknown. Escaped north summon/gas cycle via south corridor 72,6→7→8→9→10→13→15→16→19. Couatl/gremlins/zruty/invisible attacker/storm giant killed; J sixth verified use T25424 transformed disenchanter→baby yellow dragon and barbed devil→woodchuck, both killed later. d exact (0:1) still untouched, reserve for green slime or another critical threat; J unknown remaining; Y eight, r empty. T25406/08 blindness from gas despite poison resist, telepathy showed very crowded level. Moved south one verified clear step and sight restored T25409. Do not head toward courtyard unless safe path (north L remains). If F fails despite later cooldown, seek alternative via deliberate known trap to Valley only under G3/G7 with prior Valley map and alternative retreat; source Can_fall_thru on Castle and find_hell Valley, Can_dig_down false. Need prepare earlier levels and alternate Castle approach. No wishing wand yet. Ward at72,19 exact not immunity to minotaurs/humans, near gold72,20 irrelevant. Watch incoming L from north/demons/U; use horn after Conf, never issue directional input while Conf.",
+  "next_action": "CRITICAL native save T25469 exact EU Ensslin nh367-hdf Attempt24 D27 southeast outer Maze72,19 HP53/191 AC−4 XL16 natural dwarf, Blind no Conf/encumbrance/hunger, T lantern ON, towel q OFF. DO NOT resume movement or make speculative commands without recovery plan; save r confirmed. Last terminal telepathy: north72,18 umber hulk; east73,19 clear underlying previously dug floor (not verified visible now), x74,19 gremlin, south72,20 gremlin, southeast73,20 Elvenking, x74,20 unknown warning4, x73,18 unicorn, adjacent invisible arch lich/wings etc, all can act and combined observed damage27–50/turn. Exact dust ward was damaged/failed; no proven active protection. Prayer T25467–69 well-pleased + monsters pulled back, NO actual HP restoration/cure; timeout renewed and pray again NOT safe. J polymorph now exhausted at T25461 (Nothing happens) and cursed inventory T25463; Y digging exhausted exact 'The wand is too worn out to engrave' T25469; r teleport exhausted, Castle no local teleport, l lightning attempted engraving did NOT produce verified inscription (blind afterward, uncertain charge; don't assume working), L magic missile unknown charges, d cancellation exact0:1 but cannot cancel physical attacks across all enemies. F Orb last success T25157, four ignored T25284/T25345/T25408/T25460 (age extended), next attempt now T25469 is too early likely, no long wait under attack. Current potion speed consumed T25410, one bagged, duration may be active, no known carried healing. Need source-backed emergency option that acts immediately, e.g. verified available tool, alternative path away from current adjacency, or safe gear interaction; research before any action. Native save chosen to protect remaining life, NOT death or new game. No user intervention needed; resume only when recovery decision passes gate or choose highest-confidence last-resort after exhausting alternatives with explicit risks. No restore exploit, no new attempt while alive. Last prayers earlier T19748 then exact T25469. T25459 minotaur summoned and Elvenkings; J failed, three attacks killed minotaur but floor ward degraded; trying ward failed during severe crowd/gas. T25463 HP138, T25465 HP107, T25466 HP80, after prayer T25469 HP53. Reconstruct actual inventory and exact native state without turn consumption. Source code study of possible non-turn options and escape before continuation.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5986,6 +5992,12 @@
       "observed_at": "2026-12-23T06:38:55.427Z",
       "turn": 25430,
       "summary": "T25408 Orb ignored during gas, HP stayed191, sight restored after safe move south T25409. Exact two uncursed speed potions in bag, t one extracted+quaffed T25410. South corridor executed with controlled combat and verified jumps, no fall. J sixth zap transformed disenchanter and barbed devil to weaker creatures, killed both. T25430 x72,19 HP178, exact Elbereth, no adjacent enemy, lamp ON, no impairment."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T06:46:58.236Z",
+      "turn": 25469,
+      "summary": "T25459 new minotaur/fire giant/Elvenkings identified. F ignored T25460 fourth cooldown failure. J Nothing happens T25461, actual exhausted; minotaur killed after three attacks T25463, HP138, dust Elbereth degraded. Gas blinded T25464, colon while blind cost turn (HP107), dust ward attempt failed HP80. T25467–69 emergency prayer actual invulnerability (attacks pull back), Tyr well-pleased but no HP/Blind benefit. Y engrave T25469 exact too worn, combined attacks HP53/191 Blind. Native S/y verified EU Ensslin same Resume, no further turn."
     }
   ],
   "model_metadata": {
