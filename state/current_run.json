@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 637,
+  "sequence": 638,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T03:34:06.779Z",
-  "checkpointed_at": "2026-12-23T03:34:06.779Z",
-  "base_revision": "9bc3de25fe1a91603c7619854258dfa09e93b214",
+  "observed_at": "2026-12-23T03:35:27.530Z",
+  "checkpointed_at": "2026-12-23T03:35:27.530Z",
+  "base_revision": "965c56b0202162fed3900db76bac67acfe38ecd6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom / main D4",
-    "dungeon_level": 4,
+    "branch": "Gnomish Mines / Mines1",
+    "dungeon_level": 5,
     "max_dungeon_level": 26,
-    "turn": 23554,
-    "x": 71,
-    "y": 5
+    "turn": 23585,
+    "x": 34,
+    "y": 14
   },
   "stats": {
     "hp": 191,
@@ -2563,7 +2563,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "D4 ordinary main down71,5, full191. Known Mines branch stair35,7, route via east room exit61,7 and western corridor, inspect armor glyph x46,11 if safe. No immediate threats, goal Mines tools/Minetown acquisitions; avoid peaceful dwarves.",
+  "next_action": "Mines1 actual up34,14, full191. Warning1 x31,12 unknown; distant known trap x17,9, x60,7, x70,7. Goal inspect visible tool '(' x16,5 and ring '=' x7,12, use actual farlook; preserve peaceful inhabitants. Seek pickaxe/mattock or striking; proceed Minetown when justified. Mines down75,12 prior known. G3 arrival confirmed.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5344,6 +5344,12 @@
       "observed_at": "2026-12-23T03:34:06.779Z",
       "turn": 23554,
       "summary": "G1 D5 traversed north room→corridor→central upper route using confirmed open32,7→23,4→18,6→up16,6. No HP loss, new dwarvish cloak farlook39,12 not MR. G3 D4 main arrival at71,5 full191, no immediate hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T03:35:27.530Z",
+      "turn": 23585,
+      "summary": "G1 verified D4 main west route (dwarvish cloak46,12 irrelevant), gecko at Mines entrance killed one hit, full191. G3 D4 branch down35,7→Mines1 D5 up34,14. Actual map shows tool16,5, ring near7,12, warning1 x31,12. No immediate adjacent hostile."
     }
   ],
   "model_metadata": {
