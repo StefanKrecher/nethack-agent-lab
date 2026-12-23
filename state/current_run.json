@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 793,
+  "sequence": 794,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T16:45:44.861Z",
-  "checkpointed_at": "2026-12-23T16:45:44.861Z",
-  "base_revision": "45eb45dd47d1e134d72ab9f42d41decb80b12d95",
+  "observed_at": "2026-12-23T16:48:54.641Z",
+  "checkpointed_at": "2026-12-23T16:48:54.641Z",
+  "base_revision": "620d676d5131163b2124e1c4e31c85ded8767d01",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 28527,
-    "x": 23,
-    "y": 5
+    "turn": 28558,
+    "x": 10,
+    "y": 18
   },
   "stats": {
     "hp": 191,
@@ -33,7 +33,7 @@
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 0,
+    "gold": 189,
     "wisdom": 16,
     "strength": 25,
     "dexterity": 18,
@@ -2184,6 +2184,13 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "D5 hostile lizard slain T28448; exact N fresh corpse pickup T28450, second exterior reserve in addition to uncursed J."
+    },
+    {
+      "letter": "P",
+      "identity": "scroll of identify",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "D7 main SW room (10,18), exact pickup T28558. 3.6.7 read.c SCR_IDENTIFY all BUC safe when nonconfused; cursed identifies one, other BUC may identify multiple. No effect claimed yet."
     }
   ],
   "identified_items": [
@@ -3198,7 +3205,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D7 main Oracle up23,5 durable exact Elbereth. Full191 AC−8. No adjacent threat. D6 traversed known western path; no new loot. D7 objective explore resources uncompleted western/southern rooms (shop? verify), check other available mummy wrappings and known food. K BUC unknown, no wear. F cooldown T28401, test ≥28601 only in safe position. G7 still apply.",
+  "next_action": "D7 SW room 10,18, full191 AC−8, sighted no Conf. G4 read P exact identify is safe for any BUC per 3.6.7 read.c, no curse harm, at least one identification. Choose K mummy wrapping first to enable safe shop access if uncursed; if additional slots select E striking charge, Y teleport charges, Z murky potion, remaining key unknowns. Verify actual result after each choice. Unknown warning elsewhere naga hatchling, no adjacency. Do not rely on new east hidden door11,18 without trap check. Gold189 exterior, bag if needed.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6915,6 +6922,12 @@
       "observed_at": "2026-12-23T16:45:44.861Z",
       "turn": 28527,
       "summary": "D6 safe known corridor from up46,16 via y18 west to rock25,18, 26 rocks left, then 25,17→20,17→17,14→15,10→12,7→20,7→20,5→22,6; no hostile, no HP loss, no item taken. Actual down22,7 T28526→D7 Oracle up23,5 T28527. Exact engraved Elbereth arrival, full191 AC−8 XL16, no impairment. D7 peaceful Oracle and C statues see map, warning1 x19,10 distant. No movement after arrival."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T16:48:54.641Z",
+      "turn": 28558,
+      "summary": "D7 Oracle telepathy exact mountain nymph x18,5, guardian naga hatchling and peaceful Oracle. Full-map object list exact scroll of identify in SW room10,18. New south door23,7 checked no traps/opened; west alternate reached x19,4. Nymph x18,5 isolated across doorway/corner; R dagger and two elven daggers thrown SW, exact killed T28536, all three recovered T28539; no melee or theft. Southward warning unknown persisted under telepathy; exact visible gold golem at16,10, killed two observed sword blows T28545 full191; 189 gold picked T28547. Bag tools actual seven candles only, all preserved. Known SW path reached room; new hidden door11,18 found T28557. Actual P scroll identify T28558 obtained. G4 source read.c confirms safe to read all BUC without Conf, no read yet. Full191 AC−8 normal."
     }
   ],
   "model_metadata": {
