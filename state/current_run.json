@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 795,
+  "sequence": 796,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T16:49:51.346Z",
-  "checkpointed_at": "2026-12-23T16:49:51.346Z",
-  "base_revision": "affa2f594627a8d2097055e2c493d404cf20d215",
+  "observed_at": "2026-12-23T16:52:00.242Z",
+  "checkpointed_at": "2026-12-23T16:52:00.242Z",
+  "base_revision": "bf522cca586321430750daa3e36bbd39c514d335",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 28559,
-    "x": 10,
-    "y": 18
+    "turn": 28607,
+    "x": 50,
+    "y": 5
   },
   "stats": {
     "hp": 191,
@@ -33,7 +33,7 @@
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 189,
+    "gold": 0,
     "wisdom": 16,
     "strength": 25,
     "dexterity": 18,
@@ -3218,7 +3218,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D7 SW room 10,18 full191 AC−8. P ID consumed, V formally uncursed ring of conflict OFF. Actual unknown V seen in identify menu contradicted bag-only observation; chose it because potential direct mobility/ascension kit benefit. Plan source research conflict in Castle/astral, no wear around peaceful or tame. t free action LEFT, p cursed teleport control RIGHT; keep both on until controlled conflict use explicitly justified and p/slots addressed. K mummy wrapping unknown BUC. Explore newly found hidden door11,18 after trap check; preserve safe route. Gold189 exterior and reserve1182 total if bagged.",
+  "next_action": "Ordinary D7 north corridor50,5 full191, no local hostile. G3 F bounded test elapsed206 since T28401. Target positive26 ordinary D26 maze (known up21,17 and down65,6, normal local teleport, c known 0:3 and u2 uncursed, Y unknown charges), priority preparation near Castle rather than direct Castle entry. On failure do not repeat, proceed ordinary D8. G7 still not passed; require cooldown and reliable independent escape, assess drawbridge/jump and conflict. Source mon.c/mhitm.c/eat.c conflict depends on monster cansee, couldsee & BOLT_LIM, resist, first action not guaranteed; food cost every even turn, avoid friendly residents, do not use around lone foes or assume immunity.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6947,6 +6947,12 @@
       "observed_at": "2026-12-23T16:49:51.346Z",
       "turn": 28559,
       "summary": "At full191 and no Conf, read P exact identify. Menu revealed actual exterior wooden ring V (not in bag); high strategic potential, selected first rather than K to resolve ring capability. Actual T28559 'V - an uncursed ring of conflict.' One identification only, consumed scroll; K remains unknown and other items not formally identified. V OFF, retain t and p. No damage; no claim of levitation, wish or ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T16:52:00.242Z",
+      "turn": 28607,
+      "summary": "189 gold safely stowed T28559 (HUD $0). New SW door11,18 no traps then opened T28560, shortcut to corridor12,18. Guardian naga hatchling exact at13,14, three ranged hits then sword kill T28569, full191; all three daggers recovered T28571. No corpse eaten. Return via known west/north corridor, visible mold avoided. Current north corridor50,5 full191 AC−8 XL16, no adjacent foe or adverse status. F T28401 last success, elapsed206 bounded test intended; not yet invoked. G3 target ordinary D26 with known prior exits and conditional actual tele resources, no Castle entry. V conflict OFF, source read of 3.6.7 mon.c/mhitm.c/eat.c verified conditional limited effect."
     }
   ],
   "model_metadata": {
