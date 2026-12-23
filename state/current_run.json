@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 842,
+  "sequence": 843,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:05:07.473Z",
-  "checkpointed_at": "2026-12-23T20:05:07.473Z",
-  "base_revision": "35e72b308135604a250622624b8e8bd7a1dfc1e6",
+  "observed_at": "2026-12-23T20:07:46.367Z",
+  "checkpointed_at": "2026-12-23T20:07:46.367Z",
+  "base_revision": "bf940d774bae3f30d39419dd6b16d21ee214c655",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 30014,
+    "turn": 30018,
     "x": 55,
     "y": 17
   },
@@ -149,13 +149,13 @@
     {
       "letter": "p",
       "identity": "ring of teleport control",
-      "buc": "cursed",
+      "buc": "uncursed",
       "quantity": 1,
       "shop_offer": 113,
       "inferred_base_price": 300,
       "notes": "Exact identify T12182; worn right T12183 and inventory T12184. T12763–64 direct controlled teleport activated by hostile quantum mechanic, exact destination selection (9,16) down staircase, actual arrival same level/target HP83, no harm. Demonstrated control, not ability to initiate voluntary teleport. | T22823 removed right on no-teleport Medusa, kept exterior. | T22890 exact worn right again on maze D26 for Q. | T25372 exact cursed ring still worn right, no assumption of removable.",
       "appearance": "silver ring",
-      "wear": "right hand"
+      "wear": null
     },
     {
       "letter": null,
@@ -1337,10 +1337,10 @@
       "letter": "d",
       "identity": "wand of cancellation",
       "quantity": 1,
-      "buc": "uncursed inferred from full identify absence of blessed/cursed prefix",
+      "buc": "uncursed",
       "charges": 0,
       "recharges": 0,
-      "notes": "T18558 full identify exact wand of cancellation (0:5), external. NEVER put in bag of holding; never self-zap. Source zap.c cancel_monst: targeted monster may resist via MR, otherwise mcan=1; no automatic visibility restoration and no claim guaranteed on demon. Important tactical control. | T25289/T25347 exact (0:2), T25348 successfully directed west at green slime (MR0, source unresistable), two strikes killed no slime; (0:1) inferred, reverify. | T26537 one exact direction zap at water nymph, no resist or effect message; last known charge consumed, cancellation not confirmed. Retain exterior NEVER bag."
+      "notes": "T18558 full identify exact wand of cancellation (0:5), external. NEVER put in bag of holding; never self-zap. Source zap.c cancel_monst: targeted monster may resist via MR, otherwise mcan=1; no automatic visibility restoration and no claim guaranteed on demon. Important tactical control. | T25289/T25347 exact (0:2), T25348 successfully directed west at green slime (MR0, source unresistable), two strikes killed no slime; (0:1) inferred, reverify. | T26537 one exact direction zap at water nymph, no resist or effect message; last known charge consumed, cancellation not confirmed. Retain exterior NEVER bag. | T30018 exact full identify."
     },
     {
       "letter": "f",
@@ -1535,7 +1535,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "charges": 0,
-      "notes": "T22202 extracted from bag; T22203/04 two shots from x41,5, both reached dwarf and second killed; remaining unknown. | T23759/60 altar BUC exactly uncursed. | T25506 exact wand too worn out to engrave, operationally exhausted."
+      "notes": "T22202 extracted from bag; T22203/04 two shots from x41,5, both reached dwarf and second killed; remaining unknown. | T23759/60 altar BUC exactly uncursed. | T25506 exact wand too worn out to engrave, operationally exhausted. | T30018 exact full identify."
     },
     {
       "letter": "n",
@@ -1670,7 +1670,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "charges": 0,
-      "notes": "T22641 actual box selective pickup after trap check; no charge spent or tested. | T23759/60 altar BUC exactly uncursed. | T23911–12 three successful confirmed shots against gelatinous cube, killed. Charge balance unknown, no automatic reliance. | T26533 hit water nymph once; T26534 exact Nothing happens, no remaining charges.",
+      "notes": "T22641 actual box selective pickup after trap check; no charge spent or tested. | T23759/60 altar BUC exactly uncursed. | T23911–12 three successful confirmed shots against gelatinous cube, killed. Charge balance unknown, no automatic reliance. | T26533 hit water nymph once; T26534 exact Nothing happens, no remaining charges. | T30018 exact full identify.",
       "known_charges_spent": 3
     },
     {
@@ -1837,7 +1837,7 @@
       "letter": "U",
       "identity": "gray dragon scale mail",
       "quantity": 1,
-      "buc": null,
+      "buc": "blessed",
       "wear": "worn",
       "notes": "T24328 exact throne wish input blessed greased +2 gray dragon scale mail, actual U greased gray dragon scale mail. BUC/enchantment not yet identified; source 3.6.7 objects.c ANTIMAGIC while worn, AC9, 40wt. Requested +2 cannot be inverted by negative luck in objnam.c, but may be 0; BUC blessing conditional luck. Must verify actual equipment. | T24335 don finished AC−17 then exact T24338 inventory worn greased +0, BUC not exposed. Real MR from 3.6.7 objects.c ANTIMAGIC.",
       "enchantment": 0
@@ -1870,9 +1870,9 @@
       "letter": "r",
       "identity": "wand of teleportation",
       "quantity": 1,
-      "buc": null,
+      "buc": "uncursed",
       "wear": null,
-      "notes": "T24732 direct pickup after killing Q, charges unknown (not a confirmed working escape). Keep exterior, with control p and independent D. T24754–55 self-zap verified working, local controlled teleport exact D26 28,17→up21,17. One charge consumed; remaining charges unknown, source initial 4–8 if fresh. T24938 directional SOUTH at adjacent arch-lich, directly cleared corridor. Second verified charge consumed. Source zap.c/u_teleport_mon permits monster teleport even on noteleport, not self; remaining unknown. T24988 third verified use NW on exact minotaur3,4, teleported away. Remaining unknown. T25010 fourth verified use north removed orange dragon and minotaur simultaneously; standing Elbereth faded with 'hypocrite', no damage; remaining unknown. T25162 fifth use north removed exact arch-lich; ward fades when offensive; remaining unknown. T25184 sixth observed zap east removed L from east but it reappeared west adjacent immediately. No remaining-charge assumption. | T25285 exact Nothing happens; exhausted, no longer escape.",
+      "notes": "T24732 direct pickup after killing Q, charges unknown (not a confirmed working escape). Keep exterior, with control p and independent D. T24754–55 self-zap verified working, local controlled teleport exact D26 28,17→up21,17. One charge consumed; remaining charges unknown, source initial 4–8 if fresh. T24938 directional SOUTH at adjacent arch-lich, directly cleared corridor. Second verified charge consumed. Source zap.c/u_teleport_mon permits monster teleport even on noteleport, not self; remaining unknown. T24988 third verified use NW on exact minotaur3,4, teleported away. Remaining unknown. T25010 fourth verified use north removed orange dragon and minotaur simultaneously; standing Elbereth faded with 'hypocrite', no damage; remaining unknown. T25162 fifth use north removed exact arch-lich; ward fades when offensive; remaining unknown. T25184 sixth observed zap east removed L from east but it reappeared west adjacent immediately. No remaining-charge assumption. | T25285 exact Nothing happens; exhausted, no longer escape. | T30018 exact full identify.",
       "charges": 0
     },
     {
@@ -1977,9 +1977,9 @@
       "letter": "c",
       "identity": "wand of teleportation",
       "quantity": 1,
-      "buc": "uncursed (fully identified, ordinary prefix suppressed)",
-      "notes": "Actual newly picked from Grey-elf D13 T26665, separate from exhausted r; exact charges unknown and no test expended; keep exterior for emergency, likely charged but not verified. | T26677 successful south zap from D13(26,10), exact cockatrice vanished from (26,12), actual safe corridor transit proves working. One charge consumed; remaining count unknown. | T26832 controlled self-teleport from22,11 to46,9 successful, two total verified charges used, remaining unknown. | T26938 third verified successful charge c self teleport D19(28,19)→exact down21,6, cave known. Remaining unknown. | T27425 formal throne insight actual c wand of teleportation (0:3), four verified uses consumed; 3 charges now confirmed usable (unless changed). | T29639 one charge used from exact (0:3), inferred 0:2, successful visible south-line relocation. | T29745 actual successful second use (east) relocated R and several soldiers; R reappeared west, approaching. Inferred 1 remaining from prior formal0:3, not newly identified. | T29790 direct inventory formally shows (0:1), exact remaining1.",
-      "charges": "0:1",
+      "buc": "uncursed",
+      "notes": "Actual newly picked from Grey-elf D13 T26665, separate from exhausted r; exact charges unknown and no test expended; keep exterior for emergency, likely charged but not verified. | T26677 successful south zap from D13(26,10), exact cockatrice vanished from (26,12), actual safe corridor transit proves working. One charge consumed; remaining count unknown. | T26832 controlled self-teleport from22,11 to46,9 successful, two total verified charges used, remaining unknown. | T26938 third verified successful charge c self teleport D19(28,19)→exact down21,6, cave known. Remaining unknown. | T27425 formal throne insight actual c wand of teleportation (0:3), four verified uses consumed; 3 charges now confirmed usable (unless changed). | T29639 one charge used from exact (0:3), inferred 0:2, successful visible south-line relocation. | T29745 actual successful second use (east) relocated R and several soldiers; R reappeared west, approaching. Inferred 1 remaining from prior formal0:3, not newly identified. | T29790 direct inventory formally shows (0:1), exact remaining1. | T30018 exact full identify.",
+      "charges": 1,
       "known_charges_spent": 2
     },
     {
@@ -2060,7 +2060,8 @@
       "identity": "wand of striking",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "D16 Mordor orc drop T27675; observed exact identity, charges unknown, NOT opening wand; no guaranteed use. | T28355–56 exact altar and pickup E uncursed, charges unknown. | T29657 one live charge spent east destroying Castle gate; remaining charges unknown."
+      "notes": "D16 Mordor orc drop T27675; observed exact identity, charges unknown, NOT opening wand; no guaranteed use. | T28355–56 exact altar and pickup E uncursed, charges unknown. | T29657 one live charge spent east destroying Castle gate; remaining charges unknown. | T30018 exact full identify.",
+      "charges": 4
     },
     {
       "letter": "H",
@@ -2116,8 +2117,9 @@
       "identity": "wand of teleportation",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "D21 Xorn killed in wall26,7; exact farlook teleportation wand embedded in stone. Pickaxe excavated tile, reacquired Excalibur, rebagged pickaxe, actual Y pickup T28136. Xorn no observed zap, charges unknown, not guaranteed. | T28343 altar, T28344 exact uncursed Y retrieved, charges unknown. | T28635 self-zap s, exact controlled local teleport to sole < selected by glyph, T28636 actual up21,17. One working charge spent, remaining unknown, not guaranteed. | T29667 second successful observed charge use: east monster relocation in Castle; remaining unknown.",
-      "known_charges_spent": 2
+      "notes": "D21 Xorn killed in wall26,7; exact farlook teleportation wand embedded in stone. Pickaxe excavated tile, reacquired Excalibur, rebagged pickaxe, actual Y pickup T28136. Xorn no observed zap, charges unknown, not guaranteed. | T28343 altar, T28344 exact uncursed Y retrieved, charges unknown. | T28635 self-zap s, exact controlled local teleport to sole < selected by glyph, T28636 actual up21,17. One working charge spent, remaining unknown, not guaranteed. | T29667 second successful observed charge use: east monster relocation in Castle; remaining unknown. | T30018 exact full identify.",
+      "known_charges_spent": 2,
+      "charges": 1
     },
     {
       "letter": null,
@@ -2263,23 +2265,25 @@
       "letter": "o",
       "identity": "wand of striking",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "location": "inventory",
-      "notes": "T29712 from soldier pile, exact pickup; charges unknown, no test."
+      "notes": "T29712 from soldier pile, exact pickup; charges unknown, no test. | T30018 exact full identify.",
+      "charges": 0
     },
     {
       "letter": "A",
       "identity": "wand of fire",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "location": "inventory",
-      "notes": "T29720 from soldier killed after observed live fire zap; charge unknown, do not claim spare charge."
+      "notes": "T29720 from soldier killed after observed live fire zap; charge unknown, do not claim spare charge. | T30018 exact full identify.",
+      "charges": 7
     },
     {
       "letter": "C",
-      "identity": "sapphire ring",
+      "identity": "ring of invisibility",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "location": "inventory",
       "notes": "T29725 exact pickup from demilich, unknown identity, not worn."
     },
@@ -2304,12 +2308,12 @@
       "letter": "n",
       "identity": "wand of death",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "location": "inventory",
       "wear": null,
-      "charges": null,
+      "charges": 4,
       "enchantment": null,
-      "notes": "T29862 exact n pickup; previous two uses by soldier, BUC and remaining charges unknown, G4 no blind use."
+      "notes": "T29862 exact n pickup; previous two uses by soldier, BUC and remaining charges unknown, G4 no blind use. | T30018 exact full identify."
     },
     {
       "letter": "K",
@@ -2321,7 +2325,7 @@
       "wear": null,
       "charges": 3,
       "enchantment": null,
-      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again."
+      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again. | T30018 exact full identify."
     },
     {
       "letter": "e",
@@ -2356,7 +2360,7 @@
       "wear": "feet",
       "charges": null,
       "enchantment": 2,
-      "notes": "T30006 wish 'blessed fireproof +2 speed boots' yielded M snow boots, blessed altar T30007–08, removed j T30010, worn M T30012 actual speed up a bit more, exact blessed+2 speed boots and AC−10. Fireproof request not directly ID verified."
+      "notes": "T30006 wish 'blessed fireproof +2 speed boots' yielded M snow boots, blessed altar T30007–08, removed j T30010, worn M T30012 actual speed up a bit more, exact blessed+2 speed boots and AC−10. Fireproof request not directly ID verified. | T30018 exact blessed fireproof+2."
     },
     {
       "letter": "P",
@@ -2365,9 +2369,9 @@
       "buc": "blessed",
       "location": "inventory",
       "wear": null,
-      "charges": null,
+      "charges": 25,
       "enchantment": null,
-      "notes": "T30012 third wish, exact P magic marker, amber altar and blessed pickup T30013. New factory marker30–99 source; separate from depleted marker in bag."
+      "notes": "T30012 third wish, exact P magic marker, amber altar and blessed pickup T30013. New factory marker30–99 source; separate from depleted marker in bag. | T30018 exact full identify."
     }
   ],
   "identified_items": [
@@ -3387,7 +3391,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T30014 exact blessed N charging consumed and K 'glows blue for a moment' confirming source read.c recharge to limit3, recharge count1. NEVER recharge K again. Three charges available, plus possible final wrest at zero later (no repeated pointless attempt until ready). Before next wishes, use P new blessed magic marker with existing blank scrolls from x; G4 verified true marker and factory minimum30, known remove curse cost8–15, identify7–13; one of each guaranteed from initial30, BUC result from blessed pen/paper. Free cursed p ring and identify high-priority items. G6 equip t/free action and M speed boots, retain j. Next use remaining wishes for exact capability gaps (levitation, life saving/MC, defenses) after ID, no duplicate MR/reflection. Neutral altar priest peaceful no prayer/sacrifice. HP191 AC−10.",
+  "next_action": "T30018 exact full-identify triumph: K uncursed wish(1:3), n death(0:4), A fire(0:7), E striking(0:4), c/Y teleport each(0:1), l/L/o/r/d empty. P blessed marker(0:25); C ring invisibility redundant, p uncursed TC removed from right, t free action left, M blessed fireproof+2 speed boots, U blessed greased+0 GDSM. Q/R/S/T consumed; three blank scrolls used, one failed by name because remove curse only CALLED, then XOR OTA label succeeded; use direct discoveries and description if called. G4/G6 next wish 'blessed ring of levitation' for Planes and safe water/air mobility, no existing source; wear only where needed and remove on dry stable terrain; p freed so independent free action + levitation possible. Then 'blessed amulet of life saving' insurance and 'blessed fireproof +2 cloak of protection' MC3 and AC (source objects.c) unless new facts change. Use P remaining ink to write known scrolls using new blank source (shop/dip water on low-value scroll); consider actual genocide h not blessed due dwarf race; master mind flayer risk Int9. Never recharge K again. Priest peaceful, conflict off, HP full. Remaining two verified charged teleport wands independent on standard levels. Orb cooldown T29895.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7398,6 +7402,12 @@
       "observed_at": "2026-12-23T20:05:07.473Z",
       "turn": 30014,
       "summary": "N read T30013 exact 'This is a charging scroll', charge item prompt K selected after verified prior preflight; T30014 'Your wand of wishing glows blue for a moment.' Source read.c lim3, recharge1. Full191. Three wishes guaranteed available, no second recharge."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:07:46.367Z",
+      "turn": 30018,
+      "summary": "Extracted Q2 blessed/R1 uncursed blank rolls. Remove curse by-name failed, game discoveries lists scroll CALLED remove curse (XOR OTA), source write.c requires actual discovered name or known label; second by label XOR OTA success blessed S, read helping message, p removed exact uncursed. P wrote blessed identify T, read yielded full exterior identify. Exact K1:3 n0:4 A0:7 E0:4 c/Y0:1, d/l/L/o/r0:0, P0:25, C invis, M blessed fireproof+2, U blessed greased+0, p uncursed off; x30 items. HP191 AC−10."
     }
   ],
   "model_metadata": {
