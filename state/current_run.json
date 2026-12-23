@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 603,
+  "sequence": 604,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T02:11:11.740Z",
-  "checkpointed_at": "2026-12-23T02:11:11.740Z",
-  "base_revision": "252a7eac467beb635cc0eb8869d60bc2c05b3bab",
+  "observed_at": "2026-12-23T02:11:50.025Z",
+  "checkpointed_at": "2026-12-23T02:11:50.025Z",
+  "base_revision": "cea50f51191d0574b5d4ca770e3b23c99159966f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 21,
-    "max_dungeon_level": 21,
-    "turn": 22558,
-    "x": 72,
-    "y": 8
+    "branch": "Dungeons of Doom / unclassified level",
+    "dungeon_level": 22,
+    "max_dungeon_level": 22,
+    "turn": 22559,
+    "x": 70,
+    "y": 6
   },
   "stats": {
     "hp": 42,
@@ -1829,6 +1829,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T22559 new D22 arrival at (70,6) g, exact previous fly-down message and acknowledged pagination, full form HP42/42, Blind Fly. X x68,6 two squares west, W x51,7, u x17,7, @x69,15, no terrain yet visible due towel. Actual level type UNKNOWN; do not infer Medusa from depth; investigate at current point first. Known fallback D21 down72,8 exact ward.",
     "T22558 exact winged gargoyle reroll of same form J T22557: 42/42 AC−10 HD9 Fly; source stone resistance/flight/M1_BREATHLESS amphibious, no newman, at dry D21 x72,8. Inventory directly checked T22556: Excalibur in claw, helm/gloves/boots/shield worn, torso r/E/w intact off, B/p rings on claws. Exact Elbereth and staircase down at T22558 before q donned; q on, Blind Fly. Telepathy xorn distant x48,6 (not adjacent), n distant west, stationary spotted jelly x72,6 warned. G7 preflight limited to arrival; not actual known Medusa layout until observation.",
     "T22556 exact winged gargoyle form on dry D21(72,8), HUD 31/31 form HP HD9 AC−10 Fly, underlying dwarf XL16 HP191 before poly. Second J wand extracted T22555, self-zap controlled exact winged gargoyle T22556 successful. Worn helm/gloves/shield/boots/weapon were retained as far as no loss message (verify inventory). E/r/w not worn, intact exterior. No hunger/encumbrance. Stationary spotted jelly72,6 avoided. Source threshold proposed ≥40 form HP, actual31 below. G7 still not entered.",
     "T22554 D21(72,8) dry ordinary stair. Removed E oilskin and r mithril BEFORE self-poly T22551–52, no destruction, f regen removed B polycontrol left worn; p right remains. Exact t(0:1) self-zap and prompt entered 'winged gargoyle', actual 'You feel like a new dwarf!' New Human roll, still dwarf Valkyrie, XL14→16, HP148→191max, Pw37→51max, Co18→19 Ch9→11, AC2, full HP. NOT flying, no Stone_resistance confirmed, t0 by one charge. G7 remains blocked. Only other poly wand in x charges/BUC unknown.",
@@ -2483,7 +2484,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "G3/G7 bounded arrival reconnaissance ONLY from exact D21 down72,8. Actual winged gargoyle 42/42, AC−10, flight, source stone resistance + amphibious; q towel worn redundant gaze defense, p teleport control/B poly control worn, underlying 191HP dwarf dry fallback. All four source Medusa layouts initial up stair on dry land; direct reversible stairs plus flight mobility, no movement beyond arrival until actual layout and foes verified. If Titan/spellcaster or unsafe, ascend immediately. No water crossing until G7 route/escape assessed; Orb cooldown unverified, n BUC unknown not counted, D scroll local conditional only. Verify position g (possible multiple g), status and actual prompt after one stair command; no auto-rest.",
+  "next_action": "Actual new D22 landing as winged gargoyle (70,6), Blind Fly, 42/42, AC−10. X(68,6) distance2 MUST identify before turn, @69,15 distant, W51,7/u17,7. Verify actual current staircase with :, then telepathic farlook X/@ from actual hero glyph. If unsafe retreat D21; if ordinary and no gaze danger, remove q safely; if Medusa use source and current form, check actual layout before leaving stairs. No move or rest until arrival gate.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5060,6 +5061,12 @@
       "observed_at": "2026-12-23T02:11:11.740Z",
       "turn": 22558,
       "summary": "G4/G6 one bounded reroll on dry tile for predeclared ≥40 HP safety, actual 42/42 and Fly, intact gear, no more self-poly planned. G0 parser adapted to g hero and exact : down72,8. G3/G7 arrival-only proposal: source medusa.des four dry entry stairs, some threats including titan variant2; form has flight for lateral evasion, breathless amphibious vs drowning, stone resistance + q blindness, full42 form HP/AC−10 and underlying191HP, high damage weapon, food and horn, retreat via exact known up after arrival. Local D scroll unknown BUC only conditional on ordinary levels, n levitation BUC unknown/cursed only one turn, J charges unknown, Orb cooldown not assumed; flight on verified terrain and immediate known staircase are escape options. Abort on unsafe landing; no water or significant progression on unobserved layout. CI before any input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T02:11:50.025Z",
+      "turn": 22559,
+      "summary": "G3/G7 arrival reconnaissance only, actual 'You fly down the stairs.--More--' and after exact acknowledgement Dlvl22, 42/42, Fly Blind, form ongoing. X distance2 requires G2; no further gameplay input before CP CI."
     }
   ],
   "model_metadata": {
