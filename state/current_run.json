@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 570,
+  "sequence": 571,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T00:45:31.227Z",
-  "checkpointed_at": "2026-12-23T00:45:31.227Z",
-  "base_revision": "0488d538cf590d54f09b2398a7abdfd5030f10b6",
+  "observed_at": "2026-12-23T00:46:38.217Z",
+  "checkpointed_at": "2026-12-23T00:46:38.217Z",
+  "base_revision": "6954021c5c2dc881c26b45d7f2c9583dbe41f1cf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Sokoban, second floor from top",
-    "dungeon_level": 5,
+    "branch": "Sokoban, top",
+    "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 21284,
-    "x": 36,
-    "y": 17
+    "turn": 21295,
+    "x": 27,
+    "y": 5
   },
   "stats": {
     "hp": 148,
@@ -1677,6 +1677,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban D5 T21284–95 row17 east, exact armor48,16 orcish helm atop broken door, spotted jelly46,9 avoided, up45,12 exact. D4 top arrival down27,5, map soko1-1 known same overall puzzle. Current visible warning2 x31,8, I x30,12, m x42,5 and no adjacent foe. Scout only.",
     "Sokoban D6 T21246–84: safe old solved route, human zombie x25,13 exact and quivering blob x47,13 exact bypassed, towel scouts did not identify mindless warnings, always removed. East corridor y16, return up47,10, D5 arrival down36,17. D5 up45,12, known row17 east and armor at48,16 door, verify actual. Visible G and warning1 north separated by wall.",
     "Sokoban bottom D7 T21226–46: solved route via x39..41,y9→42,10..13→41,14→40,15→39..34,y16, through actual floor object at34,15 (2 slime molds recovered), x34,y14..12→row12 east to up38,12. D6 arrival down35,8, solved soko3-1; no visible monsters. Actual up47,10; verify route as before.",
     "Sokoban bottom D7 T21226 actual entrance down (38,10), prior solved soko4-1 geometry, no local visible enemies. Known upper stairs (38,12), route east around room via x42,y11..13 and south x39,y16, then western approach; recompute current safe route.",
@@ -1982,6 +1983,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "D4 top no teleport; exact prior invisible nalfeshnee must reobserve (new warning2 x31,8 likely but not confirmed). MGC spells armor destruction, curse, weakening, stun, higher level summons. No MR/free action or healing potion; Orb half damages only. Northern escape down27,5 kept immediately. Unknown dense zoo, mimics, pit chain; G7 forbids blind pushing.",
     "D5 Sokoban warning1 near x39,14 unknown, G x37,11 unknown; east route separated by wall, reobserve. No blind contact with spotted jelly seen historically. No pushes on solved floors.",
     "Sokoban bottom solved; avoid pushing spare boulder (35,8), do not touch unknown armor unnecessarily. No ordinary jump/teleport assumed on Sokoban. Must reobserve each floor and top danger. G7 conditional pass reversible exploration only.",
     "Orb invoked T21223, cooldown restarted. D8 arrival safe, nearby Sokoban entrance (64,6) exact reverify. Sokoban nonteleport; no reliance on Orb inside. Top unresolved nalfeshnee and c; no optional push until current threats/solution verified.",
@@ -2288,7 +2290,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Cross D5 via old cleared row17 east and verified doorless opening at48,16, up45,12 then reversible D4 recon. Check food hunger and threats immediately. Top former nalfeshnee uncertain location and danger; no MR/reflection yet, safe remote observation only until justified.",
+  "next_action": "Stationary towel scout from down staircase only, inspect exact new warning2 and tile positions; remove towel immediately. Plan isolation/avoidance in actual observed layout, no combat if high-risk unresolved, no puzzle action before validated current-state solution. Consider artifact-based defenses, source-specific nalfeshnee spell risks and peaceful separation before committing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4667,6 +4669,12 @@
       "observed_at": "2026-12-23T00:45:31.227Z",
       "turn": 21284,
       "summary": "G1/G2/G3: D6 warning west mindless scout T21247, removed towel; actual human zombie x25,13 T21254, bypassed. East mindless warning T21269 scout removed T21270, actual quivering blob x47,13 T21278, avoided along east edge then up47,10 exact. No attacks or push, full HP. < T21284 D5(36,17), exact HP148/148 PW37 AC−3 normal hunger unencumbered; local no foe, remote north G and warning. No further movement."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T00:46:38.217Z",
+      "turn": 21295,
+      "summary": "G1/G3/G7: D5 solved south route, towel scout T21287 two mindless warnings, removed immediately; exact spotted jelly at46,9 avoided. Broken door and orcish helm48,16 passed. Exact up45,12, < yielded D4 top (27,5), full HP148 PW37 AC−3 normal hunger unencumbered. New warning2 x31,8 and giant mimic glyph beside holes, old I x30,12; no adjacent hostile. No further movement."
     }
   ],
   "model_metadata": {
