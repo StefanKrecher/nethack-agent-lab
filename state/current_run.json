@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 811,
+  "sequence": 812,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:32:35.338Z",
-  "checkpointed_at": "2026-12-23T17:32:35.338Z",
-  "base_revision": "4168ab71adb0fc76a08eb2e292c7f647120d2115",
+  "observed_at": "2026-12-23T17:34:39.863Z",
+  "checkpointed_at": "2026-12-23T17:34:39.863Z",
+  "base_revision": "9eff133b71b9543c57d6abfdaa023347c26e4ed2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 27,
+    "dungeon_level": 26,
     "max_dungeon_level": 28,
-    "turn": 29617,
-    "x": 5,
+    "turn": 29623,
+    "x": 65,
     "y": 6
   },
   "stats": {
@@ -1992,8 +1992,8 @@
       "identity": "ring of free action",
       "quantity": 1,
       "buc": "not cursed (successful removal; blessed vs uncursed unknown)",
-      "wear": "left hand",
-      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION. | T26838 P t exact on left, R t T26839 successfully removed establishes noncursed, P t T26840 verified left. Free action restored, right p remains cursed teleport control. | T28808 exact worn LEFT."
+      "wear": null,
+      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION. | T26838 P t exact on left, R t T26839 successfully removed establishes noncursed, P t T26840 verified left. Free action restored, right p remains cursed teleport control. | T28808 exact worn LEFT. | T29622 removed from left hand."
     },
     {
       "letter": null,
@@ -2199,7 +2199,8 @@
       "appearance": "wooden ring",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T28559 exact formal identification; OFF. Crowd control asset, evaluate slot and effects."
+      "notes": "T28559 exact formal identification; OFF. Crowd control asset, evaluate slot and effects. | T29623 exact uncursed conflict ring LEFT, equipped at safe D26 down.",
+      "wear": "left hand"
     }
   ],
   "identified_items": [
@@ -3219,7 +3220,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Castle D27 front on actual upstairs5,6 verified colon exact. No adjacent threat, full191, F remains source-ready and stairs return. G3 entry PASS. Malformed old engraving, psychic faint wave; west crowd warning1/2/3/4 x~10–14,y9–14, unknown identities; separate maze walls with current exits, do not advance blindly. G2/G7 next determine exact monsters via short towel q telepathy from safe upstairs, then remove and plan controlled choke/avoidance. Never approach mind flayer melee; c 0:3 relocate, conflict V off conditional (free action switch), F independent levelport. Actual Castle central bridge/gate geometry not yet visible; no use E until dry aligned and explicit actual target. No wish.",
+  "next_action": "D26 down65,6 full191, no adjacent foes. G2/G6/G8: D27 front maze gate crowd identified telepathy: gremlins, xan, horned devil, ogre king, orange dragon, U hulk glyph unknown exact; many distant soldiers/gremlins/demons. On D27 move to6,6 then retreat5,6 as gremlin and ogre approached; ordinary up verified safe D26. V conflict now left hand, t free action OFF. Return D27 on up5,6 only, inspect immediately; use conflict from actual protected maze/stair chokepoint, don't trust it to prevent enemy first attacks. No adjacent monster/sleep threat when equipping; shield reflection, beware paralysis, touch/eye, mind flayer, and hunger. Remove V and restore t whenever safely nonessential. F ready independent, c 0:3. G7 bridge not passed. Avoid optional group melee and evaluate actual crowd movement.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7044,6 +7045,12 @@
       "observed_at": "2026-12-23T17:32:35.338Z",
       "turn": 29617,
       "summary": "Ordinary > from D26 down65,6; exact descend message, acknowledged, D27 front @5,6 at HP191/191 AC−8 XL16. ':' confirms staircase up. Malformed _| c etr engraving and faint psychic wave, no HP loss; nearby visible maze corridors no adjacent monster, warnings in west crowd; no Castle crossing or wish."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:34:39.863Z",
+      "turn": 29623,
+      "summary": "D27 towel q T29618 revealed extensive crowd, exact local farlooks: horned devil11,10; gremlins11,9/10,11/12,13; xan12,9; ogre king10,12; orange dragon11,14. Q removed T29619. Numeric step east6,6 then back5,6 T29620, gremlin6,8 and ogre7,9 approaching. G2/G8 retreat ordinary <, D26 down65,6 T29621 full191 and no followers. Removed t T29622; V T29623 exact uncursed ring of conflict on left hand. No combat or HP loss. F unchanged."
     }
   ],
   "model_metadata": {
