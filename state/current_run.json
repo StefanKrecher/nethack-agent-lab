@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 843,
+  "sequence": 844,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:07:46.367Z",
-  "checkpointed_at": "2026-12-23T20:07:46.367Z",
-  "base_revision": "bf940d774bae3f30d39419dd6b16d21ee214c655",
+  "observed_at": "2026-12-23T20:08:52.239Z",
+  "checkpointed_at": "2026-12-23T20:08:52.239Z",
+  "base_revision": "440fc7b49bc7b7d22fbb2a88ee00a91c37cc9e1f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 30018,
+    "turn": 30021,
     "x": 55,
     "y": 17
   },
@@ -2323,9 +2323,9 @@
       "buc": "uncursed",
       "location": "inventory",
       "wear": null,
-      "charges": 3,
+      "charges": 2,
       "enchantment": null,
-      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again. | T30018 exact full identify."
+      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again. | T30018 exact full identify. | T30019 one recharged wish used, charge2 inferred."
     },
     {
       "letter": "e",
@@ -2372,6 +2372,18 @@
       "charges": 25,
       "enchantment": null,
       "notes": "T30012 third wish, exact P magic marker, amber altar and blessed pickup T30013. New factory marker30–99 source; separate from depleted marker in bag. | T30018 exact full identify."
+    },
+    {
+      "letter": "W",
+      "identity": "ring of levitation",
+      "appearance": "gold ring",
+      "quantity": 1,
+      "buc": "blessed",
+      "location": "inventory",
+      "wear": null,
+      "charges": null,
+      "enchantment": null,
+      "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional."
     }
   ],
   "identified_items": [
@@ -3391,7 +3403,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T30018 exact full-identify triumph: K uncursed wish(1:3), n death(0:4), A fire(0:7), E striking(0:4), c/Y teleport each(0:1), l/L/o/r/d empty. P blessed marker(0:25); C ring invisibility redundant, p uncursed TC removed from right, t free action left, M blessed fireproof+2 speed boots, U blessed greased+0 GDSM. Q/R/S/T consumed; three blank scrolls used, one failed by name because remove curse only CALLED, then XOR OTA label succeeded; use direct discoveries and description if called. G4/G6 next wish 'blessed ring of levitation' for Planes and safe water/air mobility, no existing source; wear only where needed and remove on dry stable terrain; p freed so independent free action + levitation possible. Then 'blessed amulet of life saving' insurance and 'blessed fireproof +2 cloak of protection' MC3 and AC (source objects.c) unless new facts change. Use P remaining ink to write known scrolls using new blank source (shop/dip water on low-value scroll); consider actual genocide h not blessed due dwarf race; master mind flayer risk Int9. Never recharge K again. Priest peaceful, conflict off, HP full. Remaining two verified charged teleport wands independent on standard levels. Orb cooldown T29895.",
+  "next_action": "T30021 Minetown altar55,17, full191. Fourth wish success W blessed levitation ring; applied right, exact float message and ID, removed on dry altar, no Lev now. Wear W when necessary on safe dry ground before water/air, never remove over hazardous terrain. K1:2 inferred from exact1:3 and one successful wish. G6 next wish 'blessed amulet of life saving' (objects.c AMULET LIFESAVED and no amulet equipped, backup vs lethal unexpected attack; not excuse for risk). Verify BUC at altar, wear. Final ordinary wish likely blessed fireproof+2 cloak of protection: MC3 and lower AC, retains greased blessed GDSM MR/shield reflect. Source objects.c. P marker25, no blanks. c/Y 1 each, n death4, A fire7. Never recharge K again. t free action left, p TC off, V conflict off; choose right ring for situation. No prayer at neutral altar.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7408,6 +7420,12 @@
       "observed_at": "2026-12-23T20:07:46.367Z",
       "turn": 30018,
       "summary": "Extracted Q2 blessed/R1 uncursed blank rolls. Remove curse by-name failed, game discoveries lists scroll CALLED remove curse (XOR OTA), source write.c requires actual discovered name or known label; second by label XOR OTA success blessed S, read helping message, p removed exact uncursed. P wrote blessed identify T, read yielded full exterior identify. Exact K1:3 n0:4 A0:7 E0:4 c/Y0:1, d/l/L/o/r0:0, P0:25, C invis, M blessed fireproof+2, U blessed greased+0, p uncursed off; x30 items. HP191 AC−10."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:08:52.239Z",
+      "turn": 30021,
+      "summary": "K fourth successful wish -> W gold ring, amber flash and exact blessed recovery; test P/W right hand, float and exact ring of levitation. R/W removed, 'You float gently to the altar', Lev eliminated, HP191 AC−10. K1:2 inferred."
     }
   ],
   "model_metadata": {
