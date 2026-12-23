@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 593,
+  "sequence": 594,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T01:49:17.486Z",
-  "checkpointed_at": "2026-12-23T01:49:17.486Z",
-  "base_revision": "cf9ae5218a7676cc10d7519b72de9ca4492a965f",
+  "observed_at": "2026-12-23T01:51:13.366Z",
+  "checkpointed_at": "2026-12-23T01:51:13.366Z",
+  "base_revision": "f63d31d8fa9901b91cd17d8924bd2777642f7c6f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 8,
+    "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 22463,
-    "x": 64,
+    "turn": 22481,
+    "x": 68,
     "y": 6
   },
   "stats": {
@@ -1746,6 +1746,7 @@
     }
   ],
   "map_summary": [
+    "T22481 Main D9 arrival x68,6 full HP; visible f(67,7), trap ^67,9, nearby corpse at67,8. D8 route from branch64,6 via east corridor y9→x70→y13→y14 x75→down75,17. Avoided moving toward I marks and distant warning. No loss of HP. D9 chest objective verify actual location.",
     "T22463 main D8 arrival at branch stair64,6, full HP. D7 base return via west then south y16 east x42 north y9/down38,10 verified. Two I glyphs x32,8 and x69,18 on main map; investigate actual threats, do not treat as safe floor. Downstairs x75,17. Sokoban branch now complete, reward duplicate BoH, 4482 gold stored.",
     "T22440 D7 Sokoban base arrival (38,12), full HP after D6 quivering blob avoidance via east room and y16; human zombie x25,13 identified and destroyed with one diagonal attack T22429. D6 down35,8 verified. D7 map shows no visible hostiles; known solved return path via around central wall to down38,10.",
     "T22398 D6 Sokoban second level arrival (47,10), full HP. D5 return along east room and y17 to down36,17 safe; both tame pets stayed D5 (dog x44 and kitten x48 on corridor y17 after bounded 11-turn wait). Warning b behind D5 wall at37,14, no pursuit. D6 b glyph x48,13 present, exact identity to check. Return via y16 to west room and down35,8.",
@@ -2390,7 +2391,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Sokoban complete, return verified. Assess D8 two remembered invisible glyphs with towel/telepathy before traversal. Strategic next: seek resources in known unfinished D9 chest/shops or Minetown store, then planned Castle approach. G3 gate check arrival before moving.",
+  "next_action": "D9 known armor shop and chest objective. Identify feline f(67,7) before moves; bear trap x67,9 avoid. Locate chest via observed map/previous exact location; safe open only after G5. D8 timeout recovered by fresh AGENTS/checkpoint and exact live status; towel off. G3 gate check arrival before moving.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4907,6 +4908,12 @@
       "observed_at": "2026-12-23T01:49:17.486Z",
       "turn": 22463,
       "summary": "G1 verified all D7 steps with no damage/hostile contact; G3 exact : down38,10 and arrival main D8 x64,6 after pagination. Safe exit confirmed. CI before any further input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:51:13.366Z",
+      "turn": 22481,
+      "summary": "G0/G2 CUA timeout during non-turn farlook recovered by approved AGENTS/runtime checkpoint CI and fresh live screen; Esc cleared ambiguous look; exact R q removed towel, sight restored 148/148. G1 monitored route avoiding I and warning; G3 exact : down75,17 arrival D9 x68,6. CI before any further input."
     }
   ],
   "model_metadata": {
