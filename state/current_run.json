@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 761,
+  "sequence": 762,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T09:40:26.061Z",
-  "checkpointed_at": "2026-12-23T09:40:26.061Z",
-  "base_revision": "a8a61191bd03ee94c9fd99d2af1911e18d62d1cc",
+  "observed_at": "2026-12-23T09:45:22.737Z",
+  "checkpointed_at": "2026-12-23T09:45:22.737Z",
+  "base_revision": "14c3d67be85b184278c7d7a3526f599ed693f756",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 24,
     "max_dungeon_level": 28,
-    "turn": 27072,
-    "x": 25,
-    "y": 5
+    "turn": 27081,
+    "x": 26,
+    "y": 4
   },
   "stats": {
     "hp": 191,
@@ -2011,6 +2011,20 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "D22 doorway51,8 selective pickup T27037, spare projectile; no sword change."
+    },
+    {
+      "letter": "y",
+      "identity": "aluminum wand",
+      "buc": "blessed",
+      "quantity": 1,
+      "notes": "T27073 extracted from BoH; prior sale75 base150 and no-effect engraving. T27078 zapped locked door27,4 (door remained locked), T27079 second zap closed unlocked door (opened normally T27080), no Nothing happens and no lock/unlock. Excludes opening/locking with observed charge effects, remaining candidate undead turning; not formal ID, no Castle drawbridge reliance."
+    },
+    {
+      "letter": null,
+      "identity": "potion of object detection",
+      "quantity": 2,
+      "buc": "one blessed, one unknown",
+      "notes": "T27081 extracted and consumed exactly one blessed, two remain bagged. Reserve blessed for Castle tower chest search; unknown BUC verify before use."
     }
   ],
   "identified_items": [
@@ -2206,9 +2220,15 @@
       "appearance": "white potion",
       "identity": "potion of speed (source-backed observed monster quaff and immediate speed message, not formal ID)",
       "evidence": "T25389 horned devil drinks white potion, suddenly moving faster; bag T25328 exact two uncursed white potions."
+    },
+    {
+      "appearance": "bubbly potion",
+      "identity": "potion of object detection",
+      "evidence": "3.6.7 makemon.c S_NYMPH 1/2 mongets POT_OBJECT_DETECTION; two independent fresh water nymph drops; base150 price and known other 150 appearances exclude harmful options. G4 controlled safe test one blessed from bag C T27081, direct You detect presence of objects + actual browse map. Two remaining bubbly in BoH, one blessed and one BUC unknown."
     }
   ],
   "map_summary": [
+    "D24 object detection T27081 revealed large box(41,18), chest(63,10) via direct browse cursor identity; locations of actual detected objects, NOT verified terrain or free access. Gold piles throughout, armor24,15, corpse25,15. D24 current up25,5, path to east down46,5. Seek box41,18 by safe southern exploration if reachable, more valuable than blind potion tests.",
     "D18 new level teleporter exact discovery37,5 T26894, avoid accidental entry; controlled level teleport only with source/gate assessment. Prior poly16,4 and shaft30,15 avoided. Winter wolf cub at32,4 killed three sword hits, second bypassed, exact frost reflection. Troll repelled by exact ward53,7 and bypassed NE room north edge, min188, recovered191. Down72,14 exact and no follower seen D19 arrival.",
     "D15 fountain72,5 reachable safely via up62,6→62,4→63,4→67,3→70,3→71,4; T26712 successful glove uncurse on third dip, fountain not confirmed dry; avoid south entrance/barracks. Warning1 outside south door, no adjacent threat.",
     "Main D5 T25874 discovered extra hidden door at28,7 via Excalibur passive search, not opened. D5 reverse shop exit required m4 (nonattack) moved peaceful shopkeeper, p exact no debt. Known route northwest all no HP loss; D5 up16,6→actual D4 main71,5, T25886.",
@@ -3000,7 +3020,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D24 safe up25,5. Known normal down46,5 via x27,4→x28,12→x36,13→x40,9→x41,7→x45,7 door. Before D25 G7 re-evaluate Medusa actual water crossing/return (Medusa confirmed dead), current no levitation/form flight, jumping only if exact visible dry paths; alternatively Orb controlled levelport to D26 if source/risks justify, preserve emergency availability if possible. No blind water crossing.",
+  "next_action": "D24 explore toward large box41,18/chest63,10 if reachable without G2/G3 risk; dim lantern T use when necessary, no invocation candles expended. Source-backed object detection confirmed, preserve one blessed for Castle wishing tower location. Aluminum y not opening, do not rely. D25 wide water, no crossing without flight/levitation; Orb levelport D26 or Valley considered only after resource assessment.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6525,6 +6545,12 @@
       "observed_at": "2026-12-23T09:40:26.061Z",
       "turn": 27072,
       "summary": "D23 old unlocked box32,7 one worthless violet glass, left. Known north-east route via x35,7→x36,6. Armed troll x44,6 hit once, turned to flee, avoided via45,5 and east despite polearm miss. D23 down65,6 exact case-insensitive ElberetH, D24 up25,5 T27072, full191/191 HP51 AC−7, no close foe."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T09:45:22.737Z",
+      "turn": 27081,
+      "summary": "D24 quiet room, bag inventory exact 380 gold, two blessed bubbly+one unknown, blessed aluminum, 4 uncursed water+1 unknown, NR9/DAIYEN and blanks, marker/pickaxe. y blessed aluminum extraction, two safe door tests: locked door remains locked after zap, unlocked closed door stays unlocked after second zap; source lock.c excludes opening/locking. Reopened key-controlled door. C one blessed bubbly quaff, exact object detection browse; cursor verified 'a large box' x41,18 and 'a chest' x63,10; Esc to ordinary map at26,4 full191. No direct adverse effect."
     }
   ],
   "model_metadata": {
