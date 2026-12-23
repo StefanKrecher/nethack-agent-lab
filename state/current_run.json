@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 730,
+  "sequence": 731,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T08:32:14.067Z",
-  "checkpointed_at": "2026-12-23T08:32:14.067Z",
-  "base_revision": "b064b1cd5d071b2221daa8274da302f82b22b5e0",
+  "observed_at": "2026-12-23T08:35:13.866Z",
+  "checkpointed_at": "2026-12-23T08:35:13.866Z",
+  "base_revision": "85b8f382e490c25278dba109f3ff9746d65118a5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 6,
     "max_dungeon_level": 28,
-    "turn": 26291,
-    "x": 46,
+    "turn": 26330,
+    "x": 13,
     "y": 16
   },
   "stats": {
@@ -2935,7 +2935,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D6 ordinary fountain12,17 visible, closer than D13. Confirm f near44,18 and route; bounded dip cursed m on ordinary fountain after adjacent exact ward and dry fallback, then D6 down22,7. G7 still not ready for Castle.",
+  "next_action": "G4/G6 bounded ordinary-fountain dip cursed m at12,17, retreat exact Elbereth13,16 (odd parity cannot become pool), full HP AC−7, no nearby enemies. Avoid dart trap14,16 on return. D6 boulder25,18 removed using pickaxe (not warning0), corridor link north25,17 open. No Minetown fountain, never dip bag/artifact. Check after each dip, stop on dryup, uncurse, hostile or hazard.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6274,6 +6274,12 @@
       "observed_at": "2026-12-23T08:32:14.067Z",
       "turn": 26291,
       "summary": "D5 known room traverse east, old downstairs dust invalid, exact down57,5, D6 arrival46,16 HP191/191 AC−7, no harm. Visible ordinary fountain12,17 west, f nearby44,18 unclassified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T08:35:13.866Z",
+      "turn": 26330,
+      "summary": "D6 f43,18 peaceful housecat confirmed, bypassed. Stationary glyph '0' at25,18 initially mistaken warning: m4 gave 'try to move the boulder, but in vain', exact farlook 0 boulder. Important glyph correction, NetHack boulder 0 ≠ warning1–5. T26315 extracted pickaxe o, source dig.c apply west known ordinary dry corridor; boulder fell apart T26317, exact 26 rocks. T26318 rewielded blessed rustproof+6 Excalibur a and traversed new link25,17 to west room, dart trap14,16 fired/missed, mark avoid. T26328 pickaxe safely rebagged. Exact dust Elbereth13,16 at T26330, fountain12,17 adjacent, odd parity dry fallback. HP191 AC−7 no statuses. Lantern briefly on then off."
     }
   ],
   "model_metadata": {
