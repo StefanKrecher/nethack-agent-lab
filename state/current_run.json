@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 749,
+  "sequence": 750,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T09:13:12.319Z",
-  "checkpointed_at": "2026-12-23T09:13:12.319Z",
-  "base_revision": "a38c71cf25304a04fc7f94614ab16b6dfcb67ee4",
+  "observed_at": "2026-12-23T09:15:08.660Z",
+  "checkpointed_at": "2026-12-23T09:15:08.660Z",
+  "base_revision": "29365ce3c0eaadec53a2e2d24038465cd5f782f1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 28,
-    "turn": 26767,
-    "x": 9,
-    "y": 17
+    "turn": 26807,
+    "x": 30,
+    "y": 4
   },
   "stats": {
     "hp": 191,
@@ -87,9 +87,7 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [
-    "Hungry"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -1721,7 +1719,7 @@
       "identity": "brass lantern",
       "buc": "blessed",
       "quantity": 1,
-      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown. | T23820 ON, T23885 OFF, no dim warning, remaining fuel unknown. | T23886 ON; T24171 direct lamp off before native save. | T24286 ON, engulfing dust vortex extinguished T24321, relit T24324, exact OFF T24506. | T25499 dust vortex extinguished brass lantern; now OFF. | T26049 direct inventory lit despite earlier assumption, getting dim; T26050 exact lamp now off."
+      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown. | T23820 ON, T23885 OFF, no dim warning, remaining fuel unknown. | T23886 ON; T24171 direct lamp off before native save. | T24286 ON, engulfing dust vortex extinguished T24321, relit T24324, exact OFF T24506. | T25499 dust vortex extinguished brass lantern; now OFF. | T26049 direct inventory lit despite earlier assumption, getting dim; T26050 exact lamp now off. | T26791 lamp now ON, verify remaining."
     },
     {
       "letter": null,
@@ -1975,6 +1973,13 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "Actual newly picked from Grey-elf D13 T26665, separate from exhausted r; exact charges unknown and no test expended; keep exterior for emergency, likely charged but not verified. | T26677 successful south zap from D13(26,10), exact cockatrice vanished from (26,12), actual safe corridor transit proves working. One charge consumed; remaining count unknown."
+    },
+    {
+      "letter": "n",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "D17 dark northern room30,4 exact farlook two rations T26802; both picked T26803; one consumed safely until T26807, hunger normal, one reserve exterior n."
     }
   ],
   "identified_items": [
@@ -2962,7 +2967,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Hungry, no normal food; find fresh safe corpse or ration before Weak. D17 Rogue up9,17, two Z and P east, avoid. Retrieve known ring46,9/46,12 after BUC evidence, then equip left free action. Keep f exterior for future healing.",
+  "next_action": "D17 north room retreat west via26,2→19,3→18,6→19,8→22,11; then ring room46,9/46,12, BUC check. Peaceful couatl A stays avoided; one new reserve food ration. Lamp on, monitor.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6415,6 +6420,12 @@
       "observed_at": "2026-12-23T09:13:12.319Z",
       "turn": 26767,
       "summary": "D16 l hit then bypassed, hidden door57,18 found, safe N route. Hungry T26753; f uncursed regen successfully removed T26754, left empty. v carrot consumed rotten, unconscious then conscious T26763; HP191 and no Blind/Conf, still Hungry. D17 arrival9,17 exact Elbereth T26767 Hungry, 191/191 AC−7, Z at16,16 &19,16 and P 21,17 not engaged."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T09:15:08.660Z",
+      "turn": 26807,
+      "summary": "D17 west route via5,15 to north room; T26791 T lantern lit; telepathy identified isolated Q and peaceful couatl A. Removed q; Q killed two Excalibur blows (T26796) no damage or teleport; no corpse eaten. At30,4 farlook exact two food rations picked n T26803; one eaten T26807 direct finished, hunger normal, one reserve. HP191/191 AC−7."
     }
   ],
   "model_metadata": {
