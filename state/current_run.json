@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 815,
+  "sequence": 816,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:40:33.843Z",
-  "checkpointed_at": "2026-12-23T17:40:33.843Z",
-  "base_revision": "ec7a667ae886e048efeeb6c4173f8800eb5251da",
+  "observed_at": "2026-12-23T17:43:57.811Z",
+  "checkpointed_at": "2026-12-23T17:43:57.811Z",
+  "base_revision": "5207dd89ecf430bb65420158e9c169c2d2e5d3e8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29640,
-    "x": 5,
-    "y": 6
+    "turn": 29652,
+    "x": 6,
+    "y": 7
   },
   "stats": {
     "hp": 191,
@@ -2201,6 +2201,18 @@
       "buc": "uncursed",
       "notes": "T28559 exact formal identification; OFF. Crowd control asset, evaluate slot and effects. | T29623 exact uncursed conflict ring LEFT, equipped at safe D26 down.",
       "wear": "left hand"
+    },
+    {
+      "letter": "i",
+      "identity": "C-ration",
+      "appearance": null,
+      "quantity": 1,
+      "buc": "unknown",
+      "location": "inventory",
+      "wear": null,
+      "charges": null,
+      "enchantment": null,
+      "notes": "T29652 exact pickup from ogre pile. Safe ordinary nutrition; exterior."
     }
   ],
   "identified_items": [
@@ -3220,7 +3232,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D27 front stair5,6 full191, q off, V conflict left, t off. Actual U5,7 and horned devil5,8 separated by one c zap numeric south T29639, leaving isolated orange D6,7. Killed D T29640; corpse visible6,7. G2 pass after separation, no HP loss in block. c two remaining inferred from known 0:3 one use; F ready. Nearby xan x6,9, ogre x4,10, unknown warning3; do not approach multiple or eat at risk. Consider fresh dragon corpse for nutrition/sleep resistance (verify source/weight and threats before attempting; move/pickup only when safe, transport to D26 if capacity and return secure). Continue controlled conflict from front, avoid risking legs/para; no bridge crossing yet.",
+  "next_action": "D27 front x6,7 full191, upstairs5,6 unobstructed. V left, t off, F ready and c inferred2. Actual conflict confirmed xan repeatedly stings lizard. Xan eventually adjacent; two separately observed sword hits killed T29648 no leg injury. Ogre king blocked upstairs, two ranged hits then two individual sword hits killed T29650 no HP loss; upstairs retested clear, all two projectiles recovered and C-ration i from ogre pile T29652. Corpse orange dragon (WT_DRAGON, 1500 nutrition, MR_SLEEP, huge weight and long eating) and ogre corpse left, no prolonged exposed eating or heavy loot. Warning1 x6,9 likely lizard not assumed, warning3 x15,10. Visible moat boundary starts x8–14 y9–16; actual middle approach at x14,y12 # beyond water. Continue on observed dry tiles, verify identities and bridge geometry from dry distance, no optional jump while threats or target uncertain. C-ration i and two slime molds, D fortune cookie/H garlic/J lizard outside; prioritize further food.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7069,6 +7081,12 @@
       "observed_at": "2026-12-23T17:40:33.843Z",
       "turn": 29640,
       "summary": "D27 return visible T29638; farlook exact umber hulk5,7, orange dragon6,7, horned devil5,8. Dragon attacks hulk under conflict. G2/G4 exact c teleport 0:3 south beam T29639 visibly removes U and devil from near line, HP191; only D adjacent. One separately verified sword hit T29640 exact 'You kill the orange dragon!', corpse6,7. No HP loss, no wish/crossing. c balance inferred 2."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:43:57.811Z",
+      "turn": 29652,
+      "summary": "T29640–29652 Castle front conflict fight: exact visible xan and lizard, xan repeatedly stung lizard, no damage to hero. Ogre king exact5,6; f R and t e both hit. Xan approached6,8 then6,9; two single sword hits killed T29648 (no wounds), then ogre at6,7 picked orange scales, two single sword hits killed T29650. Returned to exact upstairs5,6 no hostile, moved6,7. Pickup menu exact a dagger, b elven dagger, j C-ration. R dagger at ready, e elven dagger and i C-ration confirmed. Dragon scales, corpses, gold and heavy gear left; HP191 throughout. No wish/crossing."
     }
   ],
   "model_metadata": {
