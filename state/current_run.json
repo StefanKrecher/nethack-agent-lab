@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 828,
+  "sequence": 829,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T19:36:59.998Z",
-  "checkpointed_at": "2026-12-23T19:36:59.998Z",
-  "base_revision": "354a7de4e4200f8822c5110d20f1250cdd260862",
+  "observed_at": "2026-12-23T19:39:14.606Z",
+  "checkpointed_at": "2026-12-23T19:39:14.606Z",
+  "base_revision": "8799884db362b7e07a8e0129f7fec7324ec3aea3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29839,
-    "x": 12,
-    "y": 18
+    "turn": 29862,
+    "x": 37,
+    "y": 17
   },
   "stats": {
     "hp": 191,
@@ -3318,7 +3318,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "SW tower12,18 reached, direct ':' says You see no objects here. No chest SW. SE visible candidate66,18 floor only, not physically entered. Return through door15,17 and y17 to40,17, north doorway40,16 into throne and40,8 then NORTHWEST candidate12,6 and NE66,6. Preserve MR/reflection and c0:1/F independently. R corpse directly confirmed; yellow dragon slain. Several soldiers/lieutenants removed, full HP. Extra loot denied at burden prompt; re-inventory when safe.",
+  "next_action": "T29862 @37,17 after returning from empty southwest tower. n wand of death obtained from soldier who fired twice and was killed or removed by reflected ray (direct reflected shield message; wand on ground). BUC and charge count unknown, do not zap before G4 verification, preserve for later endgame. Approach40,17 and north40,16 into throne, then north40,8 and west y7 toward NW candidate12,6. SE low priority floor only. c0:1/F reserve. Avoid dangerous unknowns. HP191/191.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7245,6 +7245,12 @@
       "observed_at": "2026-12-23T19:36:59.998Z",
       "turn": 29839,
       "summary": "Fought four blows yellow dragon, then multiple lieutenants/soldiers; lowest subsequent HP181 from lieutenant two broadsword hits, recovered191. Controlled every move through south corridor to door15,17 and SW tower. Physically @12,18, colon 'You see no objects here.' No chest SW. Unencumbered, normal. North tower candidates still uninspected."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T19:39:14.606Z",
+      "turn": 29862,
+      "summary": "Retreated east from SW tower, killed sergeant T29850 (HP184 min recovered). T29857-60 soldier zapped death wand twice, first whizzed by, second hit/reflected from shield, no HP loss; soldier vanished. At37,17 pickup menu exact wand of death o, selected only it, obtained n atT29862, unencumbered. BUC and charges unknown."
     }
   ],
   "model_metadata": {
