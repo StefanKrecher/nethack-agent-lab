@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 839,
+  "sequence": 840,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:01:29.307Z",
-  "checkpointed_at": "2026-12-23T20:01:29.307Z",
-  "base_revision": "36cd2633ed0fd15404c4af4a5cf41373aeafa17d",
+  "observed_at": "2026-12-23T20:02:49.545Z",
+  "checkpointed_at": "2026-12-23T20:02:49.545Z",
+  "base_revision": "22115c327be3f1054eb097125aba42285f8ff8bd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 30005,
+    "turn": 30012,
     "x": 55,
     "y": 17
   },
@@ -29,7 +29,7 @@
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
-    "ac": -8,
+    "ac": -10,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -1074,7 +1074,7 @@
       "quantity": 1,
       "notes": "T14770 direct extraction; price93 implies positive enchantment as described, test not yet performed. | Exact +2 pair of hiking boots T14774 inventory, controlled real jumps T14776–77 and king fight retreat T14845. Still worn T14874, AC−7 with gloves. | T17359 exact blessed +2 jumping boots. | T25284 and T25286 two actual disenchanter hits: boots less effective AC−6→−4; +0 inferred, verify actual. Still no loss of jumping property expected. | T25372 direct blessed +0 worn.",
       "enchantment": 0,
-      "wear": "worn"
+      "wear": null
     },
     {
       "letter": null,
@@ -2321,7 +2321,7 @@
       "wear": null,
       "charges": null,
       "enchantment": null,
-      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0."
+      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0."
     },
     {
       "letter": "e",
@@ -2345,6 +2345,18 @@
       "charges": null,
       "enchantment": null,
       "notes": "T30003 direct successful wish 2 blessed scrolls of charging yielded one scroll, amber flash altar T30004, exact blessed pickup T30005. Source-linked requested identity, actual display label until read. Preserve to recharge wish wand once."
+    },
+    {
+      "letter": "M",
+      "identity": "speed boots",
+      "appearance": "snow boots",
+      "quantity": 1,
+      "buc": "blessed",
+      "location": "inventory",
+      "wear": "feet",
+      "charges": null,
+      "enchantment": 2,
+      "notes": "T30006 wish 'blessed fireproof +2 speed boots' yielded M snow boots, blessed altar T30007–08, removed j T30010, worn M T30012 actual speed up a bit more, exact blessed+2 speed boots and AC−10. Fireproof request not directly ID verified."
     }
   ],
   "identified_items": [
@@ -3364,7 +3376,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T30005 live restore exact Minetown altar55,17, HP191/191 and priest peaceful, conflict off, free action. G4 conditional safe K zap: known uncursed and actual wishing, remaining0–2, no prior recharge; if Nothing happens, confirmed depletion; if wrested choose wish anyway. G6 next wish 'blessed fireproof +2 speed boots', allmain.c very fast free move 2/3 vs intrinsic1/3, and objects.c +1 base AC, +2 wish enchant plausible with current luck (prior blessed outcome). Save jumping boots, switch at safe altar after actual BUC/enchantment check. Goal more safe action economy than marginal AC, no MR/reflection redundancy. If depleted, apply blessed N once after exact exhaustion; read.c lim3, second recharge explodes. Subsequent wish consider blessed magic marker with existing 3 blank scrolls (known identify/remove curse/enchant armor); levitation for planes and cursed p freeing. Source mechanics verified 3.6.7_Released.",
+  "next_action": "T30012 Minetown altar55,17, full191, priest peaceful, no conflict. M blessed+2 speed boots worn, actual speed message & inventory, old j blessed+0 jumping boots off/preserved. Wish2 successful. K uncursed wishing, 2 uses, remaining0–1 (initial1–3, second successful ordinary use, no prior recharge). N blessed charging ready. G4 controlled third zap safe; if no ordinary charge, determine from message; if wish prompt choose blessed magic marker (fresh factory ink30–99 source mkobj.c, blessed + blank scrolls enables known remove curse/ID/enchant armor, fixes cursed p and other utility; current marker0). Next priorities levitation, amulet of life saving, protections. No redundant MR/reflection and don't assume fireproof until exact identified. Reverify live after each. G6 preserve one blessed recharge until actual depletion; single recharge only. t worn left p cursed right.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7357,6 +7369,12 @@
       "observed_at": "2026-12-23T20:01:29.307Z",
       "turn": 30005,
       "summary": "EU signed exact native save resumed, version3.6.7-1 and @55,17 T30005 full191, no prompt or status change. Full moon message. G4/G6 speed boots wish conditional on actual wish prompt, K uncursed, N blessed reserved, no known local threat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:02:49.545Z",
+      "turn": 30012,
+      "summary": "K second ordinary wish T30006, desired blessed fireproof +2 speed boots, M snow boots. Amber flash and exact blessed recovery; j removed, M donned, 'You feel yourself speed up a bit more', AC−8→−10. Inventory M blessed +2 speed boots worn/j old off, K uncursed wishing, N blessed label, HP191. No curse or burden."
     }
   ],
   "model_metadata": {
