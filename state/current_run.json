@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 672,
+  "sequence": 673,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T05:08:54.764Z",
-  "checkpointed_at": "2026-12-23T05:08:54.764Z",
-  "base_revision": "c09f2d84436da1d4c42cbe19d93f97eaae508254",
+  "observed_at": "2026-12-23T05:11:16.826Z",
+  "checkpointed_at": "2026-12-23T05:11:16.826Z",
+  "base_revision": "eb736252e68eefc72a54ee968f887cbbbba02aa4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom / main",
-    "dungeon_level": 11,
+    "dungeon_level": 25,
     "max_dungeon_level": 26,
-    "turn": 24733,
-    "x": 63,
-    "y": 6
+    "turn": 24736,
+    "x": 38,
+    "y": 12
   },
   "stats": {
     "hp": 191,
@@ -1615,11 +1615,11 @@
       "notes": "T22526 thrown at Grey-elf, T22531 recovered exact ready. | T24299 stowed."
     },
     {
-      "letter": "D",
+      "letter": null,
       "identity": "scroll of teleportation",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T22541 exact pickup. In ordinary level conditional escape with ring; noncursed local teleport blocked on Medusa; cursed level teleport, BUC unknown, do not rely. | T23759/60 altar BUC exactly uncursed."
+      "notes": "T22541 exact pickup. In ordinary level conditional escape with ring; noncursed local teleport blocked on Medusa; cursed level teleport, BUC unknown, do not rely. | T23759/60 altar BUC exactly uncursed. T24735 consumed successfully on D26 controlled teleport to up21,17."
     },
     {
       "letter": "E",
@@ -2044,6 +2044,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T24734 F controlled D26 arrival36,5 master lich adjacent, missed displaced image, cast at thin air. G2/G8 immediately D uncursed scroll targeted exact up21,17, no combat, full191 HP on ward T24735. Up T24736 D25 down38,12 dry, exact Elbereth and statue of knight named Perseus. Four @ at38,11/40,11/41,11/40,12 directly identified as statues (Guthix, PeterQ, Anerag, Green-elf). Distant warnings north/east, none adjacent. Source medusa-1 down teleport arrival west island, route via D26 correctly bypassed water. No reflection acquired yet.",
     "T24727 one checked attack killed exact hostile tunnelling dwarf king65,9 without loss. T24728 selective pick-axe o only, briefly Burdened, stowed x T24729 exactly unencumbered. Q isolated at64,8 confirmed, killed two checked hits T24730–31 no damage. Exact r wand teleportation from Q pickup T24732, unknown charges. Returned safe D11 ward63,6 T24733, exact Elbereth. Floating eye63,7 no melee, brown pudding approx60,4. Full191/191 AC−7, MR active.",
     "T24723 direct 'You return to dwarven form!' on dry verified ward, HP191/191 AC−7, no Fly; inventory direct armor mail U still worn, other armor and weapon preserved. Floating eye x61,6 two west, Q approx x66,4, brown pudding and snake north; dwarf king last visible tunnelling north but not now visible. No damage during protected reversion.",
     "D11 ward T24506–24624: Q mechanic, brown pudding, hostile tunnelling dwarf king demonstrably fled ward; dwarf king potential pickaxe/mattock, not confirmed. Exact farlook T24624 ochre jelly x49,7 newly visible, floating eye x53,7. No damage, 64/64, no starvation or status changes. No attack, no movement, wait individually with stops on changes. Actual MMF remains.",
@@ -2729,6 +2730,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D teleport scroll CONSUMED T24735 (master lich immediately adjacent on D26). r teleport wand exterior unknown charges, cannot rely on no-teleport Medusa. Current dry D25 down38,12 is directly verified, returns to D26 known up21,17, use if immediate threat; Orb cooldown reset T24734.",
     "r wand of teleportation exact found T24731 and picked T24732, unknown charge/BUC; conditional backup only. D uncursed teleport scroll held exterior, p confirmed teleport control.",
     "D uncursed scroll of teleportation directly altar-verified T23759; with p teleport control provides local teleport on permitted levels, not levelport and not usable as reliable escape in no-teleport levels.",
     "D26 up21,17 exact Elbereth return to D25 down38,12 (Medusa dead, ice troll corpse may revive). Teleport control p restored; D scroll teleportation BUC unknown conditional ordinary-level escape, Orb invocation cooldown must verify. n uncursed levitation exterior intact. N digging one successful zap, unknown remaining; maze dig only one cell per charge, no uncontrolled downward transition.",
@@ -2776,7 +2778,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Acquire reflection from intact Perseus statue via dry D26 up→D25 down; then Castle readiness.",
-  "next_action": "G3/G6/G7 plan: D26 previously observed ordinary maze with up21,17 (Elbereth) to D25 dry down38,12 (Medusa defeated), intact Perseus. Avoid optional combat and corridors near master lich. F Orb invoke T24455, 278 turns elapsed, p teleport control; target 26. Source 3.6.7 dat/medusa.des down-arrival region western island, hence NOT directly levelport down to D25; D26 up stair is known dry geographically adjacent to statue. MR now via U, full191, Excalibur, Orb half physical/spell, D known teleport scroll, r newly acquired wand untested. Reverify food and inventory; obtain safe arrival frame, use controlled local teleport to known up when needed, do not linger or fight lich (MR blocks death touch/armor destruction but summoning/curses persist). Return D26 only if safety requires. Statue shield of reflection 75%, fixed cursed +0 (source), no assumption until loot. Tool BUC unknown; avoid wield until addressed.",
+  "next_action": "D25 dry central island, standing on exact intact Perseus statue at down38,12, full191/191 AC−7, MR active. Surrounding four @ exact statues (not monsters); warnings beyond walls north/east, no imminent visible enemy. G4/G6: source 3.6.7 mkobj.c initializes TOOL_CLASS pickaxe at zeroobj and has no BUC randomization for this type, makemon.c dwarves mongets PICK_AXE (generation strongly supports uncursed unless acquired elsewhere; not direct BUC). Tool may weld if unexpectedly cursed; last known successful prayer T16581, no reliance unless actual conditions reassessed. dig.c use_pick_axe2 requires ADJACENT direction; on self would injure or dig hole, not break statue. Extract pickaxe from x, briefly burdened, step to dry39,12 (or37,12) only if clear, apply pickaxe toward statue, reverify each dig, completely stop at threat. Restore a Excalibur immediately after statue breaks, then inspect loot; source medusa.des fixed 75% cursed +0 shield of reflection/25% levitation boots independent. Do not treat generated contents as observed. If reflection shield found, plan switch preserving escape and AC; BUC known from source not necessarily exact current. G7 D26 arrival master lich adjacent; no optional fight, D consumed; no immediate return unless safe. Direct stair escape available.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5767,6 +5769,12 @@
       "observed_at": "2026-12-23T05:08:54.764Z",
       "turn": 24733,
       "summary": "Dwarf king killed T24727, pick-axe acquired then bagged T24729. Quantum mechanic killed T24731, r wand of teleportation exact pickup T24732. D11 63,6 exact Elbereth T24733, full191/191, AC−7, unencumbered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T05:11:16.826Z",
+      "turn": 24736,
+      "summary": "F T24734 D26 at36,5 next to master lich; D scroll controlled teleport T24735 exact up21,17, up to D25 dry staircase and intact Perseus T24736, full191. Four nearby @ verified statues, no immediate active hostile. D consumed."
     }
   ],
   "model_metadata": {
