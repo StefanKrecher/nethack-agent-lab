@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 699,
+  "sequence": 700,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T07:00:46.513Z",
-  "checkpointed_at": "2026-12-23T07:00:46.513Z",
-  "base_revision": "5c196fd55de842a3956cdaa66686c5a676495f98",
+  "observed_at": "2026-12-23T07:08:22.448Z",
+  "checkpointed_at": "2026-12-23T07:08:22.448Z",
+  "base_revision": "2b941dd80fc3c6069ed4128c72d55233708adf52",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 25496,
+    "turn": 25524,
     "x": 72,
     "y": 20
   },
   "stats": {
-    "hp": 62,
+    "hp": 79,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -86,7 +86,7 @@
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
   "status_effects": [
-    "Conf (repeated umber hulk gaze), sight restored; verified intact dust Elbereth at current tile (72,20)"
+    "Conf from recurring Umber hulk gaze; sight currently clear, temporary very fast expired T25515; intrinsic fast remains historical"
   ],
   "inventory": [
     {
@@ -97,7 +97,7 @@
       "quantity": 1,
       "wear": "wielded",
       "skill": "Expert: explicit 'You are now most skilled in long sword.' at T7325",
-      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged. | T18155–59 first fountain: rust, further rust, complete rust, chill, then curse (actual inventory cursed thoroughly rusty +6 still wielded). Fountain then dried up at observed T18159 (may settle T18160); no HP loss, no hostile spawned. Excalibur CAUTION continue only on fresh cleared fountain; success bless/rustproof/reset erosion per source; do not unwield or enchant. | T18171 exact hand bless/fountain disappears, inventory: 'the blessed rustproof +6 Excalibur (weapon in hand)'; artifact success after two attempts at second fountain, eight overall, no HP loss. Erosion cleared and curse removed. 3.6.7 include/artilist.h PHYS(5,10), SPFX_DEFN/DRLI(0,0), SPFX_SEARCH, SPFX_INTEL; drain resistance while wielded, searching, additional physical combat bonuses. Do not enchant beyond +6. | T18906 post-lightning direct inventory confirms blessed rustproof +6 wielded."
+      "notes": " | T13812–14 involuntary jellyfish form; dropped original gear on D18 (16,4), exact recovery pending. | T13825 exact all recovered, T13834 inventory directly verifies equipped again. | T14084 +5 and T14086 +6 exactly confirmed via inventory after two noncursed enchant weapon scrolls. Never positively enchant again at +6: 3.6.7 wield.c chwepon destroys ordinary weapon with probability 2/3 when pre-use spe>5. | T14395 unwielded to barehand acid blob; T14397 exact +6 sword wielded again, no erosion. Acid blob and giant beetle killed on return, HP unchanged. | T18155–59 first fountain: rust, further rust, complete rust, chill, then curse (actual inventory cursed thoroughly rusty +6 still wielded). Fountain then dried up at observed T18159 (may settle T18160); no HP loss, no hostile spawned. Excalibur CAUTION continue only on fresh cleared fountain; success bless/rustproof/reset erosion per source; do not unwield or enchant. | T18171 exact hand bless/fountain disappears, inventory: 'the blessed rustproof +6 Excalibur (weapon in hand)'; artifact success after two attempts at second fountain, eight overall, no HP loss. Erosion cleared and curse removed. 3.6.7 include/artilist.h PHYS(5,10), SPFX_DEFN/DRLI(0,0), SPFX_SEARCH, SPFX_INTEL; drain resistance while wielded, searching, additional physical combat bonuses. Do not enchant beyond +6. | T18906 post-lightning direct inventory confirms blessed rustproof +6 wielded. | T25497 horned devil bullwhip yanked Excalibur to hero floor72,20; T25498 selective pickup exact blessed rustproof+6; T25499 exact wielded inside dust vortex, never lost. Remains wielded."
     },
     {
       "letter": null,
@@ -1529,8 +1529,8 @@
       "identity": "wand of lightning",
       "quantity": 1,
       "buc": "uncursed",
-      "charges": null,
-      "notes": "T22202 extracted from bag; T22203/04 two shots from x41,5, both reached dwarf and second killed; remaining unknown. | T23759/60 altar BUC exactly uncursed."
+      "charges": 0,
+      "notes": "T22202 extracted from bag; T22203/04 two shots from x41,5, both reached dwarf and second killed; remaining unknown. | T23759/60 altar BUC exactly uncursed. | T25506 exact wand too worn out to engrave, operationally exhausted."
     },
     {
       "letter": "n",
@@ -1719,7 +1719,7 @@
       "identity": "brass lantern",
       "buc": "blessed",
       "quantity": 1,
-      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown. | T23820 ON, T23885 OFF, no dim warning, remaining fuel unknown. | T23886 ON; T24171 direct lamp off before native save. | T24286 ON, engulfing dust vortex extinguished T24321, relit T24324, exact OFF T24506."
+      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown. | T23820 ON, T23885 OFF, no dim warning, remaining fuel unknown. | T23886 ON; T24171 direct lamp off before native save. | T24286 ON, engulfing dust vortex extinguished T24321, relit T24324, exact OFF T24506. | T25499 dust vortex extinguished brass lantern; now OFF."
     },
     {
       "letter": null,
@@ -2503,6 +2503,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T25524 HP79, dust ward intact at prior T25523, confusion renewed; storm giant adjacent73,20 direct farlook (susceptible to Elbereth but boulders erode it), repeated gas/Blind and thrown rocks. Dust vortex destroyed T25504. Last white speed effect ended T25515. l lightning now explicitly exhausted; no verified durable ward option. Orb timer research 3.6.7 rnz(100) max999 at XL16, four previous failures add up to120; conditional rough Monte Carlo (not hidden state): by T25600 ~64%, T25650 ~79%, T25800 ~93%, T26276 max bound if no further failures. Need cure Conf before controlled level teleport (source teleport.c randomizes when Conf).",
     "T25496 sustained Castle southeast siege: gremlin clones, multiple dangerous enemies, umber gaze Conf, reflected acid/sleep/disintegration rays; ward deters susceptible enemies only. Elvenking killed T25473; another elf at range previously seen. Ward may scuff after combat; do not rely on blind inscription read. HP minimum6 survived by successful dust inscription T25475–76; current HP62, no known healing potion or charged escape. No teleportation on Castle.",
     "CRITICAL T25469 HP53 surrounded and Blind; no verified ward, current damage27–50 each turn. No speculative inventory use/engraving/attack. Prayer just used, F extended 4 times, J/Y/r empty. Save preserved alive, urgent recovery research needed.",
     "T25406 gas cloud repeatedly blinded despite poison resistance; ward less safe as blind monsters cannot fear ordinary Elbereth. T25409 leave cloud after adjacent path observed to sight restored. Large gremlin swarm on telepathy, do not linger in summoning area unnecessarily.",
@@ -2866,7 +2867,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T25496 exact restore, intact Elbereth and HP62 Conf. G0 PASS; G5/G8 emergency stationary ward recovery only, no voluntary moves. Verify each action and ward; prepare Orb level teleport after substantial cooldown.",
+  "next_action": "Stay on (72,20) verified dust ward, re-read exact ward after each action and paginate menus. Heal HP on individual checks, stop if damage, immune H/@ or gas. Use h horn to cure Conf only if needed. No optional move; plan controlled positive levelport (safe known shallow level, e.g. D9) only once health and status permit & preferably T25650+; earlier only if emergency dictates. Revalidate charged resources. Storm giant exact 73,20 may flee; no blind attacks.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6019,6 +6020,12 @@
       "observed_at": "2026-12-23T07:00:46.513Z",
       "turn": 25496,
       "summary": "EU Hardfought logged in Ensslin, r Resume last save nh367-hdf restored version 3.6.7-1; exact T25496 D27 HP62/191 AC−4 Conf; welcome back and directly displayed Elbereth at current tile (72,20). No gameplay turns after restore."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T07:08:22.448Z",
+      "turn": 25524,
+      "summary": "T25497 horned devil whipped +6 Excalibur to floor under hero, exact selective pickup a T25498. Dust eroded, h horn cured Conf then dust vortex engulfed, extinguished T lantern. Wielded exact a Excalibur T25499; expelled, h restored sight, exact dust T25500. Eroded T25504, engulfed again, Excalibur destroyed vortex T25504; h sight restored T25505 HP31, dust exact T25506 HP38. Tested l on valid ward T25506 'too worn out to engrave' (no longer usable) and ward remained. More recurring gas Blind Conf T25509–17, h repeated while stationary and no moving; T25517 sight/conf clear and exact ward + floor 2 boulders, elven dagger, 360 gold. T25515 temporary speed ended. T25523 : exact Elbereth, h restored Conf then immediate gaze re-confused. Current T25524 79/191 HP, storm giant adjacency73,20 exact farlook; no blindness, no death. G0/G5/G8 emergency ward recovery least-risk."
     }
   ],
   "model_metadata": {
