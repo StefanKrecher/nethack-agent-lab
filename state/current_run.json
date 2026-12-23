@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 841,
+  "sequence": 842,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:03:59.775Z",
-  "checkpointed_at": "2026-12-23T20:03:59.775Z",
-  "base_revision": "7757f75a17f60f282ec9de0c052206e62e5b5f81",
+  "observed_at": "2026-12-23T20:05:07.473Z",
+  "checkpointed_at": "2026-12-23T20:05:07.473Z",
+  "base_revision": "35e72b308135604a250622624b8e8bd7a1dfc1e6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 30013,
+    "turn": 30014,
     "x": 55,
     "y": 17
   },
@@ -2319,9 +2319,9 @@
       "buc": "uncursed",
       "location": "inventory",
       "wear": null,
-      "charges": 0,
+      "charges": 3,
       "enchantment": null,
-      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0."
+      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again."
     },
     {
       "letter": "e",
@@ -2338,13 +2338,13 @@
       "letter": "N",
       "identity": "scroll of charging",
       "appearance": "VERR YED HORRE",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "blessed",
       "location": "inventory",
       "wear": null,
       "charges": null,
       "enchantment": null,
-      "notes": "T30003 direct successful wish 2 blessed scrolls of charging yielded one scroll, amber flash altar T30004, exact blessed pickup T30005. Source-linked requested identity, actual display label until read. Preserve to recharge wish wand once."
+      "notes": "T30003 direct successful wish 2 blessed scrolls of charging yielded one scroll, amber flash altar T30004, exact blessed pickup T30005. Source-linked requested identity, actual display label until read. Preserve to recharge wish wand once. | T30013–14 read confirmed charging, applied K, consumed."
     },
     {
       "letter": "M",
@@ -3387,7 +3387,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T30013 full191 Minetown altar55,17, priest peaceful. Three successful ordinary wishes from fresh K, no wrest message, initial3 max by mkobj.c, now 0 charges and recharge0. G4/G6 safe blessed N scroll of charging from first exact wish, amber altar, read then exact K target, verify result, one recharge only (read.c blessed full3, second explodes). P new blessed magic marker source factory30–99, actual amber and recovered T30013; old 0 marker remains in BoH, distinguish P. Existing2 blessed+1 ordinary blanks. Write remove curse known (source 8–15 ink) + identify known (7–13) with P and blank; use blessed remove curse to free cursed p ring, identify K/marker/death wand/sapphire/chest assets. Then use recharged wishes for levitation ring (plane mobility), amulet of life saving, high-impact defenses. G4 no blind read of unknown scrolls. Preserve speed boots. Do not select old marker.",
+  "next_action": "T30014 exact blessed N charging consumed and K 'glows blue for a moment' confirming source read.c recharge to limit3, recharge count1. NEVER recharge K again. Three charges available, plus possible final wrest at zero later (no repeated pointless attempt until ready). Before next wishes, use P new blessed magic marker with existing blank scrolls from x; G4 verified true marker and factory minimum30, known remove curse cost8–15, identify7–13; one of each guaranteed from initial30, BUC result from blessed pen/paper. Free cursed p ring and identify high-priority items. G6 equip t/free action and M speed boots, retain j. Next use remaining wishes for exact capability gaps (levitation, life saving/MC, defenses) after ID, no duplicate MR/reflection. Neutral altar priest peaceful no prayer/sacrifice. HP191 AC−10.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7392,6 +7392,12 @@
       "observed_at": "2026-12-23T20:03:59.775Z",
       "turn": 30013,
       "summary": "K third ordinary wish -> P magic marker, altar amber flash, selected blessed marker and recovered P. Three prior successful ordinary zaps, no wrest message, source max3 now depleted. N blessed charging ready for one recharge. Speed M worn, AC−10 full HP."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:05:07.473Z",
+      "turn": 30014,
+      "summary": "N read T30013 exact 'This is a charging scroll', charge item prompt K selected after verified prior preflight; T30014 'Your wand of wishing glows blue for a moment.' Source read.c lim3, recharge1. Full191. Three wishes guaranteed available, no second recharge."
     }
   ],
   "model_metadata": {
