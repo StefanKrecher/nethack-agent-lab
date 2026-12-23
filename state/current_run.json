@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 600,
+  "sequence": 601,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T02:06:39.009Z",
-  "checkpointed_at": "2026-12-23T02:06:39.009Z",
-  "base_revision": "37d6e3e32e6e72afa982dad740539794b466eec6",
+  "observed_at": "2026-12-23T02:08:13.021Z",
+  "checkpointed_at": "2026-12-23T02:08:13.021Z",
+  "base_revision": "71d65d14a20717421eeeb979fb44ecd87b4df94c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,23 +20,25 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 22550,
+    "turn": 22554,
     "x": 72,
     "y": 8
   },
   "stats": {
-    "hp": 148,
-    "hp_max": 148,
-    "power": 37,
-    "power_max": 37,
-    "ac": -4,
-    "xl": 14,
+    "hp": 191,
+    "hp_max": 191,
+    "power": 51,
+    "power_max": 51,
+    "ac": 2,
+    "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 0,
     "wisdom": 16,
     "strength": 25,
-    "dexterity": 18
+    "dexterity": 18,
+    "charisma": 11,
+    "constitution": 19
   },
   "confirmed_protections": [
     "T22282 exact tame little dog, T22329 confirmed both kitten and little dog alive/tame, T22334 d/f nearby. No assumption of later follow.",
@@ -1622,6 +1624,14 @@
       "enchantment": 0,
       "wear": "worn",
       "notes": "T22550 exact extracted and equipped, AC−4, replacement for w. Source mhitu.c u_slip_free protects against wrap if noncursed; remove BEFORE winged gargoyle to avoid destruction, not bidirectional water crossing."
+    },
+    {
+      "letter": "t",
+      "identity": "wand of polymorph",
+      "quantity": 1,
+      "charges": 0,
+      "recharges": 0,
+      "notes": "T22554 spent last exact 0:1 on controlled self-polymorph, actual new dwarf. Exhausted, do not rely."
     }
   ],
   "identified_items": [
@@ -1815,6 +1825,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T22554 D21(72,8) dry ordinary stair. Removed E oilskin and r mithril BEFORE self-poly T22551–52, no destruction, f regen removed B polycontrol left worn; p right remains. Exact t(0:1) self-zap and prompt entered 'winged gargoyle', actual 'You feel like a new dwarf!' New Human roll, still dwarf Valkyrie, XL14→16, HP148→191max, Pw37→51max, Co18→19 Ch9→11, AC2, full HP. NOT flying, no Stone_resistance confirmed, t0 by one charge. G7 remains blocked. Only other poly wand in x charges/BUC unknown.",
     "T22550 D21 x72,8 exact ordinary down, full HP, candle b ON, spotted jelly exact stationary x72,6; no attack. Second Grey-elf isolated and killed T22539 at68,12, D teleportation scroll acquired T22541 unknown BUC. Return path x69,y8..12 →68,12..15→67,15..17→66,17..18→65,18→62,15 region. #overview no known altar except Minetown temple; D21 still ordinary. E uncursed oilskin cloak extracted and donned T22550, AC−4, w displacement removed exterior. G7 still not entered.",
     "T22531 D21 x64,17 HP148 Dx18. Newly discovered hidden corridor from room east door61,5→x62,y5..13→61,13→60,14..15→open61,15→62,15. Telepathy T22511 two Grey-elves east, xorn confirmed T22520. T22522 elf threw purple-red potion, 1HP & blindness; exact existing unicorn horn h cured T22525, regen restored full. Xorn repelled by exact second dust Elbereth and fled west; no kill. Elf dagger hit then two sword blows killed T22528, no further HP loss. Corpse pile63,16 exact potion of levitation n and elven dagger e picked; old dagger C recovered ready at64,17. Second elf last remote warning near eastern down, not confirmed killed. BUC of n unknown, no consumption; stronger candidate for Medusa crossing combined with controlled poly flight and source plan.",
     "T22499 D21 x58,4 verified exact dust Elbereth and no objects, full HP148. Blue gem y picked T22497, B uncursed ring of polymorph control/t wand of polymorph (0:1)/z looking glass extracted T22499, unencumbered. Bag x now 23 stacks inferred from prior26 minus3, second bag k never nested. No form change, no item use. Native S→y exact EU launcher logged Ensslin, Resume last save [nh367-hdf]. No turn after save.",
@@ -2466,7 +2477,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "G4/G6 preflight dry controlled polymorph candidate WINGED GARGOYLE, superior to master mind flayer for Medusa because MR_STONE + M1_FLY + M1_BREATHLESS (amphibious vs AD_WRAP), natural AC−2; explicitly breaks torso armor, so remove cloak and mithril first, retain safely, confirm all equipment. Put uncursed B ring poly control after removing f regen, right p teleport control remains. Zap exact t(0:1) SELF only after dry safe full HP and prompt check; 1/5 newman outcome acknowledged. If form succeeds, verify HD/HP (require ≥40 or reassess), Fly, resistance and gear, no water/Medusa entry until G7. If failed no descent, rearm and reassess second wand. No blind form change.",
+  "next_action": "First controlled poly yielded exact newman outcome: still dwarf, XL16 HP191/191, no flight or stone resistance. Torso gear intact exterior r/E/w; B polycontrol left/p teleport control right, t exhausted. G4/G6 second wand of polymorph in x known identity, unknown BUC/charges, consider one safe dry attempt only (not stat scumming) with current controls; confirm item slot and actual form before any travel. If failure, rearm and find other mobility. G7 no descent yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5025,6 +5036,12 @@
       "observed_at": "2026-12-23T02:06:39.009Z",
       "turn": 22550,
       "summary": "G2 second isolated elf felled two checked strikes full HP, D acquired. G3 exact : ordinary down72,8 but no entry. G4/G6 source 3.6.7 monst.c winged gargoyle 9d8 MH, M1_FLY/ M1_BREATHLESS/MR_STONE, size human/can wield; mondata.c specific breakarm despite humanoid, so must remove torso armor first, preserving gear. youprop.h Amphibious includes amphibious(youmonst.data), mondata.h amphibious includes breathless; mhitu.c AD_WRAP drowns only !Swimming&&!Amphibious. polyself.c 500–999 duration and 1/5 newman even with ring, no guaranteed success. No actual form change yet. Potion.c cursed levitation one-turn only, unknown BUC means NOT reliable fallback. Artifact.c silver ring can be removed upon vampire transform so reject vampire. Orb cooldown not guaranteed (rnz100 up to999 at XL14). G7 requires actual form and dry escape geometry. CI before any self-poly."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T02:08:13.021Z",
+      "turn": 22554,
+      "summary": "G4/G6 exact preflight CP600 green. T22553 inventory verifies B polycontrol uncursed left, p right, weapon/shield/boots/helm/gloves worn, all torso armor safely exterior. Self-zap t, name verified before Enter; source-supported 1/5 newman occurred despite controlled name. Numerically improved XL16 HP191/191 Pw51/51 Co19 Ch11, form remains dwarf; no armor lost. No claim flight. G7 fail pending verified alternative; CI before further input."
     }
   ],
   "model_metadata": {
