@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 609,
+  "sequence": 610,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-23T02:25:47.438Z",
-  "checkpointed_at": "2026-12-23T02:25:47.438Z",
-  "base_revision": "12efd78fcbad47a60a06dbc5483ddeec68351183",
+  "status": "active",
+  "observed_at": "2026-12-23T02:30:30.581Z",
+  "checkpointed_at": "2026-12-23T02:30:30.581Z",
+  "base_revision": "7953dd4ca1c3910dbd37ed4c5fb93d54a35556cd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1543,7 +1543,7 @@
     {
       "letter": "o",
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 2,
       "buc": null,
       "notes": "T22287 from python pile, reserved exterior. | T22692 exact o - a food ration picked up; at least one exterior, total stack to reverify after resume."
     },
@@ -2528,8 +2528,8 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "Resume only exact existing EU nh367-hdf save with r; reconcile actual T/position/status/inventory. D23 dry g22,15 full42/42, q off, both i/M lights off. Invisible ordinary lich last exact T22711 x30,9, pursued west to x25,9 at T22718 warning3. No MR/reflection; G2 prohibits elective approach; avoid L and low-value troll repeats. Consider safe alternative west route from southern corridor, exact source 3.6.7 dig.c zap_dig: N newly picked wand of digging, BUC/charges unknown, horizontal dig creates corridor (8–25 starting digdepth, rock costs extra), direction only; weigh shop/unknown exposure; never dig down into unknown level (G3/G7), reserve charges unless alternative route justified. Explore from full HP with checked steps, find ordinary down and G7 before transition. Form start T22557 conservative dry-only deadline T23057; native save preserves turn, reverify clock/duration.",
-  "pending_prompt": "Hardfought Europe launcher: Logged in as: Ensslin; r) Resume last save [nh367-hdf] (native S/y verified).",
+  "next_action": "G4/G6 evaluated: N known digging wand, BUC/charges unknown, controlled lateral west from dry x22,15 at full42 as safer alternate to approaching invisible lich or repeatedly fighting trolls. 3.6.7 zap.c cursed wand backfire chance 1/100 and half physical from Orb; charge unknown, if exhausted do not assume working/keep attempting. Dig.c lateral can expose unexplored terrain or cause shop wall damage, do not move until result assessed. G3 prohibits downward hole. Inventory exact 2 food rations, n levitation, worn rings as prior. CI then single zap and inspect.",
+  "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
     {
@@ -5141,6 +5141,12 @@
       "observed_at": "2026-12-23T02:25:47.438Z",
       "turn": 22718,
       "summary": "G1 single checked exploration and return; G2 troll combat isolated, max one HP loss recovered, exact invisible lich identified by towel and retreated before contact due no MR; no HP loss from lich. G4 exact new L magic missile, M uncursed lamp, N digging, food. G3 no descent, down not located; no unchecked hole. T22718 status full42/42 Fly AC−10 g22,15, q off, lamp/candle off. Exact S prompt then y, verified EU logged in Ensslin and r Resume last save [nh367-hdf]. Real scheduled execution boundary, not voluntary gameplay pause."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T02:30:30.581Z",
+      "turn": 22718,
+      "summary": "G0 matching native restore Ensslin dwarf Valkyrie 3.6.7-1 D23 g22,15 full42, same T22718. Exact inventory 2 food rations, armor/cloaks as prior, ring B left/p right. L warning3 in y9 not approached. G4 controlled digging test intended after verified source, avoids L/troll risk, no adjacent threat, HP full half physical; G6 one lateral use only, stop on result."
     }
   ],
   "model_metadata": {
