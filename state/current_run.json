@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 654,
+  "sequence": 655,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T04:22:06.232Z",
-  "checkpointed_at": "2026-12-23T04:22:06.232Z",
-  "base_revision": "d3fe28093f0bcf26627694626393351d99991195",
+  "status": "paused",
+  "observed_at": "2026-12-23T04:25:33.077Z",
+  "checkpointed_at": "2026-12-23T04:25:33.077Z",
+  "base_revision": "af818ff8af43cd50be6d626f83903f3701a50143",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,20 +20,20 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 5,
     "max_dungeon_level": 26,
-    "turn": 24121,
-    "x": 16,
-    "y": 6
+    "turn": 24171,
+    "x": 72,
+    "y": 18
   },
   "stats": {
     "hp": 64,
     "hp_max": 64,
-    "power": 46,
+    "power": 51,
     "power_max": 51,
     "ac": -13,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 30,
+    "gold": 51,
     "wisdom": 16,
     "strength": 25,
     "dexterity": 18,
@@ -1707,7 +1707,7 @@
       "identity": "brass lantern",
       "buc": "blessed",
       "quantity": 1,
-      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown. | T23820 ON, T23885 OFF, no dim warning, remaining fuel unknown."
+      "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown. | T23820 ON, T23885 OFF, no dim warning, remaining fuel unknown. | T23886 ON; T24171 direct lamp off before native save."
     },
     {
       "letter": "Q",
@@ -1778,16 +1778,16 @@
       "appearance": "black gems",
       "identity": null,
       "buc": null,
-      "quantity": 3,
-      "notes": "T24118 exact picked from hill giant loot; prior s yellow stowed."
+      "quantity": 0,
+      "notes": "T24118 exact picked from hill giant loot; prior s yellow stowed. | T24171 sold entire stack to Kabalebo for 9 gold."
     },
     {
       "letter": "y",
       "appearance": "blue gems",
       "identity": null,
       "buc": null,
-      "quantity": 4,
-      "notes": "T24118 exact picked from hill giant loot; prior y single blue stowed."
+      "quantity": 0,
+      "notes": "T24118 exact picked from hill giant loot; prior y single blue stowed. | T24171 sold entire stack to Kabalebo for 12 gold."
     }
   ],
   "identified_items": [
@@ -1981,6 +1981,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "Main D5 up16,6→cardinal door18,6→19,6→20,14→27,14→31,17→35,17→35,19→door36,19→37,19→44,15→47,13→51,13→door52,13→62,14→63,15→64,15→65,16→67,16→68,17→69,17→70,17 Kabalebo shop→72,18. Sold 3 black gems s for 9 and 4 blue y for 12, total loose gold51, 4482 bagged previously. Existing bag gems/book confirmed still inside, no extraction, no debt or injury. Lantern switched off, S/y native save returned exact Ensslin EU launcher r Resume [nh367-hdf], T24171.",
     "Main D4 return x5,14→door9,15→corridor x29,12→34,14 east x52,14→52,12→59,7→61,7. Green mold avoided. Hobgoblin slain T24071 no damage. H hill giant68,6 exact, boulder and cursed elven dagger thrown and missed; isolated T24114 killed in one Excalibur+tentacles action, HP64. Loot66,6: Y wand of digging, 3 black gems s, 4 blue y selectively secured T24118; mithril/corpse left. Bagged S/R and prior gems T24117 to resolve item-slot limit, no unsafe wand/container. Down71,5 to Main D5 up16,6 T24121 full64, malformed old dust ward not relied on.",
     "D12 west Catacombs vaults explored and gems safely secured, then #invoke F T24057 produced actual controlled level prompt. Chose 4 (3.6.7 dungeon.c get_level upward from Mines to main parent); actual Main D4 x5,14 T24058 HP64/64 Pw41/51 AC−13 Fly. No injury; no MR/reflection yet. D uncursed teleport retained. Known up5,13, ordinary down71,5, Mines branch35,7 (do not enter). Nearby F3,16 and armor10,15 not yet identified.",
     "D12 T24021–57 northwestern maze x13,4→12,5→14,7→10,8→10,10→6,10→6,12→10,12→10,16→8,20→5,19→5,17. Scroll confuse monster at7,20 refused due burden; Y plaid book stowed T24044, unencumbered. Secret doors4,19 and4,17 discovered, negative trap checks/open; x3,19 empty; x3,17 two yellow gems + gray stone. Second levelport trap3,17 triggered despite Fly, controlled same level12 kept x3,17 T24056. Two yellow gems selectively acquired U T24057; gray stone left. Nurse warning distant, no HP harm. No required tool or MR/reflection. Third east vault possible but marginal value vs time.",
@@ -2693,7 +2694,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "D5 main up16,6. General shop Kabalebo southeast door70,17 verified historical, approach via known map. Sell genuine gems or price-ID with no debt; examine fresh item stock and seek BUC/ID, MR/reflection/tool. Form minimum expiry T24440, no water/phase where reversion lethal. F cooldown reset T24057. D teleport and Z source-backed scare scroll exterior.",
+  "next_action": "Resume original EU nh367-hdf only and reconcile CP655, D5 Kabalebo general shop (72,18) full form HP. Shopkeeper peaceful; no debt. Extract selected bagged gems and price/sell for protection; inspect actual shop stock; prioritize permanent MR/reflection and statue-breaking tool. Avoid any lethal reversion terrain; minimum form expiry T24440. T lantern off. D uncursed teleport and Z source-backed scare scroll exterior, Orb cooldown reset T24057.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5576,6 +5577,12 @@
       "observed_at": "2026-12-23T04:22:06.232Z",
       "turn": 24121,
       "summary": "D5 main x16,6 HP64/64 Pw46/51 AC−13 Fly. D4 isolated giant defeated without damage; Y digging and seven gems acquired; safe item-slot management. Original D5 up verified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T04:25:33.077Z",
+      "turn": 24171,
+      "summary": "G1 verified D5 route, corrected cardinal doorway movement after unchanged location. G4 actual s/y gem sales for 9/12, 51 loose gold; canceled bag menu with no extraction. T off, actual S/y and EU Ensslin launcher r Resume [nh367-hdf]; no gameplay after. HP64/64 Pw51/51 AC−13 Fly, safe shop, normal status. Mission ongoing."
     }
   ],
   "model_metadata": {
