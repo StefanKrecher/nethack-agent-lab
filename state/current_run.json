@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 851,
+  "sequence": 852,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:22:59.335Z",
-  "checkpointed_at": "2026-12-23T20:22:59.335Z",
-  "base_revision": "d2aaa19fec73ab2fb0f83e85b50d4c0403a384bf",
+  "observed_at": "2026-12-23T20:26:24.770Z",
+  "checkpointed_at": "2026-12-23T20:26:24.770Z",
+  "base_revision": "fc8e092db59487be84e50a4ca42482789734059f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 28,
-    "turn": 30159,
+    "turn": 30166,
     "x": 35,
     "y": 7
   },
@@ -1337,11 +1337,11 @@
     {
       "letter": "d",
       "identity": "wand of cancellation",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "charges": 0,
       "recharges": 0,
-      "notes": "T18558 full identify exact wand of cancellation (0:5), external. NEVER put in bag of holding; never self-zap. Source zap.c cancel_monst: targeted monster may resist via MR, otherwise mcan=1; no automatic visibility restoration and no claim guaranteed on demon. Important tactical control. | T25289/T25347 exact (0:2), T25348 successfully directed west at green slime (MR0, source unresistable), two strikes killed no slime; (0:1) inferred, reverify. | T26537 one exact direction zap at water nymph, no resist or effect message; last known charge consumed, cancellation not confirmed. Retain exterior NEVER bag. | T30018 exact full identify."
+      "notes": "T18558 full identify exact wand of cancellation (0:5), external. NEVER put in bag of holding; never self-zap. Source zap.c cancel_monst: targeted monster may resist via MR, otherwise mcan=1; no automatic visibility restoration and no claim guaranteed on demon. Important tactical control. | T25289/T25347 exact (0:2), T25348 successfully directed west at green slime (MR0, source unresistable), two strikes killed no slime; (0:1) inferred, reverify. | T26537 one exact direction zap at water nymph, no resist or effect message; last known charge consumed, cancellation not confirmed. Retain exterior NEVER bag. | T30018 exact full identify. | T30162 dropped on D4 stair, impact other falls, not carried."
     },
     {
       "letter": "f",
@@ -1413,7 +1413,8 @@
       "buc": "uncursed",
       "wear": null,
       "erosion": "thoroughly burnt",
-      "notes": "T20255 exact worn; giant struck displaced image twice, fire rays eroded to thoroughly burnt. T20271 exact inventory. | T22557 pre-poly intentionally removed exterior, still off T22718; restore only on dry natural form."
+      "notes": "T20255 exact worn; giant struck displaced image twice, fire rays eroded to thoroughly burnt. T20271 exact inventory. | T22557 pre-poly intentionally removed exterior, still off T22718; restore only on dry natural form.",
+      "location": "bag of holding"
     },
     {
       "letter": "r",
@@ -1560,9 +1561,9 @@
     {
       "letter": "k",
       "identity": "bag of holding",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T22267 exact Sokoban prize at42,19. BUC unknown, leave outside x; never put either bag in the other."
+      "notes": "T22267 exact Sokoban prize at42,19. BUC unknown, leave outside x; never put either bag in the other. | T30162 dropped on D4 stair, impact other falls, not carried."
     },
     {
       "letter": "o",
@@ -2382,7 +2383,7 @@
       "buc": "blessed",
       "location": "inventory",
       "wear": null,
-      "charges": 25,
+      "charges": 11,
       "enchantment": null,
       "notes": "T30012 third wish, exact P magic marker, amber altar and blessed pickup T30013. New factory marker30–99 source; separate from depleted marker in bag. | T30018 exact full identify."
     },
@@ -2432,6 +2433,17 @@
       "charges": null,
       "enchantment": null,
       "notes": "T30085 seventh exact wish 2 uncursed scrolls of genocide, both altar checked, exact b pickup T30087. G6 single named species only. | T30088 consumed both; exact wiped out all master mind flayers and all mind flayers."
+    },
+    {
+      "letter": "T",
+      "identity": "brass lantern",
+      "quantity": 1,
+      "buc": "blessed",
+      "location": "inventory",
+      "wear": null,
+      "charges": null,
+      "enchantment": null,
+      "notes": "T30160 extracted, T30161 out of power. Replenished by blessed scroll of charging written from NR9 blanked with uncursed water; source read.c age1500, T30165 blue glow, T30166 lamp now ON. Preserve invocation candles."
     }
   ],
   "identified_items": [
@@ -3451,7 +3463,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D4 main @35,7 full191 AC−15. G7 prepare light from x bag (blessed brass lantern, oil lamp backup; check actual fuel and turn on before Valley); p TC right t free left. G3/G6 controlled F invoke once after 264 turns since last T29895, rnz100 distribution source rnd.c often <=264; not guaranteed, tired adds 3d10, don't repeat. If prompt exact positive 28 reaches Valley via teleport.c find_hell and prior T25157 arrival68,20. Valley dat/gehennom.des nonteleport/hardfloor/nommap, up68,19 verified earlier, down source (1,1)+offset (2,2)=3,3, paths partly randomized. Light and independent retreat via actual up stair; F cooldown resets, preserve c/Y monster relocation, no self teleport. Avoid Moloch priest hostility/altar; ghosts and vampires Excalibur+6 drain resistance, master lich remains (MR+fire); mind flayer species removed. Gear strong and verified, no optional gate solely depth. Gaps healing/shock/sleep/disintegration not confirmed, free action/reflection and HP life saving provide alternatives; do not enter new phase blindly. Reverify landing frame before actions.",
+  "next_action": "T30166 main D4 @35,7 full191 AC−15. G7 light resolved: T brass lantern empty, source read.c blessed charge age1500; retrieved NR9 and one ordinary water, blanked scroll, P marker0:25 wrote known charging, j blessed scroll read, selected T via * exact, blue glow, lamp ON confirmed. P exact0:11. Empty d cancellation/k bag dropped at D4 branch (impact other falls), no nesting. Old w stowed. T fresh lit, estimated source1500 fuel, preserve 7 invocation candles. F last used T29895, elapsed271, one deliberate safe attempt now with p control. G3/G6/G7 direct F positive28 (never zero/negative), previous Valley arrival near68,20 known up68,19. Source Valley no ordinary self teleport, hardfloor, nommap; if F ready, verify actual arrival and scope surroundings before moving. Gear: AC−15,191 HP, MR/reflection, very fast, free action, lifesaving, conflict available, n death4, fire7, striking4, c/Y tele1 each, lizard/horn/W levitation, complete quest Bell/Orb, 7 candles. No MMF/regular mind flayers or arch liches. Unconfirmed sleep/shock/disintegration; avoid preventable special attacks, retreat physical. If F ignores, wait productively/ordinary travel, do not repeat immediately.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7516,6 +7528,12 @@
       "observed_at": "2026-12-23T20:22:59.335Z",
       "turn": 30159,
       "summary": "Mines1 from75,12 through exact observed prior route (avoid traps and e54,16) to34,14 up. Main D4 arrival35,7 full191 AC−15. No local hostiles. F elapsed264; plan one controlled attempt from main after light preflight."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:26:24.770Z",
+      "turn": 30166,
+      "summary": "G7 light initially failed, brass lantern empty. G1 water removal burden declined; dropped d empty cancellation/k empty spare BoH at D4 branch, d or k may have fallen, not carried. NR9 uncursed dipped one water, faded blank, P wrote charging (known type) → j blessed scroll, read and exact T selected from full menu. Blue glow, source blessed lamp recharge1500 fuel; lamp ON verified. P exact11, full HP15 AC, unencumbered. Ready for one F attempt."
     }
   ],
   "model_metadata": {
