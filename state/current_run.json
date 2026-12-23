@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 572,
+  "sequence": 573,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T00:50:15.493Z",
-  "checkpointed_at": "2026-12-23T00:50:15.493Z",
-  "base_revision": "734855622f8db67cae0f07b949ba711f6898a427",
+  "observed_at": "2026-12-23T00:53:22.508Z",
+  "checkpointed_at": "2026-12-23T00:53:22.508Z",
+  "base_revision": "e6ead4002ba986fbd299470c6f973fc7b05c6728",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Sokoban, top",
     "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 21311,
-    "x": 32,
+    "turn": 21336,
+    "x": 34,
     "y": 5
   },
   "stats": {
@@ -1685,6 +1685,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban soko1-1 validated independent candidate plan: 443 cardinal pushes, 1050 cardinal actions from initial T21311 position32,5; all 15 remaining holes x35..49,y5 filled in simulation, only spare (29,16). FIRST group completed through x35,5 at T21336 ('The boulder falls into and plugs a hole in the floor!'), 14 holes left x36..49. Reverify each source, destination, stance, live threats and hole/terrain at every push. Stop on any mismatch. Reference source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/dat/sokoban.des. Computed on observed current boulders (not hidden state), independently simulated against source floor and player BFS, all 15 destinations valid. Full plan groups (start coordinate, cardinal push directions, terminal hole): [{\"start\":[31,11],\"hole\":[35,5],\"count\":12,\"dirs\":\"EEENNNWNNNEE\"},{\"start\":[37,11],\"hole\":[36,5],\"count\":13,\"dirs\":\"WWWNNNWNNNEEE\"},{\"start\":[28,11],\"hole\":[37,5],\"count\":17,\"dirs\":\"EEEEEENNNWNNNEEEE\"},{\"start\":[31,15],\"hole\":[38,5],\"count\":19,\"dirs\":\"NNNNEEENNNWNNNEEEEE\"},{\"start\":[29,14],\"hole\":[39,5],\"count\":21,\"dirs\":\"EENNNEEENNNWNNNEEEEEE\"},{\"start\":[34,14],\"hole\":[40,5],\"count\":23,\"dirs\":\"WWWNNNEEENNNWNNNEEEEEEE\"},{\"start\":[36,15],\"hole\":[41,5],\"count\":27,\"dirs\":\"WWWWWNNNNEEENNNWNNNEEEEEEEE\"},{\"start\":[32,18],\"hole\":[42,5],\"count\":29,\"dirs\":\"ENNNWWNNNNEEENNNWNNNEEEEEEEEE\"},{\"start\":[30,18],\"hole\":[43,5],\"count\":32,\"dirs\":\"EEENNNWWNNNNEEENNNWNNNEEEEEEEEEE\"},{\"start\":[28,18],\"hole\":[44,5],\"count\":35,\"dirs\":\"EEEEENNNWWNNNNEEENNNWNNNEEEEEEEEEEE\"},{\"start\":[31,9],\"hole\":[45,5],\"count\":38,\"dirs\":\"EEESSSWWWSSSNNNNEEENNNWNNNEEEEEEEEEEEE\"},{\"start\":[37,9],\"hole\":[46,5],\"count\":39,\"dirs\":\"WWWSSSWWWSSSNNNNEEENNNWNNNEEEEEEEEEEEEE\"},{\"start\":[29,9],\"hole\":[47,5],\"count\":42,\"dirs\":\"EEEEESSSWWWSSSNNNNEEENNNWNNNEEEEEEEEEEEEEE\"},{\"start\":[32,16],\"hole\":[48,5],\"count\":47,\"dirs\":\"ESSSWWWWNEEEENNNWWNNNNEEENNNWNNNEEEEEEEEEEEEEEE\"},{\"start\":[35,16],\"hole\":[49,5],\"count\":49,\"dirs\":\"WWSSSWWWWNEEEENNNWWNNNNEEENNNWNNNEEEEEEEEEEEEEEEE\"}]",
     "Sokoban D4 T21311 Nalfeshnee killed T21309 after lured north from (31,8) through (33,7) into (32,6); no further demon detected in T21310 towel scout, removed T21311. Verified permanent burned Elbereth on down staircase27,5 T21298. Hero (32,5) full HP, open retreat. Prior I(30,12) remembered creature NOT live confirmed, giant mimic x42,5 over hole, original zoo still dense.",
     "Sokoban D5 T21284–95 row17 east, exact armor48,16 orcish helm atop broken door, spotted jelly46,9 avoided, up45,12 exact. D4 top arrival down27,5, map soko1-1 known same overall puzzle. Current visible warning2 x31,8, I x30,12, m x42,5 and no adjacent foe. Scout only.",
     "Sokoban D6 T21246–84: safe old solved route, human zombie x25,13 exact and quivering blob x47,13 exact bypassed, towel scouts did not identify mindless warnings, always removed. East corridor y16, return up47,10, D5 arrival down36,17. D5 up45,12, known row17 east and armor at48,16 door, verify actual. Visible G and warning1 north separated by wall.",
@@ -1992,6 +1993,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "First additional hole35,5 filled, 14 left; mimic intermittently x42,5, gold glyph currently, still actual hole under it; must neutralize from safe side before pushing into that hole. Wand x44,5 also overlies hole. Never step into either until terrain confirmed filled. No other visible local threat, warning behind holes remains relevant.",
     "Nalfeshnee eliminated (T21309 kill, warning vanished, telepathy T21310 no &). Its weakening spell T21307 may have reduced innate strength, gauntlets still HUD25; equipment and HP intact T21311. Cancellation0:2, do not count as reliable against high-MR. Remaining zoo and mimic hazards unresolved; no blind pushes; seek item at (27/28,14) ring only after exact farlook and safe path.",
     "D4 top no teleport; exact prior invisible nalfeshnee must reobserve (new warning2 x31,8 likely but not confirmed). MGC spells armor destruction, curse, weakening, stun, higher level summons. No MR/free action or healing potion; Orb half damages only. Northern escape down27,5 kept immediately. Unknown dense zoo, mimics, pit chain; G7 forbids blind pushing.",
     "D5 Sokoban warning1 near x39,14 unknown, G x37,11 unknown; east route separated by wall, reobserve. No blind contact with spotted jelly seen historically. No pushes on solved floors.",
@@ -2300,7 +2302,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Reverify current puzzle against actual terrain (holes x35–49,y5, 16 genuine boulders pending exact checks), source soko1-1, solve 15 holes with validated plan and each push verification. Need address top giant mimic over pit from safe side; don't enter holes. Zoo threats remain, no blind door opening. Preserve escape and food. If time boundary, native save and maintain exact solution state.",
+  "next_action": "Continue validated Sokoban plan at group 2: from boulder37,11 push WWWNNNWNNNEEE using cardinal BFS to each stance. Verify every push and abort on new/moving warning or status/map change. Current hero34,5; first group complete; hole36,5 next. Giant mimic x42,5 intermittently warning/visible/coin disguise; don't approach until exact threat controlled. No zoo entry until gates satisfied.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4691,6 +4693,12 @@
       "observed_at": "2026-12-23T00:50:15.493Z",
       "turn": 21311,
       "summary": "G2/G6/G8: T21296 exact invisible nalfeshnee & x31,8 via telepathy; original I(30,12) remembered only. T21298 exact fire-burned Elbereth at return stair27,5, wand v extracted. Lured via north passage x33,7 to x32,6. Two checked cancellation zaps south T21305/T21307 (no guarantee; second followed by actual spell weakening and three attacks, HP145/148). Source 3.6.7 zap.c cancel_monst NOTELL, MR65 and mcastu.c cooldown≥2, mage spell ranges; no MR. Adjacent confirmed warning, performed two force-fight south Excalibur blows T21308 hit, T21309 'You kill it!', full HP148. T21310 towel scout no & or northern threat, removed T21311, inventory confirms all worn gear unchanged, uncursed bag25 items, cancellation(0:2), St25 with gauntlets. Underlying strength potentially reduced; cannot assume otherwise. Prior critical blocker removed. No puzzle pushes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T00:53:22.508Z",
+      "turn": 21336,
+      "summary": "G1/G6/G7: exact boulder31,11 and destination floor from farlook, moved to stance; previous I(30,12) cleared via m+west (3.6.7 hack.c nopick avoids auto attack on remembered invisible glyph), actual successful move no monster. Computed 443-push full candidate and independent source geometry/cardinal reachability simulation validated all 15 remaining holes, one spare. Executed group1 12 checked pushes, stopping on each distant mimic warning/display change; silent repeated push accepted only when actual hero and boulder positions matched exact expected. T21336 exact boulder plugs hole at (35,5), hero34,5 HP148/148 PW37 AC−3 normal hunger unencumbered. Next group37,11; no other push. Do not copy plan without live reconciliation."
     }
   ],
   "model_metadata": {
