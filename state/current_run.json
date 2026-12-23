@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 791,
+  "sequence": 792,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T16:40:18.339Z",
-  "checkpointed_at": "2026-12-23T16:40:18.339Z",
-  "base_revision": "d1c122ba016c5131c470ccfba362122968056a4e",
+  "observed_at": "2026-12-23T16:44:07.140Z",
+  "checkpointed_at": "2026-12-23T16:44:07.140Z",
+  "base_revision": "74679e80865b2db1ddc02befd19452504008b5c7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 28,
-    "turn": 28423,
-    "x": 17,
-    "y": 6
+    "turn": 28484,
+    "x": 46,
+    "y": 16
   },
   "stats": {
     "hp": 191,
@@ -1689,11 +1689,11 @@
       "known_charges_spent": 1
     },
     {
-      "letter": "i",
+      "letter": null,
       "identity": "candle",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T22672 flame flickers low, snuffed exact T22673, very little fuel. Seven invocation candles remain bagged."
+      "notes": "T22672 flame flickers low, snuffed exact T22673, very little fuel. Seven invocation candles remain bagged. | T28461 lit, T28475 consumed. 7 invocation reserved."
     },
     {
       "letter": null,
@@ -2177,6 +2177,13 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "D4 door61,7 exact pickup T28416. Use to suppress invisibility for shops only after noncursed confirmed. No claim MR/displacement protection."
+    },
+    {
+      "letter": "N",
+      "identity": "lizard corpse",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "D5 hostile lizard slain T28448; exact N fresh corpse pickup T28450, second exterior reserve in addition to uncursed J."
     }
   ],
   "identified_items": [
@@ -3191,7 +3198,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D5 main up17,6, full191 AC−8. Dust ward illegible; do not rely. D4 mummy wrapping K obtained, BUC unknown, seek altar/pet verification before wear. Known D5 down58,5, route via east door19,6 and corridors. Store southeastern D5 potential resources if safe entry, but do not wear K blindly. Can investigate uncompleted D5 rooms. F last T28401, keep cooldown.",
+  "next_action": "D6 ordinary main up (46,16) T28484 full191 HP AC−8. D5 new door27,7 opened, shortcut discovered, hostile pony avoided. D6 route to down23,7 via main corridors; check map and exact stair, never assume dust ward. D7 main resources / altar search, mummy wrapping K still unknown BUC. F last T28401, no test before T28601. Seven invocation candles in bag, i exhausted.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6896,6 +6903,12 @@
       "observed_at": "2026-12-23T16:40:18.339Z",
       "turn": 28423,
       "summary": "D4 controlled known room/corridor route (49,12→50,9→55,9→57,7→60,7), direct open door61,7 mummy wrapping K pickup T28416 unencumbered. Ordinary down71,5 reached T28422 bypassing boulder and loot. D5 arrival up17,6 T28423 exact full191 AC−8; malformed dust inscription '  b   ?n' not protective. No adjacent hostile observation, normal status. No wish or ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T16:44:07.140Z",
+      "turn": 28484,
+      "summary": "D5 actual arrival x16,6 (correct previous x17 by fresh F). Northern room previously discovered hidden door27,7 checked no traps and opened T28437; new east shortcut along x27..34,y8 to x34..37,y10 then x37..47,y11. Telepathy exact hostile saddled pony and lizard; failed partly eaten carrot throw T28443, pony kicked 1HP then avoided; no tame claim. Lizard exact one Excalibur kill and N corpse obtained, full191. Unknown warning persisted under telepathy; lighting known candle i exposed quivering blob, exact nearby list and killed in two individually observed sword blows T28463, no harm. Floating eye avoided. Route via x47,11 rock→x47,4 door48,4; i consumed T28475, no claim of light. D5 regular down57,5 T28483, D6 arrived T28484 full191, no adjacent threats. No ascension."
     }
   ],
   "model_metadata": {
