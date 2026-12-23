@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 794,
+  "sequence": 795,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T16:48:54.641Z",
-  "checkpointed_at": "2026-12-23T16:48:54.641Z",
-  "base_revision": "620d676d5131163b2124e1c4e31c85ded8767d01",
+  "observed_at": "2026-12-23T16:49:51.346Z",
+  "checkpointed_at": "2026-12-23T16:49:51.346Z",
+  "base_revision": "affa2f594627a8d2097055e2c493d404cf20d215",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 28558,
+    "turn": 28559,
     "x": 10,
     "y": 18
   },
@@ -2186,11 +2186,19 @@
       "notes": "D5 hostile lizard slain T28448; exact N fresh corpse pickup T28450, second exterior reserve in addition to uncursed J."
     },
     {
-      "letter": "P",
+      "letter": null,
       "identity": "scroll of identify",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "notes": "D7 main SW room (10,18), exact pickup T28558. 3.6.7 read.c SCR_IDENTIFY all BUC safe when nonconfused; cursed identifies one, other BUC may identify multiple. No effect claimed yet."
+      "notes": "D7 main SW room (10,18), exact pickup T28558. 3.6.7 read.c SCR_IDENTIFY all BUC safe when nonconfused; cursed identifies one, other BUC may identify multiple. No effect claimed yet. | T28559 consumed identifying V."
+    },
+    {
+      "letter": "V",
+      "identity": "ring of conflict",
+      "appearance": "wooden ring",
+      "quantity": 1,
+      "buc": "uncursed",
+      "notes": "T28559 exact formal identification; OFF. Crowd control asset, evaluate slot and effects."
     }
   ],
   "identified_items": [
@@ -2396,6 +2404,11 @@
       "appearance": "combat boots",
       "identity": "fumble boots",
       "evidence": "T27150–51 D24 chest scroll J identify exact uncursed+0 fumble boots R. Dropped T27152; not worn, jumping j retained."
+    },
+    {
+      "appearance": "wooden ring",
+      "identity": "ring of conflict",
+      "evidence": "T28559 direct identify result exact V an uncursed ring of conflict."
     }
   ],
   "map_summary": [
@@ -3205,7 +3218,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D7 SW room 10,18, full191 AC−8, sighted no Conf. G4 read P exact identify is safe for any BUC per 3.6.7 read.c, no curse harm, at least one identification. Choose K mummy wrapping first to enable safe shop access if uncursed; if additional slots select E striking charge, Y teleport charges, Z murky potion, remaining key unknowns. Verify actual result after each choice. Unknown warning elsewhere naga hatchling, no adjacency. Do not rely on new east hidden door11,18 without trap check. Gold189 exterior, bag if needed.",
+  "next_action": "D7 SW room 10,18 full191 AC−8. P ID consumed, V formally uncursed ring of conflict OFF. Actual unknown V seen in identify menu contradicted bag-only observation; chose it because potential direct mobility/ascension kit benefit. Plan source research conflict in Castle/astral, no wear around peaceful or tame. t free action LEFT, p cursed teleport control RIGHT; keep both on until controlled conflict use explicitly justified and p/slots addressed. K mummy wrapping unknown BUC. Explore newly found hidden door11,18 after trap check; preserve safe route. Gold189 exterior and reserve1182 total if bagged.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6928,6 +6941,12 @@
       "observed_at": "2026-12-23T16:48:54.641Z",
       "turn": 28558,
       "summary": "D7 Oracle telepathy exact mountain nymph x18,5, guardian naga hatchling and peaceful Oracle. Full-map object list exact scroll of identify in SW room10,18. New south door23,7 checked no traps/opened; west alternate reached x19,4. Nymph x18,5 isolated across doorway/corner; R dagger and two elven daggers thrown SW, exact killed T28536, all three recovered T28539; no melee or theft. Southward warning unknown persisted under telepathy; exact visible gold golem at16,10, killed two observed sword blows T28545 full191; 189 gold picked T28547. Bag tools actual seven candles only, all preserved. Known SW path reached room; new hidden door11,18 found T28557. Actual P scroll identify T28558 obtained. G4 source read.c confirms safe to read all BUC without Conf, no read yet. Full191 AC−8 normal."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T16:49:51.346Z",
+      "turn": 28559,
+      "summary": "At full191 and no Conf, read P exact identify. Menu revealed actual exterior wooden ring V (not in bag); high strategic potential, selected first rather than K to resolve ring capability. Actual T28559 'V - an uncursed ring of conflict.' One identification only, consumed scroll; K remains unknown and other items not formally identified. V OFF, retain t and p. No damage; no claim of levitation, wish or ascension."
     }
   ],
   "model_metadata": {
