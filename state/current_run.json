@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 712,
+  "sequence": 713,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T07:52:21.571Z",
-  "checkpointed_at": "2026-12-23T07:52:21.571Z",
-  "base_revision": "f0d5fc28a80bfb708e4faffaa2aa62974382ebcb",
+  "observed_at": "2026-12-23T07:54:03.472Z",
+  "checkpointed_at": "2026-12-23T07:54:03.472Z",
+  "base_revision": "81f8e1162bcce2bf40529c0aa9b5fe74845e2935",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom / main",
-    "dungeon_level": 4,
+    "branch": "Gnomish Mines",
+    "dungeon_level": 5,
     "max_dungeon_level": 28,
-    "turn": 25886,
-    "x": 71,
-    "y": 5
+    "turn": 25927,
+    "x": 34,
+    "y": 14
   },
   "stats": {
     "hp": 191,
@@ -2861,6 +2861,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "Mine1 D5 up34,14 actual T25927 from main D4 branch down35,7, full HP191; reverse known. D5 down75,12, safe prior route reobserve.",
     "D8 main arrival75,17 known D9 up68,6 verified; safe current reverse stair. Current corridor west with visible potion at70,18; stairs up44,7 and Sokoban branch64,6 known; reverify actual target.",
     "D9 T25689 full HP191 on exact dust Elbereth at65,6, peaceful large cat along east room, no hostile appeared during recovery. Known up68,6 visible, may lead D8; actual destination reverify. D9 local chest70,8, armor shop known. F cooldown reset T25653, no early re-invocation. One food ration in bag after consuming exact one T25688.",
     "T25653 successful F Orb levelport after five failures, actual prompt and positive target9; arrived D9(65,6) HP96/191, sighted no Conf. Orb cooldown reset, do NOT retry early. Current east room dry, f at (68,6) 3 tiles away, identity/stance pending; no immediate adjacent monster; verify before any motion. Known D9 stash70,8, shop, mapped stairs; recover to reliable resupply and replenish escape/defense, not Castle until G7 passes. t speed consumed, temporary very fast active.",
@@ -2923,7 +2924,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D4 actual arrival71,5 full HP191. No immediate enemy, known boulder65,5, route west via x70,6..61,7 and known corridor toward Mines branch down35,7 (verify). Do not use D4 main up unless necessary. Minetown altar neutral known. Seek BUC new enchant armor, amulet, water, combat boots, wooden ring. Gold5698 short702 for protection, no premature donation. Preserve free-action target D17 historical duplicates.",
+  "next_action": "Mine1 D5 arrival34,14 full HP191, no immediate hostile; verify exact path to down75,12, avoiding traps61,7 and western16,9, no blind movement. Continue to Mine2 and Minetown altar for BUC/armor. Money5698 remains below protection threshold; seek safe gold. No new Castle advance.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6154,6 +6155,12 @@
       "observed_at": "2026-12-23T07:52:21.571Z",
       "turn": 25886,
       "summary": "Kabalebo exact no money owed (p); peaceful merchant blocked path, nonattack m4 yielded 'Pardon me, Kabalebo.' and moved him, west exit, no attack. Safe reverse route through known D5 corridors, floating eye48,15 exact avoided without melee, rocks avoided, hidden door28,7 found but left. Returned 16,6 exact : staircase up, < actual D4(71,5) HP191 no adjacent hostile, no new turn. G1/G3 checked."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T07:54:03.472Z",
+      "turn": 25927,
+      "summary": "D4 known route from71,5 to east door61,7; isolated elf mummy destroyed in two Excalibur blows (HP dipped189 then recovered), mummy wrapping left. North corridor rothe killed at54,5, fresh exact corpse eaten T25909, no adverse status. Via53,6→51,6→41,7→41,9→36,9→35,7 full HP; exact : staircase down, > actual Gnomish Mines1 D5 (34,14) HP191 no adjacent hostile. G1/G2/G3/G4 checked, no further turn."
     }
   ],
   "model_metadata": {
