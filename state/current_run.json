@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 819,
+  "sequence": 820,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:49:06.394Z",
-  "checkpointed_at": "2026-12-23T17:49:06.394Z",
-  "base_revision": "64b5dba30e5e9600ab86607be35983c388049ec4",
+  "observed_at": "2026-12-23T17:50:07.468Z",
+  "checkpointed_at": "2026-12-23T17:50:07.468Z",
+  "base_revision": "373bed6d6e1d8eda70755ebd4abd2219405730d6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29667,
-    "x": 11,
+    "turn": 29668,
+    "x": 14,
     "y": 12
   },
   "stats": {
@@ -3232,7 +3232,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G7 bounded jump preflight PASS at observed D27 dry11,12 T29667 full191, no hunger/encumbrance/status, j blessed +0 jumping boots worn, no leg injury from xan. Exact visible unobstructed line: x12,12 dry bare floor, x13,12 water, x14,12 via farlook exact empty doorway; x15 bare floor; no adjacent threat, rock troll relocated by Y now9,13 (exact), distance2 behind; no monster on x12–14. D27 gate destroyed T29657, source dbridge.c removes gate trap, open D_NODOOR. Physical #jump exact target14,12 at straight distance3, source apply.c/check_jump and dothrow.c/hurtle_jump verify ≤3 and temporary waterwalk; any unseen blocker on water13 would truncate BEFORE water onto dry12, empty dry doorway14 confirmed; no other move between targeting and commit. Observe target cursor screenshot and exact valid selection, cancel on any ambiguity. Independent escape F cooldown proven >999 (not used since T28607), positive ordinary9/19, c inferred2, Y still unconfirmed remaining but two verified charges used. Return by jump from gate14 to dry11/12 only if actual clear; if threatened, F levelport. V conflict on, t off, no blind melee. After landing immediately inspect actual position and threats; no automatic advancing. No wish yet.",
+  "next_action": "G7 front crossing SUCCESS: D27 actual dry gate14,12 full191, T29668 no adverse effects. #jump from11,12 to14,12 selected via three numeric6 cursor steps (floor, water illegal, doorway legal) screenshot, final period exact 'You move over a moat.' and settled @14,12 with same HP. Independent F still ready, return jump from14 to11 via water13/dry12 if clear. Rock troll exact9,13 west, no adjacent threat on landing; @17,14 and E21,12 inside, soldiers and other enemies distant, identify exact before engaging. V conflict on, t free action off; use safe chokepoint close to gate; no headlong advance. Next objective clear courtyard individually, route through already known storerooms towards actual wishing tower, check version source and previous map; no wish yet. c inferred2, Y remaining unknown, F untouched. Food i C-ration, y2, normal hunger.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7105,6 +7105,12 @@
       "observed_at": "2026-12-23T17:49:06.394Z",
       "turn": 29667,
       "summary": "T29657–29667 conflict in newly open courtyard: soldier wand kills golden naga; striking at hero exact Boing (MR) no damage. From9,12→10,12→11,12 safe dry; f R east dagger hit rock troll, not retrieved. Rock troll killed ogre lord at gate under conflict. G4 safe Y test east from dry11,12 succeeded: rock troll relocated to9,13 exact, gate14,12 now exact empty doorway, water13,12 visible, dry12 and empty15. HP191 throughout. Source jump preflight and independent F ready; no jump yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:50:07.468Z",
+      "turn": 29668,
+      "summary": "G7 controlled physical #jump: exact prompt, cursor x12 floor, x13 water (illegal as destination), x14 doorway legal; screenshot verified dry target. Period intermediate @12 then settled 'You move over a moat.' @14,12 T29668 HP191/191 AC−8 XL16, no hunger/status change, no injury. First successful front moat crossing this operation; actual courtyard revealed; no wish/ascension."
     }
   ],
   "model_metadata": {
