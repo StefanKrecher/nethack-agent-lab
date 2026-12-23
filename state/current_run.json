@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 832,
+  "sequence": 833,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T19:47:56.584Z",
-  "checkpointed_at": "2026-12-23T19:47:56.584Z",
-  "base_revision": "5e1f34cabc326ce01cd3a321afe79dd2f01ed50c",
+  "observed_at": "2026-12-23T19:49:00.961Z",
+  "checkpointed_at": "2026-12-23T19:49:00.961Z",
+  "base_revision": "9e52efe60f620354cbc9e0e699317f9360d6dcdd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 27,
+    "dungeon_level": 4,
     "max_dungeon_level": 28,
     "turn": 29895,
-    "x": 66,
+    "x": 22,
     "y": 6
   },
   "stats": {
@@ -3352,7 +3352,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G4 FAIL for optional direct zap K due random BUC, not charges: mkobj.c initial wishing 1–3, blessorcurse(17), recharged0; sp_lev.c no forced BUC; zap.c cursed backfire can destroy wand. Bag direct T29894 no ID/holy water, old marker exactly exhausted T8219/T12607/T16756 (write.c identify costs7–13), do not use. G3/G6/G7 deliberately return to confirmed neutral altar Minetown via F ordinary levelport main D4, previous successful exact T20579; quest artifact F independent source-bound ready >999 since T28607, current position protected dry on burned Elbereth and no adjacent threat, full HP/MR/reflection/free action, control ring p, c0:1, plenty nutrition. G2/3 check actual landing; known branch D4(35,7) -> Mines1 D5 up34,14/down75,12 -> Mines2 D6 up12,19/down37,6 -> Minetown D7 up9,14/altar55,17. Avoid sleep trap15,19 D6. V removed exact, t worn left, no conflict around priest. BUC test K on altar; optional n death and bagged unknowns only if safe; seek identify/charging, bless water/remove curse. Orb reset after use; plan cooldown for return or ordinary route. No actual wish yet.",
+  "next_action": "D4 actual levelport arrival @22,6 full191, normal/unencumbered. F cooldown reset at T29895/6; don't rely on until verified bound. East door23,6, floor corridor to room30–35; e eye30,6, G19,8 unverified peaceful. Confirm exact threats, use free action against paralysis only if needed (t worn left); avoid peaceful. Mines branch down35,7 known. Plan BUC test K on Minetown temple altar55,17 then return to deep game; n death wand unknown charges/BUC. No wish yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7303,6 +7303,12 @@
       "observed_at": "2026-12-23T19:47:56.584Z",
       "turn": 29895,
       "summary": "Bag exact 32 items: 1205 gold, 6 uncursed clear potions, two blessed blank scrolls+one uncursed blank, DAIYEN FOOELS/NR9 unknown, old uncursed magic marker documented depleted, no usable identify or known charging scroll. T29894-95 V conflict removed, t ring free action worn left, p cursed TC stays right. G4 rejected direct wish wand zap because random BUC may destroy valuable resource. G3/G6 preflight safe return to known neutral Minetown altar via F D4; actual landing mandatory before further input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T19:49:00.961Z",
+      "turn": 29895,
+      "summary": "G3/G6 preflight CP832 then #invoke F, exact 'To what level do you want to teleport? 4', actual D4 @22,6, HP191/191 AC-8 XL16. No immediate damage. G7 return to Minetown altar for K BUC, not voluntary dangerous zap."
     }
   ],
   "model_metadata": {
