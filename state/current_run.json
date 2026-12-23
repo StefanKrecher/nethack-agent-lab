@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 625,
+  "sequence": 626,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T03:09:39.866Z",
-  "checkpointed_at": "2026-12-23T03:09:39.866Z",
-  "base_revision": "c43617ca2d799bbdc9e8301847dfa5d1acd42198",
+  "observed_at": "2026-12-23T03:11:59.803Z",
+  "checkpointed_at": "2026-12-23T03:11:59.803Z",
+  "base_revision": "7a008cef0f677fa85792d66c55e275db975048bb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom / Medusa's Lair",
     "dungeon_level": 25,
     "max_dungeon_level": 26,
-    "turn": 22986,
+    "turn": 23007,
     "x": 38,
     "y": 12
   },
@@ -2558,7 +2558,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Re-establish durable dry ward and prepare natural form; find confirmed statue-breaking tool, prepare Castle",
-  "next_action": "D25 dry down38,12 Perseus intact, dust Elbereth degraded. K wand of digging recovered (BUC/charges unknown, another N), NOT striking. Q off B left f regen right p off. Form deadline T23057 (71 turns remaining conservatively); do not cross further water. Use durable engraving if confirmed suitable gem/ring or known digging wand (BUC/charge caution); seek dry strategic preparation and natural reversion, then restore r/E or w. D26 previous H/L high danger; approach only when ready; no claimed reflection. n levitation exterior verified T22956, 3 o rations. Confirm after ice vortex. G2/8 jellyfish wrong coordinate→water corrected in one input, exact x33,17 before kill; use indexed coordinates, not visual count.",
+  "next_action": "D25 dry down38,12 full42, P uncursed searching ring hard (per actual 'engrave in the floor'), durable exact Elbereth T22995. O blessed +4 accuracy also extracted (OFF). y/s/B/f/p/O all soft, safe canceled at append prompt; no items consumed. n levitation still confirmed after vortex. q OFF B left f right, no nearby threats; warning2/3 y9 behind locked door, warning1 around32,17 outside palace. G5 bounded checked single-turn wait to natural reversion, not wall-clock sleep; no water now, 50 turns to earliest expiry. Stop immediately on new near glyph or warning, HP/status change, message, inconsistent prompt; verify ward periodically. Once natural, equip r then E/w on dry; then ordinary exploration D26. Do not spend J on own race (newman can change stats/XL).",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5267,6 +5267,12 @@
       "observed_at": "2026-12-23T03:09:39.866Z",
       "turn": 22986,
       "summary": "G7 both short flights to eastern island and return, full42 throughout; actual K wand of digging T22961 (not statue tool). G2/8 return jellyfish exact revealed but visual miscount caused SW water at32,17; immediately NE to dry33,16, jellyfish miss, indexed exact33,17 then single south attack kill T22976; no harm. Ice vortex exact farlook31,14, engulfed on dry31,15 T22976, one checked weapon attack destroyed T22977 HP42; restored map. Returned through safe hall to down38,12 T22986, dust ward degraded and statue intact. G7 no more optional water due time. No Castle/ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T03:11:59.803Z",
+      "turn": 23007,
+      "summary": "G4 source 3.6.7 engrave.c oc_tough for ring/gem, nonconsumptive test; y/s/B/f/p/O soft append prompt canceled. Extracted O blessed +4 accuracy and P uncursed searching from x. P hard, actual engraved floor, exact Elbereth verified T22995. n levitation remains after vortex, 3 o rations. G5 bounded single-step waits on ward (only purposeful natural reversion for high-HP base), full42; warning2/3 separated by blocked north door, aquatic warning1 elsewhere. REPL helper code-generation attempt rejected without input; exact F verified T23007, checkpoint/AGENTS and branch re-read. No actual reversion yet."
     }
   ],
   "model_metadata": {
