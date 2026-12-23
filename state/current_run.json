@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 565,
+  "sequence": 566,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T00:38:54.379Z",
-  "checkpointed_at": "2026-12-23T00:38:54.379Z",
-  "base_revision": "115f8a48c82d6c5e02984c1f025a2ce67655cc43",
+  "observed_at": "2026-12-23T00:41:26.247Z",
+  "checkpointed_at": "2026-12-23T00:41:26.247Z",
+  "base_revision": "f1f40679f021f492b6f79a7fcb67cd966cb27da0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines, Mines1",
-    "dungeon_level": 5,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 21190,
-    "x": 75,
-    "y": 12
+    "turn": 21223,
+    "x": 35,
+    "y": 7
   },
   "stats": {
     "hp": 148,
@@ -1669,6 +1669,7 @@
     }
   ],
   "map_summary": [
+    "Mines1 actual up (34,14), not 35,14; T21223 Main D4 arrival on Mines branch down (35,7), full HP. Main D4 ordinary down (71,5) known, ordinary up (5,13).",
     "Mines2 safe return T21169–90 via west (37,7),(36,8), row8 to33, etc. Exact peaceful gnome, sleep-gas trap (15,19) bypass by row18, up12,19 to Mines1 D5 (75,12). Full HP.",
     "T21169 Mines2 down (37,6) after ascension from Minetown (9,14), full HP. Known reverse route via (37,7),(36,8),(33,7),(31,8),(30,9),(25,10),(24,11),(23,12),(21,14..17), row18 west to (12,18), exact up (12,19); avoid known sleep gas trap (15,19). Reobserve terrain and peaceful residents.",
     "Minetown D7 temple entered at (50,17), safe native save at (51,17); neutral altar (55,17) under old cursed armor; up stairs (9,14), down stairs (64,4). Northwest route avoided gray ooze; wolf/gargoyle killed on northern corridor.",
@@ -1969,6 +1970,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T21223 Main D4 arrival room locally clear; closed east door, do not open blindly. D8 return route known from historical map but verify actual arrival and threats. Mines1 unknown warning north avoided, two floating eyes and peaceful dog/hobbit avoided. No new damage.",
     "Mines1 actual h near (72,5) unknown, known traps x72,7 and 61,7; old floating eye x57,16 not assumed gone, avoid if seen. Current arrival no immediate hostiles. Reobserve route, do not rely on stale map.",
     "Quasit left behind Minetown (last warning east), giant spider killed two checked strikes full HP. Golden naga hatchling and water nymph not presumed killed. Mines2 initial G x39,8 unknown; verify peaceful. Sleep gas trap (15,19) avoid via row18; no confirmed sleep resistance.",
     "T21129 all clear potions uncursed; not holy water. Unknown potion/scroll effects remain unidentified despite BUC. Do not quaff/read blindly. An unknown warning1 north outside temple behind wall; reobserve before exit.",
@@ -2271,7 +2273,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Return Mines1 via known mapped route to up(35,14), avoid traps (72,7),(61,7), any floating eye, then Main D4. Safe provisioning for Sokoban with Orb and mobility; assess wizard spell risks without MR. No optional entry to special levels until ready.",
+  "next_action": "Use G3 to assess controlled Orb invocation to Main D8, cooldown from T20866 likely elapsed but not assumed; exact target positive 8, random arrival reobserve. Alternatively ordinary mapped stairs. Prioritize Sokoban recon and preparation, not mandatory fight or risky push; source mcastu.c nalfeshnee mage spells and no MR concern.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4620,6 +4622,12 @@
       "observed_at": "2026-12-23T00:38:54.379Z",
       "turn": 21190,
       "summary": "G1/G3: D6 arrival (37,6) exact peaceful gnome at39,8, traversed verified route to row18 and up12,19 avoiding original sleep trap15,19, no damage, no burden. < and More acknowledgment produced Mines1 D5 (75,12) T21190 HP148/148 PW37/37 AC−3 XL14 unencumbered; apparent h distant and known traps; no turn afterward."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T00:41:26.247Z",
+      "turn": 21223,
+      "summary": "G1/G3: Mines1 west return T21190–21222 via actual prior marked traps bypassed. Peaceful hobbit and peaceful dog exact, floating eye exact x57,15 avoided, stationary towel scout T21216 another floating eye x36,8, towel removed T21217; unknown north warning never approached. Actual up34,14 verified T21222; erroneous 35,14 was a wall, no turn or damage and stopped; corrected 34,14. < and More acknowledgment T21223 Main D4(35,7), full HP148 PW37 AC−3 normal hunger unencumbered."
     }
   ],
   "model_metadata": {
