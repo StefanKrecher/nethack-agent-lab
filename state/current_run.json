@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 583,
+  "sequence": 584,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T01:22:20.048Z",
-  "checkpointed_at": "2026-12-23T01:22:20.048Z",
-  "base_revision": "5157b0251de33dbf51c957507326baecf1dbfab6",
+  "status": "paused",
+  "observed_at": "2026-12-23T01:26:45.902Z",
+  "checkpointed_at": "2026-12-23T01:26:45.902Z",
+  "base_revision": "1f883dd4326d092dcf98cb2c220f28c937ac5b33",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Sokoban, top",
     "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 22076,
-    "x": 47,
+    "turn": 22209,
+    "x": 48,
     "y": 5
   },
   "stats": {
@@ -1482,18 +1482,18 @@
     {
       "letter": "u",
       "identity": "slime mold",
-      "quantity": 2,
+      "quantity": 1,
       "buc": null,
       "wear": null,
-      "notes": "T21239 exactly 2 slime molds from old discarded Sokoban bottom (34,15) stash. Noncorpse food, unencumbered."
+      "notes": "T21239 exactly 2 slime molds from old discarded Sokoban bottom (34,15) stash. Noncorpse food, unencumbered. | T22084 one slime mold consumed, normal hunger."
     },
     {
       "letter": "v",
       "identity": "wand of fire",
       "quantity": 1,
       "buc": null,
-      "charges": null,
-      "notes": "T21297 extracted known fire from bag, T21298 exact one successful burned Elbereth. Remaining charges unknown; no BUC assumption."
+      "charges": 0,
+      "notes": "T21297 extracted known fire from bag, T21298 exact one successful burned Elbereth. Remaining charges unknown; no BUC assumption. | T22199 and T22201 two actual ray zaps, second hit dwarf king; T22202 'Nothing happens' indicates exhausted, not emergency resource."
     },
     {
       "letter": "e",
@@ -1501,6 +1501,22 @@
       "quantity": 1,
       "buc": null,
       "notes": "T21624 picked at x33,18 as pet food."
+    },
+    {
+      "letter": "l",
+      "identity": "wand of lightning",
+      "quantity": 1,
+      "buc": null,
+      "charges": null,
+      "notes": "T22202 extracted from bag; T22203/04 two shots from x41,5, both reached dwarf and second killed; remaining unknown."
+    },
+    {
+      "letter": "n",
+      "identity": "dagger",
+      "quantity": 1,
+      "buc": null,
+      "wear": "at the ready",
+      "notes": "T22209 picked from x48,5 and Q n exact at the ready."
     }
   ],
   "identified_items": [
@@ -1693,6 +1709,7 @@
     }
   ],
   "map_summary": [
+    "T22209 ALL 15 GROUPS COMPLETE; 443/443 planned pushes verified; ALL x35..49,y5 holes filled (final T22208 exact plug); spare boulder (29,16). Hero (48,5) full HP148 AC−3 normal hunger unencumbered. Dwarf king trapped x48 between last boulder x47 and hole49; repeated bounded safe waiting unsuccessful, verified peaceful by towel. Necessary blockage removal after source review using fire and lightning rays from x40/41 at distance7–8 (max range13, no rebound to hero); exact kill T22204, dagger picked and readied. Potential alignment/luck penalty from prior peaceful attack not yet quantified; prefer no further peaceful aggression. Reward unclaimed, zoo closed and numerous monsters behind partitions; verify via safe scouting, then gate plan. Native save exact y and launcher r verified.",
     "T22076 GROUP14 complete; 394/443 pushes done, 49 remain. Only hole x49,5. Player (47,5), full HP. Two boulders (29,16 spare), (35,16 plan). Mummy wrapping (33,16); fire ant corpse (32,8), dragon corpse/72 gold (35,8); wumpus corpse (33,15) rotted away. Zoo still behind closed doors. Group15 exact dirs WWSSSWWWWNEEEENNNWWNNNNEEENNNWNNNEEEEEEEEEEEEEEEE.",
     "T21998 GROUP13 complete, 347/443 pushes done; 96 remain; holes x35..47 filled, two holes x48..49. Three boulders (29,16),(32,16),(35,16). Corpse fire ant (32,8), baby black dragon corpse +72 gold (35,8), not collected. Peaceful dwarf king (32,5). Group14 ESss etc from32,16; use full validated plan records.",
     "T21928 GROUPS 11-12 complete, holes x35..46 filled (305/443 plan pushes, 138 remain); three holes x47..49. Four boulders (29,9),(29,16),(32,16),(35,16). Player (45,5) full HP. Peaceful dwarf king x31,5 moves near west stairs; when it blocked push, no attack; towel on T21916 confirmed peaceful via telepathy then removed T21917. Zoo telepathy T21916 many ants, ogres, nymph etc; walls/doors remain as observed. Do not enter until assessed.",
@@ -2010,6 +2027,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "Sokoban final zoo still occupied by many ants, ogres, nymph, eye, naga, etc; no MR/reflection/free action, verify exact enemy before engagement. Dwarf king killed to resolve otherwise persistent one-cell trap blockade; assess alignment and luck before prayer if needed. No confirmed injury from ranged zaps.",
     "Baby black dragon isolated T21974 via telepathy; 3.6.7 monst.c LVL12 speed9 2d6 physical bite only (adult has disintegration); killed T21979 two checked attacks at full HP. Fire ant speed18 physical2d4+fire2d4, current fire resist yes; identified by towel and isolated near boulder; killed T21986 one attack no HP or observed equipment loss. Do not equate warning level with exact danger.",
     "Dx fell to 17 T21696 from inactivity; no HP danger. Gnome mummy standard 3.6.7 speed10 one 1d6 claw; destroyed with two Excalibur blows T21687. Do not eat aged mummy corpse.",
     "Gnome mummy identified at T21686, approaching; Wumpus killed after single 3 HP bite and two checked Excalibur blows.",
@@ -2325,8 +2343,8 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Final group15 start (35,16) to x49,5; 49 pushes remain. Then verify Sokoban puzzle completed before controlled zoo preparation. No reward yet.",
-  "pending_prompt": null,
+  "next_action": "Resume Attempt24; verify puzzle solved (all x35..49 holes plugged), prepare controlled zoo entry via x50 east corridor, locked door x49,17. Inspect inventory and actual threats, ward at safe retreat point, never enter zoo blindly; reflection reward not verified. Native save confirmed.",
+  "pending_prompt": "Hardfought EU original launcher: Logged in as Ensslin; r) Resume last save [nh367-hdf]",
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
     {
@@ -4782,6 +4800,12 @@
       "observed_at": "2026-12-23T01:22:20.048Z",
       "turn": 22076,
       "summary": "Group14 all 47 pushes completed, no HP loss; exact boulder plug hole48 T22076. Used verified passable mummy wrapping and corpse fields; safeguarded peaceful dwarf king; stops on changed displays. G0 G2 G3."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:26:45.902Z",
+      "turn": 22209,
+      "summary": "Group15 49 planned pushes completed. Hunger T22083 resolved T22084; G2 stopped repeated impossible push, exact dwarf king T22193, researched source mon.c trap avoidance and zap.c 7–13 range, bounded waiting failed; only after safe geometry shot twice with fire and twice lightning, exact kill T22204, no HP loss; final hole plugged T22208; picked and readied dagger T22209; saved native S/y and launcher logged in Ensslin r nh367-hdf verified. G0/G2/G3/G4/G8; no prize yet."
     }
   ],
   "model_metadata": {
