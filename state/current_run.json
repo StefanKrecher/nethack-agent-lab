@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 698,
+  "sequence": 699,
   "run_id": "attempt-24",
-  "status": "paused",
-  "observed_at": "2026-12-23T06:57:22.674Z",
-  "checkpointed_at": "2026-12-23T06:57:22.674Z",
-  "base_revision": "4b1e5653cc7e3856c8f6122b5b5739513c1629ac",
+  "status": "active",
+  "observed_at": "2026-12-23T07:00:46.513Z",
+  "checkpointed_at": "2026-12-23T07:00:46.513Z",
+  "base_revision": "5c196fd55de842a3956cdaa66686c5a676495f98",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -2866,7 +2866,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Resume native r once CI green. Verify exact T25496/62 HP Conf, then exact Elbereth with : only while sighted. Stay on ward, regenerate via individual checked waits, stop if ward malformed, sight lost, HP drops or immune enemy attacks. No offensive actions except immediate survival after assessing. Cure Conf when needed, plan levelport Orb only after source-backed cooldown (last failed T25460).",
+  "next_action": "T25496 exact restore, intact Elbereth and HP62 Conf. G0 PASS; G5/G8 emergency stationary ward recovery only, no voluntary moves. Verify each action and ward; prepare Orb level teleport after substantial cooldown.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6013,6 +6013,12 @@
       "observed_at": "2026-12-23T06:57:22.674Z",
       "turn": 25496,
       "summary": "T25469 53 Blind; bag wand menu exact polymorph(0:0), unknown fire previously exhausted, two digging wands previously depleted, no charged reserves. Horn T25470 cured but gas reblinded; east6 to73,19 HP33, SW1 to72,20 sight restored HP34. Dust Elbereth exact T25472, two Excalibur blows killed adjacent Elvenking T25473 but dust damaged. Three renewals malformed, HP fell to6 at T25475; fourth succeeded exact T25476 HP13. Checked stationarily with every action, no HP loss on verified ward; additional umber confusion and reflected breaths. T25496 HP62/191 AC−4 Conf; : exact 'Elbereth', 209 gold. Native S then y reached EU authenticated Ensslin menu r Resume last save [nh367-hdf] without further turn. No death/ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T07:00:46.513Z",
+      "turn": 25496,
+      "summary": "EU Hardfought logged in Ensslin, r Resume last save nh367-hdf restored version 3.6.7-1; exact T25496 D27 HP62/191 AC−4 Conf; welcome back and directly displayed Elbereth at current tile (72,20). No gameplay turns after restore."
     }
   ],
   "model_metadata": {
