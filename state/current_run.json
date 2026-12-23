@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 550,
+  "sequence": 551,
   "run_id": "attempt-24",
-  "status": "blocked",
-  "observed_at": "2026-12-22T23:31:27.004Z",
-  "checkpointed_at": "2026-12-22T23:31:27.004Z",
-  "base_revision": "dc6b052b2fed9bb577d43876ced4bf85695a5370",
+  "status": "active",
+  "observed_at": "2026-12-23T00:02:51.940Z",
+  "checkpointed_at": "2026-12-23T00:02:51.940Z",
+  "base_revision": "9962865c8b8638ecf3cbeda578ec45fa7d6a0e07",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1924,6 +1924,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "2026-12-23 00:01 UTC: native launcher r [nh367-hdf] returned same game at exact T20526, same health, attributes, location and status. Prior technical block resolved; recovery cause not established, do not claim administrator intervention. No turn rollback. Save natively at next safe session boundary.",
     "23:30 UTC recheck: prior live Ensslin process absent from watch list (3 other games displayed); return to launcher still r none, so probable ended/hung/crashed process, exact cause unknown. No valid basis for death classification. Public scoreboard and dumplog lookup unavailable/current record unverified. Administrator-assisted recovery recommended by official site; request authorization or let owner handle.",
     "T20526 browser websocket Connection closed while actual game was active. Authorized reconnect/login succeeded, but launcher r [none]; spectator list still showed Ensslin nh367 D13 (start 2026-12-22 23:00:23 UTC, idle increasing). Passive spectator matched same T20526. Last native save T20456 was consumed on restore. No death, no native save since T20456, do not misreport persistence or start new game.",
     "T20456 native save inside Home1 shrine (44,12), actual cursor verified, full HP, peaceful warriors/Norn only visible; fire trap hit warrior remotely, hero safe on dry fixed path. Ensslin launcher r [nh367-hdf] confirmed. Norn formal chat remains pending, no claim of completion. Burdened; artifact and Bell retained exterior.",
@@ -2206,8 +2207,8 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "G0/G8 BLOCKED: 23:30 UTC recheck shows Ensslin no longer in public live list, and after returning from watch list to launcher r remains [none]. Last verified character alive at D13 T20526 HP148/148. No confirmed death/ascension or native save. Hardfought recommends administrator-assisted crash recovery, not starting a new game. No admin contact without Stefan's new explicit authorization. Preserve checkpoint, do not choose p or start another game; monitor for matching save next scheduled wake.",
-  "pending_prompt": "Hardfought EU original hterm authenticated launcher; r Resume last save [none]; watch list no longer shows Ensslin. No safe gameplay input.",
+  "next_action": "G0 PASS: exact native restore T20526 D13(61,17), HP148/148 XL14, same version. Verify inventory and immediate frame, then take known safe route to ordinary upstairs, optimize mobility and equipment. Avoid re-entering quest portal.",
+  "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
     {
@@ -4465,6 +4466,12 @@
       "observed_at": "2026-12-22T23:31:27.004Z",
       "turn": 20526,
       "summary": "Original authenticated Hardfought EU hterm at 23:30 UTC: launcher r [none]. w public watch list displayed 3 other current games, no Ensslin entry. q returned to updated launcher, r [none]. Earlier active process is no longer listed; no death or ascension screen or restored native game was observed. No game inputs. Last confirmed in-game T20526 alive. Hardfought official recovery instructions recommend admins and explicitly advise against beginning a new game; recent scoreboard inaccessible via available lookup."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T00:02:51.940Z",
+      "turn": 20526,
+      "summary": "G0 PASS: original EU hterm normal reconnect and authenticated account Ensslin; native r [nh367-hdf] restored NetHack 3.6.7-1 exactly at D13(61,17), T20526 HP148/148 Pw37/37 AC−4 XL14, St25 Dx18 Co18 In9 Wi16 Ch9 lawful dwarven Valkyrie, Satiated Burdened. No turn taken or rollback. Recovery cause unknown. Prior runtime validated."
     }
   ],
   "model_metadata": {
