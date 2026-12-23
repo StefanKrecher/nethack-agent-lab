@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 752,
+  "sequence": 753,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T09:19:14.381Z",
-  "checkpointed_at": "2026-12-23T09:19:14.381Z",
-  "base_revision": "1ae8c39dec4cee28d993d1e8c2a5af1071910afe",
+  "observed_at": "2026-12-23T09:20:04.537Z",
+  "checkpointed_at": "2026-12-23T09:20:04.537Z",
+  "base_revision": "173cc5f75224aa326ec5d50e17c51129a260cf5d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 28,
-    "turn": 26838,
+    "turn": 26841,
     "x": 46,
     "y": 12
   },
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "Free action extrinsic restored at T26840: t verified ring on left, noncursed by direct removal and rewear. Spare ring in x. Prevents paralysis, not stun/confusion/stoning.",
     "T26100 peaceful priest Odin temple donation 6400 at XL16: direct 'Thou hast been rewarded for thy devotion', AC−5→−7 (intrinsic divine protection +2). Source 3.6.7 priest.c and worn.c, works on noncoaligned temple, no conversion/prayer. MR, reflection and other worn gear remain.",
     "T26049 full original kit restored, blessed +1 reflection shield now exact, uncursed gloves not achieved (m still cursed), GDSM +0 worn (MR), j +0 jumping, w displacement, AC−5, HP191; lantern OFF T26050.",
     "T25467–69 prayer Tyr well-pleased, temporary invulnerability direct but no cure or heal; no repeat prayer. T25469 current HP53 Blind, previous ward invalid.",
@@ -1985,17 +1986,17 @@
       "letter": "t",
       "identity": "ring of free action",
       "quantity": 1,
-      "buc": "unknown",
-      "wear": null,
-      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION."
+      "buc": "not cursed (successful removal; blessed vs uncursed unknown)",
+      "wear": "left hand",
+      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION. | T26838 P t exact on left, R t T26839 successfully removed establishes noncursed, P t T26840 verified left. Free action restored, right p remains cursed teleport control."
     },
     {
-      "letter": "u",
+      "letter": null,
       "identity": "ring of free action",
       "quantity": 1,
       "buc": "unknown",
       "wear": null,
-      "notes": "Direct pickup from D17(46,12) T26838, same-run formally identified type; reserve."
+      "notes": "Direct pickup from D17(46,12) T26838, same-run formally identified type; reserve. | T26841 stowed in x Bag of Holding, verified message. Backup protected from lightning."
     }
   ],
   "identified_items": [
@@ -2983,7 +2984,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G4/G6 controlled safe test known ring t: identity exact, BUC unknown explicitly; source 3.6.7 objects.c RIN_FREE_ACTION fixed FREE_ACTION, worn.c setworn extrinsic independent of curse; do_wear.c Ring_on no side effects; cursed() only blocks removal. This is desired endgame protection, empty left hand and other ring already supplies teleport control. Even cursed, t remains useful and future fountain/scroll can uncurse; cannot swap regeneration until then; acceptable compared to prior lethal paralysis risk or long return to Minetown. Wear t in currently quiet room; then test removal once if necessary to resolve BUC and rewear if noncursed. Keep u reserve, do not wear both. Reverify before continuing.",
+  "next_action": "Free action restored; D17 south to down36,18 with threat assessment (H/unknown warning2 near eastern corridor; avoid), food reserve n, c tele verified twice but unknown remaining, Orb ready by conservative cooldown. Seek healing/charging/speed and AC improvements along known D18–D25; Castle G7 remains pending. Save safely before scheduled boundary.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6454,6 +6455,12 @@
       "observed_at": "2026-12-23T09:19:14.381Z",
       "turn": 26838,
       "summary": "c self-zap controlled exact target46,9 (cursor displayed ring of free action), actual landing T26832 HP191. t picked T26833, dim T lamp switched OFF T26834. Second u picked T26838 at46,12. Inventory exact both rings, m uncursed, n food ration, A cursed lizard, f regen off, p cursed teleport control right. No local threat. Source-backed G4 safe test as above."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T09:20:04.537Z",
+      "turn": 26841,
+      "summary": "At quiet D17 ring room, P t actual free action left, R t succeeded proving noncursed, P t again left T26840. u spare put into BoH x T26841 exact. HP191/191 AC−7, normal status. G4 safe test resolved BUC uncertainty and protection."
     }
   ],
   "model_metadata": {
