@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 777,
+  "sequence": 778,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T15:42:05.776Z",
-  "checkpointed_at": "2026-12-23T15:42:05.776Z",
-  "base_revision": "8cc721731f07289de87cad3a6512ddad84dc90b7",
+  "status": "paused",
+  "observed_at": "2026-12-23T15:46:36.767Z",
+  "checkpointed_at": "2026-12-23T15:46:36.767Z",
+  "base_revision": "a3af45d95d42a4462cbad1ebf345de97d5d601c0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 28,
-    "turn": 27686,
-    "x": 12,
-    "y": 13
+    "turn": 27696,
+    "x": 11,
+    "y": 14
   },
   "stats": {
     "hp": 191,
@@ -33,7 +33,7 @@
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 0,
+    "gold": 239,
     "wisdom": 16,
     "strength": 25,
     "dexterity": 18,
@@ -2041,6 +2041,34 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "D24 chest63,10 acquired T27150, no quaff, bagged T27153."
+    },
+    {
+      "letter": "u",
+      "identity": "scroll of teleportation",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Actual selective pickup from D16 court loot 10,13 T27693; exterior. BUC unknown so conditional ordinary-level escape only, not verified usable in Castle."
+    },
+    {
+      "letter": "E",
+      "identity": "wand of striking",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "D16 Mordor orc drop T27675; observed exact identity, charges unknown, NOT opening wand; no guaranteed use."
+    },
+    {
+      "letter": "H",
+      "identity": "scroll of light",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "D16 chest11,14 T27696 (trap check, skeleton key unlock); exterior illumination reserve, cursed effect possible; not tested."
+    },
+    {
+      "letter": null,
+      "identity": "pair of riding boots",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "D16 actual bagged in x T27691; investigate identity and BUC before wearing."
     }
   ],
   "identified_items": [
@@ -3048,7 +3076,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G5/G6 D16 opulent throne confirmed exact at12,13, all visible hostile court eliminated individually (no HP loss), q scout empty local, q off, normal status. East dry exit via13,13→13,17→14,17→15,17, c3 verified. Throne cleared of all floor objects, temporarily burdened but restored unencumbered. Source sit.c as D11; single #sit, verify outcomes; if summons withdraw/assess, horn h for Conf/Blind, no blind curse tests. If insight prioritize unknown riding boots u, clear water P, wooden ring V, DAIYEN K, NR9 S, pink/black/milky, newly acquired E striking charge/BUC, H enchant armor. If wish choose resource gap and source exact syntax (charging scrolls or blessed marker to produce multiple known scrolls with existing blanks; consider genocide lich class); if single genocide arch-lich; no own race. E striking NOT opening: destruction leaves moat, wake radius500, fatal debris near bridge. No Castle reliance without safe water crossing.",
+  "next_action": "Native save exact D16(11,14) T27696, signed in Ensslin EU nh367-hdf. Continue existing run only. Resume → verify position/status. D16 throne consumed by RNG; no wish or insight; full HP. New u teleportation scroll outside (BUC unknown, ordinary levels only), E striking charges unknown, H scroll of light outside. Explore remaining safe western floor/pile/door opportunities; identify riding boots and unknown water/scrolls/items at altar or ID. Two spellbooks left chest11,14; no known utility for low Int. F Orb last reset T27554; earliest bounded test T27754 with verified safety; no premature attempts. Need reliable water-cross and Castle-specific fallback before G7. c verified 0:3, p/t worn, q off, dark-light reserve i/H. Preserve character.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6669,6 +6697,12 @@
       "observed_at": "2026-12-23T15:42:05.776Z",
       "turn": 27686,
       "summary": "D16 throne room conquered from clear east edge, exact per-monster farlook: hobgoblins, bugbears, plains centaur (2 blows), hostile dwarf king (2), orc-captain (2), gnome lord, Mordor orcs/Uruk-hai (2 for latter); all visible court monsters eliminated with HP191 throughout. Mordor orc10,16 dropped actual E wand of striking T27675, BUC/charges unknown. Extracted K DAIYEN / S NR9 / H enchant armor / N black / P clear unknown / Q milky / J pink / V wooden ring for potential throne insight; u riding boots remains outside. Exact king throne12,13; 35 gold, dagger R, mace W, iron shoes X, dwarvish cloak Y picked; temporary burden, W/X/Y dropped at13,13 and unencumbered restored; 124 gold bagged total754. Actual : exact opulent throne, no items. q brief telepathy no local enemy, distant S/L, restored sight T27686. Strong kit intact. Source 3.6.7 dbridge.c shows striking destruction of raised drawbridge leaves MOAT and wakes monsters, not equivalent to opening. G6 throne preflight recorded; no sit yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T15:46:36.767Z",
+      "turn": 27696,
+      "summary": "D16 opulent throne two single sits, no effect then blinding curse, vanished T27688; horn h restored sight T27689. No wish/insight. #dip four uncursed clear potions Z into unknown P T27691 'Interesting...', no aura, source-backed ordinary water P, unchanged quantity; both sets and K/S/H/N/riding boots bagged successfully, unencumbered. D16(10,13) actual scroll of teleportation u obtained T27693. D16(11,14) chest trap check 'You find no traps', locked; skeleton key I unlocked T27695, selective 239 gold and H scroll of light T27696; two unknown spellbooks left. All full HP191, AC−7, XL16, no current hostile. Native S/y verified exact EU menu logged in Ensslin, Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
