@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 618,
+  "sequence": 619,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T02:49:25.777Z",
-  "checkpointed_at": "2026-12-23T02:49:25.777Z",
-  "base_revision": "a83f20e49f0b298da2b2fc2e5efb3fc460ec1119",
+  "observed_at": "2026-12-23T02:52:37.671Z",
+  "checkpointed_at": "2026-12-23T02:52:37.671Z",
+  "base_revision": "dbc133458844755dd3cf7ff552e128e4bdf579bb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom / Medusa's Island variant 1",
     "dungeon_level": 25,
     "max_dungeon_level": 25,
-    "turn": 22866,
-    "x": 40,
+    "turn": 22874,
+    "x": 38,
     "y": 12
   },
   "stats": {
@@ -1678,11 +1678,11 @@
     },
     {
       "letter": "b",
-      "identity": null,
-      "appearance": "scroll (picked up blind)",
+      "identity": "scroll of confuse monster",
+      "appearance": null,
       "quantity": 1,
       "buc": null,
-      "notes": "T22862 exact b - a scroll, appearance not observed. Reconcile letter against actual inventory, no read while unidentified."
+      "notes": "T22862 exact b - a scroll, appearance not observed. Reconcile letter against actual inventory, no read while unidentified. | T22871 direct inventory after sight restored exact identity, BUC unknown."
     }
   ],
   "identified_items": [
@@ -1876,6 +1876,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T22874 D25 down38,12 exact Perseus statue on stair and exact Elbereth. Medusa killed T22866; bagged n before ice troll cold, q removed after confirmed Medusa dead, troll killed two checked melee T22870, HP min40, frost harmless from cold resist but potion protected. C recovered40,11 T22871, full42. b scroll now exact confuse monster (BUC unknown). n re-extracted T22873, full HP, q on at T22874. Bag inspected: 7 invocation candles, 3 food rations, aluminum blessed wand no-effect engraving prior, uranium uncursed speed monster source-confirmed; no pickaxe/striking known. Statue intact, no loot claim. Guarded arrival next D26 only, castle source west dry maze but unknown threats.",
     "T22866 confirmed MEDUSA DEFEATED at D25 under full42/42 form. Palast door32,14 negative trap check and opened; snake killed at doorway T22853, Wumpus killed T22858 after ranged dagger and 2 verified hits, C recovered T22860 (bear trap36,14 revealed), b unknown scroll picked T22862. Inner door40,13 trap checked negative and locked, kicked open T22863. Ice troll ranged dagger C hit T22864 and C on floor somewhere near40,11; latest T38,12 still active. Moved x40,13→40,12, felt Green-elf statue. Awake Medusa exact @39,11 NW. Applied known mirror z NW with q worn; exact 'You kill Medusa!' and @ disappeared. HP full. No statue loot or Castle claimed.",
     "T22850 Medusa-1 central island dry31,15 reached from23,18 through water x24..28,y18→29,17→30,16→31,15 (nearest dry earlier than planned x32,16). No HP loss, exact Fly 42/42; eel25,15 avoided. Source version matches actual palace and Medusa. Secret door32,14 revealed by Excalibur search. q worn at T22850. Exact farlook snake33,14, wumpus37,14, ice troll38,11; Medusa38,12 previously exact, S35,9 not exact. Distant actual water trolls other locations not approached. D25 up7,16 known dry return across mapped water, n backup not used. No Medusa kill yet.",
     "T22845 D25 Medusa-1, two short flights (10,16→11/12 water→13 dry at T22831; 13→14/15 water→16 dry at T22832), actual Fly full42, no water damage. Killer bees two killed T22834/35 and third T22838, on dry. Giant eel revealed x15,16 while on dry16,17; inadvertent 8 moved onto dry16,16 instead of NW, eel bit no cumulative loss; corrected exact W attacks, one hit HP42→37 then kill T22837, no grab, no drowning. Regen full on dry as moved x17,17→18,17→19..23,18. Latest telepathy T22844 exact @38,12 Medusa, T40,11/T68,12, S34,14 q38,14, eel25,15, other ;11,16,13,8 and left. q removed T22845. Actual x31,16 WATER, x32,16 dry; route south y18 avoids eel. No armor/shield gained yet.",
@@ -2548,7 +2549,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "MEDUSA KILLED confirmed exact 'You kill Medusa!' after mirror z NW from40,12 to awake Medusa39,11, @ gone, full42/42 Blind Fly. G2 remaining ice troll T38,12 (previous exact), 2 away; remove towel only after verifying no other @/gaze and safe tactical position, then controlled single combat on dry. Avoid repeated troll revivals; exact Perseus statue and down expected38,12 after clearing. Source 3.6.7 medusa.des statue knight Perseus at down, 75% cursed shield reflection, 25% levitation boots; actual loot not assumed. Inspect statue safely (statue trap risk, break via confirmed method); N dig not guaranteed to break statue; research force/kick/strike and inventory before action. Need ensure adequate preparation before Castle G7; no MR or reflection yet. Form T22557 conservative dry deadline T23057 (191 turns), n uncursed levitation backup still intact, regen ring right, B poly control left. Return route through kicked interior door40,13 then hall y14 with bear trap36,14 (bypass/flight), outside31,14 and water route. Current base HP191 uncertain until natural form.",
+  "next_action": "G3/G7 PASS for guarded arrival ONLY on next D26 (could be ordinary or Castle per dungeon.def; Castle possible D25–29). Dry down38,12 exact Perseus statue and full42, Elbereth exact, q on. Source 3.6.7 castle.des up stairs west exterior maze dry, four dragons and court monsters inside, drawbridge/sea hazards; actual initial monsters require immediate assessment, abort if not safe. Do not enter Castle courtyard/bridge/fortifications until G7 prerequisites including MR/reflection mitigation and actual safe route; natural form XL16/191 HP at last observation should be restored and armor re-equipped on dry before intentionally facing high danger, no force rehumanization in water. D25 confirmed Medusa dead, ice troll defeated and corpse39,11 may revive, no nearby live hostiles at stair, n levitation exterior exact. Perseus statue exact at down38,12; 75% reflection shield, 25% levitation boots generation chance not actual contents. Source zap.c break_statue needs striking/force bolt/pickaxe/mattock, no confirmed available; bag aluminum nonstriking from earlier engraving, uranium speed monster. Do not waste digging wand on statue; find appropriate tool on lower ordinary level or Castle supplies and return to Perseus if useful. No MR/reflection/shock/free action. Source potential danger above, form conservative deadline T23057 (183 turns). CI before single >, inspect landing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5215,6 +5216,12 @@
       "observed_at": "2026-12-23T02:49:25.777Z",
       "turn": 22866,
       "summary": "G7 palace entrance safely reached, G2 snake/Wumpus killed in isolation, G6 verified negative untrap then kicked locked inner door, full HP. Medusa awake exact telepathic @39,11, hero40,12 blind q and form resists stone; source apply.c mirror reflection confirmed safe. Applied z NW one action; actual exact 'You kill Medusa!' and @ vanished while HUD42/42. Ice troll still nearby, no unchecked next command. Strategic milestone verified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T02:52:37.671Z",
+      "turn": 22874,
+      "summary": "G2 ice troll exact cold attack seen and mitigated, known levitation stashed before melee, T22870 kill HP40 min then full42; C recovered. G4 actual b confuse monster and n re-extracted. G6 preserve Perseus statue until confirmed breaking tool; none in inventory. G3 exact full dry down38,12, ward and return. G7 next guarded arrival source Castle west maze and imminent-threat check, not authorization to approach drawbridge/fortifications. No MR/reflection."
     }
   ],
   "model_metadata": {
