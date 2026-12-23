@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 727,
+  "sequence": 728,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T08:26:30.314Z",
-  "checkpointed_at": "2026-12-23T08:26:30.314Z",
-  "base_revision": "942aee4ac1a7107a35f49d2d4a805c6d7d7f69e7",
+  "status": "paused",
+  "observed_at": "2026-12-23T08:27:57.122Z",
+  "checkpointed_at": "2026-12-23T08:27:57.122Z",
+  "base_revision": "e1a9c2b00708dddc53caea1b0c6802f6f66ac0c2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 28,
-    "turn": 26279,
+    "turn": 26283,
     "x": 49,
     "y": 5
   },
@@ -1206,8 +1206,8 @@
       "buc": "cursed",
       "enchantment": 0,
       "wear": "worn",
-      "notes": "T17144 direct inventory exact uncursed +0 gauntlets of power worn, HUD St25 and AC−6. Source 3.6.7 do_wear.c Gloves_on and attrib.c. Reversible, no cursed ring lock. | T19909 exact rust twice and AC−6→−5, strength25 unchanged. | T25372 direct cursed very rusty +0 worn.",
-      "erosion": "very rusty"
+      "notes": "T17144 direct inventory exact uncursed +0 gauntlets of power worn, HUD St25 and AC−6. Source 3.6.7 do_wear.c Gloves_on and attrib.c. Reversible, no cursed ring lock. | T19909 exact rust twice and AC−6→−5, strength25 unchanged. | T25372 direct cursed very rusty +0 worn. | T26280 ordinary D5 fountain dip rusted completely; T26281 second dip dried fountain, no uncurse. Direct T26281 inventory cursed thoroughly rusty+0 still worn.",
+      "erosion": "thoroughly rusty"
     },
     {
       "letter": "G",
@@ -2935,7 +2935,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G4/G6 bounded ordinary-fountain dip of exact worn cursed m gloves at49,6. Source fountain.c dipfountain case17–20/30 uncurses; water_damage may rust further, spawn demon/nymph/snakes or gush/dry. Full191 AC−7 MR/reflection/Orb/PR; exact dust Elbereth49,5 adjacent, fallback dry50,5 guaranteed odd x+y (gush excludes odd and hero), observe every outcome. No Minetown guards. Stop on any new hostile, successful uncurse, dryup, flood, or unsafe state. Never dip artifacts or bag.",
+  "next_action": "Resume same nh367-hdf save, reverify T26283 and exact dust Elbereth49,5. D5 fountain49,6 now dry, do not repeat. Main D5 down57,5 known safe route. Continue shallow/midgame resupply toward D17 twisted free action rings and D13 fountain22,7 or verified lawful altar; seek known XOR OTA remove curse/ZLORFIK identify/cyan enlightenment. Last prayer T25469: not proven cooldown, source can_pray minor trouble timeout<=100, worst_cursed_item prioritizes cursed gloves. No prayer at mismatched altar. New AC−7 (blessed+1 reflection shield and divine protection+2), full HP. Food ration consumed, fresh lynx eaten; preserve cursed lizard for stoning only, gather fresh safe food. Orb last successful T25653, do not attempt until source-backed readiness. Castle G7 remains deferred until recovery/escape preparation.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6256,6 +6256,12 @@
       "observed_at": "2026-12-23T08:26:30.314Z",
       "turn": 26279,
       "summary": "Ordinary D5 traveled known north-room/corridor route, ration rotten Conf corrected horn exactly. Lynx isolated in corridor (47,8) speed15 three physical attacks, three controlled Excalibur blows killed T26262, minHP188 recovered immediately; fresh 300 nutrition corpse eaten T26273 source nonpoisonous. Exact open door48,4; current (49,5) after two malformed dust attempts third exact Elbereth T26279. Fountain adjacent49,6; HP191 AC−7 no statuses. Source fountain.c gush excludes odd x+y and hero, so dry fallback50,5 even if ward49,5 flooded. Verified no adjacent monsters."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T08:27:57.122Z",
+      "turn": 26283,
+      "summary": "Fountain49,6 exact : before each dip. T26280 first dipped actual m gauntlets, rust complete, bath urge no loose gold; T26281 second fountain dried, no new threat or HP harm. Exact i cursed thoroughly rusty+0 gloves, blessed+1 reflection, GDSM+0 all worn, uncursed BoH22 items. Return ward49,5 degraded, re-engraved and exact Elbereth observed T26283; full HP191 AC−7, no Conf/Hunger/Burden. S prompt Really save? then y, confirmed EU Logged in as Ensslin and r Resume last save [nh367-hdf]. No wishing wand or ascension."
     }
   ],
   "model_metadata": {
