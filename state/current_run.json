@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 850,
+  "sequence": 851,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:21:37.505Z",
-  "checkpointed_at": "2026-12-23T20:21:37.505Z",
-  "base_revision": "d1093d8a28d639927579a78dfa77ae23b051d908",
+  "observed_at": "2026-12-23T20:22:59.335Z",
+  "checkpointed_at": "2026-12-23T20:22:59.335Z",
+  "base_revision": "d2aaa19fec73ab2fb0f83e85b50d4c0403a384bf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines",
-    "dungeon_level": 5,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 4,
     "max_dungeon_level": 28,
-    "turn": 30134,
-    "x": 75,
-    "y": 12
+    "turn": 30159,
+    "x": 35,
+    "y": 7
   },
   "stats": {
     "hp": 191,
@@ -3451,7 +3451,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D5 Mines1 @75,12, full191. Return known safe route via74,11/73,10/72,9/71,8→x68,y8→67..63,y7→62,8→61,9→60,10→59,11→58,12→57,13→56,13→55,14→54,14→53,14→52,15→51,16→x49,16→48..39,y15→38,16→37,16→36,16→35,15→34,14 up. Avoid traps61,7/72,7/53,15 and live eye54,16; t free action. D4 main arrival branch35,7. G7 planned one F levelport positive28 from main when safe, source-documented Valley previous arrival68,20, known up68,19; no h mind flayers now, preserve c/Y monster relocation, light source and safe route. If F ignores, cooldown +3d10; no repeated spamming, use ordinary travel/actual other known options.",
+  "next_action": "D4 main @35,7 full191 AC−15. G7 prepare light from x bag (blessed brass lantern, oil lamp backup; check actual fuel and turn on before Valley); p TC right t free left. G3/G6 controlled F invoke once after 264 turns since last T29895, rnz100 distribution source rnd.c often <=264; not guaranteed, tired adds 3d10, don't repeat. If prompt exact positive 28 reaches Valley via teleport.c find_hell and prior T25157 arrival68,20. Valley dat/gehennom.des nonteleport/hardfloor/nommap, up68,19 verified earlier, down source (1,1)+offset (2,2)=3,3, paths partly randomized. Light and independent retreat via actual up stair; F cooldown resets, preserve c/Y monster relocation, no self teleport. Avoid Moloch priest hostility/altar; ghosts and vampires Excalibur+6 drain resistance, master lich remains (MR+fire); mind flayer species removed. Gear strong and verified, no optional gate solely depth. Gaps healing/shock/sleep/disintegration not confirmed, free action/reflection and HP life saving provide alternatives; do not enter new phase blindly. Reverify landing frame before actions.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7510,6 +7510,12 @@
       "observed_at": "2026-12-23T20:21:37.505Z",
       "turn": 30134,
       "summary": "Mines2 from37,6 to12,19 safely, exact prior path, no HP loss, bypassed sleep gas at15,19. Ascended Mines1 D5 @75,12 full191 AC−15. No hostile immediate in arrival."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:22:59.335Z",
+      "turn": 30159,
+      "summary": "Mines1 from75,12 through exact observed prior route (avoid traps and e54,16) to34,14 up. Main D4 arrival35,7 full191 AC−15. No local hostiles. F elapsed264; plan one controlled attempt from main after light preflight."
     }
   ],
   "model_metadata": {
