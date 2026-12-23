@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 596,
+  "sequence": 597,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T01:55:11.441Z",
-  "checkpointed_at": "2026-12-23T01:55:11.441Z",
-  "base_revision": "f512be0c468b8c8d08bef90b673d2c1124b00745",
+  "status": "paused",
+  "observed_at": "2026-12-23T01:56:43.953Z",
+  "checkpointed_at": "2026-12-23T01:56:43.953Z",
+  "base_revision": "30564c9b1d72adeb1f1f4cd4ecbaf384b0908be9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 22495,
-    "x": 57,
-    "y": 5
+    "turn": 22499,
+    "x": 58,
+    "y": 4
   },
   "stats": {
     "hp": 148,
@@ -1554,6 +1554,36 @@
       "quantity": 0,
       "buc": null,
       "notes": "T22333 picked, T22334 stowed in x bag."
+    },
+    {
+      "letter": "B",
+      "identity": "ring of polymorph control",
+      "buc": "uncursed",
+      "quantity": 1,
+      "wear": null,
+      "notes": "T22499 exact direct extraction from x; not worn, no polymorph attempted."
+    },
+    {
+      "letter": "t",
+      "identity": "wand of polymorph",
+      "quantity": 1,
+      "charges": 1,
+      "recharges": 0,
+      "notes": "T22499 exact extraction (0:1), no charge spent."
+    },
+    {
+      "letter": "z",
+      "identity": "looking glass",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T22499 exact extraction, BUC not verified; no use."
+    },
+    {
+      "letter": "y",
+      "identity": "blue gem",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T22497 picked, unknown actual identity; ranged spare."
     }
   ],
   "identified_items": [
@@ -1746,6 +1776,7 @@
     }
   ],
   "map_summary": [
+    "T22499 D21 x58,4 verified exact dust Elbereth and no objects, full HP148. Blue gem y picked T22497, B uncursed ring of polymorph control/t wand of polymorph (0:1)/z looking glass extracted T22499, unencumbered. Bag x now 23 stacks inferred from prior26 minus3, second bag k never nested. No form change, no item use. Native S→y exact EU launcher logged Ensslin, Resume last save [nh367-hdf]. No turn after save.",
     "T22495 D21 exact Orb teleport from D9 x65,4: #invoke F, prompt 'To what level do you want to teleport? 21', actual arrival x57,5, 148/148, no visible hostile, * x58,4 and adjacent unknown room tiles, east door (61,5), south aisle same known previously visited room. Prior up21,4 / down72,8 known on actual map. No claim current squares safe beyond view. G3 observed arrival before movement.",
     "T22494 D9 (65,4) exact peaceful large cat x68,7 avoided. Previously found secret north door x65,3 checked untrap negative, unlocked by I and opened T22487; corridor ends x65,2, 5 bounded searches no path, returned without damage. D9 known chest previously looted T18558; no additional useful loot identified. T22485 direct inventory confirms current equipment, F blessed Orb of Fate (0:5), I key, f regeneration/p teleport control, x 26 items, k separate bag, d cancellation0:2, q towel OFF. No known healing.",
     "T22481 Main D9 arrival x68,6 full HP; visible f(67,7), trap ^67,9, nearby corpse at67,8. D8 route from branch64,6 via east corridor y9→x70→y13→y14 x75→down75,17. Avoided moving toward I marks and distant warning. No loss of HP. D9 chest objective verify actual location.",
@@ -2394,8 +2425,8 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "D21 successful Orb transport, observe local room and get to verified safe stair/position. G7 Medusa still blocked: no permanent MR/reflection or proven water crossing. Candidate controlled polymorph into master mind flayer (flight, humanoid, no armor break, but 20% newman risk and lower form HP; use dry safe test only), alternate vampire lord (flight but food logistics), with towel gaze defense; check all mechanics and escape. Do not enter yet. Orb cooldown now active, no immediate invocation assumption.",
-  "pending_prompt": null,
+  "next_action": "Authorized production rotation native save. Resume exact r only, verify Ensslin T22499 D21 x58,4 and full status; investigate G7 plan from source and D21 known route to down72,8. B uncursed ring of polymorph control, t polymorph(0:1), z looking glass now exterior, no self-poly yet. Candidate master mind flayer flight (poly duration 500–999, temporary form HP 13d8, 1/5 newman risk despite control; no gear break per actual medium humanoid data subject to source checks). Towel protects against Medusa gaze when blind; mirror can target while blind if aligned and awake, actual effect verify. Do not enter G7 until reliable recovery and route verified. Orb cooldown T22495; do not assume immediate escape. Consider D21 full-safety dry preparations; never rely on temporary flight over water after HP/time risk.",
+  "pending_prompt": "Hardfought EU launcher: Logged in as: Ensslin; r) Resume last save [nh367-hdf]",
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
     {
@@ -4929,6 +4960,12 @@
       "observed_at": "2026-12-23T01:55:11.441Z",
       "turn": 22495,
       "summary": "G3 preflight CP595 green. Exact numeric 21 input and observed settled D21 arrival, full HP, normal status, no pending prompt. Long low-value backtracking avoided. G7 remains blocked, no special-level entry; CI prior to further input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:56:43.953Z",
+      "turn": 22499,
+      "summary": "G4 retrieved only exact selected ring, known 1-charge poly wand, mirror, no test or self-zap. G5 exact : Elbereth and clear room. G0 ordinary visible dwarf full148 HP, no status effects, no hunger/encumbrance. Native S→yes observed signed-in EU Ensslin Resume last save nh367-hdf; no further gameplay input. Rotation ends on actual save and CI."
     }
   ],
   "model_metadata": {
