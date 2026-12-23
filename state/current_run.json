@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 649,
+  "sequence": 650,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T04:06:45.635Z",
-  "checkpointed_at": "2026-12-23T04:06:45.635Z",
-  "base_revision": "d0ffa391079b5e96f49772e5861a890d9038e82d",
+  "observed_at": "2026-12-23T04:09:00.547Z",
+  "checkpointed_at": "2026-12-23T04:09:00.547Z",
+  "base_revision": "c8754a790c3ed348b4cc61ce09d7343848b4f1cc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Gnomish Mines / Mines End Catacombs",
     "dungeon_level": 12,
     "max_dungeon_level": 26,
-    "turn": 23925,
-    "x": 44,
-    "y": 12
+    "turn": 23940,
+    "x": 46,
+    "y": 10
   },
   "stats": {
-    "hp": 191,
-    "hp_max": 191,
+    "hp": 64,
+    "hp_max": 64,
     "power": 51,
     "power_max": 51,
-    "ac": -3,
+    "ac": -13,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T23940 actual Master Mind Flayer HD13 Fly, AC−13, all previously worn armor and Excalibur preserved per inventory; intrinsic telepathy and see-invisible from source M1 and set_uasmon, flight verified HUD. No MR despite monster spell resistance score90. Base HP191 prior, form HP64. Duration at least500 world turns from T23940 unless premature change; must validate actual.",
     "T23827 actual tame large dog after food ration thrown; last telepathy T23884 (30,10), not adjacent to hero (37,16); no presumed follow or protection.",
     "T22282 exact tame little dog, T22329 confirmed both kitten and little dog alive/tame, T22334 d/f nearby. No assumption of later follow.",
     "T22247 exact tame kitten via tripe throw, currently observed within zoo; may change, verify survival and location before relying.",
@@ -71,7 +72,10 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Fly",
+    "temporary master mind flayer form, HD13; base XL16 HP191/191 immediately before transformation"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -1708,10 +1712,18 @@
     {
       "letter": "Q",
       "identity": "shuriken",
-      "quantity": 8,
+      "quantity": 5,
       "wear": "at the ready",
       "buc": null,
-      "notes": "T23762 directly verified 8 ready; prior throws raven one, gray ooze two, no recovery claimed."
+      "notes": "T23762 directly verified 8 ready; prior throws raven one, gray ooze two, no recovery claimed. | T23940 direct inventory 5 ready after three hits mummy."
+    },
+    {
+      "letter": "V",
+      "appearance": "red gem",
+      "identity": null,
+      "buc": null,
+      "quantity": 1,
+      "notes": "T23937 direct pickup central room40,10; unknown genuine/glass."
     }
   ],
   "identified_items": [
@@ -1905,6 +1917,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "D12 central room arrival M ettin mummy killed T23928 after 3 shuriken and one Excalibur strike; B vampire bat killed T23930 but rose as vampire, destroyed T23932; Excalibur drain protection and Orb, min baseHP184/191, full191 T23934. V red gem acquired at40,10 T23937. Hidden polymorph trap triggered at46,10 T23940 despite floor glyph; B control prompted form. 3.6.7 polyself.c escape means random, own race means newman; unavoidable select form preserve equipment. Actual Master Mind Flayer Fly HD13 HP64/64 AC−13; all armor and Excalibur direct inventory preserved, no loss; not MR despite monster MR90. East gem47,10 still on floor. Up44,12 dry retreat. No actual magical protection beyond prior/base and verified form traits.",
     "D12 Mines End Catacombs exact up44,12 T23925, full191. Ettin mummy42,12 and vampire bat46,11 exact farlook. Gems at40,10 and near47,10 unknown. Central room lit, no exits yet visible. T on. D11 return60,3. No move off stairs.",
     "D11 T23893 lizard killed two strikes; U lizard corpse acquired T23895 and used to tame kitten T23916, exact tame farlook T23916. Gelatinous cube x52,6 defeated by 3 L magic missile rays T23911–12 from46,6, no melee; shuriken recovered T23919. Sleep-gas trap51,6 bypass via50,7→51,7→52,6; peaceful gnome zombie and gnome lord avoided. M mummy chased from western room but left distant; unknown u71,3 distant. Tame kitten last T23924 x46,7, not adjacent and no assumption it follows. Down60,3 exact T23925, full191. Potion45,8 known confusion, left.",
     "D10 T23885 exact restored, T lantern on T23886, down37,16→D11 Mines7 up21,9 T23887 full191. No dog visible on arrival, no assumption follow. Known down60,3, nearby Z15,14 and G18,15 not yet identified.",
@@ -2274,6 +2287,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T23940 uncontrollable hidden trap → controlled form; HP current64 not base191. Reversion earliest conservative T24440 (polyself.c rn1(500,500)). Do not deliberately use water/phase where reversion can kill; no MR or reflection granted by MMF. Never blindly cancel ordinary controlled poly (random).",
     "D10 Mines6 black light mindless warning1 persisted under telepathy; blast caused Hallu even after lateral movement while sighted. Horn cleared on first attempt T23857. Next mindless approaching warning: consider towel with verified safe surroundings, no directional action under hallucination.",
     "Jade R cursed; no wear. K digging cursed, avoid explosion risk; N uncursed preferred. No MR/reflection acquired. Raven melee can blind despite Orb warning/telepathy; ranged prioritized, no follow-up movement blind unless safety proven.",
     "D26 master lich confirmed via attack message, teleports adjacent and summons many dangerous mobs, not safe even behind walls. No MR/reflection; prevent re-entry until countermeasure or route/escape established. F now cooldown reset. Current D7 actual no immediately visible hostile.",
@@ -2609,7 +2623,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "Two individually confirmed opponents: ettin mummy42,12 and vampire bat46,11. G2: remain on known up stair, HP191 Orb halves, cold/poison resist and Excalibur, mummy physical multiattack and bat fast poison; avoid crossing room before isolated approach, use confirmed escape up if unexpected adverse status. No cat visible. Check floor ward and controlled combat/scouting.",
+  "next_action": "G8 controlled polymorph trap resolved. Current form Master Mind Flayer, HP64/64 AC−13 all armor and Excalibur verified. Maintain dry-floor route before minimum expiry T24440 (source rn1(500,500)), no magic resistance/reflection from this form. Use telepathy/flight as tactical aids, prioritize protected retreat and return by reversion. Need inspect actual central east door near49,12 and trap risk, then safe Catacombs loot, no risky optional deep entry.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5462,6 +5476,12 @@
       "observed_at": "2026-12-23T04:06:45.635Z",
       "turn": 23925,
       "summary": "Mines End arrival D12 x44,12 191/191 Pw51 AC−3 normal status, T lit, nearby M ettin mummy and B vampire bat exact. Gate G2 before turn-taking attack; known stair retreat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T04:09:00.547Z",
+      "turn": 23940,
+      "summary": "G8 exact polymorph trap46,10 with B control; source verified choice and risk; resultant Master Mind Flayer (64/64 Pw51 AC−13 HD13 Fly), inventory Excalibur and all original gear worn. Base HP191 before. No random/own race cancellation."
     }
   ],
   "model_metadata": {
