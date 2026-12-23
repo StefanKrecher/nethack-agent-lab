@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 848,
+  "sequence": 849,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:17:07.581Z",
-  "checkpointed_at": "2026-12-23T20:17:07.581Z",
-  "base_revision": "954798cb7ca258549b0a43f027a548cd22093c6e",
+  "observed_at": "2026-12-23T20:20:43.558Z",
+  "checkpointed_at": "2026-12-23T20:20:43.558Z",
+  "base_revision": "b600d2e8ecf2135df3661ef361038d5ee3087ad2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 7,
+    "dungeon_level": 6,
     "max_dungeon_level": 28,
-    "turn": 30088,
-    "x": 55,
-    "y": 17
+    "turn": 30116,
+    "x": 37,
+    "y": 6
   },
   "stats": {
     "hp": 191,
@@ -155,7 +155,7 @@
       "inferred_base_price": 300,
       "notes": "Exact identify T12182; worn right T12183 and inventory T12184. T12763–64 direct controlled teleport activated by hostile quantum mechanic, exact destination selection (9,16) down staircase, actual arrival same level/target HP83, no harm. Demonstrated control, not ability to initiate voluntary teleport. | T22823 removed right on no-teleport Medusa, kept exterior. | T22890 exact worn right again on maze D26 for Q. | T25372 exact cursed ring still worn right, no assumption of removable.",
       "appearance": "silver ring",
-      "wear": null
+      "wear": "right hand"
     },
     {
       "letter": null,
@@ -3451,7 +3451,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T30088 Minetown altar55,17, full191. Seven wishes total, K dust. Exact uncursed b two scrolls used separately with explicit named targets, Wiped out all master mind flayers AND Wiped out all mind flayers. Arch liches previously genocided; master liches remain. Gear now M very fast blessed fireproof+2, Z blessed+2 cloak protection MC3, X life saving (wish provenance, BUC verified worn), U blessed greased+0 GDSM MR, s reflection, Excalibur+6, AC−15. W levitation functional removable, t free action, p uncursed control, V conflict. n death4, A fire7 E striking4 c/Y tele1 each, P marker25, x assets/7 candles and Bell3 Orb. Next read-only #attributes to identify actual resistances; consider remaining priorities (shock/sleep/disintegration, sliming, healing, portal detection, holy water for Bell). Productive use of marker with water-blanking only known expendable scrolls, possible shop ID/scrolls if justified; avoid perfect-kit delays. Orb cooldown T29895, conservative max >999, currently ~193 world turns since. Route return efficiently via controlled ordinary-level teleport and traversed dungeon; evaluate F actual cooldown before retry, don't spam. Need safe G7 prep & route to Valley; no need repeat castle if already reached D28. Treat life saving as backup, not permission to risk death.",
+  "next_action": "D6 Mines2 @37,6 T30116 after safe Minetown exit. p uncursed teleport control RIGHT, t free action LEFT, V off. Reverse known path 37,7→36,8→35,8→34,8→33,7→32,7→31,8→30..26,y9→25,10→24,11→23,12→22,13→21,14..17→20,18..15,18→14,19→12,19 up. Avoid sleep gas15,19 and peaceful G. Then Mines1 up34,14 and main D4. Source dungeon.c get_level clamps levels within branch when deeper; must leave Mines before F target28. Source teleport.c main level >=max triggers Valley; confirmed previous T25157 F positive28 landed68,20 near actual known up68,19; Valley special noteleport/hardfloor/nommap, need local threat plan. F last T29895, elapsed221. Source artifact.c if tired adds3d10; don't repeat spam. One planned controlled attempt from main after return when safe reasonable based rne/rnz100. If ready, aim positive28 direct Valley under G7 checklist: HP191, AC−15, MR, reflection, free action, t/p, speed, levitation W, life saving, Excalibur+6, death4/fire7/striking4/teleports1ea, 9 rations, lizard, horn, F/Bell/Candles. Gaps healing/shock/sleep/disintegration not confirmed, monitor. Read Valley layout source and verify actual arrival, no optional priest conflict. Never use bad/zero/negative level.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7498,6 +7498,12 @@
       "observed_at": "2026-12-23T20:17:07.581Z",
       "turn": 30088,
       "summary": "Both b uncurssed genocide scrolls read nonconfused, exact individual name prompts, 'master mind flayer' verified then Return -> Wiped out all master mind flayers. Second exact 'mind flayer' -> Wiped out all mind flayers. No self race/class target. Full191 AC−15. Seven castle wishes utilized, key late-game intelligence-drain risk removed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:20:43.558Z",
+      "turn": 30116,
+      "summary": "Attributes confirmed 603227 XP XL16, lawful Tyr, base St15+power gauntlets, Int9, expert long sword. p uncursed TC re-worn right T30089. Minetown route returned via known south path, avoided green mold and peaceful gnomes; no HP loss. Up9,14, D6 actual37,6 HP191 AC−15. Source-backed F route constraint from Mines → main first."
     }
   ],
   "model_metadata": {
