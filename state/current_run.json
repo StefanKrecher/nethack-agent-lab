@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 576,
+  "sequence": 577,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T01:02:18.601Z",
-  "checkpointed_at": "2026-12-23T01:02:18.601Z",
-  "base_revision": "035c296ef8f5bcf790210b9e59fa6fdb71ea5b88",
+  "observed_at": "2026-12-23T01:05:24.083Z",
+  "checkpointed_at": "2026-12-23T01:05:24.083Z",
+  "base_revision": "f51b1f5650e0d3c3c5f8db1136e82a9dd954f1cb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Sokoban, top",
     "dungeon_level": 4,
     "max_dungeon_level": 21,
-    "turn": 21542,
-    "x": 39,
+    "turn": 21602,
+    "x": 41,
     "y": 5
   },
   "stats": {
@@ -1454,12 +1454,12 @@
       "notes": "D3(28,16) k picked up T20700, exact safely stashed in bag x T20701; BUC/ench unknown; alternative to heavy bronze only after verification. | T21121 altar BUC uncursed; left Minetown (55,17) alongside bronze, inferior AC and no need to carry. No wear."
     },
     {
-      "letter": "e",
+      "letter": null,
       "identity": "food ration",
       "buc": null,
-      "quantity": 1,
+      "quantity": 0,
       "wear": null,
-      "notes": "T20789 exact one ration removed from D1 large box, exterior ready."
+      "notes": "T20789 exact one ration removed from D1 large box, exterior ready. | T21598 eaten in safety, hunger normal."
     },
     {
       "letter": "r",
@@ -1471,12 +1471,12 @@
       "enchantment": 0
     },
     {
-      "letter": "n",
+      "letter": null,
       "identity": "elven dagger",
       "buc": null,
-      "quantity": 1,
+      "quantity": 0,
       "wear": null,
-      "notes": "T20910 exact recovered from Woodland-elf on D4(9,15), exterior for controlled ranged use. BUC/enchantment unknown."
+      "notes": "T20910 exact recovered from Woodland-elf on D4(9,15), exterior for controlled ranged use. BUC/enchantment unknown. | T21593 thrown east from40,5, hit giant mimic42,5; projectile last at/near hole42,5, not carrying. Recover only after exact hole plugged."
     },
     {
       "letter": "u",
@@ -1685,6 +1685,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban D4 top T21602: GROUPS 1–7 complete; 132/443 pushes, 311 remain; holes x35..41,y5 filled, eight remain x42..49. Terrain b T21602 independently confirms x42..49 traps ^ underneath corpse/wand/iguana glyphs. Actual 9 boulders (29,9),(31,9),(37,9),(29,16),(32,16),(35,16),(28,18),(30,18),(32,18). Giant mimic eliminated at42,5 from safe41,5; corpse there and thrown dagger not yet recovered; do NOT step on hole42. Current x41,5 full HP normal hunger. Group8 start32,18 pushes ENNNWWNNNNEEENNNWNNNEEEEEEEEE to hole42,5. Need verify x42 corpse floor as known hole and push final boulder on that tile only, not walking. Iguana x45,5 still unresolved. Zoo remains closed.",
     "Sokoban top T21542: GROUPS 1–6 COMPLETE; holes35..40,y5 filled, next open41,5; 105/443 pushes complete, 338 remain, 9 holes left. Remaining 10 actual boulders (29,9),(31,9),(37,9),(36,15),(29,16),(32,16),(35,16),(28,18),(30,18),(32,18). Cave spider killed T21518. Ring of searching at (28,14) left, statue of bat x32,14 confirmed passable for boulder (T21516–17 push onto then off), no inventory change. Giant mimic x42,5 exactly confirmed T21463 hiding as gold; iguana x45,5 exact. Hero (39,5), full HP. Next group7 boulder36,15 push WWWWWNNNNEEENNNWNNNEEEEEEEE to hole41,5. Group8 approaches mimic, plan tactical clearance before final pushes. Return stair27,5 exact burnt Elbereth.",
     "Sokoban D4 top T21448: GROUPS 1–4 COMPLETED out of validated 15 groups; actual holes x35,36,37,38,y5 filled, next open x39,5. 61 total planned pushes completed (12+13+17+19), 382 remain. Actual 12 boulders remaining: (29,9),(31,9),(37,9),(29,14),(34,14),(36,15),(29,16),(32,16),(35,16),(28,18),(30,18),(32,18). False boulder at30,5 was small mimic, killed and corpse left (do not eat). Cave spider south x31,19/31,18 exact, not killed. Current on down27,5 exact burned Elbereth, native save and launcher r verified. New group5 starts at (29,14) push EENNNEEENNNWNNNEEEEEE to hole39,5, full compact plan in earlier map_summary. Relevant changes: giant mimic x42,5 alternates m/$/2/^; other : at45,5 briefly seen (unknown); holes remain under object glyphs. No passage into holes.",
     "Sokoban soko1-1 validated independent candidate plan: 443 cardinal pushes, 1050 cardinal actions from initial T21311 position32,5; all 15 remaining holes x35..49,y5 filled in simulation, only spare (29,16). FIRST group completed through x35,5 at T21336 ('The boulder falls into and plugs a hole in the floor!'), 14 holes left x36..49. Reverify each source, destination, stance, live threats and hole/terrain at every push. Stop on any mismatch. Reference source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/dat/sokoban.des. Computed on observed current boulders (not hidden state), independently simulated against source floor and player BFS, all 15 destinations valid. Full plan groups (start coordinate, cardinal push directions, terminal hole): [{\"start\":[31,11],\"hole\":[35,5],\"count\":12,\"dirs\":\"EEENNNWNNNEE\"},{\"start\":[37,11],\"hole\":[36,5],\"count\":13,\"dirs\":\"WWWNNNWNNNEEE\"},{\"start\":[28,11],\"hole\":[37,5],\"count\":17,\"dirs\":\"EEEEEENNNWNNNEEEE\"},{\"start\":[31,15],\"hole\":[38,5],\"count\":19,\"dirs\":\"NNNNEEENNNWNNNEEEEE\"},{\"start\":[29,14],\"hole\":[39,5],\"count\":21,\"dirs\":\"EENNNEEENNNWNNNEEEEEE\"},{\"start\":[34,14],\"hole\":[40,5],\"count\":23,\"dirs\":\"WWWNNNEEENNNWNNNEEEEEEE\"},{\"start\":[36,15],\"hole\":[41,5],\"count\":27,\"dirs\":\"WWWWWNNNNEEENNNWNNNEEEEEEEE\"},{\"start\":[32,18],\"hole\":[42,5],\"count\":29,\"dirs\":\"ENNNWWNNNNEEENNNWNNNEEEEEEEEE\"},{\"start\":[30,18],\"hole\":[43,5],\"count\":32,\"dirs\":\"EEENNNWWNNNNEEENNNWNNNEEEEEEEEEE\"},{\"start\":[28,18],\"hole\":[44,5],\"count\":35,\"dirs\":\"EEEEENNNWWNNNNEEENNNWNNNEEEEEEEEEEE\"},{\"start\":[31,9],\"hole\":[45,5],\"count\":38,\"dirs\":\"EEESSSWWWSSSNNNNEEENNNWNNNEEEEEEEEEEEE\"},{\"start\":[37,9],\"hole\":[46,5],\"count\":39,\"dirs\":\"WWWSSSWWWSSSNNNNEEENNNWNNNEEEEEEEEEEEEE\"},{\"start\":[29,9],\"hole\":[47,5],\"count\":42,\"dirs\":\"EEEEESSSWWWSSSNNNNEEENNNWNNNEEEEEEEEEEEEEE\"},{\"start\":[32,16],\"hole\":[48,5],\"count\":47,\"dirs\":\"ESSSWWWWNEEEENNNWWNNNNEEENNNWNNNEEEEEEEEEEEEEEE\"},{\"start\":[35,16],\"hole\":[49,5],\"count\":49,\"dirs\":\"WWSSSWWWWNEEEENNNWWNNNNEEENNNWNNNEEEEEEEEEEEEEEEE\"}]",
@@ -1995,6 +1996,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T21602 giant mimic killed at42,5, no grab or HP loss. Corpse glyph % masks unfilled hole; terrain b confirmed ^42..49. Elven dagger thrown and may remain there; recover only after plug. Known iguana x45,5 (speed6 physical bite1d4) behind holes; no blind stepping/attacks. Wand x44,5 lies over hole. Food ration exterior consumed, two slime molds still exterior.",
     "T21542 giant mimic occupying hole42,5, current x39,5 distance3 with two terrain cells x40 filled/x41 hole between. Do NOT push next boulder into enemy cell or enter hole. Giant mimic speed3, two sticky 3d6 claws, Orb physical half but grab risk; ranged approach from safe western side after hole41 filled. Iguana x45,5 exact T21463, no adjacent exposure. Cave spider killed and small mimic gone, zoo remains closed.",
     "T21448 native safe return stair, no local hostile. Giant mimic x42,5 still unresolved and other transient lizard glyph x45,5 unknown; cannot count mimic gone or holes filled under visible objects. Zoo contained behind walls/doors, never open blindly; scout lower room for cave spider. Small mimic exact x30,5 killed two hits no damage; never push disguised boulder. No MR/reflection yet.",
     "First additional hole35,5 filled, 14 left; mimic intermittently x42,5, gold glyph currently, still actual hole under it; must neutralize from safe side before pushing into that hole. Wand x44,5 also overlies hole. Never step into either until terrain confirmed filled. No other visible local threat, warning behind holes remains relevant.",
@@ -2306,7 +2308,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Continue group7 from (36,15) to hole(41,5), validated plan. Approach/push only from verified current cells. When near x40,5 (last safe pre-hole position) reassess giant mimic x42,5 with telepathy from safe distance if needed. No pushing onto monster or stepping into remaining holes; use ranged attack or isolate after confirming exact terrain. Assess oilskin cloak against sticky attacks, no unchecked combat. Remain mindful hunger.",
+  "next_action": "Continue group8 from boulder32,18 to hole42,5, per validated plan. If final destination is % corpse, treat as hole only after immediately verifying terrain b again, then direct one controlled push from x40,5, verify exact plug message and newly free tile; recover dagger afterward only if actual menu confirms. Group9 etc follow; before hole45,5 neutralize iguana from safe filled ground or verify it left. No zoo advance without threat assessment.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4721,6 +4723,12 @@
       "observed_at": "2026-12-23T01:02:18.601Z",
       "turn": 21542,
       "summary": "G1/G2/G6/G7: exact telepathy T21463 cave spider x33,18 hiding under corpse, giant mimic x42,5 mimicking gold, iguana x45,5; towel removed T21464. Ring x28,14 exact searching left (duplicate), group5 21 checked pushes T21494 plugs hole39,5. Group6 exact bat statue32,14 push onto/off verified T21516/17 without destruction. Cave spider approached during stance move T21518, bite no damage, exact farlook x33,16, one Excalibur strike killed full HP. Group6 23 pushes completed T21542 exact plugs hole40,5. 9 holes remain. Confirmed no new item, no damage, current x39,5 no adjacent monster. Every changed display reviewed; distant fixed mimic/iguana glyph changes only resumed when ≥6 and behind holes. No subsequent movement."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:05:24.083Z",
+      "turn": 21602,
+      "summary": "G1/G6/G7: group7 executed 27 verified pushes, hole41,5 exact plug T21592. G2: from x40,5 threw ready elven dagger n east T21593 exact hit giant mimic (confirmed earlier telepathy), Hungry triggered. Withdrew to x37,5, ate exterior ration e T21598 safely, hunger normal. Giant mimic remained x42; approached only actual filled tiles through41,5, exact farlook giant mimic. Two separate F+east checked Excalibur blows T21601 hit, T21602 kill, no HP harm or grab. Source 3.6.7 monst.c speed3 two sticky claws3d6; mhitu.c AD_STCK not oilskin-protected. Terrain b revealed actual holes42–49 amidst obscuring objects, Esc restored normal display same turn. Dagger no longer carrying; food e consumed. Hero41,5, full HP148 PW37 AC-3 XL14 no adverse status. No step into hole."
     }
   ],
   "model_metadata": {
