@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 595,
+  "sequence": 596,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T01:54:28.948Z",
-  "checkpointed_at": "2026-12-23T01:54:28.948Z",
-  "base_revision": "54942234f94c19b0ad2ece4da87c45f83160c7a0",
+  "observed_at": "2026-12-23T01:55:11.441Z",
+  "checkpointed_at": "2026-12-23T01:55:11.441Z",
+  "base_revision": "f512be0c468b8c8d08bef90b673d2c1124b00745",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 9,
+    "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 22494,
-    "x": 65,
-    "y": 4
+    "turn": 22495,
+    "x": 57,
+    "y": 5
   },
   "stats": {
     "hp": 148,
@@ -1746,6 +1746,7 @@
     }
   ],
   "map_summary": [
+    "T22495 D21 exact Orb teleport from D9 x65,4: #invoke F, prompt 'To what level do you want to teleport? 21', actual arrival x57,5, 148/148, no visible hostile, * x58,4 and adjacent unknown room tiles, east door (61,5), south aisle same known previously visited room. Prior up21,4 / down72,8 known on actual map. No claim current squares safe beyond view. G3 observed arrival before movement.",
     "T22494 D9 (65,4) exact peaceful large cat x68,7 avoided. Previously found secret north door x65,3 checked untrap negative, unlocked by I and opened T22487; corridor ends x65,2, 5 bounded searches no path, returned without damage. D9 known chest previously looted T18558; no additional useful loot identified. T22485 direct inventory confirms current equipment, F blessed Orb of Fate (0:5), I key, f regeneration/p teleport control, x 26 items, k separate bag, d cancellation0:2, q towel OFF. No known healing.",
     "T22481 Main D9 arrival x68,6 full HP; visible f(67,7), trap ^67,9, nearby corpse at67,8. D8 route from branch64,6 via east corridor y9→x70→y13→y14 x75→down75,17. Avoided moving toward I marks and distant warning. No loss of HP. D9 chest objective verify actual location.",
     "T22463 main D8 arrival at branch stair64,6, full HP. D7 base return via west then south y16 east x42 north y9/down38,10 verified. Two I glyphs x32,8 and x69,18 on main map; investigate actual threats, do not treat as safe floor. Downstairs x75,17. Sokoban branch now complete, reward duplicate BoH, 4482 gold stored.",
@@ -2350,6 +2351,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "D21 Orb level teleport from D9 exercised T22495, exact arrival (57,5). Invocation age/cooldown active; do not rely on immediate repeat. Known D21 ordinary up21,4 via mapped room/corridors; down72,8 must not enter until G7 passes. Towel and telepathy for recon only, jumping boots safe dry paths, cancellation0:2, Orb passive half physical/spell, regen. No known healing.",
     "Minetown D7 current up(9,14) ⇄ Mine2 down(37,6); no hostile near arrival confirmed yet. Temple and shops known, reverify current inhabitants and neutrality.",
     "Mine2 D6(12,19) ⇄ Mine1 D5 down(75,12), actual safe arrival. Trap15,19 bypass row18 as historically verified. Nearby G must identify.",
     "Mine1 D5 arrival up(34,14) known reversible to D4 branch stair(35,7); current room/cave no nearby visible threats; avoid mapped hazards on known down route.",
@@ -2392,7 +2394,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "G3 preflight: invoke blessed Orb of Fate F to already explored main D21 (not Medusa). Numeric 21 only; previous visit confirmed ordinary level, mapped up21,4/down72,8. Random landing possible; check actual status/terrain before movement, nearest verified retreat. Orb cooldown after use, no repeat while unavailable. Then G7 pre-Medusa preparation; no entry until actual prerequisites. Consider controlled polymorph flight only after safe dry trial and verified resources.",
+  "next_action": "D21 successful Orb transport, observe local room and get to verified safe stair/position. G7 Medusa still blocked: no permanent MR/reflection or proven water crossing. Candidate controlled polymorph into master mind flayer (flight, humanoid, no armor break, but 20% newman risk and lower form HP; use dry safe test only), alternate vampire lord (flight but food logistics), with towel gaze defense; check all mechanics and escape. Do not enter yet. Orb cooldown now active, no immediate invocation assumption.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4921,6 +4923,12 @@
       "observed_at": "2026-12-23T01:54:28.948Z",
       "turn": 22494,
       "summary": "G0 normal mode, 148/148, no hunger/encumbrance. G3/G6 planned Orb level teleport to known ordinary D21: no unvisited special-level jump; prior map has up21,4 and down72,8 and broad retreat routes. Full HP, Orb passive half physical/spell, current regen and food, Excalibur+6, jumping boots and 2 cancellation charges. Random arrival risk acknowledged; immediately observe, don't assume stair landing. Orb last successful T20431 long ago; cooldown not claimed verified until actual invocation. Not entering Medusa or Castle. CI required before input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:55:11.441Z",
+      "turn": 22495,
+      "summary": "G3 preflight CP595 green. Exact numeric 21 input and observed settled D21 arrival, full HP, normal status, no pending prompt. Long low-value backtracking avoided. G7 remains blocked, no special-level entry; CI prior to further input."
     }
   ],
   "model_metadata": {
