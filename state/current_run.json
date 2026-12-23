@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 567,
+  "sequence": 568,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T00:42:10.643Z",
-  "checkpointed_at": "2026-12-23T00:42:10.643Z",
-  "base_revision": "fa8eca0269e15c942f2b9ceff163c236f99c8ca1",
+  "observed_at": "2026-12-23T00:42:55.927Z",
+  "checkpointed_at": "2026-12-23T00:42:55.927Z",
+  "base_revision": "5034e345cef6e716dfa937b6842096922ee0b2fb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 8,
+    "branch": "Sokoban, bottom",
+    "dungeon_level": 7,
     "max_dungeon_level": 21,
-    "turn": 21224,
-    "x": 66,
-    "y": 5
+    "turn": 21226,
+    "x": 38,
+    "y": 10
   },
   "stats": {
     "hp": 148,
@@ -1669,6 +1669,7 @@
     }
   ],
   "map_summary": [
+    "Sokoban bottom D7 T21226 actual entrance down (38,10), prior solved soko4-1 geometry, no local visible enemies. Known upper stairs (38,12), route east around room via x42,y11..13 and south x39,y16, then western approach; recompute current safe route.",
     "Main D8 controlled Orb arrival (66,5) T21224, north-east room adjacent Sokoban up (64,6), no local visible enemies. Ordinary up (44,7), down (75,17). Distant I x32,8 and x70,18; no attempt to approach.",
     "Mines1 actual up (34,14), not 35,14; T21223 Main D4 arrival on Mines branch down (35,7), full HP. Main D4 ordinary down (71,5) known, ordinary up (5,13).",
     "Mines2 safe return T21169–90 via west (37,7),(36,8), row8 to33, etc. Exact peaceful gnome, sleep-gas trap (15,19) bypass by row18, up12,19 to Mines1 D5 (75,12). Full HP.",
@@ -1971,6 +1972,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "Sokoban bottom solved; avoid pushing spare boulder (35,8), do not touch unknown armor unnecessarily. No ordinary jump/teleport assumed on Sokoban. Must reobserve each floor and top danger. G7 conditional pass reversible exploration only.",
     "Orb invoked T21223, cooldown restarted. D8 arrival safe, nearby Sokoban entrance (64,6) exact reverify. Sokoban nonteleport; no reliance on Orb inside. Top unresolved nalfeshnee and c; no optional push until current threats/solution verified.",
     "T21223 Main D4 arrival room locally clear; closed east door, do not open blindly. D8 return route known from historical map but verify actual arrival and threats. Mines1 unknown warning north avoided, two floating eyes and peaceful dog/hobbit avoided. No new damage.",
     "Mines1 actual h near (72,5) unknown, known traps x72,7 and 61,7; old floating eye x57,16 not assumed gone, avoid if seen. Current arrival no immediate hostiles. Reobserve route, do not rely on stale map.",
@@ -2275,7 +2277,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Verify exact Sokoban up (64,6), reversible entrance with food, horn, lizard, Excalibur, Orb; inspect each floor and top current enemy positions. G7 conditional pass for reversible recon only. Do not push into blocked/no exit area or melee unknown demon; assess via version source.",
+  "next_action": "Transit solved lower Sokoban levels by verified paths; no pushes needed. On top (D4) reobserve enemy location and map using towel scout from return stair before any offensive or irreversible plan.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4636,6 +4638,12 @@
       "observed_at": "2026-12-23T00:42:10.643Z",
       "turn": 21224,
       "summary": "G3/G6: Main D4 locally clear, #invoke F exact level teleport prompt, positive target 8 entered and verified, actual T21224 Main D8(66,5) HP148/148 PW37/37 AC−3 normal hunger unencumbered. Arrived close to Sokoban branch up (64,6), no adjacent foe or warning. No further movement. Orb cooldown restarted."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T00:42:55.927Z",
+      "turn": 21226,
+      "summary": "G3/G7: exact Main D8 up (64,6) farlook, safe step to stair, < and More acknowledgment, T21226 D7 Sokoban bottom (38,10), HP148/148 PW37 AC−3 normal hunger unencumbered. Same visible previously solved geometry and no local enemies. No further movement."
     }
   ],
   "model_metadata": {
