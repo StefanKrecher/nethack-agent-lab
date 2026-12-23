@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 750,
+  "sequence": 751,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T09:15:08.660Z",
-  "checkpointed_at": "2026-12-23T09:15:08.660Z",
-  "base_revision": "29365ce3c0eaadec53a2e2d24038465cd5f782f1",
+  "observed_at": "2026-12-23T09:17:52.327Z",
+  "checkpointed_at": "2026-12-23T09:17:52.327Z",
+  "base_revision": "f6594486ea06eca07419419a557f04b46a538e65",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 28,
-    "turn": 26807,
-    "x": 30,
-    "y": 4
+    "turn": 26831,
+    "x": 22,
+    "y": 11
   },
   "stats": {
     "hp": 191,
@@ -2967,7 +2967,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D17 north room retreat west via26,2→19,3→18,6→19,8→22,11; then ring room46,9/46,12, BUC check. Peaceful couatl A stays avoided; one new reserve food ration. Lamp on, monitor.",
+  "next_action": "G2 FAIL optional melee through narrow corridor: Q (29,11) and golden naga (30,11), curse/spell threat; G4/G6 controlled self-teleport with c (one prior verified working zap; charge unknown, no assertion; possible curse explosion tolerated at191HP). Target D17 (46,9) exact ring of free action farlook; prior mapped room and telepathy no sentient foe there, unknown mindless reobserve on arrival. If no charge, do not repeat or walk into dangerous pair; consider Q controlled teleport alternative under verified isolation or detour. p worn teleport control.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6426,6 +6426,12 @@
       "observed_at": "2026-12-23T09:15:08.660Z",
       "turn": 26807,
       "summary": "D17 west route via5,15 to north room; T26791 T lantern lit; telepathy identified isolated Q and peaceful couatl A. Removed q; Q killed two Excalibur blows (T26796) no damage or teleport; no corpse eaten. At30,4 farlook exact two food rations picked n T26803; one eaten T26807 direct finished, hunger normal, one reserve. HP191/191 AC−7."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T09:17:52.327Z",
+      "turn": 26831,
+      "summary": "Return D17 north route: batch ended with newly adjacent Z at19,3, followed chained door action wrongly before fresh glyph check; one attack destroyed orc zombie without damage. G1/G2 procedural failure recorded, from now explicitly inspect final frame before any next action. Vampire bat two attacks revealed vampire transformation, three checked blows destroyed; minHP189 full recovered, Excalibur wielded DRAIN resistance. Second isolated orc zombie destroyed. At east doorway22,11 telepathy confirms Q and golden naga in corridor, q removed. Exact nonturn farlook46,9 ring of free action. No food issue."
     }
   ],
   "model_metadata": {
