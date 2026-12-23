@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 818,
+  "sequence": 819,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:46:37.029Z",
-  "checkpointed_at": "2026-12-23T17:46:37.029Z",
-  "base_revision": "b27c622aaf0a280e141f33bcbafca172975e9626",
+  "observed_at": "2026-12-23T17:49:06.394Z",
+  "checkpointed_at": "2026-12-23T17:49:06.394Z",
+  "base_revision": "64b5dba30e5e9600ab86607be35983c388049ec4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29657,
-    "x": 9,
+    "turn": 29667,
+    "x": 11,
     "y": 12
   },
   "stats": {
@@ -1815,12 +1815,12 @@
       "notes": "T24224 exact recovered from fresh lichen D6(44,7); nonrotting food. | T25565 Hungry, T25568 exact finished eating lichen at intact ward, hunger normal."
     },
     {
-      "letter": "R",
+      "letter": null,
       "identity": null,
       "appearance": "combat boots",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T24283 picked R, safely bagged T24284, BUC/identity unknown, no wear. | T26025 exact uncursed after altar, exterior. | T26027 removed jumping boots, T26029 wore uncursed+0 combat boots with no speed/levitation feedback and same AC benefit; T26031 removed, j restored. Unknown actual identity (no safe water test).",
+      "notes": "T24283 picked R, safely bagged T24284, BUC/identity unknown, no wear. | T26025 exact uncursed after altar, exterior. | T26027 removed jumping boots, T26029 wore uncursed+0 combat boots with no speed/levitation feedback and same AC benefit; T26031 removed, j restored. Unknown actual identity (no safe water test). | T29662 dagger fired east hit troll and remains across moat, not in inventory.",
       "enchantment": 0,
       "wear": null
     },
@@ -2113,7 +2113,7 @@
       "identity": "wand of teleportation",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "D21 Xorn killed in wall26,7; exact farlook teleportation wand embedded in stone. Pickaxe excavated tile, reacquired Excalibur, rebagged pickaxe, actual Y pickup T28136. Xorn no observed zap, charges unknown, not guaranteed. | T28343 altar, T28344 exact uncursed Y retrieved, charges unknown. | T28635 self-zap s, exact controlled local teleport to sole < selected by glyph, T28636 actual up21,17. One working charge spent, remaining unknown, not guaranteed.",
+      "notes": "D21 Xorn killed in wall26,7; exact farlook teleportation wand embedded in stone. Pickaxe excavated tile, reacquired Excalibur, rebagged pickaxe, actual Y pickup T28136. Xorn no observed zap, charges unknown, not guaranteed. | T28343 altar, T28344 exact uncursed Y retrieved, charges unknown. | T28635 self-zap s, exact controlled local teleport to sole < selected by glyph, T28636 actual up21,17. One working charge spent, remaining unknown, not guaranteed. | T29667 second successful observed charge use: east monster relocation in Castle; remaining unknown.",
       "known_charges_spent": 1
     },
     {
@@ -3232,7 +3232,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Castle gate SUCCESS: T29657 z E east from dry9,12 exact portcullis falls into moat, gate14,12 open dry doorway/floor, water13,12 unchanged, no HP loss; now broad LOS into courtyard. Rock troll15,12 adjacent invisible golden naga16,12 under conflict, O and soldiers beyond. G7 crossing NOT yet passed; no jumping until actual unobstructed empty landing14,12 and approach12,12, water13,12 clear of aquatic monsters, threats assessed and F ready. Stay dry and use conflict from range (known actual rock troll hits naga and vice versa), ranged attack/monster relocation selectively if needed. c inferred2, E now proven one charge used (balance unknown), F ready, V on, t off, exact retreat route via8,11→7,10→6,9→5,8→5,7→5,6 up. Watch hunger, use i C-ration or y. No Castle wish yet. Source proof dbridge.c actual result agrees.",
+  "next_action": "G7 bounded jump preflight PASS at observed D27 dry11,12 T29667 full191, no hunger/encumbrance/status, j blessed +0 jumping boots worn, no leg injury from xan. Exact visible unobstructed line: x12,12 dry bare floor, x13,12 water, x14,12 via farlook exact empty doorway; x15 bare floor; no adjacent threat, rock troll relocated by Y now9,13 (exact), distance2 behind; no monster on x12–14. D27 gate destroyed T29657, source dbridge.c removes gate trap, open D_NODOOR. Physical #jump exact target14,12 at straight distance3, source apply.c/check_jump and dothrow.c/hurtle_jump verify ≤3 and temporary waterwalk; any unseen blocker on water13 would truncate BEFORE water onto dry12, empty dry doorway14 confirmed; no other move between targeting and commit. Observe target cursor screenshot and exact valid selection, cancel on any ambiguity. Independent escape F cooldown proven >999 (not used since T28607), positive ordinary9/19, c inferred2, Y still unconfirmed remaining but two verified charges used. Return by jump from gate14 to dry11/12 only if actual clear; if threatened, F levelport. V conflict on, t off, no blind melee. After landing immediately inspect actual position and threats; no automatic advancing. No wish yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7099,6 +7099,12 @@
       "observed_at": "2026-12-23T17:46:37.029Z",
       "turn": 29657,
       "summary": "G6 controlled strike from dry9,12: z E and direction numeric6, exact 'The portcullis of the drawbridge falls into the moat!' T29657. Map shows open dry gate14,12 and water13,12 unchanged, courtyard LOS restored. Exact rock troll hits/bites invisible golden naga, naga bites troll under conflict; no injury HP191/191 AC−8. No crossing or wish. F unspent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:49:06.394Z",
+      "turn": 29667,
+      "summary": "T29657–29667 conflict in newly open courtyard: soldier wand kills golden naga; striking at hero exact Boing (MR) no damage. From9,12→10,12→11,12 safe dry; f R east dagger hit rock troll, not retrieved. Rock troll killed ogre lord at gate under conflict. G4 safe Y test east from dry11,12 succeeded: rock troll relocated to9,13 exact, gate14,12 now exact empty doorway, water13,12 visible, dry12 and empty15. HP191 throughout. Source jump preflight and independent F ready; no jump yet."
     }
   ],
   "model_metadata": {
