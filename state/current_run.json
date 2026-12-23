@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 830,
+  "sequence": 831,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T19:42:48.238Z",
-  "checkpointed_at": "2026-12-23T19:42:48.238Z",
-  "base_revision": "8bae02e1cd1857cfacf35006cfed3bc22439e9b8",
+  "observed_at": "2026-12-23T19:45:26.117Z",
+  "checkpointed_at": "2026-12-23T19:45:26.117Z",
+  "base_revision": "eed41031c5a4328529b4c642328bb38f18a78827",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29893,
+    "turn": 29894,
     "x": 66,
     "y": 6
   },
@@ -2221,7 +2221,7 @@
       "letter": "v",
       "identity": "K-ration",
       "appearance": null,
-      "quantity": 4,
+      "quantity": 5,
       "buc": "unknown",
       "location": "inventory",
       "wear": null,
@@ -2286,7 +2286,7 @@
     {
       "letter": "N",
       "identity": "elven dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
       "location": "inventory",
       "wear": "quiver",
@@ -2295,7 +2295,7 @@
     {
       "letter": "P",
       "identity": "spear",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
       "location": "inventory",
       "notes": "T29792 exact pickup from soldier missile."
@@ -2310,6 +2310,29 @@
       "charges": null,
       "enchantment": null,
       "notes": "T29862 exact n pickup; previous two uses by soldier, BUC and remaining charges unknown, G4 no blind use."
+    },
+    {
+      "letter": "K",
+      "identity": "wand of wishing",
+      "appearance": "long wand",
+      "quantity": 1,
+      "buc": "unknown",
+      "location": "inventory",
+      "wear": null,
+      "charges": null,
+      "enchantment": null,
+      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification."
+    },
+    {
+      "letter": "e",
+      "identity": "dagger",
+      "quantity": 1,
+      "buc": "unknown",
+      "location": "inventory",
+      "wear": null,
+      "charges": null,
+      "enchantment": null,
+      "notes": "T29893 exact inventory one."
     }
   ],
   "identified_items": [
@@ -3329,7 +3352,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T29893 @66,6 NE tower, exact chest + scroll VAS CORP BET MANI + burned Elbereth. Source NetHack3.6.7_Released dat/castle.des gives wishing chest not_trapped on randomized tower candidate and cursed scare scroll. G6/G4: do not pick scroll, observe no local threats; reverify actual inventory I key, attempt safe loot first (if locked, apply known key to chest at own square; examine exact prompts, check traps if necessary). Do not use any wish until source/objective/inventory capability gaps assessed. n death wand unknown charges/BUC. Preserve MR/reflection and c0:1/F independent. Return west via known north hall to throne then exit west or plan Gehennom after kit. Peaceful tengu avoided at37,7, g at40,7 behind.",
+  "next_action": "T29894 @66,6 NE tower, K long wand obtained directly from Castle wishing chest (source identity wishing strongly confirmed by chest+burned Elbereth+cursed scare scroll layout, interface still long wand). BUC/charge count unknown; G4 secure identification/BUC proof before zap. Assess complete kit and source wish/charging mechanics; first priority blessed scrolls of charging if no existing, then capability gaps (speed, levitation/flight, status protection, enchant armor). Don't pick up scare scroll. n death wand unknown charges/BUC. Current I key uncursed, c0:1, F/G ready; HP full. Source confirmation and exact live inventory T29893.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7268,6 +7291,12 @@
       "observed_at": "2026-12-23T19:42:48.238Z",
       "turn": 29893,
       "summary": "Crossed throne north from southern doorway40,16 to40,8 and y7; purple worm and elemental avoided, peaceful tengu blocked NW and was not attacked; chose NE. At66,6 T29892 actual 'Things that are here: a scroll labeled VAS CORP BET MANI; a chest'; T29893 burned 'Elbereth'. Verified exact general source wishing chest configuration and no-trap parameter; no hidden-state read. Full HP191; no wish acquired yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T19:45:26.117Z",
+      "turn": 29894,
+      "summary": "Direct inventory T29893 Excalibur +6 blessed rustproof; MR GDSM, shield+2 reflection, V conflict, p cursed TC; v5/i5 rations and e1 dagger; I uncursed skeleton key, c0:1, n death wand. K recovered after exact locked chest prompt, I applied own square, successful unlocking, #loot menu exact one long wand, selected then Return, message K - a long wand. Source confirms Castle wishing chest; unknown BUC/charges, no wish made. Full HP191/191 and unencumbered."
     }
   ],
   "model_metadata": {
