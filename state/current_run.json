@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 641,
+  "sequence": 642,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T03:47:44.794Z",
-  "checkpointed_at": "2026-12-23T03:47:44.794Z",
-  "base_revision": "a6539d07ebc286bb521e957d295f16b915ab4d23",
+  "observed_at": "2026-12-23T03:49:01.080Z",
+  "checkpointed_at": "2026-12-23T03:49:01.080Z",
+  "base_revision": "e1b563fe0d660311934ad970f90fd07bc6866ed3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines / Minetown",
-    "dungeon_level": 7,
+    "branch": "Gnomish Mines / Mines4",
+    "dungeon_level": 8,
     "max_dungeon_level": 26,
-    "turn": 23762,
-    "x": 55,
-    "y": 17
+    "turn": 23780,
+    "x": 63,
+    "y": 10
   },
   "stats": {
     "hp": 191,
@@ -1702,6 +1702,14 @@
       "buc": "blessed",
       "quantity": 1,
       "notes": "T23633 exact recovered from orc loot; fuel untested, currently off. | T23759/60 altar BUC exactly blessed. T23761 ON T23762 OFF, working fuel unknown."
+    },
+    {
+      "letter": "Q",
+      "identity": "shuriken",
+      "quantity": 8,
+      "wear": "at the ready",
+      "buc": null,
+      "notes": "T23762 directly verified 8 ready; prior throws raven one, gray ooze two, no recovery claimed."
     }
   ],
   "identified_items": [
@@ -1895,6 +1903,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "Minetown neutral temple exited via50,17→49,17, east route x49,15→50,14→56,9→64,4, peaceful dwarf confirmed and avoided, full HP. D8 Mines4 up63,10 at T23780, exact other @57,9 and h46,14 not yet classified. Down56,18 historically verified. Q now 8 shuriken from direct T23762 inventory; armor and Excalibur worn exactly, 2 food rations, full HP.",
     "Minetown T23762 neutral altar55,17, full HP191. Hardware Ymla at39,9 only looking glass+lock pick; Annootok general at44,8 banded mail, booze, tin, bubbly, no required tool or MR/reflection seen. NR9 offer38 and jade offer75 explicitly declined, own items recovered no debt. Altar R and K cursed; S,D,N,l,L,J uncursed; T blessed, on/off verified. Quasit, raven and gecko, Green-elf and gray ooze killed (ooze via two shuriken); raven caused transient blindness restored at T23723 by horn applications/recovery. No HP loss. Water nymph NW avoided, green mold avoided. Shopkeepers/priests/gnomes peaceful, no attack. Current D7 altar free of immediate hostiles.",
     "Mines2 sleep-gas trap15,19 bypassed via y18; peaceful gnomes not attacked; down37,6 to Minetown up9,14 T23694. Adjacent golden naga hatchling identified by farlook, killed in one attack T23695; HP full.",
     "Mines1 T23605–71: towel at16,5 not pickaxe; jade R, NR9 S, brass lantern T, +30 gold acquired. Crocodile, giant beetle and five hill orcs eliminated; min HP189/191. Floating eye avoided; peaceful hobbit avoided. Ration consumed at T23660. Down75,12→Mines2 up12,19 T23671 full HP.",
@@ -2591,7 +2600,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "Evaluate Mines lower branches for tool/loot and alternative MR/reflection; no blind item use. New blessed lantern functional; D uncursed teleport confirmed. Minetown shops lack needed tool. Confirm current inventory and plan safer Mines exploration or direct Castle bypass only after decision gate source checks.",
+  "next_action": "Follow known Mines4→Mines5 route after identifying actual nearby @/h; scout tool and armor loot, consider better Castle route only under gates.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5396,6 +5405,12 @@
       "observed_at": "2026-12-23T03:47:44.794Z",
       "turn": 23762,
       "summary": "Minetown altar55,17 HP191/191 AC−3 normal hunger. New T blessed lantern tested ON/OFF, D uncursed teleport, R/K cursed, N/J/l/L/S uncursed. Shop stock checked, required pickaxe/striking absent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T03:49:01.080Z",
+      "turn": 23780,
+      "summary": "Mines4 arrival x63,10, full191/191 Pw51 AC−3 XL16 $30; known return via prior stairs. No additional damage/condition."
     }
   ],
   "model_metadata": {
