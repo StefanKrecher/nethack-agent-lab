@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 787,
+  "sequence": 788,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T16:31:45.648Z",
-  "checkpointed_at": "2026-12-23T16:31:45.648Z",
-  "base_revision": "5a513dc8a03f6ddee4a8a995db2dfdbe7f632cd5",
+  "observed_at": "2026-12-23T16:34:21.778Z",
+  "checkpointed_at": "2026-12-23T16:34:21.778Z",
+  "base_revision": "1df0ece6075e552ea94132a08ec44260a3d067a8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 28344,
+    "turn": 28356,
     "x": 55,
     "y": 17
   },
@@ -29,7 +29,7 @@
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
-    "ac": -7,
+    "ac": -8,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T28354 verified nearby tame kitten exact, after hostile kitten ate thrown tripe W. Pet is additional assistance only; no assumed future follow. Nearby peaceful Odin priest, gnome lord, dwarf.",
     "T28340 'Wiped out all arch-liches.' Arch-lich species eliminated, master lich and other liches not genocided. No blanket summoning immunity.",
     "T28243 source-backed permanent intrinsic invisibility and see invisible: wore known +0 invisibility cloak, exact unable to see self, ate fresh stalker after explicit identity confirmation, exact 'You feel hidden!' and @ self visible. 60-turn Stun cured with h horn, displacement w restored, invis cloak removed/stowed, @ remained visible; source eat.c PM_STALKER HInvis/HSee_invisible FROMOUTSIDE. Not immune to monsters able to see invisible; shops may need mummy wrapping.",
     "Free action extrinsic restored at T26840: t verified ring on left, noncursed by direct removal and rewear. Spare ring in x. Prevents paralysis, not stun/confusion/stoning.",
@@ -1206,10 +1207,10 @@
       "identity": "gauntlets of power",
       "appearance": "riding gloves",
       "quantity": 1,
-      "buc": "cursed",
+      "buc": "uncursed",
       "enchantment": 0,
       "wear": "worn",
-      "notes": "T17144 direct inventory exact uncursed +0 gauntlets of power worn, HUD St25 and AC−6. Source 3.6.7 do_wear.c Gloves_on and attrib.c. Reversible, no cursed ring lock. | T19909 exact rust twice and AC−6→−5, strength25 unchanged. | T25372 direct cursed very rusty +0 worn. | T26280 ordinary D5 fountain dip rusted completely; T26281 second dip dried fountain, no uncurse. Direct T26281 inventory cursed thoroughly rusty+0 still worn.",
+      "notes": "T17144 direct inventory exact uncursed +0 gauntlets of power worn, HUD St25 and AC−6. Source 3.6.7 do_wear.c Gloves_on and attrib.c. Reversible, no cursed ring lock. | T19909 exact rust twice and AC−6→−5, strength25 unchanged. | T25372 direct cursed very rusty +0 worn. | T26280 ordinary D5 fountain dip rusted completely; T26281 second dip dried fountain, no uncurse. Direct T26281 inventory cursed thoroughly rusty+0 still worn. | T28344 actual inventory uncursed thoroughly rusty +0 worn.",
       "erosion": "thoroughly rusty"
     },
     {
@@ -1879,9 +1880,9 @@
       "appearance": "polished silver shield",
       "quantity": 1,
       "buc": "blessed",
-      "enchantment": 1,
+      "enchantment": 2,
       "wear": "worn",
-      "notes": "T24744 exact polished silver shield from Perseus; T24745 picked, T24747 direct worn, source objects.c REFLECTING. Accept expected cursed lock as long-term high-value protection; remove curse when available. AC−6, unencumbered. T25237 direct formal identified inventory '+0 shield of reflection (being worn)' after combat reflection. BUC source cursed but still not formally known. | T26032 explicit curse prevented removal; T26040 blessed enchant armor selected shield, T26049 direct blessed +1 shield worn."
+      "notes": "T24744 exact polished silver shield from Perseus; T24745 picked, T24747 direct worn, source objects.c REFLECTING. Accept expected cursed lock as long-term high-value protection; remove curse when available. AC−6, unencumbered. T25237 direct formal identified inventory '+0 shield of reflection (being worn)' after combat reflection. BUC source cursed but still not formally known. | T26032 explicit curse prevented removal; T26040 blessed enchant armor selected shield, T26049 direct blessed +1 shield worn. | T28345 exact shield glowed after uncursed EA, AC−7→−8, now +2 by source."
     },
     {
       "letter": null,
@@ -2055,8 +2056,8 @@
       "letter": "E",
       "identity": "wand of striking",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "D16 Mordor orc drop T27675; observed exact identity, charges unknown, NOT opening wand; no guaranteed use."
+      "buc": "uncursed",
+      "notes": "D16 Mordor orc drop T27675; observed exact identity, charges unknown, NOT opening wand; no guaranteed use. | T28355–56 exact altar and pickup E uncursed, charges unknown."
     },
     {
       "letter": "H",
@@ -2136,11 +2137,11 @@
       "notes": "Exact extracted T28227 from x bag; before stalker corpse G4 preflight, not yet worn."
     },
     {
-      "letter": "J",
+      "letter": null,
       "identity": "scroll of enchant armor",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T28339 exact neutral altar BUC and own selective pickup."
+      "notes": "T28339 exact neutral altar BUC and own selective pickup. | T28345 consumed, shield glowed, AC−8."
     },
     {
       "letter": null,
@@ -2148,6 +2149,27 @@
       "quantity": 1,
       "buc": "cursed",
       "notes": "T28341 black flash, T28342 recovered and bagged, do not wear."
+    },
+    {
+      "letter": "n",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "T28347 exact one extracted, one remains bagged."
+    },
+    {
+      "letter": "J",
+      "identity": "lizard corpse",
+      "quantity": 1,
+      "buc": "uncursed",
+      "notes": "T28348 altar verified, emergency stoning cure exterior, cursed A bagged."
+    },
+    {
+      "letter": "Z",
+      "identity": "murky potion",
+      "quantity": 1,
+      "buc": "uncursed",
+      "notes": "T28346 exact altar pickup."
     }
   ],
   "identified_items": [
@@ -3162,7 +3184,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Restored exact T28344, verified present worn armor: g +2, m +0, j +0, s +1, w +0, U +0. All below destruction threshold; source read.c SCR_ENCHANT_ARMOR uncursed sighted nonconfused gives +1 random worn piece and removes curse if any. At peaceful neutral altar with full HP, safe to read exact J; then check actual target and AC. Replenish food outside bag, ID/BUC and water crossing next.",
+  "next_action": "Minetown neutral altar, full HP191 AC−8, one tame kitten, one distant warning. BUC confirmed E striking, unknown charges. J uncursed lizard exterior, n food1. P 2 clear waters exact uncursed bagged, total6 in bag (4 pre-existing +2), no holy. N second murky unverified BUC bagged, Z uncursed exterior. Assess bag scrolls for identify/enchant/charging and ring candidates; only safe tests with G4; don't force burden. Check map for lawful altar, mummy wrapping for shop. No further Castle without safe crossing and independent escape.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6843,6 +6865,12 @@
       "observed_at": "2026-12-23T16:31:45.648Z",
       "turn": 28344,
       "summary": "Native EU Ensslin r restored 3.6.7-1 same T28344, D7(55,17), exact HP191 AC−7 natural XL16 and full moon lucky. Direct inventory worn enchantment maximum +2, m is uncursed thoroughly rusty +0 (not cursed now), w uncursed thoroughly burnt +0, a blessed rustproof+6 wielded. J exact uncursed enchant armor, u2 exact uncursed, Z murky, normal conditions. G0 identity/prompt, G4/G6 source read.c threshold >3, nonconfused +1. No gameplay action after restore yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T16:34:21.778Z",
+      "turn": 28356,
+      "summary": "T28345 J uncursed enchant armor consumed, exact shield reflection glows, AC−8 from −7; no destruction. Z uncursed murky on altar. Bag extracted one n food and J lizard; T28348 altar exact uncursed J recovered, cursed A bagged. Extract P2 clear and N murky; pink burden prompt q safely stops, no pink/confusion extracted. P2 clear actual uncursed, retrieved then stowed, N stowed BUC unknown. Hostile kitten missed/bit for at most1 HP; one W tripe extracted and thrown south via numeric direction (j invalid/no turn), exact kitten devours, nearby list confirms tame kitten, peaceful gnome lord/Odin/dwarf. E striking successfully dropped T28355, T28356 exact E uncursed recovered; charges unknown. Full191 AC−8, normal unencumbered."
     }
   ],
   "model_metadata": {
