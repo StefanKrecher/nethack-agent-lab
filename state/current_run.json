@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 599,
+  "sequence": 600,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T02:02:42.942Z",
-  "checkpointed_at": "2026-12-23T02:02:42.942Z",
-  "base_revision": "5862e3333052d6ab9b9ce28c2ac220e07bf663fd",
+  "observed_at": "2026-12-23T02:06:39.009Z",
+  "checkpointed_at": "2026-12-23T02:06:39.009Z",
+  "base_revision": "37d6e3e32e6e72afa982dad740539794b466eec6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 22531,
-    "x": 64,
-    "y": 17
+    "turn": 22550,
+    "x": 72,
+    "y": 8
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
     "power": 37,
     "power_max": 37,
-    "ac": -3,
+    "ac": -4,
     "xl": 14,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -1606,6 +1606,22 @@
       "buc": null,
       "wear": "at the ready",
       "notes": "T22526 thrown at Grey-elf, T22531 recovered exact ready."
+    },
+    {
+      "letter": "D",
+      "identity": "scroll of teleportation",
+      "quantity": 1,
+      "buc": null,
+      "notes": "T22541 exact pickup. In ordinary level conditional escape with ring; noncursed local teleport blocked on Medusa; cursed level teleport, BUC unknown, do not rely."
+    },
+    {
+      "letter": "E",
+      "identity": "oilskin cloak",
+      "quantity": 1,
+      "buc": "uncursed",
+      "enchantment": 0,
+      "wear": "worn",
+      "notes": "T22550 exact extracted and equipped, AC−4, replacement for w. Source mhitu.c u_slip_free protects against wrap if noncursed; remove BEFORE winged gargoyle to avoid destruction, not bidirectional water crossing."
     }
   ],
   "identified_items": [
@@ -1799,6 +1815,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T22550 D21 x72,8 exact ordinary down, full HP, candle b ON, spotted jelly exact stationary x72,6; no attack. Second Grey-elf isolated and killed T22539 at68,12, D teleportation scroll acquired T22541 unknown BUC. Return path x69,y8..12 →68,12..15→67,15..17→66,17..18→65,18→62,15 region. #overview no known altar except Minetown temple; D21 still ordinary. E uncursed oilskin cloak extracted and donned T22550, AC−4, w displacement removed exterior. G7 still not entered.",
     "T22531 D21 x64,17 HP148 Dx18. Newly discovered hidden corridor from room east door61,5→x62,y5..13→61,13→60,14..15→open61,15→62,15. Telepathy T22511 two Grey-elves east, xorn confirmed T22520. T22522 elf threw purple-red potion, 1HP & blindness; exact existing unicorn horn h cured T22525, regen restored full. Xorn repelled by exact second dust Elbereth and fled west; no kill. Elf dagger hit then two sword blows killed T22528, no further HP loss. Corpse pile63,16 exact potion of levitation n and elven dagger e picked; old dagger C recovered ready at64,17. Second elf last remote warning near eastern down, not confirmed killed. BUC of n unknown, no consumption; stronger candidate for Medusa crossing combined with controlled poly flight and source plan.",
     "T22499 D21 x58,4 verified exact dust Elbereth and no objects, full HP148. Blue gem y picked T22497, B uncursed ring of polymorph control/t wand of polymorph (0:1)/z looking glass extracted T22499, unencumbered. Bag x now 23 stacks inferred from prior26 minus3, second bag k never nested. No form change, no item use. Native S→y exact EU launcher logged Ensslin, Resume last save [nh367-hdf]. No turn after save.",
     "T22495 D21 exact Orb teleport from D9 x65,4: #invoke F, prompt 'To what level do you want to teleport? 21', actual arrival x57,5, 148/148, no visible hostile, * x58,4 and adjacent unknown room tiles, east door (61,5), south aisle same known previously visited room. Prior up21,4 / down72,8 known on actual map. No claim current squares safe beyond view. G3 observed arrival before movement.",
@@ -2449,7 +2466,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
-  "next_action": "D21 route toward down72,8, new potion of levitation n (BUC unknown) is major mobility candidate; protect in x when safe and keep exact. Current C dagger ready, e elven dagger extra. Reassess G7 after checking potion duration/BUC and flight/return fallback. One Grey-elf killed T22528; second last east D21, xorn fled west warning2 x56,17. Do not follow or descend yet. Native recovery and CP green.",
+  "next_action": "G4/G6 preflight dry controlled polymorph candidate WINGED GARGOYLE, superior to master mind flayer for Medusa because MR_STONE + M1_FLY + M1_BREATHLESS (amphibious vs AD_WRAP), natural AC−2; explicitly breaks torso armor, so remove cloak and mithril first, retain safely, confirm all equipment. Put uncursed B ring poly control after removing f regen, right p teleport control remains. Zap exact t(0:1) SELF only after dry safe full HP and prompt check; 1/5 newman outcome acknowledged. If form succeeds, verify HD/HP (require ≥40 or reassess), Fly, resistance and gear, no water/Medusa entry until G7. If failed no descent, rearm and reassess second wand. No blind form change.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5002,6 +5019,12 @@
       "observed_at": "2026-12-23T02:02:42.942Z",
       "turn": 22531,
       "summary": "G2/G8 sudden thrown potion blindness and 1HP damage, stop; exact unicorn horn cured, full HP verified. T22525 xorn explicitly fled ward; isolated armed Grey-elf identified, dagger and 2 single sword strikes killed T22528. Potion of levitation n acquired T22529; G4 BUC/temporary duration unverified, no drinking; old dagger C returned. D21, HP148/148, no status effects."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T02:06:39.009Z",
+      "turn": 22550,
+      "summary": "G2 second isolated elf felled two checked strikes full HP, D acquired. G3 exact : ordinary down72,8 but no entry. G4/G6 source 3.6.7 monst.c winged gargoyle 9d8 MH, M1_FLY/ M1_BREATHLESS/MR_STONE, size human/can wield; mondata.c specific breakarm despite humanoid, so must remove torso armor first, preserving gear. youprop.h Amphibious includes amphibious(youmonst.data), mondata.h amphibious includes breathless; mhitu.c AD_WRAP drowns only !Swimming&&!Amphibious. polyself.c 500–999 duration and 1/5 newman even with ring, no guaranteed success. No actual form change yet. Potion.c cursed levitation one-turn only, unknown BUC means NOT reliable fallback. Artifact.c silver ring can be removed upon vampire transform so reject vampire. Orb cooldown not guaranteed (rnz100 up to999 at XL14). G7 requires actual form and dry escape geometry. CI before any self-poly."
     }
   ],
   "model_metadata": {
