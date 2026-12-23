@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 868,
+  "sequence": 869,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T22:07:04.426Z",
-  "checkpointed_at": "2026-12-23T22:07:04.426Z",
-  "base_revision": "a04e7a6d18fd5dd3f04c8f7605e44f7e07901a8a",
+  "observed_at": "2026-12-23T22:13:57.900Z",
+  "checkpointed_at": "2026-12-23T22:13:57.900Z",
+  "base_revision": "03a7a31070d3c4a119a8b3d3111173eeccd913c4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gehennom",
     "dungeon_level": 32,
     "max_dungeon_level": 32,
-    "turn": 30606,
+    "turn": 30666,
     "x": 68,
     "y": 13
   },
   "stats": {
-    "hp": 184,
+    "hp": 161,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -91,7 +91,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "levitation"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -2396,7 +2398,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "location": "inventory",
-      "wear": null,
+      "wear": "right hand",
       "charges": null,
       "enchantment": null,
       "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional. | T30266 exact uncursed after lich malignant aura, off. | T30316 worn RIGHT floats out of pit; off T30332 gentle landing. | T30401 direct levitation after forced shaft."
@@ -2445,7 +2447,7 @@
       "wear": null,
       "charges": null,
       "enchantment": null,
-      "notes": "T30160 extracted, T30161 out of power. Replenished by blessed scroll of charging written from NR9 blanked with uncursed water; source read.c age1500, T30165 blue glow, T30166 lamp now ON. Preserve invocation candles."
+      "notes": "T30160 extracted, T30161 out of power. Replenished by blessed scroll of charging written from NR9 blanked with uncursed water; source read.c age1500, T30165 blue glow, T30166 lamp now ON. Preserve invocation candles. | T30663 'Your brass lantern goes out!' now OFF, likely empty after ~500 turns. Verify fuel before relying."
     },
     {
       "letter": "b",
@@ -2670,6 +2672,7 @@
     }
   ],
   "map_summary": [
+    "D32 confirmed Juiblex by actual engulf farlook. Up68,13. Route west via67,13,66,12,65/64/63,12,62,13,61,14,60/59,15,58,16/17,57,18 then west y18 to27, NW26,17→25,16 and west22,16; south22,17, cobra killed, west19,17 then NW18,16→17,15 west13,15 NW12,14→11,13 NW10,12→9,11 west3,11; southwest x2–3,y13..19 no down found; north x2 and x1 to y8. T30663 Juiblex unexpected covetous teleport engulfed and took hero back to68,13. No permanent disease; boss dead. Known potential jellyfish via towel at27,13 and16,19 not approached; no assumption levitation protects drowning. Avoid black pudding, violet fungus, fountain mimics, eastern giants. Minotaur sleep gas heard, coordinate unknown.",
     "D31 complete passage without killing Asmodeus: actual down27,13; magic trap26,13 directly detected. Known return approach y14 west to21,13 then21,12 and secret20,12. Asmodeus covetous reteleports adjacent; first c relocation was temporary. Y second relocation from actual staircase, descended immediately; horned devil followed, Asmodeus not observed on arrival. D32 water and hostiles, up at arrival to verify.",
     "D31 center entrance20,12 found, untrap no traps, opened. @21,13, original Asmodeus26,13 moved instantly to20,12, teleported away. Known clear doorway20,12 and adjacent floor21,12 and21,13; source trap22,12 avoid. Down not yet seen.",
     "D31 T30594, confirmed west route from18,8 through18,9 south to18,10, west to17,10 SW16,11, south16,16, secret17,16 searched/trap-checked/open, east18,16 NE19,15 north to19,12. Armor18,16 and scroll15,12 not picked up. Door20,12 not yet found.",
@@ -3495,7 +3498,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D32 arrival @68,13 likely (verify exact row index/cursor), HP184/191 AC−15, W OFF, t free action left. Horned devil followed adjacent SW, Asmodeus not visibly present (verify with sight and later towel only safely). G0 observe arrival, G2 address exact horned devil with Excalibur, no rush; known trident, moderate HP damage, no blind melee into water. G7 D32 unknown water-intensive layout, likely Juiblex/swamp but verify actual #overview and source. Restore W on safe square for movement, or put immediately if threatened by water with exact safe response. Both teleport wands now depleted; Orb cooldown since30166, TC p available; no assumption of levelteleport. D31 return from down27,13 with Asmodeus alive, magic trap26,13 avoid. No ascension.",
+  "next_action": "T30666 @68,13 D32 Juiblex defeated, HP161/191 AC−15 Lev; TermIll cured with h second attempt before kill. Lantern T went out on engulf; OFF/fuel unknown. Actual hero returned to D32 up68,13 while swallowed (likely covetous stair healing). G8 recover HP and reverify immediate nearby H/E/v, no Asmodeus currently seen. Retain Lev W and t, no ordinary rest until safe. D32 southern route previously traversed without harm, now boss dead; repeat shortest observed path along y18. Down not discovered; W edge x3,y17..19 no stair observed, northern west x1,6 not reached (engulf from unseen Juiblex). Source stair region left x1..11, search northern west with no boss. Genuine stair only before removal W. Both c/Y depleted. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7662,6 +7665,12 @@
       "observed_at": "2026-12-23T22:07:04.426Z",
       "turn": 30606,
       "summary": "Asmodeus returned adjacent after c relocation; source wizard.c STRAT_NONE 1/5 harassment, mondata.c M2_STALK may follow stairs. Avoided melee by south row14 via24–26 to actual down27,13. W removed on verified staircase, min181/191; NE28,12 exact Asmodeus, NW26,12 horned. Y zap NE relocated Asmodeus; 'You find a magic trap',26,13; HP188. Immediately >, actual D32, horned devil followed and hit, HP184/191, AC−15. No Asmodeus visible in arrival frame, no proof permanent absence. Both teleport wands depleted. No death/ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T22:13:57.900Z",
+      "turn": 30666,
+      "summary": "D32 horned devil follower killed one Excalibur blow, W Lev restored. Actual full191 by T30609. Sumpf route southern y18 west, avoided lemures, acid blob, violet fungus, black pudding, jellyfish and giants; cobra pursued and killed 2 strikes min190. West x3 y13..19 no stairs, x1 northern scout T30663 surprise Juiblex engulf, lantern went out, TermIll, HP175. Farlook exact 'interior of Juiblex'. Two sword hits, another disease attack 'You feel much worse' HP154 T30664. Applied known h horn twice: Nothing seems to happen then 'You feel cured. What a relief!' TermIll cleared. Third sword hit exact 'You kill Juiblex!' T30665. Actual ejection @68,13 T30666 HP161/191, no sickness, Lev remains. No ascension."
     }
   ],
   "model_metadata": {
