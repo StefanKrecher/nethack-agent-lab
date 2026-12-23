@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 697,
+  "sequence": 698,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T06:49:25.077Z",
-  "checkpointed_at": "2026-12-23T06:49:25.077Z",
-  "base_revision": "8fdd4be217bea48a2fd73b9b644487fa81a7ba80",
+  "status": "paused",
+  "observed_at": "2026-12-23T06:57:22.674Z",
+  "checkpointed_at": "2026-12-23T06:57:22.674Z",
+  "base_revision": "4b1e5653cc7e3856c8f6122b5b5739513c1629ac",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 25469,
+    "turn": 25496,
     "x": 72,
-    "y": 19
+    "y": 20
   },
   "stats": {
-    "hp": 53,
+    "hp": 62,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -86,7 +86,7 @@
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
   "status_effects": [
-    "Blind (persistent gas/illumination; telepathy actually shows local and map-wide monsters)"
+    "Conf (repeated umber hulk gaze), sight restored; verified intact dust Elbereth at current tile (72,20)"
   ],
   "inventory": [
     {
@@ -2098,6 +2098,7 @@
     }
   ],
   "map_summary": [
+    "D27 (72,20) exact corner dry floor with 209 gold and verified intact Elbereth dust at T25496. T25470 east 73,19 then SW 72,20 escaped gas and regained sight; east elf killed, ward renewed. Current not safe for travel, only stationary protection verified.",
     "T25237–57 held exact scare scroll55,12, T lamp OFF; brief q scouts confirmed invisible arch lich north/east, hit him from scroll then thin air (not killed). Lev warnings T25253/55, actual 'You float gently to the floor' T25257, no trap. L summoned T25256: exact Aleax56,12, Olog-hai55,11, elf-lord55,13. Olog/elf fled scroll, Aleax attacked through it (lawful-minion exception), three checked sword blows T25258–60 killed; lowest HP180, random potion confusion immediately cleared. T25262 acid blast reflected (Olog and invisible enemy hit), further summon barbed devil56,12 identified, Olog55,11, L western warning5; exact scroll still present, latest checked T25263 HP191 restored, no direct attacks. Native S/y verified EU Ensslin launcher r Resume [nh367-hdf], T25263, no further input. Grounded, full protections, no Lev, no light/towel.",
     "Southern guard: G2 from verified scare anchor55,12, door55,13 trap checked, unlocked, opened. Exact green dragon55,13 and yellow55,15; green four checked strikes T25210 killed; yellow six checked attacks at staggered approaches, T25226 killed, both no damage. L invisible adjacent56,12 exact telepathy, force fight hit then vanished (not kill); q off. All four original castle storeroom dragons now killed (gray reflected disintegration, black shuriken, green/yellow sword). South alcove55,15 doors east and west checked/unlocked/opened T25232–34; east gems; west armor inspected no torso upgrade or speed boots: iron shoes, ring mails, visored helmet (unknown avoid), scale/banded/plate/splint/leather, ordinary helmet. No pickup due Lev. L cast at hero T25233 'malignant aura' item curse possible, returned scroll55,12 T25237. Direct I inventory: x UNCursed BoH 33 items, F blessed (0:5), I uncursed key, q uncursed towel, T blessed lamp lit; h +0 unicorn horn BUC prefix absent (uncertain), f and p uncursed worn, U greased+0 GDSM worn, s +0 shield of reflection formally identified worn, gear otherwise preserved. Full191 Lev still. Scare scroll on ground. No wish reached, no loot from storerooms acquired.",
     "T25174 n uncursed levitation drunk exact Lev. Dry rear door64,12 entered, trap doors63/60/56 triggered but 'You don't fall in'; stepped off each, full191. At55,12 exact hidden doors north/south; north55,11 trap checked negative, unlocked. L teleport adjacent, cold harmless MR weaken resisted, r sixth directional east T25184 cleared east but L came west immediately. T25185 dropped Z VAS CORP BET MANI on safe floor55,12; T25186 L explicitly fled, sword attack east hit L, it vanished (NOT killed). North door opened T25187, exact black dragon55,10 / gray dragon55,9, black fled and occupied door55,11. Four controlled sword blows T25188–91; black disintegration reflected by shield, ray hit black and disintegrated gray dragon, hero full191. Q shuriken north T25192 killed black, levitation recoil against wall south1HP then regen full, corpse55,10. Invisible arch lich north55,11 exact telepathy T25193, q restored sight, summoned elf-lord56,12; F north hit invisible L without leaving scroll, elf-lord fled and magic missile missed. Second F attack thin air, L departed; no kill. Entered alcove via55,11→55,10→55,9 T25198. Doors east56,9 and west54,9 both checked untrapped/key unlocked/opened T25199–25202; east room weapons, west food. Full191, Lev still active. Source four rooms distinct → other two armor/gems. No wish reached; no additional loot collected due Lev.",
@@ -2502,6 +2503,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T25496 sustained Castle southeast siege: gremlin clones, multiple dangerous enemies, umber gaze Conf, reflected acid/sleep/disintegration rays; ward deters susceptible enemies only. Elvenking killed T25473; another elf at range previously seen. Ward may scuff after combat; do not rely on blind inscription read. HP minimum6 survived by successful dust inscription T25475–76; current HP62, no known healing potion or charged escape. No teleportation on Castle.",
     "CRITICAL T25469 HP53 surrounded and Blind; no verified ward, current damage27–50 each turn. No speculative inventory use/engraving/attack. Prayer just used, F extended 4 times, J/Y/r empty. Save preserved alive, urgent recovery research needed.",
     "T25406 gas cloud repeatedly blinded despite poison resistance; ward less safe as blind monsters cannot fear ordinary Elbereth. T25409 leave cloud after adjacent path observed to sight restored. Large gremlin swarm on telepathy, do not linger in summoning area unnecessarily.",
     "T25391 third minotaur summoned/followed on ward; J fifth observed use changed it to red naga, Y saved durable ward after dust misspelling. L summoning persists even exterior; avoid waiting unassessed. T25389 white potion monster speed observed; exact two uncursed in bag previously, source-backed temporary speed preparation. m/p cursed, remove curse priority.",
@@ -2807,6 +2809,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "T25496 native save exact on intact dust Elbereth (72,20), sight restored, HP62/191 after nadir6. NO currently verified route out, do not move/attack or risk ward. Stationary regeneration one action at a time; visually re-read exact ward every action when sighted, handle More explicitly, cure confusion with horn only when needed. Orb cooldown not ready by observation; no speculative retries. Evaluate food and HP, safe source-backed escape only.",
     "T25469 emergency: no currently verified immediately reliable escape. Native save actual (not user pause), no turn loss. Need evaluate source and exact possibly only-t1 action. Don't blindly resume or start new attempt.",
     "T25430 south exterior maze ward72,19 reached; F ignored third time T25408 (cooldown extended). Use later readiness only. Castle Can_fall_thru true even bottom; trap.c find_hell sends to Valley but unknown landing, no voluntary fall without G3/G7 alternative evaluation.",
     "T25393 exact durable ward x72,5 at native save. Y eight known uses total, no reliance. J five total unknown. White potion speed now source-backed emergency option in bag, needs extraction and verify.",
@@ -2863,7 +2866,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Restored exact T25469 HP53/191 AC−4 Blind D27 72,19. READ-ONLY inventory/state first (no turn-consuming blind colon or movement), then only if best emergency source-backed option exists. Research candidate spare bag polymorph wand known previous charge, break_wand mechanics and current speed/alerts; no speculative actions until current evidence assessed.",
+  "next_action": "Resume native r once CI green. Verify exact T25496/62 HP Conf, then exact Elbereth with : only while sighted. Stay on ward, regenerate via individual checked waits, stop if ward malformed, sight lost, HP drops or immune enemy attacks. No offensive actions except immediate survival after assessing. Cure Conf when needed, plan levelport Orb only after source-backed cooldown (last failed T25460).",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6004,6 +6007,12 @@
       "observed_at": "2026-12-23T06:49:25.077Z",
       "turn": 25469,
       "summary": "EU Ensslin native r restored exact 3.6.7-1 T25469 HP53/191 Blind, actual hostile map same; no gameplay after save/restore."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T06:57:22.674Z",
+      "turn": 25496,
+      "summary": "T25469 53 Blind; bag wand menu exact polymorph(0:0), unknown fire previously exhausted, two digging wands previously depleted, no charged reserves. Horn T25470 cured but gas reblinded; east6 to73,19 HP33, SW1 to72,20 sight restored HP34. Dust Elbereth exact T25472, two Excalibur blows killed adjacent Elvenking T25473 but dust damaged. Three renewals malformed, HP fell to6 at T25475; fourth succeeded exact T25476 HP13. Checked stationarily with every action, no HP loss on verified ward; additional umber confusion and reflected breaths. T25496 HP62/191 AC−4 Conf; : exact 'Elbereth', 209 gold. Native S then y reached EU authenticated Ensslin menu r Resume last save [nh367-hdf] without further turn. No death/ascension."
     }
   ],
   "model_metadata": {
