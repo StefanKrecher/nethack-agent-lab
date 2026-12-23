@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 744,
+  "sequence": 745,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T09:05:28.342Z",
-  "checkpointed_at": "2026-12-23T09:05:28.342Z",
-  "base_revision": "83e4a4ea04ab3d3eb498183d2b7e4f89c3154c32",
+  "observed_at": "2026-12-23T09:07:00.695Z",
+  "checkpointed_at": "2026-12-23T09:07:00.695Z",
+  "base_revision": "fed95534f0953c158db3b47d03c1f167c30be677",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 13,
+    "dungeon_level": 14,
     "max_dungeon_level": 28,
-    "turn": 26668,
-    "x": 22,
-    "y": 7
+    "turn": 26686,
+    "x": 7,
+    "y": 3
   },
   "stats": {
     "hp": 191,
@@ -1972,7 +1972,7 @@
       "identity": "wand of teleportation",
       "quantity": 1,
       "buc": "unknown",
-      "notes": "Actual newly picked from Grey-elf D13 T26665, separate from exhausted r; exact charges unknown and no test expended; keep exterior for emergency, likely charged but not verified."
+      "notes": "Actual newly picked from Grey-elf D13 T26665, separate from exhausted r; exact charges unknown and no test expended; keep exterior for emergency, likely charged but not verified. | T26677 successful south zap from D13(26,10), exact cockatrice vanished from (26,12), actual safe corridor transit proves working. One charge consumed; remaining count unknown."
     }
   ],
   "identified_items": [
@@ -2895,6 +2895,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "c newly acquired teleportation wand T26665, successful monster relocation T26677; remaining unknown. Orb conservative cooldown past T26652. D14 up7,3 exact Elbereth and reversible D13 down33,17; fast armed Grey-elf last adjacent D13 (33,16), no observed follower. Avoid D13 cockatrices.",
     "Mine1 D5 up34,14 actual T25927 from main D4 branch down35,7, full HP191; reverse known. D5 down75,12, safe prior route reobserve.",
     "D8 main arrival75,17 known D9 up68,6 verified; safe current reverse stair. Current corridor west with visible potion at70,18; stairs up44,7 and Sokoban branch64,6 known; reverify actual target.",
     "D9 T25689 full HP191 on exact dust Elbereth at65,6, peaceful large cat along east room, no hostile appeared during recovery. Known up68,6 visible, may lead D8; actual destination reverify. D9 local chest70,8, armor shop known. F cooldown reset T25653, no early re-invocation. One food ration in bag after consuming exact one T25688.",
@@ -2958,7 +2959,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D13 known down33,17; preserve c for emergency, Orb cooldown conservative elapsed, route D14-D17; search known free action rings and uncurse alternative.",
+  "next_action": "D14 known down5,15 via west corridor, bypass pit and bookstore detour unless reason; D15 fountain if safe then D17 free action ring retrieval.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6381,6 +6382,12 @@
       "observed_at": "2026-12-23T09:05:28.342Z",
       "turn": 26668,
       "summary": "D13 Grey-elf isolated killed in two Excalibur blows without HP loss; c new wand of teleportation recovered (unknown BUC/charges, r exhausted). Fountain22,7 tried once and dried. Direct inventory m still cursed; f/p unchanged; F Orb 0:5. HP191/191 AC−7."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T09:07:00.695Z",
+      "turn": 26686,
+      "summary": "Telepathy q worn briefly confirms D13 cockatrice x26,12; removed q, moved to x26,10 with distance2, c teleport wand used south T26677, c vanished and corridor verified clear. Grey-elf drank speed/wielded broadsword, no melee needed; reached down33,17 and descended D14 up7,3 exact Elbereth. HP191/191 AC−7, no Conf or Blind; new wand verified used once."
     }
   ],
   "model_metadata": {
