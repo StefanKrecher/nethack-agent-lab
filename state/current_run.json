@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 670,
+  "sequence": 671,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T05:04:47.510Z",
-  "checkpointed_at": "2026-12-23T05:04:47.510Z",
-  "base_revision": "93a07f4b56c0256f6b2b6e0fa4840826777e5bc7",
+  "observed_at": "2026-12-23T05:06:24.763Z",
+  "checkpointed_at": "2026-12-23T05:06:24.763Z",
+  "base_revision": "14398c7f94bd9825e735b1d0d0a6cd5c1239588c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 11,
     "max_dungeon_level": 26,
-    "turn": 24624,
+    "turn": 24723,
     "x": 63,
     "y": 6
   },
   "stats": {
-    "hp": 64,
-    "hp_max": 64,
+    "hp": 191,
+    "hp_max": 191,
     "power": 51,
     "power_max": 51,
-    "ac": -17,
+    "ac": -7,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T24723 actual natural reversion to dwarven form, full191/191 HP51/51 Pw AC−7 XL16; U greased +0 GDSM directly confirmed still worn (MR), Excalibur +6 blessed rustproof still wielded, all armor preserved. MMF flight and telepathy no longer active; no reflection or free action.",
     "T24338 direct worn U greased +0 gray dragon scale mail (being worn), source NetHack 3.6.7 objects.c DRGN_ARMR ANTIMAGIC, grants actual extrinsic magic resistance, base armor9. AC−17 actual MMF, no reflection. BUC unknown despite requested blessing. Ordinary reversion should preserve human-sized armor but reverify. Worn displacement w restored and unencumbered.",
     "T23940 actual Master Mind Flayer HD13 Fly, AC−13, all previously worn armor and Excalibur preserved per inventory; intrinsic telepathy and see-invisible from source M1 and set_uasmon, flight verified HUD. No MR despite monster spell resistance score90. Base HP191 prior, form HP64. Duration at least500 world turns from T23940 unless premature change; must validate actual.",
     "T23827 actual tame large dog after food ration thrown; last telepathy T23884 (30,10), not adjacent to hero (37,16); no presumed follow or protection.",
@@ -73,10 +74,7 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [
-    "Fly",
-    "temporary master mind flayer form, HD13; base XL16 HP191/191 before transformation"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -2030,6 +2028,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T24723 direct 'You return to dwarven form!' on dry verified ward, HP191/191 AC−7, no Fly; inventory direct armor mail U still worn, other armor and weapon preserved. Floating eye x61,6 two west, Q approx x66,4, brown pudding and snake north; dwarf king last visible tunnelling north but not now visible. No damage during protected reversion.",
     "D11 ward T24506–24624: Q mechanic, brown pudding, hostile tunnelling dwarf king demonstrably fled ward; dwarf king potential pickaxe/mattock, not confirmed. Exact farlook T24624 ochre jelly x49,7 newly visible, floating eye x53,7. No damage, 64/64, no starvation or status changes. No attack, no movement, wait individually with stops on changes. Actual MMF remains.",
     "D11 early scout q T24456 actual southeast throne room dense living o/h/G/T/k plus p, prior rock troll warning, no optional entry. q off. P uncursed searching ring engraved durable Elbereth at63,6 T24465, exact colon verified. Purposeful checked wait for natural high-HP base reversion (earliest T24440 passed), Hungry T24470, exterior o ration consumed T24474, hunger normal. Snake exact S and leocrotta exact q repeatedly fled from ward (direct messages), no harm. Q quantum mechanic exact49,7→57,6, p control retained. T lamp OFF T24506, exact native save S/y returned signed-in EU Ensslin launcher r Resume [nh367-hdf] no further play. Actual form still MMF, HP64/64 PW51/51 AC−17, no burden, q off. MR active via U worn, no reflection. $5218 bagged by prior arithmetic.",
     "Main D10 G7 controlled alternate route: F invocation T24455 prompt exact positive 11, actual D11 east room63,6 full64/64 Pw51 AC−17 Fly no immediate visible hostile; orcish helm/scimitar at landing left. No D10 gray ooze or c exposure, D teleport retained. F cooldown reset. D11 known east room, up21,16, down23,4, throne room southeast via x67,8→67,9→64,16 historical; current actual local room clear. Reverify throne threats, no assumed safety.",
@@ -2417,6 +2416,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "Base dwarf restored: no current flight/telepathy, avoid relying on old form visibility. Floating eye at61,6; no free action, never melee while sighted. Dwarf king not presently visible; verify hostility and isolation before engaging, avoid blindly moving into tunnel.",
     "D11 throne room remains crowded (telepathy actual multiple o/h/G/T/k + p); avoid voluntary exposure in 64HP form. At saved east room ward63,6 actual q and S flee, Q approaching from west. Q teleport may be controlled but not guaranteed, no reliance on Elbereth for all monsters.",
     "F Orb invoked T24455 from D10 to D11 successfully, cooldown reset; no immediate reuse assumption. D10 avoided due open-room c/nymph threats; D11 throne crowd prior notes stale until scout.",
     "T24338 actual MR now worn U GDSM, no reflection/shock/free action. Old prior notes lacking MR are historical. Reverify after form reversion. T24326 throne lowered luck and blindness cured; exact luck unknown; wish returned +0, actual BUC unknown but armor desired indefinitely. No more throne.",
@@ -2758,7 +2758,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "D11 exact durable Elbereth at63,6, HP64/64 AC−17 Fly, still MMF. Stationary single-turn guarded waits for natural high-HP base return, reobserve all prompts first. Nearby hostile dwarf king demonstrated tunnelling and fleeing; possible tool for Perseus statue but do not melee until normal dwarf form, avoid cannibalism. Ochre jelly x49,7, floating eye x53,7; avoid melee with either, keep ward. P brown pudding, Q mechanic, S snake also nearby and previously fled. No movement or gear changes during last 118 turns. Maintain MR from U, no reflection; D teleport exterior. Reassess upon reversion or new threat.",
+  "next_action": "D11 exact durable Elbereth63,6, base dwarf XL16 HP191/191 AC−7 MR active, no Fly. Obtain pickaxe/mattock from isolated verified hostile dwarf king if safely possible; current last seen tunnelling north around wall, not visible at T24723. Avoid floating eye x61,6 melee, brown pudding upper corridor, quantum mechanic near NE, snake NE. First identify surroundings and prioritize accessible tool or second throne with full HP, crowd control, and explicit G2/G5/G7; no voluntary exposure to passive paralysis or unknown warning. Continue toward reflection before Castle.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5737,6 +5737,12 @@
       "observed_at": "2026-12-23T05:04:47.510Z",
       "turn": 24624,
       "summary": "D11 63,6 exact MMF, AC−17 HP64/64 Pw51/51 Fly, no hunger/burden, nearby S/P/Q/dwarf king previously flee; ochre jelly exact x49,7 farlook. Stationary ward survival maintained."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T05:06:24.763Z",
+      "turn": 24723,
+      "summary": "You return to dwarven form! HP191(191) Pw51(51) AC−7 Xp16, no Fly. Inventory directly verifies worn GDSM and Excalibur; no injury or loss."
     }
   ],
   "model_metadata": {
