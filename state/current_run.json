@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 834,
+  "sequence": 835,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T19:50:14.340Z",
-  "checkpointed_at": "2026-12-23T19:50:14.340Z",
-  "base_revision": "0f01e79b7d4ee76d400fe24cd95733478cd96710",
+  "observed_at": "2026-12-23T19:52:03.631Z",
+  "checkpointed_at": "2026-12-23T19:52:03.631Z",
+  "base_revision": "0629279418a93a9c94a5f93c7c93becaa45cda7d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 28,
-    "turn": 29906,
-    "x": 34,
-    "y": 14
+    "turn": 29938,
+    "x": 12,
+    "y": 19
   },
   "stats": {
     "hp": 191,
@@ -3352,7 +3352,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Mines1 actual @34,14 D5, full191. No visible adjacent foe. Known down75,12. Past safe route east row15, row16 bypass eye54,15 then north x57..61 and y8, avoid known x61,7 and suspected53,15 traps. Reobserve every move. Then Mines2 D6 up12,19 -> down37,6 bypass sleep trap15,19 by row18 -> Minetown altar55,17. Free action worn left, conflict OFF. F invoked T29895, cooldown; c0:1, no direct wish zap before BUC. K long wand in inventory.",
+  "next_action": "Mines2 D6 @12,19, normal full191. Avoid actual sleep gas trap15,19 via row18. G near (14,15) not targeted, reobserve identity; known down37,6 route through15,18,20,18,21,17..14,x26..30,y9,31,8,32..36,y8. Then Minetown altar55,17. K wishes presumed source, BUC mandatory; Orb cooldown reset; t free action, V OFF. No new wish.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7315,6 +7315,12 @@
       "observed_at": "2026-12-23T19:50:14.340Z",
       "turn": 29906,
       "summary": "D4 traveled east22,6→29,6, identified floating eye, isolated with t free action active, one confirmed kill, no paralysis or damage. D4 branch35,7 descended, actual Mines1 D5 @34,14, full191 and no visible local foe. Goal Minetown."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T19:52:03.631Z",
+      "turn": 29938,
+      "summary": "Mines1 traversed from34,14 to75,12 using checked path with traps excluded, avoiding e54,16 via north and peaceful h near73,9; no combat or HP loss. Descended known stairs, D6 @12,19, full191. Visible trap15,19 excluded."
     }
   ],
   "model_metadata": {
