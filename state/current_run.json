@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 662,
+  "sequence": 663,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T04:44:07.895Z",
-  "checkpointed_at": "2026-12-23T04:44:07.895Z",
-  "base_revision": "794d4cd320e788ec44ccef0bcded736487bd7ad6",
+  "observed_at": "2026-12-23T04:45:25.942Z",
+  "checkpointed_at": "2026-12-23T04:45:25.942Z",
+  "base_revision": "0a54b5810778108719e794ccfef23f7a7ebc3adb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 8,
     "max_dungeon_level": 26,
-    "turn": 24328,
+    "turn": 24338,
     "x": 41,
     "y": 18
   },
@@ -29,10 +29,10 @@
     "hp_max": 64,
     "power": 51,
     "power_max": 51,
-    "ac": -13,
+    "ac": -17,
     "xl": 16,
     "hunger": "normal",
-    "encumbrance": "burdened",
+    "encumbrance": "unencumbered",
     "gold": 0,
     "wisdom": 16,
     "strength": 25,
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T24338 direct worn U greased +0 gray dragon scale mail (being worn), source NetHack 3.6.7 objects.c DRGN_ARMR ANTIMAGIC, grants actual extrinsic magic resistance, base armor9. AC−17 actual MMF, no reflection. BUC unknown despite requested blessing. Ordinary reversion should preserve human-sized armor but reverify. Worn displacement w restored and unencumbered.",
     "T23940 actual Master Mind Flayer HD13 Fly, AC−13, all previously worn armor and Excalibur preserved per inventory; intrinsic telepathy and see-invisible from source M1 and set_uasmon, flight verified HUD. No MR despite monster spell resistance score90. Base HP191 prior, form HP64. Duration at least500 world turns from T23940 unless premature change; must validate actual.",
     "T23827 actual tame large dog after food ration thrown; last telepathy T23884 (30,10), not adjacent to hero (37,16); no presumed follow or protection.",
     "T22282 exact tame little dog, T22329 confirmed both kitten and little dog alive/tame, T22334 d/f nearby. No assumption of later follow.",
@@ -74,8 +75,7 @@
   ],
   "status_effects": [
     "Fly",
-    "temporary master mind flayer form, HD13; base XL16 HP191/191 before transformation",
-    "Burdened"
+    "temporary master mind flayer form, HD13; base XL16 HP191/191 before transformation"
   ],
   "inventory": [
     {
@@ -1477,9 +1477,9 @@
       "letter": "r",
       "identity": "elven mithril-coat",
       "buc": "uncursed",
-      "quantity": 1,
+      "quantity": 0,
       "wear": null,
-      "notes": "T20910 exact r fresh Woodland-elf equipment, stashed in bag T20911. BUC/ench unknown; BUC before swap. Strong mobility candidate weight150 vs bronze450; no blind wear. | T21105 neutral altar BUC, selective pickup uncursed only; T21114 worn +0 exact inventory T21116. AC−3, lighter and no rust. | T22557 pre-poly intentionally removed exterior, still off T22718; restore only on dry natural form.",
+      "notes": "T20910 exact r fresh Woodland-elf equipment, stashed in bag T20911. BUC/ench unknown; BUC before swap. Strong mobility candidate weight150 vs bronze450; no blind wear. | T21105 neutral altar BUC, selective pickup uncursed only; T21114 worn +0 exact inventory T21116. AC−3, lighter and no rust. | T22557 pre-poly intentionally removed exterior, still off T22718; restore only on dry natural form. | T24330 removed, T24338 stowed exact.",
       "enchantment": 0
     },
     {
@@ -1713,10 +1713,10 @@
     {
       "letter": "Q",
       "identity": "shuriken",
-      "quantity": 4,
+      "quantity": 2,
       "wear": "at the ready",
       "buc": null,
-      "notes": "T23762 directly verified 8 ready; prior throws raven one, gray ooze two, no recovery claimed. | T23940 direct inventory 5 ready after three hits mummy. | T23962/63 two thrown and recovered T23969; one thrown elf mummy T23983 not recovered, inferred four."
+      "notes": "T23762 directly verified 8 ready; prior throws raven one, gray ooze two, no recovery claimed. | T23940 direct inventory 5 ready after three hits mummy. | T23962/63 two thrown and recovered T23969; one thrown elf mummy T23983 not recovered, inferred four. | T24338 exact 2 at ready after 3 shots and one recovery."
     },
     {
       "letter": "V",
@@ -1818,8 +1818,9 @@
       "identity": "gray dragon scale mail",
       "quantity": 1,
       "buc": null,
-      "wear": null,
-      "notes": "T24328 exact throne wish input blessed greased +2 gray dragon scale mail, actual U greased gray dragon scale mail. BUC/enchantment not yet identified; source 3.6.7 objects.c ANTIMAGIC while worn, AC9, 40wt. Requested +2 cannot be inverted by negative luck in objnam.c, but may be 0; BUC blessing conditional luck. Must verify actual equipment."
+      "wear": "worn",
+      "notes": "T24328 exact throne wish input blessed greased +2 gray dragon scale mail, actual U greased gray dragon scale mail. BUC/enchantment not yet identified; source 3.6.7 objects.c ANTIMAGIC while worn, AC9, 40wt. Requested +2 cannot be inverted by negative luck in objnam.c, but may be 0; BUC blessing conditional luck. Must verify actual equipment. | T24335 don finished AC−17 then exact T24338 inventory worn greased +0, BUC not exposed. Real MR from 3.6.7 objects.c ANTIMAGIC.",
+      "enchantment": 0
     }
   ],
   "identified_items": [
@@ -2013,6 +2014,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "T24329 w removed, T24330 mithril r off AC−8, T24335 U gray dragon scale mail donned AC−17, w restored T24337, r safely bagged T24338 exact unencumbered. Inventory confirms U greased +0 worn (BUC unknown), w burnt +0 worn, Q 2, Excalibur a and all other armor worn. No HP loss; distant new warning1 x43,10. MR achieved, reflection still missing.",
     "D8 throne room: first #sit T24302 out-of-place; goblin approached38,14, isolated killed T24306 min63. Bugbear emerged via second exit44,17, three shuriken thrown (2 hits) then killed T24314, one recovered at46,17 T24315 Q count verify. Dust vortex warning mindless, exact lantern identification, first sword hit plus ineffective tentacles, engulfed T24321 and T lantern went out; next sword attack destroyed T24322, horn restored sight T24323, lamp relit T24324 and full64. Second #sit out-of-place T24325, third T24326 curse voice and actual Blind not item curse (sit.c positive luck branch), 2 horn applications restored sight T24327; fourth/fifth out-of-place; sixth T24328 exact 'You may wish for an object'. G6 selected exact 'blessed greased +2 gray dragon scale mail' after source 3.6.7 objects.c ANTIMAGIC, 40wt AC9, objnam.c +2 cannot invert even if negative luck but actual BUC/enchantment not confirmed. Input verified full exact before Return. Actual U greased gray dragon scale mail, throne vanished, Burdened, HP64/64 AC−13 (not worn). No MR until actual equip. Both doorways38,14 and44,17 mapped, room no nearby threats.",
     "Main D8 nearby ring47,6 exact old uncursed adornment+1, 48,6 crude dagger ignored. q scout verified lizard36,12, goblin43,13, hobgoblin67,14, rock piercer56,17, bugbear69,18, peaceful unicorn15,3; q off. Combat boots R acquired T24283 from42,9, bagged along with E oilskin to restore normal load. T lantern on T24286; exact lizard40,9 killed T24289 sword/tentacles no damage, corpse left. Route 40,9→39,10→38,11→37,12→37,13→38,14→38,16 isolated throne room; goblin44,13 far, avoid. Chest38,16 #untrap self exact negative T24295, I key unlock T24296, contents 665 gold / light scroll / wooden ring / white and three brown-yellow gems. Gold+ring selected, 736 total loose→bag, S wooden ring & C dagger stowed, exact unencumbered T24299, 5218 bagged by arithmetic. All other chest contents left. Actual throne41,18 intact, room clear and dry, sole exit38,14, D uncursed teleport+p control ready.",
     "Main D7 verified north corridor x23,5→25,5→27,6→33,6→37,5→60,5→61,6 boulder bypass→65,5→down69,6. Distant warning1 isolated south-west, avoided. Main D8 x44,7 T24277 full64, old I32,8/I69,18 and warning1 x37,12. Actual throne glyph ~41,18 visible on old map, verify exact. Ring/tool nearby eastern room exit inspect first. No Castle advance.",
@@ -2394,6 +2396,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T24338 actual MR now worn U GDSM, no reflection/shock/free action. Old prior notes lacking MR are historical. Reverify after form reversion. T24326 throne lowered luck and blindness cured; exact luck unknown; wish returned +0, actual BUC unknown but armor desired indefinitely. No more throne.",
     "F Orb successfully invoked T24057; cooldown reset, no immediate retry or guaranteed use. Current form HP64, base191, earliest expiry T24440. Main D4 arrival verify threats near western room.",
     "D12 anti-magic traps35,8 and30,10 drain power despite Fly; level teleport trap13,4 consumed via controlled same-level selection T24021. Never assume flight avoids arbitrary trap type. New spellbook/scroll and gems un-IDed; low Int9 no blind read.",
     "T23940 uncontrollable hidden trap → controlled form; HP current64 not base191. Reversion earliest conservative T24440 (polyself.c rn1(500,500)). Do not deliberately use water/phase where reversion can kill; no MR or reflection granted by MMF. Never blindly cancel ordinary controlled poly (random).",
@@ -2732,7 +2735,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "Equip U safely in cleared D8 throne room. G6 evaluate worst-case cursed mail (still intrinsic MR while worn; cannot remove without curse management, acceptable durable keeper; +2 requested cannot invert, actual +0/+2 uncertain). First verify current armor/BUC and remove w cloak then r mithril; don U and restore w promptly while clear. Stow unworn r in x to reduce burden. Verify exact inventory/AC and MR via source/game attributes if possible, don't claim reflection. No risk-test harmful spell. Then pursue reflection/Perseus tool, Castle plan after readiness.",
+  "next_action": "MR confirmed via worn U and versioned source; no reflection. G0 assess distant warning x43,10; choose safe D8 route to down75,17 and D9 armor shop. Form earliest expiry T24440, avoid drowning terrain. Plan actual reflection and tool; G7 Castle readiness now materially improved, but reflect/ranged protection and safe entry still needed. D8 throne gone, no repeat.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5663,6 +5666,12 @@
       "observed_at": "2026-12-23T04:44:07.895Z",
       "turn": 24328,
       "summary": "G6 successful wish from intact D8 throne after six controlled sits, each verified. Curse event caused Blind only per source positive-Luck branch, two h applications cured. Dust vortex engulf and horn cure handled with no harm. Exact wish text verified before submission; actual U greased gray dragon scale mail, throne vanished, full HP64/64 Pw51/51 AC−13, Burdened. MR not yet active. Source objects.c and objnam.c verified. No further turn until green CI."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T04:45:25.942Z",
+      "turn": 24338,
+      "summary": "G6 controlled armor swap completed, all original armor except r mithril replaced by U greased +0 gray dragon scale mail. Actual T24338 inventory confirms U worn, w restored, Q2, HP64/64 PW51/51 AC−17 unencumbered Fly. Source 3.6.7 objects.c ANTIMAGIC establishes extrinsic MR. No reflection. Milestone achieved."
     }
   ],
   "model_metadata": {
