@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 821,
+  "sequence": 822,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T17:53:32.550Z",
-  "checkpointed_at": "2026-12-23T17:53:32.550Z",
-  "base_revision": "85ad8f3508629bdd3fc94f9267871aa26e3c4f40",
+  "status": "paused",
+  "observed_at": "2026-12-23T17:56:32.049Z",
+  "checkpointed_at": "2026-12-23T17:56:32.049Z",
+  "base_revision": "c6706aad171388c1d6b198540ad2742c66c1da82",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29682,
+    "turn": 29696,
     "x": 22,
-    "y": 12
+    "y": 11
   },
   "stats": {
     "hp": 191,
@@ -1618,11 +1618,12 @@
       "notes": "T22529 exact selective pickup after Grey-elf killed; BUC and duration unknown. Not consumed; protect from elemental damage; verify BUC/known duration and dry return before use. Consumed T25174; Lev actually active at T25202."
     },
     {
-      "letter": "e",
+      "letter": null,
       "identity": "elven dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T22529 exact selective pickup, backup ranged. | T29672–80 expended and recovered; e at ready, o1/C2."
+      "notes": "T22529 exact selective pickup, backup ranged. | T29672–80 expended and recovered; e at ready, o1/C2. | T29685 fired at soldier, not recovered; absent from T29696 inventory.",
+      "wear": null
     },
     {
       "letter": "C",
@@ -2008,7 +2009,8 @@
       "identity": "orcish dagger",
       "quantity": 1,
       "buc": "unknown",
-      "notes": "D21 old floor x37,17 exact picked T26977, spare projectile; e elven dagger at ready remains. | T29672–80 expended and recovered; e at ready, o1/C2."
+      "notes": "D21 old floor x37,17 exact picked T26977, spare projectile; e elven dagger at ready remains. | T29672–80 expended and recovered; e at ready, o1/C2. | T29692 reacquired, exact visible T29696.",
+      "wear": "at the ready"
     },
     {
       "letter": "u",
@@ -2114,7 +2116,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "D21 Xorn killed in wall26,7; exact farlook teleportation wand embedded in stone. Pickaxe excavated tile, reacquired Excalibur, rebagged pickaxe, actual Y pickup T28136. Xorn no observed zap, charges unknown, not guaranteed. | T28343 altar, T28344 exact uncursed Y retrieved, charges unknown. | T28635 self-zap s, exact controlled local teleport to sole < selected by glyph, T28636 actual up21,17. One working charge spent, remaining unknown, not guaranteed. | T29667 second successful observed charge use: east monster relocation in Castle; remaining unknown.",
-      "known_charges_spent": 1
+      "known_charges_spent": 2
     },
     {
       "letter": null,
@@ -2206,25 +2208,25 @@
       "letter": "i",
       "identity": "C-ration",
       "appearance": null,
-      "quantity": 2,
+      "quantity": 3,
       "buc": "unknown",
       "location": "inventory",
       "wear": null,
       "charges": null,
       "enchantment": null,
-      "notes": "T29652 exact pickup from ogre pile. Safe ordinary nutrition; exterior. | second C-ration exact pickup T29682."
+      "notes": "T29652 exact pickup from ogre pile. Safe ordinary nutrition; exterior. | second C-ration exact pickup T29682. | T29692 third pickup, T29696 exact inventory 3."
     },
     {
       "letter": "v",
       "identity": "K-ration",
       "appearance": null,
-      "quantity": 2,
+      "quantity": 3,
       "buc": "unknown",
       "location": "inventory",
       "wear": null,
       "charges": null,
       "enchantment": null,
-      "notes": "T29682 exact 2 K-rations from soldier."
+      "notes": "T29682 exact 2 K-rations from soldier. | T29692 additional, T29696 exact inventory 3."
     },
     {
       "letter": "n",
@@ -2237,6 +2239,15 @@
       "charges": null,
       "enchantment": null,
       "notes": "T29682 exact knife from soldier."
+    },
+    {
+      "letter": "C",
+      "identity": "elven dagger",
+      "quantity": 2,
+      "buc": "unknown",
+      "location": "inventory",
+      "wear": null,
+      "notes": "T29680 pickup and T29696 exact inventory 2."
     }
   ],
   "identified_items": [
@@ -3256,7 +3267,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D27 inside western antechamber east edge22,12, full191 and no adjacent hostiles. Gate14,12 previously crossed, west dry path15..22,y12 but roving gremlins (x17,11 and x12,12 currently), soldier x17,14; independently F ready, c inferred2, Y unknown remaining. V conflict on, t off. Food externally i2 C-rations (verify exact inventory stacking), v2 K-rations, y2 slime molds, D cookie/H garlic/J lizard. R dagger remains across floor unknown; actual recovered e1 elven dagger at ready, o1 orcish, C2 elven, n knife. Next safe objective: inner doorway23,12 and hallway to throne entry34,12, but many warnings behind barracks walls, use conflict from chokepoint and individual verified fights or ranged; do not enter crowded throne blindly. Source castle.des exact offsets +8,+4: wishing chest randomized one of tower centers12,6 /66,6 /12,18 /66,18, accessible via lateral corridors y7/y17 and center locked doors40,8 /40,16; corners not assumed explored. Central route x23→34→40 must be assessed, four opened storerooms in middle, trapdoors in east corridor x48/52/56/60/63,y12 avoid. No wish yet.",
+  "next_action": "Native S/y at D27 interior western antechamber22,11 T29696 full191, exact signed Hardfought EU Ensslin and r Resume last save nh367-hdf reacquired. Continue same save, no crossing needed. G0 current visible prior nearest soldier19,12 distance3, gremlin15,12 farther, east wall23,11 solid shielding hall. Actual inner doorway23,12 and corridor to26,12 tested, soldier killed T29689 and gremlin behind killed T29689–90, full HP. Many more @ and warning4 etc inside, no blind melee. V conflict on, t free action off; use from doorway/corridor, target isolated enemies and preserve retreat. F independent artifact levelport still source-ready and unused, c inferred2, Y two successful charges spent remaining unknown. Retreat jump from dry gate14,12→11,12 across moat13 only if exact visible dry path/landing empty; roving rock troll outside and gremlins may block, do not rely on return alone. F positive ordinary9/19 if needed. Food exact inventory i3 C-rations, v3 K-rations, y2, D fortune cookie/H garlic/J lizard, unencumbered and normal hunger. o orcish dagger at ready, C2 elven, n knife, e not recovered from corridor. Core kit full. Next: progress from antechamber22,11→22,12→23,12 into corridor toward throne door34,12, use conflict and individually verified threats. Source castle.des offset+8,+4, four possible wishing chest positions12,6/66,6/12,18/66,18 randomized, investigate actual towers. Source corridors y7 and y17 via locked center doors40,8 and40,16; no assumption safe. Trapdoor coordinates x48,52,56,60,63,y12 avoid as known, no wish yet. Next continue without unnecessary delay.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7141,6 +7152,12 @@
       "observed_at": "2026-12-23T17:53:32.550Z",
       "turn": 29682,
       "summary": "After safe jump, explored dry western antechamber14,12→17,12→17,11→22,11→22,12. Soldier striking at hero exact Boing/no damage. Water elemental exact; source monst.c level8 speed6 single 5d6 claw physical (not engulf), three confirmed ranged hits, conflict hit soldier, one individually verified sword hit killed T29677. Reacquired e/o and C2 exact. Adjacent isolated soldier killed T29679, no HP loss. T29682 explicit n knife, i C-ration, v2 K-rations. No burden/status/hunger. Source castle.des tower coordinates verified against offset; no wish yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:56:32.049Z",
+      "turn": 29696,
+      "summary": "T29682–96: progressed inner hall23→26,12. Soldier exact, two ranged hits then two single sword hits killed T29689, isolated gremlin behind killed one hit, no HP loss. Soldier wand striking Boing repeatedly, MR effective; monsters fight under conflict. Recovered o, one C-ration and one K-ration T29692. Withdrew to protected dry22,11 (soldier19,12 distance3, no adjacent) before execution boundary. Inventory menu exact i3 C-rations, v3 K-rations, C2 elven daggers, n knife, o orcish dagger at ready, V conflict left, t off, no e. Native S/y verified EU signed Ensslin r Resume last save [nh367-hdf]. Full191/191 AC−8 XL16 T29696. Front moat crossed, Castle interior accessible; no wishing wand/ascension yet."
     }
   ],
   "model_metadata": {
