@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 803,
+  "sequence": 804,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T17:17:24.918Z",
-  "checkpointed_at": "2026-12-23T17:17:24.918Z",
-  "base_revision": "1207c665ff12b0abb83bbf768166d02833e24e5c",
+  "observed_at": "2026-12-23T17:18:55.335Z",
+  "checkpointed_at": "2026-12-23T17:18:55.335Z",
+  "base_revision": "740a436f619720a2401c3fd6fbe0f7426f623c23",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 25,
     "max_dungeon_level": 28,
-    "turn": 28808,
+    "turn": 28955,
     "x": 38,
     "y": 12
   },
@@ -3219,7 +3219,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D25 down38,12 full191 AC−8, durable exact Elbereth last T28728. F T28607 elapsed201; don't spend F on test, retain for Castle fallback. Source rnd.c rne(4) cap5 at XL16 and rnz100 upper delay999 world turns; conservative no-failure bound T29606 plus margin; purposeful controlled cooldown on safe ward, monitor food and HP, stop on any new local threat. Source zap.c bhit and dbridge.c striking may destroy raised portcullis from line, leaves one moat tile and empty doorway; can try safely from dry tile away from debris only with actual geometry & resource, no assumption success. apply.c/dothrow.c short physical jump needs visible dry unobstructed target, ≤3, no monster/boulder; intermediate eel blocking before water leaves dry, target obstruction after water risks drowning. Verify actual court and jump target in one no-turn targeting sequence, use F independent escape when ready. t free action restored T28808, f regen OFF to conserve nutrition. No north door opening, no Castle entry yet.",
+  "next_action": "D25 down38,12 full191 AC−8, t free action on LEFT, f OFF. F T28607 elapsed348, target max999 + margin for independent Castle escape; continue individually monitored purposeful cooldown, at most next147 turns before checkpoint. Exact engraved Elbereth last T28728; recheck : after safe boundary. Northern mind flayer, locked north, shaman repeatedly flees; no attack/pursuit. Monitor hunger, actual HP, glyphs in room and south doorway; stop on novel message/HP loss, re-evaluate. If food scarce prioritize safety and alternate plan. Castle dry bridge conditional path as CP803; not entered.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6996,6 +6996,12 @@
       "observed_at": "2026-12-23T17:17:24.918Z",
       "turn": 28808,
       "summary": "G5 purposeful individual wait on actual engraved Elbereth at D25 down38,12 from T28665 to T28807; stop/reassess each new adjacent shaman, repeated exact 'turns to flee', no attack or pursuit, no ward erosion from combat. Source known mind flayer psychic messages, observed min184/191 and full recovery; f uncursed regen temporarily LEFT T28720, t OFF; later min184 and 186 healed to191, actual t free action restored T28808, f OFF. No adverse status/hunger yet. Exact : Elbereth at T28728. North door locked and not opened; no direct sight/attack by mind flayer. Source rnd.c/artifact.c supplies max999 cooldown at XL16; source jump/dbridge illustrates conditional bridge plan and failure risk. F not invoked, still last T28607. Wait is game-turn activity for readiness, not real-time idle; no claim exact hidden age. Full kit intact."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T17:18:55.335Z",
+      "turn": 28955,
+      "summary": "T28808–28955 individually observed period actions, purposeful F cooldown and preservation. t free action remains on, f off; natural recovery verified min185 after psychic blast T28817 and 186 T28891, then full191. Repeated known psychic wave/shaman fleeing/distant squeak messages assessed per action; no local other hostile or attacks, no status/hunger, no movement. Shaman periodically approaches and turns to flee; not pursued. Exact current dry stair38,12, full191, F not used (elapsed348 from T28607). No Castle entry or wish."
     }
   ],
   "model_metadata": {
