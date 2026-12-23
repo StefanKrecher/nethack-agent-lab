@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 594,
+  "sequence": 595,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T01:51:13.366Z",
-  "checkpointed_at": "2026-12-23T01:51:13.366Z",
-  "base_revision": "f63d31d8fa9901b91cd17d8924bd2777642f7c6f",
+  "observed_at": "2026-12-23T01:54:28.948Z",
+  "checkpointed_at": "2026-12-23T01:54:28.948Z",
+  "base_revision": "54942234f94c19b0ad2ece4da87c45f83160c7a0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 21,
-    "turn": 22481,
-    "x": 68,
-    "y": 6
+    "turn": 22494,
+    "x": 65,
+    "y": 4
   },
   "stats": {
     "hp": 148,
@@ -1746,6 +1746,7 @@
     }
   ],
   "map_summary": [
+    "T22494 D9 (65,4) exact peaceful large cat x68,7 avoided. Previously found secret north door x65,3 checked untrap negative, unlocked by I and opened T22487; corridor ends x65,2, 5 bounded searches no path, returned without damage. D9 known chest previously looted T18558; no additional useful loot identified. T22485 direct inventory confirms current equipment, F blessed Orb of Fate (0:5), I key, f regeneration/p teleport control, x 26 items, k separate bag, d cancellation0:2, q towel OFF. No known healing.",
     "T22481 Main D9 arrival x68,6 full HP; visible f(67,7), trap ^67,9, nearby corpse at67,8. D8 route from branch64,6 via east corridor y9→x70→y13→y14 x75→down75,17. Avoided moving toward I marks and distant warning. No loss of HP. D9 chest objective verify actual location.",
     "T22463 main D8 arrival at branch stair64,6, full HP. D7 base return via west then south y16 east x42 north y9/down38,10 verified. Two I glyphs x32,8 and x69,18 on main map; investigate actual threats, do not treat as safe floor. Downstairs x75,17. Sokoban branch now complete, reward duplicate BoH, 4482 gold stored.",
     "T22440 D7 Sokoban base arrival (38,12), full HP after D6 quivering blob avoidance via east room and y16; human zombie x25,13 identified and destroyed with one diagonal attack T22429. D6 down35,8 verified. D7 map shows no visible hostiles; known solved return path via around central wall to down38,10.",
@@ -2390,8 +2391,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "D9 known armor shop and chest objective. Identify feline f(67,7) before moves; bear trap x67,9 avoid. Locate chest via observed map/previous exact location; safe open only after G5. D8 timeout recovered by fresh AGENTS/checkpoint and exact live status; towel off. G3 gate check arrival before moving.",
+  "objective": "Sokoban and quest complete; transition from low-value revisits to targeted Medusa/Castle capability acquisition. Prepare verified water crossing, gaze protection and independent retreat. MR/reflection and healing still absent.",
+  "next_action": "G3 preflight: invoke blessed Orb of Fate F to already explored main D21 (not Medusa). Numeric 21 only; previous visit confirmed ordinary level, mapped up21,4/down72,8. Random landing possible; check actual status/terrain before movement, nearest verified retreat. Orb cooldown after use, no repeat while unavailable. Then G7 pre-Medusa preparation; no entry until actual prerequisites. Consider controlled polymorph flight only after safe dry trial and verified resources.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4914,6 +4915,12 @@
       "observed_at": "2026-12-23T01:51:13.366Z",
       "turn": 22481,
       "summary": "G0/G2 CUA timeout during non-turn farlook recovered by approved AGENTS/runtime checkpoint CI and fresh live screen; Esc cleared ambiguous look; exact R q removed towel, sight restored 148/148. G1 monitored route avoiding I and warning; G3 exact : down75,17 arrival D9 x68,6. CI before any further input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:54:28.948Z",
+      "turn": 22494,
+      "summary": "G0 normal mode, 148/148, no hunger/encumbrance. G3/G6 planned Orb level teleport to known ordinary D21: no unvisited special-level jump; prior map has up21,4 and down72,8 and broad retreat routes. Full HP, Orb passive half physical/spell, current regen and food, Excalibur+6, jumping boots and 2 cancellation charges. Random arrival risk acknowledged; immediately observe, don't assume stair landing. Orb last successful T20431 long ago; cooldown not claimed verified until actual invocation. Not entering Medusa or Castle. CI required before input."
     }
   ],
   "model_metadata": {
