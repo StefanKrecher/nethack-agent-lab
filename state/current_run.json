@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 628,
+  "sequence": 629,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T03:15:34.667Z",
-  "checkpointed_at": "2026-12-23T03:15:34.667Z",
-  "base_revision": "3896bcf6e10a295966ace02c33acff66e396f3ce",
+  "observed_at": "2026-12-23T03:16:57.561Z",
+  "checkpointed_at": "2026-12-23T03:16:57.561Z",
+  "base_revision": "cb67f8170b2c17d0233ad9225a0b84d84fb20fe7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom / Medusa's Lair",
-    "dungeon_level": 25,
+    "branch": "Dungeons of Doom / D26 maze (not Castle)",
+    "dungeon_level": 26,
     "max_dungeon_level": 26,
-    "turn": 23265,
-    "x": 38,
-    "y": 12
+    "turn": 23325,
+    "x": 21,
+    "y": 17
   },
   "stats": {
     "hp": 42,
@@ -2230,6 +2230,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "D25 mind flayer exact h40,6 T23322 (avoid, intelligence drain/psychic), and new warning outside east. D26 previous H/L/E/T stale; no near visible at arrival. D25 ward durable, D26 ward degraded.",
     "T22986 form still full42, remaining conservative deadline71 turns, no optional further water. Actual dust ward degraded on D25 down. Ice vortex engulfed from dry, destroyed with one attack no HP loss; verify n after encounter.",
     "T22956 red naga59,12, peaceful dwarf king66,18, distant trolls and vortices; water reversion remains severe, n backup confirmed. No optional fight at water.",
     "D26 recent warning4 x41,17 and moving E x35,11 blocked eastern exploration; avoid H/minotaur and lich in form. Remaining conservative form time 135 world turns at T22922.",
@@ -2558,7 +2559,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Re-establish durable dry ward and prepare natural form; find confirmed statue-breaking tool, prepare Castle",
-  "next_action": "D25 dry down38,12 engraved exact Elbereth verified T23265, health42/42, Fly, normal hunger. G5 purposeful waiting for natural reversion, no further water. Source upper bound T23556 if unchanged; actual timer unknown. Continue only checked individual waits on dry, stop on any credible new threat/message/status. Once base restored, immediately re-equip r then E/w on land; resume D26, no Minotaur/lich elective combat while fragile, no MR/reflection.",
+  "next_action": "D26 dry up21,17 full42, Fly, exact dust ward degraded E|| ?eth. G2 D25 exact mind flayer40,6 T23322 behind north walls, avoided before possible approach; p restored right, B left, f off, q off. Establish durable Elbereth using P searching ring, proven nonconsumptive engraving. Check threats before 8-turn engraving. Then continue purposeful dry natural reversion, prior H46,16/E35,13/L57,5/Olog-hai9,11 stale, use telepathy and verify. No optional water after deadline; actual upper bound T23556 if unchanged. Once natural re-equip r and w/E, seek safe down and tool; no MR/reflection yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5285,6 +5286,12 @@
       "observed_at": "2026-12-23T03:15:34.667Z",
       "turn": 23265,
       "summary": "G5 138 world turns since CP627, individually observed waits on dry permanent ward. One distant 'You hear a chugging sound' T23156, reassessed; no nearby hostile, HP/status unchanged. Exact engraved Elbereth and Perseus statue verified by colon T23265. No reversion yet; preserving life and preparing return to base health is the purpose, not arbitrary delay."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T03:16:57.561Z",
+      "turn": 23325,
+      "summary": "G5 checked waits to T23321 full42. New warning3 north D25 x40,6; towel q and farlook exact mind flayer (not dwarf). G2 strategy changed to earlier exit rather than waiting risk intelligence drain. q removed, f removed and p teleport control restored right, B left. G3 dry down from D25 T23324, actual D26 up21,17 T23325 full42, no immediate hostile observed; degraded dust ward. Avoid known H/L/E, no input before CI."
     }
   ],
   "model_metadata": {
