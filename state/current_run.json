@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 823,
+  "sequence": 824,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T18:36:38.040Z",
-  "checkpointed_at": "2026-12-23T18:36:38.040Z",
-  "base_revision": "90f0c534a8e2f9279ee72efd811925acf2d0890a",
+  "observed_at": "2026-12-23T18:44:25.392Z",
+  "checkpointed_at": "2026-12-23T18:44:25.392Z",
+  "base_revision": "7722d1df0f267d1abb14cd6b6d7e37286bdd107a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 28,
-    "turn": 29720,
+    "turn": 29744,
     "x": 32,
     "y": 12
   },
@@ -2232,31 +2232,31 @@
       "letter": "n",
       "identity": "knife",
       "appearance": null,
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
       "location": "inventory",
       "wear": null,
       "charges": null,
       "enchantment": null,
-      "notes": "T29682 exact knife from soldier."
+      "notes": "T29682 exact knife from soldier. | T29744 thrown in fighting; on floor or monster inventory, not currently carried (letter C now sapphire ring)."
     },
     {
       "letter": "C",
       "identity": "elven dagger",
-      "quantity": 2,
+      "quantity": 0,
       "buc": "unknown",
       "location": "inventory",
       "wear": null,
-      "notes": "T29680 pickup and T29696 exact inventory 2. | T29708 one thrown, T29712 recovered; stack status verify inventory."
+      "notes": "T29680 pickup and T29696 exact inventory 2. | T29708 one thrown, T29712 recovered; stack status verify inventory. | T29744 thrown in fighting; on floor or monster inventory, not currently carried (letter C now sapphire ring)."
     },
     {
       "letter": "e",
       "identity": "dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
       "location": "inventory",
       "wear": "quiver",
-      "notes": "T29702 recovered first; thrown T29707, recovered T29712, thrown T29716, reacquired T29720 exact at ready."
+      "notes": "T29702 recovered first; thrown T29707, recovered T29712, thrown T29716, reacquired T29720 exact at ready. | T29744 thrown in fighting; on floor or monster inventory, not currently carried (letter C now sapphire ring)."
     },
     {
       "letter": "o",
@@ -2273,6 +2273,14 @@
       "buc": "unknown",
       "location": "inventory",
       "notes": "T29720 from soldier killed after observed live fire zap; charge unknown, do not claim spare charge."
+    },
+    {
+      "letter": "C",
+      "identity": "sapphire ring",
+      "quantity": 1,
+      "buc": "unknown",
+      "location": "inventory",
+      "notes": "T29725 exact pickup from demilich, unknown identity, not worn."
     }
   ],
   "identified_items": [
@@ -3292,7 +3300,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G0: reauthenticated EU Ensslin using authorized credentials (not stored here); native save restored exact T29696. At D27 32,12 full191 AC−8 T29720, west corridor mostly cleared, several soldiers killed individually or under conflict. Exact invisible demilich34,12, master mind flayer message somewhere on level, warning5 at 35,11; no melee with mind flayer/disenchanter. G2/G4: demilich speed9, touch cold 3d4 and mage spell, cold/poison/sleep resistant but no fire resistance (monst.c 3.6.7); A newly acquired known fire, BUC/remaining charges unknown; evaluate safe directed use at full HP, no blind melee, F escape ready. G8 poison cloud31,12 confirmed farlook and avoided; source region.c blindness even with poison resistance; gone on T29709. G2 ranged reverse kill rear soldier, corridor retreat clear though H at20,12 prior. Source castle.des source route x34 into throne, actual H37,12 and N37,13, identify before exposure. Continue toward tower chest only with verified threats and escape. No wish yet.",
+  "next_action": "D27 32,12 full191 T29744. G4 rejected optional A fire (unknown BUC/charges); no selection executed, exact zap prompt safely cancelled and controls reread. Instead demilich killed T29723 by two ranged and three sword blows, cold and MR actual protection. Horned devil isolated then killed T29732 with ranged+single sword. Several more soldiers slain while conflict continues. Exact open throne doorway34,12 tested T29737; recovered e/M/n T29738, K spear T29736. Disenchanter exact farlook at35,12; 3 ranged hits and 1 miss, no melee, backed off at adjacency, now R34,12 with three @ behind. Iron golem destroyed by disenchanter under conflict; no gear damage. Master mind flayer still confirmed psychic message T29744, location unknown (h visible far east ~69,12, not verified). G2/G4/G6 next: avoid disenchanter melee and use c confirmed uncursed wand of teleportation (previous exact0:3, 1 use T29639, inferred2 remaining), east along actual dry corridor R34 and @ behind; relocation previously verified on Castle no-teleport level. F ready independent, west retreat clear until distant H19. If relocation fails, retreat west, no A unknown wand test. No wish yet. Keep c remaining charge count accurate.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7189,6 +7197,12 @@
       "observed_at": "2026-12-23T18:36:38.040Z",
       "turn": 29720,
       "summary": "EU connection closed; reconnect/login successful existing Ensslin only, restore exact T29696. Corridor cleared through32,12: isolated soldiers killed with ranged/sword, poison cloud at31,12 exact farlook and avoided then gone. Rear soldier killed from distance; T29712 dagger e, elven C, wand striking o; T29720 e dagger at ready, i C-ration, A wand fire. Full191 throughout. Exact farlook invisible demilich34,12. Master mind flayer concentrates message; evidence no contact. G2/G4/G8 next ranged/escape and source checks, not blind melee."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T18:44:25.392Z",
+      "turn": 29744,
+      "summary": "T29720–44: G4 rejected fire wand unknown charges/BUC, no selection, cancelled zap prompt. Two ranged hits and 3 sword hits demilich destroyed T29723, MR/cold protection actual. Sapphire ring C recovered T29725. Horned devil lured to narrow corridor, ranged hit and kill T29732; several soldiers killed, full191. T29730 q towel brief telepathy then removed, no blind melee; exact farlook of distant h not established (cursor feedback ambiguous, cancelled). T29737 verified open door34,12 with adjacent soldier and disenchanter36,13, no advance. T29738 e, M, n recovered, K spear from33. Three R ranged hits, knife miss, retreated from adjacency; R34,12 two from hero32 now, @35/36/37 behind; iron golem destroyed by R. Psychic master mind flayer message remains. G2/G4 planned c teleport east instead of equipment-draining melee."
     }
   ],
   "model_metadata": {
