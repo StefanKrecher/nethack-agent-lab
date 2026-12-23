@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 779,
+  "sequence": 780,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T15:49:52.838Z",
-  "checkpointed_at": "2026-12-23T15:49:52.838Z",
-  "base_revision": "465b38c6d1053a6c2591fc4d314da0d88ef17443",
+  "status": "paused",
+  "observed_at": "2026-12-23T15:56:16.644Z",
+  "checkpointed_at": "2026-12-23T15:56:16.644Z",
+  "base_revision": "8bbbda260553c8acafcd5cdd8850d36daf304e50",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 16,
+    "dungeon_level": 19,
     "max_dungeon_level": 28,
-    "turn": 27757,
-    "x": 33,
-    "y": 17
+    "turn": 27847,
+    "x": 56,
+    "y": 12
   },
   "stats": {
     "hp": 191,
@@ -2069,6 +2069,13 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "D16 actual bagged in x T27691; investigate identity and BUC before wearing."
+    },
+    {
+      "letter": "u",
+      "identity": "scroll of teleportation",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Actual second pickup from Hulk at D19(50,6) T27806, no formal BUC. Prior D16 u also acquired, check actual inventory label/quantity, don't assume merged."
     }
   ],
   "identified_items": [
@@ -2277,6 +2284,7 @@
     }
   ],
   "map_summary": [
+    "D19 F levelport success T27757 from D16 (elapsed203), arrival50,14 initially clear. New southeast route via59,15→60,15→60,14→60,13→61/62,13→62,12→62,11→63,11→64,10, northeast room65..72,y7..11 empty; west hidden corridor64,7 discovered T27784, resolves >600 diagonal failure without taking off gear. North route64,6 west x63..51,6, Hulk excavated west connection to x43; boulder originally45,6 pushed west to42,6, fourth blocked, alternative route preferred. Return north/east circuit verified to D19(53,14); Cockatrice and nurse present, retreat to56,12 T27847. Prior c(52,14), @53,14; c one dagger hit, not dead, no voluntary melee. Known eastern exit59,15 to corridor and west exit46,13 to central route; verify actual tiles. Vampire bat shapeshifter62,12 became vampire on first kill, exact destroyed on two further sword blows, min189 and recovered191; human corpse left.",
     "D16 T27719–57 central room28..40,y5..9 south door40,10 untrapped/open T27730. Corridor40,11→39,11→38,11→37,12→36,12→35,12→34,12→33,12→32/31,13→31,14→31,15→30,15→31,16 doorway→small dark room x29..33,y17..19. Python exact killed at31,14 T27742, fresh eaten T27748 no harm. Leprechaun l follows, gold 239 now bagged (total993). Statue ogre king exact32,17; no attack. Dark room eastern inspected, no prizes; H light scroll was cursed, consumed no benefit.",
     "D16 27636–650 new west approach from25,10→21,10→21,11→21,12→20,12→19,12→19,13..16→18,16→17,16→16,16→16,17→15,17→14,17. Actual 'You enter an opulent throne room!' at T27650; court x10..12 rows12–17 visible/telepathic, no adjacent foe. Exit known east. HP191 AC−7 Ch12 XL16 unchanged.",
     "D16 T27554 F landed59,8; q scout court cluster o/h/G/C x10–12 y12..17, no throne proven. North door56,5 revealed and opened, dead end56,4. H candle consumed T27568; M lit then expired T27603. West from56,6 through open55,6→54,6→53,6 revealed52,6; clay golem/crocodile/iguana killed, min181 recovered, crocodile freshly eaten. Route to x51,10 hidden west passage; x50,10→49,10→49,9→49,8→48,8→48,7→47..42,7 enters empty lit room x28–40,y5–9. West open doorway27,8→26,8→26,9→26,10→25,10. Exact restored same T27635 full191; no game moves during unavailable environment.",
@@ -3077,7 +3085,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D16 southern small dark room33,17 dry, full191, no immediate hostile except identified gold-only leprechaun (gold stored). D16 new corridor from south door40,10 to room31,16, python killed and eaten. F cooldown elapsed203 since T27554; one bounded controlled levelport attempt to ordinary D19 for remaining exploration/possible anthole resources (healing/jelly, ID/water crossing options), not Castle. c3 retained, u teleport scroll conditional ordinary escape (unknown BUC). Before invocation observe actual map/hero; if ready prompt select19, if ignored no repeat and walk out safely. G3 exact arrival check, no unknown movement if adjacent threats. No intentional hazardous water crossing.",
+  "next_action": "Native save exact D19(56,12) T27847, signed in Ensslin EU nh367-hdf. Resume existing character and observe actual map; keep Cockatrice at52,14 (hit one dagger, not killed, gloves intact, lizard A available for stoning) distinct from nurse @53,14. Avoid contact; retreat east through59,15→60,15 known corridor or use controlled ranged or verified c monster teleport (ordinary D19), no indiscriminate melee. Quest artifact cooldown reset T27757; don't invoke before safe bounded T27957. Two acquired u teleport scrolls actually picked separately (both BUC unknown; re-read inventory for exact letters/stack); c (0:3) confirmed intact; use only conditional scroll, cursed can levelport. E striking unknown charges. D19 northern corridor blocked boulder42,6 (3 pushes, failed fourth; do not repeat or waste wand without justified need). Continue toward D19 western unexplored cluster (ants telepathy x3..8,y4..7, exact types unknown) via alternate known central path; avoid D19 levelport trap21,3. Objective find healing/ID/holy water/water crossing resources, then clear Castle G7. All basic kit intact, no current adjacent foe; no second instance.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6710,6 +6718,12 @@
       "observed_at": "2026-12-23T15:49:52.838Z",
       "turn": 27757,
       "summary": "Native restored exact T27696. D16 throne area left via known route; central room south door40,10 checked no traps/open, new corridor to dark south room at31,16. Telepathy identified python, towel removed before contact, 2 sword attacks kill T27742 full191; fresh corpse eaten T27748. O(32,17) exact statue of an ogre king, l is leprechaun follows, 239 gold stowed at T27753, total993. H read T27752 'surrounded by darkness' (cursed; already dark), consumed. Current33,17 full HP191, AC−7 XL16 no hunger/encumbrance. G3 controlled ordinary D19 levelport to explore uncompleted resources; F last successful T27554 elapsed203, no repeat if ignored."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T15:56:16.644Z",
+      "turn": 27847,
+      "summary": "F single invocation at T27757 produced actual level prompt, positive19, arrived D19(50,14) HP191 no adjacent threat; cooldown reset. New eastern loop/NE room opened, discovered hidden passage64,7 after diagonal weight rejection and one search. D19 north tunnel U exact umber hulk; P q blind telepathy before approach, confirmed nurse and cockatrice distant, wait isolated U, dagger hit T27799 then two Excalibur strikes T27803/04 killed, min183/191, sight restored T27805 no Conf. Second teleportation scroll u picked from corpse T27806 and elven dagger recovered T27808. Boulder45,6 pushed three times west to42,6, fourth blocked, no extra pushes/expenditure. Reversed east loop. Vampire bat62,12 transformed to vampire when killed T27833, two Excalibur blows finished T27834 with no drain, min189 then full. Avoided human corpse. Cockatrice adjacent x52,14 and nurse x51,14 exact look at T27844; withdrew north/east, 1HP bite no touch/petrification, f southwest from54,12 hit c at52,14; c not dead, dagger remains there. Retreat56,12, full191 AC−7 XL16 unencumbered normal status, q off. Final native S/y verification exact EU signed Ensslin Resume last save nh367-hdf T27847. No game moves after save."
     }
   ],
   "model_metadata": {
