@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 714,
+  "sequence": 715,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T07:55:59.534Z",
-  "checkpointed_at": "2026-12-23T07:55:59.534Z",
-  "base_revision": "f297fdf2d3b991af59ba6af6c362626adea0fc25",
+  "status": "paused",
+  "observed_at": "2026-12-23T07:57:10.565Z",
+  "checkpointed_at": "2026-12-23T07:57:10.565Z",
+  "base_revision": "cfc3010fc91a51cd6e628d42f1dc55ac5307d637",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 28,
-    "turn": 25961,
-    "x": 12,
-    "y": 19
+    "turn": 25962,
+    "x": 14,
+    "y": 18
   },
   "stats": {
     "hp": 191,
@@ -2924,7 +2924,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Reach Minetown neutral altar for BUC testing; avoid sleep gas at (15,19), use observed safe route through row 18, proceed only after threat assessment.",
+  "next_action": "Resume existing nh367-hdf save as Ensslin EU; reobserve authoritative turn (status had transient redraw), HP191 and position. Reach Minetown neutral altar, BUC check loot and clear water, safely uncurse gloves if holy water exists. Avoid known sleep gas (15,19), use row18; nearby gnome at13,17 was identified peaceful. Reserve 5698 gold, need 6400 for first XL16 priest protection donation.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6167,6 +6167,12 @@
       "observed_at": "2026-12-23T07:55:59.534Z",
       "turn": 25961,
       "summary": "Descended from Mine1 to Mine2 after avoiding confirmed peaceful hobbit and known traps; direct observation D6 (12,19), HP191/191 AC-4 XL16, no damage."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T07:57:10.565Z",
+      "turn": 25962,
+      "summary": "At Mine2 D6 (14,18), displayed HP191/191 AC-4 XL16 T25962 immediately before explicit S then y at Really save? prompt; Hardfought Europe menu confirms Logged in as Ensslin and r) Resume last save [nh367-hdf]. No harmful encounter; gnome positively identified peaceful. Verify status after resume."
     }
   ],
   "model_metadata": {
