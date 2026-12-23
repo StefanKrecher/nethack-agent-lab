@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 704,
+  "sequence": 705,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T07:30:39.545Z",
-  "checkpointed_at": "2026-12-23T07:30:39.545Z",
-  "base_revision": "d04990588a1b07f562684e65c711291e824170b7",
+  "observed_at": "2026-12-23T07:37:03.890Z",
+  "checkpointed_at": "2026-12-23T07:37:03.890Z",
+  "base_revision": "e486737f88c7425812527ffd84bada7381ef955d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom / main",
-    "dungeon_level": 27,
+    "dungeon_level": 9,
     "max_dungeon_level": 28,
-    "turn": 25628,
-    "x": 71,
-    "y": 19
+    "turn": 25653,
+    "x": 65,
+    "y": 6
   },
   "stats": {
-    "hp": 126,
+    "hp": 96,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -85,7 +85,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "temporary very fast from uncursed speed potion T25653"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -1895,9 +1897,9 @@
       "letter": null,
       "identity": "potion of speed",
       "appearance": "white potion",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T25409 bag direct 2 uncursed potions of speed, t one removed, T25410 consumed and suddenly moving faster. One remaining in x."
+      "notes": "T25409 bag direct 2 uncursed potions of speed, t one removed, T25410 consumed and suddenly moving faster. One remaining in x. | T25648 reserve extracted, exterior t, T25653 quaffed, direct moving faster."
     }
   ],
   "identified_items": [
@@ -2096,6 +2098,7 @@
     }
   ],
   "map_summary": [
+    "D9 T25653 actual controlled levelport from Castle arrived (65,6) northeast room. f (68,6), west corridor doorway, east door (69,7), known trap (67,9), item piles at (66,8)/(70,8), central map stairs down (9,16). Re-observe actual map before movement.",
     "D27 T25599 after purple worm engulfed then freed, hero moved from72,20 to71,19 dry breach. T25600 exact Elbereth at71,19, no items on floor; 72,20 boulder glyph, x70,19 moat terrain seen earlier. New surroundings fully crowded. Never infer clear escape.",
     "T25525 #terrain exact known terrain view: current dry corner72,20, northwest71,19 opened floor but west70,19 moat; west beyond unknown, no safe jumping target. North/east dry area completely crowded; no alternate verified route. #terrain fails while Conf, non-turn, use only sighted clear.",
     "D27 (72,20) exact corner dry floor with 209 gold and verified intact Elbereth dust at T25496. T25470 east 73,19 then SW 72,20 escaped gas and regained sight; east elf killed, ward renewed. Current not safe for travel, only stationary protection verified.",
@@ -2503,6 +2506,7 @@
     "Home1 drop cache (26,11) T20479–82: low boots, exhausted digging/fire/light, brass lantern, lock pick, both tin whistles, two backup lizards, red/silver spellbooks, cursed moonstone, duplicate searching ring, one oil lamp and worthless violet glass. Retained core gear, four rations, two lizards (one ready), artifacts. Portal at (68,19) confirmed; T20526 main D13(61,17) exact portal arrival full HP. Home1 fixed dry path via east shrine doorway and (46,13), (50,14)..(56,15),(58,15),(62,18)..(68,19)."
   ],
   "known_risks": [
+    "T25653 Castle siege escaped. Prior G8 repeated attrition HP155→96 with invisible elf-lord adjacent and mind flayer psychic attack despite intact ward; last speed potion consumed, then successful F. Current D9 HP96, seek verified safe room/ward and heal, nearby f three east and old traps on map; no assumption of harmless cat or pacified level. No guaranteed charged escape. Keep quest artifacts, MR/reflect.",
     "T25601–28 repeated gas, psychic master mind flayer attacks (locks on to latent and active telepathy), blind black dragon hits despite exact ward, new elf-lord/elvenking. Venom gunk persisted despite horn; T25615 a q exact 'You've got the glop off. You can see again'; towel cleans cream, h cures timed statuses, ward still exact. Subsequent gas blind again; h treats. T25610 another accidental blind colon during asynchronous animation proves hero glyph alone insufficient; require settle via safe nonturn redraw or prompt check and recent stable status, avoid colon if rays/gas still resolving. T25628 room crowded, shield repeated reflects disintegration. No optional melee; earlier worm capture caused HP151→106. Current ward validated and clear status.",
     "T25581 full HP191; silver dragon blinded by venom T25583 ignored ward despite intact engraving, persistent attack attrition to151. F invoked T25592/93 (fifth failure), +3d10 cooldown. T25597 targeted silver dragon melee wiped ward and purple worm engulfed, revealing severe uncontrolled consequences; repeated Excalibur blows ended engulfed T25599, exact kill not observed in final message. Arrival new71,19 HP106, no Conf, ward written immediately and verified at T25600 HP107. Black dragon west, guardian naga east, horned devil north, xorn south, warning5 northeast; reverify. Never voluntary melee from dust ward against even individually blind opponent if crowd contains engulfer: source uhitm.c u_wipe_engr(3) unconditionally. Select verified nonoffensive alternative whenever possible.",
     "T25579 recovered 188/191 on existing Elbereth, after recurring gas blind, confusion, whip and attacks; new master mind flayer h (71,18 previously) faster, couatl A identified, repeated summons continue. Shield explicitly reflected disintegration T25564/568 and poison/fire/acid/sleep. Horned devil/gremlins can hit on valid ward when gas-blinded; don't assume perfect immunity. A ward check queued during ray animation at T25569 consumed one accidental blind colon turn T25570; must require actual stable avatar @ at fixed coord, no Blind & no pending More before ':'. Recent condition clear no Conf T25579, no valid movement path. Orb timer T25579 (~54% conditional chance) continue purposeful cooldown on intact ward to T25650+ unless worsening actual danger.",
@@ -2813,6 +2817,7 @@
     "Minetown hostile quasit reached (45,19) T7468 from off-screen. Explicitly repelled at (44,19) by Elbereth, still alive and may reappear. Retreat west (opposite last direction) with line/terrain checks. Second warning: walls conceal fast pursuers; absence within earlier rendered sight is not separation evidence. Large mimic last (44,6) maintains no-contact policy."
   ],
   "escape_options": [
+    "T25653 successful F Orb levelport after five failures, actual prompt and positive target9; arrived D9(65,6) HP96/191, sighted no Conf. Orb cooldown reset, do NOT retry early. Current east room dry, f at (68,6) 3 tiles away, identity/stance pending; no immediate adjacent monster; verify before any motion. Known D9 stash70,8, shop, mapped stairs; recover to reliable resupply and replenish escape/defense, not Castle until G7 passes. t speed consumed, temporary very fast active.",
     "T25628 native S/y save exact, on fresh dust Elbereth71,19, HP126/191, sighted no Conf. No safe route, no charged immediate escape. F five failed cooldown attempts, last T25593; conditional source-model readiness ~42% at25650, ~79% at25800, ~89% at25850, ~96% at26000, maximum bound T26306 assuming no further attempts. Wait for materially later readiness unless genuinely lethal threat, cure Conf before control.",
     "T25600: F fifth cooldown failure T25593 after continued blinded silver dragon attrition; do not repeat prematurely. Current new dry breach71,19, exact fresh dust Elbereth. Old corner72,20 now has boulder(s); do not infer clear return. Need actual reobserve threats, recover on ward; no known immediate reliable escape. Consider cooldown T25800+ if ward stable or only genuine lethal danger exception; Conf must be cured for controlled levelport.",
     "T25496 native save exact on intact dust Elbereth (72,20), sight restored, HP62/191 after nadir6. NO currently verified route out, do not move/attack or risk ward. Stationary regeneration one action at a time; visually re-read exact ward every action when sighted, handle More explicitly, cure confusion with horn only when needed. Orb cooldown not ready by observation; no speculative retries. Evaluate food and HP, safe source-backed escape only.",
@@ -2872,7 +2877,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T25628 exact restore, intact Elbereth71,19, HP126, no Conf/Blind. Continue verified stationary recovery and cooldown, do not move or melee voluntarily. Use q for gunk, h for timed ailments. No new F attempt until materially later unless true emergency.",
+  "next_action": "D9 exact T25653 (65,6) HP96/191, temporary very fast, sighted no Conf. Verify f identity/location and adjacent terrain, place exact ward or withdraw to verified safer tile; regenerate and then replenish nutrition, healing, charge/escape, remove curse, stronger AC/free action/sleep resistance and threat control. Seek money and known stash/chests/shops. Do not immediately return to Castle. F used successfully T25653, cooldown reset; track and only invoke when ready.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6055,6 +6060,12 @@
       "observed_at": "2026-12-23T07:30:39.545Z",
       "turn": 25628,
       "summary": "EU Hardfought logged in Ensslin, r Resume last save nh367-hdf restored version 3.6.7-1; exact T25628 D27 HP126/191 AC−4, no effects; welcome back and directly displayed Elbereth at current tile (71,19). No gameplay turns after restore."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T07:37:03.890Z",
+      "turn": 25653,
+      "summary": "T25628 O menu sparkle true→false, timed_delay true→false, verified verbose remains true and no turn consumed. Recovery on exact ward to HP155 T25638; MMF psychic attacks, invisible elf-lord drank invisibility T25632 and repeatedly attacked through ward; T25648 HP129. Bag direct speed potion f (uncursed) extracted t T25648, ward intact. Bag scroll menu exact no VAS: DAIYEN, NR9, two blank, confuse monster. Subsequent HP fell111→99 T25652, t quaffed direct suddenly faster T25653 HP96. G8 sustained ~59 HP loss from155, no verified route, no confirmed independent escape; chose F after substantial prior cooldown despite uncertainty. Exact 'To what level do you want to teleport?' no Conf; input positive 9 then Return. Actual D9 HUD HP96/191 AC−4 T25653, hero (65,6), f east(68,6), no adjacent foe or status effect. Castle siege escaped legitimately; no Wish, no ascension. No subsequent gameplay after verified arrival."
     }
   ],
   "model_metadata": {
