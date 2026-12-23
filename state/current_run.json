@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 875,
+  "sequence": 876,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T22:43:28.829Z",
-  "checkpointed_at": "2026-12-23T22:43:28.829Z",
-  "base_revision": "fb482a31927498d93d1f53def9a93493e63d536b",
+  "observed_at": "2026-12-23T22:51:52.344Z",
+  "checkpointed_at": "2026-12-23T22:51:52.344Z",
+  "base_revision": "2eac93bfa0b9ce7bfe7f1fdbd2ed3d21f9722ebe",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 35,
     "max_dungeon_level": 35,
-    "turn": 30948,
-    "x": 50,
-    "y": 10
+    "turn": 31089,
+    "x": 56,
+    "y": 8
   },
   "stats": {
     "hp": 191,
@@ -91,7 +91,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "levitation"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -2237,7 +2239,7 @@
       "letter": "v",
       "identity": "K-ration",
       "appearance": null,
-      "quantity": 3,
+      "quantity": 2,
       "buc": "unknown",
       "location": "inventory",
       "wear": null,
@@ -2396,7 +2398,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "location": "inventory",
-      "wear": null,
+      "wear": "right hand",
       "charges": null,
       "enchantment": null,
       "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional. | T30266 exact uncursed after lich malignant aura, off. | T30316 worn RIGHT floats out of pit; off T30332 gentle landing. | T30401 direct levitation after forced shaft."
@@ -2716,6 +2718,7 @@
     }
   ],
   "map_summary": [
+    "D35 extensive corridor maze, up50,10; spider killed, W right restored. West/south path via50,14→46,14 (first rock-cut45,14)→44,14→44,16→40,16 (rock-cut39,16)→36,16→36,14→32,14 (rock-cut31,14)→26,14→26,12→24,12→24,16→22,16→22,18→16,18→16,20→12,20→12,18 (rock-cut11,18)→10,18→10,20→2,20→2,18 (rock-cut2,17), north2,14 killed yeti, then2,8→8,8→8,4→2,4. #terrain a confirmed no down among known explored terrain. North/central eastern return via8,6 (dig9,6),10,6 (dig11,6),12,6→12,4→14,4→14,6→16,6→16,4→24,4 (dig25,4)→27,4 (dig27,5/28,5, inventory verified restored sword after missing completion),28,6→30,6 tiger killed,34,6(dig35,6)→38,6→38,4→40,4→40,8(dig41,8)→44,8 attempted dig east interrupted xan, immediate sword restore, then44,6→50,6→50,8 (dig51,8)→56,8. Current east57,8 unknown adjacent stone candidate. Storm giant last sensed52,8 then warning4 near57,6, verify anew. Unexplored east and center. No down/branch yet.",
     "D34 large cavern with room walls, complete route: south line y16/18 west from40,16 through dug33,16 and13,18; avoided two minotaurs and mindless threats. Energy vortex killed fire x16–17,y17/18 by 3 shots, owl bear killed near dug4,11; sleep gas3,12 identified, avoid. West4,4→north row4 east through dug25,4 and65,4 to72,4→south72,9 actual > verified. Up59,16, down72,9; shorter return possible down y9→72,16→59,16 (prior actual route through eastern corridor north/south) with Lev for unfamiliar traps, avoid dart72,12; observed direct corridor and prior H. New D35 @50,10; '#' maze, no local visible monster; warnings2 x50,8 and52,15; 1 x48,12/18.",
     "D34 up59,16 direct confirmed. W Lev restored. Two minotaurs identified; initially avoided via east y16 to72,16 north72,13, west70,13; dug wall69,13, killed giant spider 2 strikes, dart trap72,12 revealed. West along y13 then southwest61,14→58,14, dug57,14, dwarf mummy killed2. West50,14, dug49,14, west47,14→46,15→46,16→40,16. R disenchanter followed west and reached40,15 north adjacent; last death ray killed. Both H pursuing in eastern rooms, not currently visible locally. Source geometry not identified; likely cavern/filler not Baalzebub up left. No D34 down yet.",
     "D33 @30,6 resumed exact; statue captain30,7 reverified, avoided via west wall29,6 pickaxe, sword restored. West26,6 north26,4, second west wall25,4 dug, sword restored, along y4 to14,4. Actual down16,4 became visible after hero passed it; backtrack and ':' confirmed. W removed on dry stair, > arrival D34 @59,16 full191. Actual D33 up72,5 mapped previous CP; return route down16,4 east along y4→26,4 south26,6 east30,6→34,6 and previous map. D34 new open room around59,16, warning4 x54,14, no visible adjacent foe; variant not yet identified.",
@@ -3547,7 +3550,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D35 @50,10 T30948 HP191 AC−15 no Lev. G0 observe arrival, ':' confirm up, then W Lev right before unfamiliar floor if safe. # maze, 2 and1 warnings, no confirmed level variant. Find down or Vlad branch (source D36–40). A fire0:3, n death0, c/Y0, E striking1, b cold source-proven unknown charges, N/k extracted but previously exhausted, C dagger, e aluminum unknown, l iron ring unknown (do not wear), F orb, Bell, 7 candles, h horn. No magic mapping discovery, no known blank scroll; P marker11 has only 50% chance writing charging cost8–15; avoid spending on speculative writing if safer alternative. Need actual recharge/ID opportunity, Orcus wand death potential. No ascension.",
+  "next_action": "D35 @56,8 T31089 HP191 AC−15 Lev. Current exact full health, t left; source ordinary corridor maze known stone digging works, use farlook (stone) before d, restore a even on interrupted/ambiguous result via i then wield. Adjacent east57,8 blank, verify stone; warning4 last near57,6 possible storm giant, at distance2, avoid direct heavy combat if possible. Search eastward maze for down/branch; #terrain only known map, not all. Native save at genuine boundary. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7756,6 +7759,12 @@
       "observed_at": "2026-12-23T22:43:28.829Z",
       "turn": 30948,
       "summary": "D34 avoided both pursuing minotaurs, further lateral dig33,16/13,18/4,11/25,4/65,4 all sword restored. Energy vortex exact ranged A fire3 charges used, destroyed T30875 no shock/contact; two dwarf mummies and owlbear killed, min190 then191. T30894 bag exact selective extraction C dagger, e blessed aluminum wand, N uncursed digging, k fire (prior exhausted entries), x31 items. Inventory confirmed A0:3 n0:0 E0:1 c/Y0:0, W/t worn, core kit unchanged. Ring l iron unknown recovered on safe dry4,4. T30897 controlled b iron wand dust engraving gave exact 'A few ice cubes drop from the wand' source engrave.c cold. W re-equipped. No magic mapping discovered, marker11 retained. North y4 east to72,4 then south72,9 exact down, W removed and descended. D35 actual @50,10 T30948 HP191/191 AC−15. No ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T22:51:52.344Z",
+      "turn": 31089,
+      "summary": "D35 arrival @50,10 actual up, W right; towel scout tiger and giant spider, q removed; spider2 min190, restored191. Explored extensive southwest and northwest corridors then eastern north route; repeated source-verified stone farlook and d pickaxe lateral openings, a restored after each including two ambiguous or interrupted completions (T31052 inventory d wielded -> restored a T31053; T31074 dig stopped by xan sight, restored a). Yeti2 tiger2 killed, no lasting harm. #terrain a showed only up among explored tiles. K-ration consumed T31033, hunger normal. Telepathy T31082 H52,8 exact storm giant; towel removed, avoided via dig51,8. @56,8 HP191/191 AC−15 Lev, east stone unknown, no visible adjacent foe. No ascension."
     }
   ],
   "model_metadata": {
