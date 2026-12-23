@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 845,
+  "sequence": 846,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T20:10:28.734Z",
-  "checkpointed_at": "2026-12-23T20:10:28.734Z",
-  "base_revision": "f17eac15b245d3d0e38632de068db83266ca0d59",
+  "observed_at": "2026-12-23T20:12:26.818Z",
+  "checkpointed_at": "2026-12-23T20:12:26.818Z",
+  "base_revision": "4a20dc96ac1827256fa5192d07a7c950d02f3bac",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 30024,
+    "turn": 30026,
     "x": 55,
     "y": 17
   },
@@ -29,7 +29,7 @@
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
-    "ac": -10,
+    "ac": -15,
     "xl": 16,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -2336,9 +2336,9 @@
       "buc": "uncursed",
       "location": "inventory",
       "wear": null,
-      "charges": 1,
+      "charges": 0,
       "enchantment": null,
-      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again. | T30018 exact full identify. | T30019 one recharged wish used, charge2 inferred. | T30021 fifth wish; exact1:1 in put-in menu."
+      "notes": "T29894 direct pickup long wand from exact Castle northeast tower chest at66,6, matching source not_trapped wishing chest + burned Elbereth + scare scroll. Actual identity not auto-ID yet; source-backed inference, do not zap before BUC/charge verification. | T30001–02 neutral altar exact uncursed long wand, retrieved K. Source mkobj.c fresh wish wand spe1–3, recharge0; first use pending. | T30003 first successful wish, one charge spent; definite wand of wishing from inventory T30005. Remaining 0–2, recharge0. | T30006 second successful wish. Remaining0–1 inferred, recharge0. | T30012 third successful ordinary wish (no wrest). Initial max3, now zero, recharge0. | T30014 N blessed read, charge K, blue glow source read.c confirms full3 and recharge1. NEVER recharge again. | T30018 exact full identify. | T30019 one recharged wish used, charge2 inferred. | T30021 fifth wish; exact1:1 in put-in menu. | T30024 sixth successful ordinary wish. T30026 actual1:0, never recharge."
     },
     {
       "letter": "e",
@@ -2409,6 +2409,18 @@
       "charges": null,
       "enchantment": null,
       "notes": "T30021 exact wish blessed amulet of life saving produced X pyramidal; altar amber, actual blessed pickup & worn T30024. Identity source wish; do not test death."
+    },
+    {
+      "letter": "Z",
+      "identity": "cloak of protection",
+      "appearance": "opera cloak",
+      "quantity": 1,
+      "buc": "blessed",
+      "location": "inventory",
+      "wear": "cloak",
+      "charges": null,
+      "enchantment": 2,
+      "notes": "T30024 exact wish blessed fireproof+2, altar amber and blessed pickup, swapped w→Z, actual cloak protection and AC−15, exact +2 worn. Fireproof requested not formal ID."
     }
   ],
   "identified_items": [
@@ -3428,7 +3440,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "T30024 Minetown neutral altar, full191. X blessed pyramidal amulet worn from exact wish 'blessed amulet of life saving', identity source request not formally ID until effect, never intentionally test death. K actual1:1 in bag menu after fifth wish. G1 load burden triggered on new amulet, dropped to test altar then stowed j jumping boots, b adornment, C invis, B poly control, l/L/o/r empty safe non-cancellation wands. d/k never bag. X retrieved and worn unencumbered. G6 sixth ordinary wish 'blessed fireproof +2 cloak of protection': source objects.c MC3, base3 AC and +2 wish, replaces burnt displacement cloak but preserve old as alternate if needed. Other assets MR/reflection remain. Verify BUC, then safe equipment swap and burden. K after will be 1:0; do not recharge, optional final wrest later only if safe/proportionate. t left, right free; p when travel, W for levitation, V for crowd, do not conflict near priest. No prayer on neutral altar.",
+  "next_action": "T30026 full191 AC−15 Minetown altar55,17, priest peaceful and conflict off. Sixth wish yielded Z opera cloak exact blessed altar, swap w→Z: actual cloak of protection and exact blessed+2 worn, AC−10→−15, MC3 source objects.c. K actual1:0, no recharge ever; optional final wrest via source zap.c zappable(0) 1/121 per zap, only if locally safe, bounded per-action fresh prompt and observation, stop on threat/warning/HP/status/hunger changes; if wish success request '2 uncursed scrolls of genocide' targeting master mind flayer then mind flayer (own race h, never blessed class h). Full kit now strong; source read.c exact uncursed genocide per species. Can use a safe altar with priest peaceful to verify BUC. No need force quest artifact cooldown; use remaining productive preparation, shop/blank identification, fireproof armor and resistances. Then return to D26/27/28, G7 validate. Cursed ring resolved; equip p right before Orb when available, V right when crowd, W for water; t free action left. N consumed. No prayer at neutral altar.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7457,6 +7469,12 @@
       "observed_at": "2026-12-23T20:10:28.734Z",
       "turn": 30024,
       "summary": "Fifth wish blessed amulet of life saving produced X pyramidal, Burdened; dropped X amber flash and unencumbered. G1 selectively stowed j/b/C/B/l/L/o/r; exact menu K1:1, d cancellation and k BoH excluded. X blessed pickup after stow, wore X exact 'being worn', 191/191 AC−10 no burden. No backup life wasted."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T20:12:26.818Z",
+      "turn": 30026,
+      "summary": "K sixth wish blessed fireproof+2 cloak of protection → Z opera cloak, altar amber, retrieved blessed. Removed burnt w, donned Z, exact cloak protection, AC−15. Inventory Z blessed+2, X blessed pyramidal worn, M blessed fireproof+2, W levitation off, p uncursed off, t on, K1:0, P0:25, n0:4 A0:7 E0:4 c/Y0:1, x38 items. No burden. Source-backed optional final wrest only on safe ground, never second recharge."
     }
   ],
   "model_metadata": {
