@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 785,
+  "sequence": 786,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-23T16:26:11.813Z",
-  "checkpointed_at": "2026-12-23T16:26:11.813Z",
-  "base_revision": "26699d790883079f2ceaecb84b1d2a4674cf1f2f",
+  "status": "paused",
+  "observed_at": "2026-12-23T16:29:05.712Z",
+  "checkpointed_at": "2026-12-23T16:29:05.712Z",
+  "base_revision": "5410363d698da66a5945e31fa600d5d9a5d00489",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 28,
-    "turn": 28339,
+    "turn": 28344,
     "x": 55,
     "y": 17
   },
@@ -31,7 +31,7 @@
     "power_max": 51,
     "ac": -7,
     "xl": 16,
-    "hunger": "satiated",
+    "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 0,
     "wisdom": 16,
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T28340 'Wiped out all arch-liches.' Arch-lich species eliminated, master lich and other liches not genocided. No blanket summoning immunity.",
     "T28243 source-backed permanent intrinsic invisibility and see invisible: wore known +0 invisibility cloak, exact unable to see self, ate fresh stalker after explicit identity confirmation, exact 'You feel hidden!' and @ self visible. 60-turn Stun cured with h horn, displacement w restored, invis cloak removed/stowed, @ remained visible; source eat.c PM_STALKER HInvis/HSee_invisible FROMOUTSIDE. Not immune to monsters able to see invisible; shops may need mummy wrapping.",
     "Free action extrinsic restored at T26840: t verified ring on left, noncursed by direct removal and rewear. Spare ring in x. Prevents paralysis, not stun/confusion/stoning.",
     "T26100 peaceful priest Odin temple donation 6400 at XL16: direct 'Thou hast been rewarded for thy devotion', AC−5→−7 (intrinsic divine protection +2). Source 3.6.7 priest.c and worn.c, works on noncoaligned temple, no conversion/prayer. MR, reflection and other worn gear remain.",
@@ -2046,9 +2047,9 @@
     {
       "letter": "u",
       "identity": "scroll of teleportation",
-      "quantity": 1,
-      "buc": "unknown",
-      "notes": "Actual selective pickup from D16 court loot 10,13 T27693; exterior. BUC unknown so conditional ordinary-level escape only, not verified usable in Castle."
+      "quantity": 2,
+      "buc": "uncursed",
+      "notes": "Actual selective pickup from D16 court loot 10,13 T27693; exterior. BUC unknown so conditional ordinary-level escape only, not verified usable in Castle. | T28342 dropped on altar, T28344 exact 2 uncursed scrolls retrieved as u."
     },
     {
       "letter": "E",
@@ -2074,9 +2075,9 @@
     {
       "letter": "u",
       "identity": "scroll of teleportation",
-      "quantity": 1,
-      "buc": "unknown",
-      "notes": "Actual second pickup from Hulk at D19(50,6) T27806, no formal BUC. Prior D16 u also acquired, check actual inventory label/quantity, don't assume merged."
+      "quantity": 0,
+      "buc": "uncursed",
+      "notes": "Actual second pickup from Hulk at D19(50,6) T27806, no formal BUC. Prior D16 u also acquired, check actual inventory label/quantity, don't assume merged. | T28342 dropped on altar, T28344 exact 2 uncursed scrolls retrieved as u."
     },
     {
       "letter": "H",
@@ -2093,11 +2094,11 @@
       "notes": "D19(20,16) K clear pickup T27929, dip 4 ordinary clear into K T27934 'Interesting...', no aura, both unchanged. Safely bagged T27935–37."
     },
     {
-      "letter": "P",
+      "letter": null,
       "identity": "scroll of genocide",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "Actual exact selective acquisition D20 large box68,12 T28034 after four no-trap checks. Do NOT read blind/unknown BUC. At verified altar ascertain; blessed target L lich class, uncursed arch-lich, cursed preserve for later blessing. Source read.c to verify exact prompt/symbol. | T28142 exact stowed x BoH to protect from fire, retrieve at verified altar. | T28339 direct neutral altar menu and pickup uncursed. G4 next singular arch-lich."
+      "notes": "Actual exact selective acquisition D20 large box68,12 T28034 after four no-trap checks. Do NOT read blind/unknown BUC. At verified altar ascertain; blessed target L lich class, uncursed arch-lich, cursed preserve for later blessing. Source read.c to verify exact prompt/symbol. | T28142 exact stowed x BoH to protect from fire, retrieve at verified altar. | T28339 direct neutral altar menu and pickup uncursed. G4 next singular arch-lich. | T28340 Wiped out all arch-liches, consumed."
     },
     {
       "letter": "N",
@@ -2110,8 +2111,8 @@
       "letter": "Y",
       "identity": "wand of teleportation",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "D21 Xorn killed in wall26,7; exact farlook teleportation wand embedded in stone. Pickaxe excavated tile, reacquired Excalibur, rebagged pickaxe, actual Y pickup T28136. Xorn no observed zap, charges unknown, not guaranteed."
+      "buc": "uncursed",
+      "notes": "D21 Xorn killed in wall26,7; exact farlook teleportation wand embedded in stone. Pickaxe excavated tile, reacquired Excalibur, rebagged pickaxe, actual Y pickup T28136. Xorn no observed zap, charges unknown, not guaranteed. | T28343 altar, T28344 exact uncursed Y retrieved, charges unknown."
     },
     {
       "letter": null,
@@ -2140,6 +2141,13 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "T28339 exact neutral altar BUC and own selective pickup."
+    },
+    {
+      "letter": null,
+      "identity": "pair of riding boots",
+      "quantity": 1,
+      "buc": "cursed",
+      "notes": "T28341 black flash, T28342 recovered and bagged, do not wear."
     }
   ],
   "identified_items": [
@@ -3154,7 +3162,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "G4 preflight: exact uncursed P scroll of genocide retrieved from neutral Odin altar T28339, full191, sighted, natural dwarf, no Conf/Stun. Use P only after fresh actual status check; expect singular 'What monster do you want to genocide? [type name]' per NetHack3.6.7 read.c, type exact arch-lich; source monst.c confirms S_LICH G_GENO, not own role/race. Blessed class genocide not available; no holy water, neutral altar prayer unsafe; immediate removal of worst Castle siege threat outweighs indefinite delay. Do NOT type class L to singular prompt, cancel if unexpected. After verified genocide re-evaluate remaining master/other liches and Castle G7. J uncursed enchant armor, P exact, test riding boots and Y/E/u/Z BUC while here. No prayer, sacrifice or shop intrusion. Intrinsic invisibility and see invisible obtained from fresh stalker under worn invis cloak T28243 exact hidden message, stun cured with horn, w displacement fully restored T28245, n stowed T28246. Need mummy wrapping for shop access later. F reset T28191, next conservative test T28391+ if safe. Native save and validated checkpoint at boundary.",
+  "next_action": "Native save exact neutral Minetown altar55,17 T28344. Resume same character. Genocide P spent, all arch-liches erased, permanent invis/see invisible, core kit intact, u2 uncursed and Y uncursed unknown charges. J uncursed EA verify random worn armor target before use, no risk if each enchant≤3; improve AC. Remaining BUC candidates wooden ring, murky potions, other unknowns; verify actual inventory E status and retrieve if bagged (do not assume missing), don't pollute bag with d cancellation. Riding boots cursed, never wear until curse removed. F reset T28191, bounded safe test ≥28391. Need holy water/water crossing and Castle independent escape, master lich still serious. No prayer at neutral altar.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -6823,6 +6831,12 @@
       "observed_at": "2026-12-23T16:26:11.813Z",
       "turn": 28339,
       "summary": "Mines1 stalker corpse operation: removed w T28227, wore n T28228 actual 'Suddenly you cannot see yourself', fresh exact corpse40,15 confirmed T28229; consumed complete T28243 actual 'You feel hidden!' and @ restored; source eat.c sets permanent invis and see invisible if already Invis. Horn cured Stun exact 'You feel a bit steadier now'; n removed, w redonned T28245, n bagged T28246; full191 AC−7. Safe Mines1/Mines2 transit (floating eye, rabid rat and peaceful residents avoided, trap15,19 bypass). D7 Minetown altar55,17 reached full health, killed only hostile black naga hatchling T28332. Exact Odin neutral. P/J dropped individually, own selective pickup T28339 exact 'J - an uncursed scroll of enchant armor. P - an uncursed scroll of genocide.' No prayer/sacrifice. Preflight singular arch-lich genocide per read.c + monst.c, no Conf or Stun; not yet read."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T16:29:05.712Z",
+      "turn": 28344,
+      "summary": "T28340 exact Wiped out all arch-liches from P uncursed confirmed altar, singular prompt exact target. Full191. Riding boots black flash T28341 cursed, recovered/stowed. u2 and Y wand actual altar no flash and own retrieved T28344 exact uncursed. E drop attempted invalid object no effect; re-read actual inventory before relying, no phantom claims. Native S/y verified EU Ensslin Resume last save [nh367-hdf]."
     }
   ],
   "model_metadata": {
