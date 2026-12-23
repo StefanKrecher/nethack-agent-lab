@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 592,
+  "sequence": 593,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T01:48:37.332Z",
-  "checkpointed_at": "2026-12-23T01:48:37.332Z",
-  "base_revision": "30f2afc84bcfedfba4ecd7a1e87563091d832d6c",
+  "observed_at": "2026-12-23T01:49:17.486Z",
+  "checkpointed_at": "2026-12-23T01:49:17.486Z",
+  "base_revision": "cf9ae5218a7676cc10d7519b72de9ca4492a965f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Sokoban level 1",
-    "dungeon_level": 7,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 8,
     "max_dungeon_level": 21,
-    "turn": 22440,
-    "x": 38,
-    "y": 12
+    "turn": 22463,
+    "x": 64,
+    "y": 6
   },
   "stats": {
     "hp": 148,
@@ -1746,6 +1746,7 @@
     }
   ],
   "map_summary": [
+    "T22463 main D8 arrival at branch stair64,6, full HP. D7 base return via west then south y16 east x42 north y9/down38,10 verified. Two I glyphs x32,8 and x69,18 on main map; investigate actual threats, do not treat as safe floor. Downstairs x75,17. Sokoban branch now complete, reward duplicate BoH, 4482 gold stored.",
     "T22440 D7 Sokoban base arrival (38,12), full HP after D6 quivering blob avoidance via east room and y16; human zombie x25,13 identified and destroyed with one diagonal attack T22429. D6 down35,8 verified. D7 map shows no visible hostiles; known solved return path via around central wall to down38,10.",
     "T22398 D6 Sokoban second level arrival (47,10), full HP. D5 return along east room and y17 to down36,17 safe; both tame pets stayed D5 (dog x44 and kitten x48 on corridor y17 after bounded 11-turn wait). Warning b behind D5 wall at37,14, no pursuit. D6 b glyph x48,13 present, exact identity to check. Return via y16 to west room and down35,8.",
     "T22372 D5 Sokoban third level arrival (45,12), from top down27,5 exact burned ward. Both pet glyphs f(44,11),d(47,13) visible after confirmed adjacent tame identities T22371. Distant j(47,9) known previous spotted jelly but reverify; warning1 x40,9 behind wall. Known return down36,17 via row17 east. Top water nymph x28,11 and large dog x33,9 separately identified T22361, no pursuit observed on exit.",
@@ -2389,7 +2390,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Quest complete, Orb and Bell secured. Restore mobility, acquire MR/reflection and permanent levitation or other reliable water crossing, healing, and prepare for Medusa/Castle. Primary next: seek lawful altar holy water and/or lighter armor; finish Sokoban with refreshed monster and route assessment.",
-  "next_action": "Return via known solved D7 down38,10: west along row12 to x34, south to row16, east through armor tile x36,16 to east room, north via x42 route and west along row9 to down38,10. G3 gate check arrival before moving.",
+  "next_action": "Sokoban complete, return verified. Assess D8 two remembered invisible glyphs with towel/telepathy before traversal. Strategic next: seek resources in known unfinished D9 chest/shops or Minetown store, then planned Castle approach. G3 gate check arrival before moving.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -4900,6 +4901,12 @@
       "observed_at": "2026-12-23T01:48:37.332Z",
       "turn": 22440,
       "summary": "G1 identified and bypassed very slow quivering blob, isolated human zombie destroyed one hit at full HP, no damage. G3 exact : down35,8, arrival D7 x38,12 after pagination. CI before any further input."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T01:49:17.486Z",
+      "turn": 22463,
+      "summary": "G1 verified all D7 steps with no damage/hostile contact; G3 exact : down38,10 and arrival main D8 x64,6 after pagination. Safe exit confirmed. CI before any further input."
     }
   ],
   "model_metadata": {
