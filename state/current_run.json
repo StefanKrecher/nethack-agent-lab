@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 661,
+  "sequence": 662,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-23T04:40:36.657Z",
-  "checkpointed_at": "2026-12-23T04:40:36.657Z",
-  "base_revision": "020700d72ed9398cc6f88d524737a1a58d3b41c8",
+  "observed_at": "2026-12-23T04:44:07.895Z",
+  "checkpointed_at": "2026-12-23T04:44:07.895Z",
+  "base_revision": "794d4cd320e788ec44ccef0bcded736487bd7ad6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom / main",
     "dungeon_level": 8,
     "max_dungeon_level": 26,
-    "turn": 24299,
-    "x": 38,
-    "y": 16
+    "turn": 24328,
+    "x": 41,
+    "y": 18
   },
   "stats": {
     "hp": 64,
@@ -32,7 +32,7 @@
     "ac": -13,
     "xl": 16,
     "hunger": "normal",
-    "encumbrance": "unencumbered",
+    "encumbrance": "burdened",
     "gold": 0,
     "wisdom": 16,
     "strength": 25,
@@ -74,7 +74,8 @@
   ],
   "status_effects": [
     "Fly",
-    "temporary master mind flayer form, HD13; base XL16 HP191/191 immediately before transformation"
+    "temporary master mind flayer form, HD13; base XL16 HP191/191 before transformation",
+    "Burdened"
   ],
   "inventory": [
     {
@@ -1811,6 +1812,14 @@
       "quantity": 0,
       "buc": null,
       "notes": "T24296 from locked chest, S bagged T24298. Unknown BUC/identity."
+    },
+    {
+      "letter": "U",
+      "identity": "gray dragon scale mail",
+      "quantity": 1,
+      "buc": null,
+      "wear": null,
+      "notes": "T24328 exact throne wish input blessed greased +2 gray dragon scale mail, actual U greased gray dragon scale mail. BUC/enchantment not yet identified; source 3.6.7 objects.c ANTIMAGIC while worn, AC9, 40wt. Requested +2 cannot be inverted by negative luck in objnam.c, but may be 0; BUC blessing conditional luck. Must verify actual equipment."
     }
   ],
   "identified_items": [
@@ -2004,6 +2013,7 @@
     "potion of blindness (purple-red appearance; source-backed observed thrown potion causes Blind; not formal inventory identity)"
   ],
   "map_summary": [
+    "D8 throne room: first #sit T24302 out-of-place; goblin approached38,14, isolated killed T24306 min63. Bugbear emerged via second exit44,17, three shuriken thrown (2 hits) then killed T24314, one recovered at46,17 T24315 Q count verify. Dust vortex warning mindless, exact lantern identification, first sword hit plus ineffective tentacles, engulfed T24321 and T lantern went out; next sword attack destroyed T24322, horn restored sight T24323, lamp relit T24324 and full64. Second #sit out-of-place T24325, third T24326 curse voice and actual Blind not item curse (sit.c positive luck branch), 2 horn applications restored sight T24327; fourth/fifth out-of-place; sixth T24328 exact 'You may wish for an object'. G6 selected exact 'blessed greased +2 gray dragon scale mail' after source 3.6.7 objects.c ANTIMAGIC, 40wt AC9, objnam.c +2 cannot invert even if negative luck but actual BUC/enchantment not confirmed. Input verified full exact before Return. Actual U greased gray dragon scale mail, throne vanished, Burdened, HP64/64 AC−13 (not worn). No MR until actual equip. Both doorways38,14 and44,17 mapped, room no nearby threats.",
     "Main D8 nearby ring47,6 exact old uncursed adornment+1, 48,6 crude dagger ignored. q scout verified lizard36,12, goblin43,13, hobgoblin67,14, rock piercer56,17, bugbear69,18, peaceful unicorn15,3; q off. Combat boots R acquired T24283 from42,9, bagged along with E oilskin to restore normal load. T lantern on T24286; exact lizard40,9 killed T24289 sword/tentacles no damage, corpse left. Route 40,9→39,10→38,11→37,12→37,13→38,14→38,16 isolated throne room; goblin44,13 far, avoid. Chest38,16 #untrap self exact negative T24295, I key unlock T24296, contents 665 gold / light scroll / wooden ring / white and three brown-yellow gems. Gold+ring selected, 736 total loose→bag, S wooden ring & C dagger stowed, exact unencumbered T24299, 5218 bagged by arithmetic. All other chest contents left. Actual throne41,18 intact, room clear and dry, sole exit38,14, D uncursed teleport+p control ready.",
     "Main D7 verified north corridor x23,5→25,5→27,6→33,6→37,5→60,5→61,6 boulder bypass→65,5→down69,6. Distant warning1 isolated south-west, avoided. Main D8 x44,7 T24277 full64, old I32,8/I69,18 and warning1 x37,12. Actual throne glyph ~41,18 visible on old map, verify exact. Ring/tool nearby eastern room exit inspect first. No Castle advance.",
     "Main D6 x46,16→47,15→46,14→45,8. Peaceful housecat identified behind, avoided. Lichen F44,7 exact, killed one Excalibur strike T24222, y lichen corpse recovered T24224 (nonrotting food). Cleared route x44,7→31,5→door30,5→29,5→down22,7. D7 x23,5 T24243 exact durable Elbereth, distant warning1 x21,12 behind wall; no adjacent threat.",
@@ -2722,7 +2732,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Obtain magic resistance/reflection and statue tool before returning to D26; master lich makes current route unacceptable",
-  "next_action": "G6 verified source sit.c: on throne 1/39 wish/genocide (luck contingent), 1/3 vanish, negative possible max30 direct damage, 1..10 courtmon summons, curse/blind/confusion/teleport. Source mkroom.c + dungeon.c depth8 means courtmon random ≤82 (max centaurs, no trolls/giants/dragons), barring alternative random generation from extinct class; G2/G5 full64/64 AC−13, Orb half damage, D teleport with p right and normal level, horn, all gold bagged (take_gold inventory only), exact clear dry room and retreat38,14. Move toward throne with fresh checks, verify terrain and no threats, use one #sit and immediately reassess; no repeat if adverse or lack of HP/escape. Wish priority blessed greased +2 gray dragon scale mail or blessed fireproof +2 cloak of magic resistance; choose source-backed high-value MR vs reflection. If genocide, master lich (not self) or lich class only if prompt explicitly supports class. No blind input.",
+  "next_action": "Equip U safely in cleared D8 throne room. G6 evaluate worst-case cursed mail (still intrinsic MR while worn; cannot remove without curse management, acceptable durable keeper; +2 requested cannot invert, actual +0/+2 uncertain). First verify current armor/BUC and remove w cloak then r mithril; don U and restore w promptly while clear. Stow unworn r in x to reduce burden. Verify exact inventory/AC and MR via source/game attributes if possible, don't claim reflection. No risk-test harmful spell. Then pursue reflection/Perseus tool, Castle plan after readiness.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -5647,6 +5657,12 @@
       "observed_at": "2026-12-23T04:40:36.657Z",
       "turn": 24299,
       "summary": "G2 exact lizard isolated killed T24289 no damage, G4 R combat boots and S wooden ring bagged without wearing. G6 chest exact trap check on tile, key unlock, 665 gold, no trap triggered. Total 5218 bagged, $0, unencumbered. D8 throne room38,16 full64/64, no visible nearby threat, T lit. Source-backed throne decision and failure responses documented pre-use. CI before any throne action."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-23T04:44:07.895Z",
+      "turn": 24328,
+      "summary": "G6 successful wish from intact D8 throne after six controlled sits, each verified. Curse event caused Blind only per source positive-Luck branch, two h applications cured. Dust vortex engulf and horn cure handled with no harm. Exact wish text verified before submission; actual U greased gray dragon scale mail, throne vanished, full HP64/64 Pw51/51 AC−13, Burdened. MR not yet active. Source objects.c and objnam.c verified. No further turn until green CI."
     }
   ],
   "model_metadata": {
