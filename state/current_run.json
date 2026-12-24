@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 954,
+  "sequence": 955,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T04:49:25.054Z",
-  "checkpointed_at": "2026-12-24T04:49:25.054Z",
-  "base_revision": "7756c56111075556b424161db6f91ac7861f3bab",
+  "observed_at": "2026-12-24T04:55:05.410Z",
+  "checkpointed_at": "2026-12-24T04:55:05.410Z",
+  "base_revision": "4d703b4a80bc6ec8e7251e033c227a710c544f61",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 46,
     "max_dungeon_level": 46,
-    "turn": 34352,
-    "x": 28,
-    "y": 20
+    "turn": 34421,
+    "x": 32,
+    "y": 12
   },
   "stats": {
     "hp": 199,
@@ -2632,7 +2632,7 @@
       "quantity": 1,
       "buc": "unknown",
       "location": "inventory",
-      "notes": "T33243 pickup D41 62,20, unlit, fuel unknown; use when fresh w burns out, reserve 12 fresh candles. | T33366 applied and exact 'Your lamp is now on'; exterior lit, fuel duration unknown. | T33498 direct inventory lit, after fire trap; still actual sole light. | T34253 and T34303 flickers, still lit as of T34352 (observed visibility), fuel low; w single spare ready."
+      "notes": "T33243 pickup D41 62,20, unlit, fuel unknown; use when fresh w burns out, reserve 12 fresh candles. | T33366 applied and exact 'Your lamp is now on'; exterior lit, fuel duration unknown. | T33498 direct inventory lit, after fire trap; still actual sole light. | T34253 and T34303 flickers, still lit as of T34352 (observed visibility), fuel low; w single spare ready. | T34354 flickers considerably, T34378 about to go out, T34403 exact 'Your oil lamp has gone out.' Empty, no reliance."
     },
     {
       "letter": "c",
@@ -2669,7 +2669,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": null,
-      "notes": "T34303 extracted exactly one from observed bag stacks 2+10; 11 bagged fresh, >=7 reserved. w unlit, use only once lamp goes out. No candles attached to Candelabrum."
+      "notes": "T34303 extracted exactly one from observed bag stacks 2+10; 11 bagged fresh, >=7 reserved. w unlit, use only once lamp goes out. No candles attached to Candelabrum. | T34378 apply w, explicit n to 'Attach your candle to your candelabrum?', exact flame burns brightly. Lit separately, no invocation candles attached. Fuel unknown."
     }
   ],
   "identified_items": [
@@ -3404,7 +3404,8 @@
     "D46 up26,4 discovered via arrival18,6 W2 N2 E4 dead end; back W4 S2 E4 S4 E4 S2 E4 to28,12 N2, dug wall28,9, N6 to28,4 W2 actual ':' staircase up. T34187 up → actual D45 down68,7 verified ':'. D45 bottom-up strategy successful. D45 current golem glyph69,6 adjacent; avoid until threat identified, determine exact route up15,8. D46 reverse stair valid at26,4. Full199 HP, free action right, Lev left.",
     "D45 down68,7 now directly linked to north perimeter68,4 by opening wall68,5. Verified dry traversal68,4 S3 to actual down68,7. Alternate down68,7 SW67,8 W66,8 N4 to66,4 through opened wall66,7; stone golem avoided with no attack. Lev removed only on actual dry stair, descent verified D46 up26,4, W restored. Return D46 up26,4→D45 down68,7→N3 to68,4→known northwest perimeter zigzag to D45 up15,8. Avoid known traps.",
     "D46 north-west area from up26,4 west to22,4, cut21,4 to16,4. Cut15,6 but baby long worm blocked, bypass rather than attack. D46 from20,6 S4 E4 S2 W2 S2 to22,14; cut22,15, S2 to22,16; hell hounds and U pursued, withdrew W to18,16 N2 to18,14; attempted cut18,13 interrupted, sword restored. U killed SE; escaped via19,15 NE20,14 N2 to20,12 W6→14,12 N2→14,10. Lamp flicker T34253, no explicit gone out yet. Known paths and traps actual; no ordinary down/vibrating square yet.",
-    "D46 west route from14,10 W6 to8,10, fire trap9,10 (Lev not immunity, no HP damage); 8,10 S2 to8,12 cut8,13, S4 to8,16 W2 S2→6,18, boulder5,18 broken, W4 to2,18 S2→2,20 E12→14,20. Minotaur14,17 approached, withdrew to7,20, exact death ray u killed minotaur14,20. c digging opened east15,20, traversed to22,20, c opened23,20, east to28,20 full HP. R and elf/hound group behind, avoid contact, no clear down yet. South route established from2 to28 y20."
+    "D46 west route from14,10 W6 to8,10, fire trap9,10 (Lev not immunity, no HP damage); 8,10 S2 to8,12 cut8,13, S4 to8,16 W2 S2→6,18, boulder5,18 broken, W4 to2,18 S2→2,20 E12→14,20. Minotaur14,17 approached, withdrew to7,20, exact death ray u killed minotaur14,20. c digging opened east15,20, traversed to22,20, c opened23,20, east to28,20 full HP. R and elf/hound group behind, avoid contact, no clear down yet. South route established from2 to28 y20.",
+    "D46 south route from28,20 cut29,20 then E4 to32,20 cut33,20 E11→43,20 boulder44,20 broken E5→48,20 N2→48,18 E4→52,18 S2→52,20 E2→54,20 N4→54,16 E2 N2 W2 N2→54,12 W2→52,12 cut51,12; W2 to50,12 cut49,12, Green-elf attacked and defeated. W2→48,12 N2 W2→46,10 N2→46,8, unknown aluminum wand47,8 not picked because Lev. #terrain T34399 showed only up26,4; no known down. Cut45,8 W4→42,8, vrock pursued, abandoned interrupted cut41,8; S2 W4→38,10 S2→38,12 (ordinary dry maze, no tower or vibration); cut37,12 W4→34,12, S4 W2 N2→32,14 cut32,13 N2→32,12. This reconnects D46 known up26,4 via32,12 W4 to28,12 N8 to28,4 W2. D46 areas still unexplored: north-west x2–14 y4–8, north-central x32–44 y4–6, northeast and east x56–76, center x34–46 y14–18. D46 likely ordinary maze; exact deepest level unknown."
   ],
   "known_risks": [
     "D29 trapdoor at62,14 actual fell two levels. D31 new unknown room arrival, G3/G7 no verified route. Adopt W Lev for uncharted grounded Gehennom routes where available, while retaining free action; remove only on known safe squares for stairs or grounded tasks.",
@@ -3792,7 +3793,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Prepare for Wizard of Yendor and Book of the Dead, locate Wizard's Tower and invocation site; Candelabrum/Bell/candles acquired. Preserve core protections and secure safe recovery and return routes.",
-  "next_action": "D46 x28,20 full HP, safe current, several enemies behind beyond adjacency; map east along south periphery using verified dry opening/alternate, avoid drain R. u death third observed live charge, c digging fifth, unknown remaining, preserve. Lamp low, w one spare exterior and 11 reserved bagged. Find actual down/vibrating square; portal/Book still missing.",
+  "next_action": "Resume exact native save T34421 D46 x32,12 full HP, normal hunger, Lev left W t right, lit separate w candle and 11 untouched bagged candles, empty lamp r. No down in T34399 #terrain, central38,12 ordinary maze. Prioritize NE/east and NW unexplored regions rather than repeated loops, confirm actual down or vibrating square. If needed and cooldown elapsed, evaluate positive controlled next level only after proving existence (do not guess Sanctum or negative). True portal could be D43/D44 centers not yet inspected; Book missing. Minotaur killed, R/elf/dog groups bypassed, vrock/demons possibly nearby; warning5 last behind wall28,11, re-observe. D46 up26,4 connected by known dry route from32,12 W4 N8 W2. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8475,6 +8476,12 @@
       "observed_at": "2026-12-24T04:49:25.054Z",
       "turn": 34352,
       "summary": "T34303 oil lamp flicker, direct BoH tools showed 2+10 candles; extracted exactly one w, 11 bagged, no attachment. T34305 fire trap9,10 no injury. y slime mold consumed T34306, rotten meal blind cured h, hunger restored. T34328 minotaur farlook14,17; avoided melee, moved west until straight east ray from7,20, u death exact 'You kill the minotaur!' T34334, no HP loss. Reflection direct against fire. T34339/T34347 c opened wall15,20 and23,20, safely escaped group. T34352 x28,20 HP199/199 PW55/55 AC−15 XL17 Lev, no adjacent foe. No ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T04:55:05.410Z",
+      "turn": 34421,
+      "summary": "T34354–34367 native wall openings29/33 row20, boulder44,20 removed, all sword restored. D46 east loop opened walls51/49 row12, hostile Green-elf defeated no damage. T34378 single w candle lit separately, refused attachment; r lamp exact out T34403. Terrain T34399 only upstairs26,4. D46 center38,12 ordinary maze, no vibration. Vrock identified, avoided by south-west route. T34414 last y mold eaten normal hunger. New cut32,13 reconnects center with known west. T34421 x32,12 full199 HP PW55/55 AC−15 XL17 Lev, no adjacent threat, S exact confirmation y, signed EU launcher Resume last save nh367-hdf verified. No ascension."
     }
   ],
   "model_metadata": {
