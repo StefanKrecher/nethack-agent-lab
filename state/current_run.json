@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1082,
+  "sequence": 1083,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T16:38:32.735Z",
-  "checkpointed_at": "2026-12-24T16:38:32.735Z",
-  "base_revision": "458f4088931fb040e25efee418ce431b0d2d5497",
+  "observed_at": "2026-12-24T16:44:13.378Z",
+  "checkpointed_at": "2026-12-24T16:44:13.378Z",
+  "base_revision": "a04c0038b3ef2eaaac3024b6d9faed133c84397b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 1,
-    "turn": 1,
-    "x": 62,
-    "y": 17
+    "turn": 150,
+    "x": 67,
+    "y": 5
   },
   "stats": {
     "hp": 18,
@@ -42,12 +42,10 @@
     "intelligence": 8
   },
   "confirmed_protections": [
-    "Valkyrie innate cold resistance per NetHack 3.6.7; actual effect not yet observed in this run.",
+    "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed in run.",
     "Uncursed +3 small shield worn, AC6."
   ],
-  "hypotheses": [
-    "f near63/64,16 likely pet kitten; F adjacent63,17 unknown fungus, identify before contact. Do not copy previous-run random appearance or maps."
-  ],
+  "hypotheses": [],
   "status_effects": [],
   "inventory": [
     {
@@ -79,20 +77,28 @@
       "identity": "food ration",
       "buc": "uncursed",
       "quantity": 1
+    },
+    {
+      "letter": "e",
+      "identity": "cram ration",
+      "quantity": 1,
+      "buc": "unknown"
     }
   ],
   "identified_items": [],
   "map_summary": [
-    "D1 start room x58–64,y15–17, up/down stairs not yet confirmed, open door west57,16 and east65,16, fountain61,15, hero62,17, adjacent F63,17, f64,16. Map actual screen, no earlier-run memory."
+    "D1 starting room x58–64,y15–17: up62,17 confirmed glyph, fountain61,15, west door57,16 unvisited, east65,16 explored. Cram ration63,16 acquired e.",
+    "D1 east corridor x66,16→66,14→67,14→67,13→66,13→67,12→68,12→68,11 west y11 to56,11; boulders55,11 and57,12 bypass via55,12→54,12, ward54,12 eroded later, newts/grid bug killed. West x53,12→53,11 west to48,11→49,10→50,10→51,9 second room.",
+    "D1 second room x51..65 y6..9, fountain56,7 left; clear. East exit66,6→67,6→67,5, visible eastern room around x70..75 y5 gold, no visible hostile. Up62,17; down not yet seen. Kitten last64,7 before passage."
   ],
   "known_risks": [
-    "Early-game HP18, AC6; unknown adjacent F, pet f unverified; poison resistance absent. Do not engage UNKNOWN, identify by farlook, avoid fountain until deliberate safe Excalibur preparation at XL5."
+    "Newt inflicted repeated minor hits; HP11 at T38/52, recovered by verified ward+search until HP16 T120 and now 18. Do not ignore cumulative low-level damage. HP18 AC6, no poison resistance. Keep pet and avoid ranged/fast foes."
   ],
   "escape_options": [
-    "No verified usable emergency consumable yet. Early prayer conditional, track actual prayer history from new run; full moon startup observed."
+    "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "T1 D1 x62,17. Farlook adjacent F and f, then identify starting stairs and explore safe rooms. Do not attack pet or non-hostile fungus; avoid early fountain use. No prior-run item identity or map carried over. Ensure food, armor, ranged strategy and prayer track.",
+  "next_action": "D1 x67,5 T150 full18/18. Continue east x68,5 corridor and inspect room visible gold and possible stairs, avoid unknown threats; healthy early exploration. No fountain dip unless lawful XL5 with identified ordinary long sword and retreat. Keep checks concise and maintain charge/BUC and food ledger.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -100,6 +106,12 @@
       "observed_at": "2026-12-24T16:38:32.735Z",
       "turn": 1,
       "summary": "Attempt24 death public dumplog and final archive/report validated, launcher no save. p [nh367-hdf] new game, startup version3.6.7-1, n random, v Valkyrie, d dwarf, forced female lawful, y verified. T1 hero62,17 HP18/18 Pw1/1 AC6 XL1 St18 Dx13 Co19 In8 Wi8 Ch9, full moon. Exact inventory a +1 long sword wielded, b+0 dagger alternate, c uncursed +3 small shield worn, d uncursed food ration. F east, f NE; unknown. No gameplay action after character generation."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T16:44:13.378Z",
+      "turn": 150,
+      "summary": "F at63,17 lichen killed, no corpse; f tame kitten confirmed. e cram ration acquired T5. Up62,17 revealed. Newt at57,11 killed; second newt at53,12 missed repeatedly and reduced HP to11, killed T38; grid bug repelled then hit and killed T52. Verified Elbereth and controlled rest/search until HP16 T120. No hunger or prayer. Second room clear, fountain56,7 avoided, full HP18 T150 x67,5."
     }
   ],
   "model_metadata": {
