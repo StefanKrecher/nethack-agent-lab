@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1151,
+  "sequence": 1152,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T20:22:40.369Z",
-  "checkpointed_at": "2026-12-24T20:22:40.369Z",
-  "base_revision": "ad01e30bd3ef7218a14a95ccf81103c832337d7d",
+  "observed_at": "2026-12-24T20:25:21.349Z",
+  "checkpointed_at": "2026-12-24T20:25:21.349Z",
+  "base_revision": "9c1142f5dec1ee53e9d63cd5a1d104322bc3e72f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 4,
     "max_dungeon_level": 7,
-    "turn": 4626,
-    "x": 36,
-    "y": 17
+    "turn": 4773,
+    "x": 33,
+    "y": 9
   },
   "stats": {
     "hp": 66,
@@ -288,6 +288,19 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "T4346 rotten food caused brief unconsciousness; now conscious/normal. Partly eaten ration confirmed in inventory T4356; avoid further use unless safe."
+    },
+    {
+      "letter": "J",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": "unknown"
+    },
+    {
+      "letter": "K",
+      "identity": "steel ring",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Sokoban3a x34,14 T4639; no wear."
     }
   ],
   "identified_items": [
@@ -361,7 +374,8 @@
     "Sokoban2b T4267 index423/654, 11/15 holes filled (P,H,G since previous CP). Current relative2,4 abs26,10, remaining boulders (3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(6,7),(6,9), holes x23..26 y10. T4207 iridium wand f acquired, unknown BUC/charges/identity. T4127 little dog blocked corridor; wait one and reverify, no boulder changes. Pet actively carrying and dropping food/tins; pet not currently visible, reclassify on reappearance. No injury, full66. Remaining groups N/A/Q/I; N not yet pushed. Continue exact validated plan index423. No potion/scroll/wand tests in Sokoban.",
     "Sokoban2b T4414 plan index551/654, 13/15 holes filled (N,A since last CP). Current p(10,10) abs34,16, remaining boulders relative (4,2),(6,2),(7,2),(8,2),(3,6),(6,7),(6,9); remaining holes (25,10),(26,10). N and A each briefly blocked by hidden pet; after explicitly verifying pet moved to visible position, remembered I marker at push destination treated as stale with a single verified retry; both successful no extra pushes. Horse appeared T4312, moved toward hero and dog blocked corridor; source dog.c dogfood allows slime mold for herbivores, safe swap with tame dog T4318, threw slime mold T4319 and verified 'tame horse' farlook. Two pets currently horse34,15 and little dog42,16. T4345 hungry, ate l food but rotten, briefly lost consciousness; recovered T4352 without damage; ate one uncursed e cram by T4356. Inventory verified: e one, l one whole, F partly eaten ration, u one slime mold, t one tripe. Full66 HP, no status effects.",
     "Sokoban2b T4560 plan 654/654, all 15 holes filled, 5 spare boulders (4,2),(6,2),(7,2),(8,2),(3,6), Ctrl+O both D6 and D5 'Solved.' Q temporarily blocked by invisible remembered pet marker at30,14; repeated observation, two bounded failed checks then 29-turn safe detour north and return changed pet position, verified legal push T4470; no destroyed boulders or luck penalties. Another hidden marker cleared after visible horse moved. Large cat beyond final hole51,16, tamed using last tripe T4497, actual farlook 'tame large cat'; tame horse47,16 and little dog48,16 visible T4560; cat not visible (no loss message). Final fill T4560, current49,16, full66. Locked door at51,15 leads north to upstairs47,10; verify trap and key use, no need to enter any holes. Goal third Sokoban layer.",
-    "After 2b solved, door51,15 trap checked, key i unlocked T4564, opened T4565. Several monsters present; stayed on corridor51,16 for single-file melee, destroyed gnome mummy and straw golem, 4 rothes and gnome zombie; HP min58/66, all recovered by arrival. Observed transformations in room ('ettin mummy turns into a gnome zombie') cause unknown, avoided locations x50/51,y13 where observed; no harm. Tame dog ate rothe corpses, joined hero on up47,10 T4625, verified farlook. Horse and large cat not observed after room fight; exact fate unknown, no direct death evidence. Ascended T4626 to Sokoban level4, x36,17, dog x36,16 adjacent. 3a map offset x30,y6 visual initial; holes partially masked by food glyphs. No pushes. Full66 HP AC−5 XL6 XP586."
+    "After 2b solved, door51,15 trap checked, key i unlocked T4564, opened T4565. Several monsters present; stayed on corridor51,16 for single-file melee, destroyed gnome mummy and straw golem, 4 rothes and gnome zombie; HP min58/66, all recovered by arrival. Observed transformations in room ('ettin mummy turns into a gnome zombie') cause unknown, avoided locations x50/51,y13 where observed; no harm. Tame dog ate rothe corpses, joined hero on up47,10 T4625, verified farlook. Horse and large cat not observed after room fight; exact fate unknown, no direct death evidence. Ascended T4626 to Sokoban level4, x36,17, dog x36,16 adjacent. 3a map offset x30,y6 visual initial; holes partially masked by food glyphs. No pushes. Full66 HP AC−5 XL6 XP586.",
+    "Sokoban3a matches official dat/sokoban.des soko2-2 (offset30,6) and Wiki Level3a solution; 16 boulders/11 holes. Independently simulated 149 pushes +243 cardinal walks =392 actions, 5 spare. Initial hole glyphs at relative(11,11),(13,11),(16,11) masked by % food; source explicitly holes, retained as blocked until actual fill. T4773 plan index145/392, first five fills P,N,L,O,K verified. Remaining boulder coordinates relative (4,2),(4,3),(5,3),(7,3),(8,3),(2,4),(3,4),(5,5),(6,6),(9,6),(7,7), remaining holes x12..17,y11. Hero relative(3,3) abs33,9, G at(3,4). T4773 attempted down push blocked by unseen monster, I at(3,5) abs33,11; likely dog but must verify before retry. No movement or extra turn yet; screen may have settled on next read. J food ration T4629 and K steel ring T4639 acquired, no encumbrance. Current full66 HP, no status effects."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -379,7 +393,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Sokoban3a at x36,17, dog adjacent, full66. Verify 3.6.7 source map soko2-2 or soko2-1 exact boulder/holes, items may mask holes; don't step onto any hidden scripted hole. Independently simulate verified Wiki solution. Keep dog safe; no unchecked pushes. Two preceding levels solved.",
+  "next_action": "Sokoban3a plan index145/392, 5/11 holes. First resolve hidden blocker I33,11 behind G boulder33,10. Verify tame dog moved to visible position or use safe detour/no-attack marker clearing; no blind retry. Once verified continue full 3a solution G,F,M,J,I,H,A,C. Masked scripted holes remain blocked until actual fill. Full66 HP and stable food.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -801,6 +815,12 @@
       "observed_at": "2026-12-24T20:22:40.369Z",
       "turn": 4626,
       "summary": "2b door checked/unlocked/opened, dealt with multiple hostiles individually at choke, min58 HP, rested for tame dog and recovered. Peaceful gnome king intentionally avoided. Dog confirmed and traveled to 3a D4 x36,17 T4626, full66/66 Pw11 AC−5 XL6 XP586. Other pets not currently observed, no claims of fate. No puzzle moves yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T20:25:21.349Z",
+      "turn": 4773,
+      "summary": "147 turns since entry. 145/392 checked steps, five holes filled, 11 remaining boulders and six holes. Food ration and steel ring acquired. Last planned G push blocked by unseen monster indicator I33,11, exact puzzle unchanged. HP66/66 Pw11 AC−5 XL6 XP586, current33,9."
     }
   ],
   "model_metadata": {
