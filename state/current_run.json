@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1084,
+  "sequence": 1085,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T16:49:34.213Z",
-  "checkpointed_at": "2026-12-24T16:49:34.213Z",
-  "base_revision": "3d86a99e0a8c603fdf762e696f3b506ab90d2931",
+  "observed_at": "2026-12-24T16:54:54.843Z",
+  "checkpointed_at": "2026-12-24T16:54:54.843Z",
+  "base_revision": "06fe4e8fcb9f254c75f99aabd72fee490015e654",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 1,
-    "turn": 300,
-    "x": 11,
+    "turn": 421,
+    "x": 39,
     "y": 5
   },
   "stats": {
@@ -98,6 +98,12 @@
       "quantity": 1,
       "wear": "worn",
       "notes": "AC6→−1 confirmed, no encumbrance. Safe test with known armor type, BUC unknown; plate major survival benefit, manageable curse risk; no claim uncursed. Pet and no observed enemy at dress."
+    },
+    {
+      "letter": "h",
+      "identity": "orcish dagger",
+      "quantity": 1,
+      "buc": "unknown"
     }
   ],
   "identified_items": [],
@@ -106,7 +112,8 @@
     "D1 east corridor x66,16→66,14→67,14→67,13→66,13→67,12→68,12→68,11 west y11 to56,11; boulders55,11 and57,12 bypass via55,12→54,12, ward54,12 eroded later, newts/grid bug killed. West x53,12→53,11 west to48,11→49,10→50,10→51,9 second room.",
     "D1 second room x51..65 y6..9, fountain56,7 left; clear. East exit66,6→67,6→67,5, visible eastern room around x70..75 y5 gold, no visible hostile. Up62,17; down not yet seen. Kitten last64,7 before passage.",
     "D1 eastern room x72..74,y4..9 via corridor67,5→71,5; 5 gold72,5 acquired, 2 slime molds72,6 acquired. Plaid spellbook73,6 left, open west door71,7 links x67,7. No stairs.",
-    "D1 from second room51,9 west y9 to43,9→42,10→42,11 west y11 to31,11→30,12→28,12 door27,12 open into x22..26 y12..16. Plate mail22,14 acquired/worn T235. Jackals killed by pet; rested to HP15, grid bug killed T266. West exit21,12 to20,12 corridor north x20,y9..12→x18,9→x18,y5..8→x16,5. Secret door15,5 found T285, untrap negative, locked, kicked open T287. Western room x7..14 y4..9 fountain8,9, no stairs. Current x11,5 full18,T300. Unexplored south branch from20,13 via19,13 and visible south room around16,18. Start room west exit57,16 also unvisited."
+    "D1 from second room51,9 west y9 to43,9→42,10→42,11 west y11 to31,11→30,12→28,12 door27,12 open into x22..26 y12..16. Plate mail22,14 acquired/worn T235. Jackals killed by pet; rested to HP15, grid bug killed T266. West exit21,12 to20,12 corridor north x20,y9..12→x18,9→x18,y5..8→x16,5. Secret door15,5 found T285, untrap negative, locked, kicked open T287. Western room x7..14 y4..9 fountain8,9, no stairs. Current x11,5 full18,T300. Unexplored south branch from20,13 via19,13 and visible south room around16,18. Start room west exit57,16 also unvisited.",
+    "D1 southwest room x13..15,y16..18 and east plate-room corridor to33,18 dead end explored, no stairs. Goblin T355 killed unharmed, pet ate corpse, acquired orcish dagger T367. North route from x31,12→32,11 east to42,11→42,10→43,9→46,9→46,8→45,7→44,6→44,5→43,5 new room x39..42,y4..6. Down39,5 confirmed, hero standing there at T421. West door38,4 closed; pet last x49,9. Other safe routes from x49,6 to eastern room known."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities."
@@ -115,7 +122,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D1 x11,5 T300 HP18 AC−1; return via east door15,5 path x18,5 south→x18,9→20,9 south x20,13 and explore southern branch toward visible room near16,18, or starting-room western branch. Downstairs not yet located. Food enough (d/e/f), no prayer, tame kitten nearby.",
+  "next_action": "D1 down at39,5, T421 HP18 AC−1 XL1 +1 long sword, food and pet; G3 early descent justified after extensive D1 exploration. Prefer pet nearby before descend, then inspect D2 arrival, stairs, immediate threats. No verified escape yet (prayer conditional).",
   "pending_prompt": null,
   "evidence": [
     {
@@ -135,6 +142,12 @@
       "observed_at": "2026-12-24T16:49:34.213Z",
       "turn": 300,
       "summary": "T156 5 gold, T160 2 slime molds f secured. T219 known plate mail g, pet test inconclusive; after jackal attack HP13 and no near foe after pet killed it, controlled safe wear T235 AC−1 (G4 relevant identity known, BUC unresolved/manageable, immediate AC benefit; not assuming uncursed). Recovered full by T300. Hidden door T285, no traps, locked, kick opened T287. Western room no stair."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T16:54:54.843Z",
+      "turn": 421,
+      "summary": "Goblin identified and killed in controlled melee no damage; obtained dagger. D1 found down glyph x39,5, arrived full18 unencumbered T421, no hunger or prayer."
     }
   ],
   "model_metadata": {
