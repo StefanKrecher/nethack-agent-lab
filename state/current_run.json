@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1107,
+  "sequence": 1108,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T17:47:58.039Z",
-  "checkpointed_at": "2026-12-24T17:47:58.039Z",
-  "base_revision": "b4328f2156978fd79d332bbac56e7c985d38dd14",
+  "observed_at": "2026-12-24T17:55:24.834Z",
+  "checkpointed_at": "2026-12-24T17:55:24.834Z",
+  "base_revision": "8f9cef75cd1c47b0fa5f0cf6caba218a5135e834",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,20 +20,20 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 5,
-    "turn": 1549,
-    "x": 37,
+    "turn": 1699,
+    "x": 67,
     "y": 13
   },
   "stats": {
-    "hp": 37,
-    "hp_max": 37,
-    "power": 3,
-    "power_max": 3,
+    "hp": 45,
+    "hp_max": 45,
+    "power": 6,
+    "power_max": 6,
     "ac": -4,
-    "xl": 3,
+    "xl": 4,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 106,
+    "gold": 125,
     "wisdom": 8,
     "strength": 18,
     "dexterity": 14,
@@ -147,19 +147,38 @@
       "enchantment": 0,
       "quantity": 1,
       "buc": "noncursed known from prior inventory display",
-      "wear": "quivered/at ready"
+      "wear": "not wielded"
     },
     {
       "letter": "h",
       "identity": "orcish dagger",
       "quantity": 1,
-      "buc": "uncursed"
+      "buc": "uncursed",
+      "wear": "quivered/at ready"
     },
     {
       "letter": "o",
       "identity": "orcish dagger",
       "quantity": 1,
       "buc": "blessed"
+    },
+    {
+      "letter": "r",
+      "identity": "food ration",
+      "buc": "unknown",
+      "quantity": 3
+    },
+    {
+      "letter": "s",
+      "identity": "scroll labeled ELBIB YLOH",
+      "buc": "unknown",
+      "quantity": 1
+    },
+    {
+      "letter": "t",
+      "identity": "black gem",
+      "buc": "unknown",
+      "quantity": 2
     }
   ],
   "identified_items": [],
@@ -187,7 +206,8 @@
     "Main D4 NE room x74..76,y3..5 via71,4 east, no stair/items. Went back x70,4→70,7→69,9→68,10→68,15→67,15 door; large southeast room west exit51,16→44,16, diagonal toward43,15 failed 'carrying too much to get through' despite unencumbered; chose safe detour rather than abandoning gear. Returned via63,13→63,12 west to57,11→56,10→53,10→53,9→53,3→52,3→51,3→51,5 west49,5 south49,9→47,9→47,10→43,10 south43,15 (other side squeeze), crossed central room via42,15→38,15→38,12→34,12. Branch33,12→33,10→31,10→31,8→29,8 north29,5 into room x20..27 y5..10. DOWN24,7 confirmed glyph (not x25); room west wall19, adjacent to unexplored dead-end20,12 corridor and old altar route18,5..12. Floating eye observed x27,8 T1452, repeated ranged throws h,b,o, h retrieved then thrown again, all three currently on ground (pet moved b/o). Pet killed eye and ate corpse T1467 (no hero telepathy). Hero x26,5 over +0 dagger b; other daggers visible x27,5 and27,6; verify identities on pickup. Pet nearby x26,7; no known other hostile.",
     "D4 all 3 thrown daggers recovered T1468/1470/1472 (b +0 ready, h uncursed, o blessed). D4 down24,7 reached T1475, tame kitten adjacent. Main D5 T1476 arrived up3,5 in northwest small room x2..5,y3..5; 25 gold underfoot not yet picked, tame kitten2,4 killed gnome on arrival. No other visible hostile. Up3,5 guaranteed retreat.",
     "D5 up3,5 gold25 picked; room x2..4 y3..5, east corridor5,5→8,5 south8,8 east10,8→11,9 room x12..22,y7..10, statue red mold13,7 harmless, gold25 at14,10, fountain21,10 left. East exit23,10→27,10→28,11 east to34,11, kobold shaman identified and one-shot T1512. South branch35,12→41,12 east blocked by boulder42,12; back37,12→37,14 hunger T1526, consumed uncursed food l by T1532. South37,15 west open door36,15, small room x33..35,y15..17, boulder33,15 and gecko corpse35,15 with gold25. T1535 stepped west from36,15 onto previously hidden rolling-boulder trap35,15; boulder missed, no injury. Terminal transient stale T1534 during animation, comma opened menu at T1535, then selected only gold T1536; no corpse. Hero x35,15 at full37, fountain35,16. Avoid trap tile and boulder path; verify visible trap once off it. Safe retreat east36,15 then37,15 toward up route. Other branch35,10 not investigated.",
-    "D5 rolling boulder initially ended at37,15, blocked only visible doorway exit. At36,15 farlook confirmed boulder37,15 and stone38,15; ordinary push failed T1537. Official NetHack 3.6.7 src/trap.c launch_obj explicitly checks both launch endpoints and swaps them if needed; rolling hits use dmgval; src/objects.c boulder max die20. No wand/pickaxe, no nearby hostile, HP37 and AC−4, abandoning gear to squeeze would lose critical protection. Controlled attempt at trap35,15 T1538 avoided trigger, sit T1539 sat on corpse, stepped off34,15 then deliberately retriggered once T1541: boulder missed and relocated33,15, freed37,15. Confirmed actual animation settled and exact positions; exited via36,15→37,15→37,13 T1549, pet alive. No further trap attempts. Avoid this room and both trap endpoints. Fountain35,16 not safe to use because known trap corridor."
+    "D5 rolling boulder initially ended at37,15, blocked only visible doorway exit. At36,15 farlook confirmed boulder37,15 and stone38,15; ordinary push failed T1537. Official NetHack 3.6.7 src/trap.c launch_obj explicitly checks both launch endpoints and swaps them if needed; rolling hits use dmgval; src/objects.c boulder max die20. No wand/pickaxe, no nearby hostile, HP37 and AC−4, abandoning gear to squeeze would lose critical protection. Controlled attempt at trap35,15 T1538 avoided trigger, sit T1539 sat on corpse, stepped off34,15 then deliberately retriggered once T1541: boulder missed and relocated33,15, freed37,15. Confirmed actual animation settled and exact positions; exited via36,15→37,15→37,13 T1549, pet alive. No further trap attempts. Avoid this room and both trap endpoints. Fountain35,16 not safe to use because known trap corridor.",
+    "Main D5 T1550 pet swap37,12→36,11→35,10 north35,7 east room x37..45,y5..8, chest42,6; twice no traps, locked, key unlocked T1567, looted T1568 three additional food r (unknown BUC), scroll s, black gem t. 13 gold40,5 collected. Garter snake killed ranged T1572, giant bat ranged+controlled melee T1576, second garter T1585, all 3 daggers regained T1587, h quivered. East exit46,5→48,5 south48,8→48,10; garter T1593, next T1595 XL4 HP45/Pw6, second black gem t acquired T1597. Pet ate fresh corpse. Further garter T1602. South x48,16 west into small room x44..46,y14..16, 6 gold46,15 collected. North exit44,13→44,12→49,12 (east side of boulder42,12 never pushed)→49,13 east53,13→53,14→54,15→57,15 small room x55..57,y14..16 fountain55,14. Locked north door56,13 checked/unlocked/opened T1634. x56,12→59,12→59,10→57,10→56,9 north room x56..65,y4..8 empty. Returned56,9→57,10→59,12→60,13 east63,13 dead end; searched 19 times, hidden passage discovered T1694, east64..67,13. Door67,14 opened T1699 shows narrow room south and DOWN glyph near67,18 (exact coordinate verify next). No hostile visible. Pet66,13."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -199,7 +219,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D5 x37,13 T1549 full37 HP AC−4, XL3, escape from boulder trap room verified. Explore alternative branch35,10 from main corridor via37,12→35,12→35,11 if passable; avoid boulder42,12 unless known route/push safe. Do not return trap35,15 or fountain35,16. Treat boulders plus corpse or rumor as trap indicators, search before crossing. Need XP5, safe escape/ID. Pet on37,12 verified tame previously.",
+  "next_action": "D5 x67,13 T1699 full45 AC−4 XL4; open south door67,14, downstairs visible in room around x65..67,y15..18. Confirm precise coordinate and threat, obtain one more XL before Excalibur via safe enemies if feasible, or deliberate D6 descent with pet/food/armor and known up route. Fountain55,14 on D5 mapped and safe approach, older fountain21,10 likewise. G3 assess. Food2 uncursed l +3 unknown BUC r +2 uncursed cram+2 slime, $125, no poison resistance/escape wand, two blessed unknown scrolls j/k and s unknown. Preserve character. Avoid trap room35,15 and risky corpse/boulder alignment.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -357,6 +377,12 @@
       "observed_at": "2026-12-24T17:47:58.039Z",
       "turn": 1549,
       "summary": "G8 recovery: Boulder blocked sole visible exit. Ordinary push failed T1537; inspected actual 3.6.7 source trap.c launch_obj and objects.c boulder damage die20. With full37, AC−4, no adjacent hostile and no feasible low-risk push or digging, controlled one actual retrigger T1541 moved boulder back, missed hero, then exited. This was bounded damage risk, not guaranteed safety; no repeat after clearance. HP37 unchanged, pet alive. Permanent candidate rule: do not enter rolling-boulder alignment when no alternate exit, search near conspicuous boulders and corpses first."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T17:55:24.834Z",
+      "turn": 1699,
+      "summary": "150 turns after recovery. Looted double-checked/unlocked chest with 3 food rations, scroll and gem, acquired gold and another black gem. Garter snakes and giant bat handled with controlled range/melee; one HP lost and recovered; XL4 T1595 45/45, Pw6/6. All 3 daggers recovered. D5 hidden passage found T1694, south door67,14 opened reveals down glyph. No damage pending or hunger."
     }
   ],
   "model_metadata": {
