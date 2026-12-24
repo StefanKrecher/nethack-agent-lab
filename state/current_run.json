@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1189,
+  "sequence": 1190,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T22:42:11.068Z",
-  "checkpointed_at": "2026-12-24T22:42:11.068Z",
-  "base_revision": "fefc56abcb4086d978b97587321cb3676928c356",
+  "observed_at": "2026-12-24T22:47:32.324Z",
+  "checkpointed_at": "2026-12-24T22:47:32.324Z",
+  "base_revision": "ed6edb0d1cef16439d3902338f9d2c3dad9f7df8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 7,
-    "turn": 7254,
-    "x": 24,
-    "y": 7
+    "turn": 7334,
+    "x": 9,
+    "y": 3
   },
   "stats": {
     "hp": 94,
     "hp_max": 94,
     "power": 16,
     "power_max": 16,
-    "ac": -5,
+    "ac": -6,
     "xl": 8,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 2457
+    "experience_points": 2459
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -50,7 +50,8 @@
     "Magic cancellation 1 from worn +0 mummy wrapping (source-confirmed cloak MC1), no invisibility while worn",
     "Wielding Excalibur (NetHack 3.6.7 drain resistance and automatic searching; confirmed artifact and wielded, source effect applicable).",
     "Intrinsic speed (Valkyrie XL7, direct 'You feel quick!' T5127), observed some verified actions consume zero world turns.",
-    "Intrinsic telepathy acquired T7179: consumed fresh floating eye corpse, exact 'You feel a strange mental acuity.' (3.6.7 eat.c telepathy). Effective monster sensing when blind; no permanent sight/vision assumptions."
+    "Intrinsic telepathy acquired T7179: consumed fresh floating eye corpse, exact 'You feel a strange mental acuity.' (3.6.7 eat.c telepathy). Effective monster sensing when blind; no permanent sight/vision assumptions.",
+    "Uncursed +0 iron shoes equipped T7319, AC−6 confirmed. Dagger skill Skilled T7254, longsword already Skilled in #enhance list."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -95,11 +96,11 @@
       "notes": "Adjama sale quote 25z T2525; 3.6.7 objects.c light is unique 50z base, shk.c normal half sale or 3/8 unknown discount; high confidence scroll of light, not formally read/identified. Blessed."
     },
     {
-      "letter": "k",
+      "letter": null,
       "identity": "scroll labeled GNIK SISI VLE",
       "buc": "blessed",
       "quantity": 1,
-      "notes": "Adjama sale quote 50z T2527, same label shop asking178; likely base100. Do not read blindly. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "notes": "Adjama sale quote 50z T2527, same label shop asking178; likely base100. Do not read blindly. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval. Stored in bag, no actionable current inventory letter; confirm new letter on extraction.",
       "wear": "stored in bag u"
     },
     {
@@ -127,11 +128,11 @@
       "wear": "worn"
     },
     {
-      "letter": "s",
+      "letter": null,
       "identity": "scroll labeled ELBIB YLOH",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Duplicate unknown BUC ELBIB YLOH sold to Adjama for50z T2522, likely base100. Known uncursed copy retained. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "notes": "Duplicate unknown BUC ELBIB YLOH sold to Adjama for50z T2522, likely base100. Known uncursed copy retained. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval. Stored in bag, no actionable current inventory letter; confirm new letter on extraction.",
       "wear": "stored in bag u"
     },
     {
@@ -142,13 +143,13 @@
       "notes": "Charges unknown; potential blind/flee response only after BUC/charge and applicable mechanics. Altar confirmed uncursed T2806–07, charges still unknown; potential blind/flee response. T7165 applied west at adjacent mountain nymph: 'The mountain nymph is blinded by the flash!' no theft. One charge consumed; source mkobj.c initial30–99, remaining exact unknown. Source uhitm.c near flash blind, 75% flee when eligible, not guarantee. Second verified flash T7215 adjacent wererat blinded, missed bite; killed T7216 no infection. Camera charges exact unknown."
     },
     {
-      "letter": "z",
+      "letter": null,
       "identity": "pair of riding boots",
       "quantity": 1,
-      "buc": "noncursed pet-tested (exact BUC unknown)",
+      "buc": "uncursed",
       "enchantment": 0,
-      "wear": "worn",
-      "notes": "Found outside shop x69,15 T2673, no unpaid status; one voluntary tame housecat step on clean boots T2676 with no reluctance, retrieved T2678, wore T2680 AC−5. No speed/levitation onset; actual type unknown. No fumbling yet observed. #jump T2715 'You can't jump very far' rules out jumping boots; no speed/levitation onset or fumbling observed, actual identity still unknown."
+      "wear": "stored in bag u",
+      "notes": "Found outside shop x69,15 T2673, no unpaid status; one voluntary tame housecat step on clean boots T2676 with no reluctance, retrieved T2678, wore T2680 AC−5. No speed/levitation onset; actual type unknown. No fumbling yet observed. #jump T2715 'You can't jump very far' rules out jumping boots; no speed/levitation onset or fumbling observed, actual identity still unknown. T7317 removed, altar T7320 confirms uncursed +0. Stored T7321. Unknown actual boot type; keep for eventual mobility ID."
     },
     {
       "letter": "B",
@@ -160,65 +161,57 @@
       "notes": "Actual T2911 equipped, AC unchanged; 3.6.7 cloak MC1, prevents invisibility."
     },
     {
-      "letter": "C",
+      "letter": null,
       "identity": "scroll labeled VENZAR BORGAVVE",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": " Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "buc": "uncursed",
+      "notes": " Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7332 direct exact uncursed.",
       "wear": "stored in bag u"
     },
     {
-      "letter": "D",
+      "letter": null,
       "identity": "unlabeled scroll (blank paper)",
       "quantity": 3,
-      "buc": "unknown",
-      "notes": "Dropped by paper golem T3013, both stacks taken T3016, same D letter. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "buc": "uncursed",
+      "notes": "Dropped by paper golem T3013, both stacks taken T3016, same D letter. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7332 direct exact uncursed.",
       "wear": "stored in bag u"
     },
     {
-      "letter": "q",
+      "letter": null,
       "identity": "golden potion",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "stored in bag u",
-      "notes": " Stored T7168, letter historical; retrieve and verify before use."
+      "notes": " Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7332 direct exact uncursed."
     },
     {
-      "letter": "r",
+      "letter": null,
       "identity": "puce potion",
       "quantity": 2,
-      "buc": "unknown",
-      "notes": "Second puce potion from mountain nymph pile T6973; hypothesis object detection (nymph spawn can carry), NOT confirmed because other floor items possible. Seek price ID. Stored T7168, letter historical; retrieve and verify before use.",
+      "buc": "uncursed",
+      "notes": "Second puce potion from mountain nymph pile T6973; hypothesis object detection (nymph spawn can carry), NOT confirmed because other floor items possible. Seek price ID. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7332 direct exact uncursed.",
       "wear": "stored in bag u"
     },
     {
       "letter": "x",
       "identity": "wand of striking",
       "quantity": 1,
-      "buc": "not cursed (pet-tested)",
-      "notes": "T6553 engraving effect 'The wand unsuccessfully fights your attempt to write!' uniquely WAN_STRIKING in 3.6.7 engrave.c; type called striking T6563. One charge consumed, remaining unknown. Five observed additional zaps at zoo T6609–6612, killed/struck several foes, last message wand misses tengu, XP rose to1737 and cube no longer visible. Remaining charges unknown; may be empty. Additional T6832 miss beetle and T6839 hit lizard kill; total eight observed uses including engraving, exact charges unknown, likely depleted. Do not rely."
+      "buc": "uncursed",
+      "notes": "T6553 engraving effect 'The wand unsuccessfully fights your attempt to write!' uniquely WAN_STRIKING in 3.6.7 engrave.c; type called striking T6563. One charge consumed, remaining unknown. Five observed additional zaps at zoo T6609–6612, killed/struck several foes, last message wand misses tengu, XP rose to1737 and cube no longer visible. Remaining charges unknown; may be empty. Additional T6832 miss beetle and T6839 hit lizard kill; total eight observed uses including engraving, exact charges unknown, likely depleted. Do not rely. Altar T7332 direct exact uncursed."
     },
     {
       "letter": "E",
       "identity": "scroll of earth (label KERNOD WEL)",
       "quantity": 2,
-      "buc": "unknown",
-      "notes": "Source dat/sokoban.des soko4-1 guarantees earth at map (2,11),(3,11); both actual same label recovered T3536/3538. Do not read without BUC and safe need."
-    },
-    {
-      "letter": "G",
-      "identity": "iron shoes",
-      "quantity": 1,
-      "buc": "unknown",
-      "notes": "Loot Uruk-hai T3646, no wear; BUC check first. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
-      "wear": "stored in bag u"
+      "buc": "uncursed",
+      "notes": "Source dat/sokoban.des soko4-1 guarantees earth at map (2,11),(3,11); both actual same label recovered T3536/3538. Do not read without BUC and safe need. Altar T7332 direct exact uncursed."
     },
     {
       "letter": "f",
       "identity": "wand of cold",
       "quantity": 1,
-      "buc": "not cursed (pet-picked up)",
-      "notes": "T6545 tame pony voluntarily picked up iridium wand (dogmove.c checks !obj->cursed); recovered T6561. T6563 engraving effect 'A few ice cubes drop from the wand.' uniquely WAN_COLD in 3.6.7 engrave.c; type called cold. One charge used, remaining unknown. Two additional cold rays T6608 and T6611; charges remaining unknown. Four additional cold rays T6791 (bat/horse), T6813 (rope golem/crocodile), T6837 (fungus/lizard), T6841 (raven). Total seven observed uses including engraving; exact charges unknown, likely depleted or very low. Do not rely. T6969 zap returned 'Nothing happens.' Confirm empty; do not rely or repeat."
+      "buc": "uncursed",
+      "notes": "T6545 tame pony voluntarily picked up iridium wand (dogmove.c checks !obj->cursed); recovered T6561. T6563 engraving effect 'A few ice cubes drop from the wand.' uniquely WAN_COLD in 3.6.7 engrave.c; type called cold. One charge used, remaining unknown. Two additional cold rays T6608 and T6611; charges remaining unknown. Four additional cold rays T6791 (bat/horse), T6813 (rope golem/crocodile), T6837 (fungus/lizard), T6841 (raven). Total seven observed uses including engraving; exact charges unknown, likely depleted or very low. Do not rely. T6969 zap returned 'Nothing happens.' Confirm empty; do not rely or repeat. Altar T7332 direct exact uncursed."
     },
     {
       "letter": "J",
@@ -227,56 +220,50 @@
       "buc": "unknown"
     },
     {
-      "letter": "K",
+      "letter": null,
       "identity": "steel ring",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Sokoban3a x34,14 T4639; no wear. Stored T7168, letter historical; retrieve and verify before use.",
+      "buc": "cursed",
+      "notes": "Sokoban3a x34,14 T4639; no wear. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Black flash and exact cursed altar menu T7312; do not wear.",
       "wear": "stored in bag u"
     },
     {
       "letter": "L",
       "identity": "curved wand (vanish ambiguous)",
       "quantity": 1,
-      "buc": "not cursed (pet-tested)",
-      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used."
+      "buc": "uncursed",
+      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed."
     },
     {
-      "letter": "e",
-      "identity": "dart",
-      "quantity": 1,
-      "buc": "unknown",
-      "wear": "quivered",
-      "notes": "T6869 actual inventory one dart quivered."
-    },
-    {
-      "letter": "h",
+      "letter": null,
       "identity": "hexagonal amulet",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Loot first giant mimic T5146; not worn. Stored T7168, letter historical; retrieve and verify before use.",
+      "buc": "uncursed",
+      "notes": "Loot first giant mimic T5146; not worn. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7312 exact uncursed; DO NOT wear unknown autocursing types until identified.",
       "wear": "stored in bag u"
     },
     {
-      "letter": "w",
+      "letter": null,
       "identity": "clay ring",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Sokoban4a x31,11 T5207; not worn. Stored T7168, letter historical; retrieve and verify before use.",
+      "buc": "cursed",
+      "notes": "Sokoban4a x31,11 T5207; not worn. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Black flash and exact cursed altar menu T7312; do not wear.",
       "wear": "stored in bag u"
     },
     {
       "letter": "A",
       "identity": "wand of fire",
       "quantity": 1,
-      "buc": "not cursed (pet-tested)",
-      "notes": "T6544 tame pony voluntarily stepped on four wand stack x31,14 with no reluctance; all other 3 retrieved T6547. T6548–6549 engraving A explicitly 'This balsa wand is a wand of fire!', burned exact Elbereth at31,14. One charge used, remaining unknown. T6605 second engraving consumed one charge; burnt Elbereth at50,17 faded upon attack T6608. Charges unknown."
+      "buc": "uncursed",
+      "notes": "T6544 tame pony voluntarily stepped on four wand stack x31,14 with no reluctance; all other 3 retrieved T6547. T6548–6549 engraving A explicitly 'This balsa wand is a wand of fire!', burned exact Elbereth at31,14. One charge used, remaining unknown. T6605 second engraving consumed one charge; burnt Elbereth at50,17 faded upon attack T6608. Charges unknown. Altar T7332 direct exact uncursed."
     },
     {
       "letter": "y",
       "identity": "dagger",
-      "quantity": 1,
-      "buc": "uncursed"
+      "quantity": 2,
+      "buc": "uncursed",
+      "wear": "quivered",
+      "notes": "T7333 inventory actual two uncursed daggers (one former G merged), Q y confirmed ready. Skilled dagger T7254."
     },
     {
       "letter": "o",
@@ -301,8 +288,8 @@
       "letter": "u",
       "identity": "bag of holding (source-guaranteed Sokoban prize; appearance bag, not formally identified)",
       "quantity": 1,
-      "buc": "not cursed, voluntary tame warhorse step on clean bag at x45,12 T6909, no reluctance",
-      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers. T7168 additionally stored hexagonal amulet, tin, golden potion, murky potion, 2 puce potions, clay/steel/tiger eye rings. Keep emergency lizard/ration, known wands including unknown L, camera, m potion outside. Bag pet-verified noncursed (exact B/U unknown)."
+      "buc": "uncursed",
+      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers. T7168 additionally stored hexagonal amulet, tin, golden potion, murky potion, 2 puce potions, clay/steel/tiger eye rings. Keep emergency lizard/ration, known wands including unknown L, camera, m potion outside. Bag pet-verified noncursed (exact B/U unknown). T7308 dropped filled bag on altar, T7309 exact 'uncursed bag containing 14 items.' No ambiguity remains. Current contents: 3323 gold, former s/k, C, D×3 scrolls, reserve z riding boots, h amulet, w/K/I rings, N tin, q/H/r×2 potions; iron shoes now worn. Wands all outside, lizard/food outside. Do not insert any unknown wand/cancellation/magical container."
     },
     {
       "letter": "F",
@@ -313,42 +300,44 @@
       "notes": "Recovered fourth +0 dagger x48,15 T6874, now F because lizard corpse d. Actual pickup."
     },
     {
-      "letter": "G",
-      "identity": "dagger (additional, not original iron shoes)",
-      "quantity": 1,
-      "buc": "unknown",
-      "notes": "Actual pickup T6916 from dwarf corpse pile x47,9; original G iron shoes stored in bag u. Throw only, don't wield before BUC."
-    },
-    {
-      "letter": "N",
+      "letter": null,
       "identity": "tin",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "T6973 nymph pile, contents unknown. Stored T7168, letter historical; retrieve and verify before use.",
+      "buc": "uncursed",
+      "notes": "T6973 nymph pile, contents unknown. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7332 direct exact uncursed.",
       "wear": "stored in bag u"
     },
     {
-      "letter": "H",
+      "letter": null,
       "identity": "murky potion",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Pickup T6949. Stored T7168, letter historical; retrieve and verify before use.",
+      "buc": "uncursed",
+      "notes": "Pickup T6949. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7332 direct exact uncursed.",
       "wear": "stored in bag u"
     },
     {
-      "letter": "I",
+      "letter": null,
       "identity": "tiger eye ring",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Pickup T6949. Do not wear without safety/identity assessment. Stored T7168, letter historical; retrieve and verify before use.",
+      "buc": "uncursed",
+      "notes": "Pickup T6949. Do not wear without safety/identity assessment. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7312. Identity unknown, no wear test yet.",
       "wear": "stored in bag u"
     },
     {
       "letter": "b",
       "identity": "dart",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Actual pickup from second mountain nymph pile T7167, separate from quivered e."
+      "buc": "uncursed",
+      "notes": "Exact altar T7332, inventory T7333. Cursed dart former e left on altar intentionally."
+    },
+    {
+      "letter": "k",
+      "identity": "iron shoes",
+      "enchantment": 0,
+      "buc": "uncursed",
+      "quantity": 1,
+      "wear": "worn",
+      "notes": "Former G shoes retrieved from bag as k T7314, altar BUC T7315, worn T7319 AC−6. Actual inventory T7333."
     }
   ],
   "identified_items": [
@@ -469,7 +458,8 @@
     "T7021–7084: restored D7 exact. Reversed previously traversed path x67,6→57,8→56,9→55,10→52,10→51,12→48,17→47,17→39,16→42,10→40,10→36,5. Verified open west door x35,5 before crossing. Incidental hidden door T7056 not explored. Returned via30,5→30,6→21,6→21,10→22,11→22,16→15,18 (actual up stairs x15,18; earlier next_action x16 was approximate). No visible hostile or damage/status throughout. Heard distant door opening before leaving but no contact. : staircase up verified and < T7084 arrived D6 x54,3, full94 HP AC−5 XL8 XP2406 loose gold0, no visible hostile. D6 map shows known Oracle main room, up stairs x69,8 likely verify exact; existing known dangers nymph and trap at53,18, avoid unneeded exploration.",
     "T7084–7164 reversed D6 safe route x54,3→50,3 confirmed open door→28,3→22,4→22,7→32,8→32,18→47,18→48,17→54,17→55,18→56,18 verified door→57,19→66,19 verified door→67,19→73,18. Heard distant jackal howls but no contact. Boulder now actually x75,17 and visible trap72,17; searched from73,18 twice (new d far behind), x73,17 floor and x72,16 doorway verified, stepped through alternate x73,17→72,16 without activation. Ascended via72,11→73,10→73,9 open door→70,8 confirmed staircase. D5 arrived x67,18 T7164, full94, AC−5. **Adjacent nymph x66,18 (n unknown exact identity; previous mountain nymph may have fled to D5, no current identity assumed), cat f x67,14 unknown.** Threat immediate item theft at diagonal adjacency; never step laterally remaining adjacent, verify exact. Consider reliable immediate control/kill, camera source and charges, avoid casting rays that bounce back. Current down stairs x67,18 possible escape; do not assume nymph cannot follow.",
     "T7164–7180: adjacent mountain nymph x66,18 and tame housecat confirmed. Used altar-known uncursed expensive camera v west T7165, exact flash blindness, no theft. Two observed Excalibur hits killed nymph T7166, blind moved rather than stealing. Picked dart b, declined extra puce potion on 'little trouble lifting' prompt T7167; no burden. Stored h,N,q,H,r(2),w,K,I in pet-tested bag u T7168; m potion, lizard d, ration J, camera and all wands outside. Controlled crossing sole exit anti-magic field67,15 T7170 Pw16→12, HP unchanged; verified open door67,14. Floating eye x60/61,13 identified, tame cat swapped safely. Two thrown daggers from65,13 killed eye T7174, stepped to61,13 and ate fresh corpse T7179, exact 'You feel a strange mental acuity.' Telepathy acquired. Both daggers F/o recovered T7180. Current x61,13, HP94, Pw13/16, AC−5 XL8 XP2429; tame housecat x63,13; only confirmed red mold statue F13,7. No known hostile. D5 route west to D4. Bag gold3323, unknowns stored, one ration, lizard, 5 daggers and 2 darts outside.",
-    "T7180–7254: reversed D5 route x61,13→59,12→56,12→53,12→53,13→49,13→49,12→48,5→45,5→35,7→35,9. Wererat identified at37,11, o/F ranged hits; retreated north from35,9→35,7 without staying in diagonal attack range on first step. Camera blind at T7215, missed bite, then killed T7216 one Excalibur hit, no fever/status. Source mhitu.c AD_WERE defense checks Protection_from_shape_changers or defends(AD_WERE,uwep); Excalibur only DRLI defense, no assumed lycanthropy protection. Corpse left. Both daggers recovered x37,11. Diagonal squeeze x35,10→34,11 failed due carried weight; alternate cardinal x36,10→36,12→35,12. Giant ant isolated killed without damage. West via34,11→27,11→27,10→23,10→22,9→12,9→11,9→10,8→8,5→3,5. No HP/status issues; Pw regenerated16. Tame housecat not visible at stairs, last seen x39,7 T7216; fate unknown, no new pet assumed. Confirmed up staircase and ascended D4 x24,7 at T7254, HP94, AC−5 XL8 XP2457, $0 loose. D4 known chaotic altar9,3. Map safe route to altar via east room exit x28,5, x29,5/8→31,8→31,10→33,10→33,12→34,14→14,14→14,9→18,9→18,5→10,5; validate geometry before each action. Avoid speculative shortcut."
+    "T7180–7254: reversed D5 route x61,13→59,12→56,12→53,12→53,13→49,13→49,12→48,5→45,5→35,7→35,9. Wererat identified at37,11, o/F ranged hits; retreated north from35,9→35,7 without staying in diagonal attack range on first step. Camera blind at T7215, missed bite, then killed T7216 one Excalibur hit, no fever/status. Source mhitu.c AD_WERE defense checks Protection_from_shape_changers or defends(AD_WERE,uwep); Excalibur only DRLI defense, no assumed lycanthropy protection. Corpse left. Both daggers recovered x37,11. Diagonal squeeze x35,10→34,11 failed due carried weight; alternate cardinal x36,10→36,12→35,12. Giant ant isolated killed without damage. West via34,11→27,11→27,10→23,10→22,9→12,9→11,9→10,8→8,5→3,5. No HP/status issues; Pw regenerated16. Tame housecat not visible at stairs, last seen x39,7 T7216; fate unknown, no new pet assumed. Confirmed up staircase and ascended D4 x24,7 at T7254, HP94, AC−5 XL8 XP2457, $0 loose. D4 known chaotic altar9,3. Map safe route to altar via east room exit x28,5, x29,5/8→31,8→31,10→33,10→33,12→34,14→14,14→14,9→18,9→18,5→10,5; validate geometry before each action. Avoid speculative shortcut.",
+    "T7254–7334: #enhance advanced dagger Basic→Skilled T7254 (longsword already Skilled). Reversed known D4 corridors; two grid bugs killed, dart recovered. Avoided distant dog. Reached altar x9,3 T7307, farlook chaotic, BUC only (no prayers/sacrifice). Bag exact uncursed T7309. Extracted h/w/K/I and altar proved h uncursed hexagonal amulet, w cursed clay ring, K cursed steel ring, I uncursed tiger eye. Do not wear unknown autocursing amulet or cursed rings. Recovered and stored. Iron shoes formerly G retrieved as k, altar uncursed, removed z and wore k T7319 AC−6. z actual uncursed +0 riding boots altar-confirmed, stored. T7332 BUC checked C VENZAR, D×3 blanks, q golden, H murky, r×2 puce, N tin, E×2 earth, spare dagger, A fire/f cold/x striking/L ambiguous, all uncursed. Former e dart cursed and left on altar, b uncursed retained. Former G dagger merges with y now two uncursed daggers; Q y ready verified. F +0, y×2, o,t five daggers total. Bag storage updated, no loose gold. Small items and reserve boots stored. Full94/94 Pw16, AC−6. New jackal d x8,6 identified T7333, no contact, distance3. Current x9,3, not praying; altar safe until foe approaches. Next leave via south door x8,6; isolate jackal if necessary. Seek shop ID and Mines Minetown, no reckless descent."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -487,7 +477,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D4 x24,7 full94, returned to altar level. Navigate known safe corridor toward chaotic altar x9,3, verify actual. Use #loot bag take out relevant amulet/rings/potions/scrolls/iron shoes and drop on altar for BUC, retrieve completely. Do not pray or sacrifice at unaligned altar; BUC only. Identify through appropriate methods, then prepare Mines/Minetown for protection purchases. Keep bag safely held unless BUC needed.",
+  "next_action": "BUC pass complete, x9,3 D4. AC−6, full94, known jackal x8,6. Leave altar safely (never pray/conversion on chaotic), ascend D3 via known D4 up7,15. Seek Minetown via Mines branch D3 x48,6; acquire protection with 3323 gold, food and reliable escape. Consider safe shop price ID if on route (h amulet unknown, do not wear). Empty cold f, exact other wand charges unknown. Keep all magic wands and accessible lizard/ration outside bag. No cursed gear worn.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1137,6 +1127,12 @@
       "observed_at": "2026-12-24T22:42:11.068Z",
       "turn": 7254,
       "summary": "Wererat safely killed after ranged hits, retreat and camera; no fever or damage. Giant ant killed, all ranged gear recovered. D5 up3,5 verified, D4 x24,7 arrived T7254 full94/94 Pw16, AC−5, XP2457."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T22:47:32.324Z",
+      "turn": 7334,
+      "summary": "Altar BUC confirms bag uncursed, h/I uncursed, clay/steel rings cursed, iron shoes uncursed worn AC−6, riding boots uncursed stored; all tested potions, scrolls, tin, wands and spare dagger uncursed, cursed dart left. Dagger Skilled; y two daggers quivered. Full94/94 Pw16 and XP2459, no status effects, jackal x8,6."
     }
   ],
   "model_metadata": {
