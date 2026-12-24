@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1057,
+  "sequence": 1058,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T12:57:49.073Z",
-  "checkpointed_at": "2026-12-24T12:57:49.073Z",
-  "base_revision": "48c169e20ce301de6a05c325a7f0a80a67f92933",
+  "observed_at": "2026-12-24T13:02:36.344Z",
+  "checkpointed_at": "2026-12-24T13:02:36.344Z",
+  "base_revision": "91fb6f5efc0a3f26e125be419870790e6feb9105",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -3979,7 +3979,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "NATIVE SAVE CONFIRMED D42 x51,18 T36160 HP186/219, no sickness/status, i Amulet, F Orb, G Bell, r full heal, h horn. CRITICAL Demogorgon and Orcus plus pit fiends adjacent/near. Demogorgon exact summoned T36156, inflicted terminal illness T36158; horn cured, re-infected and 'much worse' T36159; h cured T36160 exact. All 8 adjacent cells blocked by creatures/walls; verify actual frame and current identities. West x50,18 N (naga), east x52,18 & likely Demogorgon (verify), SW50,19 & and S51,19 &. Consider source-verified escape away from both (dig toward dry west/north if hole use follower mechanics; prior down followed by Wizards). Prioritize curing illness each reapplication before timer expires and reducing exposure; if fighting choose fastest safe exit. Do NOT accidentally reenter targeting mode, use proper mode verification. No life saving. Full healing r known, use before HP emergency or sickness if verified BUC behavior. Goal remains W→32,20 N16→32,4 W30→up2,4. Need analyze demon follower/teleport mechanics before next action.",
+  "next_action": "Restored exact T36160 D42 x51,18 HP186, no TermIll. Disease source mhitu.c timeout initial20–37, subsequent Sick/3+1; cure after each. Demogorgon speed15, stalk, wants Amulet; direct fight high risk. Verify identities, open north via wand digging if wall remains, then escape via west. r full heal if injury emergency (not guaranteed cure if cursed).",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -9280,6 +9280,12 @@
       "observed_at": "2026-12-24T12:57:49.073Z",
       "turn": 36160,
       "summary": "D42 down65,19 SW64,20 W to58,20 under Orcus pursuit. Orcus summoned Demogorgon T36156; rapid disease attacks. Horn cures T36158 and 36160, final status no TermIll. Hero51,18 HP186, genuine Amulet/Orb/Bell and r full heal verified inventory; a +6, MR U, reflection s, t free right, V cursed conflict left, W off, x uncursed bag; e cursed. S/y verified Ensslin EU r [nh367-hdf] menu."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T13:02:36.344Z",
+      "turn": 36160,
+      "summary": "Logged in Ensslin EU, r restored exact D42 x51,18 HP186/219 AC-15 XL19 with same crowd and no status. Source mhitu.c disease repeated timer Sick/3+1 requires immediate cure."
     }
   ],
   "model_metadata": {
