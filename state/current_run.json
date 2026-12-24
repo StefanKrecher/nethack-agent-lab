@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1007,
+  "sequence": 1008,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T08:13:45.735Z",
-  "checkpointed_at": "2026-12-24T08:13:45.735Z",
-  "base_revision": "8df4228a716f262ed94175ddcaa46ba90cfc2458",
+  "observed_at": "2026-12-24T08:16:12.809Z",
+  "checkpointed_at": "2026-12-24T08:16:12.809Z",
+  "base_revision": "90696da1abf392f7692f57679b18296577085624",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines (Minetown)",
     "dungeon_level": 7,
     "max_dungeon_level": 46,
-    "turn": 35275,
-    "x": 42,
-    "y": 11
+    "turn": 35287,
+    "x": 29,
+    "y": 17
   },
   "stats": {
     "hp": 199,
@@ -3877,7 +3877,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "On Minetown fountain42,11, HP199. G Bell cursed, Book/Candelabrum uncursed, seven candles attached unlit. G4/G6 bounded fountain dipping only Bell G: source fountain.c 4/30 uncurse, first attempted town dryup only warns if fountain never warned; historic notes never used Minetown fountains, no prior warning evidence. Stop immediately at first guard warning or trickle, any threat/gush, or uncurse. Peaceful G41,10 confirmed, no hostile within2; retain invis, MR/reflection +6 sword, W reserve if gush; emergent water nymph priority. Do not dip any other artifact, no prayer/sacrifice here. If no uncurse before warning, use another verified un-warned fountain or outside town. No invocation until Bell uncursed.",
+  "next_action": "Both Minetown fountains permanently warned:42,11 after 3 dips, 'flow reduces to a trickle';29,17 after 1, watchman stop warning. NO further town dips. Bell still cursed0:3 presumed until direct inventory, two other artifacts uncursed and Candelabrum 7 attached. Source get_level climbs ancestry when requested depth below branch start, so controlled Orb positive1 or4 from Mines legal; D1 actual #overview fountain; if not ready do not repeat call. Main D7/D10 many fountains or D12 potion shop, outside town. Preserve all artifacts.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8878,6 +8878,12 @@
       "observed_at": "2026-12-24T08:13:45.735Z",
       "turn": 35275,
       "summary": "T35262 x tools extracted 10 candles H and attached exact 7 to uncursed Candelabrum i; inventory H3 reserve, i7 attached unlit, r uncursed, G cursed0:3. Reached actual Minetown fountain42,11 on known route, fullHP/no hostile nearby, peaceful G41,10 confirmed. Source fountain.c dryup first town dryup warns and leaves fountain, further use dries/angers guards: hard stop upon warning/trickle. Source dip 4/30 removes curse, 3/30 monster summons; no safe Elbereth on fountain per engrave.c. Prior evidence specifically never dipped Minetown fountains. G6 bounded risk accepted compared to priest conversion (guards/alignment) or long detour. No game input until CI."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T08:16:12.809Z",
+      "turn": 35287,
+      "summary": "Fountain42,11 three individually verified G-only dips, no effects except exact third 'The flow reduces to a trickle'; after that inventory G cursed0:3, r/i uncursed, i7. Stop permanently. Second fountain29,17 after one carefully verified G-only dip, exact watchman 'Hey, stop using that fountain!' no glow. Stop permanently, no guard escalation, HP199. Source confirms first warning not dry, never redip. G8 controlled fallback now outside town. Source dungeon.c get_level branches up to parent when destination below branch depth_start (Mines start5), so positive1 or4 valid. Current elapsed130 since F last invoke35157."
     }
   ],
   "model_metadata": {
