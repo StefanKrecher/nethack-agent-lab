@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1002,
+  "sequence": 1003,
   "run_id": "attempt-24",
-  "status": "saved",
-  "observed_at": "2026-12-24T07:58:35.932Z",
-  "checkpointed_at": "2026-12-24T07:58:35.932Z",
-  "base_revision": "56647c15911a8db60af2ae52265e8edbc1049b49",
+  "status": "active",
+  "observed_at": "2026-12-24T07:59:44.953Z",
+  "checkpointed_at": "2026-12-24T07:59:44.953Z",
+  "base_revision": "c289ba639ac080048079440183a2ce59656b5f9e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -8841,6 +8841,12 @@
       "observed_at": "2026-12-24T07:58:35.932Z",
       "turn": 35195,
       "summary": "Native S then exact Really save? y, launcher Logged in as Ensslin and r Resume last save [nh367-hdf]. No turn after checkpoint, current D6 Mines2 x12,19 HP199. All invocation artifacts held, Bell cursed confirmed, no Amulet or ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T07:59:44.953Z",
+      "turn": 35195,
+      "summary": "Recovery from failed CI 51540840593 (status 'saved' not in schema enum). Native save already verified Ensslin launcher at T35195; NO new gameplay or terminal input occurred. Correct canonical status to 'active' as authorized production and prior saved CP991, preserving exact same position, stats, turn, game and inventory. Increment sequence once, no history rewrite. Await successful CI before loading."
     }
   ],
   "model_metadata": {
