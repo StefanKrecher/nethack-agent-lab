@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1181,
+  "sequence": 1182,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T22:22:43.815Z",
-  "checkpointed_at": "2026-12-24T22:22:43.815Z",
-  "base_revision": "156d6b5d75f308541a56f8fb9f2eb315640f0525",
+  "observed_at": "2026-12-24T22:26:57.888Z",
+  "checkpointed_at": "2026-12-24T22:26:57.888Z",
+  "base_revision": "a9494541090a4990993788d9301577ff883f55ac",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 7,
-    "turn": 6937,
-    "x": 47,
-    "y": 10
+    "turn": 6997,
+    "x": 38,
+    "y": 12
   },
   "stats": {
     "hp": 94,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 2313
+    "experience_points": 2406
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -183,8 +183,9 @@
     {
       "letter": "r",
       "identity": "puce potion",
-      "quantity": 1,
-      "buc": "unknown"
+      "quantity": 2,
+      "buc": "unknown",
+      "notes": "Second puce potion from mountain nymph pile T6973; hypothesis object detection (nymph spawn can carry), NOT confirmed because other floor items possible. Seek price ID."
     },
     {
       "letter": "x",
@@ -213,7 +214,7 @@
       "identity": "wand of cold",
       "quantity": 1,
       "buc": "not cursed (pet-picked up)",
-      "notes": "T6545 tame pony voluntarily picked up iridium wand (dogmove.c checks !obj->cursed); recovered T6561. T6563 engraving effect 'A few ice cubes drop from the wand.' uniquely WAN_COLD in 3.6.7 engrave.c; type called cold. One charge used, remaining unknown. Two additional cold rays T6608 and T6611; charges remaining unknown. Four additional cold rays T6791 (bat/horse), T6813 (rope golem/crocodile), T6837 (fungus/lizard), T6841 (raven). Total seven observed uses including engraving; exact charges unknown, likely depleted or very low. Do not rely."
+      "notes": "T6545 tame pony voluntarily picked up iridium wand (dogmove.c checks !obj->cursed); recovered T6561. T6563 engraving effect 'A few ice cubes drop from the wand.' uniquely WAN_COLD in 3.6.7 engrave.c; type called cold. One charge used, remaining unknown. Two additional cold rays T6608 and T6611; charges remaining unknown. Four additional cold rays T6791 (bat/horse), T6813 (rope golem/crocodile), T6837 (fungus/lizard), T6841 (raven). Total seven observed uses including engraving; exact charges unknown, likely depleted or very low. Do not rely. T6969 zap returned 'Nothing happens.' Confirm empty; do not rely or repeat."
     },
     {
       "letter": "J",
@@ -310,6 +311,27 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "Actual pickup T6916 from dwarf corpse pile x47,9; original G iron shoes stored in bag u. Throw only, don't wield before BUC."
+    },
+    {
+      "letter": "N",
+      "identity": "tin",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "T6973 nymph pile, contents unknown."
+    },
+    {
+      "letter": "H",
+      "identity": "murky potion",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Pickup T6949."
+    },
+    {
+      "letter": "I",
+      "identity": "tiger eye ring",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Pickup T6949. Do not wear without safety/identity assessment."
     }
   ],
   "identified_items": [
@@ -424,7 +446,8 @@
     "T6632–6735: native restore exact. Inventory verified 3 darts, 4 daggers, Excalibur, armor, food ration+slime mold. Reapproached east corridor, G blocked x50,17; floor ward x50,15 smudged beyond recognition. At x50,16 a raven at49,17 hit/blinded (94→90) diagonally through open doorway, so immediate north retreat, sight returned after four world turns T6646. No further damage, full94 recovered T6660. Lured peaceful G, raven, rothe into east corridor and top hallway; retreated west x32,5 in wider room. Exact dust ward x31,6 at T6669. Tame pony confirmed alive x34,9 then x30,5, gray unicorn confirmed peaceful and dwarf lord peaceful. At T6735 pony attacked gray unicorn, unicorn retaliated and 'The pony is killed!' directly observed. No hero attack. Current x32,5, full94, G40,5 (peaceful gnome king), q46,5, B49,5, u34,8 gray unicorn last seen. Do not fire through G. Wait/pursuit retreat only with purposeful setup; no more pet BUC unless new pet, altar alternative. Zoo prize still not acquired. Last meal T6445 plus one ration and mold, regular hunger.",
     "T6735–6869: G reached x34,5 T6757, stepped south x33,6 to let G enter x33,5 then diagonal northeast x34,5 T6761, no attack. Isolated rothe, four dagger/two dart shots plus one melee kill T6768, no damage, consumed fresh corpse T6776 (source 100 nutrition, safe), all four daggers retrieved. Cold ray T6791 killed giant bat and wounded horse; dagger killed horse T6793. Horse meal interrupted T6800 by missed hobgoblin thrown dagger; no injury. Cleared hobgoblin, kobold shaman, tengu (2 HP loss), orc mummy, rope golem (retreated before grabbing, cold hit then one melee), crocodile (cold beam), rothe, beetle, warg, violet fungus (cold+daggers, avoid stick), lizard, large kobold (which picked up lizard corpse), raven (cold kill), gray ooze (four ranged hits then one Excalibur kill, no rust), fog cloud (source speed1, 3 ranged+one melee kill), red mold (two thrown dagger kill, no passive). Cube DEATH now verified by corpse x50,15 T6817, also spotted jelly corpse. All identified threats cleared; no unverified glyphs at last map. Collected 2865+108 gold, no burden. T6846 lizard corpse acquired (d now lizard corpse), three daggers recovered, one additional +0 dagger left x48,15. T6866 open upper treasure chamber door x43,15, prize field x42,15 exact burnt Elbereth, menu 'scroll called scare monster' and 'bag'; selected only bag and T6869 'u - a bag.' Official dat/sokoban.des only bag of holding vs amulet of reflection conditional prize. Bag of holding obtained; scare scroll left intact. HP94/94 XP2287 XL8 AC−5 $3323. T6869 inventory confirms 1 dart, three carried daggers, lizard corpse, ration+slime mold, same armor and Excalibur. No reflection/MR/poison/fire/shock confirmed.",
     "T6869–6903: recovered fourth dagger F at x48,15, followed cleared corridor from upper zoo to down staircase. Left scare scroll untouched. Peaceful dwarf lord confirmed on top corridor. New warhorse attacked from behind T6900 ('misses/bites' but HP94 unchanged); threw last slime mold b, devoured, farlook explicitly tame warhorse x30,5. Reached staircase x27,5, : confirmed staircase down; > T6903 landed Sokoban D4 x46,12 same full94/94 Pw16 AC−5 XL8 XP2287 $3323. New visible glyphs d48,13 Z48,14 h48,11 u44,10 e48,9; identify before contact, do not assume familiar or tame. Current tame warhorse fate after descent not confirmed; inspect u. D4 corridor known solved, downstairs x36,17. No hunger/encumbrance. Current inventory now lizard corpse d, four daggers F/y/o/t, one dart, J ration, bag u unknown BUC. Last slime mold used for warhorse. Prior top zoo clear, no need return.",
-    "T6903–6937 Sokoban D4: corrected landing coordinate x45,12 (cursor and farlook), not x46. Tame dog and newly tamed warhorse confirmed; peaceful dwarf and human zombie, flaming sphere. F dagger missed sphere, o hit, rapid sphere approached diagonally; attempted Excalibur attack but explosion occurred, ducked some blast, 5 HP damage to89, no observed item destruction or fire resistance. Human zombie killed T6906. Dwarf corpse appeared amid pet combat/explosion; cause not fully observed, hero did not target dwarf. Warhorse picked up o then dropped it; F recovered x48,9, fifth dagger G from dwarf pile, o recovered. T6906–6911 pet BUC test bag at x45,12; tame warhorse volunteered step with no reluctance, recovered, confirmed empty and stored gold3323, iron shoes and six scrolls (s,k,C,D×3) T6912; loose gold status zero. Bag not cursed per pet evidence; exact B/U unknown. Keep all wands and lizard corpse outside. Warhorse struck unseen foe, explosion confused it T6921; hero no damage, exact foe unknown. Continued through confirmed open door x48,16, along solved south corridor to x36,17, air crackled from gnomish wizard prior to stair but no damage; verified down and D5 x47,10 T6937 full HP. D5 map shows G x42,14 unknown, other visible static fields. Downstairs x35,8. Pet fate after descent unconfirmed."
+    "T6903–6937 Sokoban D4: corrected landing coordinate x45,12 (cursor and farlook), not x46. Tame dog and newly tamed warhorse confirmed; peaceful dwarf and human zombie, flaming sphere. F dagger missed sphere, o hit, rapid sphere approached diagonally; attempted Excalibur attack but explosion occurred, ducked some blast, 5 HP damage to89, no observed item destruction or fire resistance. Human zombie killed T6906. Dwarf corpse appeared amid pet combat/explosion; cause not fully observed, hero did not target dwarf. Warhorse picked up o then dropped it; F recovered x48,9, fifth dagger G from dwarf pile, o recovered. T6906–6911 pet BUC test bag at x45,12; tame warhorse volunteered step with no reluctance, recovered, confirmed empty and stored gold3323, iron shoes and six scrolls (s,k,C,D×3) T6912; loose gold status zero. Bag not cursed per pet evidence; exact B/U unknown. Keep all wands and lizard corpse outside. Warhorse struck unseen foe, explosion confused it T6921; hero no damage, exact foe unknown. Continued through confirmed open door x48,16, along solved south corridor to x36,17, air crackled from gnomish wizard prior to stair but no damage; verified down and D5 x47,10 T6937 full HP. D5 map shows G x42,14 unknown, other visible static fields. Downstairs x35,8. Pet fate after descent unconfirmed.",
+    "T6937–6997 Sokoban D5: peaceful gnome king x43,14 verified. Crocodile identified, 3 throws and 2 Excalibur hits killed T6941 no damage; hostile horse emerged while retrieving daggers, killed T6946 after two hits, no damage. All 5 daggers recovered; T6949 picked food ration (2 total), murky H and tiger eye I, no curses assumed. Hungry T6957, ate J ration in safe cleared corridor T6961, one ration remains. Mountain nymph T6967: attempted cold wand f and 'Nothing happens' T6969 (empty). Two daggers hit, nymph adjacent T6971; attempted retreat east failed to leave diagonal reach; T6972 stole +1 orc helm AC−3, no teleport due Sokoban. Immediate Excalibur attack killed her same turn, helmet recovered T6973 and re-worn T6974 AC−5. No HP damage, no lost items; recovered both daggers T6976. Do not repeat retreat that stays in diagonal attack range; kill nymph at range/control sooner or plan exact geometry, prioritize bag/Excalibur theft prevention. Extra tin N and puce r acquired from pile; do not eat nymph corpse. Solved route to stairs x35,8, : confirmed down then > T6997 D6 x38,12 full94. No visible living monsters at arrival; downstairs x38,10 from map verify exact coordinate; safe return to main. Loose gold0 all3323 carried in bag. Pet fate not seen after descent, no assumptions."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -442,7 +465,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "On Sokoban D5 x47,10 full94/94; verify G identity, known solved route to down stairs x35,8, avoid unknown threats. $0 loose but $3323 inside noncursed pet-tested bag u. Five daggers, lizard corpse and all wands outside. Recover gold when priest/shop needed. Continue to D6 and main, BUC check amulet/rings and seek key defenses. No reward reflection; do not infer amulet identity.",
+  "next_action": "On Sokoban D6 x38,12 T6997 full94 HP; verify map and known down stairs at x38,10, traverse solved floor without boulder pushes or new contacts. Then main branch resume, locate altar D4 and/or Minetown for BUC/defenses. Cold wand f definitively empty. Bag gold3323, five daggers, lizard corpse d, one J ration+tin N. Nymph nearly stole equipment: avoid adjacent movement that stays in diagonal attack range; use reliable ranged damage/control early.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1044,6 +1067,12 @@
       "observed_at": "2026-12-24T22:22:43.815Z",
       "turn": 6937,
       "summary": "T6909 tame warhorse voluntary step on clean bag T6911 retrieved; applied empty bag, stored 3323 gold + iron shoes + s/k/C/Dx3, status gold0. D4 sphere blast cost5 HP, no further injury; recovered full94. Fourth dagger F recovered, fifth G picked. Stair D5 x47,10 T6937. Actual HP94, AC−5, XP2313."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T22:26:57.888Z",
+      "turn": 6997,
+      "summary": "D5 cleared fresh crocodile/horse and mountain nymph, helmet stolen then exact +1 helm recovered and re-worn AC−5. Cold f empty confirmed. Food hunger resolved, picked H/I/N and puce, one ration remaining. Downstairs verified, D6 x38,12 T6997 full94/94 Pw16, XP2406, loose gold0 in bag."
     }
   ],
   "model_metadata": {
