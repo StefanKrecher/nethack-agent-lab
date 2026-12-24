@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 988,
+  "sequence": 989,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T06:52:06.081Z",
-  "checkpointed_at": "2026-12-24T06:52:06.081Z",
-  "base_revision": "00e12c8018ceaffc40a7e7e13c7abd396d5f57fa",
+  "observed_at": "2026-12-24T06:55:15.523Z",
+  "checkpointed_at": "2026-12-24T06:55:15.523Z",
+  "base_revision": "72961ca8dd16bc0a6db7c6288199709f772a62eb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gehennom (Wizard's Tower, top interior)",
     "dungeon_level": 39,
     "max_dungeon_level": 46,
-    "turn": 35018,
-    "x": 41,
-    "y": 17
+    "turn": 35021,
+    "x": 42,
+    "y": 16
   },
   "stats": {
-    "hp": 196,
+    "hp": 199,
     "hp_max": 199,
     "power": 55,
     "power_max": 55,
@@ -92,9 +92,7 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [
-    "Lev"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -2404,7 +2402,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "location": "inventory",
-      "wear": "left hand",
+      "wear": null,
       "charges": null,
       "enchantment": null,
       "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional. | T30266 exact uncursed after lich malignant aura, off. | T30316 worn RIGHT floats out of pit; off T30332 gentle landing. | T30401 direct levitation after forced shaft. | T31369 verified left hand. | T31393/31459 verified left hand."
@@ -2692,11 +2690,21 @@
     {
       "letter": "j",
       "identity": "cockatrice corpse",
+      "quantity": 0,
+      "buc": "unknown",
+      "location": "inventory",
+      "wear": null,
+      "notes": "T35009 exact fresh corpse from striking kill, T35013 picked selectively after stowing j boots and discarding empty r lamp to maintain unencumbered. At pickup confirmed worn uncursed gauntlets of power, MR, reflection, life saving. W Lev restored T35014. Do not eat. Use only in safe dry corridor, with gloves and Lev; return to Excal and dispose safely after Wizard kill. Source 3.6.7 wield.c, uhitm.c: corpse wield with gloves safe, contact petrifies non-resistant monster; mcastu.c Antimagic blocks destroy armor. | T35016 wielded with verified gauntlets and Lev, T35017 exact Wizard turns to stone with second strike, T35018 Excal restored. Corpse carried, no longer wielded; do not eat; dispose safely once Book secure. | T35020 dropped intact on Wizard statue doorway42,16 after Excal restored."
+    },
+    {
+      "letter": "r",
+      "identity": "Book of the Dead",
+      "appearance": "papyrus spellbook",
       "quantity": 1,
       "buc": "unknown",
       "location": "inventory",
       "wear": null,
-      "notes": "T35009 exact fresh corpse from striking kill, T35013 picked selectively after stowing j boots and discarding empty r lamp to maintain unencumbered. At pickup confirmed worn uncursed gauntlets of power, MR, reflection, life saving. W Lev restored T35014. Do not eat. Use only in safe dry corridor, with gloves and Lev; return to Excal and dispose safely after Wizard kill. Source 3.6.7 wield.c, uhitm.c: corpse wield with gloves safe, contact petrifies non-resistant monster; mcastu.c Antimagic blocks destroy armor. | T35016 wielded with verified gauntlets and Lev, T35017 exact Wizard turns to stone with second strike, T35018 Excal restored. Corpse carried, no longer wielded; do not eat; dispose safely once Book secure."
+      "notes": "T35019 direct ':' floor at dry42,16 showed statue of Wizard of Yendor and papyrus spellbook. T35021 exact selective pickup r papyrus spellbook, no burden. Official NetHack3.6.7 src/objects.c unique OBJECT(OBJ(\"Book of the Dead\", \"papyrus\")); identity source-confirmed; BUC unverified. Do not read outside invocation. All three invocation artifacts now held. No Amulet or ascension."
     }
   ],
   "identified_items": [
@@ -3458,7 +3466,8 @@
     "Wizard1 dry southeast corner x44,15 reached from south shore; third giant eel killed, gray dragon reflected magic missiles and killed via Excal (HP nadir186, restored199). T34991 towel q worn temporarily, exact farlook of (40,11) 'Wizard of Yendor [seen: telepathy]' confirmed; q removed T34992, sighted. Wizard warning5 stays x40,11; no awakening message. Actual diagonal NW from dry44,15 toward x43,14 water, x42,13 and x41,12 inner diggable walls, x40,11 Wizard. No adjacent threats at T34998; warning1 x42,17 outside. G7/G6 preflight: MR, reflection, +6 Excal, horn, t, W, uncursed oilskin, Orb, life saving, confirmed full HP. c wand 7 charges used, unknown remaining, one safe test toward inner wall, then u death 5 used unknown charge, no assumption. If wand fails use alternate dry opening, no uncontrolled approach.",
     "T34998/99 dry44,15 diagonal c succeeded, line x43,14 water and x42,13 newly water, wolf at41,12 with warning5 Wizard40,11. u sixth verified ray NW hit wolf, missed it (likely Wizard, not confirmed), no confirmed Wizard death; second u selection 'Nothing happens', no reliable charges. Stop death ray attempts. Gray dragon corpse x43,15 dry; no adjacent active threats. Prepare safer close approach to lure Wizard onto dry land; avoid combat over water if possible. Check actual settled frame before next decision. Wizard may be awake or still waiting; uncertainty.",
     "T35000 Wizard awakened when approaching x43,14 water; he teleported to dry44,15, inflicted Stun, h cured T35001. Retreat to dry43,15→42,15→door42,16, Wizard dry43,17 then 43,15 then41,15, six confirmed Excal hits, no confirmed death. Wizard disappeared T35007 (healing teleport plausible), HP nadir170 then recovered. Cockatrice adjacent x41,17 bitten but no stoning; y lightning hit once/depleted, E final striking killed T35009, exact fresh corpse. Direct inventory before pickup confirms m gauntlets worn, U MR, s reflection, Excal, life saving, Orb and Bell/Candelabrum intact; field of force direct MR blocked destroy armor. On dry southern corridor W removed briefly, j boots stowed, r lamp dropped to avoid burden, exact corpse picked as j T35013; W restored T35014, Z restored T35015 AC−15. No adjacent threats at current x41,17; no Book or Wizard death. Wizard currently invisible/unlocated.",
-    "MAJOR MILESTONE: T35016 from dry D39(41,17) wielded fresh j cockatrice corpse with gloves and Lev; Wizard teleported onto dry doorway42,16, hit and healed. Actual farlook Wizard of Yendor. First strike missed T35017, second hit exact 'The Wizard of Yendor turns to stone.' Actual farlook afterward 'a statue of the Wizard of Yendor' at42,16, confirmed petrified. Excal restored T35018, HP196/199 AC−15 Lev. Book not yet acquired; may be under statue or on original center40,11 from source, need observe. Wizard is petrified, don't break statue blindly or assume Book inside; unique Book normally drops outside statue if carried. Preserve corpse off wield, gloves worn, no adjacent hostile identified."
+    "MAJOR MILESTONE: T35016 from dry D39(41,17) wielded fresh j cockatrice corpse with gloves and Lev; Wizard teleported onto dry doorway42,16, hit and healed. Actual farlook Wizard of Yendor. First strike missed T35017, second hit exact 'The Wizard of Yendor turns to stone.' Actual farlook afterward 'a statue of the Wizard of Yendor' at42,16, confirmed petrified. Excal restored T35018, HP196/199 AC−15 Lev. Book not yet acquired; may be under statue or on original center40,11 from source, need observe. Wizard is petrified, don't break statue blindly or assume Book inside; unique Book normally drops outside statue if carried. Preserve corpse off wield, gloves worn, no adjacent hostile identified.",
+    "MAJOR MILESTONE BOOK: Wizard petrified on dry doorway42,16, actual ':' floor list showed statue plus papyrus spellbook. Dropped used cockatrice corpse j T35020 (Excal already wield), W removed on actual dry door, selective pickup only b papyrus spellbook → r T35021. Source 3.6.7 objects.c uniquely identifies papyrus as Book of the Dead. HP199 AC−15, unencumbered, no nearby foes. Book BUC unknown; Candelabrum i BUC unknown; Bell G0:3 uncursed historical. Ten fresh candles bagged. Need verify BUC via safe altar (Orcus Town D42 known unaligned altar, not prayer; check actual source/layout and threat). Orb level teleport cooldown over last invocation T34509, p control on dry left when appropriate; verify destination and independent escape before triggering. Invocation square D46(60,11) confirmed. No Amulet or ascension."
   ],
   "known_risks": [
     "D29 trapdoor at62,14 actual fell two levels. D31 new unknown room arrival, G3/G7 no verified route. Adopt W Lev for uncharted grounded Gehennom routes where available, while retaining free action; remove only on known safe squares for stairs or grounded tasks.",
@@ -3846,7 +3855,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "Locate Book of the Dead immediately. Move to dry statue doorway x42,16 (use orthogonal from x42,17), inspect floor with ':', lev remains until safe dry pickup. Unique items drop outside statue if carried, source wizard1 Book generated at40,11 and may remain there. If absent at statue, gear oilskin and Lev before moat, use opened diagonal and actual observed safe dry approach to center; defeat guard(s), verify Book identity/BUC and pick only on dry. No invocation yet. Dispose j corpse safely after Book recovery, Excal wield.",
+  "next_action": "Book of the Dead acquired, all three artifacts held. Do not read now. Prepare BUC verification of r Book and i Candelabrum (G confirmed uncursed 0:3 previously), source Orcus-town unaligned altar on D42; consider controlled Orb level teleport out of Wizard Tower to D42 for safe BUC testing, no prayer/sacrifice in Gehennom, or other verified route. Current W Lev OFF on dry, t RIGHT; p control can wear LEFT then invoke Orb once (last T34509), positive target only. Restore W or needed ring after arrival. Verify seven candles and ritual exact source. No invocation yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8733,6 +8742,12 @@
       "observed_at": "2026-12-24T06:52:06.081Z",
       "turn": 35018,
       "summary": "Wizard of Yendor petrified T35017 at dry42,16 via freshly acquired cockatrice corpse; exact farlook statue verified. No claim Book acquired. Excal restored, HP196/199 AC−15 Lev. G2/G6 verified gloves MR/Lev and dry target, legitimate monster stoning."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T06:55:15.523Z",
+      "turn": 35021,
+      "summary": "D39 x42,16 HP199/199 AC−15, Lev OFF dry. Wizard statue floor exact papyrus spellbook; selective pickup r verified. NetHack 3.6.7 objects.c fixes unique Book appearance papyrus. All three invocation artifacts held. Cockatrice corpse safely dropped; Excal wield, no burden."
     }
   ],
   "model_metadata": {
