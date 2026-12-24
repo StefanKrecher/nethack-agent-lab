@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1157,
+  "sequence": 1158,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T20:34:29.794Z",
-  "checkpointed_at": "2026-12-24T20:34:29.794Z",
-  "base_revision": "d5177c7de82dc45ffad7e1148032ca241609c9dd",
+  "observed_at": "2026-12-24T20:42:04.485Z",
+  "checkpointed_at": "2026-12-24T20:42:04.485Z",
+  "base_revision": "61d013c0d50bb1546915a05dbbd3a00d772a6e12",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,17 +20,17 @@
     "branch": "Sokoban",
     "dungeon_level": 3,
     "max_dungeon_level": 7,
-    "turn": 5109,
-    "x": 27,
-    "y": 5
+    "turn": 5210,
+    "x": 31,
+    "y": 11
   },
   "stats": {
-    "hp": 66,
-    "hp_max": 66,
-    "power": 11,
-    "power_max": 11,
+    "hp": 64,
+    "hp_max": 80,
+    "power": 13,
+    "power_max": 13,
     "ac": -5,
-    "xl": 6,
+    "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 62,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 639
+    "experience_points": 945
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -48,7 +48,8 @@
     "Orcish helm worn T990 after non-cursed pet test; AC−3.",
     "Pet-tested noncursed +1 orcish helm and +0 leather gloves worn, AC−4; inventory confirmed T999.",
     "Magic cancellation 1 from worn +0 mummy wrapping (source-confirmed cloak MC1), no invisibility while worn",
-    "Wielding Excalibur (NetHack 3.6.7 drain resistance and automatic searching; confirmed artifact and wielded, source effect applicable)."
+    "Wielding Excalibur (NetHack 3.6.7 drain resistance and automatic searching; confirmed artifact and wielded, source effect applicable).",
+    "Intrinsic speed (Valkyrie XL7, direct 'You feel quick!' T5127), observed some verified actions consume zero world turns."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -135,7 +136,7 @@
       "enchantment": 0,
       "quantity": 1,
       "buc": "noncursed known from prior inventory display",
-      "wear": "quivered/at ready"
+      "wear": "carried"
     },
     {
       "letter": "o",
@@ -160,14 +161,9 @@
     {
       "letter": "b",
       "identity": "dart",
-      "quantity": 5,
-      "buc": "uncursed"
-    },
-    {
-      "letter": "w",
-      "identity": "elven arrow",
-      "quantity": 10,
-      "buc": "cursed"
+      "quantity": 3,
+      "buc": "uncursed",
+      "wear": "quivered"
     },
     {
       "letter": "y",
@@ -202,13 +198,6 @@
       "enchantment": 0,
       "wear": "worn",
       "notes": "Actual T2911 equipped, AC unchanged; 3.6.7 cloak MC1, prevents invisibility."
-    },
-    {
-      "letter": "h",
-      "identity": "orcish dagger",
-      "quantity": 1,
-      "buc": "uncursed",
-      "notes": "Previously lost, recovered D5 x29,11 T2920 and again T2965"
     },
     {
       "letter": "C",
@@ -302,6 +291,33 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "Sokoban3a x38,14 T4867, not tested; three unknown wands total."
+    },
+    {
+      "letter": "e",
+      "identity": "dart",
+      "quantity": 14,
+      "buc": "unknown"
+    },
+    {
+      "letter": "h",
+      "identity": "hexagonal amulet",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Loot first giant mimic T5146; not worn."
+    },
+    {
+      "letter": "t",
+      "identity": "orcish dagger",
+      "quantity": 1,
+      "buc": "uncursed",
+      "notes": "Recovered earlier h dagger T5154 after dropping cursed arrows, new letter."
+    },
+    {
+      "letter": "w",
+      "identity": "clay ring",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Sokoban4a x31,11 T5207; not worn."
     }
   ],
   "identified_items": [
@@ -379,7 +395,8 @@
     "Sokoban3a matches official dat/sokoban.des soko2-2 (offset30,6) and Wiki Level3a solution; 16 boulders/11 holes. Independently simulated 149 pushes +243 cardinal walks =392 actions, 5 spare. Initial hole glyphs at relative(11,11),(13,11),(16,11) masked by % food; source explicitly holes, retained as blocked until actual fill. T4773 plan index145/392, first five fills P,N,L,O,K verified. Remaining boulder coordinates relative (4,2),(4,3),(5,3),(7,3),(8,3),(2,4),(3,4),(5,5),(6,6),(9,6),(7,7), remaining holes x12..17,y11. Hero relative(3,3) abs33,9, G at(3,4). T4773 attempted down push blocked by unseen monster, I at(3,5) abs33,11; likely dog but must verify before retry. No movement or extra turn yet; screen may have settled on next read. J food ration T4629 and K steel ring T4639 acquired, no encumbrance. Current full66 HP, no status effects.",
     "Sokoban3a T4921 index276/392, 8/11 holes filled (G,F,M since CP1152). Current relative(8,7) abs38,13, remaining boulders (4,2),(4,3),(5,3),(7,3),(8,3),(5,5),(6,6),(9,6); remaining holes x15..17,y11 (16,11 masked by item; verified scripted hole). Dog abs37,13 adjacent. G and M temporarily blocked by unseen pet; safe detours until dog appeared, then verified legal push; no puzzle alterations. Curved wand L acquired T4867, unknown BUC. Full66 HP, normal hunger. Remaining groups J uu, I, H, A, C; exact plan index276 walking toward J.",
     "Sokoban3a T5058 final solution 392/392, all eleven holes filled, five spare boulders (6,2),(4,3),(7,3),(8,3),(9,4). Ctrl+O explicitly three 'Solved.' I,H,C final fills. C blocked by hidden dog marker, safe detour from above and no-attack clearing followed exact restored plan. T5036 hunger resolved by last uncursed cram ration e T5040. Dog x44,17 visible, full66 HP, no status effects, current46,17. Next door48,16 leading to up45,12; verify key and threats. No new moves after overview.",
-    "Sokoban3a outgoing door48,16 checked/unlocked/opened T5063. Red naga adjacent identified immediately, official 3.6.7 monst.c bite2d4 and fire breath2d6, mhitu.c AT_BREA only at range2; chose close single combat with Excalibur, killed T5065 no damage, avoided historical ranged fire exposure. Kobold zombie killed T5069. Red naga corpse fresh and nonpoisonous source flags, attempted eating only naga and explicitly declined kobold. Eating interrupted T5081 by snake; dog consumed partly eaten naga corpse T5082, no intrinsic resistance confirmed. Snake classified and avoided by moving north, no bite. Peaceful dwarf deliberately not attacked. Dog eventually entered room but fought peaceful dwarf, could not bring adjacent to staircase after brief attempts; left temporarily on level4 without attacking peaceful. T5109 ascended up45,12 to final Sokoban layer D3 x27,5 map offset26,4 matches 4a source soko1-1. Full66 HP, no status, $62. Source includes 2 giant mimics disguised as boulders; observe and distinguish before solver use. Treasure is randomized bag of holding or amulet of reflection in one of 3 rooms; no assumption. No pushes yet."
+    "Sokoban3a outgoing door48,16 checked/unlocked/opened T5063. Red naga adjacent identified immediately, official 3.6.7 monst.c bite2d4 and fire breath2d6, mhitu.c AT_BREA only at range2; chose close single combat with Excalibur, killed T5065 no damage, avoided historical ranged fire exposure. Kobold zombie killed T5069. Red naga corpse fresh and nonpoisonous source flags, attempted eating only naga and explicitly declined kobold. Eating interrupted T5081 by snake; dog consumed partly eaten naga corpse T5082, no intrinsic resistance confirmed. Snake classified and avoided by moving north, no bite. Peaceful dwarf deliberately not attacked. Dog eventually entered room but fought peaceful dwarf, could not bring adjacent to staircase after brief attempts; left temporarily on level4 without attacking peaceful. T5109 ascended up45,12 to final Sokoban layer D3 x27,5 map offset26,4 matches 4a source soko1-1. Full66 HP, no status, $62. Source includes 2 giant mimics disguised as boulders; observe and distinguish before solver use. Treasure is randomized bag of holding or amulet of reflection in one of 3 rooms; no assumption. No pushes yet.",
+    "Sokoban4a source soko1-1, map offset26,4, validated initial 18 boulders/16 holes; two giant mimics scripted disguised as boulders, one extra appeared relative7,10 after initial K shove. Original plan 1223 actions independently simulated. T5127 kobold killed, XL7 intrinsic speed, max80HP/Pw13; 14 darts e acquired. Mimic1 at33,14 extra boulder, replan by moving P east one push early at T5135, validated remaining full sequence (omit first future P r), no other changes; stood at31,16, revealed with thrown dagger NE T5136. Four daggers and two darts hit, retreated as mimic approached, final Excalibur kill T5143 no damage. All four daggers recovered after moving N (3 verified pushes); h letter reassigned new hexagonal amulet from corpse, old orcish dagger now t, dropped 10 cursed arrows to avoid burden. Replanned 1198 steps from relative6,11, first N east; current index65/1198, no holes filled yet. Clay ring w acquired T5207. Second giant mimic was on actual F boulder (not extra glyph): attempting planned F push T5208 revealed it, both claws hit for17, source mhitu AD_STCK sets stuck silently. Three single Excalibur hits killed T5210, HP64/80; no further damage or stuck after death. Both scripted mimics now confirmed dead; underlying F boulder remains, all 18 true boulders exact and unchanged relative solver index65. Current relative5,7 abs31,11, no visible hostile. Need recover health, continue revised plan index65. Speed requires valid zero-world-turn action acceptance only when actual position/boulder state changes exactly."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -397,7 +414,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Final Sokoban4a at x27,5, full66 HP. Verify map and exact source soko1-1, 18 actual boulders and 16 holes plus potential two giant mimic disguises. Inspect boulder differences and plan only legitimate actual layout. Giant mimic sticking and zoo danger: use range, choke and HP/emergency thresholds, avoid melee where possible. Simulate Wiki 4a solution; no unchecked push. Dog left previous layer temporarily after fighting peaceful dwarf.",
+  "next_action": "Recover full HP64/80 safely at x31,11; both scripted giant mimics dead. Replan index65/1198, exact map valid, next F left twice; 16 holes still empty. Verify each push including real boulder F and no other glyph. With intrinsic speed, allow unchanged or +1 world turn only when exact movement and all state verified. No blind input. Avoid unknown amulet/rings/wands until safe ID.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -855,6 +872,12 @@
       "observed_at": "2026-12-24T20:34:29.794Z",
       "turn": 5109,
       "summary": "Third layer exit trap checked/unlocked. Red naga killed with two close attacks unharmed, kobold zombie killed. Interrupted naga corpse meal no confirmed intrinsic; dog consumed rest. Poisonous snake avoided. Dog remained behind in conflict with peaceful dwarf; no hero attack. Ascended T5109 to final 4a Sokoban D3 x27,5 with full HP66, AC−5 XL6 XP639. No pushes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T20:42:04.485Z",
+      "turn": 5210,
+      "summary": "First giant mimic revealed at extra boulder; controlled replan early P push enabled ranged attack and kill, no damage; second concealed on real F boulder (counts matched), actual melee ambush 17 HP loss then 3 Excalibur hits killed, HP64/80. Both confirmed dead. XL7 speed, darts/hexagonal amulet/clay ring secured; 4 daggers recovered, cursed arrows dropped. Exact revised path index65 and 18 true boulders/16 holes confirmed."
     }
   ],
   "model_metadata": {
