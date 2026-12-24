@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 907,
+  "sequence": 908,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T01:04:55.264Z",
-  "checkpointed_at": "2026-12-24T01:04:55.264Z",
-  "base_revision": "9bc71bbbf1572b16f8fad5b96279c68925ef3a68",
+  "observed_at": "2026-12-24T01:08:59.027Z",
+  "checkpointed_at": "2026-12-24T01:08:59.027Z",
+  "base_revision": "fb153c03972bc87c84877f5f2db6f23f7b4e2c8e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 28,
     "max_dungeon_level": 39,
-    "turn": 32326,
-    "x": 73,
-    "y": 18
+    "turn": 32353,
+    "x": 60,
+    "y": 3
   },
   "stats": {
     "hp": 191,
@@ -2540,6 +2540,20 @@
       "quantity": 1,
       "buc": null,
       "notes": "T32076 extracted one from five stack, leaving 4+10 untouched in BoH, w lit. | T32160 exact snuffed OUT, partial remaining, preserved for subsequent travel. | T32322 relit exact bright."
+    },
+    {
+      "letter": "v",
+      "identity": "potion of enlightenment",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Observed floor selective pickup T32353; not use until safe BUC."
+    },
+    {
+      "letter": "B",
+      "identity": "jeweled wand",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Observed floor selective pickup T32353; unknown type and charges, outside bag."
     }
   ],
   "identified_items": [
@@ -2753,6 +2767,7 @@
     }
   ],
   "map_summary": [
+    "T32353 D28 x60,3 full HP; path from73,18 north via69,14 to66,11 west55,11 then north56,7 etc; vampire eliminated; food external C-ration consumed; known path west to temple and down stair3,3 via 7,3 jump across sleep gas5,3.",
     "D26 Orb controlled28 after elapsed224; p temporarily RIGHT, ghoul repelled by exact Elbereth. w relit. T32324 'You arrive at the Valley of the Dead'; arrival73,18 normal no adjacent. p removed, t RIGHT restored T32326 full191. Return toward D29 using mapped Valley corridor, after cooldown target D37 to intercept.",
     "D26 cooldown: exact saved restore32169, consumed C-ration T32170, ward16,16 deteriorated to El|cre?h T32218, zruty3 killed min188, re-engraved. Green slime exact fled T32257; moved away west safely to original6,13, renewed exact Elbereth after failed '{lbereth' initial. Ward checked T32319, sasquatch repelled, T32321 full HP and no adjacent. Orb elapsed221. w OFF, 14 untouched.",
     "D26 safe recovery from91→191 by exact dust Elbereth @6,13, no combat. i directly verifies all core gear unchanged after D38 curse: a +6, U GDSM, s reflection, Z protection, M speed, X life saving, f LEFT t RIGHT, p off. Known D26 path6,13 south6,16→12,16→12,14→15,14→15,16→16,16. Actual leather armor8,16 and 9 rocks16,16 left. Identified purple worm and invisible gray dragon, ward caused both and zruty to flee; Elbereth exact T32169, no adjacent foe, full HP. w candle OFF T32160, 14 untouched in bag. Native save verified T32169. Orb elapsed69 world turns; cooldown needs safe completion.",
@@ -3620,7 +3635,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D28 Valley of the Dead @73,18 T32326 full191 PW51 AC−15, f regen LEFT, t free action RIGHT restored, W/p OFF, w relit T32322, 14 untouched bagged. Orb last invoked T32324, cooldown. Use known safe Valley route toward D29: from eastern arrival x73,18 join known x69,16→69,15→69,14→68,13→67,12→66,11→55,11→55,8→56,7→62,7→63,6→63,3→59,3→... previous map_summary CP D28, avoid known sleep gas5,3 (jump boots or alternative digging if permitted), spiked pits16,7/7,4 lev, anti-magic9,8 avoid. Exact current layout and threats, no blind sequences; stage W only as needed safe. Once cooldown >=220 turns while advancing, use p and Orb positive37 (from Gehennom source get_level direct within branch) to land D37, scout Vlad on that floor, go down18,14 to occupy D38 up36,12 BEFORE deliberate Vlad fight if still D38. If Vlad relocated to D37, enter from above to hold ordinary up, do not repeat long pursuit from below. No ascension.",
+  "next_action": "Navigate mapped Valley exit safely, replenish accessible bag food, no voluntary hostile exposure. Orb cooldown through T32544; from within Gehennom target preceding Vlad level and occupy his up stair before fighting.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8021,6 +8036,12 @@
       "observed_at": "2026-12-24T01:04:55.264Z",
       "turn": 32326,
       "summary": "On D26 exact ward6,13 relit w T32322, t temporarily removed, ghoul turned to flee, ward confirmed; p RIGHT worn T32324. #invoke F after >220 turns exact controlled positive28, actual Valley message D28 @73,18 HP191. p removed and t FREE ACTION RIGHT restored T32326, f LEFT unchanged, w lit, no adverse status or adjacent foe. 14 untouched candles bagged. Vlad last alive D38, no Candelabrum. No ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T01:08:59.027Z",
+      "turn": 32353,
+      "summary": "Valley x60,3 HP191/191 PW51 AC−15. Selective pickup v potion enlightenment and B jeweled wand verified. C-ration consumed earlier. Regen ring was off for traversal; free action restored."
     }
   ],
   "model_metadata": {
