@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1073,
+  "sequence": 1074,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T15:48:14.792Z",
-  "checkpointed_at": "2026-12-24T15:48:14.792Z",
-  "base_revision": "f400c86c1765a4913c19ce1ccf7faa65b6a7a15d",
+  "observed_at": "2026-12-24T15:51:48.047Z",
+  "checkpointed_at": "2026-12-24T15:51:48.047Z",
+  "base_revision": "7838782abeee8af0e040c758e2eb8794b1b48555",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,20 +18,20 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 18,
+    "dungeon_level": 20,
     "max_dungeon_level": 47,
-    "turn": 36634,
-    "x": 72,
-    "y": 14
+    "turn": 36654,
+    "x": null,
+    "y": null
   },
   "stats": {
-    "hp": 223,
+    "hp": 203,
     "hp_max": 223,
     "power": 62,
     "power_max": 62,
     "ac": -15,
     "xl": 19,
-    "hunger": "normal",
+    "hunger": "hungry",
     "encumbrance": "unencumbered",
     "gold": 110,
     "wisdom": 16,
@@ -92,7 +92,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Hungry"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -3991,7 +3993,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "D18 T36634 x72,14 full223 AC−15 no status. D19 fountain20,4 dried immediately with no known uncurse; baluchitherium x29,15 blocked route to other fountain51,13, avoided via up28,19. Lizard corpse from bag N eaten T36624, no hunger now; two cursed lizards remain including external J, partly eaten tripe K avoid. Return mapped D18 route towards up12,17, then D17/D16/D15 known fountain72,5. Need food and uncurse promptly. Recovery goal unchanged. Don't rely on prayer prior T36394 unless source-based timing/need; possible benefit for weak hunger but random cooldown; no action without checking. No Amulet; drop D42.",
+  "next_action": "D20 T36654 HP203/223 Hungry. Wizard resurrected T36650 during controlled ordinary troll fight, Double Trouble T36653. #invoke F successful random level teleport D20 T36654, at least one nearby @ likely Wizard; confirm exact position and threats. F cooldown reset. Need food/safe route and curse removal urgently; prayer last T36394 260 elapsed, weak hunger is major trouble source threshold timeout<=200, unknown random cooldown. If Weak assess safe emergency prayer (only when no safer food). No genuine Amulet held. Continue preservation and recovery.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -9388,6 +9390,12 @@
       "observed_at": "2026-12-24T15:48:14.792Z",
       "turn": 36634,
       "summary": "D19 ward20,5, nurse x22,3 avoided. Fountain20,4 dry T36609 on first dip, no glow. Lizard from bag eaten, hunger cleared T36624. Scout towel confirmed baluchitherium adjacent at29,16, then off. Rather than risky fight bypassed and ascended D18 T36634, HP223/223."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T15:51:48.047Z",
+      "turn": 36654,
+      "summary": "D18 route west, hunger, ordinary troll exact 350 nutrition, attacks dealt no initial damage; wizard resurrected T36650, cast Double Trouble T36653 HP193. Invoked Orb F once, actual D20 HP203 T36654. Nearby @, identity not yet confirmed. No Amulet; native save not yet."
     }
   ],
   "model_metadata": {
