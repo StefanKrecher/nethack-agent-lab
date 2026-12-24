@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1156,
+  "sequence": 1157,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T20:31:13.085Z",
-  "checkpointed_at": "2026-12-24T20:31:13.085Z",
-  "base_revision": "49e6101308769510111d33ff6406d1ea0a862162",
+  "observed_at": "2026-12-24T20:34:29.794Z",
+  "checkpointed_at": "2026-12-24T20:34:29.794Z",
+  "base_revision": "d5177c7de82dc45ffad7e1148032ca241609c9dd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 4,
+    "dungeon_level": 3,
     "max_dungeon_level": 7,
-    "turn": 5058,
-    "x": 46,
-    "y": 17
+    "turn": 5109,
+    "x": 27,
+    "y": 5
   },
   "stats": {
     "hp": 66,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 586
+    "experience_points": 639
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -378,7 +378,8 @@
     "After 2b solved, door51,15 trap checked, key i unlocked T4564, opened T4565. Several monsters present; stayed on corridor51,16 for single-file melee, destroyed gnome mummy and straw golem, 4 rothes and gnome zombie; HP min58/66, all recovered by arrival. Observed transformations in room ('ettin mummy turns into a gnome zombie') cause unknown, avoided locations x50/51,y13 where observed; no harm. Tame dog ate rothe corpses, joined hero on up47,10 T4625, verified farlook. Horse and large cat not observed after room fight; exact fate unknown, no direct death evidence. Ascended T4626 to Sokoban level4, x36,17, dog x36,16 adjacent. 3a map offset x30,y6 visual initial; holes partially masked by food glyphs. No pushes. Full66 HP AC−5 XL6 XP586.",
     "Sokoban3a matches official dat/sokoban.des soko2-2 (offset30,6) and Wiki Level3a solution; 16 boulders/11 holes. Independently simulated 149 pushes +243 cardinal walks =392 actions, 5 spare. Initial hole glyphs at relative(11,11),(13,11),(16,11) masked by % food; source explicitly holes, retained as blocked until actual fill. T4773 plan index145/392, first five fills P,N,L,O,K verified. Remaining boulder coordinates relative (4,2),(4,3),(5,3),(7,3),(8,3),(2,4),(3,4),(5,5),(6,6),(9,6),(7,7), remaining holes x12..17,y11. Hero relative(3,3) abs33,9, G at(3,4). T4773 attempted down push blocked by unseen monster, I at(3,5) abs33,11; likely dog but must verify before retry. No movement or extra turn yet; screen may have settled on next read. J food ration T4629 and K steel ring T4639 acquired, no encumbrance. Current full66 HP, no status effects.",
     "Sokoban3a T4921 index276/392, 8/11 holes filled (G,F,M since CP1152). Current relative(8,7) abs38,13, remaining boulders (4,2),(4,3),(5,3),(7,3),(8,3),(5,5),(6,6),(9,6); remaining holes x15..17,y11 (16,11 masked by item; verified scripted hole). Dog abs37,13 adjacent. G and M temporarily blocked by unseen pet; safe detours until dog appeared, then verified legal push; no puzzle alterations. Curved wand L acquired T4867, unknown BUC. Full66 HP, normal hunger. Remaining groups J uu, I, H, A, C; exact plan index276 walking toward J.",
-    "Sokoban3a T5058 final solution 392/392, all eleven holes filled, five spare boulders (6,2),(4,3),(7,3),(8,3),(9,4). Ctrl+O explicitly three 'Solved.' I,H,C final fills. C blocked by hidden dog marker, safe detour from above and no-attack clearing followed exact restored plan. T5036 hunger resolved by last uncursed cram ration e T5040. Dog x44,17 visible, full66 HP, no status effects, current46,17. Next door48,16 leading to up45,12; verify key and threats. No new moves after overview."
+    "Sokoban3a T5058 final solution 392/392, all eleven holes filled, five spare boulders (6,2),(4,3),(7,3),(8,3),(9,4). Ctrl+O explicitly three 'Solved.' I,H,C final fills. C blocked by hidden dog marker, safe detour from above and no-attack clearing followed exact restored plan. T5036 hunger resolved by last uncursed cram ration e T5040. Dog x44,17 visible, full66 HP, no status effects, current46,17. Next door48,16 leading to up45,12; verify key and threats. No new moves after overview.",
+    "Sokoban3a outgoing door48,16 checked/unlocked/opened T5063. Red naga adjacent identified immediately, official 3.6.7 monst.c bite2d4 and fire breath2d6, mhitu.c AT_BREA only at range2; chose close single combat with Excalibur, killed T5065 no damage, avoided historical ranged fire exposure. Kobold zombie killed T5069. Red naga corpse fresh and nonpoisonous source flags, attempted eating only naga and explicitly declined kobold. Eating interrupted T5081 by snake; dog consumed partly eaten naga corpse T5082, no intrinsic resistance confirmed. Snake classified and avoided by moving north, no bite. Peaceful dwarf deliberately not attacked. Dog eventually entered room but fought peaceful dwarf, could not bring adjacent to staircase after brief attempts; left temporarily on level4 without attacking peaceful. T5109 ascended up45,12 to final Sokoban layer D3 x27,5 map offset26,4 matches 4a source soko1-1. Full66 HP, no status, $62. Source includes 2 giant mimics disguised as boulders; observe and distinguish before solver use. Treasure is randomized bag of holding or amulet of reflection in one of 3 rooms; no assumption. No pushes yet."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -396,7 +397,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Sokoban3a complete, safe episode save. Next wake move to door48,16 via filled corridor, trap-check and key unlock, handle any monsters individually from choke. Proceed to up45,12 and fourth/final Sokoban layer, exact source/wikimap simulation. Full66 HP, dog nearby.",
+  "next_action": "Final Sokoban4a at x27,5, full66 HP. Verify map and exact source soko1-1, 18 actual boulders and 16 holes plus potential two giant mimic disguises. Inspect boulder differences and plan only legitimate actual layout. Giant mimic sticking and zoo danger: use range, choke and HP/emergency thresholds, avoid melee where possible. Simulate Wiki 4a solution; no unchecked push. Dog left previous layer temporarily after fighting peaceful dwarf.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -848,6 +849,12 @@
       "observed_at": "2026-12-24T20:31:13.085Z",
       "turn": 5058,
       "summary": "Native r restored same Ensslin dwarven Valkyrie, exact Sokoban D4 x46,17 T5058 HP66/66 Pw11 AC−5 XL6 XP586, five spare boulders and no holes exactly match completed 3a plan. Dog44,17. No world turn consumed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T20:34:29.794Z",
+      "turn": 5109,
+      "summary": "Third layer exit trap checked/unlocked. Red naga killed with two close attacks unharmed, kobold zombie killed. Interrupted naga corpse meal no confirmed intrinsic; dog consumed rest. Poisonous snake avoided. Dog remained behind in conflict with peaceful dwarf; no hero attack. Ascended T5109 to final 4a Sokoban D3 x27,5 with full HP66, AC−5 XL6 XP639. No pushes."
     }
   ],
   "model_metadata": {
