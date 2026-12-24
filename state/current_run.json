@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 994,
+  "sequence": 995,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T07:35:41.014Z",
-  "checkpointed_at": "2026-12-24T07:35:41.014Z",
-  "base_revision": "b06a500d35f8145e3defa51f14680b3598c0cafd",
+  "observed_at": "2026-12-24T07:43:31.256Z",
+  "checkpointed_at": "2026-12-24T07:43:31.256Z",
+  "base_revision": "a5e7fca1da860773deaa5dda6bbd04d175ad8d09",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gehennom (Orcus-town)",
-    "dungeon_level": 42,
+    "branch": "Gehennom",
+    "dungeon_level": 43,
     "max_dungeon_level": 46,
-    "turn": 35045,
-    "x": 31,
-    "y": 4
+    "turn": 35091,
+    "x": 66,
+    "y": 12
   },
   "stats": {
     "hp": 199,
@@ -31,7 +31,7 @@
     "power_max": 55,
     "ac": -15,
     "xl": 17,
-    "hunger": "hungry",
+    "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 23,
     "wisdom": 16,
@@ -92,9 +92,7 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [
-    "Hungry"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -2707,6 +2705,13 @@
       "location": "inventory",
       "wear": null,
       "notes": "T35019 direct ':' floor at dry42,16 showed statue of Wizard of Yendor and papyrus spellbook. T35021 exact selective pickup r papyrus spellbook, no burden. Official NetHack3.6.7 src/objects.c unique OBJECT(OBJ(\"Book of the Dead\", \"papyrus\")); identity source-confirmed; BUC unverified. Do not read outside invocation. All three invocation artifacts now held. No Amulet or ascension."
+    },
+    {
+      "letter": "j",
+      "identity": "scroll of create monster",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "T35059 direct pickup at D42(32,9), possible blank paper via dip in water; do not read."
     }
   ],
   "identified_items": [
@@ -3858,7 +3863,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "Remove conflict or eat on dry floor with distance to R; K tripe ration, safe treatment horn for vomiting; alternative food from actual inventory. Preserve lizard emergency. D42 altar (56,11) candidate; Orcus alive and wants Book per source, never drop artifact if risk of teleport or theft; establish safe altar condition or seek alternative BUC methods.",
+  "next_action": "D43 safe arrival x66,12 T35091 HP199. Orcus alive and wants Book, repeated teleport/curses make D42 altar unsafe; G6/G7 blocked dropping invocation items. Seek identification via known scroll ZLORFIK or spare marker o (unknown charge) and blank paper/water j create monster; review actual bag and food. Orb last T35023, wait until natural cooldown conservatively ~T35160 for possible levelport to safe Minetown resupply/BUC. All artifacts retained, no invocation; prioritize food, portal detection, BUC.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8781,6 +8786,12 @@
       "observed_at": "2026-12-24T07:35:41.014Z",
       "turn": 35045,
       "summary": "Two Excal hits forced Orcus to teleport back x2,4, two hits pit fiend. R advanced adjacent; retreated west x12,4, removed W on dry floor, put on uncursed V conflict left, t right unchanged. R diverted into pit fiend corridor, bypassed east to x31,4 with no disenchantment, AC−15 HP199. R x20,4 behind, Orcus x2,4, warnings in east. Hungry at T35045; stop batch, nutrition before continuing. G2/G4/G8 PASS verified ring and expected conflict diversion; G6 deferred any artifact drop while Orcus alive and targeting Book."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T07:43:31.256Z",
+      "turn": 35091,
+      "summary": "T35047–35053 tripe rotted, unconscious and Deaf, Orcus several rounds, MR and reflection blocked lethal spells/rays; HP nadir159, conscious T35053. f regeneration left, D uncursed fortune cookie and H garlic consumed, moved along known southern path; recovered HP199 T35073 and removed f. Orcus repeatedly teleported, cursed twice (malignant aura T35066 and35080); first inventory verified known core BUC and +6 Excal unchanged, unknown artifact BUC must retest. One/two Excal attacks forced Orcus to retreat, kept MR/reflection, no gear loss; gnome/dwarf zombies destroyed. Naga fire reflected. D42 altar deemed unsafe because Orcus targets Book and teleports; no drop. D43 down arrival actual x66,12 T35091, HP199 AC−15, normal hunger, W/V/f OFF, t RIGHT, candle getting short, 10 fresh bagged. G3 verified safe return route and actual arrival."
     }
   ],
   "model_metadata": {
