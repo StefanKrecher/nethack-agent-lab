@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1202,
+  "sequence": 1203,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T23:50:12.582Z",
-  "checkpointed_at": "2026-12-24T23:50:12.582Z",
-  "base_revision": "b2e06a87f2e4de0652716e9cfb58a23271892885",
+  "observed_at": "2026-12-24T23:56:50.487Z",
+  "checkpointed_at": "2026-12-24T23:56:50.487Z",
+  "base_revision": "b93549a051257f13425fd87ce3160142ed14fd20",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 7,
-    "turn": 7633,
-    "x": 33,
-    "y": 9
+    "turn": 7699,
+    "x": 67,
+    "y": 8
   },
   "stats": {
     "hp": 104,
@@ -33,10 +33,10 @@
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 14,
-    "wisdom": 8,
+    "gold": 22,
+    "wisdom": 9,
     "strength": 18,
-    "dexterity": 14,
+    "dexterity": 15,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
@@ -201,13 +201,6 @@
       "notes": "Source dat/sokoban.des soko4-1 guarantees earth at map (2,11),(3,11); both actual same label recovered T3536/3538. Do not read without BUC and safe need. Altar T7332 direct exact uncursed."
     },
     {
-      "letter": "f",
-      "identity": "wand of cold",
-      "quantity": 1,
-      "buc": "uncursed",
-      "notes": "T6545 tame pony voluntarily picked up iridium wand (dogmove.c checks !obj->cursed); recovered T6561. T6563 engraving effect 'A few ice cubes drop from the wand.' uniquely WAN_COLD in 3.6.7 engrave.c; type called cold. One charge used, remaining unknown. Two additional cold rays T6608 and T6611; charges remaining unknown. Four additional cold rays T6791 (bat/horse), T6813 (rope golem/crocodile), T6837 (fungus/lizard), T6841 (raven). Total seven observed uses including engraving; exact charges unknown, likely depleted or very low. Do not rely. T6969 zap returned 'Nothing happens.' Confirm empty; do not rely or repeat. Altar T7332 direct exact uncursed."
-    },
-    {
       "letter": "J",
       "identity": "food ration",
       "quantity": 1,
@@ -223,10 +216,10 @@
     },
     {
       "letter": "L",
-      "identity": "curved wand (vanish ambiguous)",
+      "identity": "wand of cancellation (mechanically confirmed; display still called vanish ambiguous)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed."
+      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed. T7679 sale quote75 at Lucrezia (unknown items 3/8 discount established horn19), base200 → cancellation or teleportation. On clean public floor x67,8 outside shop, zapped L down onto single ordinary dart T7696; no message, dart remained, retrieved. Then extracted cursed clay ring, dropped and zapped L down T7698; recovered T7699 exact uncursed clay ring, no movement. 3.6.7 zap.c zap_updown→bhitpile→cancel_item unblesses/uncurses. Mechanically confirms cancellation, NOT escape teleport. Three observed charges used total inc initial engraving; exact remaining unknown. NEVER place L in bag of holding. Do not zap self."
     },
     {
       "letter": null,
@@ -234,14 +227,6 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "Loot first giant mimic T5146; not worn. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7312 exact uncursed; DO NOT wear unknown autocursing types until identified.",
-      "wear": "stored in bag u"
-    },
-    {
-      "letter": null,
-      "identity": "clay ring",
-      "quantity": 1,
-      "buc": "cursed",
-      "notes": "Sokoban4a x31,11 T5207; not worn. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Black flash and exact cursed altar menu T7312; do not wear.",
       "wear": "stored in bag u"
     },
     {
@@ -283,7 +268,7 @@
       "identity": "bag of holding (source-guaranteed Sokoban prize; appearance bag, not formally identified)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers. T7168 additionally stored hexagonal amulet, tin, golden potion, murky potion, 2 puce potions, clay/steel/tiger eye rings. Keep emergency lizard/ration, known wands including unknown L, camera, m potion outside. Bag pet-verified noncursed (exact B/U unknown). T7308 dropped filled bag on altar, T7309 exact 'uncursed bag containing 14 items.' No ambiguity remains. Current contents: 3323 gold, former s/k, C, D×3 scrolls, reserve z riding boots, h amulet, w/K/I rings, N tin, q/H/r×2 potions; iron shoes now worn. Wands all outside, lizard/food outside. Do not insert any unknown wand/cancellation/magical container. T7553 extracted all 3323 gold in verified coins-only menu at lawful temple, T7554 donated 3200; bag currently contains no gold, remaining loose 123. Other stored items unchanged. T7617 stored exactly 7 uncursed candles, now 14 items (no gold)."
+      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers. T7168 additionally stored hexagonal amulet, tin, golden potion, murky potion, 2 puce potions, clay/steel/tiger eye rings. Keep emergency lizard/ration, known wands including unknown L, camera, m potion outside. Bag pet-verified noncursed (exact B/U unknown). T7308 dropped filled bag on altar, T7309 exact 'uncursed bag containing 14 items.' No ambiguity remains. Current contents: 3323 gold, former s/k, C, D×3 scrolls, reserve z riding boots, h amulet, w/K/I rings, N tin, q/H/r×2 potions; iron shoes now worn. Wands all outside, lizard/food outside. Do not insert any unknown wand/cancellation/magical container. T7553 extracted all 3323 gold in verified coins-only menu at lawful temple, T7554 donated 3200; bag currently contains no gold, remaining loose 123. Other stored items unchanged. T7617 stored exactly 7 uncursed candles, now 14 items (no gold). T7697 extracted cursed clay ring, now 13 items, 7 invocation candles remain safe. No gold; L cancellation remains outside, never insert."
     },
     {
       "letter": "F",
@@ -338,14 +323,14 @@
       "identity": "horn (unknown exact type)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "Pickup T7439 Mines D5 x27,9. Possible horn of plenty, fire/frost horn or tooled horn. Do not apply without appropriate situation/identity and safe BUC. Never assume unicorn horn from generic horn. T7559–7560 dropped on lawful altar, no flash, recovered exact uncursed horn. Still unknown type; do not blow in temple or assume unicorn horn."
+      "notes": "Pickup T7439 Mines D5 x27,9. Possible horn of plenty, fire/frost horn or tooled horn. Do not apply without appropriate situation/identity and safe BUC. Never assume unicorn horn from generic horn. T7559–7560 dropped on lawful altar, no flash, recovered exact uncursed horn. Still unknown type; do not blow in temple or assume unicorn horn. T7678 shop offer19, source objects.c generic horn base15 tooled vs50 fire/frost/plenty and shk.c unknown item 3/8 reduction; implies magical horn. Refused sale and recovered. T7694 safe apply produced Improvise? prompt, source apply.c/music.c excludes horn of plenty, q cancelled before charge. Fire or frost horn, unknown exact element/charges; don't improvise until suitable hostile line and avoid bounce/friendlies."
     },
     {
       "letter": "e",
       "identity": "lamp (exact type unknown)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "Bought from Izchak T7582 18 gold, no debt. Price suggests oil lamp but not confirmed. BUC and fuel unknown; altar check before lighting. T7617 actual altar uncursed. Still no fuel or exact type verification. Carry outside bag and light only when needed."
+      "notes": "Bought from Izchak T7582 18 gold, no debt. Price suggests oil lamp but not confirmed. BUC and fuel unknown; altar check before lighting. T7617 actual altar uncursed. Still no fuel or exact type verification. Carry outside bag and light only when needed. T7647 actual 'Your lamp is now on'; T7667 'Your lamp is now off.' Bought for18; source oil base10 and magic base50, likely oil, not formally identified; fuel unknown. Carry unlit in lit area, use only when needed."
     },
     {
       "letter": null,
@@ -354,6 +339,27 @@
       "buc": "uncursed",
       "wear": "stored in bag u",
       "notes": "Paid acquisitions T7585/T7588/T7591, direct altar stack 7 uncursed T7617, exact q put in bag T7617. Keep unlit for invocation, recover after future bag BUC check."
+    },
+    {
+      "letter": "r",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Paid 60 gold T7677 in Lucrezia general store."
+    },
+    {
+      "letter": "s",
+      "identity": "tripe ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Paid 20 gold T7682, reserve for taming carnivorous pet, not routine human food."
+    },
+    {
+      "letter": "w",
+      "identity": "clay ring",
+      "quantity": 1,
+      "buc": "uncursed",
+      "notes": "Previously cursed clay ring retrieved from bag T7697, drop and zap L downward T7698, recovered actual 'w - an uncursed clay ring.' Exact type unknown, do not wear blindly. Cancellation of any positive spe possible. Outside bag."
     }
   ],
   "identified_items": [
@@ -485,7 +491,8 @@
     "Mines D6 exact Grotto Town minetn-5 (3.6.7 dat/mines.des verified visible geometry with offset x+2,y+1 and statue gnome king x40,16). Route from up3,2: east5,2→6,3→8,4→9,5→11,5→12,4→13,3 east20,3→20,2 east23,2→24,3 south24,11→26,11→27,10 east34,10→35,11→36,12 east40,12→40,13→41,14. Fire ant T7502–7506: source speed18, two 2d4 bites (physical/fire); retreated but ant closed to adjacent x20,2 while hero19,2; two controlled Excalibur blows killed, no HP/AC loss and no corpse. Prioritize earlier ranged alignment against future fast ants and group risk; no fire resistance inferred. Peaceful G and watchmen identified; statue x40,16. Southeastern x47,17 and x47,13 dead ends, no aggression. Source public map used for route planning only, each actual tile verified. From x42,15→41,15→40,14→39,13→38,12→36,12→35,11→34,10→33,9→33,7, actual + door x33,6. Opened without violence (first resists, second success). Farlook x33,4 lawful altar, x34,3 peaceful priest of Tyr. Entered door x33,6 T7552, exact sacred place and sense of peace; inside x33,5 withdrew 3323 gold, adjacent x34,4 chat north; verified donation 3200, reward message, AC−8, 123 loose, HP94, XP2546 T7554. Priest moved to x33,4 altar, do not attack. Minetown achieved and safe sanctuary confirmed by message. Exact source layout food shop around x7–10,y10–11, candle shop around x27–30,y18–20, other tool/general shops further east; use as hypotheses and verify visible layout. Prioritize candle purchase/ID and additional protections. No game action pending.",
     "T7554–7562: inventory showed all five daggers, Excalibur, armor unchanged, bag 13 items and 123 loose, no food/equipment fire loss observed. Priest safely moved off lawful altar; x33,4 drop and retrieve l T7559–60 gave exact uncursed horn; type still unknown. Left to x33,5→33,6 open temple doorway at T7562, full94 AC−8. Attempted only to rebuild a local observation helper using unsupported eval; no game input from failed tool call, rechecked approved AGENTS/runtime/green CI then exact live state. Source route to candle shop door x26,19: from33,7 south to33,10→32,11→31,12→31,13→32,14→33,15→32,16 west26,16→25,17→25,19; verify actual tiles and handle peaceful blockers, conditional terrain changes possible.",
     "T7562–7591: from lawful temple door33,6 south33,10. Farlook king x32,10 and gnome x30,11 both peaceful; circumvented blocker via32,11→31,11→31,12→31,13→32,14→33,15→32,16 west26,16→25,17→25,18→25,19; confirmed source-consistent Izchak door x26,19, opened normally. Entered and welcome message. Actual lamp x28,19 price18, bought e T7582; 5 candles x29,19 65 bought h T7585, individual x28,18 j and x30,18 q bought13 each T7588/T7591. Inventory verified 7 candles total and lamp, 14 gold, no unpaid items. AC−8 HP94 Pw16, XL8/2546. Candles reserve invocation (not routine light); exact BUC/type/fuel not yet known, check altar. Shopkeeper x27,19 currently blocking sole exit; use safe room movement until moves or no-attack #chat; no attack, no debt. Other candle stacks remain; no further spending before food/loot. Known route backwards to temple. Continue later to general shop (source x61–69 y10–11) for identification/sale and food shop (x7–10,y10–11) after finances; do not sell emergency kit blindly.",
-    "T7591–7633: exited Izchak without debt/attacks via x29,19→28,18→27,19→26,19→25,19; reversed safe route to Tyr temple x33,4. Dropped lamp e and three candle stacks on lawful altar; pickup T7617 exact 7 uncursed candles q and uncursed lamp e (merged coincident candles). Applied bag and stash q, exact 'You put 7 uncursed candles into the bag.' Lamp outside, no fuel/type confirmed. T7619 leaving temple door x33,6 identified red naga hatchling x33,9, DISTINCT from red naga adult: NetHack 3.6.7 monst.c speed10, AC6, level3, one 1d4 physical bite, fire/poison resist and possible conveyance, no dangerous corpse trait. Clear straight line, y two daggers both hit; o throw hit, adjacent low-damage tarnished threat killed with Excalibur T7622; XL9 HP104/104 Pw19/19, AC−8 XP2563. Fresh corpse consumed fully T7630, no fire/poison resistance message, no intrinsic assumed. All three daggers recovered T7632/7633, y×2 quivered again. Hero x33,9 at full HP, peaceful G prior king x32,10 and statue x40,16. General shop eastern route: source Grotto Town conditional blockage x48,14 actual wall, implies alternate northern passage x43,14→43,8→44,7 east48,7→49,8 east55,8→56,7→58,7→59,8 east68,8→door68,9; verify actual tiles. Need light e at frontier. Remaining gold 14; sell confirmed depleted f and other actual noncritical loot, use shop pricing to identify ambiguous items; preserve A/L/m and food."
+    "T7591–7633: exited Izchak without debt/attacks via x29,19→28,18→27,19→26,19→25,19; reversed safe route to Tyr temple x33,4. Dropped lamp e and three candle stacks on lawful altar; pickup T7617 exact 7 uncursed candles q and uncursed lamp e (merged coincident candles). Applied bag and stash q, exact 'You put 7 uncursed candles into the bag.' Lamp outside, no fuel/type confirmed. T7619 leaving temple door x33,6 identified red naga hatchling x33,9, DISTINCT from red naga adult: NetHack 3.6.7 monst.c speed10, AC6, level3, one 1d4 physical bite, fire/poison resist and possible conveyance, no dangerous corpse trait. Clear straight line, y two daggers both hit; o throw hit, adjacent low-damage tarnished threat killed with Excalibur T7622; XL9 HP104/104 Pw19/19, AC−8 XP2563. Fresh corpse consumed fully T7630, no fire/poison resistance message, no intrinsic assumed. All three daggers recovered T7632/7633, y×2 quivered again. Hero x33,9 at full HP, peaceful G prior king x32,10 and statue x40,16. General shop eastern route: source Grotto Town conditional blockage x48,14 actual wall, implies alternate northern passage x43,14→43,8→44,7 east48,7→49,8 east55,8→56,7→58,7→59,8 east68,8→door68,9; verify actual tiles. Need light e at frontier. Remaining gold 14; sell confirmed depleted f and other actual noncritical loot, use shop pricing to identify ambiguous items; preserve A/L/m and food.",
+    "T7633–7699: from temple east x34,10→35,11→38,11→39,12→40,13→41,14→42,15→43,14 north43,8, conditional source route verified. Uncursed lamp e lit T7647; x44,7 east48,7→49,8 east55,8→56,7→58,7→59,8 east68,8. Farlook peaceful gnome lord and watch captain; h distant no contact. Open door68,9 confirmed, welcome Lucrezia general store. Lamp off T7667. Empty cold f sold for88 T7671 after first entrance-square drop did not trigger buying (recovered then offered from x69,10). Shop goods: food ration x62,11 60 (bought r), tripe x61,11 20 (bought s), scroll scare monster x67,11 133, dwarvish mithril-coat x66,11 320, twisted ring x63,11 200, gems64/65 overpriced, no more debt. Price-ID horn l offer19 → magical base50, no sale; L offer75 → cancellation/teleport base200 given unknown-item 3/8, no sale. Recovered both, left shop normally through x67,11→68,11→68,10→68,9→68,8→67,8. T7694 actual wisdom9/dex15. Horn Improvise? and q cancel no turn => NOT horn of plenty, likely fire/frost; exact unknown, preserve. Clear public floor x67,8 checked ':' no objects, dropped uncursed dart, zap L DOWN T7696 dart remained, recovered. Then retrieved cursed clay ring from bag, drop and zap DOWN T7698, pickup T7699 exact uncursed clay ring w. Confirms cancellation (not teleport), no HP loss; keep L outside bag. No unknown item on floor; 22 gold, HP104/104 Pw19, AC−8 XL9 XP2563. Current x67,8 open lit public corridor, distant statue x40,16 only visible. Safe save here if execution boundary; next route back via x59,8 and verified northern passage, or explore further Minetown shops if need, prioritize reliable MR/reflection and escape."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -500,12 +507,12 @@
     "D2 bear trap21,19 under arrows caused 4 HP and wounded leg; now visible. Search suspicious loot sites before approach. Unknown gemstone sales at low quote are not valid ID per shk.c; identify before selling high potential gems."
   ],
   "escape_options": [
-    "Camera v verified functional two flashes, blind/flee conditional, charges exact unknown; not guaranteed escape.",
-    "Excalibur, five daggers, lizard corpse anti-stoning, one food ration J; known up3,2, coaligned sanctuary D6 temple x33,4 altar, peaceful priest (do not attack).",
-    "No confirmed charged teleport wand or reliable emergency healing; ambiguous curved L might be cancellation, teleportation or invisibility, never store in bag. Unidentified magenta m base200, no blind consumption. Cold f empty; striking x likely depleted; fire A known but charges uncertain. No prayer assumed available."
+    "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
+    "Excalibur, five daggers and known uncursed dart b; lizard corpse anti-stoning; two food rations J/r, tin in bag, tripe for taming pet; known up3,2 and lawful temple x33,4 sanctuary.",
+    "No confirmed teleport escape. L mechanically confirmed cancellation by actual uncursing ring, never bag/self-zap. Horn l fire/frost class inferred, exact element/charges unknown, can be strong ranged fallback when trajectory safe; A fire known but exact charge unknown; x striking likely depleted. Cold f sold. Magenta m unknown, no blind consumption. Prayer not assumed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "T7633 x33,9 D6 Grotto Town, XL9 HP104/104 Pw19 AC−8, 14 gold; seven uncursed candles securely in bag, uncursed lamp e outside. First explore public-layout-guided northern connection east via x43,14 and x43,8, verifying each tile. Use lamp when darkness limits observations; don't burn invocation candles. General shop for price ID/liquidity and food. No confirmed fire/poison gained from hatchling. Don't attack peaceful G/@. Source priest donation lower threshold now 3600 after level9.",
+  "next_action": "T7699 Grotto Town public corridor x67,8 full HP104, AC−8, XP2563, $22, Dex15/Wis9. Seven uncursed candles in bag, lamp e off, two food rations plus tin, tripe. L mechanically confirmed cancellation, keep outside bag; horn fire/frost exact unknown. Safe native save for upcoming execution boundary; resume same character. Next consider price ID rings/amulet and actual tool shop, acquire MR/reflection and reliable escape. All goods paid, no debt, no dropped items.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1233,6 +1240,12 @@
       "observed_at": "2026-12-24T23:50:12.582Z",
       "turn": 7633,
       "summary": "Seven uncursed candles stashed in bag, uncursed lamp outside, red naga hatchling killed T7622 after ranged weakening, experience level9 HP104/104 Pw19 AC−8 XP2563, corpse consumed without resistance message. All daggers recovered, y×2 readied T7633."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T23:56:50.487Z",
+      "turn": 7699,
+      "summary": "General store transactions cold wand +88, food−60, tripe−20, 22 gold. Lamp on/off verified, horn Improvise? quit zero game turns, L cancellation confirmed by exact cursed clay ring becoming uncursed after downward zap, dart recovered. Full104/104 Pw19 AC−8 XL9/2563, Dx15 Wi9 x67,8."
     }
   ],
   "model_metadata": {
