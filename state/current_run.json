@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 931,
+  "sequence": 932,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T02:35:04.761Z",
-  "checkpointed_at": "2026-12-24T02:35:04.761Z",
-  "base_revision": "366cb4d4c59d9f6952d2d2c4e716268825300c12",
+  "observed_at": "2026-12-24T02:42:59.514Z",
+  "checkpointed_at": "2026-12-24T02:42:59.514Z",
+  "base_revision": "f6988014f9d7daebbe3a21fa2b81380882a40d20",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 42,
     "max_dungeon_level": 42,
-    "turn": 33428,
-    "x": 2,
-    "y": 4
+    "turn": 33558,
+    "x": 16,
+    "y": 9
   },
   "stats": {
     "hp": 191,
@@ -31,7 +31,7 @@
     "power_max": 51,
     "ac": -15,
     "xl": 16,
-    "hunger": "satiated",
+    "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 23,
     "wisdom": 16,
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T33558 ring W uncursed levitation LEFT exact float, f regeneration OFF, t free action RIGHT unchanged. Lev bypasses many floor traps including fire and holes, preserve critical inventory; remove only on confirmed dry safe squares, restore f for sustained combat. https://nethackwiki.com/wiki/Fire_trap and https://nethackwiki.com/wiki/Levitation.",
     "T33339 exact 'You feel wide awake' after fresh Green-elf corpse fully eaten on D41; permanent intrinsic sleep resistance, distinct from free action. https://nethackwiki.com/wiki/Sleep_resistance. Full HP191/Pw51, no adverse status.",
     "T31459 direct inventory confirms t free action RIGHT, W levitation LEFT, V off, all core armor, MR, reflection, +6 Excalibur, life saving, Orb and rings intact after brief electrical engulf. Lamp extinguished, T31460 relit. HP189 PW46(51), shock resistance unconfirmed.",
     "T31376 temporary D37 crowd response: V conflict RIGHT active, t free action OFF; W Lev LEFT. Restore t when safe. HP187 AC−15. No Blind/Deaf.",
@@ -91,7 +92,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Lev"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -2611,9 +2614,9 @@
     {
       "letter": "w",
       "identity": "candle",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "notes": "T32965 exact one fresh from bag3+10, leaves12 untouched bagged. Exterior w spare OFF; A partly used lit short, relit T32992 after engulf. Keep at least7 fresh for Candelabrum. | T33041 fresh w lit separately, attach declined n; 12 unused bagged. | T33366 getting short, T33426 flickers low, still lit. r lamp now on. Reserve12 bagged."
+      "notes": "T32965 exact one fresh from bag3+10, leaves12 untouched bagged. Exterior w spare OFF; A partly used lit short, relit T32992 after engulf. Keep at least7 fresh for Candelabrum. | T33041 fresh w lit separately, attach declined n; 12 unused bagged. | T33366 getting short, T33426 flickers low, still lit. r lamp now on. Reserve12 bagged. | T33441 spent, flame dies."
     },
     {
       "letter": "n",
@@ -2629,7 +2632,7 @@
       "quantity": 1,
       "buc": "unknown",
       "location": "inventory",
-      "notes": "T33243 pickup D41 62,20, unlit, fuel unknown; use when fresh w burns out, reserve 12 fresh candles. | T33366 applied and exact 'Your lamp is now on'; exterior lit, fuel duration unknown."
+      "notes": "T33243 pickup D41 62,20, unlit, fuel unknown; use when fresh w burns out, reserve 12 fresh candles. | T33366 applied and exact 'Your lamp is now on'; exterior lit, fuel duration unknown. | T33498 direct inventory lit, after fire trap; still actual sole light."
     }
   ],
   "identified_items": [
@@ -2843,6 +2846,7 @@
     }
   ],
   "map_summary": [
+    "D42 up2,4 continuous row4 E10 to12,4 shortcut via cuts3,4 &9,4; passed both directions. West section explored, box10,4 1598 gold/confuse scroll/violet glass left intact. Boulders4,4 12,8 6,6 broken; cut8,7. Route from up east6,4 S6,10 W2,10 S2,16 E6,16 S6,18 E8,18 N8,16 E12,16 S12,18 E18,18 S18,20 E20,20 N20,18 E22,18 N22,12 W20,12 S20,16 W18,16 N18,10 W16,10 N16,9. Fire traps4,16;26,20;16,10; dart6,6 and24,14. Cockatrice11,20 avoided. Shade phasing at20,17 verified farlook blank glyph and destroyed T33527 with blessed Excal, free action protected paralysis. Warhorse killed. New cut23,18 bypassed southeastern deadend. D42 no down yet, current frontier x16,8 east and left x4,12 etc.",
     "D41 ordinary down2,10 exact colon atT33403. Shortcut return from down2,10 N2 to2,8 E2 to4,8 N4 to4,4 E50 to54,4 S6 to54,10 E4 to58,10 S1 to up58,11. All sections walked, cuts13,4 and17,4 link continuous row4; cut55,4 links east region. Iron golem warning5 (mindless, invisible to blind telepathy) identified and killed in chokepoint12,11, HPmin182 full before descent. D42 arrival/up2,4 HP191, no nearby warning.",
     "D41 east maze nearly fully mapped. From 76,7 north boulder76,6 broken; west74,6 anti-magic trap confirmed message 'You feel sluggish', HP188 only, no speed loss; north74,4 W72,4 S72,6 W70,6 N70,4 W68,4 S68,8 E70,8 S70,10 W68,10 S68,12 W66,12 N66,6 W64,6 N64,4 W62,4 S62,8 E64,8 S64,18 (dead yard/branch), back N64,12 W62,12 N62,10 W60,10 N60,4 W56,4 (boulder58,4 broken) S56,8 E57,8. Two Green-elves killed; second fresh corpse successful sleep resistance. D41 terrain view T33310 showed ordinary up58,11 only; remaining frontier candidates 6,4 west, 10,8 north, 76,4 east, 76,16 west/south, 52,17 south, 56,20 north; 62,12 now explored. Central blank x24–50 with warning5 lich/minotaur cluster. Return shortcut cut59,10 from60,10 to58,10 (both sides observed, not yet cut); alternative cut55,6 to54,6 from56,6 once threat clear. Native save confirmed menu r nh367-hdf.",
     "D41 east route: up58,11 S58,12 W56,12 S56,14 E62,14 S62,18 W58,18 S58,20 E68,20 N68,18 W66,18 N66,16 E68,16 N68,14 E76,14 N76,12 W72,12 N72,10 (boulder72,10 broken) E74,10 N74,8 E76,8 N76,7. New boulder76,6. No down yet. Western and southern maze mapped; shortcuts cut15,12,16,7,53,6. East return shortcut possible from current route after surveying. Small mimic disguised as statue18,15 killed. Rust monster and yeti killed without meaningful loss. Up58,11 exact rewalk verified.",
@@ -3733,7 +3737,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Prepare for Wizard of Yendor and Book of the Dead, locate Wizard's Tower and invocation site; Candelabrum/Bell/candles acquired. Preserve core protections and secure safe recovery and return routes.",
-  "next_action": "D42 ordinary up2,4: inspect actual paths using terrain-frontier search and map return route; find fake tower/portal, vibrating square, or down. No blind cuts into center. Oil lamp r lit, w short. Candelabrum i, Bell G, Book missing; preserve seven+ fresh candles and critical supplies.",
+  "next_action": "D42 x16,9 Lev, full HP. Explore x16,8 east branch; use W levitation for unknown passages to avoid fires/trapdoors; stop and reassess on hostile/HP decline, remove only on known dry safe tile. Lamp lit sole, 12 fresh candles bagged. Find D42 down or fake tower; avoid optional shade hunts, locate blank ghost via farlook m then exact adjacent. Book missing.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8278,6 +8282,12 @@
       "observed_at": "2026-12-24T02:35:04.761Z",
       "turn": 33428,
       "summary": "D41 down stairs2,10 verified and native descent D42 x2,4 full HP191/Pw51, AC-15 Xp16 Satiated. Direct north corridor cut13,4,17,4. Lamp operational r. Iron golem was stale warning5; killed safely without death wand. No ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T02:42:59.514Z",
+      "turn": 33558,
+      "summary": "D42 T33558 full HP191/Pw51, Lev exact W LEFT with f OFF/t RIGHT. D42 repeated fire traps and dart traps, core gear direct inventory T33498 intact, w candle spent T33441. Shade blank glyph located by farlook, killed with blessed sword T33527; no HP loss at end. No ascension."
     }
   ],
   "model_metadata": {
