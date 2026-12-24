@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 982,
+  "sequence": 983,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T06:32:47.335Z",
-  "checkpointed_at": "2026-12-24T06:32:47.335Z",
-  "base_revision": "dc6d77e104bfb65655c3932605930fd5c686c988",
+  "observed_at": "2026-12-24T06:37:58.103Z",
+  "checkpointed_at": "2026-12-24T06:37:58.103Z",
+  "base_revision": "ad854a62edd961ca0f32a2ca4a77c1734850e7a7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Gehennom (Wizard's Tower, top interior)",
     "dungeon_level": 39,
     "max_dungeon_level": 46,
-    "turn": 34913,
-    "x": 30,
-    "y": 11
+    "turn": 34980,
+    "x": 42,
+    "y": 17
   },
   "stats": {
     "hp": 199,
     "hp_max": 199,
     "power": 55,
     "power_max": 55,
-    "ac": -15,
+    "ac": -11,
     "xl": 17,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -2428,7 +2428,7 @@
       "quantity": 1,
       "buc": "blessed",
       "location": "inventory",
-      "wear": "cloak",
+      "wear": null,
       "charges": null,
       "enchantment": 2,
       "notes": "T30024 exact wish blessed fireproof+2, altar amber and blessed pickup, swapped w→Z, actual cloak protection and AC−15, exact +2 worn. Fireproof requested not formal ID. | T30395 direct blessed fireproof+2, proven upon fire trap; no damage. | T34733 restored on dry wizard3 entry room, AC-15. | T34826 restored on dry before ladder; AC-15."
@@ -2650,8 +2650,8 @@
       "buc": "uncursed",
       "quantity": 1,
       "location": "inventory",
-      "wear": null,
-      "notes": "T33847 exact retrieved from x, worn T33848 for moat, AC−11. 3.6.7 mhitu.c slip_free protects against wrap. Removed after return T33867, Z +2 cloak of protection restored AC−15. Keep ready exterior for next moat/Plane of Water; reverify BUC. | T34706 confirmed worn AC-11 for moat. | T34732 removed on dry x46,12, still uncursed ready for inner moat. | T34786 exact worn AC-11 before Wizard3 inner moat. | T34826 removed on dry inner room; exact uncursed."
+      "wear": "cloak",
+      "notes": "T33847 exact retrieved from x, worn T33848 for moat, AC−11. 3.6.7 mhitu.c slip_free protects against wrap. Removed after return T33867, Z +2 cloak of protection restored AC−15. Keep ready exterior for next moat/Plane of Water; reverify BUC. | T34706 confirmed worn AC-11 for moat. | T34732 removed on dry x46,12, still uncursed ready for inner moat. | T34786 exact worn AC-11 before Wizard3 inner moat. | T34826 removed on dry inner room; exact uncursed. | T34980 uncursed oilskin worn AC−11 before Wizard1 moat."
     },
     {
       "letter": "v",
@@ -3441,7 +3441,8 @@
     "Wizard2 D40 source-aligned route from down ladder38,17 E3 to41,17, secret42,17 opened E2 to43,17, N2 to43,15 secret43,14 opened N2 to43,13; Woodland-elf killed. E3 to46,13 secret46,14 open S2 to46,15 E to47,15 magic trap (blind/deaf, horn cured exact, spawned warg killed). E2 to49,15 N3 to49,12 secret49,11 opened N2 to49,10 NW48,9 secret48,8 opened. Invisible demilich identified in room, lured and destroyed T34850. N2 from48,9 to48,7 W5 to43,7. No adjacent threat. Source BFS through fixed doors indicates unavoidable central zoo crossing south from door39,8 to door35,16, then west perimeter via x30,16 x26,13 x28,10 x31,10 x32,7 to ladder36,7. Conflict V LEFT now on at dry x43,7, W off, t RIGHT unchanged. HP199 AC−15. Avoid magic trap47,15 on return, detour y16 as observed.",
     "Wizard2 D40 treasure zoo: V conflict left (t right) deployed north corridor. Actual north door39,8 destroyed/open, hold at39/40,7, verified multiple monsters fight each other, mumak/gargoyle/vrocks/ettin/elf mummies/scorpion etc killed in conflict; direct kill of hezrous, umber hulks, clay golem, fire and steam vortices, giant beetles, werewolf (no bite observed). Shocking sphere exploded when stepped away, no HP loss. Umber hulk Conf cured via h. Passed via39,8→38,9→37,10→37,11→37,12→37,13→36,14→35,15, found/opened exit35,16 then S to35,17. Sleeping gas trap34,17 discovered, intrinsic sleep resistance. Did not melee disenchanter, last seen fighting dragon/vortices, death unconfirmed. Minor HP loss to190, recovered 199, 'You feel sluggish' T34883 (possible loss of intrinsic speed, verify gear/attributes; not claim source). V removed exactly T34887, W Lev LEFT restored, t RIGHT unchanged. Continue W via34,17 sleep trap to30,17, secret30,16 then west perimeter via x26,13 x28,10 x31,10 x32,7 toward ladder36,7.",
     "Wizard2 post-zoo route x35,17 W five to30,17 crossing actual sleep gas trap34,17; gas message, no sleep due confirmed intrinsic. Secret door30,16 found/open, N2 to30,15 W4 to26,15 N26,14 secret26,13 found/open N5 to26,9 E2 to28,9 (wrinkled spellbook not taken); secret28,10 found/open S2 to28,11 E3 to31,11 secret31,10 found/open N4 to31,7 secret32,7 found/open E5 to36,7. Actual farlook of36,7 explicitly ladder up. HP199/199 AC−15 Lev, no adjacent monsters (warnings behind tower walls). Source wizard1 arrival local6,5→global30,11 if same offset; top floor moat and sleeping Wizard center local16,5. Need verify exact live layout, guards, risk and safe return; use diagonal dig/death strategy only if actual charges and line. No Book nor ascension.",
-    "Wizard1 actual D39 arrival via D40 ladder36,7 at D39(30,11) full HP199 AC−15 Lev. Source [3.6.7 yendor.des](https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/dat/yendor.des) confirms offset24,6, Wizard center40,11; local6,5 down. Wizard1 left complex starts local4–7; secret doors x29,9; x32,8; x27,14; x35,17; east doors etc. Need locate actual secret door to moat room (random placement), no unverified wall digging through nondiggable sections. G3 arrival stable, warnings at x36–38, etc behind walls. No Wizard observed or awakened, no Book."
+    "Wizard1 actual D39 arrival via D40 ladder36,7 at D39(30,11) full HP199 AC−15 Lev. Source [3.6.7 yendor.des](https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/dat/yendor.des) confirms offset24,6, Wizard center40,11; local6,5 down. Wizard1 left complex starts local4–7; secret doors x29,9; x32,8; x27,14; x35,17; east doors etc. Need locate actual secret door to moat room (random placement), no unverified wall digging through nondiggable sections. G3 arrival stable, warnings at x36–38, etc behind walls. No Wizard observed or awakened, no Book.",
+    "Wizard1 route from lower ladder30,11 NW29,10 secret29,9 found/open N2 to29,8 E2 to31,8 secret32,8 found/open E3 to34,8. Bounded searches west wall x35 y7–12 and lower y12–16 not found (not proof impossible). Spiked pit33,10 found, avoid. Returned via x34,8 W8 to26,8 S6 to26,14 secret27,14 found/open E3 to29,14; quasit and bone devil killed. South room x34,15→34,13 (bounded wall search)→34,17 secret35,17 found/open east to36,17, searched southern wall, actual random secret door42,16 discovered at T34978. x42,17 dry, oilskin n uncursed worn T34980, HP199. Cockatrice left chamber x29,16 last, avoid on return. Actual source mkmaze.c create_secret_door(croom,W_SOUTH|W_EAST|W_WEST). Moor-room entry x42,16 leads to dry row15, southeast corner44,15 candidate for diagonal NW ray to Wizard40,11. Need observe actual terrain and aquatic threats. No Wizard awakening observed."
   ],
   "known_risks": [
     "D29 trapdoor at62,14 actual fell two levels. D31 new unknown room arrival, G3/G7 no verified route. Adopt W Lev for uncharted grounded Gehennom routes where available, while retaining free action; remove only on known safe squares for stairs or grounded tasks.",
@@ -3829,7 +3830,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "Navigate actual left room and secret doors toward dry outer moat room, avoiding awakening Wizard before safe shot. Confirm source coordinate/layout, find random secret door to moat (likely x35 wall or other). Use oilskin before water, dry diagonal dig and death ray if available, backup melee with MR/reflection and prevent book dropping in moat. Verify portal/Orb exit after Book.",
+  "next_action": "Open actual door42,16 from dry42,17, inspect room and kill/avoid aquatic threats from dry bank. Approach verified dry corner44,15 if clear, ensure Wizard center40,11 sleeping (telepathy if necessary and safe); use c diagonal NW once conditional known wand with unknown charge (7 spent), verify actual breach, u death NW once conditional charge (5 spent); if no charge, choose safer fallback, no guess. Preserve Book on dry and plan escape. Oilskin n and Lev, t, MR, reflection verified.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8680,6 +8681,12 @@
       "observed_at": "2026-12-24T06:32:47.335Z",
       "turn": 34913,
       "summary": "Ascended Wizard2 ladder x36,7, arrived Wizard1 D39 x30,11 HP199/199 AC−15 Lev, no adjacent foes. Actual source geometry confirmed by ladder."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T06:37:58.103Z",
+      "turn": 34980,
+      "summary": "Wizard1 D39 x42,17 199/199 AC−11 Lev; discovered actual random south secret door42,16. Uncursed oilskin fitted on dry; no nearby foes. Quasit/bone devil killed, west search unsuccessful, source-driven alternate succeeded."
     }
   ],
   "model_metadata": {
