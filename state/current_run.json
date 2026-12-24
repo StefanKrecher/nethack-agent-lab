@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 894,
+  "sequence": 895,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T00:11:16.565Z",
-  "checkpointed_at": "2026-12-24T00:11:16.565Z",
-  "base_revision": "a7d7e2cabbef385b219d5d839367b29a051ca065",
+  "observed_at": "2026-12-24T00:16:32.017Z",
+  "checkpointed_at": "2026-12-24T00:16:32.017Z",
+  "base_revision": "7f850cd8fc78477fbf488cf1c78706906946986a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Vlad's Tower",
-    "dungeon_level": 38,
+    "dungeon_level": 37,
     "max_dungeon_level": 39,
-    "turn": 31805,
-    "x": 18,
-    "y": 11
+    "turn": 31864,
+    "x": 19,
+    "y": 13
   },
   "stats": {
     "hp": 191,
@@ -90,9 +90,7 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [
-    "levitation"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -1350,8 +1348,8 @@
       "quantity": 0,
       "buc": null,
       "charges": null,
-      "notes": "T18847 direct floor D13(4,13), T18848 exact pickup, T18906 post-lightning inventory still carries f. BUC/charges unverified. 3.6.7 zap.c WAN_SLOW_MONSTER checks resist then mon_adjust_speed(-1); may expel whirly swallower; not guaranteed. Never self-zap (loses intrinsic fast), not immediate reliable escape until verified. | T18949 lightning destroyed/exploded, no longer carried.",
-      "wear": null
+      "notes": "T18847 direct floor D13(4,13), T18848 exact pickup, T18906 post-lightning inventory still carries f. BUC/charges unverified. 3.6.7 zap.c WAN_SLOW_MONSTER checks resist then mon_adjust_speed(-1); may expel whirly swallower; not guaranteed. Never self-zap (loses intrinsic fast), not immediate reliable escape until verified. | T18949 lightning destroyed/exploded, no longer carried. | T31836 exact regeneration LEFT, W OFF, t RIGHT; recovered HP rapidly in dry tower.",
+      "wear": "left hand"
     },
     {
       "letter": "y",
@@ -1383,8 +1381,8 @@
       "identity": "ring of regeneration",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": null,
-      "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action. | T19194 removed exactly from left at full HP due hunger cost, exterior ready for reversible rewear as appropriate. Right p teleport control remains. Left empty; no free action. | T20136 exact put on left, healing. | T22824 exact uncursed on right claw, observed 35→42 after ring swap and checked dry actions. | T22890 removed right to restore teleport control; retained exterior. | T26754 removed left ring successfully after glove uncurse; exterior ready; no regeneration currently. | T28720 briefly wore, T28808 removed; OFF."
+      "wear": "left hand",
+      "notes": "T18969 exact extracted and put on left. Regeneration +1 HP each world turn verified T18970–19009, restores health efficiently; additional hunger cost; reversible. Not free action. | T19194 removed exactly from left at full HP due hunger cost, exterior ready for reversible rewear as appropriate. Right p teleport control remains. Left empty; no free action. | T20136 exact put on left, healing. | T22824 exact uncursed on right claw, observed 35→42 after ring swap and checked dry actions. | T22890 removed right to restore teleport control; retained exterior. | T26754 removed left ring successfully after glove uncurse; exterior ready; no regeneration currently. | T28720 briefly wore, T28808 removed; OFF. | T31836 exact regeneration LEFT, W OFF, t RIGHT; recovered HP rapidly in dry tower."
     },
     {
       "letter": "H",
@@ -1759,7 +1757,8 @@
       "identity": null,
       "buc": null,
       "quantity": 0,
-      "notes": "T23942 exact pickup47,10. | T24117 exact stowed in x; no longer exterior."
+      "notes": "T23942 exact pickup47,10. | T24117 exact stowed in x; no longer exterior.",
+      "wear": null
     },
     {
       "letter": "X",
@@ -2397,7 +2396,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "location": "inventory",
-      "wear": "left hand",
+      "wear": null,
       "charges": null,
       "enchantment": null,
       "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional. | T30266 exact uncursed after lich malignant aura, off. | T30316 worn RIGHT floats out of pit; off T30332 gentle landing. | T30401 direct levitation after forced shaft. | T31369 verified left hand. | T31393/31459 verified left hand."
@@ -2525,7 +2524,7 @@
       "identity": "candle",
       "quantity": 1,
       "buc": null,
-      "notes": "T31674 exact single candle extracted, lit alone; six untouched candles in BoH. T31799 getting short. Do not light remaining stack. Replenish at Vlad tower1 guaranteed 4d2 wax and 4d2 tallow candles; preserve invocation stock."
+      "notes": "T31674 exact single candle extracted, lit alone; six untouched candles in BoH. T31799 getting short. Do not light remaining stack. Replenish at Vlad tower1 guaranteed 4d2 wax and 4d2 tallow candles; preserve invocation stock. | T31859 flame flickers low, still lit T31864, six untouched candles in BoH."
     }
   ],
   "identified_items": [
@@ -2739,6 +2738,7 @@
     }
   ],
   "map_summary": [
+    "Vlad tower3 DL38 exact down18,11, route down x17 to15, x19 to17, east31,17→31,15→33,15→33,11→31,11; locked door30,11 I unlock o4, inside north/center. Lich, baby red D, ice vortex, soldier, black unicorn, water elemental, black dragon, baby green, troll defeated, minHP181 at water elemental, full191 after f regen. Fresh black dragon corpse x24,13 partially eaten but interrupted twice by dragon/troll; DISINT resistance NOT acquired/confirmed, left to protect progress. Hidden doors x25,14 and21,14 found; actual ladder up21,13, arrived tower2 DL37 @19,13 T31864.",
     "Vlad's Tower bottom level, branch entry DL38 @18,11 T31802 from D39 <17,18, message 'The heat and smoke are gone', exact colon staircase down, tower3 fixed source offset x16,y6 matches entry. Lich x17,11 exact, killed in five attacks despite potions healing/speed; HP191. Baby red dragon x17,13 exact, no current adjacent foe. W Lev restored LEFT at T31805, t RIGHT.",
     "D39 second actual up17,18 T31801, normal up15,12. Safe route from east x52,18: wall51,18 too hard (Wizard Tower exterior, no attempt repeat); south cut52,19, x52,20→18,20→18,18→17,18. East perimeter fully traversed x74,4–18, connected dry corridor x20–54, row16 x56–72. Central kraken moat avoided. No confirmed down yet; second up is major branch objective. Nalfeshnee killed3 HP191, ogre avoided after spear miss min190. Candle u low fuel T31799; six remaining untouched.",
     "D39 T31673: verified restored T31641. Cut east21,4, a restored. North corridor x20–54 y4 dry open, @54,4→54,5→54,6, salamander x54,7 killed3 without damage; @54,7 now. T lantern ran out of power, no nearby foe. T31653 blind telepathy identifies kraken x37,8 and vrock x36,9, several ; clustered central; avoid moat. T31669 blind telepathy exact invisible ogre lord x56,5 and salamander x54,7; towel OFF, t/W unchanged. Hunger cured K-ration T31656.",
@@ -3593,7 +3593,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Vlad tower3 actual entry x18,11 DL38, exact down returns D39 branch x17,18. Full HP191 PW51 AC−15, t right/W left. Lich immediately west killed in five hits despite extra healing/speed potions, no damage. Exact baby red dragon was x17,13, now not adjacent. Source tower.des bottom fixed layout offset x16,y6; from entry x18,11 go west x17,11 then south x17,12–15, east via bottom corridor to central secret/ladder x21,13 (source local5,7). Verify every step and trap, no blind attacks. Tower2 contains known chest amulets (one life saving, one strangulation; appearance not established) and water walking boots. Tower1 Vlad speed26, AC−6, weapon 2d10/bite drain (Excalibur protects), six other V; isolate and stage regen/conflict if safe. Source guaranteed extra candles. Existing u candle short, six bagged. Keep return route.",
+  "next_action": "Vlad tower2 DL37 @19,13 T31864 full191 PW51 AC−15, f regen LEFT, t free action RIGHT, W OFF, no Lev. Actual arrival normal, confirm down ladder with colon, source tower2 offset16,6 maps down local3,7 and up local11,5 (27,11). Route east to locked door local9,7 x25,13, open via I key then north path to locked local10,4 x26,10 to up; verify map and exact prompts. Two demons/hell pups/winter wolf can occur, no assumed safe beyond observed. Source one amulet life saving and one strangulation in separate random niche chests; don't wear unknown. Seek tower1 guaranteed spare candles urgently (u flickers), if light expires adjacent vision plus telepathy permitted only verified; consider snuff/using one of six only if necessary to reach replenishment. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7916,6 +7916,12 @@
       "observed_at": "2026-12-24T00:11:16.565Z",
       "turn": 31805,
       "summary": "At D39 second up17,18, full HP, W removed and exact colon 'There is a staircase up here'; < led DL38 @18,11, message 'The heat and smoke are gone.' Exact colon staircase down, source tower3 branch local2,5 and fixed entry geometry match Vlad's Tower. Exact adjacent lich x17,11 killed by five individually observed Excalibur strikes; lich used extra healing then speed, no damage to hero. Baby red dragon x17,13 exact farlook. W restored LEFT, t remains RIGHT, HP191/191 PW51/51 AC−15. No death or ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T00:16:32.017Z",
+      "turn": 31864,
+      "summary": "Tower3 mapped around perimeter, baby red dragon3, ice vortex1, hostile soldier2, black unicorn2 all killed with no lasting damage. Locked gate30,11 I unlocked and opened, water elemental exact killed3, HP181. W removed on dry floor28,11, f regeneration LEFT worn T31836, t RIGHT unchanged. Black dragon exact killed in six strikes min182 and HP recovered; corpse fresh but partially eaten twice interrupted by baby green and troll partisan. Baby green3 and troll2 killed, full HP; no 'very firm', disintegration resistance UNCONFIRMED. u candle flickers low T31859; six still bagged. Abandoned optional corpse, exact ladder up21,13 T31863, < ascended DL37 @19,13 T31864 full191 HP, PW51 AC−15, no status effects; tower2 source geometry matches. No death/ascension."
     }
   ],
   "model_metadata": {
