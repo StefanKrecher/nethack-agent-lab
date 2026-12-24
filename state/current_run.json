@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1074,
+  "sequence": 1075,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T15:51:48.047Z",
-  "checkpointed_at": "2026-12-24T15:51:48.047Z",
-  "base_revision": "7838782abeee8af0e040c758e2eb8794b1b48555",
+  "observed_at": "2026-12-24T15:56:49.534Z",
+  "checkpointed_at": "2026-12-24T15:56:49.534Z",
+  "base_revision": "e32cfd05016c25fa50fb5294825f0604988d2184",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 20,
+    "dungeon_level": 19,
     "max_dungeon_level": 47,
-    "turn": 36654,
-    "x": null,
-    "y": null
+    "turn": 36699,
+    "x": 21,
+    "y": 6
   },
   "stats": {
-    "hp": 203,
+    "hp": 214,
     "hp_max": 223,
     "power": 62,
     "power_max": 62,
@@ -85,8 +85,7 @@
     "T14774 AC−6 from +2 hiking boots exact inventory; T14774 #jump prompt, T14776 actual jump x21,16→x23,17, T14777 actual jump back to x21,16; confirms extrinsic jumping. Source apply.c is_valid_jump_pos physical dist²≤9, target visible, path checked; jump uses walk_path/hurtle_jump then nomul(-1), hunger rnd25. Requires unencumbered, Str≥6, hunger>100, no wounded legs/grab/levitation. Not teleport, obstacle/monster can truncate path, no jumping adjacent to unknown danger. Do not equate 1 displayed turn with one action.",
     "T14792 actual apply h cured Conf after booze, confirming useful horn; curse absent by behavior and fresh-drop source. Cure chance not guaranteed first application, always verify. T14874 cursed ordinary +0 leather gloves worn, AC−7; prevents direct corpse contact stoning in applicable handling, not stone resistance. Rings currently locked under cursed gloves, prioritize remove curse; no damage or inability to move.",
     "T15889 D21 actual 'tame warhorse' exact farlook (32,8), following successful carrot throw along clear line from (32,4). Pet provides tactical support but no guaranteed protection; monitor pet identity and actual proximity, impairment, feed and follow behavior.",
-    "T16119 exact 'You have a sad feeling for a moment, then it passes.' Source 3.6.7 mon.c monkilled emits when mdef->mtame !=0 and DEADMONSTER after invisible kill. Only known living pet was the tame warhorse, so its death is confirmed by message and disappearance; specific killer not visible (xorn nearby, inferred, not proof). No currently verified pet support.",
-    "Orb of Fate carried exterior T20430; half physical damage and half spell damage, warning, luck per NetHack 3.6.7 include/artilist.h."
+    "T16119 exact 'You have a sad feeling for a moment, then it passes.' Source 3.6.7 mon.c monkilled emits when mdef->mtame !=0 and DEADMONSTER after invisible kill. Only known living pet was the tame warhorse, so its death is confirmed by message and disappearance; specific killer not visible (xorn nearby, inferred, not proof). No currently verified pet support."
   ],
   "hypotheses": [
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
@@ -3993,7 +3992,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "D20 T36654 HP203/223 Hungry. Wizard resurrected T36650 during controlled ordinary troll fight, Double Trouble T36653. #invoke F successful random level teleport D20 T36654, at least one nearby @ likely Wizard; confirm exact position and threats. F cooldown reset. Need food/safe route and curse removal urgently; prayer last T36394 260 elapsed, weak hunger is major trouble source threshold timeout<=200, unknown random cooldown. If Weak assess safe emergency prayer (only when no safer food). No genuine Amulet held. Continue preservation and recovery.",
+  "next_action": "D19 T36699 x21,6 HP214/223 AC−15, Hungry; two Wizards active since T36653. **Wizard stole Orb F (0:5) T36660 and Bell G (0:1) T36662**, D20 latest, not recovered. Amulet remains last observed dropped D42. No Orb escape/half damage now; no Bell portal detection. Need recover survival: find food, uncurse d and restore a, then combat/recover artifacts. D19 fountain20,4 dry; other51,13 via mapped route; baluchitherium x29,15 last observed earlier. Nurse @21,4 probable (reverify). Last prayer T36394 305 elapsed, if Weak source major trouble allows timeout<=200, unknown random timeout; choose only if no safer food. External cursed lizard J, another bagged, old tripe K; safe nutrition urgent. Check full inventory and BUC after malicious auras. No new game. Native save next.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -9396,6 +9395,12 @@
       "observed_at": "2026-12-24T15:51:48.047Z",
       "turn": 36654,
       "summary": "D18 route west, hunger, ordinary troll exact 350 nutrition, attacks dealt no initial damage; wizard resurrected T36650, cast Double Trouble T36653 HP193. Invoked Orb F once, actual D20 HP203 T36654. Nearby @, identity not yet confirmed. No Amulet; native save not yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T15:56:49.534Z",
+      "turn": 36699,
+      "summary": "D20 Wizard followed Orb teleport, summoned swarm. Ward61,10 enabled control. Wizard stole Orb F T36660 and Bell G T36662; direct messages. c digging empty. Escaped west route, flame trap23,6 HP1 damage, later Wizard attack HP189; up12,16 to D19 down21,6 T36699 HP214 Hungry. Wizard not visibly confirmed on arrival."
     }
   ],
   "model_metadata": {
