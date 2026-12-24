@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1180,
+  "sequence": 1181,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T22:18:46.312Z",
-  "checkpointed_at": "2026-12-24T22:18:46.312Z",
-  "base_revision": "a72d28ddb971be297d958ad1650cbde32485f28a",
+  "observed_at": "2026-12-24T22:22:43.815Z",
+  "checkpointed_at": "2026-12-24T22:22:43.815Z",
+  "base_revision": "156d6b5d75f308541a56f8fb9f2eb315640f0525",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 7,
-    "turn": 6903,
-    "x": 46,
-    "y": 12
+    "turn": 6937,
+    "x": 47,
+    "y": 10
   },
   "stats": {
     "hp": 94,
@@ -33,14 +33,14 @@
     "xl": 8,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 3323,
+    "gold": 0,
     "wisdom": 8,
     "strength": 18,
     "dexterity": 14,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 2287
+    "experience_points": 2313
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -98,7 +98,8 @@
       "identity": "scroll labeled GNIK SISI VLE",
       "buc": "blessed",
       "quantity": 1,
-      "notes": "Adjama sale quote 50z T2527, same label shop asking178; likely base100. Do not read blindly."
+      "notes": "Adjama sale quote 50z T2527, same label shop asking178; likely base100. Do not read blindly. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "wear": "stored in bag u"
     },
     {
       "letter": "m",
@@ -129,7 +130,8 @@
       "identity": "scroll labeled ELBIB YLOH",
       "buc": "uncursed",
       "quantity": 1,
-      "notes": "Duplicate unknown BUC ELBIB YLOH sold to Adjama for50z T2522, likely base100. Known uncursed copy retained."
+      "notes": "Duplicate unknown BUC ELBIB YLOH sold to Adjama for50z T2522, likely base100. Known uncursed copy retained. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "wear": "stored in bag u"
     },
     {
       "letter": "v",
@@ -160,14 +162,17 @@
       "letter": "C",
       "identity": "scroll labeled VENZAR BORGAVVE",
       "quantity": 1,
-      "buc": "unknown"
+      "buc": "unknown",
+      "notes": " Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "wear": "stored in bag u"
     },
     {
       "letter": "D",
       "identity": "unlabeled scroll (blank paper)",
       "quantity": 3,
       "buc": "unknown",
-      "notes": "Dropped by paper golem T3013, both stacks taken T3016, same D letter."
+      "notes": "Dropped by paper golem T3013, both stacks taken T3016, same D letter. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "wear": "stored in bag u"
     },
     {
       "letter": "q",
@@ -200,7 +205,8 @@
       "identity": "iron shoes",
       "quantity": 1,
       "buc": "unknown",
-      "notes": "Loot Uruk-hai T3646, no wear; BUC check first."
+      "notes": "Loot Uruk-hai T3646, no wear; BUC check first. Stored in bag u T6912; original inventory letter refers to pre-stashing, recheck after retrieval.",
+      "wear": "stored in bag u"
     },
     {
       "letter": "f",
@@ -287,8 +293,8 @@
       "letter": "u",
       "identity": "bag of holding (source-guaranteed Sokoban prize; appearance bag, not formally identified)",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured."
+      "buc": "not cursed, voluntary tame warhorse step on clean bag at x45,12 T6909, no reluctance",
+      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers."
     },
     {
       "letter": "F",
@@ -297,6 +303,13 @@
       "buc": "noncursed known",
       "quantity": 1,
       "notes": "Recovered fourth +0 dagger x48,15 T6874, now F because lizard corpse d. Actual pickup."
+    },
+    {
+      "letter": "G",
+      "identity": "dagger (additional, not original iron shoes)",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Actual pickup T6916 from dwarf corpse pile x47,9; original G iron shoes stored in bag u. Throw only, don't wield before BUC."
     }
   ],
   "identified_items": [
@@ -410,7 +423,8 @@
     "T6563–6632: approached east corridor, leprechaun killed via ranged, all four daggers recovered, $350. Unlocked zoo door x49,17 with key; burnt Elbereth x50,17 verified but attack faded it ('hypocrite'), never assume even burnt ward persists if attacking. Initial zoo farlooks confirmed dangerous spotted jelly and gelatinous cube, also multiple ants, quasit, raven, rot he, leather golem, kobolds, fog cloud. Cold f twice and striking x five observed zaps from x50,17 killed many at range, including spotted jelly, ants, hostile pony, leather golem, raven; cube no longer visible after last zap, NOT independently confirmed dead. Striking destroyed inner door x43,17 and one potion (vapor prompt canceled safely), no HP loss during rays. Never zap through newly observed peaceful gnome king. T6615 killed hostile pony adjacent in corridor without damage after farlook distinction. Stepped into x49,17 zoo door and rothe hit three times, HP91; immediate retreat east then north. Identified peaceful gnome king G blocking east exit and kobold shaman k behind; gray ooze P46,20 confirmed. Dust ward x50,15 verified after one typo T6620; retired north to x49,5 T6632 full HP. Pet last seen x37,5 T6590, fate unknown; no assumption. All puzzles solved, treasure not yet obtained. At last corridor view G50,14 and shaman50,17, plus h34,5 unknown peaceful status. Zoo reward chambers x42,15/17/19; center door destroyed, prize unknown. Continue cautious luring after peaceful G moves; do not fight through crowd or ray through G; maintain HP and verify monster identities. No confirmed poison, MR, reflection. Inventory exact dart count to confirm.",
     "T6632–6735: native restore exact. Inventory verified 3 darts, 4 daggers, Excalibur, armor, food ration+slime mold. Reapproached east corridor, G blocked x50,17; floor ward x50,15 smudged beyond recognition. At x50,16 a raven at49,17 hit/blinded (94→90) diagonally through open doorway, so immediate north retreat, sight returned after four world turns T6646. No further damage, full94 recovered T6660. Lured peaceful G, raven, rothe into east corridor and top hallway; retreated west x32,5 in wider room. Exact dust ward x31,6 at T6669. Tame pony confirmed alive x34,9 then x30,5, gray unicorn confirmed peaceful and dwarf lord peaceful. At T6735 pony attacked gray unicorn, unicorn retaliated and 'The pony is killed!' directly observed. No hero attack. Current x32,5, full94, G40,5 (peaceful gnome king), q46,5, B49,5, u34,8 gray unicorn last seen. Do not fire through G. Wait/pursuit retreat only with purposeful setup; no more pet BUC unless new pet, altar alternative. Zoo prize still not acquired. Last meal T6445 plus one ration and mold, regular hunger.",
     "T6735–6869: G reached x34,5 T6757, stepped south x33,6 to let G enter x33,5 then diagonal northeast x34,5 T6761, no attack. Isolated rothe, four dagger/two dart shots plus one melee kill T6768, no damage, consumed fresh corpse T6776 (source 100 nutrition, safe), all four daggers retrieved. Cold ray T6791 killed giant bat and wounded horse; dagger killed horse T6793. Horse meal interrupted T6800 by missed hobgoblin thrown dagger; no injury. Cleared hobgoblin, kobold shaman, tengu (2 HP loss), orc mummy, rope golem (retreated before grabbing, cold hit then one melee), crocodile (cold beam), rothe, beetle, warg, violet fungus (cold+daggers, avoid stick), lizard, large kobold (which picked up lizard corpse), raven (cold kill), gray ooze (four ranged hits then one Excalibur kill, no rust), fog cloud (source speed1, 3 ranged+one melee kill), red mold (two thrown dagger kill, no passive). Cube DEATH now verified by corpse x50,15 T6817, also spotted jelly corpse. All identified threats cleared; no unverified glyphs at last map. Collected 2865+108 gold, no burden. T6846 lizard corpse acquired (d now lizard corpse), three daggers recovered, one additional +0 dagger left x48,15. T6866 open upper treasure chamber door x43,15, prize field x42,15 exact burnt Elbereth, menu 'scroll called scare monster' and 'bag'; selected only bag and T6869 'u - a bag.' Official dat/sokoban.des only bag of holding vs amulet of reflection conditional prize. Bag of holding obtained; scare scroll left intact. HP94/94 XP2287 XL8 AC−5 $3323. T6869 inventory confirms 1 dart, three carried daggers, lizard corpse, ration+slime mold, same armor and Excalibur. No reflection/MR/poison/fire/shock confirmed.",
-    "T6869–6903: recovered fourth dagger F at x48,15, followed cleared corridor from upper zoo to down staircase. Left scare scroll untouched. Peaceful dwarf lord confirmed on top corridor. New warhorse attacked from behind T6900 ('misses/bites' but HP94 unchanged); threw last slime mold b, devoured, farlook explicitly tame warhorse x30,5. Reached staircase x27,5, : confirmed staircase down; > T6903 landed Sokoban D4 x46,12 same full94/94 Pw16 AC−5 XL8 XP2287 $3323. New visible glyphs d48,13 Z48,14 h48,11 u44,10 e48,9; identify before contact, do not assume familiar or tame. Current tame warhorse fate after descent not confirmed; inspect u. D4 corridor known solved, downstairs x36,17. No hunger/encumbrance. Current inventory now lizard corpse d, four daggers F/y/o/t, one dart, J ration, bag u unknown BUC. Last slime mold used for warhorse. Prior top zoo clear, no need return."
+    "T6869–6903: recovered fourth dagger F at x48,15, followed cleared corridor from upper zoo to down staircase. Left scare scroll untouched. Peaceful dwarf lord confirmed on top corridor. New warhorse attacked from behind T6900 ('misses/bites' but HP94 unchanged); threw last slime mold b, devoured, farlook explicitly tame warhorse x30,5. Reached staircase x27,5, : confirmed staircase down; > T6903 landed Sokoban D4 x46,12 same full94/94 Pw16 AC−5 XL8 XP2287 $3323. New visible glyphs d48,13 Z48,14 h48,11 u44,10 e48,9; identify before contact, do not assume familiar or tame. Current tame warhorse fate after descent not confirmed; inspect u. D4 corridor known solved, downstairs x36,17. No hunger/encumbrance. Current inventory now lizard corpse d, four daggers F/y/o/t, one dart, J ration, bag u unknown BUC. Last slime mold used for warhorse. Prior top zoo clear, no need return.",
+    "T6903–6937 Sokoban D4: corrected landing coordinate x45,12 (cursor and farlook), not x46. Tame dog and newly tamed warhorse confirmed; peaceful dwarf and human zombie, flaming sphere. F dagger missed sphere, o hit, rapid sphere approached diagonally; attempted Excalibur attack but explosion occurred, ducked some blast, 5 HP damage to89, no observed item destruction or fire resistance. Human zombie killed T6906. Dwarf corpse appeared amid pet combat/explosion; cause not fully observed, hero did not target dwarf. Warhorse picked up o then dropped it; F recovered x48,9, fifth dagger G from dwarf pile, o recovered. T6906–6911 pet BUC test bag at x45,12; tame warhorse volunteered step with no reluctance, recovered, confirmed empty and stored gold3323, iron shoes and six scrolls (s,k,C,D×3) T6912; loose gold status zero. Bag not cursed per pet evidence; exact B/U unknown. Keep all wands and lizard corpse outside. Warhorse struck unseen foe, explosion confused it T6921; hero no damage, exact foe unknown. Continued through confirmed open door x48,16, along solved south corridor to x36,17, air crackled from gnomish wizard prior to stair but no damage; verified down and D5 x47,10 T6937 full HP. D5 map shows G x42,14 unknown, other visible static fields. Downstairs x35,8. Pet fate after descent unconfirmed."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -428,7 +442,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "On Sokoban D4 x46,12, full HP; identify nearby d/Z/h/u/e before movement. Isolate threats, move safely to downstairs x36,17 and continue through solved branches toward altar/Minetown. Warhorse tamed immediately before descent; no unverified assumptions. BUC-check bag at altar or using verified tame animal away from peaceful combat. Seek defenses before dangerous depth.",
+  "next_action": "On Sokoban D5 x47,10 full94/94; verify G identity, known solved route to down stairs x35,8, avoid unknown threats. $0 loose but $3323 inside noncursed pet-tested bag u. Five daggers, lizard corpse and all wands outside. Recover gold when priest/shop needed. Continue to D6 and main, BUC check amulet/rings and seek key defenses. No reward reflection; do not infer amulet identity.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1024,6 +1038,12 @@
       "observed_at": "2026-12-24T22:18:46.312Z",
       "turn": 6903,
       "summary": "F +0 dagger recovered. Hostile warhorse became explicitly tame after last slime mold. Stairs x27,5 confirmed down and traversed to D4 x46,12 at T6903; full94/94 and $3323, nearby d/Z/h/u/e not yet classified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T22:22:43.815Z",
+      "turn": 6937,
+      "summary": "T6909 tame warhorse voluntary step on clean bag T6911 retrieved; applied empty bag, stored 3323 gold + iron shoes + s/k/C/Dx3, status gold0. D4 sphere blast cost5 HP, no further injury; recovered full94. Fourth dagger F recovered, fifth G picked. Stair D5 x47,10 T6937. Actual HP94, AC−5, XP2313."
     }
   ],
   "model_metadata": {
