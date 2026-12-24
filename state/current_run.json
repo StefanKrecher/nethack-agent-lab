@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1173,
+  "sequence": 1174,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T21:47:35.946Z",
-  "checkpointed_at": "2026-12-24T21:47:35.946Z",
-  "base_revision": "321f06f05273acf138b358afc05455c0eb620dda",
+  "observed_at": "2026-12-24T21:56:45.749Z",
+  "checkpointed_at": "2026-12-24T21:56:45.749Z",
+  "base_revision": "1a9fe353e457bbf46452fde14fa1c450a9f7885d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 3,
     "max_dungeon_level": 7,
-    "turn": 6563,
-    "x": 32,
-    "y": 15
+    "turn": 6632,
+    "x": 49,
+    "y": 5
   },
   "stats": {
     "hp": 94,
@@ -33,14 +33,14 @@
     "xl": 8,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 114,
+    "gold": 350,
     "wisdom": 8,
     "strength": 18,
     "dexterity": 14,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 1385
+    "experience_points": 1757
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -186,7 +186,7 @@
       "identity": "wand of striking",
       "quantity": 1,
       "buc": "not cursed (pet-tested)",
-      "notes": "T6553 engraving effect 'The wand unsuccessfully fights your attempt to write!' uniquely WAN_STRIKING in 3.6.7 engrave.c; type called striking T6563. One charge consumed, remaining unknown."
+      "notes": "T6553 engraving effect 'The wand unsuccessfully fights your attempt to write!' uniquely WAN_STRIKING in 3.6.7 engrave.c; type called striking T6563. One charge consumed, remaining unknown. Five observed additional zaps at zoo T6609–6612, killed/struck several foes, last message wand misses tengu, XP rose to1737 and cube no longer visible. Remaining charges unknown; may be empty."
     },
     {
       "letter": "E",
@@ -207,7 +207,7 @@
       "identity": "wand of cold",
       "quantity": 1,
       "buc": "not cursed (pet-picked up)",
-      "notes": "T6545 tame pony voluntarily picked up iridium wand (dogmove.c checks !obj->cursed); recovered T6561. T6563 engraving effect 'A few ice cubes drop from the wand.' uniquely WAN_COLD in 3.6.7 engrave.c; type called cold. One charge used, remaining unknown."
+      "notes": "T6545 tame pony voluntarily picked up iridium wand (dogmove.c checks !obj->cursed); recovered T6561. T6563 engraving effect 'A few ice cubes drop from the wand.' uniquely WAN_COLD in 3.6.7 engrave.c; type called cold. One charge used, remaining unknown. Two additional cold rays T6608 and T6611; charges remaining unknown."
     },
     {
       "letter": "J",
@@ -234,7 +234,8 @@
       "identity": "dart",
       "quantity": 4,
       "buc": "unknown",
-      "wear": "quivered"
+      "wear": "quivered",
+      "notes": "One dart expended vs leprechaun; exact count uncertain (inventory verification pending)."
     },
     {
       "letter": "h",
@@ -255,7 +256,7 @@
       "identity": "wand of fire",
       "quantity": 1,
       "buc": "not cursed (pet-tested)",
-      "notes": "T6544 tame pony voluntarily stepped on four wand stack x31,14 with no reluctance; all other 3 retrieved T6547. T6548–6549 engraving A explicitly 'This balsa wand is a wand of fire!', burned exact Elbereth at31,14. One charge used, remaining unknown."
+      "notes": "T6544 tame pony voluntarily stepped on four wand stack x31,14 with no reluctance; all other 3 retrieved T6547. T6548–6549 engraving A explicitly 'This balsa wand is a wand of fire!', burned exact Elbereth at31,14. One charge used, remaining unknown. T6605 second engraving consumed one charge; burnt Elbereth at50,17 faded upon attack T6608. Charges unknown."
     },
     {
       "letter": "d",
@@ -397,7 +398,8 @@
     "T6171 J fills twelfth hole rel19,1; four remain. Hostile pony x34,5 T6179 farlook. Source 3.6.7 mondata.h befriend_with_obj requires VEGGY food for horses, objects.c food ration VEGGY; dog.c tamedog marks peaceful before tameness checks. Threw uncursed partly eaten ration F west, 'misses' message but farlook explicitly peaceful pony. F left at x34,5 T6180; no further food needed, J still carried. Several peaceful creatures (dwarf lord, hobbit, gray unicorn, pony) individually verified, no attacks on them. Raven x34,10 T6224 farlook: fast blinding attack risk; exact ward after two imperfect inscriptions, one dagger d NE missed T6226, waited on verified ward, 'raven turns to flee' T6231; one Excalibur strike, then three NE dagger throws o/y/t hit, last killed T6233 without damage/blindness. Four daggers on floor observed glyphs x33,11 rel7,7, x34,10 rel8,6, x35,9 rel9,5 (one pile, identities to verify); also prior dart glyph x29,11. Currently carried Excalibur and four darts e only for combat. Return for daggers using generic peaceful guard (walkAny4 only recognizes gray unicorn, rejects peaceful pony; no move attempted). Current exact index915/1198, 6 boulders rel3,5 5,5 11,5 5,8 3,12 9,12; 4 holes rel20..23,y1; hero31,13 rel5,9, HP94/94 Pw16/16 XL8 XP1355, no hostile visible; peaceful pony28,15. No trap entry or damage.",
     "T6234–6246 recovered all four daggers by following planned D pushes to permit safe access, o at33,11 y34,10 d/t35,9. Exact plan index927 then continued. D filled 13th hole relative20,1 T6263. B push blocked by unseen I34,9 T6280, detour and explicit no-attack m into clear tile verified stale marker; peaceful pony moved from blocker. Two slime molds b collected x30,9 T6288; unencumbered. B blocked by I33,7 T6319, detoured and confirmed peaceful dwarf lord ('Pardon me'), waited until moved then B fills 14th hole rel21,1 T6339. A push blocked by I31,12 T6364, detour m confirmed peaceful pony, waited and returned, push succeeded T6369. Current A north push blocked by marker I at31,14 T6377 (not yet identity-confirmed), no change in map/position from preceding exact step1073. Hero x31,16 rel5,12, plan cursor1074/1198, exact remaining four boulders rel11,5 5,11 3,12 9,12 and two holes rel22,1 and23,1. No damage/trap entry. HP94/94 Pw16/16, XP1355, normal hunger. Four daggers and four darts plus two slime molds and J ration. Avoid any new threats; no blind pushes.",
     "T6377–6387 last A blocker I31,14 identified peaceful hobbit, pony also moving through choke. Safe side detour, waited until both beyond target, returned diagonally to x31,16; A push succeeded T6388. A fills 15th hole rel22,1 T6418. Hill orc at34,5 T6420, two dagger shots kill at range T6428 no damage; d/y and 52 gold recovered T6433, $114. Fresh hill orc corpse source 3.6.7 monst.c no poison, 200 nutrition and dwarf not orc; completed eating T6445 without status. Second hill orc at37,8 T6450, one dagger hit, scimitar wielded, one controlled Excalibur kill T6454 no damage; dagger recovered T6456. Last E blocker I32,12 T6471 resolved sideways explicit no-attack 'Pardon me, pony', waited until it moved, push succeeded. E filled final rel23,1 hole T6519. EXACT 1198/1198 revised plan complete, zero holes, two spare boulders rel3,12 and9,12. Ctrl+O confirmed Sokoban levels3,4,5,6 ALL 'Solved.' Position x48,5 rel22,1 full94/94 Pw16/16 AC−5 XL8 XP1385, $114. No trap entry or damage in this segment. Reward NOT yet acquired. Current peaceful dwarf lord x28,5, no known hostile visible. Door to treasure zoo x49,17 according to verified level map, must prepare before entry. Unidentified hexagonal amulet, four wands A/x/f/L, two rings w/K; no confirmed MR/reflection/poison/fire/shock. Full HP and verified Excalibur shield/plate etc, food last corpse T6445 and J ration + 2 slime molds; need safe identification and plan for zoo. Do not equate solving puzzle with getting reward.",
-    "After all Sokoban puzzles solved, decided to prepare rather than open zoo blind. Returned west through filled corridor, south to x31,14. T6541 tame pony acquired via slime mold b, direct farlook tame T6542. Drop A/x/L/f stack on clean x31,14 T6543; moved north and directly observed tame pony voluntarily step on stack T6544 (no reluctance; dogmove.c cursed_object_at/cursemsg). It picked up iridium f T6545, other three recovered T6547. A engraving T6548 explicitly identifies wand of fire; burned exact Elbereth at x31,14 T6549. Pet dropped f, picked again, later recovered T6561; no curse per source. Pet killed peaceful hobbit T6559 without hero action; do not infer alignment effect without evidence. Copper x verified striking unique source message, type called striking; curved L ambiguous vanish (cancel/invis/teleport), called vanish ambiguous; f iridium cold unique ice cubes, called cold. All four wand tests consume one charge each; count unknown. No injury/status during testing; current x32,15 full94 HP, four daggers, four darts, one slime mold, ration, pets tame pony and peaceful gray unicorn observed. Permanent burnt Elbereth31,14 available for recovery but not reliable against all creatures or attacks; inspect on arrival. Zoo door still unopened, next plan advance with known fire/cold/striking and pet, ensure safe ward in corridor before door."
+    "After all Sokoban puzzles solved, decided to prepare rather than open zoo blind. Returned west through filled corridor, south to x31,14. T6541 tame pony acquired via slime mold b, direct farlook tame T6542. Drop A/x/L/f stack on clean x31,14 T6543; moved north and directly observed tame pony voluntarily step on stack T6544 (no reluctance; dogmove.c cursed_object_at/cursemsg). It picked up iridium f T6545, other three recovered T6547. A engraving T6548 explicitly identifies wand of fire; burned exact Elbereth at x31,14 T6549. Pet dropped f, picked again, later recovered T6561; no curse per source. Pet killed peaceful hobbit T6559 without hero action; do not infer alignment effect without evidence. Copper x verified striking unique source message, type called striking; curved L ambiguous vanish (cancel/invis/teleport), called vanish ambiguous; f iridium cold unique ice cubes, called cold. All four wand tests consume one charge each; count unknown. No injury/status during testing; current x32,15 full94 HP, four daggers, four darts, one slime mold, ration, pets tame pony and peaceful gray unicorn observed. Permanent burnt Elbereth31,14 available for recovery but not reliable against all creatures or attacks; inspect on arrival. Zoo door still unopened, next plan advance with known fire/cold/striking and pet, ensure safe ward in corridor before door.",
+    "T6563–6632: approached east corridor, leprechaun killed via ranged, all four daggers recovered, $350. Unlocked zoo door x49,17 with key; burnt Elbereth x50,17 verified but attack faded it ('hypocrite'), never assume even burnt ward persists if attacking. Initial zoo farlooks confirmed dangerous spotted jelly and gelatinous cube, also multiple ants, quasit, raven, rot he, leather golem, kobolds, fog cloud. Cold f twice and striking x five observed zaps from x50,17 killed many at range, including spotted jelly, ants, hostile pony, leather golem, raven; cube no longer visible after last zap, NOT independently confirmed dead. Striking destroyed inner door x43,17 and one potion (vapor prompt canceled safely), no HP loss during rays. Never zap through newly observed peaceful gnome king. T6615 killed hostile pony adjacent in corridor without damage after farlook distinction. Stepped into x49,17 zoo door and rothe hit three times, HP91; immediate retreat east then north. Identified peaceful gnome king G blocking east exit and kobold shaman k behind; gray ooze P46,20 confirmed. Dust ward x50,15 verified after one typo T6620; retired north to x49,5 T6632 full HP. Pet last seen x37,5 T6590, fate unknown; no assumption. All puzzles solved, treasure not yet obtained. At last corridor view G50,14 and shaman50,17, plus h34,5 unknown peaceful status. Zoo reward chambers x42,15/17/19; center door destroyed, prize unknown. Continue cautious luring after peaceful G moves; do not fight through crowd or ray through G; maintain HP and verify monster identities. No confirmed poison, MR, reflection. Inventory exact dart count to confirm."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -415,7 +417,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Zoo prep materially improved: fire A, striking x, cold f noncursed by observed pet tests, remaining charges unknown; L ambiguous do NOT zap at foe. Tame pony, full94 HP, four daggers and four darts. Consider safe BUC on hexagonal amulet and rings only if needs warrant (uncursed amulet of strangulation still autocurses, do not wear unidentified). Return via known route to far east corridor, study zoo source and ensure safe retreat with verified ward (ideally burnt Elbereth near door, budget one fire charge); check door trap/lock, open only full HP and inspect every new monster. Avoid reflected/bouncing ray risk and friendly in line. Prize not yet obtained.",
+  "next_action": "At x49,5 on solved corridor full HP, safe from visible threats; preserve character and resume zoo after verified save. On resume identify h34,5 if approached, determine G movement and shaman position, use safe chokepoint and avoid cube/ooze melee where possible. Do not zap through peaceful gnome king; wait for passage or approach from controlled position. Prize not obtained. Check exact inventory and wand charges by observations only. No dangerous status or prompt visible.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -969,6 +971,12 @@
       "observed_at": "2026-12-24T21:47:35.946Z",
       "turn": 6563,
       "summary": "44 turns post-puzzle. Zähmung pony verified. Four unknown wand stack voluntarily crossed by tame pony without reluctance; iridium picked up and later recovered. Three wand identities now verified: A fire (explicit), x striking (unique source message), f cold (ice cubes). L ambiguous vanished engraving. One use each, unknown remaining charges. Burnt Elbereth31,14. Pony killed peaceful hobbit, hero did not attack. Full94/94 Pw16, AC−5 XL8 XP1385, $114. Zoo unopened."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T21:56:45.749Z",
+      "turn": 6632,
+      "summary": "At x49,5 rel23,1: HP94/94 Pw16/16 AC−5 XL8 XP1757 gold350. Zoo door opened legitimately; rays reduced crowd; no direct confirmation cube death; rothe inflicted3 then disengaged. Peaceful gnome king G and shaman behind blocked corridor. Gray ooze identified. Exact dust ward x50,15 verified T6620. Prize not obtained. No active prompt."
     }
   ],
   "model_metadata": {
