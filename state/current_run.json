@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1106,
+  "sequence": 1107,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T17:44:28.733Z",
-  "checkpointed_at": "2026-12-24T17:44:28.733Z",
-  "base_revision": "943f53ef68ed78593253d002c1228eea14f81401",
+  "observed_at": "2026-12-24T17:47:58.039Z",
+  "checkpointed_at": "2026-12-24T17:47:58.039Z",
+  "base_revision": "b4328f2156978fd79d332bbac56e7c985d38dd14",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 5,
-    "turn": 1536,
-    "x": 35,
-    "y": 15
+    "turn": 1549,
+    "x": 37,
+    "y": 13
   },
   "stats": {
     "hp": 37,
@@ -186,7 +186,8 @@
     "Main D4 from altar east x10,5→18,5 south→18,12→20,12 dead end (3 searches, no hidden passage). Back18,9 west y9→14,9 south14,16 connects starting room east via13,16; branch14,14 east y14 along corridor to34,14. At30,14 farlook manes32,14 and destroyed from range with h T1221, h retrieved32,14 T1224. North34,13→34,12 east to37,12 room x37..41,y12..15, east door42,12 open, south unvisited exit42,15. x43,12→43,10 east to47,10→47,9 east49,9 north49,5 east51,5 north51,3 dead end; search revealed hidden door52,3 T1257; untrap negative T1258 and opened T1259. Room x53..62,y3..8 empty; south door53,9 opened T1278→53,10 east56,10→57,11→58,12 east63,12. Locked south door63,13 untrap negative, uncursed key i used and unlocked T1292, opened T1293. Large empty southeast room x52..66,y14..17; east door67,15 opened T1302→68,15 north68,10→69,10→69,8→70,7 north70,4 east71,4 T1317. Partial east room around x73..76,y3..5 now visible. No D4 down found yet; explore room then unvisited branches near central room/other exits. Pet nearby.",
     "Main D4 NE room x74..76,y3..5 via71,4 east, no stair/items. Went back x70,4→70,7→69,9→68,10→68,15→67,15 door; large southeast room west exit51,16→44,16, diagonal toward43,15 failed 'carrying too much to get through' despite unencumbered; chose safe detour rather than abandoning gear. Returned via63,13→63,12 west to57,11→56,10→53,10→53,9→53,3→52,3→51,3→51,5 west49,5 south49,9→47,9→47,10→43,10 south43,15 (other side squeeze), crossed central room via42,15→38,15→38,12→34,12. Branch33,12→33,10→31,10→31,8→29,8 north29,5 into room x20..27 y5..10. DOWN24,7 confirmed glyph (not x25); room west wall19, adjacent to unexplored dead-end20,12 corridor and old altar route18,5..12. Floating eye observed x27,8 T1452, repeated ranged throws h,b,o, h retrieved then thrown again, all three currently on ground (pet moved b/o). Pet killed eye and ate corpse T1467 (no hero telepathy). Hero x26,5 over +0 dagger b; other daggers visible x27,5 and27,6; verify identities on pickup. Pet nearby x26,7; no known other hostile.",
     "D4 all 3 thrown daggers recovered T1468/1470/1472 (b +0 ready, h uncursed, o blessed). D4 down24,7 reached T1475, tame kitten adjacent. Main D5 T1476 arrived up3,5 in northwest small room x2..5,y3..5; 25 gold underfoot not yet picked, tame kitten2,4 killed gnome on arrival. No other visible hostile. Up3,5 guaranteed retreat.",
-    "D5 up3,5 gold25 picked; room x2..4 y3..5, east corridor5,5→8,5 south8,8 east10,8→11,9 room x12..22,y7..10, statue red mold13,7 harmless, gold25 at14,10, fountain21,10 left. East exit23,10→27,10→28,11 east to34,11, kobold shaman identified and one-shot T1512. South branch35,12→41,12 east blocked by boulder42,12; back37,12→37,14 hunger T1526, consumed uncursed food l by T1532. South37,15 west open door36,15, small room x33..35,y15..17, boulder33,15 and gecko corpse35,15 with gold25. T1535 stepped west from36,15 onto previously hidden rolling-boulder trap35,15; boulder missed, no injury. Terminal transient stale T1534 during animation, comma opened menu at T1535, then selected only gold T1536; no corpse. Hero x35,15 at full37, fountain35,16. Avoid trap tile and boulder path; verify visible trap once off it. Safe retreat east36,15 then37,15 toward up route. Other branch35,10 not investigated."
+    "D5 up3,5 gold25 picked; room x2..4 y3..5, east corridor5,5→8,5 south8,8 east10,8→11,9 room x12..22,y7..10, statue red mold13,7 harmless, gold25 at14,10, fountain21,10 left. East exit23,10→27,10→28,11 east to34,11, kobold shaman identified and one-shot T1512. South branch35,12→41,12 east blocked by boulder42,12; back37,12→37,14 hunger T1526, consumed uncursed food l by T1532. South37,15 west open door36,15, small room x33..35,y15..17, boulder33,15 and gecko corpse35,15 with gold25. T1535 stepped west from36,15 onto previously hidden rolling-boulder trap35,15; boulder missed, no injury. Terminal transient stale T1534 during animation, comma opened menu at T1535, then selected only gold T1536; no corpse. Hero x35,15 at full37, fountain35,16. Avoid trap tile and boulder path; verify visible trap once off it. Safe retreat east36,15 then37,15 toward up route. Other branch35,10 not investigated.",
+    "D5 rolling boulder initially ended at37,15, blocked only visible doorway exit. At36,15 farlook confirmed boulder37,15 and stone38,15; ordinary push failed T1537. Official NetHack 3.6.7 src/trap.c launch_obj explicitly checks both launch endpoints and swaps them if needed; rolling hits use dmgval; src/objects.c boulder max die20. No wand/pickaxe, no nearby hostile, HP37 and AC−4, abandoning gear to squeeze would lose critical protection. Controlled attempt at trap35,15 T1538 avoided trigger, sit T1539 sat on corpse, stepped off34,15 then deliberately retriggered once T1541: boulder missed and relocated33,15, freed37,15. Confirmed actual animation settled and exact positions; exited via36,15→37,15→37,13 T1549, pet alive. No further trap attempts. Avoid this room and both trap endpoints. Fountain35,16 not safe to use because known trap corridor."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -198,7 +199,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D5 x35,15 T1536 full37 AC−4 XL3 after rolling boulder trap missed. Keep this critical hazard mapped; move off trap into known safe x34,16 only if observed terrain and no threat, or east back through verified open door36,15. Do not eat corpse. Search adjacent suspicious boulder/trap lines before exposure (especially corridor-aligned boulders/corpses), and wait by observation rather than inputs during animations. Seek alternative route and XP; food2 ration/2 cram/2 slime, $106. No prayer.",
+  "next_action": "D5 x37,13 T1549 full37 HP AC−4, XL3, escape from boulder trap room verified. Explore alternative branch35,10 from main corridor via37,12→35,12→35,11 if passable; avoid boulder42,12 unless known route/push safe. Do not return trap35,15 or fountain35,16. Treat boulders plus corpse or rumor as trap indicators, search before crossing. Need XP5, safe escape/ID. Pet on37,12 verified tame previously.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -350,6 +351,12 @@
       "observed_at": "2026-12-24T17:44:28.733Z",
       "turn": 1536,
       "summary": "Major near miss: D5 roll-boulder trap at35,15 triggered from36,15 T1535, 'A boulder misses you', HP37 unchanged. Prior boulder33,15 and corpse35,15 were clue; lack of presearch was tactical oversight. Follow-up comma issued during stale T1534 animation, then terminal synchronized (pickup menu T1535) and only gold selected. G2/G0 correction: explicit suspicion-based search and no further command until animation fully settled."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T17:47:58.039Z",
+      "turn": 1549,
+      "summary": "G8 recovery: Boulder blocked sole visible exit. Ordinary push failed T1537; inspected actual 3.6.7 source trap.c launch_obj and objects.c boulder damage die20. With full37, AC−4, no adjacent hostile and no feasible low-risk push or digging, controlled one actual retrigger T1541 moved boulder back, missed hero, then exited. This was bounded damage risk, not guaranteed safety; no repeat after clearance. HP37 unchanged, pet alive. Permanent candidate rule: do not enter rolling-boulder alignment when no alternate exit, search near conspicuous boulders and corpses first."
     }
   ],
   "model_metadata": {
