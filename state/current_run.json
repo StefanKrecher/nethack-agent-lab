@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 927,
+  "sequence": 928,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T02:18:13.968Z",
-  "checkpointed_at": "2026-12-24T02:18:13.968Z",
-  "base_revision": "f5a9210a0504516e51a2204def44c2d4031f6e79",
+  "observed_at": "2026-12-24T02:23:20.115Z",
+  "checkpointed_at": "2026-12-24T02:23:20.115Z",
+  "base_revision": "94c81bd9ff954819f0a3feaced87395150a2af8b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 41,
     "max_dungeon_level": 41,
-    "turn": 33124,
-    "x": 6,
-    "y": 8
+    "turn": 33268,
+    "x": 76,
+    "y": 7
   },
   "stats": {
     "hp": 191,
@@ -2613,6 +2613,22 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "T32965 exact one fresh from bag3+10, leaves12 untouched bagged. Exterior w spare OFF; A partly used lit short, relit T32992 after engulf. Keep at least7 fresh for Candelabrum. | T33041 fresh w lit separately, attach declined n; 12 unused bagged."
+    },
+    {
+      "letter": "n",
+      "identity": "scroll of teleportation",
+      "quantity": 1,
+      "buc": "unknown",
+      "location": "inventory",
+      "notes": "T33140 selective pickup D41 hill giant pile16,12, not an available escape on no-teleport levels; BUC unverified."
+    },
+    {
+      "letter": "r",
+      "identity": "oil lamp",
+      "quantity": 1,
+      "buc": "unknown",
+      "location": "inventory",
+      "notes": "T33243 pickup D41 62,20, unlit, fuel unknown; use when fresh w burns out, reserve 12 fresh candles."
     }
   ],
   "identified_items": [
@@ -2826,6 +2842,7 @@
     }
   ],
   "map_summary": [
+    "D41 east route: up58,11 S58,12 W56,12 S56,14 E62,14 S62,18 W58,18 S58,20 E68,20 N68,18 W66,18 N66,16 E68,16 N68,14 E76,14 N76,12 W72,12 N72,10 (boulder72,10 broken) E74,10 N74,8 E76,8 N76,7. New boulder76,6. No down yet. Western and southern maze mapped; shortcuts cut15,12,16,7,53,6. East return shortcut possible from current route after surveying. Small mimic disguised as statue18,15 killed. Rust monster and yeti killed without meaningful loss. Up58,11 exact rewalk verified.",
     "D41 up58,11 via N58,10 W54,10 N54,4 W18,4 S18,6 W16,6 N16,4 W14,4 S14,10 E16,10 N16,8 (boulder broken16,9) E18,8 S18,10 E20,10 S20,12 W16,12 S16,14 W12,14 S12,20 W8,20 N8,18 E10,18 N10,11 NW9,10 W8,10 S8,12 W6,12 N6,8. Four hill giants and wood golem cleared, minotaur & cockatrice ray killed. No stairs yet. Cockatrice corpses7,12 do not handle.",
     "D40 short return route fully walked both directions: up19,14 E3 to22,14 S6 to22,20 E10 to down32,20. Hezrou killed on route without HP loss. D41 arrival/up58,11; warning5 at50,15. D40 central warning cluster bypassed.",
     "D40 T32963–32999 west/south:6,19→6,20→8,20, candle short; extracted single w from3+10, 12 untouched bagged.8,20→8,14→10,14→10,16, stationary nalfeshnee14,16 exact blind farlook; towel off, cut south10,17→10,17, broke boulder10,18 and restored Excal;10,20 east18,20 cut19,20→23,20. Warning2 adjacent j ochre jelly engulf T32990 (acid, no resist), HP178, candle extinguished. Two Excal hits exact kill in message history T32991, min173; relit A declined Candelabrum prompt. i exact core gear intact sword+6 rustproof, reflection, armor, f/t, u death, G Bell0:3, i Candelabrum no candles, c ration, w spare, A lit. Safe single waits full HP T32999. Acid resistance not confirmed; avoid j if identified, use ranged cool resource if feasible; monster can engulf on single step unexpectedly. Current x23,20 no adjacent foe.",
@@ -3713,7 +3730,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Prepare for Wizard of Yendor and Book of the Dead, locate Wizard's Tower and invocation site; Candelabrum/Bell/candles acquired. Preserve core protections and secure safe recovery and return routes.",
-  "next_action": "D41 continue geometry/map toward ordinary down, avoid optional threats, high warning5 use actual farlook and safer ranged/retreat before repeated melee. Preserve at least one death charge for Wizard, current remaining unknown. HP restored.",
+  "next_action": "D41 northeast: boulder76,6, identify and break with d, restore a; search upper right ordinary down. Do not enter central warning5 mass. Reserve 12 fresh candles, r lamp untested. CP interval max150. Save at safe spot before session expiry.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8234,6 +8251,12 @@
       "observed_at": "2026-12-24T02:18:13.968Z",
       "turn": 33124,
       "summary": "Minotaur surprise initial HP175, two melee hits HP157 then142; decision gate switched to u death ray (actual kill verified T33102), recovery corridor f regen full HP191 at T33120 and T33124 x6,8. A used up, w fresh lit, 12 untouched bagged. Cockatrice killed by bounce."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T02:23:20.115Z",
+      "turn": 33268,
+      "summary": "D41 x76,7 HP191 AC-15 Xp16. Teleport scroll n and lamp r exact pickup, no burden. Northeast boulder76,6; prior boulder72,10 dug, +6 Excal restored."
     }
   ],
   "model_metadata": {
