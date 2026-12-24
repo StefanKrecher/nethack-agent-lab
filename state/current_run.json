@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 928,
+  "sequence": 929,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T02:23:20.115Z",
-  "checkpointed_at": "2026-12-24T02:23:20.115Z",
-  "base_revision": "94c81bd9ff954819f0a3feaced87395150a2af8b",
+  "observed_at": "2026-12-24T02:27:31.930Z",
+  "checkpointed_at": "2026-12-24T02:27:31.930Z",
+  "base_revision": "7117970d0a97334d04167f3479143ed2571e9933",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 41,
     "max_dungeon_level": 41,
-    "turn": 33268,
-    "x": 76,
-    "y": 7
+    "turn": 33339,
+    "x": 57,
+    "y": 8
   },
   "stats": {
     "hp": 191,
@@ -31,7 +31,7 @@
     "power_max": 51,
     "ac": -15,
     "xl": 16,
-    "hunger": "normal",
+    "hunger": "satiated",
     "encumbrance": "unencumbered",
     "gold": 23,
     "wisdom": 16,
@@ -42,6 +42,7 @@
     "intelligence": 9
   },
   "confirmed_protections": [
+    "T33339 exact 'You feel wide awake' after fresh Green-elf corpse fully eaten on D41; permanent intrinsic sleep resistance, distinct from free action. https://nethackwiki.com/wiki/Sleep_resistance. Full HP191/Pw51, no adverse status.",
     "T31459 direct inventory confirms t free action RIGHT, W levitation LEFT, V off, all core armor, MR, reflection, +6 Excalibur, life saving, Orb and rings intact after brief electrical engulf. Lamp extinguished, T31460 relit. HP189 PW46(51), shock resistance unconfirmed.",
     "T31376 temporary D37 crowd response: V conflict RIGHT active, t free action OFF; W Lev LEFT. Restore t when safe. HP187 AC−15. No Blind/Deaf.",
     "T31367–69 t uncursed ring of free action RIGHT, W uncursed levitation LEFT, V conflict OFF, q towel OFF. Exact actual wearing messages; full HP191 AC−15. No Stun, Blind, Deaf or Hallu.",
@@ -2603,9 +2604,9 @@
     {
       "letter": "c",
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "notes": "D40 T32905 floor24,4, picked T32907; ready outside bag, temporary burden resolved by stowing old known lamps/marker."
+      "notes": "D40 T32905 floor24,4, picked T32907; ready outside bag, temporary burden resolved by stowing old known lamps/marker. | T33296 hungry, T33299 completed eating exact, normal."
     },
     {
       "letter": "w",
@@ -2842,6 +2843,7 @@
     }
   ],
   "map_summary": [
+    "D41 east maze nearly fully mapped. From 76,7 north boulder76,6 broken; west74,6 anti-magic trap confirmed message 'You feel sluggish', HP188 only, no speed loss; north74,4 W72,4 S72,6 W70,6 N70,4 W68,4 S68,8 E70,8 S70,10 W68,10 S68,12 W66,12 N66,6 W64,6 N64,4 W62,4 S62,8 E64,8 S64,18 (dead yard/branch), back N64,12 W62,12 N62,10 W60,10 N60,4 W56,4 (boulder58,4 broken) S56,8 E57,8. Two Green-elves killed; second fresh corpse successful sleep resistance. D41 terrain view T33310 showed ordinary up58,11 only; remaining frontier candidates 6,4 west, 10,8 north, 76,4 east, 76,16 west/south, 52,17 south, 56,20 north; 62,12 now explored. Central blank x24–50 with warning5 lich/minotaur cluster. Return shortcut cut59,10 from60,10 to58,10 (both sides observed, not yet cut); alternative cut55,6 to54,6 from56,6 once threat clear. Native save confirmed menu r nh367-hdf.",
     "D41 east route: up58,11 S58,12 W56,12 S56,14 E62,14 S62,18 W58,18 S58,20 E68,20 N68,18 W66,18 N66,16 E68,16 N68,14 E76,14 N76,12 W72,12 N72,10 (boulder72,10 broken) E74,10 N74,8 E76,8 N76,7. New boulder76,6. No down yet. Western and southern maze mapped; shortcuts cut15,12,16,7,53,6. East return shortcut possible from current route after surveying. Small mimic disguised as statue18,15 killed. Rust monster and yeti killed without meaningful loss. Up58,11 exact rewalk verified.",
     "D41 up58,11 via N58,10 W54,10 N54,4 W18,4 S18,6 W16,6 N16,4 W14,4 S14,10 E16,10 N16,8 (boulder broken16,9) E18,8 S18,10 E20,10 S20,12 W16,12 S16,14 W12,14 S12,20 W8,20 N8,18 E10,18 N10,11 NW9,10 W8,10 S8,12 W6,12 N6,8. Four hill giants and wood golem cleared, minotaur & cockatrice ray killed. No stairs yet. Cockatrice corpses7,12 do not handle.",
     "D40 short return route fully walked both directions: up19,14 E3 to22,14 S6 to22,20 E10 to down32,20. Hezrou killed on route without HP loss. D41 arrival/up58,11; warning5 at50,15. D40 central warning cluster bypassed.",
@@ -3730,7 +3732,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Prepare for Wizard of Yendor and Book of the Dead, locate Wizard's Tower and invocation site; Candelabrum/Bell/candles acquired. Preserve core protections and secure safe recovery and return routes.",
-  "next_action": "D41 northeast: boulder76,6, identify and break with d, restore a; search upper right ordinary down. Do not enter central warning5 mass. Reserve 12 fresh candles, r lamp untested. CP interval max150. Save at safe spot before session expiry.",
+  "next_action": "Resume Attempt24 exact D41 x57,8 T33339, HP191/Pw51 Satiated sleep resistance now confirmed. Find ordinary down using terrain frontier analysis: x6,4 west and x10,8 north still major unexplored west; x76,16 and x76,4 east and x52,17,56,20 remaining. Reroute via safe verified ordinary wall cuts, not central warning5 mass. No voluntary pauses. A consumed, w lit, oil lamp r untested; 12 fresh candles untouched. Preserve death wand u after one confirmed use, remaining unknown. Continue toward fake tower/portal and vibrating square, Book still missing. Native save confirmed logged in Ensslin, Resume last save nh367-hdf.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8257,6 +8259,12 @@
       "observed_at": "2026-12-24T02:23:20.115Z",
       "turn": 33268,
       "summary": "D41 x76,7 HP191 AC-15 Xp16. Teleport scroll n and lamp r exact pickup, no burden. Northeast boulder76,6; prior boulder72,10 dug, +6 Excal restored."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T02:27:31.930Z",
+      "turn": 33339,
+      "summary": "T33328 second Green-elf killed, fresh corpse exact floor57,8 then consumed T33339, exact 'You feel wide awake'; full HP191/Pw51 AC-15 Xp16 Satiated. Native S y returned Hardfought EU signed Ensslin r Resume last save nh367-hdf. D41 anti-magic trap74,6 did 3 HP, source/wiki confirmed no speed loss. No ascension."
     }
   ],
   "model_metadata": {
