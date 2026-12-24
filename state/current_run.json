@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 977,
+  "sequence": 978,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T06:16:17.978Z",
-  "checkpointed_at": "2026-12-24T06:16:17.978Z",
-  "base_revision": "decc1593ab5221cecf93d1073ed812c3d78f3b90",
+  "observed_at": "2026-12-24T06:23:52.182Z",
+  "checkpointed_at": "2026-12-24T06:23:52.182Z",
+  "base_revision": "dbe08f90996a7e9e9a86793e7b179a800b37c232",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom (Wizard's Tower, middle interior)",
     "dungeon_level": 40,
     "max_dungeon_level": 46,
-    "turn": 34856,
-    "x": 43,
-    "y": 7
+    "turn": 34887,
+    "x": 35,
+    "y": 17
   },
   "stats": {
     "hp": 199,
@@ -92,7 +92,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Lev"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -2225,7 +2227,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "T28559 exact formal identification; OFF. Crowd control asset, evaluate slot and effects. | T29623 exact uncursed conflict ring LEFT, equipped at safe D26 down. | T30169 direct uncursed V right, effective monster-vs-monster combat. | T30306 removed before priestess. | T31350 exact V worn left after t removed, crowd control for Baalz and demons. Restore t promptly when threat resolved. | T31369 verified not worn. | T31376 verified right hand. | T31393/31459 verified not worn. | T34512 temporarily LEFT, W removed on dry, t RIGHT retained. Conflict caused distant fights, burps and confirmed hell hound pup killed; T34522 V removed, T34526 W restored. No ongoing conflict.",
-      "wear": "left hand"
+      "wear": null
     },
     {
       "letter": "i",
@@ -2402,7 +2404,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "location": "inventory",
-      "wear": null,
+      "wear": "left hand",
       "charges": null,
       "enchantment": null,
       "notes": "T30019 fourth wish; amber altar, W blessed. Put on right, float message and exact ID, removed on dry altar T30021. Functional. | T30266 exact uncursed after lich malignant aura, off. | T30316 worn RIGHT floats out of pit; off T30332 gentle landing. | T30401 direct levitation after forced shaft. | T31369 verified left hand. | T31393/31459 verified left hand."
@@ -3436,7 +3438,8 @@
     "Wizard3 D41 inner moat: from door30,16 east to dry bank31,16; killed first Kraken and giant eel from dry x31,16/15, second Kraken from dry x31,13 (HP nadir190 then recovered). c seventh charge opened wall33,13; x32,13 water, x33,13 opening dry. Crossed to33,13; vampire bat transformed to vampire lord at34,13; invisible demilich at35,13 summoned Yeenoghu at32,12 plus eel32,14. Retreat west onto x32,13 exposed Conf from Yeenoghu; h horn immediately cured, free action prevented paralysis, returned dry31,13 then south via31,16 to doorway30,16 and west29,16. Yeenoghu teleported adjacent, isolated dry combat four Excal hits killed exactly T34804. HP175/199, AC-11, no Conf, Lev. Inventory direct confirms n uncursed worn, U MR, s reflection, t free action, X life saving, M speed, +6 Excal all intact. Vampire lord and demilich not dead; demilich warning4 around31,14 and x36,13, eel warning1 x33,15. Main ladder not reached.",
     "Retreated to dry west room x26,16 after Yeenoghu, regenerated while monitoring. Vampire lord pursued and destroyed T34818; full HP recovered. Returned via x29,16 E2 to31,16 N3 to31,13; E2 across water x32,13 to dry33,13 then E to34,13. Invisible demilich struck twice, escaped up ladder T34825 (not dead). Actual farlook of35,13 confirms ladder up; restored Z AC-15 on dry, n uncursed off; x35,13 T34827 HP199. Source wizard2 arrival down ladder local14,11, expected global38,17, no moat; zoo inside. Prepare for injured demilich arriving above, actual arrival check. Return ladder and route known.",
     "Wizard2 D40: ascended exact ladder D41(35,13), message 'You float up the ladder', arrived D40(38,17) full HP199/199 AC-15 Lev. Source layout offset (24,6) confirmed; down ladder local14,11, up local12,1 → x36,7. Central zoo warnings mass x33–41 y10–14, likely sleeping until disturbed, do not charge. Entry room x38–41 y17 with secret east door x42,17. Route via local18,11 door to x43,17, north x43,15, west? consult full yendor.des and actual map. No demilich visible on arrival, fled previously so alive until confirmed. Preserve t free action, reflection, MR, Orb, AC15.",
-    "Wizard2 D40 source-aligned route from down ladder38,17 E3 to41,17, secret42,17 opened E2 to43,17, N2 to43,15 secret43,14 opened N2 to43,13; Woodland-elf killed. E3 to46,13 secret46,14 open S2 to46,15 E to47,15 magic trap (blind/deaf, horn cured exact, spawned warg killed). E2 to49,15 N3 to49,12 secret49,11 opened N2 to49,10 NW48,9 secret48,8 opened. Invisible demilich identified in room, lured and destroyed T34850. N2 from48,9 to48,7 W5 to43,7. No adjacent threat. Source BFS through fixed doors indicates unavoidable central zoo crossing south from door39,8 to door35,16, then west perimeter via x30,16 x26,13 x28,10 x31,10 x32,7 to ladder36,7. Conflict V LEFT now on at dry x43,7, W off, t RIGHT unchanged. HP199 AC−15. Avoid magic trap47,15 on return, detour y16 as observed."
+    "Wizard2 D40 source-aligned route from down ladder38,17 E3 to41,17, secret42,17 opened E2 to43,17, N2 to43,15 secret43,14 opened N2 to43,13; Woodland-elf killed. E3 to46,13 secret46,14 open S2 to46,15 E to47,15 magic trap (blind/deaf, horn cured exact, spawned warg killed). E2 to49,15 N3 to49,12 secret49,11 opened N2 to49,10 NW48,9 secret48,8 opened. Invisible demilich identified in room, lured and destroyed T34850. N2 from48,9 to48,7 W5 to43,7. No adjacent threat. Source BFS through fixed doors indicates unavoidable central zoo crossing south from door39,8 to door35,16, then west perimeter via x30,16 x26,13 x28,10 x31,10 x32,7 to ladder36,7. Conflict V LEFT now on at dry x43,7, W off, t RIGHT unchanged. HP199 AC−15. Avoid magic trap47,15 on return, detour y16 as observed.",
+    "Wizard2 D40 treasure zoo: V conflict left (t right) deployed north corridor. Actual north door39,8 destroyed/open, hold at39/40,7, verified multiple monsters fight each other, mumak/gargoyle/vrocks/ettin/elf mummies/scorpion etc killed in conflict; direct kill of hezrous, umber hulks, clay golem, fire and steam vortices, giant beetles, werewolf (no bite observed). Shocking sphere exploded when stepped away, no HP loss. Umber hulk Conf cured via h. Passed via39,8→38,9→37,10→37,11→37,12→37,13→36,14→35,15, found/opened exit35,16 then S to35,17. Sleeping gas trap34,17 discovered, intrinsic sleep resistance. Did not melee disenchanter, last seen fighting dragon/vortices, death unconfirmed. Minor HP loss to190, recovered 199, 'You feel sluggish' T34883 (possible loss of intrinsic speed, verify gear/attributes; not claim source). V removed exactly T34887, W Lev LEFT restored, t RIGHT unchanged. Continue W via34,17 sleep trap to30,17, secret30,16 then west perimeter via x26,13 x28,10 x31,10 x32,7 toward ladder36,7."
   ],
   "known_risks": [
     "D29 trapdoor at62,14 actual fell two levels. D31 new unknown room arrival, G3/G7 no verified route. Adopt W Lev for uncharted grounded Gehennom routes where available, while retaining free action; remove only on known safe squares for stairs or grounded tasks.",
@@ -3824,7 +3827,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "Approach door39,8 with conflict V and free action t, open from dry north corridor, inspect zoo and allow monsters to engage each other while using doorway and known north/east retreat. No blind entry; identify any critical/hazardous glyph. Restore Lev before any water or after zoo if safer; traverse to exit35,16 and source-backed perimeter if room is controlled. Avoid prolonged conflict hunger.",
+  "next_action": "Continue west along y17, verify sleeping gas trap actual location and intrinsic, W Lev active. Find/open x30,16, then traverse west source perimeter using actual door checks (26,13,28,10,31,10,32,7) to ladder36,7. No need fight further zoo monsters. Verify gear and speed status before Wizard1, preserve uncursed oilskin and death/digging wands. No Book yet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8645,6 +8648,12 @@
       "observed_at": "2026-12-24T06:16:17.978Z",
       "turn": 34856,
       "summary": "D40 Wizard2 x43,7 HP199/199 AC−15, Lev removed on actual dry floor; V uncursed conflict LEFT direct wear and t free action RIGHT retained. Five doors found/opened, magic trap47,15 blindness/deaf cured, warg/woodland-elf/demilich destroyed. Zoo warnings contained by walls, planned door39,8."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T06:23:52.182Z",
+      "turn": 34887,
+      "summary": "D40 Wizard2 zoo fully traversed via south exit35,16, now35,17 HP199/199 AC−15 Lev. V removed and W restored, t retained. Conflict caused numerous dangerous monster deaths, remaining monsters not assumed slain. Verified trap34,17 sleep; sluggish message uncertain."
     }
   ],
   "model_metadata": {
