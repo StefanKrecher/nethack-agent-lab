@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 909,
+  "sequence": 910,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T01:17:30.386Z",
-  "checkpointed_at": "2026-12-24T01:17:30.386Z",
-  "base_revision": "0eea47e5981e7a31b891e823d04837a8a3089ed6",
+  "observed_at": "2026-12-24T01:18:41.206Z",
+  "checkpointed_at": "2026-12-24T01:18:41.206Z",
+  "base_revision": "87b5ac411511e989eb2afb45edce19e97982956d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gehennom",
-    "dungeon_level": 29,
+    "dungeon_level": 30,
     "max_dungeon_level": 39,
-    "turn": 32430,
-    "x": 59,
-    "y": 11
+    "turn": 32434,
+    "x": 19,
+    "y": 10
   },
   "stats": {
     "hp": 191,
@@ -2556,6 +2556,13 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "Observed floor selective pickup T32353; unknown type and charges, outside bag."
+    },
+    {
+      "letter": "K",
+      "identity": "tripe ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "T32431 bag extraction; emergency food only; horn and safe location for possible nausea. Only remaining bag food: cursed and BUC unknown lizard corpses; preserve exterior lizard for stoning."
     }
   ],
   "identified_items": [
@@ -2769,6 +2776,7 @@
     }
   ],
   "map_summary": [
+    "D29 up59,11→59,13→62,13→trapdoor62,14 landed D30 @19,10 T32434 (prior fall was D31, distance nonconstant). HP191 PW51. D30 new layout small passage, warning4 east x28,11, warning1 x21,6 and x23,16. No known stair or safe routes yet.",
     "T32430 D29 up59,11 after D28 down3,3. Valley route repeated; minimum observed HP186 at antimagic9,8; two pits16,7 and7,4 floated; jump7,3→4,3 refused dark target, moved6,3 then successful jump to4,3, restored blessed+2 speed boots and AC−15. Regen confirmed worn through T32399 despite earlier inaccurate inference, removed, levitation worn temporarily and removed. t RIGHT throughout.",
     "T32353 D28 x60,3 full HP; path from73,18 north via69,14 to66,11 west55,11 then north56,7 etc; vampire eliminated; food external C-ration consumed; known path west to temple and down stair3,3 via 7,3 jump across sleep gas5,3.",
     "D26 Orb controlled28 after elapsed224; p temporarily RIGHT, ghoul repelled by exact Elbereth. w relit. T32324 'You arrive at the Valley of the Dead'; arrival73,18 normal no adjacent. p removed, t RIGHT restored T32326 full191. Return toward D29 using mapped Valley corridor, after cooldown target D37 to intercept.",
@@ -3638,7 +3646,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D29 safely advance mapped course and replenish bag food; Orb cooldown target T32544+, then controlled level teleport within Gehennom to intercept Vlad from actual normal up stair.",
+  "next_action": "D30 cautiously explore around arrival, avoid warning4 until exact identification. Food reserve two slime molds, garlic, fortune cookie, tripe; bag no staple rations. Seek safe fresh food while Orb cools to T32544+, then controlled level teleport within Gehennom.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8051,6 +8059,12 @@
       "observed_at": "2026-12-24T01:17:30.386Z",
       "turn": 32430,
       "summary": "D29 x59,11 HP191/191 PW51 AC−15 XL16, no adverse status. Exact descent from Valley. Ring inventory T32399 verified f LEFT t RIGHT, then f removed, W LEFT temporarily then removed. Speed boots restored. Two pits floated, sleep gas avoided by jumping 6,3→4,3."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T01:18:41.206Z",
+      "turn": 32434,
+      "summary": "D30 x19,10 HP191/191 PW51 AC−15. D29 trapdoor revealed variable fall depth, got D30 instead of D31. Bag food exact only tripe and two lizard corpses; tripe K extracted."
     }
   ],
   "model_metadata": {
