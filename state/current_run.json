@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1148,
+  "sequence": 1149,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T20:10:51.918Z",
-  "checkpointed_at": "2026-12-24T20:10:51.918Z",
-  "base_revision": "198f8fd09866c3cc9bfc5d0133b83a59eb3b1363",
+  "observed_at": "2026-12-24T20:15:02.277Z",
+  "checkpointed_at": "2026-12-24T20:15:02.277Z",
+  "base_revision": "9603cde5a7b89af03380f59ec83b22a5f44985b7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 5,
     "max_dungeon_level": 7,
-    "turn": 4267,
-    "x": 26,
-    "y": 10
+    "turn": 4414,
+    "x": 34,
+    "y": 16
   },
   "stats": {
     "hp": 66,
@@ -73,7 +73,7 @@
     {
       "letter": "e",
       "identity": "cram ration",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "uncursed"
     },
     {
@@ -109,7 +109,7 @@
       "letter": "l",
       "identity": "food ration",
       "buc": "uncursed",
-      "quantity": 2
+      "quantity": 1
     },
     {
       "letter": "m",
@@ -250,7 +250,7 @@
     {
       "letter": "u",
       "identity": "slime mold",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "unknown"
     },
     {
@@ -287,6 +287,13 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "Sokoban2b x25,7 T4207; unknown identity/charges; identify safely outside current puzzle."
+    },
+    {
+      "letter": "F",
+      "identity": "partly eaten food ration",
+      "quantity": 1,
+      "buc": "uncursed",
+      "notes": "T4346 rotten food caused brief unconsciousness; now conscious/normal. Partly eaten ration confirmed in inventory T4356; avoid further use unless safe."
     }
   ],
   "identified_items": [
@@ -357,7 +364,8 @@
     "Sokoban 1b upstream staircase38,12 used T3822, arrived next Sokoban D5 x35,8. Map offset x24,y6, exact visual initial corresponds to 2b / source soko3-1: 20 boulders and 15 holes, next up x47,10 behind closed locked door x51,15. No monster visible, no push yet.",
     "Sokoban 2b source soko3-1, map offset24,6. Verified 20 initial boulders/15 holes against nethackwiki.com/wiki/Sokoban_Level_2b and independently simulated solution: 286 pushes +368 cardinal walks =654 complete planned actions, final 5 spare. T3969 index140/654, exact initial clearing E,G,N,L,R followed by fills T,S,M,R,K (5/15). Current (15,10) abs39,16. Remaining boulders relative (2,2),(3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(3,7),(6,7),(8,7),(8,8),(3,9),(4,9),(6,9); remaining holes x17..26 relative y10. Giant rat appeared, waited and killed safely T3954, no change to position or puzzle map. No damage throughout, full66. Known tins at x29/30,9 left, wand glyph25,7 not yet picked. Continue group L rrddrrrrrrr then J dddrrrrrrrrrr etc per Wiki and validated cardinal BFS.",
     "Sokoban 2b T4118 index277/654, 8/15 holes filled (L,J,O added). Current p(14,10), abs38,16; remaining boulders (2,2),(3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(3,7),(6,7),(6,9),(15,10). Remaining holes (20..26,10). P currently at(15,10), continue five east pushes to fill hole20, then H etc. T4002 little dog tamed via thrown tripe t, actual farlook 'tame little dog', pet latest x37,16 adjacent behind hero. Pet can interfere with pushes; one attempt failed T4016 because pet stood unseen behind boulder, resulting remembered I glyph33,16. Verified I via farlook and cleared by m no-attack movement into empty square from above, returned exact plan position before any push. No puzzle alteration or injury. Plan runner allows verified tame dog's movement only, prechecks dog-blocked push and no attack, stops on other creatures, mismatch, status and messages. Pet moved food ration but no need to acquire at current weight. Full66 HP, no status change.",
-    "Sokoban2b T4267 index423/654, 11/15 holes filled (P,H,G since previous CP). Current relative2,4 abs26,10, remaining boulders (3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(6,7),(6,9), holes x23..26 y10. T4207 iridium wand f acquired, unknown BUC/charges/identity. T4127 little dog blocked corridor; wait one and reverify, no boulder changes. Pet actively carrying and dropping food/tins; pet not currently visible, reclassify on reappearance. No injury, full66. Remaining groups N/A/Q/I; N not yet pushed. Continue exact validated plan index423. No potion/scroll/wand tests in Sokoban."
+    "Sokoban2b T4267 index423/654, 11/15 holes filled (P,H,G since previous CP). Current relative2,4 abs26,10, remaining boulders (3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(6,7),(6,9), holes x23..26 y10. T4207 iridium wand f acquired, unknown BUC/charges/identity. T4127 little dog blocked corridor; wait one and reverify, no boulder changes. Pet actively carrying and dropping food/tins; pet not currently visible, reclassify on reappearance. No injury, full66. Remaining groups N/A/Q/I; N not yet pushed. Continue exact validated plan index423. No potion/scroll/wand tests in Sokoban.",
+    "Sokoban2b T4414 plan index551/654, 13/15 holes filled (N,A since last CP). Current p(10,10) abs34,16, remaining boulders relative (4,2),(6,2),(7,2),(8,2),(3,6),(6,7),(6,9); remaining holes (25,10),(26,10). N and A each briefly blocked by hidden pet; after explicitly verifying pet moved to visible position, remembered I marker at push destination treated as stale with a single verified retry; both successful no extra pushes. Horse appeared T4312, moved toward hero and dog blocked corridor; source dog.c dogfood allows slime mold for herbivores, safe swap with tame dog T4318, threw slime mold T4319 and verified 'tame horse' farlook. Two pets currently horse34,15 and little dog42,16. T4345 hungry, ate l food but rotten, briefly lost consciousness; recovered T4352 without damage; ate one uncursed e cram by T4356. Inventory verified: e one, l one whole, F partly eaten ration, u one slime mold, t one tripe. Full66 HP, no status effects."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -375,7 +383,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Sokoban2b index423/654, four holes remaining, p26,10. N/A/Q/I pushes via verified planner; preserve pet, stop on any other threat. Two unknown wands now x and f. Full66 HP, normal hunger.",
+  "next_action": "Sokoban2b index551/654, 13/15 holes filled. Continue Q then I using exact verified solver; current34,16, horse34,15 and dog42,16 verified tame. Recheck after each action and stop for new threats/pet block or hunger. Do not feed more unless needed.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -779,6 +787,12 @@
       "observed_at": "2026-12-24T20:10:51.918Z",
       "turn": 4267,
       "summary": "149 turns since CP1147; 11 holes filled. 9 boulders and 4 holes exact map. Iridium wand f found, no encumbrance. Tame dog temporarily out of view, no hostile. Current26,10 full66 HP/Pw11, AC−5 XL6 XP501."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T20:15:02.277Z",
+      "turn": 4414,
+      "summary": "147 turns since CP1148. N and A fill; 13 holes complete, 7 boulders, 2 holes left. Tame horse acquired via slime mold, two pets alive. Rotten ration brief unconsciousness resolved without injury, cram ration consumed; full66/66, Pw11 XP501, current34,16. 551/654 verified plan."
     }
   ],
   "model_metadata": {
