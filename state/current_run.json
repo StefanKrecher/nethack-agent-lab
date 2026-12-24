@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1079,
+  "sequence": 1080,
   "run_id": "attempt-24",
-  "status": "active",
-  "observed_at": "2026-12-24T16:14:39.546Z",
-  "checkpointed_at": "2026-12-24T16:14:39.546Z",
-  "base_revision": "bb5e8bb3564cdc71c3f90bfb052bf89956f173d7",
+  "status": "dead",
+  "observed_at": "2026-12-24T16:29:40.873Z",
+  "checkpointed_at": "2026-12-24T16:29:40.873Z",
+  "base_revision": "5203ef14783a16f25fc37451035a301f25ecf769",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,21 +20,21 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 47,
-    "turn": 36808,
-    "x": null,
-    "y": null
+    "turn": 36895,
+    "x": 30,
+    "y": 3
   },
   "stats": {
-    "hp": 77,
+    "hp": 0,
     "hp_max": 223,
     "power": 61,
     "power_max": 61,
     "ac": -13,
     "xl": 19,
-    "hunger": "normal",
+    "hunger": "hungry",
     "encumbrance": "unencumbered",
     "gold": 110,
-    "wisdom": 15,
+    "wisdom": 16,
     "strength": 25,
     "dexterity": 18,
     "charisma": 12,
@@ -91,7 +91,9 @@
     "Previously encountered peaceful gnomes do not prove any newly seen gnome is peaceful.",
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Hungry"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -3990,7 +3992,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "D17 arrival T36808 HP77/223 AC−13 XL19 normal hunger, invisible Wizard adjacent and ettin fighting it. G8 emergency: verify exact pos, use conflict and ward vs summons to move away; avoid Wizard head psychic spell can do ~52 without half spell. No known heals; w uncursed black and j uncursed murky potions extracted, no water/food remaining, K old tripe negligible. B jeweled direction zap T36751 no observable effect, identity unknown. Failed divine prayer T36749 (Tyr arrogant, XL18 then regained19), DO NOT repeat. D18 fresh winter wolf corpse40,11, Elvenking corpse41,10 partially eaten recovered hunger; no cannibalism observed. Still cursed d, a off, no Orb/Bell/Amulet. Search existing route to D16 / known D15 fountain if viable.",
+  "next_action": "CONFIRMED DEAD Attempt24, D17 Rogue T36895 HP0/223. Wizard psychic spell 'Your head suddenly aches very painfully! You die...' Native death identification prompt accepted, menu shown. Complete game end dialogs, verify official dumplog and public result, archive final checkpoint and structured postmortem BEFORE creating Attempt25, per v3.1. Do not treat checkpoint as savegame. Root cause: cursed d welded, inadequate curse removal/food/emergency reserves, Orb/Bell stolen and lost half damage; failed prayer; Wizard covetous pursuit and psychic damage. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -9423,6 +9425,12 @@
       "observed_at": "2026-12-24T16:14:39.546Z",
       "turn": 36808,
       "summary": "T36749 prayer failed, XL18 max215/AC−13; wizard attacks; A last lizard consumed, k three water gave temporary hunger relief; killed winter wolf cub T36770 regained XL19, conflict killed Elvenking; fresh Elvenking corpse41,10 eaten in interrupted portions T36772–77 normalized hunger (source flags elf not dwarf). Repeated wizard psychic damage (T36807 HP78), escaped up12,17→D17 T36808 HP77, Wizard followed, ettin attacked Wizard."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T16:29:40.873Z",
+      "turn": 36895,
+      "summary": "On D17 wandered through long eastern loop while two Wizards chased. Last HP14 T36885, entered large north room at48,4, recovered HP39 T36894. T36895 Wizard hits and psychic spell 'Your head suddenly aches very painfully! You die...' HP0/223 confirmed, possessions identify prompt. Death inventory confirms hexagonal v cursed restful sleep, C cursed+1 dagger, a blessed rustproof+6 Excalibur unwielded, g/m/Z/U cursed, M/s blessed, V cursed conflict, t uncursed free action, iron l cursed−2 gain constitution, Q cursed stealth. Orb/Bell/Amulet not held. No ascension."
     }
   ],
   "model_metadata": {
