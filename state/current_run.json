@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 906,
+  "sequence": 907,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T01:03:40.469Z",
-  "checkpointed_at": "2026-12-24T01:03:40.469Z",
-  "base_revision": "be735ab97235498d0ae6a78b29a06ce81d9f94bc",
+  "observed_at": "2026-12-24T01:04:55.264Z",
+  "checkpointed_at": "2026-12-24T01:04:55.264Z",
+  "base_revision": "9bc71bbbf1572b16f8fad5b96279c68925ef3a68",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 26,
+    "branch": "Gehennom",
+    "dungeon_level": 28,
     "max_dungeon_level": 39,
-    "turn": 32321,
-    "x": 6,
-    "y": 13
+    "turn": 32326,
+    "x": 73,
+    "y": 18
   },
   "stats": {
     "hp": 191,
@@ -1466,7 +1466,7 @@
       "identity": "The Orb of Fate",
       "quantity": 1,
       "buc": "unknown",
-      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive. | T20431 #invoke F positive Quest target 1, exact Home1 arrival (58,15) HP148, cooldown now active (don't repeat without source/time). | T30266 exact F (0:5), BUC prefix absent; recheck before specific BUC-dependent action. | T32100 #invoke F with p control, exact positive level26 prompt, successful retreat from D38 to D26 @6,13. Random cooldown now active; do not retry prematurely."
+      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive. | T20431 #invoke F positive Quest target 1, exact Home1 arrival (58,15) HP148, cooldown now active (don't repeat without source/time). | T30266 exact F (0:5), BUC prefix absent; recheck before specific BUC-dependent action. | T32100 #invoke F with p control, exact positive level26 prompt, successful retreat from D38 to D26 @6,13. Random cooldown now active; do not retry prematurely. | T32324 controlled target28 via p from D26, exact Valley arrival. Cooldown anew."
     },
     {
       "letter": "G",
@@ -2539,7 +2539,7 @@
       "identity": "candle",
       "quantity": 1,
       "buc": null,
-      "notes": "T32076 extracted one from five stack, leaving 4+10 untouched in BoH, w lit. | T32160 exact snuffed OUT, partial remaining, preserved for subsequent travel."
+      "notes": "T32076 extracted one from five stack, leaving 4+10 untouched in BoH, w lit. | T32160 exact snuffed OUT, partial remaining, preserved for subsequent travel. | T32322 relit exact bright."
     }
   ],
   "identified_items": [
@@ -2753,6 +2753,7 @@
     }
   ],
   "map_summary": [
+    "D26 Orb controlled28 after elapsed224; p temporarily RIGHT, ghoul repelled by exact Elbereth. w relit. T32324 'You arrive at the Valley of the Dead'; arrival73,18 normal no adjacent. p removed, t RIGHT restored T32326 full191. Return toward D29 using mapped Valley corridor, after cooldown target D37 to intercept.",
     "D26 cooldown: exact saved restore32169, consumed C-ration T32170, ward16,16 deteriorated to El|cre?h T32218, zruty3 killed min188, re-engraved. Green slime exact fled T32257; moved away west safely to original6,13, renewed exact Elbereth after failed '{lbereth' initial. Ward checked T32319, sasquatch repelled, T32321 full HP and no adjacent. Orb elapsed221. w OFF, 14 untouched.",
     "D26 safe recovery from91→191 by exact dust Elbereth @6,13, no combat. i directly verifies all core gear unchanged after D38 curse: a +6, U GDSM, s reflection, Z protection, M speed, X life saving, f LEFT t RIGHT, p off. Known D26 path6,13 south6,16→12,16→12,14→15,14→15,16→16,16. Actual leather armor8,16 and 9 rocks16,16 left. Identified purple worm and invisible gray dragon, ward caused both and zruty to flee; Elbereth exact T32169, no adjacent foe, full HP. w candle OFF T32160, 14 untouched in bag. Native save verified T32169. Orb elapsed69 world turns; cooldown needs safe completion.",
     "Emergency escape T32100 D38→D26 @6,13 with Orb F and p teleport control RIGHT. HP min88 during ring swap (master lich+Vlad), arrival91; p removed and t right restored T32101 HP92. No adjacent foe, dry maze. Current D26 safe recovery priority, previously down65,6. Vlad last alive D38, no Candelabrum.",
@@ -3619,7 +3620,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "D26 @6,13 T32321 full191 AC−15 PW51, f LEFT t RIGHT, p/W OFF, w partly used candle OFF, 14 untouched bagged. Orb last activated T32100, elapsed221 world turns, previously successful >=220; now try once in exact ward. Elbereth exact checked T32319, sasquatch fled and no adjacent at T32321, all nearby threat warnings minor except distant4. Relight w (verify), remove t RIGHT and equip known p teleport control RIGHT while preserving f, each verify, #invoke F only with exact positive destination prompt, select 28 (prior verified Valley arrival and source find_hell). Restore t after arrival, verify current environment. If Orb tired, do not repeat prematurely, continue safe cooldown with ward recheck at intervals. Once in Valley, target D37 from Gehennom after Orb cooldown to descend onto D38 up36,12, intercept Vlad rather than pursuing. No ascension.",
+  "next_action": "D28 Valley of the Dead @73,18 T32326 full191 PW51 AC−15, f regen LEFT, t free action RIGHT restored, W/p OFF, w relit T32322, 14 untouched bagged. Orb last invoked T32324, cooldown. Use known safe Valley route toward D29: from eastern arrival x73,18 join known x69,16→69,15→69,14→68,13→67,12→66,11→55,11→55,8→56,7→62,7→63,6→63,3→59,3→... previous map_summary CP D28, avoid known sleep gas5,3 (jump boots or alternative digging if permitted), spiked pits16,7/7,4 lev, anti-magic9,8 avoid. Exact current layout and threats, no blind sequences; stage W only as needed safe. Once cooldown >=220 turns while advancing, use p and Orb positive37 (from Gehennom source get_level direct within branch) to land D37, scout Vlad on that floor, go down18,14 to occupy D38 up36,12 BEFORE deliberate Vlad fight if still D38. If Vlad relocated to D37, enter from above to hold ordinary up, do not repeat long pursuit from below. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8014,6 +8015,12 @@
       "observed_at": "2026-12-24T01:03:40.469Z",
       "turn": 32321,
       "summary": "Exact resume Ensslin T32169 D26 @16,16 full HP. Hunger T32170 consumed one known C-ration. Cooldown safety: monitored turns; dust ward degraded despite stationary at T32218 ('El|cre?h'), zruty hit HP188, killed3 and healed full; exact renewed Elbereth. Green slime approached then fled, chose safe withdrawal rather than combat without verified anti-slime cure, west to6,13. Initial engraving '{lbereth' invalid, re-engraved exact, periodically colon verified. Worm, jabberwock and sasquatch repelled. T32321 full191/191, PW51 AC−15, no adjacent, Orb elapsed221 world turns past T32100; w OFF partial, fourteen untouched bagged, normal hunger. No ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T01:04:55.264Z",
+      "turn": 32326,
+      "summary": "On D26 exact ward6,13 relit w T32322, t temporarily removed, ghoul turned to flee, ward confirmed; p RIGHT worn T32324. #invoke F after >220 turns exact controlled positive28, actual Valley message D28 @73,18 HP191. p removed and t FREE ACTION RIGHT restored T32326, f LEFT unchanged, w lit, no adverse status or adjacent foe. 14 untouched candles bagged. Vlad last alive D38, no Candelabrum. No ascension."
     }
   ],
   "model_metadata": {
