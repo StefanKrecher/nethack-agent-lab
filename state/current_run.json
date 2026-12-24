@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 993,
+  "sequence": 994,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T07:32:24.660Z",
-  "checkpointed_at": "2026-12-24T07:32:24.660Z",
-  "base_revision": "66001f7b8bb6fb252e193ed3255adc768b9fd706",
+  "observed_at": "2026-12-24T07:35:41.014Z",
+  "checkpointed_at": "2026-12-24T07:35:41.014Z",
+  "base_revision": "b06a500d35f8145e3defa51f14680b3598c0cafd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Gehennom (Orcus-town)",
     "dungeon_level": 42,
     "max_dungeon_level": 46,
-    "turn": 35029,
-    "x": 14,
+    "turn": 35045,
+    "x": 31,
     "y": 4
   },
   "stats": {
-    "hp": 192,
+    "hp": 199,
     "hp_max": 199,
     "power": 55,
     "power_max": 55,
     "ac": -15,
     "xl": 17,
-    "hunger": "normal",
+    "hunger": "hungry",
     "encumbrance": "unencumbered",
     "gold": 23,
     "wisdom": 16,
@@ -93,7 +93,7 @@
     "T3607 pet reluctance shows a cursed item somewhere in D6 cache; versioned 3.6.7 dogmove.c L1209–1216 explicitly names the remembered top object, not necessarily the culprit. The D7 stash of swirly potion alone at (20,6) has no verified BUC."
   ],
   "status_effects": [
-    "Lev"
+    "Hungry"
   ],
   "inventory": [
     {
@@ -3858,7 +3858,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "Orcus adjacent west13,4, pit fiend south14,5, disenchanter warning southeast. G2/G8: MR and reflection active (death ray reflected and touch of death blocked exact), Orb half-damage and +6 Excal, HP192/199, AC−15. Retreat east known dry, Orcus teleports repeatedly; controlled combat in corridor if needed, avoid disenchanter, one action then observe. No altar drop until safe.",
+  "next_action": "Remove conflict or eat on dry floor with distance to R; K tripe ration, safe treatment horn for vomiting; alternative food from actual inventory. Preserve lizard emergency. D42 altar (56,11) candidate; Orcus alive and wants Book per source, never drop artifact if risk of teleport or theft; establish safe altar condition or seek alternative BUC methods.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8775,6 +8775,12 @@
       "observed_at": "2026-12-24T07:32:24.660Z",
       "turn": 35029,
       "summary": "Orcus death wand reflected at x9,4. Farlook identifies disenchanter19,4 before it moved south. Orcus teleported adjacent west at x13,4 and summoned pit fiend south14,5. Multiple hits and touch of death blocked by MR; HP192 final, normal status Lev. G2/G8 stop movement batch, use verified defenses and escape east; no blind melee into disenchanter."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T07:35:41.014Z",
+      "turn": 35045,
+      "summary": "Two Excal hits forced Orcus to teleport back x2,4, two hits pit fiend. R advanced adjacent; retreated west x12,4, removed W on dry floor, put on uncursed V conflict left, t right unchanged. R diverted into pit fiend corridor, bypassed east to x31,4 with no disenchantment, AC−15 HP199. R x20,4 behind, Orcus x2,4, warnings in east. Hungry at T35045; stop batch, nutrition before continuing. G2/G4/G8 PASS verified ring and expected conflict diversion; G6 deferred any artifact drop while Orcus alive and targeting Book."
     }
   ],
   "model_metadata": {
