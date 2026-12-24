@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1093,
+  "sequence": 1094,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T17:17:01.258Z",
-  "checkpointed_at": "2026-12-24T17:17:01.258Z",
-  "base_revision": "88bb4fb2b51ea3ce2c6f36fc84dff74a84c53886",
+  "observed_at": "2026-12-24T17:18:43.196Z",
+  "checkpointed_at": "2026-12-24T17:18:43.196Z",
+  "base_revision": "65fb329bd34c3253fec02393aae8527105739173",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,19 +17,19 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
-    "max_dungeon_level": 3,
-    "turn": 997,
-    "x": 48,
-    "y": 5
+    "branch": "Gnomish Mines",
+    "dungeon_level": 4,
+    "max_dungeon_level": 4,
+    "turn": 1017,
+    "x": 19,
+    "y": 9
   },
   "stats": {
     "hp": 27,
     "hp_max": 27,
     "power": 2,
     "power_max": 2,
-    "ac": -3,
+    "ac": -4,
     "xl": 2,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -44,7 +44,8 @@
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
     "Uncursed +3 small shield and +0 plate mail worn, AC−1. BUC of plate unconfirmed.",
-    "Orcish helm worn T990 after non-cursed pet test; AC−3."
+    "Orcish helm worn T990 after non-cursed pet test; AC−3.",
+    "Pet-tested noncursed +1 orcish helm and +0 leather gloves worn, AC−4; inventory confirmed T999."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -136,13 +137,22 @@
       "quantity": 1,
       "buc": "not cursed (pet-tested); blessed vs uncursed unknown",
       "wear": "worn",
-      "notes": "AC−1→−3 T990 after direct pet BUC test; likely +1 enchantment, not inventory-confirmed."
+      "notes": "AC−1→−3 T990 after direct pet BUC test; likely +1 enchantment, not inventory-confirmed.",
+      "enchantment": 1
     },
     {
       "letter": "o",
       "identity": "orcish dagger",
       "quantity": 1,
       "buc": "unknown"
+    },
+    {
+      "letter": "p",
+      "identity": "leather gloves",
+      "enchantment": 0,
+      "quantity": 1,
+      "buc": "not cursed (pet-tested); blessed vs uncursed unknown",
+      "wear": "worn"
     }
   ],
   "identified_items": [],
@@ -158,7 +168,8 @@
     "D2 south-room east42,16→43,16→44,16→45,17→47,17→47,18→door48,18 opened T539, small room x49..56 y18..19 explored no resources, grid bug killed T541 unharmed. Loop back, northwest door35,15 opened T573; x35,14 north to35,11→37,11 north37,8→37,7 east y7 to up-stair room. West beyond boulder36,8 bypass x37,8→36,9→35,8→34,7→33,6→32,5 west to room x27..29 y5..9. Scroll k at29,8; food ration l and magenta potion m at29,7. North exit29,4→29,3 dead end, 19 searches negative. West wall searches from27,6 and27,8 negative. No shop located despite audible shopkeeper, no more purposeless searching. Return x29,5→32,5→33,6→34,7→35,8→36,9→37,8→38,7→45,9 at T679. D2 down56,10 via east corridor.",
     "D3 arrival T697 at up stair41,18 in small room x41..43 y17..18; pet42,18, gold42,17, closed west door40,17 and visible east doorway44,17. No visible hostile.",
     "D3 at41,18 up; 10 gold42,17 acquired; east via44,17→51,17 room x51..56 y15..17, statue jackal54,17, newt killed T709. North door56,14→56,13→55,12→55,11→53,11 (jackal killed T723 HP26; regenerated T726), then52,10→52,9→58,9→57,8→57,7, east door58,7 opened T741. Northeast room x59..63 y4..7, fountain61,4; east exit64,5→65,5→65,7→67,7 south→67,13→68,14→69,15→69,17. Armor shop Siirt at70,17 door, x71..73 y17..19. Hiking boots53z x72,17, old gloves67z x73,19, scale mail60z x73,18, leather jacket13z x72,19. Leather gloves p paid11 T771, no debt left. Return via same corridor to65,5→59,5 (newt killed T798)→57,5→57,7→55,9 west along y9 to39,9. Door38,9 open T822, room x26..37 y7..9, sewer rat confirmed then killed T825. Down30,9 verified glyph, south exit35,10 unvisited. West exit25,9→24,9→24,7→23,6→23,5 west to18,5 at T847. Pet following, no active threat; closed door47,8 and west door40,17 initial room still unvisited.",
-    "D3 west section from18,5→17,5 west door16,5. Room x8..15 y5..6: 11 gold14,5 and food ration11,6 acquired. South door13,7→13,10→10,10→10,12→9,12→8,13→7,14 large empty room x7..18 y14..18, east exit19,17→24,17→24,14→31,14. Branch x28,14 south to room x26..32,y17..19; acid blob killed by pet after one missed ranged dagger, dagger retrieved, 5 gold31,17. Exit33,19→34,19→34,17 east through corridor to starting room door40,17; north shortcut39,17→39,15 west to31,15→31,13→32,12→35,12→35,10→35,9, newt killed T940, down30,9. Door47,8 opens northern room x46..51,y5..7, SECOND downstairs x48,6 (yellow in rendered screen, branch likely Mines; do not assume before descent); north closed door50,4 not yet investigated. Pet BUC test stacked n and p on clean square47,6 T972; T984 pet visibly stood on it without reluctance or food/whistle. n retrieved and worn T990 AC−3. Pet retrieved/redistributed p, now confirmed on ground at hero x48,5 T997, not in inventory."
+    "D3 west section from18,5→17,5 west door16,5. Room x8..15 y5..6: 11 gold14,5 and food ration11,6 acquired. South door13,7→13,10→10,10→10,12→9,12→8,13→7,14 large empty room x7..18 y14..18, east exit19,17→24,17→24,14→31,14. Branch x28,14 south to room x26..32,y17..19; acid blob killed by pet after one missed ranged dagger, dagger retrieved, 5 gold31,17. Exit33,19→34,19→34,17 east through corridor to starting room door40,17; north shortcut39,17→39,15 west to31,15→31,13→32,12→35,12→35,10→35,9, newt killed T940, down30,9. Door47,8 opens northern room x46..51,y5..7, SECOND downstairs x48,6 (yellow in rendered screen, branch likely Mines; do not assume before descent); north closed door50,4 not yet investigated. Pet BUC test stacked n and p on clean square47,6 T972; T984 pet visibly stood on it without reluctance or food/whistle. n retrieved and worn T990 AC−3. Pet retrieved/redistributed p, now confirmed on ground at hero x48,5 T997, not in inventory.",
+    "D3 northern room x46..51,y5..7 north door51,4 opened, dead end51,3. Branch down48,6 now verified Gnomish Mines entrance from actual descend and Ctrl+O overview. D3 normal down30,9 remains. Mines level4 T1017 arrival up19,9, dark cavern, tame kitten20,9, visible distant G at12,7 and food13,7; exact monster unclassified. No immediate adjacent hostile. Use up19,9 as retreat."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities."
@@ -167,7 +178,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D3 T997 x48,5 full27 AC−3 XL2. Pick up owner-paid leather gloves underfoot and wear after confirmed noncurse test; verify inventory (n enchantment/p letter) and AC. Then inspect north door50,4 before deliberate use of likely Mines stairs48,6, pet adjacent. D3 regular down30,9; branch identity only after observed descent. Gate B: dwarf favorable, armor strong, food 2 cram and 2 ration, 3 daggers, no emergency wand nor poison resistance; first-level Mines scouting only, retreat on unknown fast/poison threat, not deep Mines until stronger.",
+  "next_action": "Mines D4 x19,9, T1017 full27 AC−4 XL2, pet, 3 daggers, abundant ration, no poison res/known wand; G3 limited first-level scout only. Farlook visible G (possibly peaceful; never attack without identity/disposition), inspect immediate cavern tiles, preserve up route, acquire armor/lighting/loot safely. Dangerous hostile or low HP retreat to D3 promptly. Do not deeper Mines prematurely.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -241,6 +252,12 @@
       "observed_at": "2026-12-24T17:17:01.258Z",
       "turn": 997,
       "summary": "150 turns D3. +11 gold, second food ration, +5 gold. G2 avoided passive acid damage, thrown o missed; stopped when pet in line, pet killed blob, o recovered. Newt killed no damage. Found second down48,6. G4 pet BUC validated from official 3.6.7 src/dogmove.c (cursemsg emitted if curses visible, no food) and Wiki: stack n,p on clean47,6, actual voluntary pet step T984 without reluctance, no food/whistle. Helm worn AC−3 T990, gloves pet dropped at48,5 now under hero, pickup next. No HP lost this interval."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T17:18:43.196Z",
+      "turn": 1017,
+      "summary": "T998 gloves p recovered; T999 worn AC−4. Full inventory read: n +1 orcish helm, p +0 leather gloves; a +1 long sword wielded, b ready, h/o daggers, c +3 shield, g +0 plate, 2 each e/f/l, j/k/m/i. North door dead end. Descended48,6 T1017; Ctrl+O directly confirmed Gnomish Mines D4 and branch stairs from D3, pet visible beside. No damage."
     }
   ],
   "model_metadata": {
