@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1036,
+  "sequence": 1037,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T10:44:42.758Z",
-  "checkpointed_at": "2026-12-24T10:44:42.758Z",
-  "base_revision": "7fbcb4fb14e380b5cb5f73db409b4da1b09bcf02",
+  "observed_at": "2026-12-24T10:50:04.598Z",
+  "checkpointed_at": "2026-12-24T10:50:04.598Z",
+  "base_revision": "5bae3c68fc42896372127aebc74aab6af18f991f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gehennom",
     "dungeon_level": 47,
     "max_dungeon_level": 47,
-    "turn": 35850,
-    "x": 56,
-    "y": 13
+    "turn": 35864,
+    "x": 65,
+    "y": 17
   },
   "stats": {
-    "hp": 196,
+    "hp": 207,
     "hp_max": 207,
     "power": 60,
     "power_max": 60,
@@ -2761,6 +2761,15 @@
       "location": "inventory",
       "wear": null,
       "notes": "T35836 exact fresh Wraith drop selective pickup; emergency ready. BUC unknown, source potion.c all BUC heals positive."
+    },
+    {
+      "letter": "k",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "location": "inventory",
+      "wear": null,
+      "notes": "T35862 exact selective stair loot pickup."
     }
   ],
   "identified_items": [
@@ -3536,7 +3545,8 @@
     "MAJOR MILESTONE: T35767 exact 'You kill the high priest of Moloch!' at temple entrance17,8 (high priest18,9), after repeated tactical retreats/heal and 5 consecutive current-round Excal hits. T35716 priest self-healed once; entering temple floor caused Moloch lightning (reflection prevented damage but blindness), doorway attacks can also trigger lightning randomly. Sight restored via h unicorn horn, T35768 exact summoned cockatrice killed from doorway by Excal (no corpse observed); no stoning. T35769 stepped S17,9, exact 'The Wizard of Yendor picks up the Amulet of Yendor.' Farlook verified Wizard18,10, one Excal hit, he vanished. AMULET NOT in player's possession; Wizard now confirmed holder, must recover from him. Do not claim acquisition. Current x17,9 dry interior HP144, priest dead, no nearby visible foe. T35740–57 Wizard repeatedly teleported and summoned dragons etc; conflict used to mitigate, hits landed repeatedly with teleport escapes; no confirmed second Wizard death. Light H new fresh lit T35752, Candelabrum candles all consumed T35766. Bell last0:1, preserved. T35723 unicorn horn cured earlier Blind; T35767 cured second Blind; Excal, reflection, MR, t free right/V conflict left remained. High priest's pile18,9 contains weapon/unknown objects; inspect exact floor safely but Amulet known stolen. Need recover health inside temple, consider closing door17,8 to reduce mobs, use q towel temporary telepathy only under safe conditions to locate Wizard, consult source wizard.c covetous strategy and alternative kill/escape. User milestone report: priest killed, Wizard stole Amulet, not yet obtained.",
     "After priest death T35769 Wizard holder repeatedly teleports; tried legitimate Orb shortcut from temple20,9 with p left, t right (V removed), source teleport.c level_tele allowed pre-Amulet and dog.c keepdogs mon_has_amulet stays behind; actual F ignored cooldown at T35774 despite 245 elapsed, no teleport, do NOT repeat until substantial cooldown. Restored V left p off. Wizard cast Double Trouble T35777, normal and invisible Wizard seen; minotaur under Conflict killed normal Wizard T35781 (confirmed monster death, likely clone, original alive and holder not recovered). Original/another normal Wizard alternated, no Amulet pickup. G8 withdrew from summoned purple worm/minotaur/dragons in temple to17,8, HP145/207. Many hits landed and Conflict creatures hit Wizard, but he teleports. Three malignant aura messages T35783,T35783/84,T35786; direct inventory now: X UNCursed life saving worn (was blessed), f regeneration CURSED OFF do not wear; Excal still blessed +6, MR gray DSM blessed, s reflection, M speed, Z fireproof cloak, m gloves, t free right/V conflict left, W uncursed levitation OFF, p uncursed TC OFF, x uncursed BoH, r Book uncursed, G Bell0:1, i no candles uncursed, H lit travel candle. Source wizard.c strategy/tactics: after HP low, Wizard teleports to up stairs65,17; heals rnd(8) per turn only if distu > BOLT_LIM² (=64). Thus prioritize reaching within8 of actual up to prevent healing and fighting there; don't chase indefinite teleport on west side. Orb cooldown failure blocks shortcut until later; reversed actual route available. Temple current door17,8, fire giant at17,7, normal Wizard18,9 last, both adjacent but time boundary; native save no game turns. Need escape from occupied doorway (hit/teleport Wizard then move north when free, or retreat inside briefly if needed) and route east. No Amulet or ascension.",
     "D47 T35792 north room x21,4, invisible Wizard22,5 adjacent; exact steals Orb of Fate (0:5), mysterious force prevents his actual teleport. HP145→105 due double hit/psychic ache. Orb no longer in hero possession; passive half damage lost. Genuine Amulet previously picked by Wizard, which identity holds what unknown. G8 emergency: hit Wizard only if necessary to displace then escape along clear east; prioritize safety and retrieval, no unknown item test while adjacent.",
-    "D47 T35797 Bell stolen; T35798 Book stolen, two invisible Wizards confirmed. G8 retreat east: HP fell82/207, escaped western group. T35804 black dragon killed at35,10, T35809 ghost destroyed, guarded corridor recovery40,8; T35831 bolt missed, G5 reject further 16-rest batch, move instead. T35833 verified antimag43,8 HP−2. T35836 fresh Wraith drop healing potion j acquired44,11. Conflict enabled bystanders to kill yellow dragon and fight each other, purple worm became green slime after swallowing slime; bypassed. South route 44,13→48,13→48,14→48,15→49,16→50,17→54,17→55,16→56,15→56,14→56,13. HP196. Orange dragon54,13 and steam vortex56,12 behind. Next east to63,13 then north as recorded, actual up65,17. Wizard and stolen Orb/Bell/Book/Amulet unresolved; no possession."
+    "D47 T35797 Bell stolen; T35798 Book stolen, two invisible Wizards confirmed. G8 retreat east: HP fell82/207, escaped western group. T35804 black dragon killed at35,10, T35809 ghost destroyed, guarded corridor recovery40,8; T35831 bolt missed, G5 reject further 16-rest batch, move instead. T35833 verified antimag43,8 HP−2. T35836 fresh Wraith drop healing potion j acquired44,11. Conflict enabled bystanders to kill yellow dragon and fight each other, purple worm became green slime after swallowing slime; bypassed. South route 44,13→48,13→48,14→48,15→49,16→50,17→54,17→55,16→56,15→56,14→56,13. HP196. Orange dragon54,13 and steam vortex56,12 behind. Next east to63,13 then north as recorded, actual up65,17. Wizard and stolen Orb/Bell/Book/Amulet unresolved; no possession.",
+    "D47 T35861 verified reached actual staircase up65,17 at HP207. Fresh food ration k from pile T35862. Exact inventory confirms +6 blessed rustproof Excal, MR gray DSM, reflection shield, life-saving X uncursed, speed boots, free action right, conflict left, W/p OFF, f CURSED OFF, m gloves intact; Orb/Bell/Book absent. Candelabrum i remains (empty), H candle lit. T35863 q towel worn safely on stair and telepathy reveals two @ adjacent25,7 and26,7 west (suspected Wizards), no nearby creature; towel immediately removed, sight restored. Source wizard.c target_on prioritizes Amulet (does not target other Wizard holding it), then quest artifact, Book, Bell, Candelabrum after invocation. Hypothesis split stolen artifacts cause both Wizards to mutually target each other, teleport to adjacent and stay west. Need break stalemate by damaging one to <1/3 HP so STRAT_HEAL teleports to up stair, second likely follows its artifact target; then race back to east while both may cluster there. Avoid optional combat, seek fresh cockatrice corpse with gloves for one-shot; no confirmed corpse at T35768. B unknown jeweled wand first engraving test no special effect T35864, no assumption usable. Non-diggable walls verified gehennom.des; no route shortcut by digging. No Amulet or ascension."
   ],
   "known_risks": [
     "D29 trapdoor at62,14 actual fell two levels. D31 new unknown room arrival, G3/G7 no verified route. Adopt W Lev for uncharted grounded Gehennom routes where available, while retaining free action; remove only on known safe squares for stairs or grounded tasks.",
@@ -3924,7 +3934,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "D47 x56,13 T35850 HP196/207; G8 stabilized from82. j potion of healing unknown BUC available. V conflict left, t free right, armor AC-15; Orb, Bell, Book stolen in addition to prior Amulet pick by Wizard. Need exact inventory after aura and verify reflection/MR/LS; east through known x63,13 to actual UP65,17, force Wizard(s) to stop healing near stair, kill and recover artifacts. Do not spend healing prematurely or chase west.",
+  "next_action": "D47 ON actual up65,17 at HP207 with full protection confirmed. Two @ west x25/26,y7 on telepathic scout, no immediate danger. G0/G8: do not leave level without Amulet, do not wait indefinitely. Source wizard.c suggests mutually targeting split artifacts. Investigate safely (test B with existing engraving only if justified), approach west along cleared path with verified j healing and V conflict; try forcing one Wizard below one-third HP so he teleports to up and second follows, then isolate at stair. If fresh cockatrice corpse available, use with worn gloves per prior verified success, no bare-handed contact. No Amulet.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -9099,6 +9109,12 @@
       "observed_at": "2026-12-24T10:44:42.758Z",
       "turn": 35850,
       "summary": "Bell and Book theft, retreat and recovery, potion of healing j exact acquisition. HP196 on east route."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T10:50:04.598Z",
+      "turn": 35864,
+      "summary": "On actual up stair at full health; exact inventory and telepathic survey, two distant @; towel removed. Food ration k acquired. B engraving no special effect."
     }
   ],
   "model_metadata": {
