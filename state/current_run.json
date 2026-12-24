@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 903,
+  "sequence": 904,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T00:50:42.609Z",
-  "checkpointed_at": "2026-12-24T00:50:42.609Z",
-  "base_revision": "96f81d3c67913afaeac4f302632637a7e2615f09",
+  "observed_at": "2026-12-24T00:52:05.441Z",
+  "checkpointed_at": "2026-12-24T00:52:05.441Z",
+  "base_revision": "6f74f7ddf51d3ed50ea90a868695abdb618229a2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,15 +17,15 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gehennom",
-    "dungeon_level": 38,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 26,
     "max_dungeon_level": 39,
-    "turn": 32098,
-    "x": 33,
-    "y": 6
+    "turn": 32101,
+    "x": 6,
+    "y": 13
   },
   "stats": {
-    "hp": 100,
+    "hp": 92,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -152,7 +152,7 @@
       "quantity": 1,
       "shop_offer": 113,
       "inferred_base_price": 300,
-      "notes": "Exact identify T12182; worn right T12183 and inventory T12184. T12763–64 direct controlled teleport activated by hostile quantum mechanic, exact destination selection (9,16) down staircase, actual arrival same level/target HP83, no harm. Demonstrated control, not ability to initiate voluntary teleport. | T22823 removed right on no-teleport Medusa, kept exterior. | T22890 exact worn right again on maze D26 for Q. | T25372 exact cursed ring still worn right, no assumption of removable. | T30168 direct removed right; uncursed. | T30343 direct worn RIGHT for next Gehennom.",
+      "notes": "Exact identify T12182; worn right T12183 and inventory T12184. T12763–64 direct controlled teleport activated by hostile quantum mechanic, exact destination selection (9,16) down staircase, actual arrival same level/target HP83, no harm. Demonstrated control, not ability to initiate voluntary teleport. | T22823 removed right on no-teleport Medusa, kept exterior. | T22890 exact worn right again on maze D26 for Q. | T25372 exact cursed ring still worn right, no assumption of removable. | T30168 direct removed right; uncursed. | T30343 direct worn RIGHT for next Gehennom. | T32099–32100 temporarily RIGHT to control emergency Orb escape, removed at D26.",
       "appearance": "silver ring",
       "wear": null
     },
@@ -1466,7 +1466,7 @@
       "identity": "The Orb of Fate",
       "quantity": 1,
       "buc": "unknown",
-      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive. | T20431 #invoke F positive Quest target 1, exact Home1 arrival (58,15) HP148, cooldown now active (don't repeat without source/time). | T30266 exact F (0:5), BUC prefix absent; recheck before specific BUC-dependent action."
+      "notes": "T20430 exact pickup and quest text instruct return to Norn. Source artilist.h carries half physical and spell damage, warning, luck; #invoke level_tele, retain OUTSIDE bag for passive. | T20431 #invoke F positive Quest target 1, exact Home1 arrival (58,15) HP148, cooldown now active (don't repeat without source/time). | T30266 exact F (0:5), BUC prefix absent; recheck before specific BUC-dependent action. | T32100 #invoke F with p control, exact positive level26 prompt, successful retreat from D38 to D26 @6,13. Random cooldown now active; do not retry prematurely."
     },
     {
       "letter": "G",
@@ -1583,7 +1583,8 @@
       "identity": "scroll of confuse monster",
       "quantity": 0,
       "buc": null,
-      "notes": "T22333 picked, T22334 stowed in x bag."
+      "notes": "T22333 picked, T22334 stowed in x bag. | T32101 exact RIGHT restored after Orb escape.",
+      "wear": "right hand"
     },
     {
       "letter": "B",
@@ -2008,7 +2009,7 @@
       "quantity": 1,
       "buc": "not cursed (successful removal; blessed vs uncursed unknown)",
       "wear": "right hand",
-      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION. | T26838 P t exact on left, R t T26839 successfully removed establishes noncursed, P t T26840 verified left. Free action restored, right p remains cursed teleport control. | T28808 exact worn LEFT. | T29622 removed from left hand. | T31369 verified right hand. | T31376 verified not worn. | T31393/31459 verified right hand."
+      "notes": "Direct pickup from D17(46,9) T26833, same-run formally identified type; G4 source-supported safe equipment test: curse locks removal, does not suppress extrinsic FREE_ACTION. | T26838 P t exact on left, R t T26839 successfully removed establishes noncursed, P t T26840 verified left. Free action restored, right p remains cursed teleport control. | T28808 exact worn LEFT. | T29622 removed from left hand. | T31369 verified right hand. | T31376 verified not worn. | T31393/31459 verified right hand. | T32101 exact RIGHT restored after Orb escape."
     },
     {
       "letter": null,
@@ -2752,6 +2753,7 @@
     }
   ],
   "map_summary": [
+    "Emergency escape T32100 D38→D26 @6,13 with Orb F and p teleport control RIGHT. HP min88 during ring swap (master lich+Vlad), arrival91; p removed and t right restored T32101 HP92. No adjacent foe, dry maze. Current D26 safe recovery priority, previously down65,6. Vlad last alive D38, no Candelabrum.",
     "D38 exact Vlad36,12 at up. Long mapped route via10,15→10,4→2,4→2,20→18,18→18,6→18,4→32,4→33,6; avoided dig shortcut because Vlad warped adjacent x12,4 just after declining. Multiple attacks and hits, min100 at33,6. MR blocked exact teleport trap2,15; rust trap10,20 water left arm; v consumed T32074, w single lit T32076 (14 bagged). Master lich teleported at18,11, struck3 then escaped, hell hound in pit killed3, W temporary crossing18,5, f restored left. Final warning5 x34,11 and36,12 no adjacent. Need tactical reset via verified Orb controlled level teleport; avoid plunging into combined threats.",
     "D39 direct Vlad exact V15,12 on normal up. From branch up17,18 traveled NW16,17→16,16, cut verified wall16,15, Excal restored; north16,13→15,12 actual up. No V on subsequent towel scout, < to D38 at actual down12,16 T32025 full HP. Need verify Vlad here. Known up36,12.",
     "Tower3 Vlad exact V18,11 on down via telepathy T31987. Harassed four times on known outside route, struck four hits, min182, fled after T32010 strike. No V on subsequent towel scout at down18,11; exact > returned D39 @17,18 T32015 heat smoke, full191. New warning5 ordinary up15,12, likely Vlad but not confirmed. No adjacent foe.",
@@ -3615,7 +3617,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "CRITICAL G8: D38 @33,6 T32098 HP100/191 PW51 AC−15, f regen LEFT, t free action RIGHT, W OFF, a wielded, w lit, 14 untouched candles. Vlad exact at D38 up36,12, repeatedly harassed during long west/south return; each Excal hit forced warp, max observed 36 per world turn, now combined master lich (3 hits but not killed) and Vlad warning5 x34,11/36,12. No adjacent foe at latest frame, but cannot safely continue ordinary pursuit at HP100. Source 3.6.7 artifact.c case LEV_TELE invokes level_tele, teleport.c routine not blocked by ordinary no-teleport; no Amulet yet, not Stunned, prior Orb invocation at T20431 long cooldown over. **Emergency controlled level teleport**: verify normal mode and no immediate foe; t RIGHT removable, p known uncursed teleport control exterior. Temporarily remove t and put p RIGHT, preserving f regeneration; verify after each, if Vlad appears and HP permits hit to force retreat or immediate known defensive action. Invoke F only if exact controlled positive destination prompt and p worn, choose safer already visited D35 (or D26 if safer source-checked decision), never 0/negative/random. Inspect arrival, restore free action RIGHT promptly, heal at safe site, then reevaluate new Vlad strategy. Orb passive retained. If unable to safely swap or invoke, do not blindly retry, use verified current survival option. No death/ascension.",
+  "next_action": "G8 controlled retreat SUCCESS: D26 @6,13 T32101 HP92/191 PW51 AC−15, f regen LEFT, t free action RIGHT restored, p OFF, W OFF, w lit, 14 untouched candles bagged. Orb F invoked T32100 controlled positive26, cooldown randomized; no Amulet yet. Vlad alive last D38, Candelabrum missing; never assume killed. Immediate: inspect actual inventory after lich curse, confirm a wielded, X life saving, U/s/Z/boots/f/t intact. D26 outside Gehennom, source monmove.c Elbereth possible except resistant creatures. Establish and verify dust Elbereth on clean safe floor (E finger '-' then exact Elbereth, unless existing engraving), check current surroundings with actual observation; no adjacent foes on arrival. Use controlled single search/rest with G5 and stop on warnings until >=170 then full191, manage hunger. If threat approaches reassess; no reckless combat. Preserve player before resuming pursuit. Orb cooldown source arti_invoke age set rnz(100); wait by useful safe actions, do not repeatedly invoke while tired. To return efficiently after healing, may target positive D28 (Valley) through Orb from main branch source special boundary when ready, or traverse known D26 down65,6 then Castle→Valley; can use Orb from Gehennom to target D38 after planned cooldown. Need new Vlad strategy controlling staircase and minimizing distant combat. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7992,6 +7994,12 @@
       "observed_at": "2026-12-24T00:50:42.609Z",
       "turn": 32098,
       "summary": "D38 exact telepathic Vlad36,12. Avoided unwielding for shortcut, traveled known dry west/south route and MR blocked teleport trap2,15; water left arm rust trap10,20. Multiple Vlad surprise attacks, Excal hits induced warp; HP decreased despite regen, XL16 unchanged. Master lich appeared at18,11, hit3 and escaped, hell hound breath whizzed by; w candle single from 5 stack after v consumed, 14 untouched bagged. Hell hound in pit18,5 killed3. Temporary W lev crossed pit, f restored. At33,6 T32098 last hit Vlad then took16, HP100/191, no adjacent foe but warning5 x34,11 and36,12. Actual bag potion menu no known healing, no unknown consumption. G8 suspend pursuit and use verified controlled Orb level teleport to safe known floor (source artifact.c/teleport.c); no death/ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T00:52:05.441Z",
+      "turn": 32101,
+      "summary": "G8 at HP100 no adjacent foe, source verified Orb level_tele and positive target get_level. Removed t RIGHT T32099, Vlad plus invisible master lich appeared, min88 HP, MR protected weakening. Put known p teleport control RIGHT, master lich touch/curse message. #invoke F exact 'To what level do you want to teleport?', entered positive 26, arrived D26 @6,13 T32100 HP91 AC−15 XL16, no adjacent foe. Removed p uncursed and t free action RIGHT restored exact T32101 HP92, f regeneration LEFT unchanged, no harmful status. No ascension/death, retreat only; Vlad/Candelabrum unresolved. Verify core gear after curse; safe recovery now."
     }
   ],
   "model_metadata": {
