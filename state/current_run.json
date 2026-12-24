@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 972,
+  "sequence": 973,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T06:01:01.325Z",
-  "checkpointed_at": "2026-12-24T06:01:01.325Z",
-  "base_revision": "0eebcd3a052bf23a5e3c7e7b5fa080dddc82cd24",
+  "observed_at": "2026-12-24T06:04:03.341Z",
+  "checkpointed_at": "2026-12-24T06:04:03.341Z",
+  "base_revision": "b57689c30f542736b006d2d9b822232bfe6d034b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Gehennom (Wizard's Tower, bottom interior)",
     "dungeon_level": 41,
     "max_dungeon_level": 46,
-    "turn": 34764,
-    "x": 33,
-    "y": 7
+    "turn": 34786,
+    "x": 29,
+    "y": 16
   },
   "stats": {
     "hp": 199,
     "hp_max": 199,
     "power": 55,
     "power_max": 55,
-    "ac": -15,
+    "ac": -11,
     "xl": 17,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -2428,7 +2428,7 @@
       "quantity": 1,
       "buc": "blessed",
       "location": "inventory",
-      "wear": "cloak",
+      "wear": null,
       "charges": null,
       "enchantment": 2,
       "notes": "T30024 exact wish blessed fireproof+2, altar amber and blessed pickup, swapped w→Z, actual cloak protection and AC−15, exact +2 worn. Fireproof requested not formal ID. | T30395 direct blessed fireproof+2, proven upon fire trap; no damage. | T34733 restored on dry wizard3 entry room, AC-15."
@@ -2544,9 +2544,9 @@
     {
       "letter": "w",
       "identity": "candle",
-      "quantity": 1,
+      "quantity": 0,
       "buc": null,
-      "notes": "T32076 extracted one from five stack, leaving 4+10 untouched in BoH, w lit. | T32160 exact snuffed OUT, partial remaining, preserved for subsequent travel. | T32322 relit exact bright. | T34704 getting short, preserve seven fresh ritual candles. | T34763 flame flickers low, replace separately with one of 11 fresh bagged candles; 7 ritual reserve."
+      "notes": "T32076 extracted one from five stack, leaving 4+10 untouched in BoH, w lit. | T32160 exact snuffed OUT, partial remaining, preserved for subsequent travel. | T32322 relit exact bright. | T34704 getting short, preserve seven fresh ritual candles. | T34763 flame flickers low, replace separately with one of 11 fresh bagged candles; 7 ritual reserve. | T34778 consumed flame dies, separate new A lit."
     },
     {
       "letter": null,
@@ -2650,8 +2650,8 @@
       "buc": "uncursed",
       "quantity": 1,
       "location": "inventory",
-      "wear": null,
-      "notes": "T33847 exact retrieved from x, worn T33848 for moat, AC−11. 3.6.7 mhitu.c slip_free protects against wrap. Removed after return T33867, Z +2 cloak of protection restored AC−15. Keep ready exterior for next moat/Plane of Water; reverify BUC. | T34706 confirmed worn AC-11 for moat. | T34732 removed on dry x46,12, still uncursed ready for inner moat."
+      "wear": "cloak",
+      "notes": "T33847 exact retrieved from x, worn T33848 for moat, AC−11. 3.6.7 mhitu.c slip_free protects against wrap. Removed after return T33867, Z +2 cloak of protection restored AC−15. Keep ready exterior for next moat/Plane of Water; reverify BUC. | T34706 confirmed worn AC-11 for moat. | T34732 removed on dry x46,12, still uncursed ready for inner moat. | T34786 exact worn AC-11 before Wizard3 inner moat."
     },
     {
       "letter": "v",
@@ -2666,10 +2666,10 @@
     {
       "letter": "w",
       "identity": "candle",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
       "wear": null,
-      "notes": "T34303 extracted exactly one from observed bag stacks 2+10; 11 bagged fresh, >=7 reserved. w unlit, use only once lamp goes out. No candles attached to Candelabrum. | T34378 apply w, explicit n to 'Attach your candle to your candelabrum?', exact flame burns brightly. Lit separately, no invocation candles attached. Fuel unknown. | T34704 getting short, preserve seven fresh ritual candles. | T34763 flame flickers low, replace separately with one of 11 fresh bagged candles; 7 ritual reserve."
+      "notes": "T34303 extracted exactly one from observed bag stacks 2+10; 11 bagged fresh, >=7 reserved. w unlit, use only once lamp goes out. No candles attached to Candelabrum. | T34378 apply w, explicit n to 'Attach your candle to your candelabrum?', exact flame burns brightly. Lit separately, no invocation candles attached. Fuel unknown. | T34704 getting short, preserve seven fresh ritual candles. | T34763 flame flickers low, replace separately with one of 11 fresh bagged candles; 7 ritual reserve. | T34778 consumed flame dies, separate new A lit."
     },
     {
       "letter": "y",
@@ -2678,6 +2678,14 @@
       "buc": "unknown",
       "wear": null,
       "notes": "T34523–24 exact floor pickup at15,4 after hostile vrock zapped lightning and later disappeared. Wand identity direct, remaining charges/BUC unknown, don't rely as sole rescue; reflection shield active. | T34711/12 two westward rays damaged dragons, black dragon later killed by Excalibur. Remaining unknown."
+    },
+    {
+      "letter": "A",
+      "identity": "candle",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": null,
+      "notes": "T34765 exact singleton extracted from bag 1+10, ten fresh candles remain bagged (>=7 invocation). T34766 lit separately, attach explicitly declined; old w consumed."
     }
   ],
   "identified_items": [
@@ -3425,7 +3433,8 @@
     "T34721 D44 actual farlook of (38,12) confirms '^ a trap (magic portal)'. Pit fiend killed in three hits; crossed east moat with uncursed oilskin and Lev to dry x40,12. Red dragon hit repeatedly then moved out of sight, not confirmed dead. x39,12 squeaky board observed earlier. Multiple demons at moat approach, portal destination Wizard3 source-backed.",
     "D44 portal exact (38,12) entered T34723 after red dragon confirmed killed T34722. Arrived D41 (49,17), wizard3 entry local (25,11), inferred offset (24,6). Actual nearby L(50,15), B(49,15); warning 3 west. Return portal under hero. Source NetHack-3.6.7_Released dat/yendor.des wizard3: entry room secret door north or west; ladder up local11,7 -> likely (35,13), within moat and diggable inner walls; outer walls nondiggable. Verify actual map before moving; no teleport, hardfloor. Orb levelport out candidate when ready.",
     "Wizard3 D41 entry room x44–50 y12–17, portal return x49,17. Lich at50,15 summoned nasties; destroyed lich and vampire lord, killed elf-lord, green dragon and iron golem. Retreat from x49,16 HP180 to x46,13, gas obscures @ but actual terminal cursor verified. Poison resistance prevents cloud HP damage, transient blind; Ctrl-R cleared message, not connection failure. At x46,12 switched n→Z AC−15. T34741 x47,12 HP199, sight restored, only warning 2 x50,15 probable ochre jelly (not confirmed dead). Need locate north/west secret door based on verified source region. No danger from outside walls assumed. Source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/region.c and src/zap.c confirms poison cloud generated by dragon breath.",
-    "Wizard3 D41 verified route from portal x49,17 to entry chamber east side x49,12; secret door x49,11 found and opened, N to x49,10 W2 to47,10 NE to48,9 via47,9; secret door x48,8 found/opened, N2 to48,7; west through x46,7 where two bone devils killed, W to41,7; secret door x40,7 found/opened, W8 to33,7. Vrock farlook x29,7; no adjacent foes, warnings behind walls near center. Candle low T34763. Official 3.6.7 source dat/yendor.des confirms geometry offset (24,6). Continue west to x29,7, then south corridor x28/29 into left chamber, secret door at (30,16) into inner moat room per source, verify actual. Inner ladder expected (35,13), not seen. No teleport, hardfloor; restore oilskin before moat."
+    "Wizard3 D41 verified route from portal x49,17 to entry chamber east side x49,12; secret door x49,11 found and opened, N to x49,10 W2 to47,10 NE to48,9 via47,9; secret door x48,8 found/opened, N2 to48,7; west through x46,7 where two bone devils killed, W to41,7; secret door x40,7 found/opened, W8 to33,7. Vrock farlook x29,7; no adjacent foes, warnings behind walls near center. Candle low T34763. Official 3.6.7 source dat/yendor.des confirms geometry offset (24,6). Continue west to x29,7, then south corridor x28/29 into left chamber, secret door at (30,16) into inner moat room per source, verify actual. Inner ladder expected (35,13), not seen. No teleport, hardfloor; restore oilskin before moat.",
+    "Wizard3 D41 verified west route from x33,7 W to x29,7, vrock killed; S to29,13 dead-end with erinys killed, back N to29,11 NW28,10, actual hidden door27,10 opened. W2 to26,10, S5 to26,15, SE27,16 E2 to29,16; actual secret door30,16 found, opened, stepped to doorway and confirmed morgue, then back29,16. x31,16 dry visible, x32,16 warning1, x33,15 warning5 behind inner moat. Changed from Z to uncursed n oilskin (AC-11), Lev and free action active. New candle A lit, ten fresh remain bagged. Source suggests approach dry x31,13; moat x32,13, wall x33,13, inner ladder x35,13, require actual observation and safe escape."
   ],
   "known_risks": [
     "D29 trapdoor at62,14 actual fell two levels. D31 new unknown room arrival, G3/G7 no verified route. Adopt W Lev for uncharted grounded Gehennom routes where available, while retaining free action; remove only on known safe squares for stairs or grounded tasks.",
@@ -3813,7 +3822,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "Continue west along observed D41 wizard3 north corridor; identify vrock before engagement, locate west chamber and source-backed secret door x30,16. Candle flickering low, extract one fresh from bag leaving at least 7 for ritual. Oilskin before moat; ladder expected x35,13. Preserve verified retreat route to portal x49,17.",
+  "next_action": "Enter x30,16 then x31,16 dry, observe each tile and identify aquatic threats. Use dry bank x31,13 and source-backed opening of inner west wall x33,13; prefer kill/avoid kraken and eels from dry. Do not remove oilskin or Lev until dry. Verify dig wand charges if used; pickaxe fallback horizontal wall on dry/lev with no adjacent foe. Retrieve ladder inside.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8604,6 +8613,12 @@
       "observed_at": "2026-12-24T06:01:01.325Z",
       "turn": 34764,
       "summary": "EU launcher r [nh367-hdf] as Ensslin; exact version 3.6.7-1 and Velkommen Ensslin dwarven Valkyrie, restored D41 Wizard3(33,7) T34764 HP199/199 AC-15 Lev. Full moon lucky message, no turn taken. Exact prior CP match."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T06:04:03.341Z",
+      "turn": 34786,
+      "summary": "Wizard3 D41 x29,16 full HP199 AC−11 Lev, uncursed oilskin worn, doorway30,16 found and opened, source geometry confirmed. Vrock and erinys killed; A candle lit, w spent, 10 fresh bagged."
     }
   ],
   "model_metadata": {
