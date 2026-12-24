@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1016,
+  "sequence": 1017,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T08:31:57.279Z",
-  "checkpointed_at": "2026-12-24T08:31:57.279Z",
-  "base_revision": "cfe6f0e81f829ced09865a1c22591859916fee26",
+  "observed_at": "2026-12-24T08:32:58.530Z",
+  "checkpointed_at": "2026-12-24T08:32:58.530Z",
+  "base_revision": "ab9d92e5c53c3a54ce8664dc1e9d2f2195a80c05",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "branch": "Gehennom (Valley of the Dead)",
+    "dungeon_level": 28,
     "max_dungeon_level": 46,
-    "turn": 35407,
-    "x": 49,
-    "y": 14
+    "turn": 35408,
+    "x": 71,
+    "y": 17
   },
   "stats": {
     "hp": 199,
@@ -3899,7 +3899,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "Resume native save r [nh367-hdf] Ensslin, correct D4(49,14) T35407 HP199 AC−15. p LEFT, t RIGHT, no active light, 3 travel candles H, i7 attached unlit, r/i/G uncursed (G0:3), 2 food rations bagged, cream pie w exterior, new D digging, c uncertain, pickaxe. WARNING5 last46,12 behind wall (unknown, avoid), @35,14 not hero. Proceed safe east corridor x50–51,14, assess doorway/monster before advancing; Orb last35288 (119 turns elapsed). When safe and reasonably past cooldown, #invoke F positive28 (main→Valley) then cooldown and positive46 from Gehennom; source teleport.c verify. Don't cross D1 exit; no invocation yet.",
+  "next_action": "D28 Valley (71,17) T35408 HP199, controlled positive28 from main successful. Orb cooldown renewed. Follow known mapped route toward D29 and deeper safe progress for ~130 turns before controlled positive46. Avoid unaligned temple/prayer, dangerous curses and nonessential fights. Confirm artifacts after any malignant aura. No active light; H3 travel candles and i7 unlit.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8954,6 +8954,12 @@
       "observed_at": "2026-12-24T08:31:57.279Z",
       "turn": 35407,
       "summary": "08:30 wake exact approved controls/main, runtime HEAD cfe6f0e and CI success; authenticated launcher r restores NetHack3.6.7-1 dwarven Valkyrie, D4(49,14) T35407 HP199 AC−15. No turn loss; warning5 last46,12, other @35,14, no near hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T08:32:58.530Z",
+      "turn": 35408,
+      "summary": "Direct preflight i verified +6 Excal/MR/reflection, p LEFT/t RIGHT, r uncursed, i uncursed7, G no cursed prefix0:3, F0:5. Safe dry D4 corridor49,14, no near threat. #invoke F after elapsed119 yielded controlled prompt, positive28 verified, actual Valley of Dead D28 x71,17 T35408 HP199. G3/G6 PASS and new cooldown."
     }
   ],
   "model_metadata": {
