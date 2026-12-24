@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1145,
+  "sequence": 1146,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T20:02:53.151Z",
-  "checkpointed_at": "2026-12-24T20:02:53.151Z",
-  "base_revision": "710d8eac5b054f05246f8dc70a354943e3b97fd6",
+  "observed_at": "2026-12-24T20:05:39.322Z",
+  "checkpointed_at": "2026-12-24T20:05:39.322Z",
+  "base_revision": "5973b7213ae4487a66777025adee36685c7988e5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 5,
     "max_dungeon_level": 7,
-    "turn": 3822,
-    "x": 35,
-    "y": 8
+    "turn": 3969,
+    "x": 39,
+    "y": 16
   },
   "stats": {
     "hp": 66,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 499
+    "experience_points": 501
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -347,7 +347,8 @@
     "Sokoban 1b T3710 exact plan index225/330, p(4,3) abs36,9; remaining boulders A(3,2),C(2,2),D(5,3); remaining pits (4,6),(5,6), seven fills. F and B completed after previous CP. T3562 hunger, uncursed food l eaten by T3568. Uruk-hai group interrupted at T3612, eight killed T3618–3642 using boulder cover to avoid source-confirmed poisoned orcish arrows (makemon.c m_initthrow), one at a time; hero XL6 T3618 66 max HP, max damage minor, fully regenerated T3648. Last fox killed T3643. No poison effects. Actual loot 15 poisoned arrows, bows/helms/iron shoes/shields/cloaks/food/white gem; iron shoes G and gem H acquired T3646, food declined because pickup would burden. No dangerous corpse use. Correct exact plan position restored, resumed at index163 after benign HP regeneration. At T3710 full66/66 Pw11 AC−5 XL6 XP479; no monsters visible. Remaining D currently two east pushes executed from (3,3)→(5,3); continue remaining 5 east, 7 down, 8 left, 4 up, 2 right (with validated cardinal interpush paths); C full remaining sequence. No wand use.",
     "Sokoban 1b T3794 index309/330, eight pits filled; last C pushed down to relative(10,10) abs42,16, spare A at(3,2) abs35,8. Hero relative(10,9) abs42,15. Last pit relative(5,6) abs37,12. Completed D and first 16 pushes of C; remaining C 8 left, 4 up, 3 right with BFS walking around for each change of push direction (21 remaining planned actions). Dingo38,16=relative6,10 identified farlook; not adjacent, no combat yet. Do not push into/near it until controlled. Full66 HP, no alerts. Original verified solution and exact model in prior CPs; fresh observation mandatory.",
     "Sokoban 1b T3798 dingo killed using two individual attacks, no damage, no movement or boulder alteration. C completed exact remaining sequence, at T3819 final pit filled. Solver 330/330 moves, spare boulder x35,8; no remaining pits. Ctrl+O explicitly 'Solved.' x36,12, upstairs x38,12. Full66 HP, no status effects, XP499.",
-    "Sokoban 1b upstream staircase38,12 used T3822, arrived next Sokoban D5 x35,8. Map offset x24,y6, exact visual initial corresponds to 2b / source soko3-1: 20 boulders and 15 holes, next up x47,10 behind closed locked door x51,15. No monster visible, no push yet."
+    "Sokoban 1b upstream staircase38,12 used T3822, arrived next Sokoban D5 x35,8. Map offset x24,y6, exact visual initial corresponds to 2b / source soko3-1: 20 boulders and 15 holes, next up x47,10 behind closed locked door x51,15. No monster visible, no push yet.",
+    "Sokoban 2b source soko3-1, map offset24,6. Verified 20 initial boulders/15 holes against nethackwiki.com/wiki/Sokoban_Level_2b and independently simulated solution: 286 pushes +368 cardinal walks =654 complete planned actions, final 5 spare. T3969 index140/654, exact initial clearing E,G,N,L,R followed by fills T,S,M,R,K (5/15). Current (15,10) abs39,16. Remaining boulders relative (2,2),(3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(3,7),(6,7),(8,7),(8,8),(3,9),(4,9),(6,9); remaining holes x17..26 relative y10. Giant rat appeared, waited and killed safely T3954, no change to position or puzzle map. No damage throughout, full66. Known tins at x29/30,9 left, wand glyph25,7 not yet picked. Continue group L rrddrrrrrrr then J dddrrrrrrrrrr etc per Wiki and validated cardinal BFS."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -365,7 +366,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Sokoban 2b at x35,8 full66 HP. Verify source map and wiki matching solution, independently simulate before moves; avoid any hole, only cardinal verified pushes. Do not enter reward area before gate assessment.",
+  "next_action": "Sokoban2b index140/654, 5 of15 holes filled. Continue exact complete simulated plan: next L rrddrrrrrrr, J dddrrrrrrrrrr, O/P/H/G/N/A/Q/I per wiki. Each move match actual coordinate, all boulders and holes, exact turn and health/status. Stop for threats. Avoid holes and no blind pushing. Consider collecting wand after safe planned detour if accessible.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -751,6 +752,12 @@
       "observed_at": "2026-12-24T20:02:53.151Z",
       "turn": 3822,
       "summary": "Ascended to second Sokoban layer, D5 x35,8 full66/66 Pw11 AC−5 XL6 XP499, map matches 2b, no monster visible. No pushes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T20:05:39.322Z",
+      "turn": 3969,
+      "summary": "147 turns since layer entry, 140/654 verified puzzle actions, five holes filled, 15 boulders and 10 holes remain. Giant rat killed T3954 unharmed. No hunger/status change, no trap entry. x39,16 full66/66 Pw11 AC−5 XL6 XP501."
     }
   ],
   "model_metadata": {
