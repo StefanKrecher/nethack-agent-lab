@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 959,
+  "sequence": 960,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T05:14:31.176Z",
-  "checkpointed_at": "2026-12-24T05:14:31.176Z",
-  "base_revision": "62a2385c27ceafaa3952005fedf1194da32f305b",
+  "observed_at": "2026-12-24T05:17:25.011Z",
+  "checkpointed_at": "2026-12-24T05:17:25.011Z",
+  "base_revision": "98b8ea672443247e56572ad70839ecff489a66b5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 46,
     "max_dungeon_level": 46,
-    "turn": 34555,
-    "x": 58,
-    "y": 4
+    "turn": 34568,
+    "x": 60,
+    "y": 11
   },
   "stats": {
     "hp": 199,
@@ -3416,7 +3416,8 @@
     "D46 south route from28,20 cut29,20 then E4 to32,20 cut33,20 E11→43,20 boulder44,20 broken E5→48,20 N2→48,18 E4→52,18 S2→52,20 E2→54,20 N4→54,16 E2 N2 W2 N2→54,12 W2→52,12 cut51,12; W2 to50,12 cut49,12, Green-elf attacked and defeated. W2→48,12 N2 W2→46,10 N2→46,8, unknown aluminum wand47,8 not picked because Lev. #terrain T34399 showed only up26,4; no known down. Cut45,8 W4→42,8, vrock pursued, abandoned interrupted cut41,8; S2 W4→38,10 S2→38,12 (ordinary dry maze, no tower or vibration); cut37,12 W4→34,12, S4 W2 N2→32,14 cut32,13 N2→32,12. This reconnects D46 known up26,4 via32,12 W4 to28,12 N8 to28,4 W2. D46 areas still unexplored: north-west x2–14 y4–8, north-central x32–44 y4–6, northeast and east x56–76, center x34–46 y14–18. D46 likely ordinary maze; exact deepest level unknown.",
     "D46 NW now connected: from14,6 N2→14,4 W12 to2,4 via cuts9,4 and3,4; web13,4 revealed floated no entrapment. West perimeter x2 y4–20 continuous via cuts2,9/11/15. From2,8 E2 S2 E2 cut5,10/7,10 connected to8,10; cut13,8 via8,8 E4 to14,8 N4 to14,4; cut15,4 connects entire north row x2–30. Known fire9,10 avoided. Purple worm repeatedly identified and evaded, group with R/d/elf/demon; giant spider attacked x2,7, killed, HP min197→199. Current x6,4 dry full HP, no near threat, nearest visible elf x13,4, warning4 x9,8 behind terrain. D46 down remains unseen after long exploration.",
     "T34509 source-backed controlled Orb positive47 exact 'Sorry...' and remained D46 x6,4. 3.6.7 teleport.c lines1001–1010 clamps >= last Gehennom level before invocation to penultimate; therefore D46 IS vibrating-square level, D47 Sanctum blocked pre-invocation. Actual vibrating-square tile still undiscovered. t restored right T34510, p OFF W LEFT; full HP199. Orb cooldown restarted, no need to test again.",
-    "D46 north row now continuous x2–58 via prior cut15,4 and new cuts35,4/49,4; T34535 arrow trap33,4 missed. T34512 temporary V conflict LEFT W OFF t RIGHT, crowd fought, purple worm at13,4 killed by u death T34520. Fresh corpse left at13,4 because lieutenant adjacent; web did not impede with Str25. V OFF T34522 W restored T34526. Picked y lightning near15,4, unknown charges. North route x58,4 full HP; warning cluster south ~50–55,8. D46 candidate square constraints actual source mkmaze.c 1040–1076: x range with margin, y range, Chebyshev distance >11 from up26,4, not axial/diagonal line, original SPACE_POS and unoccupied. In terminal rows conservative eligible x7–73, y7–17; prioritize x38–73 and remaining x7–14, also y16/17 in center where actual original floor, not dug tiles. No exact vibration yet."
+    "D46 north row now continuous x2–58 via prior cut15,4 and new cuts35,4/49,4; T34535 arrow trap33,4 missed. T34512 temporary V conflict LEFT W OFF t RIGHT, crowd fought, purple worm at13,4 killed by u death T34520. Fresh corpse left at13,4 because lieutenant adjacent; web did not impede with Str25. V OFF T34522 W restored T34526. Picked y lightning near15,4, unknown charges. North route x58,4 full HP; warning cluster south ~50–55,8. D46 candidate square constraints actual source mkmaze.c 1040–1076: x range with margin, y range, Chebyshev distance >11 from up26,4, not axial/diagonal line, original SPACE_POS and unoccupied. In terminal rows conservative eligible x7–73, y7–17; prioritize x38–73 and remaining x7–14, also y16/17 in center where actual original floor, not dug tiles. No exact vibration yet.",
+    "CRITICAL INVOCATION SITE: D46 (60,11) T34568 exact 'You feel a strange vibration beneath you.' then ':' exact 'There is a vibrating square here. You see no objects here.' Return from square N60,10 W2 to58,10 then N6 to58,4, W32 to D46 up26,4 (known north row, arrow trap33,4, web13,4 not on this route). D45 down68,7 N3 to68,4, then known north perimeter. Baluchitherium at58,6 killed T34557, min196, partial fresh corpse eaten T34561 interrupted glass golem; W restored T34562, golem destroyed at58,8, min195→199. Still normal hunger, no adjacent foe at square; possible demons to west, reobserve."
   ],
   "known_risks": [
     "D29 trapdoor at62,14 actual fell two levels. D31 new unknown room arrival, G3/G7 no verified route. Adopt W Lev for uncharted grounded Gehennom routes where available, while retaining free action; remove only on known safe squares for stairs or grounded tasks.",
@@ -3803,8 +3804,8 @@
     "Mine 4 up (63,10) to Minetown down (64,4); return west through (61,4),(60,5),(59,6),(58,7),(58,8), actual occupancy always rechecked.",
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
-  "objective": "Prepare for Wizard of Yendor and Book of the Dead, locate Wizard's Tower and invocation site; Candelabrum/Bell/candles acquired. Preserve core protections and secure safe recovery and return routes.",
-  "next_action": "D46 verified vibrating-square level; systematic target eligible original floors (source mkmaze.c 1040–1076; x7–73, conservative UI y7–17, Chebyshev distance>11 from up26,4 and not same axial/diagonal; do NOT assume dug cells eligible). Start E/N region from58,4, focus x38–73 y7–17 rather than perimeter. No known trap detection in current inventory; can inspect spells or known safe means when available. Book missing. Food normal but low, purple worm corpse left due lieutenant; fresh safe food if possible. W/t active, V off; F cooldown restarted T34509, death u fourth observed use unknown remaining, new y lightning unknown. Keep full HP.",
+  "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
+  "next_action": "D46 x60,11 exact vibrating square, leave before Wizard to obtain Book. Verify return path N1 W2 N6 to58,4 west to26,4, avoid arrow33,4 if practical, then ascend D45 and traverse to examine remaining fake tower candidates D44/D43. No Book yet; do NOT attempt invocation. Secure light and food, avoid optional monsters; if empty death wand unknown use Excal/MR/reflect vs Wizard only after route and anti-water preparations. Preserve 11 bagged candles, Bell0:3, Candelabrum empty. Full HP199, t right/W left. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8517,6 +8518,12 @@
       "observed_at": "2026-12-24T05:14:31.176Z",
       "turn": 34555,
       "summary": "T34511 vrock lightning caused Blind, horn cured. Temporary conflict V LEFT on confirmed dry floor, t free action retained, W OFF. Several distant fights/burps; exact hell hound pup killed. Remaining purple worm farlook13,4, u fourth live death ray from11,4 east exact kill T34520, no damage. V removed T34522 and W restored T34526, y lightning picked T34524. Corpse meal rejected due adjacent lieutenant and pursuing hound. North row opened35,4/49,4 and traversed to58,4 full HP199, arrow trap33,4 missed. Source-backed eligible region narrows actual square search. No ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T05:17:25.011Z",
+      "turn": 34568,
+      "summary": "G7 milestone: source-constrained eligible scan from D46 x58,9 advanced S→58,10 E2→60,10 S→60,11. Exact 'You feel a strange vibration beneath you.' then ':' 'There is a vibrating square here. You see no objects here.' Actual full HP199/199 PW55/55 AC−15 XL17 Lev, no adjacent foes, no invocation yet. Prior isolated baluchitherium and glass golem defeated, partly ate fresh baluchitherium corpse before golem interrupted, restored W, no damage remaining. Book missing. No ascension."
     }
   ],
   "model_metadata": {
