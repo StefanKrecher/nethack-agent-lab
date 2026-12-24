@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1147,
+  "sequence": 1148,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T20:08:59.303Z",
-  "checkpointed_at": "2026-12-24T20:08:59.303Z",
-  "base_revision": "39a6300dd6517037dd74954a15422be8513698ed",
+  "observed_at": "2026-12-24T20:10:51.918Z",
+  "checkpointed_at": "2026-12-24T20:10:51.918Z",
+  "base_revision": "198f8fd09866c3cc9bfc5d0133b83a59eb3b1363",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 5,
     "max_dungeon_level": 7,
-    "turn": 4118,
-    "x": 38,
-    "y": 16
+    "turn": 4267,
+    "x": 26,
+    "y": 10
   },
   "stats": {
     "hp": 66,
@@ -280,6 +280,13 @@
       "quantity": 1,
       "buc": "unknown",
       "notes": "From Orc loot T3646; preserve until reliable ID."
+    },
+    {
+      "letter": "f",
+      "identity": "iridium wand",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Sokoban2b x25,7 T4207; unknown identity/charges; identify safely outside current puzzle."
     }
   ],
   "identified_items": [
@@ -349,7 +356,8 @@
     "Sokoban 1b T3798 dingo killed using two individual attacks, no damage, no movement or boulder alteration. C completed exact remaining sequence, at T3819 final pit filled. Solver 330/330 moves, spare boulder x35,8; no remaining pits. Ctrl+O explicitly 'Solved.' x36,12, upstairs x38,12. Full66 HP, no status effects, XP499.",
     "Sokoban 1b upstream staircase38,12 used T3822, arrived next Sokoban D5 x35,8. Map offset x24,y6, exact visual initial corresponds to 2b / source soko3-1: 20 boulders and 15 holes, next up x47,10 behind closed locked door x51,15. No monster visible, no push yet.",
     "Sokoban 2b source soko3-1, map offset24,6. Verified 20 initial boulders/15 holes against nethackwiki.com/wiki/Sokoban_Level_2b and independently simulated solution: 286 pushes +368 cardinal walks =654 complete planned actions, final 5 spare. T3969 index140/654, exact initial clearing E,G,N,L,R followed by fills T,S,M,R,K (5/15). Current (15,10) abs39,16. Remaining boulders relative (2,2),(3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(3,7),(6,7),(8,7),(8,8),(3,9),(4,9),(6,9); remaining holes x17..26 relative y10. Giant rat appeared, waited and killed safely T3954, no change to position or puzzle map. No damage throughout, full66. Known tins at x29/30,9 left, wand glyph25,7 not yet picked. Continue group L rrddrrrrrrr then J dddrrrrrrrrrr etc per Wiki and validated cardinal BFS.",
-    "Sokoban 2b T4118 index277/654, 8/15 holes filled (L,J,O added). Current p(14,10), abs38,16; remaining boulders (2,2),(3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(3,7),(6,7),(6,9),(15,10). Remaining holes (20..26,10). P currently at(15,10), continue five east pushes to fill hole20, then H etc. T4002 little dog tamed via thrown tripe t, actual farlook 'tame little dog', pet latest x37,16 adjacent behind hero. Pet can interfere with pushes; one attempt failed T4016 because pet stood unseen behind boulder, resulting remembered I glyph33,16. Verified I via farlook and cleared by m no-attack movement into empty square from above, returned exact plan position before any push. No puzzle alteration or injury. Plan runner allows verified tame dog's movement only, prechecks dog-blocked push and no attack, stops on other creatures, mismatch, status and messages. Pet moved food ration but no need to acquire at current weight. Full66 HP, no status change."
+    "Sokoban 2b T4118 index277/654, 8/15 holes filled (L,J,O added). Current p(14,10), abs38,16; remaining boulders (2,2),(3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(3,7),(6,7),(6,9),(15,10). Remaining holes (20..26,10). P currently at(15,10), continue five east pushes to fill hole20, then H etc. T4002 little dog tamed via thrown tripe t, actual farlook 'tame little dog', pet latest x37,16 adjacent behind hero. Pet can interfere with pushes; one attempt failed T4016 because pet stood unseen behind boulder, resulting remembered I glyph33,16. Verified I via farlook and cleared by m no-attack movement into empty square from above, returned exact plan position before any push. No puzzle alteration or injury. Plan runner allows verified tame dog's movement only, prechecks dog-blocked push and no attack, stops on other creatures, mismatch, status and messages. Pet moved food ration but no need to acquire at current weight. Full66 HP, no status change.",
+    "Sokoban2b T4267 index423/654, 11/15 holes filled (P,H,G since previous CP). Current relative2,4 abs26,10, remaining boulders (3,2),(4,2),(6,2),(7,2),(8,2),(3,3),(3,6),(6,7),(6,9), holes x23..26 y10. T4207 iridium wand f acquired, unknown BUC/charges/identity. T4127 little dog blocked corridor; wait one and reverify, no boulder changes. Pet actively carrying and dropping food/tins; pet not currently visible, reclassify on reappearance. No injury, full66. Remaining groups N/A/Q/I; N not yet pushed. Continue exact validated plan index423. No potion/scroll/wand tests in Sokoban."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -367,7 +375,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Sokoban2b plan index277/654, 8/15 holes. Push P 5 east along validated corridor only if dog not blocking. Then H/G/N/A/Q/I per simulation. Current abs38,16 full66 HP, tame little dog adjacent behind. Reverify pet identity if it disappears or other dog appears; never push if pet occupies destination. No blind retries after hidden blocker.",
+  "next_action": "Sokoban2b index423/654, four holes remaining, p26,10. N/A/Q/I pushes via verified planner; preserve pet, stop on any other threat. Two unknown wands now x and f. Full66 HP, normal hunger.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -765,6 +773,12 @@
       "observed_at": "2026-12-24T20:08:59.303Z",
       "turn": 4118,
       "summary": "149 turns since last CP. L,J,O filled 3 additional holes; exact map 12 boulders, 7 remaining holes. New tame little dog confirmed, one tripe consumed. Dog temporarily blocked route and left I remembered marker, safely cleared using no-attack movement around block. No HP/status changes. P boulder at relative15,10 x39,16, hero38,16, dog37,16."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T20:10:51.918Z",
+      "turn": 4267,
+      "summary": "149 turns since CP1147; 11 holes filled. 9 boulders and 4 holes exact map. Iridium wand f found, no encumbrance. Tame dog temporarily out of view, no hostile. Current26,10 full66 HP/Pw11, AC−5 XL6 XP501."
     }
   ],
   "model_metadata": {
