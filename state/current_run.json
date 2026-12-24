@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 896,
+  "sequence": 897,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T00:18:58.027Z",
-  "checkpointed_at": "2026-12-24T00:18:58.027Z",
-  "base_revision": "b77431f257f9d2b0794b939e6b31714bbdc22323",
+  "observed_at": "2026-12-24T00:20:30.585Z",
+  "checkpointed_at": "2026-12-24T00:20:30.585Z",
+  "base_revision": "d13ec5cf9f61b35496f76735a84cd64ecb0c902f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Vlad's Tower",
-    "dungeon_level": 37,
+    "dungeon_level": 36,
     "max_dungeon_level": 39,
-    "turn": 31876,
-    "x": 20,
-    "y": 9
+    "turn": 31887,
+    "x": 27,
+    "y": 11
   },
   "stats": {
-    "hp": 185,
+    "hp": 191,
     "hp_max": 191,
     "power": 51,
     "power_max": 51,
@@ -2745,6 +2745,7 @@
     }
   ],
   "map_summary": [
+    "Tower2 @19,13 down, route24,13→24,11→19,11→19,9→26,9; three ogres killed, minimum185 recovered191, locked door26,10 I unlocked then opened; actual up27,11 T31886. Top tower1 DL36 @27,11 T31887, source fixed arrangement, no adjacent foe, closed door26,11, warning5 x22,11 plus six warning1 (not yet exact identities).",
     "Tower2 @20,9 T31876 HP185. Verified route down19,13→24,13→24,11→19,11→19,9→20,9. First ogre killed2 at19,11; u consumed, single v lit, five untouched candles. Current adjacent ogre21,9 exact hostile battle-axe, other O26,9. Tool detachment recovered with unchanged live frame. Source map matches.",
     "Vlad tower3 DL38 exact down18,11, route down x17 to15, x19 to17, east31,17→31,15→33,15→33,11→31,11; locked door30,11 I unlock o4, inside north/center. Lich, baby red D, ice vortex, soldier, black unicorn, water elemental, black dragon, baby green, troll defeated, minHP181 at water elemental, full191 after f regen. Fresh black dragon corpse x24,13 partially eaten but interrupted twice by dragon/troll; DISINT resistance NOT acquired/confirmed, left to protect progress. Hidden doors x25,14 and21,14 found; actual ladder up21,13, arrived tower2 DL37 @19,13 T31864.",
     "Vlad's Tower bottom level, branch entry DL38 @18,11 T31802 from D39 <17,18, message 'The heat and smoke are gone', exact colon staircase down, tower3 fixed source offset x16,y6 matches entry. Lich x17,11 exact, killed in five attacks despite potions healing/speed; HP191. Baby red dragon x17,13 exact, no current adjacent foe. W Lev restored LEFT at T31805, t RIGHT.",
@@ -3601,7 +3602,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Secure Castle ascension-kit resources from storerooms; then obtain wishing wand from one of four tower chests via safe hallway strategy.",
-  "next_action": "Exact recovered active terminal T31876 @20,9 Tower2 HP185/191 PW51 AC−15, f regen LEFT, t RIGHT, no Lev; adjacent confirmed hostile ogre21,9 battle-axe hit six HP, second O x26,9 unknown. G2 single Excalibur strike EAST6, verify outcome, no blind sequences; retreat west19,9 then south known corridor if needed. Source tower2 no teleport, route north corridor y9 to x26, then locked door x26,10 to up27,11. Candle v freshly lit, five bagged. Need tower1 candles. Previous control environment briefly detached; reattached same tab, actual exact frame unchanged, no duplicate instance or game command.",
+  "next_action": "Vlad tower1 DL36 @27,11 T31887 full191 PW51 AC−15, f regen LEFT, t free action RIGHT, W OFF, +6 Excalibur wielded. Exact source tower1 geometry, direct down ladder expected @27,11, colon verify; closed locked door x26,11 immediately west, Vlad warning5 x22,11 (not exact yet), six V warnings. G7/G2: Vlad source speed26 AC−6 MR80 physical weapon 2d10 + drain 1d12; a wielded protects drain, Orb half physical, AC−15, f regen and life saving. Need isolate via locked door, telepathy identify boss and escorts before opening; do not assume speed/retreat if adjacent; use doorway, single strikes, evaluate HP after each; maintain down ladder reachable. If other vampires surround, use conflict strategically only if required. Need retrieve genuine Candelabrum and replenish candles from two source chests; v lit fresh, five untouched bagged. No ascension.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -7936,6 +7937,12 @@
       "observed_at": "2026-12-24T00:18:58.027Z",
       "turn": 31876,
       "summary": "Tower2 navigated down19,13 through x24 connector to western north corridor. First ogre killed2 HP191. T31874 candle u consumed, tools exact six remaining, count1 extracted v, T31875 lit brightly, five untouched. At19,9 hidden door, exact ogre21,9, moved20,9 and enemy swung battle-axe HP185. Environment temporarily unavailable, no speculative input. Reattached cloud environment same original tab; exact same live frame Ensslin DL37 T31876 HP185/191 AC−15, @20,9, ogre east. Approved main, runtime CP895 exact CI green re-verified. No native save during transient, no death or ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T00:20:30.585Z",
+      "turn": 31887,
+      "summary": "Recovered Tower2 ogre killed2, third ogre killed2, full191. Traversed north row9; exact locked door26,10 unlocked I then o2, stepped to26,10→26,11→27,11, colon 'There is a ladder up here', < led DL36 @27,11 T31887, HP191 PW51 AC−15, no impairments, f left t right. Top source matches; west door closed, warning5 x22,11 and six warning1. v fresh lit, five bagged. No death/ascension."
     }
   ],
   "model_metadata": {
