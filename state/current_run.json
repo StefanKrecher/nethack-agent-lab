@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1009,
+  "sequence": 1010,
   "run_id": "attempt-24",
   "status": "active",
-  "observed_at": "2026-12-24T08:17:27.160Z",
-  "checkpointed_at": "2026-12-24T08:17:27.160Z",
-  "base_revision": "51879a15655157b98c2b24eba0c97a2feea88566",
+  "observed_at": "2026-12-24T08:19:27.784Z",
+  "checkpointed_at": "2026-12-24T08:19:27.784Z",
+  "base_revision": "069040c21ede93272bda64dec410c4f633df5c3c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 46,
-    "turn": 35288,
-    "x": 16,
-    "y": 5
+    "turn": 35313,
+    "x": 40,
+    "y": 12
   },
   "stats": {
     "hp": 199,
@@ -1476,8 +1476,8 @@
       "letter": "G",
       "identity": "Bell of Opening",
       "quantity": 1,
-      "buc": "cursed",
-      "notes": "T20430 exact silver bell acquired from Surtur corpse; source quest nemesis guaranteed Bell. Charges not directly identified (do not expend). | T27426 formal throne insight G the Bell of Opening (0:3), no blessed/cursed prefix. No charge spent; not blessed, no current drawbridge openit. | T35156 D44 direct inventory confirms cursed Bell (0:3) after Orcus malignant aura. No invocation until curse removed.",
+      "buc": "uncursed",
+      "notes": "T20430 exact silver bell acquired from Surtur corpse; source quest nemesis guaranteed Bell. Charges not directly identified (do not expend). | T27426 formal throne insight G the Bell of Opening (0:3), no blessed/cursed prefix. No charge spent; not blessed, no current drawbridge openit. | T35156 D44 direct inventory confirms cursed Bell (0:3) after Orcus malignant aura. No invocation until curse removed. | T35313 ordinary D1 fountain40,12 first verified dip: exact 'The water glows for a moment' (fountain.c cases17–20 uncurse), inventory G the Bell of Opening (0:3), no cursed prefix, charge count intact. All three now noncursed.",
       "charges": 3
     },
     {
@@ -3877,7 +3877,7 @@
     "Return west from (26,11) to corridor y10 and the known Mines3 up (9,14). D6 orc shaman still alive; confirm landing on return. No instant healing or escape known."
   ],
   "objective": "Vibrating square positively located D46 (60,11), Bell/Candelabrum held. Secure return route, locate true Fake Tower portal (remaining D43/D44 etc), obtain Book from Wizard after preparation, then return to D46 for invocation.",
-  "next_action": "D1 actual controlled positive1 from Mines T35288 at16,5, p LEFT t RIGHT, HP199. Known D1 fountain39,12 (actual verify); D1 large box11,15 with two food rations historical, obtain if still observed; NEVER ascend exit <39,14 without genuine Amulet. Need G Bell uncursed0:3, Book/Candelabrum uncursed seven attached. No more Minetown fountains. D1 ordinary fountain source dip fallback, careful once each and stop at dryup/threat; if fails D3 sink or main D7/D10 other fountains, or known scroll/potion shops. Orb renewed T35288.",
+  "next_action": "All three invocation artifacts noncursed, i seven attached unlit and G0:3, Book r. D1 fountain40,12 T35313 HP199. Avoid exit <39,14 and trapdoor40,13. No more dipping. Retrieve food rations from known large box11,15 if present, seek portal detection/food/healing on known return routes. Orb last35288 cooldown; source level_tele main→Gehennom may clamp to Castle or allow if visited; verify source before using positive46, prefer D26/27 then known Valley and F controlled deeper when ready. Minimize new curse monsters; final BUC read before ritual, if cursed reroute. User report milestone.",
   "pending_prompt": null,
   "evidence": [
     "T8890: exact same Hardfought EU original, Ensslin launcher/nh367-hdf Resume and 3.6.7-1 version text verified; actual restore returns Minetown (43,16), HP79/79 AC-2 XL8 Pw12, no ailments and no turn drift. No gameplay entered before reconciliation.",
@@ -8890,6 +8890,12 @@
       "observed_at": "2026-12-24T08:17:27.160Z",
       "turn": 35288,
       "summary": "After two Minetown warnings, direct inventory r uncursed papyrus, i uncursed Candelabrum seven candles, G cursed Bell0:3, p uncursed left, F0:5; no further dips. Orb controlled prompt at elapsed130, positive1 confirmed, actual D1 (16,5) T35288 fullHP199, branch ancestry source verified. Adjacent o x15,5 to identify, ordinary fountain east and exit upstairs visible. No Amulet, never exit upstairs."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T08:19:27.784Z",
+      "turn": 35313,
+      "summary": "D1 x16,5 hill orc safely killed, peaceful dwarf king avoided, navigated via corridor x29 to fountain room west open35,13; avoided exit and trapdoor. Actual fountain40,12, no local threats. First Bell-only #dip actual prompt cursed Bell0:3 into fountain, y; exact 'The water glows for a moment.' Source fountain.c uncurse case verified. Direct i now G the Bell of Opening (0:3), no cursed prefix, charges intact; r uncursed papyrus and i uncursed Candelabrum (7 candles attached), +6 Excal/MR/reflection intact. HP199. G4/G6 PASS and curse blocker resolved. No invocation yet."
     }
   ],
   "model_metadata": {
