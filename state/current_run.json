@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1144,
+  "sequence": 1145,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-24T20:02:17.235Z",
-  "checkpointed_at": "2026-12-24T20:02:17.235Z",
-  "base_revision": "74ade246ed233413a22b184aeb8a1d139dd59234",
+  "observed_at": "2026-12-24T20:02:53.151Z",
+  "checkpointed_at": "2026-12-24T20:02:53.151Z",
+  "base_revision": "710d8eac5b054f05246f8dc70a354943e3b97fd6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 6,
+    "dungeon_level": 5,
     "max_dungeon_level": 7,
-    "turn": 3819,
-    "x": 36,
-    "y": 12
+    "turn": 3822,
+    "x": 35,
+    "y": 8
   },
   "stats": {
     "hp": 66,
@@ -346,7 +346,8 @@
     "Sokoban 1b (3.6.7 soko4-1), exact start x32,y6 offset; source dat/sokoban.des positions and wiki Level1b solution matched 10 initial boulders/9 pits. Independently simulated all 133 legal pushes and 197 cardinal walk steps; final 0 pits, 1 spare. Planned action index117/330 reached, actual map x35,16 relative3,10, remaining boulders A(3,2),B(10,2),C(2,2),D(3,3),F(8,7); remaining pits relative3,6;4,6;5,6;2,8. Five fills verified: I,J,E,G,H. 1b sequence before remaining F and B,D,C groups. T3442 kobold killed unharmed, #enhance selected long sword Basic→Skilled at no time cost. Floating eye T3452 killed by 3 ranged daggers, none dropped corpse; all daggers recovered, d readied. Extra tripe T3422, 2 slime molds T3472, copper wand x T3475, 2 guaranteed earth scrolls at x34/35,17 T3536/38. Ring x37,16 appeared above known pit after I fill; farlook ring only, original pit at relative5,10 deliberately retained in solver until actual fill. Ring absent/no objects when later standing there after fill, likely buried/lost; do not assume acquired. Each planned step checked coordinates, exact boulder/pit state, turn, HP, messages and monster glyphs; interrupts on mismatch/creature. All moves verified, HP54/54. No repeat blind push. Remaining plan reproducible via wiki Level1b groups: F dddlllllluu; B ddddddddlllllllluuuur; D rrrrrrrdddddddlllllllluuuurr; C drrrrrrrrdddddddlllllllluuuurrr (at current index117 first walking toward F). Use full simulated plan and exact state to resume; no reliance on cached assumptions.",
     "Sokoban 1b T3710 exact plan index225/330, p(4,3) abs36,9; remaining boulders A(3,2),C(2,2),D(5,3); remaining pits (4,6),(5,6), seven fills. F and B completed after previous CP. T3562 hunger, uncursed food l eaten by T3568. Uruk-hai group interrupted at T3612, eight killed T3618–3642 using boulder cover to avoid source-confirmed poisoned orcish arrows (makemon.c m_initthrow), one at a time; hero XL6 T3618 66 max HP, max damage minor, fully regenerated T3648. Last fox killed T3643. No poison effects. Actual loot 15 poisoned arrows, bows/helms/iron shoes/shields/cloaks/food/white gem; iron shoes G and gem H acquired T3646, food declined because pickup would burden. No dangerous corpse use. Correct exact plan position restored, resumed at index163 after benign HP regeneration. At T3710 full66/66 Pw11 AC−5 XL6 XP479; no monsters visible. Remaining D currently two east pushes executed from (3,3)→(5,3); continue remaining 5 east, 7 down, 8 left, 4 up, 2 right (with validated cardinal interpush paths); C full remaining sequence. No wand use.",
     "Sokoban 1b T3794 index309/330, eight pits filled; last C pushed down to relative(10,10) abs42,16, spare A at(3,2) abs35,8. Hero relative(10,9) abs42,15. Last pit relative(5,6) abs37,12. Completed D and first 16 pushes of C; remaining C 8 left, 4 up, 3 right with BFS walking around for each change of push direction (21 remaining planned actions). Dingo38,16=relative6,10 identified farlook; not adjacent, no combat yet. Do not push into/near it until controlled. Full66 HP, no alerts. Original verified solution and exact model in prior CPs; fresh observation mandatory.",
-    "Sokoban 1b T3798 dingo killed using two individual attacks, no damage, no movement or boulder alteration. C completed exact remaining sequence, at T3819 final pit filled. Solver 330/330 moves, spare boulder x35,8; no remaining pits. Ctrl+O explicitly 'Solved.' x36,12, upstairs x38,12. Full66 HP, no status effects, XP499."
+    "Sokoban 1b T3798 dingo killed using two individual attacks, no damage, no movement or boulder alteration. C completed exact remaining sequence, at T3819 final pit filled. Solver 330/330 moves, spare boulder x35,8; no remaining pits. Ctrl+O explicitly 'Solved.' x36,12, upstairs x38,12. Full66 HP, no status effects, XP499.",
+    "Sokoban 1b upstream staircase38,12 used T3822, arrived next Sokoban D5 x35,8. Map offset x24,y6, exact visual initial corresponds to 2b / source soko3-1: 20 boulders and 15 holes, next up x47,10 behind closed locked door x51,15. No monster visible, no push yet."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -364,7 +365,7 @@
     "No verified charged escape yet; food ration d and cram ration e carried. No prayers in Attempt25."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Sokoban 1b solved. Proceed to up x38,12 after verifying route and no threats, then inspect next level and identify exact map, simulate complete legal solution before boulder pushes. Preserve food, no unknown item use.",
+  "next_action": "Sokoban 2b at x35,8 full66 HP. Verify source map and wiki matching solution, independently simulate before moves; avoid any hole, only cardinal verified pushes. Do not enter reward area before gate assessment.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -744,6 +745,12 @@
       "observed_at": "2026-12-24T20:02:17.235Z",
       "turn": 3819,
       "summary": "Dingo eliminated without damage, remaining 21 planned moves of 330 verified, no mistakes or extra pushes. Last pit filled T3819; Ctrl+O Sokoban Level6 'Solved.' Full66/66 HP, AC−5 XL6 XP499, $62."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-24T20:02:53.151Z",
+      "turn": 3822,
+      "summary": "Ascended to second Sokoban layer, D5 x35,8 full66/66 Pw11 AC−5 XL6 XP499, map matches 2b, no monster visible. No pushes."
     }
   ],
   "model_metadata": {
