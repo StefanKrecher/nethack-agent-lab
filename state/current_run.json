@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1409,
+  "sequence": 1410,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T14:55:54.892Z",
-  "checkpointed_at": "2026-12-25T14:55:54.892Z",
-  "base_revision": "8f78c7d71ee65536e3851c45918831ace7a476ce",
+  "observed_at": "2026-12-25T15:07:11.001Z",
+  "checkpointed_at": "2026-12-25T15:07:11.001Z",
+  "base_revision": "389886e18566402fb2ae0c706dd82215e15ea472",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 21,
-    "turn": 15810,
-    "x": 67,
-    "y": 8
+    "turn": 15858,
+    "x": 33,
+    "y": 4
   },
   "stats": {
     "hp": 132,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 22826
+    "experience_points": 22830
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -71,11 +71,11 @@
     {
       "letter": "a",
       "identity": "Excalibur",
-      "enchantment": 3,
+      "enchantment": 4,
       "buc": "blessed",
       "quantity": 1,
       "wear": "wielded",
-      "notes": "Observed explicitly blessed rustproof +1 Excalibur wielded T2985, fountain disappears. Five individual dips: three rust, fourth curse, fifth artifact success removes curse and rust. T9170 #enhance exact menu long sword [Skilled] available; selected a, 'You are now most skilled in long sword.' Expert long sword confirmed for Excalibur. T10122 exact blessed rustproof +2 after one ETAOIN, T10123 exact blessed rustproof +3 after second. Both actual enchant weapon, confirmed inventory; skill Expert. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15803 read source-proven uncursed transformed enchant weapon, Excalibur glows blue and exact +4 blessed rustproof wielded inventory. Briefly wielded q for curse removal, restored a T15808."
+      "notes": "Observed explicitly blessed rustproof +1 Excalibur wielded T2985, fountain disappears. Five individual dips: three rust, fourth curse, fifth artifact success removes curse and rust. T9170 #enhance exact menu long sword [Skilled] available; selected a, 'You are now most skilled in long sword.' Expert long sword confirmed for Excalibur. T10122 exact blessed rustproof +2 after one ETAOIN, T10123 exact blessed rustproof +3 after second. Both actual enchant weapon, confirmed inventory; skill Expert. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15803 read source-proven uncursed transformed enchant weapon, Excalibur glows blue and exact +4 blessed rustproof wielded inventory. Briefly wielded q for curse removal, restored a T15808. T15825 temporary uncursed dagger to open tin, restored +4 Excalibur T15827 actual wielded."
     },
     {
       "letter": null,
@@ -295,10 +295,10 @@
     {
       "letter": null,
       "identity": "tin",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T6973 nymph pile, contents unknown. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7332 direct exact uncursed.",
-      "wear": "stored in bag u"
+      "notes": "T6973 nymph pile, contents unknown. Stored T7168, letter historical; retrieve and verify before use. Stored in bag, no actionable current inventory letter; confirm new letter on extraction. Altar T7332 direct exact uncursed. Actual h uncursed tin withdrawn T15824; W dagger wielded T15825, opened T15826 exact mountain nymphs smell; declined for teleportitis risk. Discard confirmed T15827.",
+      "wear": "discarded T15827"
     },
     {
       "letter": null,
@@ -1104,9 +1104,9 @@
       "letter": "Z",
       "identity": "scroll of remove curse (called, mechanically confirmed)",
       "quantity": 2,
-      "buc": "uncursed (source poly_obj preserves BUC; display not yet explicit)",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "T15809 controlled third polypile produced two, recovered T15810 and menu exact2. Same-run called remove curse precisely verified T15807. Both inputs traced uncursed; altar reverify when feasible. Keep accessible."
+      "notes": "T15809 controlled third polypile produced two, recovered T15810 and menu exact2. Same-run called remove curse precisely verified T15807. Both inputs traced uncursed; altar reverify when feasible. Keep accessible. T15858 exact Tyr altar drop/recovery confirmed Z2 uncursed."
     },
     {
       "letter": "c",
@@ -1459,7 +1459,8 @@
     "Minetown D6 T15723–15745: exited Njalindoeng via9,11→9,12→9,13 with no debt. Via10,14 east16,14 garter snake17,15 attack 1HP, exact farlook, single Excalibur kill T15730, regained132 T15732 x18,13. Route18,12→19,11→20,10→21,9 avoiding bat corpse→23,9→24,10→26,11→27,10→28,11→29,10→31,10; repeated exact peaceful gnome king and nonaggressive avoidance. Scorpion30,11 adjacent sighted T15739: 3.6.7 monst.c speed15, claw1d2 twice, poison sting1d4; mhitu.c AD_DRST can poison if uncancelled, no PR, no voluntary melee. G2/G8 retreat east32,10→33,9→33,8→33,7; scorpion disappeared on first step, later s at33,7 T15744, not killed. Garter snakes33,6 and33,5 exactly confirmed, killed individually T15742/44 no damage. Temple threshold33,6 confirmed open, actual priest of Tyr 'Pilgrim, you enter a sacred place!' and 'You experience a sense of peace.' Source priest.c intemple: exact a sense of peace implies shrined coaligned and alignment record >=ALGN_PIOUS; source sanctuary excludes minions/Riders and relies on peaceful coaligned priest, hero/monster same temple, record >ALGN_SINNED. Garter visibly fled; scorpion outside last33,7, not assumed neutralized. Player entered33,5 T15745 with full132; fleeing S last31,4, priest peaceful; rendered map and farlook disagree on exact priest position, do not attack or close door without fresh verification. S exact Really save? [yn] (n), y; same EU Ensslin menu r) Resume last save [nh367-hdf] confirmed, no further turn.",
     "Minetown x33,5 T15745–15750: same EU save restored, screenshot distinguished green hero from priest (raw remembered display had inconsistent row). Farlook lawful altar33,4 occupied by peaceful priest initially, open door33,6. c south exact door closes T15746; altar cleared, m up, colon exact Tyr lawful. D unknown-BUC category selected exclusively N/c/K/S, all no flashes, direct pickup exactly uncursed, N merged P2 verified i, c and K and S confirmed. Stashed six spare uncursed rings Y/Z/h/l/p/C into safe u bag, kept j and S carried, r equipped. Extracted eight scroll stacks (not known earth): h ELBIB YLOH1, k blessed GNIK SISI VLE1, l KIRJE2, c LOREM IPSUM existing+1, C PRIRUTSENIE1, p VENZAR BORGAVVE1, N YUM YUM1, Y ZLORFIK2. No blind use. #conduct not atheist, no explicit prayer history indicated. Blindfold s briefly at altar T15749, actual telepathy exact scorpion35,13 hiding under something, cockatrice41,6, mountain nymph71,3, water nymph62,16, garters32,5 and25,7. No scorpion adjacent or inside. Removed s T15750 restored sight; Q P2 exact ready. All HP132 normal, no additional turns.",
     "Minetown T15750–15798: opened temple door33,6 direct, safely exited33,7→33,9. Blindfold scan T15753 reconfirmed scorpion35,13 hiding, cockatrice40,7, removed T15754. Avoided both via34,10→35,11→36,11→38,11→38,12→39,13→40,14→41,15→42,15→43,14→43,8→44,7→48,7→49,8→52,8→53,9→54,9→55,8→56,7→58,7→59,8→64,8→65,7→66,7→67,8, all nearby G/h/@ individually farlook peaceful/statues, no aggression. Raw map shifted 3 rows at54,9; in-game #redraw no turn but did not fix raw; screenshot confirms green hero and actual first map row, Ftown anchor known top row1 and verify @ against actual cursor. Exact floor55,8 farlook before continuation. KERNOD WEL old uncursed at68,8 left via m; entered68,9 Lucrezia, peaceful shopkeeper, dropped h at68,10 (no offer; recovered), free interior69,11 exact no objects. All nine scroll types + S ring price quote individually declined and exact recovered, gold193 unchanged, no unpaid. Current all prices 3/8 consistent with shopkeeper: ELBIB and GNIK and PRIRUTSENIE and VENZAR 38 each; c LOREM and Y ZLORFIK two each75; KIRJE two225; STRC and YUM YUM 75 each; sapphire ring56. Base100 six scroll appearances, KIRJE300, STRC/YUM200, S150. No identify/remove-curse class, no blind read; source objects.c. Dark green and puce potions200 each unknown; cold wand233 probably previously sold depleted one, not assumed charged, no purchase. No rations/identify. All gear unchanged, HP132.",
-    "Minetown x69,11→68,10→68,9→68,8→67,8 T15800, no debt, old earth scroll68,8 left. Public clear floor colon no objects, peaceful NPCs distant, no hostile. G4/G6 source zap.c zap_updown + bhitpile downward floor targets only; poly_obj preserves object BUC, class preference, shudder chance, paper golem possible, no rays or NPC, selected only own expendable scrolls. T15801 first w downward on five confirmed singles ELBIB/LOREM/PRIRUTSENIE/VENZAR/ZLORFIK; outputs NR9,YUM YUM,ANDOVA,PRIRUTSENIE,known enchant weapon, no shudder/monster/HP loss. Recovered four, 52-letter overflow left enchant weapon, stashed ANDOVA then exact Z enchant acquired. Read Z nonconfused source inherited uncursed, blue moment, inventory exact +4 blessed rustproof Excalibur at T15803 (source read.c/wield.c no overenchant at +3). T15805 second w downward on six singles ANDOVA,LOREM,NR9,PRIRUTSENIE,new YUM YUM,ZLORFIK; exact shudder vibrations, output five VENZAR,remove curse,LOREM,NR9,HACKEM, one item lost, no golem or harm. Recovered all. Wielded q cursed digging T15806, read Y source inherited uncursed remove curse T15807 exact helping, restored a T15808; inventory exact q uncursed and a+4. Third w downward from same verified clear nonshop tile on 4 remaining expendable HACKEM,LOREM,NR9,VENZAR T15809; output two remove curse, scare monster, identify, no loss/golem/HP change. Exact pickup Z2 remove curse, c scare, h identify T15810. Read h source-inherited uncursed, select S, direct S uncursed +2 ring of gain strength (not PR); not worn, redundant St25. Kept k blessed GNIK, l2 KIRJE, z blessed STRC, N original YUM, J3 blanks, all other gear intact. Native S save from67,8 T15810, exact confirmation y and same EU logged-in Ensslin r Resume nh367-hdf, no further turn."
+    "Minetown x69,11→68,10→68,9→68,8→67,8 T15800, no debt, old earth scroll68,8 left. Public clear floor colon no objects, peaceful NPCs distant, no hostile. G4/G6 source zap.c zap_updown + bhitpile downward floor targets only; poly_obj preserves object BUC, class preference, shudder chance, paper golem possible, no rays or NPC, selected only own expendable scrolls. T15801 first w downward on five confirmed singles ELBIB/LOREM/PRIRUTSENIE/VENZAR/ZLORFIK; outputs NR9,YUM YUM,ANDOVA,PRIRUTSENIE,known enchant weapon, no shudder/monster/HP loss. Recovered four, 52-letter overflow left enchant weapon, stashed ANDOVA then exact Z enchant acquired. Read Z nonconfused source inherited uncursed, blue moment, inventory exact +4 blessed rustproof Excalibur at T15803 (source read.c/wield.c no overenchant at +3). T15805 second w downward on six singles ANDOVA,LOREM,NR9,PRIRUTSENIE,new YUM YUM,ZLORFIK; exact shudder vibrations, output five VENZAR,remove curse,LOREM,NR9,HACKEM, one item lost, no golem or harm. Recovered all. Wielded q cursed digging T15806, read Y source inherited uncursed remove curse T15807 exact helping, restored a T15808; inventory exact q uncursed and a+4. Third w downward from same verified clear nonshop tile on 4 remaining expendable HACKEM,LOREM,NR9,VENZAR T15809; output two remove curse, scare monster, identify, no loss/golem/HP change. Exact pickup Z2 remove curse, c scare, h identify T15810. Read h source-inherited uncursed, select S, direct S uncursed +2 ring of gain strength (not PR); not worn, redundant St25. Kept k blessed GNIK, l2 KIRJE, z blessed STRC, N original YUM, J3 blanks, all other gear intact. Native S save from67,8 T15810, exact confirmation y and same EU logged-in Ensslin r Resume nh367-hdf, no further turn.",
+    "Minetown x67,8→57,15 T15822, Yelpur actual peaceful59,15, statue of pyrolisk60,15 and water nymph62,16 verified; rejected optional hardware buy due theft risk (MR/gear critical), returned to54,12. h uncursed tin extracted from u T15824, W dagger wielded T15825, source eat.c dagger3 opening time, exact mountain nymph smell and Eat it? prompt; declined to avoid uncontrolled teleportitis, discarded T15827; Excalibur +4 restored. Via55,11→55,8→53,8→49,8→48,7→44,7→43,8→43,13, watchman exact peaceful; waited bounded until passage open. Two garter snakes44,14 (second hidden under corpse) killed individually T15843–44, source monst.c harmless 1d2 physical no poison, fresh corpse ate T15846 exact finish. Via43,14→42,15→41,15→40,14→39,13→38,12→38,11→35,11→34,10→33,9→33,7→33,6 open door (glyph |, farlook confirms). Priest pious sanctuary; waited bounded to avoid blocking, x33,4 lawful altar. Z2 uncursed exact drop/pick, c scare NOT dropped to preserve consumable. Full132 throughout, normal hunger."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1529,7 +1530,8 @@
     "Scorpion last seen adjacent outside temple doorway33,7 T15744; no PR. Speed15, two physical1d2 and poison1d4 (AD_DRST); don't melee voluntarily. L cancellation mechanically confirmed but at least8 previous charges used, exact unknown. Retreat and confirmed sanctuary safer; no ray near peaceful NPCs. Sanctuary confirmed by priest's words and fleeing snake; source priest.c alignment record >= ALGN_PIOUS from exact 'a sense of peace', not proof of luck/anger/timeout. Do not equate ward with invulnerability. Recheck live door, priest, snake and scorpion before exiting or BUC. Save preserved inside at33,5. Map and farlook disagree on precise priest position (possibly stale frame); synchronize via exact terminal and no blind command.",
     "Telepathy T15749: scorpion35,13 hiding under something; cockatrice41,6, mountain nymph71,3, water nymph62,16. Avoid all optional melee. Shield/reflection does not cure cockatrice hiss; lizards open, gloves worn, use ranged P2/W/m and camera. Temple door33,6 closed, can open after exact assessment when leaving. No ray near peaceful NPCs. No prayer: #conduct not atheist (prior donation), research can_pray indicates exact luck/anger/timeout unresolved. No elective prayer until sufficiently established; seek identify/holy water by shop first.",
     "Lucrezia source price 3/8 (base100→38, 2×100→75, 2×300→225; S56→150); no identify20/remove curse80 among checked scrolls. 100 class includes destroy armor/fire/teleport, 200 includes amnesia, 300 includes punishment/cloud/genocide/charging: no blind read. Unknown S and j both150 class, may include poison resistance but also invisibility/aggravation; no blind equip. Need formal ID. Candidate legitimate polypile of expendable duplicate 100-price scrolls outside shop: source zap.c zap_updown/bhitpile hits floor only (down, not self), obj_shudders and create_polymon paper golem possible, destroys items but no gear if only chosen own scrolls on exact clear tile. No wand in bag. Verify safe surroundings and source before executing; avoid beams/other items and never use within shop.",
-    "Polypiling validated three successful downward charges; third plus earlier engraving =4 observed uses, remaining unknown. Do not spend remaining charge blindly, no self-zap or beam near NPCs. No PR/fire/sleep yet; S identified gain strength redundant, j emerald150 still unknown. Scare ward c fresh may be lost after pickup/drop; source inherited uncursed, direct altar for exact BUC when safely possible. Z2 uncursed by inheritance; no blessed effect assumed. No holy water yet. Scorpion hidden35,13 and cockatrice40,7 previously observed; do not return on blind route. Minetown east public67,8 safe at save, no unpaid."
+    "Polypiling validated three successful downward charges; third plus earlier engraving =4 observed uses, remaining unknown. Do not spend remaining charge blindly, no self-zap or beam near NPCs. No PR/fire/sleep yet; S identified gain strength redundant, j emerald150 still unknown. Scare ward c fresh may be lost after pickup/drop; source inherited uncursed, direct altar for exact BUC when safely possible. Z2 uncursed by inheritance; no blessed effect assumed. No holy water yet. Scorpion hidden35,13 and cockatrice40,7 previously observed; do not return on blind route. Minetown east public67,8 safe at save, no unpaid.",
+    "New safe ring ID route: same-run cursed emerald duplicate in bag vs uncursed j base150. Verified 3.6.7 do.c dosinkring: exact distinctive messages for all base150 types incl poison resistance rotten fruit, aggravate angry flies, see invisible air, invis no visible effect; drop only cursed duplicate on confirmed clear sink nonshop at main D8 x27,13 or D9 x26,7, no need to wear. Sacrifices one ring, tiny backup chance, otherwise lost/buried. Source objects.c base150 excludes hunger/teleport/poly sink effects. Call identity after message and verify retained uncursed copy; no claim until observed. No PR yet. Tin discarded rather than risk teleportitis."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -1547,7 +1549,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Resume exact Minetown public tile67,8 T15810. Recheck live monsters and inventory; seek PR/fire, food and reliable escape. Candidate hardware Yelpur lantern/tin opener then safe tin (uncursed stored) if worthwhile, sell redundant +2 gain strength if needed. No optional deep progress until improved readiness, but avoid countless safe laps; use newly obtained scare ward for controlled threat management, fresh edible PR corpses or formal identify. q uncursed, charges unknown, F backup. No prayer assumed. Return toward previously mapped main progression when supplies reasonable.",
+  "next_action": "Exit Minetown west toward food shop (source-safe fresh paid meal if available, no rations observed) then up3,2 via verified reverse route to main D3, proceed with D8 sink plan for duplicate emerald and future sources of PR/fire/food. Avoid nymph hardware and poisoned foes. Do not spend fresh scare on BUC.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3517,6 +3519,12 @@
       "observed_at": "2026-12-25T14:55:54.892Z",
       "turn": 15810,
       "summary": "Native saved after three successful polymorphs on own expendable scroll piles: exact +4 Excalibur, q uncursed, two reserve remove curse and scare monster, direct identify S gain strength. Full132 HP, AC−11, XP22826, gold193 +824 bag, normal unencumbered. Same account Resume nh367-hdf."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T15:07:11.001Z",
+      "turn": 15858,
+      "summary": "Minetown Tyr altar33,4 T15858 HP132/132 XP22830 normal, +4 Excalibur actual wielded, Z2 directly uncursed, tin mountain nymph discarded, fresh garter eaten; no harm."
     }
   ],
   "model_metadata": {
