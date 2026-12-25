@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1510,
+  "sequence": 1511,
   "run_id": "attempt-25",
-  "status": "saved",
-  "observed_at": "2026-12-25T22:23:56.197Z",
-  "checkpointed_at": "2026-12-25T22:23:56.197Z",
-  "base_revision": "70de776e85aa42bf207488f92aaf28612abc33ac",
+  "status": "active",
+  "observed_at": "2026-12-25T22:24:36.347Z",
+  "checkpointed_at": "2026-12-25T22:24:36.347Z",
+  "base_revision": "2b89e5f1ed3ce0089856e9195f5fe7d9fc9e907b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -4514,6 +4514,12 @@
       "observed_at": "2026-12-25T22:23:56.197Z",
       "turn": 18364,
       "summary": "Castle inner courtyard native save confirmed after S/y; launcher Hardfought Europe Logged in as Ensslin; r Resume last save [nh367-hdf]. HP132/132, AC−8, Pw26/26, XL12/32078, normal status. No wish yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T22:24:36.347Z",
+      "turn": 18364,
+      "summary": "Corrected invalid status enum 'saved' in CP1510 to schema-valid 'active' for ongoing Attempt25; actual native save remains confirmed, no game action since T18364. CI 51857020857 logged $.status not in enum."
     }
   ],
   "model_metadata": {
