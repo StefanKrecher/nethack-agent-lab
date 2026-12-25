@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1480,
+  "sequence": 1481,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T20:14:00.862Z",
-  "checkpointed_at": "2026-12-25T20:14:00.862Z",
-  "base_revision": "f6b7ddc4bb92c2a37db9e1af67e1deeb3e98ccef",
+  "observed_at": "2026-12-25T20:19:26.784Z",
+  "checkpointed_at": "2026-12-25T20:19:26.784Z",
+  "base_revision": "cdebecade9ffe30c447d766d495d07130d2f6508",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 24,
     "max_dungeon_level": 25,
-    "turn": 17661,
+    "turn": 17689,
     "x": 14,
     "y": 4
   },
@@ -67,7 +67,8 @@
     "T16501 explicit enlightenment: magic-protected, cold/shock/level-drain resistant, telepathic, automatic searching, infravision, stealthy, small defense bonus, guarded, very fast, reflection; piously aligned, lucky, can safely pray at that observed point. No poison/fire/sleep shown. T16510 lawful dwarf safe single-species master mind flayer genocide (not h class), verify result; alignment/luck not re-enlightened afterward.",
     "T16552 verified reliable extrinsic levitation via uncursed C ring when worn; removed T16553, currently NOT active. Use on dry safe tile before entering water, never remove over hazardous terrain, guard against forced removal/curse; maintain return route. Not independent escape from engulf or drowning attacks.",
     "T17350–52 oilskin cloak T removed, direct D24 Loki altar exact uncursed +0 oilskin cloak, re-worn AC−11. Official 3.6.7 mhitu.c 832–860: noncursed oilskin cloak prevents grab/wrap via u_slip_free; cursed protection can fail 1/3; Lev alone does not prevent drowning AD_WRAP 1277–1290. This materially improves Medusa readiness while cloak stays worn and uncursed; verify if later malignant aura.",
-    "T17459 fully identified worn armor: n blessed +1 orcish helm, B uncursed rusty gauntlets of power, O uncursed fireproof +2 speed boots, X blessed +2 shield of reflection, T uncursed oilskin, U uncursed greased GDSM. All current armor BUC confirmed; g amulet unchanging spare, p regeneration/Y free action/S +2 protection are carried not worn. r shock and o reflection worn. No confirmed PR."
+    "T17459 fully identified worn armor: n blessed +1 orcish helm, B uncursed rusty gauntlets of power, O uncursed fireproof +2 speed boots, X blessed +2 shield of reflection, T uncursed oilskin, U uncursed greased GDSM. All current armor BUC confirmed; g amulet unchanging spare, p regeneration/Y free action/S +2 protection are carried not worn. r shock and o reflection worn. No confirmed PR.",
+    "T17688 actual O speed boots re-worn, very fast and AC−13 restored. T17661 actual +5 blessed rustproof Excalibur."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -488,10 +489,10 @@
     {
       "letter": "N",
       "identity": "scroll of amnesia",
-      "quantity": 2,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T9493 from chest, no identity inferred. T9511 put into bag before more loot; recheck letter on extraction. T12084–12096 exact Tyr altar drop and pickup confirmed uncursed; carried letter H. Identity still unknown; no blind use. T12612–19 exact sale quote 75z, declined and recovered no-charge same verified letter. Inferred base price class only (unknown-item 3/8 rounded). No exact identity. T15050 put in u, exact output; not open inventory. T15749 direct bag extraction exact count/letter. T15783–15798 Lucrezia quote 75 total (3/8 rate; quantity 1), base 200, declined and exact recovered. Type remains unknown. T17341 one additional uncursed scroll merged. T17459 actual full inventory identify: scroll of amnesia, uncursed. Prior hypothesis superseded.",
-      "wear": "carried"
+      "notes": "T9493 from chest, no identity inferred. T9511 put into bag before more loot; recheck letter on extraction. T12084–12096 exact Tyr altar drop and pickup confirmed uncursed; carried letter H. Identity still unknown; no blind use. T12612–19 exact sale quote 75z, declined and recovered no-charge same verified letter. Inferred base price class only (unknown-item 3/8 rounded). No exact identity. T15050 put in u, exact output; not open inventory. T15749 direct bag extraction exact count/letter. T15783–15798 Lucrezia quote 75 total (3/8 rate; quantity 1), base 200, declined and exact recovered. Type remains unknown. T17341 one additional uncursed scroll merged. T17459 actual full inventory identify: scroll of amnesia, uncursed. Prior hypothesis superseded. T17668 dropped to free inventory; do not read.",
+      "wear": "dropped D24 x25,3"
     },
     {
       "letter": null,
@@ -1284,6 +1285,24 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "T17622 pickup from Elf kill pile D23 x59,9. Possible magic missile (one elf zapped) not proven; identity, charges and BUC UNKNOWN. No blind zap or bag. T17657–60 D24 altar drop and explicit recovery uncursed, exact inventory."
+    },
+    {
+      "letter": null,
+      "identity": "pair of buckled boots",
+      "quantity": 1,
+      "buc": "blessed",
+      "enchantment": 1,
+      "wear": "stored in bag u",
+      "notes": "T17669 pickup N, T17675 altar blessed, dry wear T17684 AC−12 no Lev/speed message; exact +1 when bagged T17689. Unknown type, not levitation. Not established water walking."
+    },
+    {
+      "letter": null,
+      "identity": "pair of combat boots",
+      "quantity": 1,
+      "buc": "blessed",
+      "enchantment": 1,
+      "wear": "stored in bag u",
+      "notes": "T17667 pickup K, T17674 altar blessed, dry wear T17680 AC−12 no Lev/speed message; exact +1 when bagged T17689. Unknown type, not levitation. Not established water walking."
     }
   ],
   "identified_items": [
@@ -1779,7 +1798,8 @@
     "NEW D23 teleport trap65,17 actual farlook, avoid known square even if levitating (do not assume levitation blocks magical traps). D23 west resource search remains; no confirmed PR/fire/sleep. D22 zoo stair could eventually be controlled with c dropped scare monster ward: source 3.6.7 monmove.c 139–181 excludes Wizard, lawful minions, Angels, Riders, resident shopkeepers/priests; scroll avoids Elbereth's additional limitations. Not blanket safety (ranged attacks, initial entry turn, MR if read, unseen enemy, scroll loss). Don't retry untreated exposed stair; seek PR/crowd tools, assess fresh and plan initial action. Scare scroll c preserve unless needed.",
     "NEW D23 actual zoo from source sounds.c lines197–209 and telepathy group x34..43 y15–19 (T/Y/c/W/@/u/a etc); no entry. Arrow trap20,16, bear trap5,6; bear trap source trap.c 1072–1104 Levitation prevents non-forced triggers, root 2d4 damage, 4–7 trapped, 10–19 leg wound. Diagonal escape verified. Dx15 temporary. Use C proactively in unknown dry exploration where no loss of floor access/retreat; never assume it blocks magical or projectile traps.",
     "NEW D24 telepathy mixed humanoid/dragon/troll/giant/centaur group x55..64 y15–17; U far southwest29,15 suspect umber hulk not formally identified, s24,4 west suspect spider unconfirmed. No voluntary mixed-group engagement. Avoid south route from x45,10 until fresh assessment. Aya actual screen coordinates require screenshot if compressed blank rows; don't infer exact y from AX when gaps.",
-    "D24 NW room x23..28 y3..5: giant spider exact telepathy+visual (speed15 poisoned bite, no confirmed PR, prevent adjacency) and nurse exact farlook (speed6 single special healing/damaging claw; hostile as display lacks peaceful). Nurse fresh corpse potentially safe, full heal and 11/15 PR; dwarf not human (verify own-race source). Spider poisonous corpse can convey PR but ordinary corpse damage/strength loss bounded 3.6.7 and horn applies; do not fight in melee solely PR. Currently Satiated, avoid killing merely to obtain corpse before normal hunger. Scrolls/armor in room worth bounded controlled extraction. Planned next combat from mapped chokepoint, P2/W/camera/confirmed scare ward & stairs. Remove Lev before throws from safe dry field (recoil collision)."
+    "D24 NW room x23..28 y3..5: giant spider exact telepathy+visual (speed15 poisoned bite, no confirmed PR, prevent adjacency) and nurse exact farlook (speed6 single special healing/damaging claw; hostile as display lacks peaceful). Nurse fresh corpse potentially safe, full heal and 11/15 PR; dwarf not human (verify own-race source). Spider poisonous corpse can convey PR but ordinary corpse damage/strength loss bounded 3.6.7 and horn applies; do not fight in melee solely PR. Currently Satiated, avoid killing merely to obtain corpse before normal hunger. Scrolls/armor in room worth bounded controlled extraction. Planned next combat from mapped chokepoint, P2/W/camera/confirmed scare ward & stairs. Remove Lev before throws from safe dry field (recoil collision).",
+    "G7 water-crossing FAIL: source mhitu.c1089–1101 and zap.c4873ff: electric eel attacks can destroy rings even with Shock_resistance; C ring of levitation can disappear over water, no independently verified boots/flying. Jellyfish hidden poisonous sting, no PR. Do not cross water on current kit. Source dat/medusa.des medusa-2 dry start tower; use documented one-level safe alternate by downward wand digging on dry central square not adjacent to water/stair/trap; source dig.c 652–694, dighole 765ff & zap_dig 1430ff. D26 ordinary/maze or Castle possible; no known precise arrival, so plan immediate observation only, no blind movement/rest. In ordinary level j teleport and F2/q spare digging; Castle no teleport and its walls/floor mostly nondiggable, keep native up-stair route once located; do not proceed into garrison/optional Castle crossing absent G7. Severe minotaur risk (speed15, claws3d10×2 butt2d8, ignores dust Elbereth) killed A19 & A21, no targeted teleport or death wand now; eliminate single species BEFORE D26 rather than gamble. Minotaur G_GENO|G_NOGEN source monst.c1450, makemon.c1158 refuses explicitly genocided; l uncursed nonconfused read.c1441/2183 single species. Dwarf Valkyrie not minotaur; Plane Earth minotaur wand lost but alternatives, preserve digging charges. No h-class. This spends sole genocide; no class sea-genocide later without new scroll; choose dry route, not water. Return on next-floor up stair to east Medusa room only after checking reflection and poison threats; if Castle reachable, prioritize wishing capability gaps before attempting water return. This is a risk-reduction route, not claim guaranteed safety. https://nethackwiki.com/wiki/Medusa%27s_Island and https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/dig.c ."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -1797,7 +1817,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D24 near down15,6. G7 return to dry west Medusa2 tower to prepare actual route, no water until risk gate passed. No PR; consider source-backed selective jellyfish genocide vs cobra control, prior oilskin+shock+Lev protection and reflection. Avoid hole and magic trap.",
+  "next_action": "Verify current l uncursed scroll genocide and clear dry D24 altar, use exact single monster 'minotaur', verify result and checkpoint; then native descend D25 dry tower, verify dry central square all neighbors not pool, C not worn, both reflection sources and q/F charges, no hostile near. Record G3/G6/G7 dry alternative and safe arrival plan before one q down. Do not cross water.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4193,6 +4213,12 @@
       "observed_at": "2026-12-25T20:14:00.862Z",
       "turn": 17661,
       "summary": "G3 safe D24 arrival T17642; raven speed20 blind risk identified, fought from known scare ward and controlled separate attacks, f retrieved, HP132 constant. G4/G6 P enchant weapon BUC verified on Loki altar and exact pickup uncursed; source 3.6.7 read.c1362–1397 and wield.c806–831: nonconfused uncursed reading +1, evaporation gate only prior spe>5. Direct inventory +4 before, +5 blessed rustproof wielded after T17661, P consumed. b maple,c17 elven arrows,f/W daggers now confirmed uncursed, no wand use. Current D24 x14,4 HP132 Pw26 AC−13 XL12 XP24899 Satiated unencumbered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T20:19:26.784Z",
+      "turn": 17689,
+      "summary": "G4 dry test two blessed +1 combat and buckled boots, neither yields Lev; no waterwalking established, both stored u. O speed restored directly, AC−13, full132. G7 water FAIL due ring destruction as source-backed; G4/G6 planned single minotaur genocide as historically lethal D26/27 threat before documented dry Medusa dig-down alternative; no general class. Confirm scroll l uncursed in current i and settled safe altar before reading."
     }
   ],
   "model_metadata": {
