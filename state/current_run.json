@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1360,
+  "sequence": 1361,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T11:01:14.433Z",
-  "checkpointed_at": "2026-12-25T11:01:14.433Z",
-  "base_revision": "92284da9e080ff96c880202221ea88198cb7b6fe",
+  "observed_at": "2026-12-25T11:07:07.272Z",
+  "checkpointed_at": "2026-12-25T11:07:07.272Z",
+  "base_revision": "60b9e016d6dd2c5655c83f1eb36453bc58077f10",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 18,
-    "max_dungeon_level": 18,
-    "turn": 13603,
-    "x": 35,
-    "y": 5
+    "dungeon_level": 20,
+    "max_dungeon_level": 20,
+    "turn": 13716,
+    "x": 9,
+    "y": 9
   },
   "stats": {
     "hp": 124,
@@ -33,14 +33,14 @@
     "xl": 11,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 332,
+    "gold": 346,
     "wisdom": 11,
     "strength": 18,
     "dexterity": 16,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 11995
+    "experience_points": 12148
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -823,6 +823,21 @@
       "buc": "not applicable/unknown",
       "wear": "D16 up52,3 floor; do not pick/eat",
       "notes": "Fresh killed T13406, source 3.6.7 pickup.c fatal_corpse_mistake and wield.c cant_wield_corpse: protection requires worn gloves; direct inventory T13409 +0 leather gloves worn, Excalibur wielded. Picked e T13413 while protected. Wielded T13414 and hit rock troll T13417, exact turns to stone, no HP harm. Immediately re-wielded a Excalibur T13417, corpse only carried. Never wield while using stairs, traps, changing gloves, polymorph, confused, fumble, or uncontrolled movement. Never eat. Consider safely dropping on known floor before risk or rot; no weapon use unless G2/G4/G6 pass. T13438 dropped from D15 staircase, exact falls down stairs; actual D16 arrival corpse under up52,3, never wielded during transition. Future drop on adjacent ordinary floor, not stairs."
+    },
+    {
+      "letter": "e",
+      "identity": "lock pick",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D18 T13626 picked, demonstrated successful unlocking x23,14 and x47,12. Not confirmed BUC."
+    },
+    {
+      "letter": "E",
+      "identity": "scroll labeled ZLORFIK",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried"
     }
   ],
   "identified_items": [
@@ -1120,7 +1135,9 @@
     "Main D16 T13476–13512: G8 retreat from trap35,17 to known39,16, dust ward exact initially but smeared by actions, do not rely. Fired3 daggers at fleeing vampire bat without kill, one pile37,16 (pet movement). Wall kick verified source reduced polyHP19→6, two wounded leg interruptions. Recalled last tame cat, verified. Used safe vertical throw b with metallic helm (source toss_up / losehp), six 1HP hits, recovered b between each. T13512 exact return to dwarven form, full original124HP/Pw21 AC−7 XL11 XP11580, Dx15 from recent wound (not confirmed permanent). b final underfoot39,16, Q pile37,16, P carried, vampire bat35,16, cat39,18. All game observations verified each action. No actual hero injury/poison/death, no equipment loss found before reversion; recheck current armor.",
     "Main D16 T13512–13532: picked b and leg healed T13513, Dx16. Camera flashed vampire bat again; Q2 recovered37,16. Misread moving glyph result: targeted north but farlook tame housecat, mistakenly swapped; bat missed twice. G0 correction: do NOT take intended attack if farlook mismatches; recompute actual coords. Two controlled Excalibur blows then exact 'The vampire bat turns into a vampire!' T13517, true shapeshifter with regen explains many hits not killing; in vampire form speed12, 1d6 claw and 1d6 drain bite, Excalibur drain res. Avoided further pursuit, one remaining projectile pet dropped36,18 left, 4 daggers total. Previously triggered poly trap35,17 gone (source deletes), stepped safely; west known y18 route to25,18→24,17→23,17 depleted secret door wand left→22,17. Both cat and down confirmed, descended. Actual existing D17 Rogue x9,17 T13532 full124HP/Pw21 AC−7 XL11 XP11580 *303. One f10,17; T5,16 and Q5,15 visible, UNKNOWN threat, farlook before action. Rogue uses * gold and % stairs; never treat Rogue icons as ordinary. No injury after reversion.",
     "Main D17→D18 T13532–13544: exact Olog-hai x5,16 and quantum mechanic5,15. Source 3.6.7 Olog speed12 AC−4 regen 3d6/2d8/2d6 physical (max46); quantum mechanic speed12 1d4 teleport-claw. Q2 bolts both hit Olog, camera at distance3 blinded Olog; camera Q exact blinded/fled yet still attacked after move, one damage1 HP and no teleport, three sword hits killed T13538. Olog adjacent, second diagonal flash attempted but no confirmation, triple physical hit caused16HP to107. G8 selected verified conditional digging F down from ordinary bare floor8,17 rather than repeat risky D17 melee/retreat; exact dig hole and fall, but Olog and cat followed, new D18 x35,5 adjacent T35,4, HP101 after6 further damage. Do NOT assume hole separates nearby foes (historical rescue had no followers). Camera cardinal north T13541 actual blind, then three separate sword attacks with HP101→93→91→91 killed Olog T13544, direct cat eats Olog corpse immediately, no revival expected. New depth D18, ordinary room x33..42 y4–6, west corridors/doors at32,4/6, actual no other threat visible. Gold36/37,5 dropped by cat, no need until safe. HP91/124, normal Pw21 AC−7 XL11 XP11995 $303. One cat f36,4 eating, no damage observed since. Heal before exploration.",
-    "Main D18 T13544–13603: safe room after Olog corpse eaten, brief telepathy c21,5 and a54,16 unclassified far, pet36,4, returned sight immediately. G5 bounded search/rest single observed actions, no local hostile, full124 HP by T13593. Picked 28 gold36,4 and1 gold35,4, $332. Three adjacent searches at34,4 before open doorway33,4. Observed west corridor32,4→32,5 reveals intersection30..32 y6, south branch31,7→31,8 and second doorway33,6. No stairs yet found, D18 arrival was fall, no known up. Returned same mapped route to inner room35,5 T13603 full124 and cat35,4. Native S/y verified same account Ensslin and r Resume nh367-hdf. No game turn after save."
+    "Main D18 T13544–13603: safe room after Olog corpse eaten, brief telepathy c21,5 and a54,16 unclassified far, pet36,4, returned sight immediately. G5 bounded search/rest single observed actions, no local hostile, full124 HP by T13593. Picked 28 gold36,4 and1 gold35,4, $332. Three adjacent searches at34,4 before open doorway33,4. Observed west corridor32,4→32,5 reveals intersection30..32 y6, south branch31,7→31,8 and second doorway33,6. No stairs yet found, D18 arrival was fall, no known up. Returned same mapped route to inner room35,5 T13603 full124 and cat35,4. Native S/y verified same account Ensslin and r Resume nh367-hdf. No game turn after save.",
+    "D18 T13603–13716: NW room x13..25 y3–6, west entrance12,3, east26,5 door opened, boulder29,5 avoided via29,6. Cockatrice20,6 approached; 2 thrown daggers and 2 sword attacks with gloves, lizards ready, killed T13655 no HP/status loss (no corpse); recovered b ready and P. $14 and lock pick e southwest room x21..23 y15–18, two successful unlocks. Scroll ZLORFIK E picked x24,4. Secret door42,5 found searching, corridor43,5..8 to44,9–10→45,11→45,12 room x45..50 y13–17, west door44,16, north hidden door47,12 opened. Trap door x47,11 triggered on new corridor step, exact 'fall down a shaft' D18→D20, no HP loss. No D18 stairs mapped; D19 skipped.",
+    "New D20 x9,9 T13716 full124, room x4..17 y8..10, down stair x17,9 visible, closed east door18,9. No up or hostile identified, arrival via forced fall. Full exploration and return route required before voluntary descent."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1161,7 +1178,8 @@
     "D10 hidden same-level teleport trap37,7 triggered T12509 from37,8, actual new x55,8, full HP and no status. Trap glyph ^ now known. Avoid future entry; no confirmed teleport control. Cat separated; recall from safe current square and verify actual.",
     "D10 east return jelly absent from observed y10 route, not confirmed dead; peaceful dwarf king near56,13 and could move. Giant beetle corpse60,10 poisonous do not eat without poison res; panther67,11 fresh at T12536, not poisonous (monst.c) but do not assume freshness after moves. Panther speed15 max22 physical/action; killed after surprise 3HP loss. Corner66,10→67,11 blocked due carrying weight despite unencumbered; use northern route or safe inventory lightening, not repeat. Five projectiles available, unknown BUC on 4, no blind wield.",
     "G8 critical T13476: previously unmapped/unswept room tile35,17 hidden polymorph trap, exact turned into orc shaman HD3, live HP19/19 AC−12, Pw21/21, $303, lawful. Cursor confirms35,17, glyph o not @. Source trap.c deletes used poly trap unless antimagic/unchanging, source polyself.c 500–999-turn duration for lower-level monster and automatic reversion; rehumanize checks base HP and Unchanging. Poison instant-kill directly sets base u.uhp to −1 (attrib.c), so DO NOT assume death of form is safe vs poison. Current vampire bat B32,18 last seen fleeing after camera and five hits, no poison injury; no confirmed poison/MR and severe low form HP. No new descent/combat except emergency. Inventory directly checked T13476: a Excalibur worn, p gloves, h mithril, c shield, n helm, k shoes, B wrapping, o amulet all remain worn, Q3, b/P daggers recovered, d2 lizard; no gear loss shown. Orc shaman base movement9 vs bat20. Retreat/ward/near pet, seek safe reversion (prefer naturally or proven low-risk mechanism). Do not use unidentified polymorph potion or force destructive death. Need adapt parser for o glyph and HD, preserve base XL until reversion.",
-    "G8 recovery T13476–13512 successful. Source 3.6.7 hack.c losehp: Upolyd subtracts u.mh, rehumanize when <1, returns before base damage; polyself.c checks Unchanging and base HP. Confirmed amulet reflection (not Unchanging), base healthy 124 before transform. Poison instant kill unlike direct physical losehp, avoid bat. Retreat via known36,16→39,16. Wall kicks east known solid wall source dokick.c 1–3 physical at Co>15, generate wounded leg, reduced form19→6 with bounded waits and bat-distance checks. More efficient nonpoison method source dothrow.c toss_up: ordinary nonpetrifying dagger onto own metallic helm limits damage to 1 before damage bonus, losehp; confirmed actual hard helmet, no worn damage bonus. Used b corroded dagger vertical throws and pickup each until form6→5→4→3→2→1→0, exact 'You return to dwarven form!' T13512 and full base124 HP, AC−7 XL11 XP11580. STOP immediately on reversion, no further intentional damage. Cat recalled alive tame; bat wandering, no confirmed death. This is legitimate controlled form recovery, not a save exploit. Do not copy if Unchanging/base HP unknown, poison or fragile/petrifying object, no metallic helmet, or nearby active hostile."
+    "G8 recovery T13476–13512 successful. Source 3.6.7 hack.c losehp: Upolyd subtracts u.mh, rehumanize when <1, returns before base damage; polyself.c checks Unchanging and base HP. Confirmed amulet reflection (not Unchanging), base healthy 124 before transform. Poison instant kill unlike direct physical losehp, avoid bat. Retreat via known36,16→39,16. Wall kicks east known solid wall source dokick.c 1–3 physical at Co>15, generate wounded leg, reduced form19→6 with bounded waits and bat-distance checks. More efficient nonpoison method source dothrow.c toss_up: ordinary nonpetrifying dagger onto own metallic helm limits damage to 1 before damage bonus, losehp; confirmed actual hard helmet, no worn damage bonus. Used b corroded dagger vertical throws and pickup each until form6→5→4→3→2→1→0, exact 'You return to dwarven form!' T13512 and full base124 HP, AC−7 XL11 XP11580. STOP immediately on reversion, no further intentional damage. Cat recalled alive tame; bat wandering, no confirmed death. This is legitimate controlled form recovery, not a save exploit. Do not copy if Unchanging/base HP unknown, poison or fragile/petrifying object, no metallic helmet, or nearby active hostile.",
+    "D18 trap door x47,11 forced D20 transition despite previous searches around doorway. G2/G8: do not chain new unvisited corridor beyond doorway before local presearch; no known D18 up or D19 map. Actual full HP, no status. G7 voluntary further descent not justified before route and readiness."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -1174,7 +1192,7 @@
     "Current e paid noncursed scare-monster scroll T12610; verified successful purchase/pickup. Source floor ward can protect against many nonimmune foes, not general teleport; leave e on floor if deployed and verify actual flee, don't assume retrieval/reuse."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Explore D18 conservatively, establish stairs/return routes, identify nearby threats, seek equipment and protection.",
+  "next_action": "D20 unexpected arrival; map current room and potential return stair, safe G7 prep, no deliberate descent before verified readiness. Pet absent, recall if clear. Avoid repeat D18 trap at47,11.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2850,6 +2868,12 @@
       "observed_at": "2026-12-25T11:01:14.433Z",
       "turn": 13603,
       "summary": "Recovered original EU hterm after 10:30 browser unavailable. Native connection closed then c, normal authorized Ensslin login, exact r nh367-hdf, restore banner 3.6.7-1 and exact D18 x35,5 T13603 HP124/124 Pw21/21 AC−7 XL11 XP11995 $332, pet35,4, full moon lucky message, no turn consumed. No duplicate game."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T11:07:07.272Z",
+      "turn": 13716,
+      "summary": "D18 two dagger hits and two sword attacks killed confirmed cockatrice without HP loss; both recovered, $346, XP12148, lock pick e and scroll E. Found two secret doors; hidden trap door at47,11 forced fall D20 x9,9 T13716 HP124/124 Pw21/21 AC−7 XL11 XP12148 $346, normal hunger/unencumbered. D20 down17,9 visible, no up. No active foe visible."
     }
   ],
   "model_metadata": {
