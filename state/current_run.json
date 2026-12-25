@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1500,
+  "sequence": 1501,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T21:31:48.283Z",
-  "checkpointed_at": "2026-12-25T21:31:48.283Z",
-  "base_revision": "87caca7d0b2c3c29cd073f25f12c7e96d01cce25",
+  "observed_at": "2026-12-25T21:35:14.741Z",
+  "checkpointed_at": "2026-12-25T21:35:14.741Z",
+  "base_revision": "916b1cf3ebab84711a8a87e85a029e8742c168f4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 28,
     "max_dungeon_level": 29,
-    "turn": 18147,
+    "turn": 18177,
     "x": 38,
     "y": 5
   },
   "stats": {
-    "hp": 132,
+    "hp": 127,
     "hp_max": 132,
     "power": 26,
     "power_max": 26,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 26445
+    "experience_points": 27641
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -73,7 +73,9 @@
     "T18142–47 live recheck: +5 Excalibur, MR GDSM, double reflection, uncursed oilskin, very fast boots, shock ring left and free action right, C and s uncursed carried. Blessed rusty +0 helm and +1 reflection shield after disenchanter. S cursed +2 protection and H cursed towel carried. No new PR/fire/sleep intrinsic; current AC−8."
   ],
   "hypotheses": [],
-  "status_effects": [],
+  "status_effects": [
+    "Blind"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -574,7 +576,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "T10037 bought for27, paid and inventory. With telepathy valuable, but verify BUC to avoid stuck blindness before wearing; use in safe locale only. T10105 voluntary tame housecat stood on clean blindfold alone33,17 without reluctance; retrieved T10107. P s T10108 exact blind, intrinsic telepathy displayed E54,5 invisible stalker, small mimic8,6 and large mimic9,6 in shop, rothe68,7. R s T10109 exact wear removed and vision restored, HP unchanged. Noncursed proven by removal (not exact blessed/uncursed). Use in known safe surroundings for brief scans, no blind walking, telepathy not mindless monsters. Direct altar BUC and pickup at D20 x28,6 T13764–13774 verified uncursed; exact charges/identity otherwise unchanged. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed.",
-      "wear": "carried not worn"
+      "wear": "worn"
     },
     {
       "letter": null,
@@ -1330,6 +1332,30 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "Actual bag tool menu at T18116 showed uncursed fire horn, withdrawn exact K. 3.6.7 music.c do_play_instrument supports non-improvised tonal passtune without using charges; exact charges unverified. T18125–27 played correct Passtune EDCGE, no charges for specific melody. T18131 improvised fire east hits disenchanter/lieutenant/xorn, one observed charge, exact remaining unknown. Actual T18142 uncursed."
+    },
+    {
+      "letter": "N",
+      "identity": "dart",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Actual T18159 from lieutenant loot."
+    },
+    {
+      "letter": "P",
+      "identity": "helmet",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Actual T18159 from lieutenant loot, no blind wear."
+    },
+    {
+      "letter": "W",
+      "identity": "K-ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Actual T18159 from lieutenant loot."
     }
   ],
   "identified_items": [
@@ -1753,7 +1779,8 @@
     "D28 down38,5 exact ':' T18099, dry. Rust trap30,5 leads to dead-end loop east x30–36 then back; avoid. From near scroll x27,4 use x28 south to y8 then east along y8 to x36, north to y6, east to x38 then north to down38,5. Verified normal dry return. Remote psychic wave faint without damage, suspected mind flayer, no voluntary engagement. T18100 AC−12, no Lev.",
     "D29 Castle west maze: native up2,19 exact ':'; #overview verifies Dungeons of Doom levels1–29 and current level29. Telepathy T18101 reveals characteristic soldier formation, aquatic monsters around moat, west L x2,13 and D x4,8; exact identities unverified. Dry food ration x2,20 picked up. Current x3,20 HP132/132.",
     "Castle western maze: up2,19; via2,20 to4,20 north to4,18 gems and east6,18 then north along x6; dart trap x6,16 missed, Lev donned dry north of trap. West courtyard dry x8–12 y10–14, moat x13 and y9/y15, portcullis x14,12 and bridge x13,12. Shark bit13 at x12,13 then retreat west/north; HP125 and healing naturally. T18125 x12,11 telepathy confirms moat monsters mostly south, soldiers behind closed portcullis; L x6,15, D x3,14 in western maze.",
-    "Castle T18127 PASSTUNE SOLVED EDCGE using K fire horn (AABBC 0 gear 1 tumbler, BDDEE 2g1t, DDFCE 2g1t, DGCEE 2g3t, EDCGE opened 'gears turning and chains rattling'). Bridge x13,12 open, no crossing attempted. Enemy army pursuing through open gate; two disenchanters, multiple X, R, @, T, liches; invisible demilich west x9,12 destroyed T18131 after 4 Excalibur blows, malignant aura T18129. Orange dragon near x2,17 sleep breath did not affect hero T18142. Returned through dry route to up2,19, removed C after inventory confirmation, native < T18143 to D28 down38,5. No enemy followed. D28 safe currently, no status abnormalities."
+    "Castle T18127 PASSTUNE SOLVED EDCGE using K fire horn (AABBC 0 gear 1 tumbler, BDDEE 2g1t, DDFCE 2g1t, DGCEE 2g3t, EDCGE opened 'gears turning and chains rattling'). Bridge x13,12 open, no crossing attempted. Enemy army pursuing through open gate; two disenchanters, multiple X, R, @, T, liches; invisible demilich west x9,12 destroyed T18131 after 4 Excalibur blows, malignant aura T18129. Orange dragon near x2,17 sleep breath did not affect hero T18142. Returned through dry route to up2,19, removed C after inventory confirmation, native < T18143 to D28 down38,5. No enemy followed. D28 safe currently, no status abnormalities.",
+    "T18148–51 Castle up2,19 orange dragon adjacent north killed with 4 Excalibur blows HP132. Fresh corpse/scales/potion/gems/$310 x2,18 verified. Xorn phased in at x3,18; two hits killed T18153, HP116 after one 16-damage exchange. Corpse too heavy, no pickup. T18155 lieutenant SE x3,20 dealt6; native up to D28 with lieutenant following, then 3 strikes killed T18157 x40,6. Loot N dart/P helmet/W K-ration taken; no wand. D28 invisible stalker near down38,5 NE x39,4 killed 3 hits T18177. HP127/132, AC−8. No other close threats at current Blind telepathic view."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1857,7 +1884,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "G3/G7 controlled return to Castle via actual native down38,5 full HP and ready escape up2,19. No bridge or moat crossing. Observe immediately, identify western orange dragon and any enemy adjacent, isolate and pull manageable foes toward dry corridors/stairs; retreat D28 if formation or disenchanter threatens. Do not stay adjacent to disenchanter.",
+  "next_action": "Regenerate full on current explored D28 stair if no imminent threat; return Castle via safe stair. Reassess adjacent garrison; withdraw with followers to D28 when advantageous, handle disenchanters ranged not sword, no bridge crossing yet. Fresh orange dragon corpse age T18151 currently 26 turns; only eat if safe and age/nutrition verified, otherwise forgo.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4373,6 +4400,12 @@
       "observed_at": "2026-12-25T21:31:48.283Z",
       "turn": 18147,
       "summary": "Recovery: exact same EU Ensslin launcher r [nh367-hdf] restored NetHack 3.6.7-1; dwarven Valkyrie, lawful, D28 x38,5 verified screenshot; HP132/132, AC−8, XP26445, no status effects; current normal gameplay, no enemies adjacent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T21:35:14.741Z",
+      "turn": 18177,
+      "summary": "Castle orange dragon, xorn, lieutenant and D28 invisible stalker verified killed; +1196 XP from prior CP. HP127/132 at dry stair38,5. No armor degradation, Blind, normal hunger. New N/P/W carried. Fresh orange corpse not yet consumed because cannot lift/area unsafe."
     }
   ],
   "model_metadata": {
