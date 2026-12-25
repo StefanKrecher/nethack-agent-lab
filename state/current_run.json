@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1336,
+  "sequence": 1337,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T08:38:32.237Z",
-  "checkpointed_at": "2026-12-25T08:38:32.237Z",
-  "base_revision": "054888a5990ac8fad200943b63129485615e24e6",
+  "observed_at": "2026-12-25T08:41:08.941Z",
+  "checkpointed_at": "2026-12-25T08:41:08.941Z",
+  "base_revision": "4ea951ecfe6a6e40672c5c6cc45ffbed4a0db06b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 17,
-    "turn": 12903,
-    "x": 25,
-    "y": 12
+    "turn": 12951,
+    "x": 70,
+    "y": 8
   },
   "stats": {
     "hp": 124,
     "hp_max": 124,
-    "power": 21,
+    "power": 14,
     "power_max": 21,
     "ac": -7,
     "xl": 11,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 10799
+    "experience_points": 10800
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -791,6 +791,14 @@
       "quantity": 1,
       "wear": "carried",
       "notes": "New scroll on D5 x25,12 after owlbear meal while cat roaming; farlook exact 'a scroll called remove curse' from35,10, confirmed again adjacent. Picked q T12903, no unpaid. Identity based earlier VERR read with exact effect. Keep for curse emergency, verify BUC without consuming (altar or pet); blessed removes curses from all accessible inventory, uncursed only relevant worn/wielded etc; do not assume."
+    },
+    {
+      "letter": "y",
+      "identity": "puce potion",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "Main D5 x67,17 previous leftover, T12946 exact y puce potion from two-object pile; ring mail left. Not merged with uncursed K, BUC unknown. Type base150 class from earlier exact sale53–56, not healing; verify BUC before test."
     }
   ],
   "identified_items": [
@@ -1067,7 +1075,8 @@
     "T12771–73: whistle at D4 up19,9 brought cat20,9; exact cat bites hobbit, hobbit hits cat, no aggression from hero. Tame farlook and colon up; <, verified main D3 x48,6 T12773 full124, cat47,5 followed, d54,17 distant unclassified. No hostile nearby.",
     "Main D4 T12790–12846: attempted west/north corridor to18,5, farlook x19,5 wall (not door); returned via14,9→14,14 east34,14→33,10→32,10→31,9→31,8→29,8→29,5. Do not retry western route to down room, use lower corridor directly. Manes23,7 farlook, lined up west at27,6, b corroded dagger hit T12840, one sword blow destroyed T12842, XP10717, recovered b at ready T12844. Whistle at24,7, tame cat24,8 and colon down; actual main D5 x3,5 T12846 full124, cat4,4 followed. No injury.",
     "Main D5 T12846–85: known west route from up3,5→8,7→10,9→13,10→20,10→21,9→22,10→26,11 avoiding F13,7. Adjacent owlbear25,12 farlook, 3.6.7 monst.c speed12 lvl5 AC5 claws1d6 x2 and hug2d8, dangerous grab. Camera v southwest attempted T12863 but no flash confirmation, one HP lost; do not infer blind or charge count from attempted command. Two individual Excalibur blows killed T12865, naturally recovered full124. Fresh nonpoisonous/nonacidic owlbear corpse confirmed floor25,12, source cwt1700 nutrition700; ate on floor normal hunger, no burden, exact completed T12885 Satiated, no damage or adverse status. Cat26,12 followed. Reserve ration intact, no more eating while Satiated.",
-    "T12885–12903: travelled east y12 to35,9, noticed new ?25,12 exact farlook called remove curse. Bounded safe return along known corridor, picked q T12903, no debt or injury. Do not equate called identity with BUC."
+    "T12885–12903: travelled east y12 to35,9, noticed new ?25,12 exact farlook called remove curse. Bounded safe return along known corridor, picked q T12903, no debt or injury. Do not equate called identity with BUC.",
+    "Main D5 T12903–51: corridor east y12→35,12→36,11→35,10→35,8→36,7→37,8→41,8; Excalibur auto-search uncovered closed new door42,9 T12919, left closed. East via46,5→48,6→48,8, grid bug48,9 exact farlook and one sword kill T12926 XP10800. South via49,12→50,13→54,12→58,12→59,13 east67,13, colon farlook open door67,14, crossed sole known anti-magic field67,15 T12944 Pw21→14, HP unchanged. South67,17 picked only puce potion y, no burden, old ring mail left. Whistle at67,18, actual tame cat66,18 after two searches, colon down. Actual D6 x70,8 T12951 HP124/124 Pw14/21 AC−7, cat70,6, old dust engraving E      ? not known protection."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1119,7 +1128,7 @@
     "Current e paid noncursed scare-monster scroll T12610; verified successful purchase/pickup. Source floor ward can protect against many nonimmune foes, not general teleport; leave e on floor if deployed and verify actual flee, don't assume retrieval/reuse."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Continue along y12 east to35,12→36,11→35,10→35,9→36,7 and mapped upper loop, avoid boulder43,12. q remove curse preserve until BUC proven; no more eating Satiated.",
+  "next_action": "D6 known route70,8→73,9→72,11→72,16→73,17→73,18 (avoid rolling boulder72,17)→66,19→56,18→48,18→32,18→32,8→22,7→22,4→28,3→54,3. Avoid Oracle/unknown mobs; Pw regenerate. Cat70,6; approach no unknown wards as protection.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2651,6 +2660,12 @@
       "observed_at": "2026-12-25T08:38:32.237Z",
       "turn": 12903,
       "summary": "Actual D5 x25,12 T12903 HP124/124 Pw21 AC−7 XL11 XP10799 $148 Satiated, q scroll called remove curse new free pickup, cat31,11. No other changes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T08:41:08.941Z",
+      "turn": 12951,
+      "summary": "Actual existing main D6 x70,8 T12951 full124 HP, Pw14/21 after known anti-magic field, AC−7 XL11 XP10800 $148 Satiated unencumbered; f70,6 followed. y extra puce potion carried unknown BUC; q remove curse preserved. No other adverse status."
     }
   ],
   "model_metadata": {
