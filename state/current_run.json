@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1209,
+  "sequence": 1210,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T00:11:19.616Z",
-  "checkpointed_at": "2026-12-25T00:11:19.616Z",
-  "base_revision": "005531555628adce3f16b4187952a91c045a2c5c",
+  "observed_at": "2026-12-25T00:14:56.241Z",
+  "checkpointed_at": "2026-12-25T00:14:56.241Z",
+  "base_revision": "8cf74fead09d95f0290196123928967841c33943",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 7,
-    "turn": 7769,
-    "x": 48,
-    "y": 4
+    "turn": 7808,
+    "x": 33,
+    "y": 7
   },
   "stats": {
-    "hp": 101,
+    "hp": 104,
     "hp_max": 104,
     "power": 19,
     "power_max": 19,
@@ -203,8 +203,9 @@
     {
       "letter": "J",
       "identity": "food ration",
-      "quantity": 1,
-      "buc": "unknown"
+      "quantity": 2,
+      "buc": "uncursed",
+      "notes": "T7802 altar merged both old J and bought r into 2 uncursed food rations; recovered exact J."
     },
     {
       "letter": null,
@@ -330,7 +331,7 @@
       "identity": "lamp (exact type unknown)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "Bought from Izchak T7582 18 gold, no debt. Price suggests oil lamp but not confirmed. BUC and fuel unknown; altar check before lighting. T7617 actual altar uncursed. Still no fuel or exact type verification. Carry outside bag and light only when needed. T7647 actual 'Your lamp is now on'; T7667 'Your lamp is now off.' Bought for18; source oil base10 and magic base50, likely oil, not formally identified; fuel unknown. Carry unlit in lit area, use only when needed. Relit T7733 for dark north room, presently lit; fuel exact unknown."
+      "notes": "Bought from Izchak T7582 18 gold, no debt. Price suggests oil lamp but not confirmed. BUC and fuel unknown; altar check before lighting. T7617 actual altar uncursed. Still no fuel or exact type verification. Carry outside bag and light only when needed. T7647 actual 'Your lamp is now on'; T7667 'Your lamp is now off.' Bought for18; source oil base10 and magic base50, likely oil, not formally identified; fuel unknown. Carry unlit in lit area, use only when needed. Relit T7733 for dark north room, presently lit; fuel exact unknown. Lamp off T7798 in temple, currently off."
     },
     {
       "letter": null,
@@ -341,17 +342,10 @@
       "notes": "Paid acquisitions T7585/T7588/T7591, direct altar stack 7 uncursed T7617, exact q put in bag T7617. Keep unlit for invocation, recover after future bag BUC check."
     },
     {
-      "letter": "r",
-      "identity": "food ration",
-      "quantity": 1,
-      "buc": "unknown",
-      "notes": "Paid 60 gold T7677 in Lucrezia general store."
-    },
-    {
       "letter": "s",
       "identity": "tripe ration",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "notes": "Paid 20 gold T7682, reserve for taming carnivorous pet, not routine human food."
     },
     {
@@ -363,24 +357,24 @@
     },
     {
       "letter": "f",
-      "identity": "whistle (tin or magic, unknown)",
+      "identity": "magic whistle (mechanically identified by sound; display may remain whistle until pet moved)",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Yelpur hardware store T7719 paid13 from 22, no debt. Potential pet support, check BUC/type before use."
+      "buc": "uncursed",
+      "notes": "Yelpur hardware store T7719 paid13 from 22, no debt. Potential pet support, check BUC/type before use. T7802 altar uncursed. T7808 apply outside temple exact 'You produce a strange whistling sound.' Source apply.c use_magic_whistle (not tin), no pet moved; formal identification may wait for pet teleport. Use for pet near safe clear squares, not near trap; no known tame pet currently."
     },
     {
       "letter": "h",
       "identity": "lock pick",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "notes": "Free ordinary north chamber x52,4 T7736, no debt. Backup if key lost; no need to use while key available."
     },
     {
       "letter": "j",
       "identity": "ebony wand (unknown)",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Actual pickup D7 x56,5 T7746. Unknown type/charges, carry outside bag (L known cancellation), BUC and safe ID near temple before reliance."
+      "buc": "uncursed",
+      "notes": "Actual pickup D7 x56,5 T7746. Unknown type/charges, carry outside bag (L known cancellation), BUC and safe ID near temple before reliance. T7802 altar exact uncursed. At safe x34,4 adjacent (not on altar) prior dust X verified, E j appended Z T7804, no visible special effect, no vanished engraving or automatic type identification. Source engrave.c narrows to ordinary no-feedback wands including nothing/undead turning/opening/locking/probing or secret door detection with no found secret; not known teleport/sleep/fire/digging, don't rely on escape. One observed charge used, no exact identity. Keep outside bag pending formal identification."
     }
   ],
   "identified_items": [
@@ -517,7 +511,8 @@
     "T7699–7739: recovered original save; from x67,8 west59,8→58,7→56,7→55,8 south55,11→54,12→55,13→56,14→57,15. Farlook h peaceful dwarf; opened actual tool shop door58,15; Yelpur hardware welcome. f glyph x60,15 statue of panther, not alive. Goods: key, looking glass, bag, large box, bell, lantern16, whistle13, tin opener. Bought f whistle13 T7719, paid, 9 gold. Avoided shopkeeper without attack, exited x58,15→57,15. Reversed x56,14→55,13→54,12→54,11→54,10→53,9→52,8. Actual closed locked door52,7 leads north chamber. G0/G6 checked: source monmove.c watch_on_duty can interrupt ANY lock occupation and second warning angers guards; no watchman visible in LOS at unlock, no trap found, i key unlocked first attempt T7730 with no guard warning, opened T7731. Near chamber watchman farlook peaceful. Lamp e lit T7733. Tool x52,4 lock pick h picked T7736, no unpaid. Down x48,4 stepped T7739 and : confirms actual down staircase. HP104/104 Pw19 AC−8 XL9 XP2563, nine gold, no status, no hostile near, lamp lit. G3 PASS limited Mines D7 scout: 3.6.7 dungeon.def branch 8–9 levels, Minetown at branch3–4, Mines' End last. D7 branch4, ordinary cavern fill not Mines' End. Observed staircase and mapped return to temple through unlocked door52,7 via north passage and mapped D6 paths. Strong Excalibur, high HP, AC−8, two rations/tin, ranged daggers, camera and fire/cancellation options conditional; no confirmed MR/reflection/poison/fire/escape wand. Check destination immediately, keep ascent accessible, retreat on high/unknown threat before damage or inability to escape. Do not descend further merely because available.",
     "Mines D7 arrival T7739 from D6 x48,4. Actual up staircase x61,5 confirmed ':'. HP104/104 Pw19/19 AC−8 XL9 XP2563 gold9, lamp lit. Adjacent h61,6 farlook peaceful dwarf, G60,9 and G60,10 each peaceful gnome. Additional distant G52,9; G55,10; G57,19 not yet individually identified. No hostile identified, no immediate hazard. Lit local patch around x58–62, y3–8. Continue limited scout around up, not deeper until capabilities assessed; avoid peaceful contacts and new threats. G0/G3 arrival check PASS, no turns elapsed beyond descent due intrinsic speed.",
     "Mines D7 T7739–7759: up61,5, NW x60,4→59,3 west55,3→55,4→56,5 ebony wand j pickup T7746; unknown BUC/type/charges. South56,6→55,7→54,8→54,9→54,10; nearby G54,10 identified peaceful previously; dwarf squeaky board message T7749, likely around x58,7 (exact trap square unverified, don't assume). West53,10→51,10→50,11. T7754 step diagonal onto previously unknown spiked pit x49,12, HP104→97, no poisoning/status; no monsters visible while trapped. Verified individual east moves, no new threat, regen98; 'You crawl to the edge of the pit' at T7759, then x50,12 and exact ^ visible at49,12. Avoid pit permanently; don't reenter. Current x50,12 HP98/104 Pw19 AC−8 XL9 XP2563 $9. Known peaceful G near x51,8/x52,8 previously gnome; other G/h distant, no hostile known. Resume from safe east path, regenerate on retreat or controlled exploration; stop if new threat. G2/G8 passed survival response, no deliberate trap exposure.",
-    "T7759–7769: after pit, x50,12→51,11→52,10→54,10→54,9→54,8→55,7→56,6→57,5 east61,5. HP98→101 via natural recovery, no further injury. Dwarf wielded pickaxe at T7762, farlook x60,7 peaceful; crashing rock T7763 (possible excavation, exact cause unverified), no injury; G54,7 peaceful. Avoid pit49,12 and do not infer exact other trap positions. Confirmed up61,5 with ':' and ascended to Minetown D6 x48,4 T7769, full except 3 HP, no status. G3 chose safer strategic retreat for unknown wand BUC/ID before further D7 scouting."
+    "T7759–7769: after pit, x50,12→51,11→52,10→54,10→54,9→54,8→55,7→56,6→57,5 east61,5. HP98→101 via natural recovery, no further injury. Dwarf wielded pickaxe at T7762, farlook x60,7 peaceful; crashing rock T7763 (possible excavation, exact cause unverified), no injury; G54,7 peaceful. Avoid pit49,12 and do not infer exact other trap positions. Confirmed up61,5 with ':' and ascended to Minetown D6 x48,4 T7769, full except 3 HP, no status. G3 chose safer strategic retreat for unknown wand BUC/ID before further D7 scouting.",
+    "T7769–7808: returned from D7 via D6 x48,4 east51,4→52,5→52,6→52,7 open door→52,8 west49,8→48,7 west44,7→43,8 south43,14→42,15→41,14→40,13→39,12 west36,12→35,11 bypass peaceful G via34,11→33,10 north33,7→33,6 temple. Natural recovery full104 T7780. Lamp off T7798. Altar x33,4 BUC f/h/j/r/s/J T7799–7802 all exact uncursed; two J rations merged, all retrieved. At temple floor34,4 engraved dust X, read back, E j appended Z without feedback T7804; candidates no-feedback wands, cannot assume teleport. Left temple x33,7, used uncursed f T7808 exact strange whistling sound, version source confirms magic whistle, not formally identified until pet movement. No pet present on this level; keep tripe for taming. Current full104/104, no threats/status."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -537,7 +532,7 @@
     "No confirmed teleport escape. L mechanically confirmed cancellation by actual uncursing ring, never bag/self-zap. Horn l fire/frost class inferred, exact element/charges unknown, can be strong ranged fallback when trajectory safe; A fire known but exact charge unknown; x striking likely depleted. Cold f sold. Magenta m unknown, no blind consumption. Prayer not assumed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "T7769 D6 down48,4, HP101/104, lamp lit. Retrace through unlocked door52,7, northern passage to lawful altar at33,4. BUC-check j ebony wand/f whistle/h lock pick/r food/s tripe; safely identify j via controlled engraving or version-specific test, all wands outside bag. Ensure HP full, then return to D7 scout if justified.",
+  "next_action": "T7808 x33,7 full104 AC−8. j uncursed no-feedback wand (not confirmed escape); f magic whistle by sound, food/tripe BU known. Lamp off. Return to verified Minetown down48,4 via north route, resume limited D7 scouting while avoiding pit49,12; identify threats, seek loot/resources and controlled progress. If high threat, retreat; no G7 special-level descent until verified readiness.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1307,6 +1302,12 @@
       "observed_at": "2026-12-25T00:11:19.616Z",
       "turn": 7769,
       "summary": "Retreated via mapped route to up61,5, regained 101 HP, climbed and verified D6 x48,4 T7769, no hostility or new damage."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T00:14:56.241Z",
+      "turn": 7808,
+      "summary": "Full HP recovered, altar confirmed uncursed j/f/h/r/s/J, two J merge. Ebony wand engraving no effect, identity unresolved. Whistle strange whistling sound confirms magic via applicable source; no pet moved. Lamp off, temple route verified."
     }
   ],
   "model_metadata": {
