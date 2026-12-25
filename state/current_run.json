@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1294,
+  "sequence": 1295,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T06:03:21.457Z",
-  "checkpointed_at": "2026-12-25T06:03:21.457Z",
-  "base_revision": "0f265228969f927bc741bfdb1e829af11ed35f2f",
+  "observed_at": "2026-12-25T06:06:10.033Z",
+  "checkpointed_at": "2026-12-25T06:06:10.033Z",
+  "base_revision": "23a80781d5ca4089bd847ec3570ad7b62d2c4740",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 17,
-    "turn": 11923,
+    "turn": 11939,
     "x": 33,
-    "y": 5
+    "y": 6
   },
   "stats": {
-    "hp": 124,
+    "hp": 123,
     "hp_max": 124,
     "power": 21,
     "power_max": 21,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 10323
+    "experience_points": 10344
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -934,7 +934,8 @@
     "D9 closed east door64,5 has confirmed soldier ant65,5 from telepathy T11482, unknown nymph70,5; poison instant-death risk with no resistance. Do not unlock/open optionally; G2/G7/G8 blocked, withdrew unharmed. Other new D9 east loop thoroughly mapped safe upon actual verification.",
     "D8 gray unicorn farlook37,12. Avoided melee but inadvertently adjacent from37,13 to unicorn38,14, two sets of miss/kick messages with no HP loss T11562. Do not equate unicorn tendency to evade LOS with harmlessness. Use actual nonadjacent routes where possible; speed24, physical max18 per attack set and can act twice. Escaped north.",
     "T11596 accidental own kitten death by reflected fire ray west in D7 confined corridor. Pet confirmed dead, possible alignment/luck penalty (exact thunder; source needs review), no prayer or divine reliance until verified. Earlier housecat D10 unresolved. G2/G6 violation: failed to account for return bounce and stale pet behind; treat entire bouncing beam trajectory as hazardous, never fire if any pet or peaceful creature in possible return line.",
-    "Official NetHack 3.6.7 src/mon.c xkilled cleanup: killing tame monster guarantees change_luck(-1), adjalign(-15) plus usual malign adjustment. Exact thunder confirmed tame penalty; final alignment record/luck unknown, no prayer until eligibility verified. Recover alignment through legitimate hostile kills and lawful altar sacrifice under verified rules."
+    "Official NetHack 3.6.7 src/mon.c xkilled cleanup: killing tame monster guarantees change_luck(-1), adjalign(-15) plus usual malign adjustment. Exact thunder confirmed tame penalty; final alignment record/luck unknown, no prayer until eligibility verified. Recover alignment through legitimate hostile kills and lawful altar sacrifice under verified rules.",
+    "Minetown ghoul surprise T11928 x35,11; paralysis AD_PLYS 1d2 plus physical1d3; speed6 AC10 MR0, mindless (telepathy does not reveal), 3.6.7 monst.c + mhitu.c one-third conditional paralysis for rnd(10). Retreat to lawful temple, ghoul approached from outside. Re-entered doorway T11937 and ghoul adjacent, isolated, no status, full124; two checked Excalibur blows killed T11939, lost1HP from physical second claw, no paralysis. Sanctuary does not stop attacks from beyond temple room. Do not rely on sanctuary at doorway; prefer distance/avoidance or verified ranged. No remaining ghoul on this route."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -946,7 +947,7 @@
     "New e scare monster scroll (T11457 successful pickup implies noncursed per 3.6.7 pickup.c). Conditional defensive floor ward, verify applicability; unlike permanent engraved Elbereth, cannot assume safe reuse/pickup. Keep accessible; no teleportation capability confirmed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Minetown Tyr temple x33,5 T11923. $248, P known ring sustain ability and outside E one of three known earth scrolls can be sold, two earth remain in bag. Weight near threshold: refused burden on removing even one scroll or ration. Source NetHack3.6.7 objects.c plate 450 weight, AC7, MC2 vs dwarvish mithril 150, AC6, MC2, don time1 vs5, base price240. If available, buy lighter coat from Lucrezia general store after selling low-priority P and spare E; recheck quote and actual funds. Temporarily transport only under verified safe route/controlled burden, no wear unknown BUC. Altar test at Tyr then replace in temple, preserve plate until verified, stash/sell after. No prayer. All wands outside bag.",
+  "next_action": "Ghoul destroyed at temple doorway x33,6 T11939 HP123/124, no new status, $248. Continue known Minetown east path toward Lucrezia general store once safe, P sustain ability and surplus E earth available as low-priority sale. Avoid all peaceful and new hostiles, use one action verification; conditional ghoul incident resolved. Obtain lighter armor with actual BUC/price; no prayer, no ray near peacefuls.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2226,6 +2227,12 @@
       "observed_at": "2026-12-25T06:03:21.457Z",
       "turn": 11923,
       "summary": "Same Hardfought EU original launcher Ensslin Resume last save nh367-hdf. r, exact restoring version 3.6.7-1 and welcome back dwarven Valkyrie, full moon message; state same at x33,5 T11920. Inventory page confirms worn +3 Excalibur, reflection, +0 plate, +3 shield, orc helm+1, iron shoes, gloves, wrapping, elven dagger at ready, 248 gold. Bag ring list exact uncursed sustain ability withdrawn P T11921. Bag food list exact two food rations, tin, two lizards; refused burden prompt on one ration T11922, then refused even one earth scroll T11923, both still in bag. No HP change or burden; regular mode."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T06:06:10.033Z",
+      "turn": 11939,
+      "summary": "T11928 'The ghoul misses! The ghoul misses!' x34,10, ghoul35,11; source 3.6.7 monst.c LVL3 speed6 AC10 MR0 paralysis1d2 physical1d3, mhitu.c paralysis rnd10 conditional. Retreated north to Tyr temple, ghoul followed. At temple entrance x33,6 T11937 ghoul directly adjacent33,7 exact misses. G2/G8 considered route blocked, no guaranteed wand charge, solitary slow monster max5/set, HP124 AC−8, sister retreat failed at doorway. Two individually verified Excalibur blows T11938 and11939, first hit plus only second claw hit for1 HP; second 'You destroy the ghoul!' XP10344 HP123/124, no paralysis or damage beyond1. No corpse. Source priest.c sanctuary requires both room occupancy for monster and hero, doorway attacks can still happen; do not assume temple entry guarantees safety."
     }
   ],
   "model_metadata": {
