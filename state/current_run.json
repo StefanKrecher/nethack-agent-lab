@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1513,
+  "sequence": 1514,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T22:36:45.242Z",
-  "checkpointed_at": "2026-12-25T22:36:45.242Z",
-  "base_revision": "d8186337abe36a274b1c7e309c7dc812b592512d",
+  "observed_at": "2026-12-25T22:49:01.393Z",
+  "checkpointed_at": "2026-12-25T22:49:01.393Z",
+  "base_revision": "91f2f2ff201cabc73b2a1d331f13daf582730da0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 29,
     "max_dungeon_level": 29,
-    "turn": 18406,
-    "x": 65,
+    "turn": 18486,
+    "x": 12,
     "y": 6
   },
   "stats": {
-    "hp": 126,
+    "hp": 132,
     "hp_max": 132,
     "power": 26,
     "power_max": 26,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 32078
+    "experience_points": 34193
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -71,7 +71,8 @@
     "T17688 actual O speed boots re-worn, very fast and AC−13 restored. T17661 actual +5 blessed rustproof Excalibur.",
     "T17689 direct 'Wiped out all minotaurs.' Genocided minotaurs and previously master mind flayers; this removes historically lethal maze threat, not all H or other monsters.",
     "T18142–47 live recheck: +5 Excalibur, MR GDSM, double reflection, uncursed oilskin, very fast boots, shock ring left and free action right, C and s uncursed carried. Blessed rusty +0 helm and +1 reflection shield after disenchanter. S cursed +2 protection and H cursed towel carried. No new PR/fire/sleep intrinsic; current AC−8.",
-    "T18259 exact inventory: blessed rustproof +5 Excalibur wielded; MR/dual reflection/oilskin/very fast/shock/free action intact; C and s uncursed carried off; +1 shield, rusty +0 helm, AC−8. No curse remover remains. T18261 dust Elbereth at D28 down38,5 eroded to 'El|e?c?' NOT functional."
+    "T18259 exact inventory: blessed rustproof +5 Excalibur wielded; MR/dual reflection/oilskin/very fast/shock/free action intact; C and s uncursed carried off; +1 shield, rusty +0 helm, AC−8. No curse remover remains. T18261 dust Elbereth at D28 down38,5 eroded to 'El|e?c?' NOT functional.",
+    "T18412 Y free action left and p regeneration right (r shock deliberately removed, no confirmed shock intrinsic), all other kit intact. Direct fire ray reflects from shield T18449, no HP harm."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -435,7 +436,7 @@
       "buc": "uncursed",
       "quantity": 1,
       "notes": "Recovered pile D4 x11,15 T8151; altar Loki x9,3 T8171 directly uncursed. Unknown type, no blind wear. T9491 direct scroll identify exact uncursed ring of shock resistance; T9492 P r left confirmed worn. Extrinsic shock resistance, not fire/poison/MR. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed.",
-      "wear": "left hand"
+      "wear": "carried, NOT worn"
     },
     {
       "letter": null,
@@ -998,7 +999,7 @@
       "identity": "ring of free action",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried",
+      "wear": "worn left hand",
       "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15219 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 100, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base200. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T16550 temporary wear/remove exact uncursed, no Lev/status/teleport, type unknown. No repeat. T17459 actual full inventory identify: ring of free action, uncursed. Prior hypothesis superseded. T18145 actual equipped on right hand."
     },
     {
@@ -1382,9 +1383,9 @@
     {
       "letter": "J",
       "identity": "K-ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "wear": "carried",
+      "wear": "consumed T18465",
       "notes": "Actual T18204 inventory, separate from W."
     },
     {
@@ -1402,6 +1403,15 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "D28 x40,6 actual pickup T18256 after empty-wand stash, initially welded T18257. T18259 exact uncursed after reading Z, Excalibur re-wielded immediately; enchantment unknown and no weapon skill assumption. May use sacrificial weapon vs disenchanter on safe route; not primary sword. T18265–72 tested versus exact disenchanter, three misses (two Blind, one sight), changed back to a to avoid prolonging fight; P remains uncursed and unworn."
+    },
+    {
+      "letter": "b",
+      "identity": "wand of wishing (short wand; source-confirmed from unique Castle chest)",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried",
+      "charges": null,
+      "notes": "T18484 D29 NW tower x12,6 burned exact Elbereth and scroll called scare monster plus chest; i key unlock T18485, #loot take menu sole short wand, actual b pickup T18486. 3.6.7 castle.des lines139-144 guarantees wishing. mkobj.c 1020–26 rnd(3) fresh charges, recharged=0, random BUC via blessorcurse(17). No direct formal identity/BUC/charges yet. No curse aura observed."
     }
   ],
   "identified_items": [
@@ -1835,7 +1845,8 @@
     "Castle T18276–18307: elf zombie T18279 and resurrected troll T18282 killed, hill giant T18287, kobold mummy T18294, earth elemental T18305 killed. Empty K improvised frightful sound helped clear courtyard; dry west courtyard actual x8–12 y10–14, open drawbridge x13,12 and portcullis x14,12 visually verified T18288. Existing boulder/statuette glyph0 x9,11 (identity unverified). Vision down bridge hall to fountain x18,12 and deeper corridor. Normal lich became invisible at T18301 and actual telepathy T18307 L x14,12 on portcullis, l x19,14, many @ x24–32 y9,10 and y14,15; no direct @ on eastward bridge line. Current x10,12 full HP, Blind, p regeneration right, r shock left, Lev off.",
     "T18309 closed Castle drawbridge with fire horn EDCGE from dry x12,11, killed L at portcullis x14,12 (crushing sound +309XP), reopened T18327; T18332 closed bridge when ghoul x13,12, disappearance +21XP. Bridge now CLOSED. I at16,12 farlook explicitly remembered unseen creature, not confirmed current monster. M in entry room, barracks occupied and doors not all open. At x3,18 embedded wand farlook pine, not known copper striking; no digging charge spent.",
     "T18333 reopen drawbridge via EDCGE from x12,11. T18334 giant eel bites on dry x12,12 HP132→120, grab missed, immediate west retreat x10,12 and p regeneration to132 T18342. Orc mummy drawn to x11,12 and killed T18347. Horn frightens ettin zombie T18348; telepathy T18349 confirms barracks occupants behind walls, no current foe on bridge/portcullis or direct approach; aquatic threats south at x13,14+15, no adjacent to north approach. T18350–53 dry north approach x11,11→12,11→13,12 open bridge→14,12 portcullis→15,12→16,11, every action verified no damage. Castle interior accessed! T18362 ettin zombie killed x18,15. Inner west room dry x15..22,y9..15, open door x23,12 into dark central corridor; known occupied barracks north/south, throne and chest visible far east, unverified contents. Native saved x18,11 HP132, leprechaun x17,9 (no loose gold), no adjacent combat. Drawbridge OPEN.",
-    "Castle T18364→18406: x23,12 west entry open, corridor x24..33,y12 dry clear; x34,12 open throne door (must enter room cardinal from door). Actual throne room x35..45,y9–15; H peaceful stone giant, N peaceful golden naga at time of farlook, multiple O ogre kings, ice troll. North door x40,8 initially locked, skeleton key i successfully unlocked T18382 and opened. Rapid ogre king (drank milky speed potion) chased; horn frightens some but not reliably. Closed north door T18384 but O immediately reopened; rapid 2 club attacks in one world turn HP129→107, then one more to98 as retreating east. O blinded/fled with camera at d2 T18389. East corridor y7 x40..63 clear of forward foes; O and many soldiers followed behind, p regeneration restored HP126 while advancing. NE tower x64..68,y6..7 fully observed empty (no wishing chest x66,6). Tower west door x63,7 closed T18402 and exact locked with skeleton key T18404; at x65,6 with no adjacent foe or sight of incoming. Blindfold off, p regen right, Y free action carried. No curse aura observed. Need lure pursuers individually at tower door; restore full HP, confirm fresh telepathy, avoid fighting surrounded. Remaining source-supported candidate wishing towers NW x12,6, SW x12,18, SE x66,18; randomized actual location remains unknown. Throne chest x45,12 is NOT guaranteed wish. Do not enter trapdoor corridor without verified Lev and G7."
+    "Castle T18364→18406: x23,12 west entry open, corridor x24..33,y12 dry clear; x34,12 open throne door (must enter room cardinal from door). Actual throne room x35..45,y9–15; H peaceful stone giant, N peaceful golden naga at time of farlook, multiple O ogre kings, ice troll. North door x40,8 initially locked, skeleton key i successfully unlocked T18382 and opened. Rapid ogre king (drank milky speed potion) chased; horn frightens some but not reliably. Closed north door T18384 but O immediately reopened; rapid 2 club attacks in one world turn HP129→107, then one more to98 as retreating east. O blinded/fled with camera at d2 T18389. East corridor y7 x40..63 clear of forward foes; O and many soldiers followed behind, p regeneration restored HP126 while advancing. NE tower x64..68,y6..7 fully observed empty (no wishing chest x66,6). Tower west door x63,7 closed T18402 and exact locked with skeleton key T18404; at x65,6 with no adjacent foe or sight of incoming. Blindfold off, p regen right, Y free action carried. No curse aura observed. Need lure pursuers individually at tower door; restore full HP, confirm fresh telepathy, avoid fighting surrounded. Remaining source-supported candidate wishing towers NW x12,6, SW x12,18, SE x66,18; randomized actual location remains unknown. Throne chest x45,12 is NOT guaranteed wish. Do not enter trapdoor corridor without verified Lev and G7.",
+    "T18406–18486: NE tower locked refuge healed132. Opened doorway, fast ogre king killed three Excalibur blows T18416 (initial132→117), then 13 soldiers/1 lieutenant + giant ant defeated with controlled single actions, regen and free action rings active; HP recovered132. Exact T18465 ate J K-ration, hunger clear. North corridor x15..63,y7 traversed west, throne north door x40,8 OPEN, many soldiers still inside; flanking avoided by east retreat/lure. NW tower x10..14,y6–7, door x15,7 locked with key T18483. Actual guaranteed Castle chest at x12,6 on burnt 'Elbereth' plus scare scroll, opened and sole short wand b retrieved T18486. NE chest absent. No wish used yet."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1939,7 +1950,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Recover full HP inside locked NE tower, assess incoming O/@ with telepathy; use dry one-lane doorway for individual combat and clear safe route back toward NW tower. Castle 3.6.7 source guarantees wish chest only in one corner tower; NE x66,6 is empty. Preserve resources, prevent flanking and avoid new trapdoor passage without appropriate Lev.",
+  "next_action": "G4/G6 before first wish: verify live inventory b, no adjacent foes, actual BUC unknown; source mkobj.c 1020–26 random 1–3 charges/non-recharged, 1/100 conditional cursed backfire (hack.h441; zap.c2201–35), maximum 24 damage after charge use; expected curse probability ~1/34, loss chance ~0.03%, not zero. No known identify/holy water/remove curse or nearby altar; long Medusa/Castle return risk materially worse, seek bounded first zap at full HP in locked tower only. Full-moon lucky and piously aligned earlier, present exact Luck unknown. First wish 2 blessed scrolls of charging (2/3 probability of two), source 3.6.7 read.c blessed recharge to3 once only if current<3; do not recharge twice. Next prioritize noncursed curse-recovery and guaranteed PR, inventory protection, marker/recharge/routing. No fixed wish list.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4533,6 +4544,12 @@
       "observed_at": "2026-12-25T22:36:45.242Z",
       "turn": 18406,
       "summary": "HP126/132 AC−8 XL12/32078; NE Castle tower empty, locked west door and no adjacent foe. G2/7: retreat east and camera justified by fast ogre two attacks/turn, mixed soldiers in north corridor and no forward foes; no potion use."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T22:49:01.393Z",
+      "turn": 18486,
+      "summary": "Castle objective: source-guaranteed wand from unique chest retrieved, b short wand. HP132, Pw26, AC−8, XL12/34193, normal, no statuses, door locked, no live enemies in room. Source https://nethackwiki.com/wiki/Source:NetHack_3.6.7/dat/castle.des lines139–144; exact version 3.6.7 confirmed."
     }
   ],
   "model_metadata": {
