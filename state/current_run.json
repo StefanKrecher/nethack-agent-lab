@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1523,
+  "sequence": 1524,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T23:32:04.749Z",
-  "checkpointed_at": "2026-12-25T23:32:04.749Z",
-  "base_revision": "c1e0d913fa8578daa71bea18e54787d8130e2ce5",
+  "observed_at": "2026-12-25T23:39:26.473Z",
+  "checkpointed_at": "2026-12-25T23:39:26.473Z",
+  "base_revision": "a137f5c5546ea109b03cbdebf9dce2977ae4eeb2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 29,
     "max_dungeon_level": 29,
-    "turn": 18615,
+    "turn": 18663,
     "x": 53,
-    "y": 15
+    "y": 10
   },
   "stats": {
     "hp": 132,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 36118
+    "experience_points": 36664
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -75,7 +75,8 @@
     "T18412 Y free action left and p regeneration right (r shock deliberately removed, no confirmed shock intrinsic), all other kit intact. Direct fire ray reflects from shield T18449, no HP harm.",
     "T18490 permanent intrinsic poison resistance directly acquired from wished blessed green dragon tin, actual 'You feel healthy.' Source 3.6.7 eat.c givit POISON_RES sets HPoison_resistance FROMOUTSIDE (green dragon level15 and MR_POISON only). Tin was rotten; slight confusion/nausea resolved via uncursed unicorn horn exact 'You feel much less nauseated now.' then Nothing happens, no status observed. T18494 observed full HP and no status. Shock ring carried (not worn), Y left and p right, dual reflection/MR/very fast/oilskin still active.",
     "T18500 new +0 helmet J, +2 cloak of protection L (MC3 3.6.7), uncursed +2 protection ring S right with free action Y left: AC −8→−15. T oilskin OFF carried, no grip protection unless explicitly restore before water; p regen carried, shock r carried. MR/reflection/very fast/PR intact. One blessed remove curse A, one holy y emergency remain; all extracted curse objects now uncursed.",
-    "T18615 full inventory reconfirmed all core kit: uncursed gray dragon scale mail+0, blessed +1 shield reflection and uncursed reflection amulet, fireproof +2 speed boots, +2 cloak protection MC3, +0 helmet, rusty gauntlets power St25, Y free action left and S +2 protection right. Full HP AC−15 PR innate confirmed from green tin; no active Lev/Blind/shock/regen. Oilskin T OFF carried; re-equip before water. Blue dragon lightning flash prevented from causing persistent Blind by worn removable blindfold s (actual removal T18591 restored sight after lightning, 3.6.7 zap.c flashburn and resists_blnd), but blindfold does not protect from HP damage, ranged item destruction or melee."
+    "T18615 full inventory reconfirmed all core kit: uncursed gray dragon scale mail+0, blessed +1 shield reflection and uncursed reflection amulet, fireproof +2 speed boots, +2 cloak protection MC3, +0 helmet, rusty gauntlets power St25, Y free action left and S +2 protection right. Full HP AC−15 PR innate confirmed from green tin; no active Lev/Blind/shock/regen. Oilskin T OFF carried; re-equip before water. Blue dragon lightning flash prevented from causing persistent Blind by worn removable blindfold s (actual removal T18591 restored sight after lightning, 3.6.7 zap.c flashburn and resists_blnd), but blindfold does not protect from HP damage, ranged item destruction or melee.",
+    "MAJOR G7 capability gap addressed T18661: x blessed +1 water walking boots fully identified, removable dry verified, C uncursed levitation ring carried, independent terrain protection sources available simultaneously (different slots). T oilskin must be worn for grabbing protection; r shock optional alongside C for aquatic plan but analyze free action tradeoff; x/water walking not yet used over water, no aquatic crossing yet. m uncursed levitation potion is temporary additional backup, not sole reliance. T18661 armor L uncursed fireproof +2 protection MC3 and J uncursed +0 helmet, O speed boots re-worn before leaving. Fire/sleep resist not intrinsic confirmed."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -166,12 +167,12 @@
     },
     {
       "letter": null,
-      "identity": "pair of riding boots",
-      "quantity": 1,
+      "identity": "kicking boots",
+      "quantity": 0,
       "buc": "uncursed",
       "enchantment": 0,
-      "wear": "stored in bag u",
-      "notes": "Found outside shop x69,15 T2673, no unpaid status; one voluntary tame housecat step on clean boots T2676 with no reluctance, retrieved T2678, wore T2680 AC−5. No speed/levitation onset; actual type unknown. No fumbling yet observed. #jump T2715 'You can't jump very far' rules out jumping boots; no speed/levitation onset or fumbling observed, actual identity still unknown. T7317 removed, altar T7320 confirms uncursed +0. Stored T7321. Unknown actual boot type; keep for eventual mobility ID."
+      "wear": "dropped in D29 NW armor store x53,10",
+      "notes": "Found outside shop x69,15 T2673, no unpaid status; one voluntary tame housecat step on clean boots T2676 with no reluctance, retrieved T2678, wore T2680 AC−5. No speed/levitation onset; actual type unknown. No fumbling yet observed. #jump T2715 'You can't jump very far' rules out jumping boots; no speed/levitation onset or fumbling observed, actual identity still unknown. T7317 removed, altar T7320 confirms uncursed +0. Stored T7321. Unknown actual boot type; keep for eventual mobility ID. T18661 identified, T18662 exact dropped."
     },
     {
       "letter": null,
@@ -309,7 +310,7 @@
       "identity": "bag of holding",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers. T7168 additionally stored hexagonal amulet, tin, golden potion, murky potion, 2 puce potions, clay/steel/tiger eye rings. Keep emergency lizard/ration, known wands including unknown L, camera, m potion outside. Bag pet-verified noncursed (exact B/U unknown). T7308 dropped filled bag on altar, T7309 exact 'uncursed bag containing 14 items.' No ambiguity remains. Current contents: 3323 gold, former s/k, C, D×3 scrolls, reserve z riding boots, h amulet, w/K/I rings, N tin, q/H/r×2 potions; iron shoes now worn. Wands all outside, lizard/food outside. Do not insert any unknown wand/cancellation/magical container. T7553 extracted all 3323 gold in verified coins-only menu at lawful temple, T7554 donated 3200; bag currently contains no gold, remaining loose 123. Other stored items unchanged. T7617 stored exactly 7 uncursed candles, now 14 items (no gold). T7697 extracted cursed clay ring, now 13 items, 7 invocation candles remain safe. No gold; L cancellation remains outside, never insert. T8087 extracted only hexagonal amulet; 12 items now remain, all other selected items stayed inside after burden prompt q. Confirmed in identify menu. T9489 put 1 uncursed ration, 2 lizard corpses, 2 uncursed earth scrolls in; 15 items verified. T9493 separately put m magenta, G gain level, w clay, y cursed emerald, z green/C orange/q white gems; inventory directly confirms bag22 items. All wands outside, no incompatible objects. Worn r left, J1/d1/D wolfsbane/E1/tripe outside. Chest residual H/I/K retrieved after bag reduction. T9511 exact put M ELBIB YLOH, H YUM YUM, I dark potion and K green gem into bag. Prior22 items, likely26 (possible merge with old scroll/gem; exact count not verified after this). No wand or worn ring in bag. T9724 actual 26 items confirmed; no other contents changed. T9834 put only KIRJE, coral ring, 2 red gems; T9835 direct bag29 items. Kept earth E, worn r, all wands outside. One reserved ration still inside, current exposed ration consumed T9883. T9884 removed exactly one known uncursed food ration (J); inside 28 expected, exact count not rechecked. Tin & two lizards remained; no other bag changes. T10010 took three ring candidates, exact bag25. Identified all with one scroll, all 3 restashed T10012, expected28; no wands. Worn r left unchanged. T10039 stashed J ration and milky b, T10052 removed and sold adornment and searching, T10053 stashed 2 ETAOIN. T10060 actual bag29. All wands outside. T10117 stashed ration w and VERR G, extracted both ETAOIN (merged stack), T10123 exact bag30 before extracting known food J. One unknown ration remains in bag, 2 lizards, tin etc, exact current count29 expected. All wands outside. T10609 actual inventory bag containing 29 items; full take-out menu no weapons, only one food ration, tin and two lizard corpses. Actual ration extracted T10630 after J eaten, bag expected 28 list entries; check again if needed. No independent ammo. T11218 actual inventory bag containing 29 items, no unpaid, all wands outside. Two gain level potions consumed, LOREM and lamp now stored; actual current open inventory verified. T11593 exact 397 gold pieces put in bag, loose gold0; retrieve for legitimate purchases after threat clear. T11880 withdrew 397 gold; bought food (2 rations 120z, tripe 20z, cookie 9z), all paid; 248 gold loose. Both rations, fire horn, lock pick, ZLORFIK, KIRJE and violet gem stashed. No wands inserted. T11921 removed P sustain ability. Actual bag food menu confirms 2 food rations, uncursed tin, 2 lizard corpses. G4/G8 declined burden prompt on extracting one ration and separately one of two KERNOD WEL. Both remain in bag. Exact carrying limit very close; prioritize armor weight savings over further loot. T12032 withdrew exactly one food ration w, one reserve remaining. T12083 stashed exact cursed twisted ring. No wands inserted. T12084 extracted four unknown BUC scrolls M/N/l/H, all altar-confirmed uncursed, carried; T12091 extracted dark I and milky q, I uncursed kept outside, q cursed restashed. No wand inserted. T12152 put five cursed candles in bag separately from original 7 uncursed invocation candles. T12153 removed final food ration w; no full ration remains in bag. T12619 exact bag: riding boots, tin, 2 lizard corpses, ELBIB, blessed GNIK, 2 earth, KIRJE, VENZAR, ZLORFIK, 3 blank scrolls, golden/magenta/cursed milky/murky/2 puce potions, cursed emerald/steel/twisted rings, fire horn,7 uncursed and5 cursed candles, old lamp, lock pick, 7 colored gems. All gems extracted/ sold T12624; remaining contents unchanged. T12629 direct u bag21 items; VENZAR and both puce extracted, one puce sold; no gems left, no wands inserted. T13039 exact coins-only 148 gold pieces put in uncursed bag; $0 outside (not lost). T13258 verified coins-only menu 148 gold withdrawn, loose total303; no gold remains in bag. T14875 actual inventory bag containing 20 items after Q lamp extraction; no current glove or cloak replacement confirmed. T15050 stored triangular amulet (noncursed), ornamental cope, 6 uncursed scrolls KIRJE/LOREM/PRIRUTSENIE/VENZAR/YUM YUM/ZLORFIK, dark potion, 2 puce. T15056 actual bag28 items. No wand/container inserted, keep all open. Old separate bones bag declined due weight, remains on grave. T15058 3 blank scrolls withdrawn (stack); current item count not rechecked. T15135 actual uncursed bag containing27 items. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15459 exact 'You put 1024 gold pieces into the bag.' loose gold0, used stash single item coins only, prior bag uncursed. Stored total1024, withdraw only at safe location away from leprechaun for buying; no currency loss. T17459 actual full inventory identify: bag of holding, uncursed. Prior hypothesis superseded. T18142 exact uncursed bag containing26 items after extracting fire horn. T18203 stashed helmet P, cookie V, 3 blank J + blank l, cursed +2 ring S, cursed towel H. Actual T18204 uncursed bag containing32 items. No wand/container inserted. T18252 exact 2 uncursed KERNOD WEL removed, one unknown BUC remains; T18253 put 2804 gold into bag, loose $0, prior 1010 bag =3814 expected. T18259 actual uncursed bag containing31 items. T18489 actual 29 items. T18566 exact26, P stashed T18568; T18615 inventory exact27."
+      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers. T7168 additionally stored hexagonal amulet, tin, golden potion, murky potion, 2 puce potions, clay/steel/tiger eye rings. Keep emergency lizard/ration, known wands including unknown L, camera, m potion outside. Bag pet-verified noncursed (exact B/U unknown). T7308 dropped filled bag on altar, T7309 exact 'uncursed bag containing 14 items.' No ambiguity remains. Current contents: 3323 gold, former s/k, C, D×3 scrolls, reserve z riding boots, h amulet, w/K/I rings, N tin, q/H/r×2 potions; iron shoes now worn. Wands all outside, lizard/food outside. Do not insert any unknown wand/cancellation/magical container. T7553 extracted all 3323 gold in verified coins-only menu at lawful temple, T7554 donated 3200; bag currently contains no gold, remaining loose 123. Other stored items unchanged. T7617 stored exactly 7 uncursed candles, now 14 items (no gold). T7697 extracted cursed clay ring, now 13 items, 7 invocation candles remain safe. No gold; L cancellation remains outside, never insert. T8087 extracted only hexagonal amulet; 12 items now remain, all other selected items stayed inside after burden prompt q. Confirmed in identify menu. T9489 put 1 uncursed ration, 2 lizard corpses, 2 uncursed earth scrolls in; 15 items verified. T9493 separately put m magenta, G gain level, w clay, y cursed emerald, z green/C orange/q white gems; inventory directly confirms bag22 items. All wands outside, no incompatible objects. Worn r left, J1/d1/D wolfsbane/E1/tripe outside. Chest residual H/I/K retrieved after bag reduction. T9511 exact put M ELBIB YLOH, H YUM YUM, I dark potion and K green gem into bag. Prior22 items, likely26 (possible merge with old scroll/gem; exact count not verified after this). No wand or worn ring in bag. T9724 actual 26 items confirmed; no other contents changed. T9834 put only KIRJE, coral ring, 2 red gems; T9835 direct bag29 items. Kept earth E, worn r, all wands outside. One reserved ration still inside, current exposed ration consumed T9883. T9884 removed exactly one known uncursed food ration (J); inside 28 expected, exact count not rechecked. Tin & two lizards remained; no other bag changes. T10010 took three ring candidates, exact bag25. Identified all with one scroll, all 3 restashed T10012, expected28; no wands. Worn r left unchanged. T10039 stashed J ration and milky b, T10052 removed and sold adornment and searching, T10053 stashed 2 ETAOIN. T10060 actual bag29. All wands outside. T10117 stashed ration w and VERR G, extracted both ETAOIN (merged stack), T10123 exact bag30 before extracting known food J. One unknown ration remains in bag, 2 lizards, tin etc, exact current count29 expected. All wands outside. T10609 actual inventory bag containing 29 items; full take-out menu no weapons, only one food ration, tin and two lizard corpses. Actual ration extracted T10630 after J eaten, bag expected 28 list entries; check again if needed. No independent ammo. T11218 actual inventory bag containing 29 items, no unpaid, all wands outside. Two gain level potions consumed, LOREM and lamp now stored; actual current open inventory verified. T11593 exact 397 gold pieces put in bag, loose gold0; retrieve for legitimate purchases after threat clear. T11880 withdrew 397 gold; bought food (2 rations 120z, tripe 20z, cookie 9z), all paid; 248 gold loose. Both rations, fire horn, lock pick, ZLORFIK, KIRJE and violet gem stashed. No wands inserted. T11921 removed P sustain ability. Actual bag food menu confirms 2 food rations, uncursed tin, 2 lizard corpses. G4/G8 declined burden prompt on extracting one ration and separately one of two KERNOD WEL. Both remain in bag. Exact carrying limit very close; prioritize armor weight savings over further loot. T12032 withdrew exactly one food ration w, one reserve remaining. T12083 stashed exact cursed twisted ring. No wands inserted. T12084 extracted four unknown BUC scrolls M/N/l/H, all altar-confirmed uncursed, carried; T12091 extracted dark I and milky q, I uncursed kept outside, q cursed restashed. No wand inserted. T12152 put five cursed candles in bag separately from original 7 uncursed invocation candles. T12153 removed final food ration w; no full ration remains in bag. T12619 exact bag: riding boots, tin, 2 lizard corpses, ELBIB, blessed GNIK, 2 earth, KIRJE, VENZAR, ZLORFIK, 3 blank scrolls, golden/magenta/cursed milky/murky/2 puce potions, cursed emerald/steel/twisted rings, fire horn,7 uncursed and5 cursed candles, old lamp, lock pick, 7 colored gems. All gems extracted/ sold T12624; remaining contents unchanged. T12629 direct u bag21 items; VENZAR and both puce extracted, one puce sold; no gems left, no wands inserted. T13039 exact coins-only 148 gold pieces put in uncursed bag; $0 outside (not lost). T13258 verified coins-only menu 148 gold withdrawn, loose total303; no gold remains in bag. T14875 actual inventory bag containing 20 items after Q lamp extraction; no current glove or cloak replacement confirmed. T15050 stored triangular amulet (noncursed), ornamental cope, 6 uncursed scrolls KIRJE/LOREM/PRIRUTSENIE/VENZAR/YUM YUM/ZLORFIK, dark potion, 2 puce. T15056 actual bag28 items. No wand/container inserted, keep all open. Old separate bones bag declined due weight, remains on grave. T15058 3 blank scrolls withdrawn (stack); current item count not rechecked. T15135 actual uncursed bag containing27 items. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15459 exact 'You put 1024 gold pieces into the bag.' loose gold0, used stash single item coins only, prior bag uncursed. Stored total1024, withdraw only at safe location away from leprechaun for buying; no currency loss. T17459 actual full inventory identify: bag of holding, uncursed. Prior hypothesis superseded. T18142 exact uncursed bag containing26 items after extracting fire horn. T18203 stashed helmet P, cookie V, 3 blank J + blank l, cursed +2 ring S, cursed towel H. Actual T18204 uncursed bag containing32 items. No wand/container inserted. T18252 exact 2 uncursed KERNOD WEL removed, one unknown BUC remains; T18253 put 2804 gold into bag, loose $0, prior 1010 bag =3814 expected. T18259 actual uncursed bag containing31 items. T18489 actual 29 items. T18566 exact26, P stashed T18568; T18615 inventory exact27. T18645 actual bag had 3814 gold, 12 uncursed candles, 3 food rations, other reserves. T18661 exact 23 items; stashed jumping boots and invisibility ring T18663, expected25. No wand into bag."
     },
     {
       "letter": null,
@@ -942,9 +943,9 @@
       "letter": "L",
       "identity": "cloak of protection",
       "quantity": 1,
-      "buc": "noncursed (blessed remove curse T18496)",
+      "buc": "uncursed",
       "wear": "worn",
-      "notes": " T15050 put in u, exact output; not open inventory. T18495 extracted, T18496 uncurse, T18500 wear exact cloak of protection +2 in inventory, AC−10→−15.",
+      "notes": " T15050 put in u, exact output; not open inventory. T18495 extracted, T18496 uncurse, T18500 wear exact cloak of protection +2 in inventory, AC−10→−15. T18661 exact uncursed fireproof +2 worn.",
       "enchantment": 2
     },
     {
@@ -967,11 +968,11 @@
     },
     {
       "letter": null,
-      "identity": "triangular amulet (unknown type)",
-      "quantity": 1,
-      "buc": "noncursed after blessed remove curse T15035",
-      "wear": "stored in bag u T15050",
-      "notes": " T15050 put in u, exact output; not open inventory."
+      "identity": "amulet of restful sleep",
+      "quantity": 0,
+      "buc": "uncursed",
+      "wear": "dropped D29 armor store x53,10",
+      "notes": " T15050 put in u, exact output; not open inventory. T18661 identified and dropped T18661; never use."
     },
     {
       "letter": "V",
@@ -979,7 +980,8 @@
       "quantity": 1,
       "buc": "blessed",
       "wear": "carried",
-      "notes": " T15059 attempted write known identify on J unlabeled scroll, exact 'Your marker is too dry to write that!' No successful write, exact charges unknown. No repeat until recharge/verified charges. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15216 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. T17237–38 direct storage to free inventory slots. T18487 extracted explicitly uncursed, first charging scroll after T18488 direct blue glow confirms successful first recharge (50+ before use); wrote uncursed identify T18488. Exact ink remaining unknown; never recharge marker again. T18493 holy water dip blue aura; T18494 wrote two blessed remove curse, remaining ink unknown, no repeat recharge."
+      "notes": " T15059 attempted write known identify on J unlabeled scroll, exact 'Your marker is too dry to write that!' No successful write, exact charges unknown. No repeat until recharge/verified charges. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15216 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. T17237–38 direct storage to free inventory slots. T18487 extracted explicitly uncursed, first charging scroll after T18488 direct blue glow confirms successful first recharge (50+ before use); wrote uncursed identify T18488. Exact ink remaining unknown; never recharge marker again. T18493 holy water dip blue aura; T18494 wrote two blessed remove curse, remaining ink unknown, no repeat recharge. T18661 exact (1:16), recharge used. No currently known blank paper.",
+      "charges": 16
     },
     {
       "letter": null,
@@ -1164,12 +1166,12 @@
       "notes": "D21 potion detected at53,16 and retrieved T16495; no holy/unholy inference before BUC. T16512 dip known uncursed y into h exact Interesting, source H2Opotion_dip would change BUC on holy/unholy. Both survived. Formal altar drop/pickup T16569–70 exact uncursed y; merged into y."
     },
     {
-      "letter": "h",
+      "letter": null,
       "identity": "food ration",
       "quantity": 2,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "T16915 actual picked from frost giant loot; not eaten. T17317 second ration exact same letter, not eaten. T17341 exact altar pickup."
+      "wear": "stored in bag u",
+      "notes": "T16915 actual picked from frost giant loot; not eaten. T17317 second ration exact same letter, not eaten. T17341 exact altar pickup. T18645 stashed entire f3."
     },
     {
       "letter": "j",
@@ -1294,38 +1296,38 @@
       "charges": 0
     },
     {
-      "letter": null,
-      "identity": "pair of buckled boots",
+      "letter": "x",
+      "identity": "water walking boots",
       "quantity": 1,
       "buc": "blessed",
       "enchantment": 1,
-      "wear": "stored in bag u",
-      "notes": "T17669 pickup N, T17675 altar blessed, dry wear T17684 AC−12 no Lev/speed message; exact +1 when bagged T17689. Unknown type, not levitation. Not established water walking."
+      "wear": "carried",
+      "notes": "T17669 pickup N, T17675 altar blessed, dry wear T17684 AC−12 no Lev/speed message; exact +1 when bagged T17689. Unknown type, not levitation. Not established water walking. T18661 full identify exact blessed +1 water walking boots. Dry wear/remove tested T18650-52, no Lev; independent water walking backup with C, but not worn currently."
     },
     {
       "letter": null,
-      "identity": "pair of combat boots",
+      "identity": "jumping boots",
       "quantity": 1,
       "buc": "blessed",
       "enchantment": 1,
       "wear": "stored in bag u",
-      "notes": "T17667 pickup K, T17674 altar blessed, dry wear T17680 AC−12 no Lev/speed message; exact +1 when bagged T17689. Unknown type, not levitation. Not established water walking."
+      "notes": "T17667 pickup K, T17674 altar blessed, dry wear T17680 AC−12 no Lev/speed message; exact +1 when bagged T17689. Unknown type, not levitation. Not established water walking. T18661 identify exact blessed +1 jumping boots, dry wear/remove tested and rebagged T18663."
     },
     {
       "letter": null,
       "identity": "scroll of blank paper",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "wear": "stowed in bag; former letter no longer actionable",
-      "notes": "T17729 from D26 large box, exact blank paper; separate stack from J3. T18203 exact moved to u bag of holding. Current letter reset on withdrawal."
+      "wear": "consumed writing identify T18660",
+      "notes": "T17729 from D26 large box, exact blank paper; separate stack from J3. T18203 exact moved to u bag of holding. Current letter reset on withdrawal. Used blessed marker then read T18660–61 full inventory identified."
     },
     {
       "letter": "m",
-      "identity": "cyan potion",
+      "identity": "potion of levitation",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "T17921 D27 x49,5 pickup exact cyan potion, NOT old dagger. Unknown BUC and identity; no blind use."
+      "notes": "T17921 D27 x49,5 pickup exact cyan potion, NOT old dagger. Unknown BUC and identity; no blind use. T18661 identify exact, temporary lev and not independent permanent water-crossing; duration unknown."
     },
     {
       "letter": "f",
@@ -1356,18 +1358,18 @@
       "letter": "J",
       "identity": "helmet",
       "quantity": 1,
-      "buc": "noncursed (blessed remove curse T18496)",
+      "buc": "uncursed",
       "wear": "worn",
-      "notes": "Actual T18159 from lieutenant loot, no blind wear. T18203 exact moved to u bag of holding. Current letter reset on withdrawal. T18495 from bag, T18496 uncurse, worn T18498 AC−9 exact +0 helmet.",
+      "notes": "Actual T18159 from lieutenant loot, no blind wear. T18203 exact moved to u bag of holding. Current letter reset on withdrawal. T18495 from bag, T18496 uncurse, worn T18498 AC−9 exact +0 helmet. T18661 exact uncursed +0 worn.",
       "enchantment": 0
     },
     {
       "letter": "W",
       "identity": "K-ration",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "Actual T18159 from lieutenant loot."
+      "notes": "Actual T18159 from lieutenant loot. T18661 exact uncursed."
     },
     {
       "letter": "l",
@@ -1381,9 +1383,9 @@
       "letter": "H",
       "identity": "C-ration",
       "quantity": 5,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "Actual T18204 inventory. T18520 additional H3 (separate BUC stack, verify menu; prior H2 was same letter prior; exact total unknown until inventory). T18615 actual inventory H5."
+      "notes": "Actual T18204 inventory. T18520 additional H3 (separate BUC stack, verify menu; prior H2 was same letter prior; exact total unknown until inventory). T18615 actual inventory H5. T18661 exactly 5 uncursed."
     },
     {
       "letter": "J",
@@ -1429,27 +1431,28 @@
     {
       "letter": "l",
       "identity": "wand of fire",
-      "buc": "unknown",
+      "buc": "noncursed (fully identified display no cursed label)",
       "quantity": 1,
       "wear": "carried",
-      "charges": null,
-      "notes": "T18516 ogre king zapped fire once, reflected from shield; T18519 killed O, T18520 picked exact l wand of fire from x36,7. No charges/Buc inference, hold outside bag."
+      "charges": 3,
+      "notes": "T18516 ogre king zapped fire once, reflected from shield; T18519 killed O, T18520 picked exact l wand of fire from x36,7. No charges/Buc inference, hold outside bag. T18661 full ID exact (0:3). Can use with known risk and verify effect; preserve at least one charge as anti-slime/engraving resource if useful."
     },
     {
-      "letter": "Z",
+      "letter": null,
       "identity": "dagger",
-      "buc": "unknown",
-      "quantity": 1,
-      "wear": "carried",
-      "notes": "T18520 selective pickup from x36,7. Throw only if safe; never wield before BUC."
+      "buc": "cursed",
+      "quantity": 0,
+      "wear": "dropped D29 armor store x53,10",
+      "notes": "T18520 selective pickup from x36,7. Throw only if safe; never wield before BUC. T18661 full ID, T18662 dropped; never wield.",
+      "enchantment": -1
     },
     {
-      "letter": "n",
-      "identity": "jade ring (unknown identity)",
+      "letter": null,
+      "identity": "ring of invisibility",
       "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried",
-      "notes": "T18556 recovered from dead gray/white dragon tile x55,14 while Blind. No blind equip. T18615 exact jade ring, BUC unknown."
+      "buc": "uncursed",
+      "wear": "stored in bag u",
+      "notes": "T18556 recovered from dead gray/white dragon tile x55,14 while Blind. No blind equip. T18615 exact jade ring, BUC unknown. T18661 identified, stashed T18663."
     }
   ],
   "identified_items": [
@@ -1897,7 +1900,8 @@
     "T18406–18486: NE tower locked refuge healed132. Opened doorway, fast ogre king killed three Excalibur blows T18416 (initial132→117), then 12 soldiers/1 lieutenant + giant ant defeated with controlled single actions, regen and free action rings active; HP recovered132. Exact T18465 ate J K-ration, hunger clear. North corridor x15..63,y7 traversed west, throne north door x40,8 OPEN, many soldiers still inside; flanking avoided by east retreat/lure. NW tower x10..14,y6–7, door x15,7 locked with key T18483. Actual guaranteed Castle chest at x12,6 on burnt 'Elbereth' plus scare scroll, opened and sole short wand b retrieved T18486. NE chest absent. No wish used yet.",
     "T18500–18542: NW tower unlocked again, sergeant read teleport scroll and disappeared (NOT killed). O king cast fire reflected, killed T18519 x36,7 in two hits; looted actual fire wand, dagger, C-rations3. North corridor x15..40 clear, re-entered throne via x40,8. Farlook D55,9 white, D55,10 blue, D55,14 gray, D55,15 white; no red. H peaceful stone giant and N peaceful golden naga not attacked. Ice troll killed T18527 then revived T18532; one soldier killed T18528. Multiple soldiers poured into throne from west; east secret door x46,12 discovered T18533 with C Lev right active, Y left retained, S off AC−13. Key unlocked T18533, opened T18534, passed x47,12 and exact west door x46,12 closed and locked T18537. Traversed traps x48,12 and x52,12 actual 'A trap door opens up under you! You don't fall in.' Lev active, HP132 intact. Current x55,12 both hidden doors x55,11 and x55,13 found T18542. Next east trap x56,12 source. Dragon alcoves north/south behind locked doors; no direct current enemies in corridor. South gray/white one narrow entrance, target first if necessary; MR/reflection and cold intrinsic, AC−13, camera valid, escape west locked door/known corridor and no water. Do not remove Lev on trapdoor or when uncertain.",
     "Castle D29 south gray and white dragon both killed. x55,13 northern alcove entry closed and locked T18552, x55,14 dry with corpses; x54,15 west store door unlocked, opened, entered and closed/locked from x53,15 T18566. West store x47..53 y14..15 full of food; east door x56,15 remains locked; blue and white dragons last x60..64 y12 corridor (telepathy while Blind). Earth elemental phased through western store's closed door, killed T18565, no other adjacent foe.",
-    "Castle south alcove x55,y14–15: north door x55,13 re-locked T18590; west x54,15 pantry full of food, locked T18594, current x53,15 on remaining slime mold, all visible room safe. East door x56,15 now open; x57..63 y14..15 weapons stock, not looted because already +5 Excalibur. Blue + white dragons alive (blue one hit T18588, both last east of junction x55,12). North store doors not opened. D29 trapdoor corridor exact x48,52,56,60,63 y12, C required if moving horizontally. x55,12 dry confirmed. No level transition."
+    "Castle south alcove x55,y14–15: north door x55,13 re-locked T18590; west x54,15 pantry full of food, locked T18594, current x53,15 on remaining slime mold, all visible room safe. East door x56,15 now open; x57..63 y14..15 weapons stock, not looted because already +5 Excalibur. Blue + white dragons alive (blue one hit T18588, both last east of junction x55,12). North store doors not opened. D29 trapdoor corridor exact x48,52,56,60,63 y12, C required if moving horizontally. x55,12 dry confirmed. No level transition.",
+    "T18627 killed remaining white dragon from south x55,13 while Blind and AC−15 with 5 hits, HP minimum130. x55,11 north passage is open/no door (key 'This doorway has no door'), north Niche x55,9–10 reached via verified dry vertical x55,12 only, no trap. NW armor store x47..53 y9..10 secret x54,9 unlocked and entered, closed and locked T18634. Peaceful gnomish wizard shared room; not attacked. Current x53,10 locked dry armor storeroom. Most armor mundane; dropped redundant buckled boots, kicking boots/restful sleep/cursed dagger. Blue dragon alive west corridor last x48/49 y12; no other dragon seen. NE gem door x56,9 not yet discovered."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2004,7 +2008,7 @@
     "Current T18615 one blessed A remove curse, y1 holy water; b wishing(1:1), F digging(0:1) cannot assume Castle walls/floor usable; K empty fire horn tonal fear conditional, M extra healing, I unicorn horn, v camera(0:70). C Lev carried; castle no teleport. Double locked retreat x54,15 pantry and x55,13 south access verified. Wallpassing earth elemental can penetrate doors; stay observant. No potion/last wish used this episode."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Resume r only on original EU Ensslin launcher; verify D29 x53,15 T18615 HP132 AC−15 Y/S, no status. G2: blue/white dragons alive east of x55,12; do NOT repeat frontal melee at passage. Consider ranged fire (l unknown charge) from verified clear line with dual reflection, camera from sighted alcove or bypass straight north if safe; proactive blindfold prevents new flashblind per source/test, but must remove behind cover for camera. Keep free action unless specific justification, wear C before hazardous corridor, no forced water crossing. Secure north stores armor/gems and then plan safe quest XP/return with oilskin and independent water-crossing protection before Gehennom.",
+  "next_action": "Assess NE gem store only if safe (current x53,10 north armor room locked, blue dragon remains; use blindfold x55 and dry vertical route). x water walking boots plus C Lev and T oilskin are newly confirmed independent crossing kit; plan source-verified Medusa return once Castle secured; do not remove gear over water. l fire wand 3 known charges ready for blue or anti-slime; use verified line and preserve at least one if possible. Quest requires XL14; current XP36664, determine safe gain strategy after Castle, preserve last wish for most critical gap.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4658,6 +4662,12 @@
       "observed_at": "2026-12-25T23:32:04.749Z",
       "turn": 18615,
       "summary": "Recovery: exact original EU Ensslin launcher r [nh367-hdf] restored NetHack 3.6.7-1; dwarven Valkyrie lawful D29 x53,15 T18615 HP132/132 XL12/36118 AC−15, no statuses, no adjacent visible hostile, same pantry locked door. Runtime c1e0d91 CI51864080769 success; all 12 approved control files confirmed exact main SHA."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T23:39:26.473Z",
+      "turn": 18663,
+      "summary": "G2/G7 controlled new tactic: north/south dry x55 vertical path with S protection AC−15 retained instead of C Lev, blindfold s against flashes, no horizontal trap corridor traversal. Waited in south single-lane then killed white north with minimum HP130. Blue distant west; bypassed to north, x55,11 door absent, discovered west store door and locked from inside. Peaceful gnomish wizard identified exact. Full armor room inspected; duplicate new q boot discarded after bag showed already blessed buckled. G4 safe equipment tests and known identify written with blessed V on last blank q. Read nonconfused, exact full inventory identifies x blessed +1 water walking boots, P blessed +1 jumping boots, f uncursed +0 kicking boots, m uncursed potion levitation, n uncursed invisibility, w uncursed restful sleep, l fire wand 0:3, V marker1:16, J uncursed and L uncursed fireproof. Restored O speed boots, AC−15, dropped w/Z/f; rebagged P/n, unencumbered full HP. No wish spent. Critical water mobility capability improved."
     }
   ],
   "model_metadata": {
