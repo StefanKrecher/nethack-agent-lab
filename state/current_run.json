@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1469,
+  "sequence": 1470,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T18:41:46.673Z",
-  "checkpointed_at": "2026-12-25T18:41:46.673Z",
-  "base_revision": "73ab096c856401ab678884458e6e370155de06cc",
+  "observed_at": "2026-12-25T18:43:07.314Z",
+  "checkpointed_at": "2026-12-25T18:43:07.314Z",
+  "base_revision": "65f50630fc596b605ec00a1de407cbc3e520cab7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 25,
+    "dungeon_level": 24,
     "max_dungeon_level": 25,
     "turn": 17348,
-    "x": 6,
-    "y": 11
+    "x": 15,
+    "y": 6
   },
   "stats": {
     "hp": 132,
@@ -1616,7 +1616,8 @@
     "D24 fixed scare-monster scroll floor ward on x36,5 from T17297; exact giant spider fled and no damage. P2 W m on floor x33..35,5 (recover with actual pickup menus); two blessed arrows fired, recover available. Nurse last telepathy roughly x28,3, not engaged.",
     "D24 NW room fully revealed x22..28 y3..5, hostile nurse killed31,4 with no corpse. 25,4 combat boots and red gem left; 25,3 buckled boots left, ration taken. 24,4 spider web triggered torn immediately St25, scroll KERNOD WEL retrieved/stashed. 25,5 PRIRUTSENIE retrieved. West exit x22,5 through corridor x21..17,5→16,6→room x12..15 y4..6. Native down15,6 visible, VENZAR BORGAVVE x13,6 taken and $57 x14,5. D24 x14,4 actual chaotic altar Loki with chest on tile; new unknown ring15,4. Need BUC safe (not pray/sacrifice), chest untrap before unlock/open; currently C off, dry. D24 ward x36,5 still left, not carried; safe fallback. Spider corpse33,5 left. No PR yet.",
     "D24 Loki altar14,4 actual falling rock trap revealed on west adjacent13,4, do not step; chest unlocked after 10 no-traps independent checks, opened no damage, milky potion blue/orange gems left. Cursed shuriken 8 and cursed PRIRUTSENIE left altar, no carrying. Ring15,4 uncursed ruby S recovered.",
-    "D25 native arrival x6,11 from D24 down15,6. Dark floor around up stair, food glyph7,10. H x4,7 confirmed peaceful titan; g x4,16 confirmed hostile gremlin. No revealed water, level layout unknown; G7 not passed for water crossing or special level. Immediate native up available at current position. Keep distance gremlin (intrinsic theft at night; source-specific), no aggression titan."
+    "D25 native arrival x6,11 from D24 down15,6. Dark floor around up stair, food glyph7,10. H x4,7 confirmed peaceful titan; g x4,16 confirmed hostile gremlin. No revealed water, level layout unknown; G7 not passed for water crossing or special level. Immediate native up available at current position. Keep distance gremlin (intrinsic theft at night; source-specific), no aggression titan.",
+    "D25 positively identified Medusa-2 from exact public 3.6.7_Released dat/medusa.des: up local4,9 matches actual x6,11; titan local2,5 actual4,7 peaceful; gremlin local2,14 actual4,16; dark left starting tower. Offset +2,+2. Source noteleport; electric eel cluster local10–11,13–15; jellyfish local1,1/0,8/4,19; magic trap local3,12 -> x5,14; east Medusa tower down/Perseus local68,10 (actual expected70,12, not observed), cobras/stone golems, angel, locked door. Source topology only, do not claim hidden current contents. Actual ':' confirmed up, immediate < returned to D24 down15,6 HP132, no follower. G7 crossing FAIL pending PR, route and independent recovery/control. D24 safe staging altar14,4."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1719,7 +1720,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D25 native up x6,11, dark floor, peaceful titan x4,7 and gremlin x4,16. Full132. G7 unknown layout; no water crossing/advance until source/actual geometry. Confirm native stair, avoid hostile gremlin adjacency (intrinsic theft). Need controlled illumination: V light scroll stored BUC unknown, may BUC on D24 altar if returning, or use safe object/telepathy; source-check. Food glyph7,10. No attack peaceful titan.",
+  "next_action": "D24 down15,6 T17348, safe return. D25 Medusa-2 verified; no crossing until G7 planned. Need PR, verified light for unlit start, relevant source for water/eel drowning and oilskin, cobra poison/blindness, gremlin, independent control & return. BUC light on Loki altar14,4, do not pray there. Use food/gear without unnecessary hazards. No further optional Medusa entry before readiness; consider earlier safe levels and identification.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4049,6 +4050,12 @@
       "observed_at": "2026-12-25T18:41:46.673Z",
       "turn": 17348,
       "summary": "G3 bounded > from exact D24 down15,6 (full132, MR/refl, AC−11, Pw22, 2 rations, C Lev available, no nearby hostile telepathy), arrival D25 dark ordinary floor, no damage/HP change/adjacent threat. Screenshot hero x6,11 (pixel66/216); H x4,7 exact farlook peaceful titan; g x4,16 exact hostile gremlin. No actual water/Medusa verified, G7 remains gate. Native up on current square. No moves after arrival."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T18:43:07.314Z",
+      "turn": 17348,
+      "summary": "G7 assessment: official 3.6.7 dat/medusa.des medusa-2 fixed up (4,9), titan (2,5), gremlin (2,14), left room unlit, exact 2-cell offset from 3 actual observed glyphs. This is Medusa-2, not ordinary level. Medusa not yet seen/dead; no water crossed. Actual ':' confirmed native up and < returned to D24 down15,6, HP132/132, no visible follower. Source gremlin intrinsic theft only if night() <6 or >21 local server, timezone not verified, avoid melee when possible."
     }
   ],
   "model_metadata": {
