@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1454,
+  "sequence": 1455,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T17:18:15.433Z",
-  "checkpointed_at": "2026-12-25T17:18:15.433Z",
-  "base_revision": "c44a4a2e075e6cc6d5c35ad7106552c9716fc351",
+  "observed_at": "2026-12-25T17:19:12.784Z",
+  "checkpointed_at": "2026-12-25T17:19:12.784Z",
+  "base_revision": "de01178fc59a9b297b295e45d34d4a7035109e45",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 23,
     "max_dungeon_level": 23,
-    "turn": 16961,
+    "turn": 16963,
     "x": 62,
     "y": 6
   },
@@ -1538,7 +1538,8 @@
     "D22 T16885 west and central-south exploration: safe route from up35,4 via closed west door26,4 now OPEN, 25,4→25,5→24,6→22,6→21,5→19,5. NW room x15–18 y5–9 boulder16,6 not touched, north hidden door18,4 now revealed CLOSED. West room loop via west passage13,7 then south13,12→12,13→9,13→7,13 (door open)→x4–6 room with fountain4,10. South exit6,16→6,17→14,17→14,15→15,14→17,15→18,16→19,16 door open→south room x20–22 y16–18. Gold31+222, orcish chain mail21,18 left, no other exit found yet. Separate east branch45,6→42,7→42,9→40,11→40,15 connects mapped southern route, no down. SE discovered hidden passage54,14→55,14 near zoo; retreated; no entry. Coordinates based on retained D22 up35,4 and visible map anchor.",
     "D22 T16894 via NW room north hidden locked door18,4 unlocked key i and opened. T16896 first step onto apparent corridor18,3 unexpected 'A trap door opens up under you!--More--', no further action until prompt acknowledged. Actual D23 T16897 dark ordinary-looking small revealed room near x45,3, full132 HP, no visible nearby monster or pool. D22 trapdoor18,3 now known; bypass via C levitation when appropriate, safe upper stair35,4 still known. D23 up/down unknown.",
     "D23 T16942 dark room approx x37..45 y3–6; from arrival45,3 west to43,3→42,4→37,4; south37,6 then east44,6→44,7 door→44,8 corridor. East to47,8 frost giant threw boulder missed, one P then two expert sword hits killed, no damage. Corpse48,8 eaten T16915–39 (source 750 nutrition, satiated), boulder47,8 and earlier41,8; gems48,8 left. P recovered49,8. Corridor east50,8 and50,7 visible. Q lamp exhausted. No stairs yet.",
-    "D23 T16961: from49,8 east50,8→50,7..4→51,4 open doorway→52,4→52,5 large box (10 independent negative #untrap checks; key unlock succeeded, loot $150 and S YUM YUM). Room east x52..64 y4..6+; east54..62,5 then south62,6 actual ':' 'There is a staircase up here.' Safe route mapped from prior room via southern corridor44,8; boulder47,8 avoid by alternate east loop. Up62,6 verified; can now restore D22 stair counterpart and safe return route."
+    "D23 T16961: from49,8 east50,8→50,7..4→51,4 open doorway→52,4→52,5 large box (10 independent negative #untrap checks; key unlock succeeded, loot $150 and S YUM YUM). Room east x52..64 y4..6+; east54..62,5 then south62,6 actual ':' 'There is a staircase up here.' Safe route mapped from prior room via southern corridor44,8; boulder47,8 avoid by alternate east loop. Up62,6 verified; can now restore D22 stair counterpart and safe return route.",
+    "D23 up62,6 native < T16961→D22 T16962 actual down x60,16 in **David's treasure zoo**; exact welcome message, rust monster polymorphed to gecko, dense adjacent Q/q/&/M/:/a/B/i/u/o/C group. Character remained full132. Immediately native > from same tile, confirmed D23 up62,6 T16963, no follower visible, no damage. Return route through D22 zoo cannot be considered safe yet, must plan staged crowd control or alternative legitimate route. D22 down actual x60,16 (map anchored D22 up35,4)."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1618,7 +1619,8 @@
     "D22 may be Medusa (3.6.7 dungeon.def Medusa range21–28); G7 readiness not met without water crossing, poison and confirmed independent escape. Do not descend blindly from54,16. Prayer verified safe T16501, must check later actions do not alter alignment/luck; do not use frivolously.",
     "NEW D22 purple worm west of closed door26,4, last telepathy25,9, digest instadeath if engulfed; no voluntary engagement. Dense SE group x55..63 y17–18 includes succubus/invisible stalker; avoid. Polymorph trap50,4 triggered safely thanks GDSM MR, do not rely on blind repeat; avoid tile if possible.",
     "NEW D23 involuntary arrival via hidden trapdoor D22 18,3; uncertain route back and layout (ordinary dark local room, not proved entire level). Begin G7/G3 recovery: identify exact safe terrain and up stair, avoid unexplored hostile or aquatic area, no voluntary deeper transition before route verified.",
-    "D23 large box trap source 3.6.7 trap.c 4514–57 detection on XL12 true-trapped box 10/19 per check, failure conditional (9/19)^10 ~0.00057 after 10 negative checks, not guarantee. Did not disarm; would avoid if found. Unlocked and opened without incident. Unknown poison resistance remains."
+    "D23 large box trap source 3.6.7 trap.c 4514–57 detection on XL12 true-trapped box 10/19 per check, failure conditional (9/19)^10 ~0.00057 after 10 negative checks, not guarantee. Did not disarm; would avoid if found. Unlocked and opened without incident. Unknown poison resistance remains.",
+    "D22 native down60,16 lies inside David's treasure zoo entirely exposed to dense mixed monsters, nearby succubus and ants (poison unconfirmed), M/Q, shapeshifter event rust monster to gecko. G4/G8 no voluntary repetition or close melee. Native D23 up is verified but not an unrestricted safe return. Seek crowd control, PR and illumination before clearing; source validate scare scroll/Elbereth exceptions and stairs following. Preserve D23 escape where feasible."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -1636,7 +1638,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D23 up62,6 T16961 132/132, AC−11, Pw22, XL12 XP24105, $764, satiated, food ration reserve. Native < to D22 verified counterpart, inspect immediate terrain/monsters, reconstruct D22 down route then return only if safe. If D22 down near dangerous SE group or purple worm, prioritise stair safety and retreat; no new descent beyond D23.",
+  "next_action": "D23 up62,6 T16963 full132, AC−11, Pw22, $764, satiated, food ration h. D22 down60,16 is inside dense David's treasure zoo; G4 immediately returned without damage. Do not retry until evidence-backed crowd-control plan. Explore D23 safe dry ordinary routes for resources/PR, XP14 and ID; no descent into known Medusa/water without G7. Need safe way back to D22 before later Quest/ascent.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3876,6 +3878,12 @@
       "observed_at": "2026-12-25T17:18:15.433Z",
       "turn": 16961,
       "summary": "D23 large box52,5 10 uncertain independent trap checks exact no traps, locked then key unlocked, no damage, $150 and unknown YUM YUM S taken. T16961 discovered stair62,6: exact ':' 'There is a staircase up here.' HP132 throughout, now $764, satiated. D23 safe return mechanism restored."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T17:19:12.784Z",
+      "turn": 16963,
+      "summary": "G4/G8: native < from D23 up62,6 led to D22 zoo down60,16 and exact 'Welcome to David's treasure zoo! The rust monster turns into a gecko!' Group adjacent. Immediate native > restored D23 up62,6, HP132/Pw22, no visible follower. Both transition prompts verified. No zoo entry beyond native arrival."
     }
   ],
   "model_metadata": {
