@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1298,
+  "sequence": 1299,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T06:13:44.159Z",
-  "checkpointed_at": "2026-12-25T06:13:44.159Z",
-  "base_revision": "5fd67f789a8a374defa124a89697f0fe5878bef3",
+  "observed_at": "2026-12-25T06:16:07.725Z",
+  "checkpointed_at": "2026-12-25T06:16:07.725Z",
+  "base_revision": "8a6eb8aace95174af7247ba53b4ac6dd03f7592c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 17,
-    "turn": 11985,
-    "x": 66,
-    "y": 11
+    "turn": 12009,
+    "x": 70,
+    "y": 8
   },
   "stats": {
     "hp": 124,
     "hp_max": 124,
     "power": 21,
     "power_max": 21,
-    "ac": -8,
+    "ac": -7,
     "xl": 11,
     "hunger": "normal",
     "encumbrance": "burdened",
@@ -55,7 +55,8 @@
     "T7554 donated 3200 zorkmids to peaceful coaligned priest of Tyr in Grotto Town; divine intrinsic protection granted, displayed AC−6→−8 with unchanged worn gear. Official 3.6.7 priest.c threshold XL×400 to <XL×600; first donation adds 2–4 AC, actual +2. This is not magic resistance/reflection.",
     "Extrinsic reflection from uncursed amulet of reflection o: identify T8087 and actual 'being worn' T8088. Protects against reflecting rays and Medusa gaze when worn; does not establish MR or other intrinsic resistances.",
     "Extrinsic shock resistance: T9491 direct identify black onyx as uncursed ring of shock resistance, T9492 worn left hand. Confirmed ring only, not intrinsic.",
-    "T10108–09 blindfold mechanically verified removable and telepathy works with Blind; actual farlook E invisible stalker54,5, small mimic8,6/large mimic9,6, rothe68,7, no nearby hostile. Blindfold s noncursed now proven via successful removal. Use briefly from safe positions to assess intelligent monsters; not mindless monsters or traps."
+    "T10108–09 blindfold mechanically verified removable and telepathy works with Blind; actual farlook E invisible stalker54,5, small mimic8,6/large mimic9,6, rothe68,7, no nearby hostile. Blindfold s noncursed now proven via successful removal. Use briefly from safe positions to assess intelligent monsters; not mindless monsters or traps.",
+    "T12009 actual +0 dwarvish mithril-coat h worn, noncursed from isolated voluntary pet step, +0 mummy wrapping B re-worn, AC−7. NetHack 3.6.7 objects.c mithril AC6 MC2 weight150, old plate AC7 MC2 weight450. Both armor types MC2; coat lighter and rust-resistant material. +0 plate g carried but not worn; sell to clear burden."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -83,8 +84,8 @@
       "enchantment": 0,
       "buc": "uncursed",
       "quantity": 1,
-      "wear": "worn",
-      "notes": "Actual remove T1149, altar drop/pickup T1150–1151 verified uncursed +0 plate mail, re-wore T1156 AC−4."
+      "wear": "carried, no longer worn",
+      "notes": "Actual remove T1149, altar drop/pickup T1150–1151 verified uncursed +0 plate mail, re-wore T1156 AC−4. T12006 finish taking off mail; T12009 inventory confirms carried only. Sell for cash and capacity after successful replacement verified."
     },
     {
       "letter": "i",
@@ -658,9 +659,10 @@
       "letter": "h",
       "identity": "dwarvish mithril-coat",
       "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried",
-      "notes": "T11983 farlook and on-square quote 320. T11985 purchased with ordinary in-game gold, exact 'You bought a dwarvish mithril-coat for 320 gold pieces.' No debt, remaining $53; temporary Burdened (not Stressed). Source objects.c 3.6.7 AC6, MC2, weight150 vs plate AC7 MC2 weight450. Must establish BUC before wearing; use voluntary verified pet step or lawful altar. Do not remove plate until safe."
+      "buc": "noncursed (voluntary pet step; blessing vs uncursed unknown)",
+      "wear": "worn",
+      "notes": "T11983 farlook and on-square quote 320. T11985 purchased with ordinary in-game gold, exact 'You bought a dwarvish mithril-coat for 320 gold pieces.' No debt, remaining $53; temporary Burdened (not Stressed). Source objects.c 3.6.7 AC6, MC2, weight150 vs plate AC7 MC2 weight450. Must establish BUC before wearing; use voluntary verified pet step or lawful altar. Do not remove plate until safe. T11994 dropped alone at clean public tile70,8, T11997 voluntary tame housecat stepped onto exact coat after approach with no reluctance or teleport; farlook confirms tame. Recovered h T11999. T12001 mummy wrapping removed, plate off T12006, donned h T12007 AC−7, wrapping re-worn T12009. Actual inventory h +0 dwarvish mithril-coat being worn, g +0 uncursed plate no longer worn, B +0 mummy wrapping worn. No injury; burden persists because old armor still carried.",
+      "enchantment": 0
     }
   ],
   "identified_items": [
@@ -958,7 +960,7 @@
     "New e scare monster scroll (T11457 successful pickup implies noncursed per 3.6.7 pickup.c). Conditional defensive floor ward, verify applicability; unlike permanent engraved Elbereth, cannot assume safe reuse/pickup. Keep accessible; no teleportation capability confirmed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Lucrezia general store player66,11 T11985 full124 HP, Burdened, $53, new paid mithril-coat h not worn, actual plate g still worn. No debt. Exit via free x66,10→67,10→68,10→68,9 or safe alternative, avoid shopkeeper and cat. Prefer test h via voluntary tame housecat step on exact isolated clean public square (no shop billing; no forced teleport onto item), retrieve and verify; if noncursed and safe locale, remove wrapping then old plate, wear new coat, rewear wrapping; record actual AC and capacity, keep plate until successful. Otherwise bring to Tyr altar. Never blindly wear. No prayer or ray; avoid pet/watches. Sell old plate only after successful replacement.",
+  "next_action": "Player70,8 public corridor near Lucrezia general store T12009, h +0 dwarvish mithril-coat worn and B wrapping worn, actual AC−7, HP124, burdened from carrying old plate g. Sell old plate g to Lucrezia (expected ~300z but verify) from shop interior, no trading unknown items. After sale verify unburdened and available gold; seek light source/tool shop, carry emergency ration outside, unknown IDs, healing/MR/poison prep, forward progress. Do not recover pet-carried sold goods; no fire rays. Cat near72,8, verified tame. Avoid peaceful G/watch. No prayer.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2262,6 +2264,12 @@
       "observed_at": "2026-12-25T06:13:44.159Z",
       "turn": 11985,
       "summary": "Connection closed unexpectedly after CP1297, no input attempted. Same original Hardfought EU browser launcher c connect, regular authorized login, direct exact 'Logged in as: Ensslin' and r Resume last save nh367-hdf. Restored version3.6.7-1 and welcome back dwarven Valkyrie, exact same T11985 x66,11 HP124, AC−8, XP10344, $53 Burdened. Inventory confirms h dwarvish mithril-coat without unpaid and g +0 uncursed plate still worn. No game turn executed during recovery. Exact trusted control files SHA reread unchanged; runtime HEAD CP1297 and success CI reverified. Continue safe paid armor logistics."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T06:16:07.725Z",
+      "turn": 12009,
+      "summary": "Shop safely exited after paid purchase, no debt. Clean public tile70,8 colon no objects, nearby G farlook peaceful gnomish wizard. Dropped h alone T11994, unencumbered; stepped71,8, cat voluntarily moved onto exact armor70,8 T11997 with no reluctance, separately farlook tame housecat. No forced teleport during test. Swapped and recovered h T11999 with temporary burden. T12001 removed wrapping; T12006 removed plate, AC−1; T12007 donned h, AC−7; T12009 wrapping re-worn. Exact inventory confirms h +0 dwarvish mithril-coat worn, g uncursed +0 plate mail not worn, B +0 mummy wrapping worn, Excalibur still active. HP124 throughout, $53, Burdened because old plate carried. G4/G6 pass via same-item voluntary BUC test and safe isolated locale; no prayer, no harmful item."
     }
   ],
   "model_metadata": {
