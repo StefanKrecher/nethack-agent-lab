@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1303,
+  "sequence": 1304,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T06:27:19.868Z",
-  "checkpointed_at": "2026-12-25T06:27:19.868Z",
-  "base_revision": "fb0648f0248ff42a341b8914d0296e08ab01fd22",
+  "observed_at": "2026-12-25T06:34:10.572Z",
+  "checkpointed_at": "2026-12-25T06:34:10.572Z",
+  "base_revision": "c855811b048a68c87fa1b1d580010eac0c470719",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 17,
-    "turn": 12097,
-    "x": 33,
-    "y": 5
+    "turn": 12126,
+    "x": 29,
+    "y": 18
   },
   "stats": {
     "hp": 124,
@@ -33,7 +33,7 @@
     "xl": 11,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 153,
+    "gold": 70,
     "wisdom": 11,
     "strength": 18,
     "dexterity": 15,
@@ -665,12 +665,12 @@
       "enchantment": 0
     },
     {
-      "letter": "w",
+      "letter": null,
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown (ordinary paid supplies)",
-      "wear": "carried",
-      "notes": "T12032 removed exactly one of two paid rations; no burden."
+      "wear": "consumed",
+      "notes": "T12032 removed exactly one of two paid rations; no burden. T12114 Hungry at Izchak entrance, ate T12120 'You finish eating the food ration.' normal hunger restored, one reserve ration remains in bag."
     },
     {
       "letter": null,
@@ -679,6 +679,22 @@
       "buc": "cursed",
       "wear": "stored in bag u",
       "notes": "Lucrezia general store T12022/23 purchased for200 and paid. Source objects.c/shk.c probable base150 incl poison resistance, strength/stats, cold, shock, aggravation, see invisible, invisibility; exact appearance randomized, no identity inferred. Never blind wear; BUC and formal ID first. No additional potion (dark green200) bought. T12082 lawful Tyr altar exact black flash, T12083 pickup 'g - a cursed twisted ring.' Stashed T12083. Do not wear or uncurse blindly, identify first."
+    },
+    {
+      "letter": "g",
+      "identity": "lamp (new purchase)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Izchak lighting store at x29,20 actual for sale18, bought and paid T12123. Likely ordinary oil lamp by price base10 + surcharge, not exact flashlight/magic ID; BUC before use, check actual lighting and fuel. Separate from old empty lamp in bag."
+    },
+    {
+      "letter": "q",
+      "identity": "candles (new purchase)",
+      "quantity": 5,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Izchak x29,18 stack5 priced65 total, picked and paid T12126, $70 remains. Unknown exact wax/tallow/Buc; reserve for disposable mine lighting after BUC, separate from 7 invocation candles in bag. Never light entire stack indiscriminately."
     }
   ],
   "identified_items": [
@@ -932,7 +948,8 @@
     "Mines D4 T11813–20: safe known west route18,9→17,9→17,8→16,8→14,8→13,9 avoiding ^14,7; distant h and G not engaged; colon down12,10 and >. Actual existing Mines D5 x34,10 T11820 HP124 Pw21 XP10323, $0 loose, G x44,8 distant, no adjacent foe. Known trap31,10 and spike pit53,6, rust trap53,15; known down52,14 to Minetown. Do not mix with main D5.",
     "Mines D5 T11820–33 safe route34,10→36,10→37,9→43,10→46,13→51,13→52,14; two distant G exact peaceful gnome, no aggression, third distant G not contacted. Avoided rust trap53,15 and spike pit53,6. Colon actual down and >. Existing Minetown (Grotto Town minetn-5) D6 x3,2 T11833, full124/124 Pw21 XP10323, $0 loose, no adjacent hostile. Known east/general store, temple Tyr33,4, western source food shop not yet visited. Need light (previous lamp fuel empty; tool shop lantern/tin opener) and food, use source map and live observations.",
     "Minetown new housecat f33,10 T11941, direct farlook plain housecat; threw paid tripe y south T11942 (direction prompt observed), farlook afterward 'a cat or other feline (tame housecat)' at33,10. New pet, distinct from unresolved D10 housecat. No HP change. No fire rays with pet anywhere in possible rebound path.",
-    "T11943–11980 Minetown temple to general store via known south/east corridor; all watchmen/G farlook peaceful. At x41,15 cat attempted to attack peaceful watchman ('The housecat misses the watchman.'); magic whistle relocated it within safe area, then x43,9 whistle again pulled it beside player, and x67,8 whistle + farlook confirmed new tame housecat still alive. Avoid pet/watch contact and any fire rays. Lucrezia exact shop entry x68,9; actual player x67,10 on sales; sold sustain ability P for50 then one earth E for75, $373; two remaining in bag. Actual coat x66,11 price320, picked and paid entirely, $53 loose, Burdened, HP124, AC−8 old plate still worn. Cat at67,10 last, shopkeeper68,10."
+    "T11943–11980 Minetown temple to general store via known south/east corridor; all watchmen/G farlook peaceful. At x41,15 cat attempted to attack peaceful watchman ('The housecat misses the watchman.'); magic whistle relocated it within safe area, then x43,9 whistle again pulled it beside player, and x67,8 whistle + farlook confirmed new tame housecat still alive. Avoid pet/watch contact and any fire rays. Lucrezia exact shop entry x68,9; actual player x67,10 on sales; sold sustain ability P for50 then one earth E for75, $373; two remaining in bag. Actual coat x66,11 price320, picked and paid entirely, $53 loose, Burdened, HP124, AC−8 old plate still worn. Cat at67,10 last, shopkeeper68,10.",
+    "Minetown source 3.6.7 dat/mines.des minetn-5 confirms candle shop region (25,17)-(28,19) offset(+2,+1), door26,19 actual. T12099–12113 route from Tyr temple south via33,9→32,10→31,11→30,12→31,13→32,14→33,15→32,16 west25,17→25,18→25,19; no injury, pet whistle and verified tame swap. T12113 farlook door26,19 open. Izchak lighting store entered T12114, Hungry, w ration eaten T12120, normal. Source-verified shop goods: 5 candles29,18 price65, lamp29,20 price18, other candle stacks30,19 and28/30,20. Purchased/paid g lamp18 and q5 candles65, $70, no debt. Cat present in shop last30,20. Player29,18 T12126, full124 HP. Shopkeeper27,19, peaceful."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -977,7 +994,7 @@
     "New e scare monster scroll (T11457 successful pickup implies noncursed per 3.6.7 pickup.c). Conditional defensive floor ward, verify applicability; unlike permanent engraved Elbereth, cannot assume safe reuse/pickup. Keep accessible; no teleportation capability confirmed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Resume only existing Ensslin nh367-hdf save from verified launcher r. Actual T12097 lawful Tyr temple x33,5 full124 AC−7, +0 mithril, unencumbered, $153, w emergency ration and one reserve. Tame housecat confirmed alive. G2/G7 blocked Yelpur hardware water nymph62,16, seek alternate SW tool shop x26,19 after mapping and hazard check; if unsuitable continue planned preparation toward deeper progress. Six new BUC results: M ELBIB/N KIRJE/l LOREM/H YUM YUM/I dark uncursed carried; cursed milky q and twisted ring g stored. Do not wear/read/drink until actual identity and proper use established. Seek identify scroll TEMOV (current-run known label), poison/MR, healing and escape. Avoid rays with pet, no prayer until eligible. Native save verified.",
+  "next_action": "Izchak lighting store player29,18 T12126 full124 AC−7, $70, normal hunger, no debt. New g lamp and q5 candles paid but BUC unknown. Leave peacefully via29,19→28,19→27,19→26,19 (m-prefix if needed), secure cat, return lawful altar to BUC. One remaining ration in bag; extract for emergency. Keep seven invocation candles unspent, separate. Check lamp lighting only after BUC, extinguish promptly if light unnecessary. Advance strategically after logistics; need poison/MR, healing and escape. Avoid Yelpur nymph and needless repeat shop detours.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2311,6 +2328,12 @@
       "observed_at": "2026-12-25T06:27:19.868Z",
       "turn": 12097,
       "summary": "At Tyr lawful altar T12084–90 obtained four formerly unknown BUC scrolls, individually drop/pickup exact M uncursed ELBIB YLOH, N uncursed KIRJE, l uncursed LOREM IPSUM, H uncursed YUM YUM. T12091–95 extracted dark I and milky q, exact uncursed dark and cursed milky (black flash), q restashed T12096. No blind use. HP124 AC−7 unchanged, unencumbered. New tame housecat visible at35,3 T12096, priest34,3 peaceful. Stepped to x33,5 T12097, stats T12097 D6 $153 HP124/124 Pw21/21 AC−7 XL11 XP10344 normal hunger/unencumbered. Shift-S exact 'Really save? [yn] (n)', y; launcher verified same account Ensslin and Resume last save nh367-hdf, no turn after save."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T06:34:10.572Z",
+      "turn": 12126,
+      "summary": "Verified existing native save restored exact version3.6.7-1 T12097, same account. Source dat/mines.des minetn-5 candle shop actual via observed route, door26,19 farlook open. Izchak welcome T12114 and Hungry, selected w paid ration, exact finished T12120, status normal. One reserve ration in bag. Lamp g from29,20 price18 bought paid T12123; five candles q from29,18 price65 bought paid T12126. $70 remaining, unencumbered, HP124 Pw21 AC−7 XL11 XP10344, no debt. New cat verified and safe, no aggression."
     }
   ],
   "model_metadata": {
