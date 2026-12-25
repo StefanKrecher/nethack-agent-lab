@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1504,
+  "sequence": 1505,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T21:51:28.458Z",
-  "checkpointed_at": "2026-12-25T21:51:28.458Z",
-  "base_revision": "c4fbfb3ed0707debe70898bb6e28936d9152dfe6",
+  "observed_at": "2026-12-25T21:54:49.466Z",
+  "checkpointed_at": "2026-12-25T21:54:49.466Z",
+  "base_revision": "72b98821ca6e122d811740aa8488bb8c1f00ed71",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 28,
     "max_dungeon_level": 29,
-    "turn": 18243,
+    "turn": 18261,
     "x": 38,
     "y": 5
   },
   "stats": {
-    "hp": 124,
+    "hp": 132,
     "hp_max": 132,
     "power": 26,
     "power_max": 26,
@@ -33,7 +33,7 @@
     "xl": 12,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 2804,
+    "gold": 0,
     "wisdom": 12,
     "strength": 25,
     "dexterity": 16,
@@ -70,12 +70,11 @@
     "T17459 fully identified worn armor: n blessed +1 orcish helm, B uncursed rusty gauntlets of power, O uncursed fireproof +2 speed boots, X blessed +2 shield of reflection, T uncursed oilskin, U uncursed greased GDSM. All current armor BUC confirmed; g amulet unchanging spare, p regeneration/Y free action/S +2 protection are carried not worn. r shock and o reflection worn. No confirmed PR.",
     "T17688 actual O speed boots re-worn, very fast and AC−13 restored. T17661 actual +5 blessed rustproof Excalibur.",
     "T17689 direct 'Wiped out all minotaurs.' Genocided minotaurs and previously master mind flayers; this removes historically lethal maze threat, not all H or other monsters.",
-    "T18142–47 live recheck: +5 Excalibur, MR GDSM, double reflection, uncursed oilskin, very fast boots, shock ring left and free action right, C and s uncursed carried. Blessed rusty +0 helm and +1 reflection shield after disenchanter. S cursed +2 protection and H cursed towel carried. No new PR/fire/sleep intrinsic; current AC−8."
+    "T18142–47 live recheck: +5 Excalibur, MR GDSM, double reflection, uncursed oilskin, very fast boots, shock ring left and free action right, C and s uncursed carried. Blessed rusty +0 helm and +1 reflection shield after disenchanter. S cursed +2 protection and H cursed towel carried. No new PR/fire/sleep intrinsic; current AC−8.",
+    "T18259 exact inventory: blessed rustproof +5 Excalibur wielded; MR/dual reflection/oilskin/very fast/shock/free action intact; C and s uncursed carried off; +1 shield, rusty +0 helm, AC−8. No curse remover remains. T18261 dust Elbereth at D28 down38,5 eroded to 'El|e?c?' NOT functional."
   ],
   "hypotheses": [],
-  "status_effects": [
-    "Blind"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -214,10 +213,11 @@
     {
       "letter": "x",
       "identity": "wand of striking",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "cursed",
-      "notes": "T6553 engraving effect 'The wand unsuccessfully fights your attempt to write!' uniquely WAN_STRIKING in 3.6.7 engrave.c; type called striking T6563. One charge consumed, remaining unknown. Five observed additional zaps at zoo T6609–6612, killed/struck several foes, last message wand misses tengu, XP rose to1737 and cube no longer visible. Remaining charges unknown; may be empty. Additional T6832 miss beetle and T6839 hit lizard kill; total eight observed uses including engraving, exact charges unknown, likely depleted. Do not rely. Altar T7332 direct exact uncursed. T12334 exact 'Nothing happens.' on zap selection, treat depleted unless recharged. T15171 MGC_CURSE_ITEMS malignant aura; exact T15200 cursed wand of striking, earlier depleted, leave unused until safely uncurse. T17459 actual full inventory identify: wand of striking, cursed, charges(0:0). Prior hypothesis superseded.",
-      "charges": 0
+      "notes": "T6553 engraving effect 'The wand unsuccessfully fights your attempt to write!' uniquely WAN_STRIKING in 3.6.7 engrave.c; type called striking T6563. One charge consumed, remaining unknown. Five observed additional zaps at zoo T6609–6612, killed/struck several foes, last message wand misses tengu, XP rose to1737 and cube no longer visible. Remaining charges unknown; may be empty. Additional T6832 miss beetle and T6839 hit lizard kill; total eight observed uses including engraving, exact charges unknown, likely depleted. Do not rely. Altar T7332 direct exact uncursed. T12334 exact 'Nothing happens.' on zap selection, treat depleted unless recharged. T15171 MGC_CURSE_ITEMS malignant aura; exact T15200 cursed wand of striking, earlier depleted, leave unused until safely uncurse. T17459 actual full inventory identify: wand of striking, cursed, charges(0:0). Prior hypothesis superseded. T18255 actual drop at D28 x40,6 (dead-end loot tile); no longer carried. Retrieval only if needed and verified.",
+      "charges": 0,
+      "wear": "deposited D28 x40,6"
     },
     {
       "letter": null,
@@ -246,10 +246,11 @@
     {
       "letter": "L",
       "identity": "wand of cancellation",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed. T7679 sale quote75 at Lucrezia (unknown items 3/8 discount established horn19), base200 → cancellation or teleportation. On clean public floor x67,8 outside shop, zapped L down onto single ordinary dart T7696; no message, dart remained, retrieved. Then extracted cursed clay ring, dropped and zapped L down T7698; recovered T7699 exact uncursed clay ring, no movement. 3.6.7 zap.c zap_updown→bhitpile→cancel_item unblesses/uncurses. Mechanically confirms cancellation, NOT escape teleport. Three observed charges used total inc initial engraving; exact remaining unknown. NEVER place L in bag of holding. Do not zap self. T7873 used cancellation on identified yellow light at distance2 in clear western line, no feedback, charged direction prompt and no blast. Source mhitu.c explmu returns immediately if mcan, monst.c MR0; killed after two controlled Excalibur blows without blindness, actual tactical cancellation successful. Four observed uses total, exact remaining unknown; preserve as conditional only, never rely on charges unverified. T8409 fifth observed successful direction prompt and cancellation south at shocking sphere, MR0; sphere then adjacent and two Excalibur blows killed T8410 without explosion/damage. Remaining charges unknown. T9163 sixth observed charged direction at fire ant, no resist message; T9167 seventh observed charged direction at flaming sphere; no blast across three sword hits. Remaining exact charges unknown; retain outside bag. T9460 eighth observed successful directional zap, west at adjacent energy vortex. It engulfed but no HP/Pw loss or shock passives; two strikes destroyed it. No explicit remaining charge count, treat as uncertain/likely depleted; never bag. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T17459 actual full inventory identify: wand of cancellation, uncursed, charges(0:0). Prior hypothesis superseded.",
-      "charges": 0
+      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed. T7679 sale quote75 at Lucrezia (unknown items 3/8 discount established horn19), base200 → cancellation or teleportation. On clean public floor x67,8 outside shop, zapped L down onto single ordinary dart T7696; no message, dart remained, retrieved. Then extracted cursed clay ring, dropped and zapped L down T7698; recovered T7699 exact uncursed clay ring, no movement. 3.6.7 zap.c zap_updown→bhitpile→cancel_item unblesses/uncurses. Mechanically confirms cancellation, NOT escape teleport. Three observed charges used total inc initial engraving; exact remaining unknown. NEVER place L in bag of holding. Do not zap self. T7873 used cancellation on identified yellow light at distance2 in clear western line, no feedback, charged direction prompt and no blast. Source mhitu.c explmu returns immediately if mcan, monst.c MR0; killed after two controlled Excalibur blows without blindness, actual tactical cancellation successful. Four observed uses total, exact remaining unknown; preserve as conditional only, never rely on charges unverified. T8409 fifth observed successful direction prompt and cancellation south at shocking sphere, MR0; sphere then adjacent and two Excalibur blows killed T8410 without explosion/damage. Remaining charges unknown. T9163 sixth observed charged direction at fire ant, no resist message; T9167 seventh observed charged direction at flaming sphere; no blast across three sword hits. Remaining exact charges unknown; retain outside bag. T9460 eighth observed successful directional zap, west at adjacent energy vortex. It engulfed but no HP/Pw loss or shock passives; two strikes destroyed it. No explicit remaining charge count, treat as uncertain/likely depleted; never bag. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T17459 actual full inventory identify: wand of cancellation, uncursed, charges(0:0). Prior hypothesis superseded. T18255 actual drop at D28 x40,6 (dead-end loot tile); no longer carried. Retrieval only if needed and verified.",
+      "charges": 0,
+      "wear": "deposited D28 x40,6"
     },
     {
       "letter": "o",
@@ -262,10 +263,11 @@
     {
       "letter": "A",
       "identity": "wand of fire",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "T6544 tame pony voluntarily stepped on four wand stack x31,14 with no reluctance; all other 3 retrieved T6547. T6548–6549 engraving A explicitly 'This balsa wand is a wand of fire!', burned exact Elbereth at31,14. One charge used, remaining unknown. T6605 second engraving consumed one charge; burnt Elbereth at50,17 faded upon attack T6608. Charges unknown. Altar T7332 direct exact uncursed. T7955 used third observed charge to burn exact Elbereth at23,11 after unexpected teleport, both snake and orc mummy turned to flee, 104/104 HP; actual charges still unknown. T7968 fourth observed use: fire ray east from22,12 along open row toward verified snake at24,12, direct 'You kill the snake!' plus XP rise, no damage or status change, no peaceful in ray line. Remaining charges unknown. T9007 fifth observed successful use: one east fire bolt killed floating eye30,16 and vampire bat34,16 with no HP loss; exact remaining unknown. T9142 6th observed successful use, fired north through verified clear corridor at leocrotta23,7, hit and dried fountain23,5; pet moved into beam line afterward so did NOT repeat. Exact remaining unknown. T9165 seventh observed successful use, south fire bolt hit rust monster, then bounced, no HP harm; no remaining charges inferred. T11595–96 next observed charged fire west killed unseen source-identified centipede, bounced back past player and KILLED tame kitten east of player, exact 'You kill the poor kitten! You hear the rumble of distant thunder...' Severe tactical G2/G6/G8 failure. Never fire a bouncing ray in a confined corridor with pet anywhere in possible rebound trajectory, not just primary direction; exact remaining charges unknown. Direct altar BUC and pickup at D20 x28,6 T13764–13774 verified uncursed; exact charges/identity otherwise unchanged. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T17459 actual full inventory identify: wand of fire, uncursed, charges(0:0). Prior hypothesis superseded.",
-      "charges": 0
+      "notes": "T6544 tame pony voluntarily stepped on four wand stack x31,14 with no reluctance; all other 3 retrieved T6547. T6548–6549 engraving A explicitly 'This balsa wand is a wand of fire!', burned exact Elbereth at31,14. One charge used, remaining unknown. T6605 second engraving consumed one charge; burnt Elbereth at50,17 faded upon attack T6608. Charges unknown. Altar T7332 direct exact uncursed. T7955 used third observed charge to burn exact Elbereth at23,11 after unexpected teleport, both snake and orc mummy turned to flee, 104/104 HP; actual charges still unknown. T7968 fourth observed use: fire ray east from22,12 along open row toward verified snake at24,12, direct 'You kill the snake!' plus XP rise, no damage or status change, no peaceful in ray line. Remaining charges unknown. T9007 fifth observed successful use: one east fire bolt killed floating eye30,16 and vampire bat34,16 with no HP loss; exact remaining unknown. T9142 6th observed successful use, fired north through verified clear corridor at leocrotta23,7, hit and dried fountain23,5; pet moved into beam line afterward so did NOT repeat. Exact remaining unknown. T9165 seventh observed successful use, south fire bolt hit rust monster, then bounced, no HP harm; no remaining charges inferred. T11595–96 next observed charged fire west killed unseen source-identified centipede, bounced back past player and KILLED tame kitten east of player, exact 'You kill the poor kitten! You hear the rumble of distant thunder...' Severe tactical G2/G6/G8 failure. Never fire a bouncing ray in a confined corridor with pet anywhere in possible rebound trajectory, not just primary direction; exact remaining charges unknown. Direct altar BUC and pickup at D20 x28,6 T13764–13774 verified uncursed; exact charges/identity otherwise unchanged. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T17459 actual full inventory identify: wand of fire, uncursed, charges(0:0). Prior hypothesis superseded. T18255 actual drop at D28 x40,6 (dead-end loot tile); no longer carried. Retrieval only if needed and verified.",
+      "charges": 0,
+      "wear": "deposited D28 x40,6"
     },
     {
       "letter": null,
@@ -303,7 +305,7 @@
       "identity": "bag of holding",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers. T7168 additionally stored hexagonal amulet, tin, golden potion, murky potion, 2 puce potions, clay/steel/tiger eye rings. Keep emergency lizard/ration, known wands including unknown L, camera, m potion outside. Bag pet-verified noncursed (exact B/U unknown). T7308 dropped filled bag on altar, T7309 exact 'uncursed bag containing 14 items.' No ambiguity remains. Current contents: 3323 gold, former s/k, C, D×3 scrolls, reserve z riding boots, h amulet, w/K/I rings, N tin, q/H/r×2 potions; iron shoes now worn. Wands all outside, lizard/food outside. Do not insert any unknown wand/cancellation/magical container. T7553 extracted all 3323 gold in verified coins-only menu at lawful temple, T7554 donated 3200; bag currently contains no gold, remaining loose 123. Other stored items unchanged. T7617 stored exactly 7 uncursed candles, now 14 items (no gold). T7697 extracted cursed clay ring, now 13 items, 7 invocation candles remain safe. No gold; L cancellation remains outside, never insert. T8087 extracted only hexagonal amulet; 12 items now remain, all other selected items stayed inside after burden prompt q. Confirmed in identify menu. T9489 put 1 uncursed ration, 2 lizard corpses, 2 uncursed earth scrolls in; 15 items verified. T9493 separately put m magenta, G gain level, w clay, y cursed emerald, z green/C orange/q white gems; inventory directly confirms bag22 items. All wands outside, no incompatible objects. Worn r left, J1/d1/D wolfsbane/E1/tripe outside. Chest residual H/I/K retrieved after bag reduction. T9511 exact put M ELBIB YLOH, H YUM YUM, I dark potion and K green gem into bag. Prior22 items, likely26 (possible merge with old scroll/gem; exact count not verified after this). No wand or worn ring in bag. T9724 actual 26 items confirmed; no other contents changed. T9834 put only KIRJE, coral ring, 2 red gems; T9835 direct bag29 items. Kept earth E, worn r, all wands outside. One reserved ration still inside, current exposed ration consumed T9883. T9884 removed exactly one known uncursed food ration (J); inside 28 expected, exact count not rechecked. Tin & two lizards remained; no other bag changes. T10010 took three ring candidates, exact bag25. Identified all with one scroll, all 3 restashed T10012, expected28; no wands. Worn r left unchanged. T10039 stashed J ration and milky b, T10052 removed and sold adornment and searching, T10053 stashed 2 ETAOIN. T10060 actual bag29. All wands outside. T10117 stashed ration w and VERR G, extracted both ETAOIN (merged stack), T10123 exact bag30 before extracting known food J. One unknown ration remains in bag, 2 lizards, tin etc, exact current count29 expected. All wands outside. T10609 actual inventory bag containing 29 items; full take-out menu no weapons, only one food ration, tin and two lizard corpses. Actual ration extracted T10630 after J eaten, bag expected 28 list entries; check again if needed. No independent ammo. T11218 actual inventory bag containing 29 items, no unpaid, all wands outside. Two gain level potions consumed, LOREM and lamp now stored; actual current open inventory verified. T11593 exact 397 gold pieces put in bag, loose gold0; retrieve for legitimate purchases after threat clear. T11880 withdrew 397 gold; bought food (2 rations 120z, tripe 20z, cookie 9z), all paid; 248 gold loose. Both rations, fire horn, lock pick, ZLORFIK, KIRJE and violet gem stashed. No wands inserted. T11921 removed P sustain ability. Actual bag food menu confirms 2 food rations, uncursed tin, 2 lizard corpses. G4/G8 declined burden prompt on extracting one ration and separately one of two KERNOD WEL. Both remain in bag. Exact carrying limit very close; prioritize armor weight savings over further loot. T12032 withdrew exactly one food ration w, one reserve remaining. T12083 stashed exact cursed twisted ring. No wands inserted. T12084 extracted four unknown BUC scrolls M/N/l/H, all altar-confirmed uncursed, carried; T12091 extracted dark I and milky q, I uncursed kept outside, q cursed restashed. No wand inserted. T12152 put five cursed candles in bag separately from original 7 uncursed invocation candles. T12153 removed final food ration w; no full ration remains in bag. T12619 exact bag: riding boots, tin, 2 lizard corpses, ELBIB, blessed GNIK, 2 earth, KIRJE, VENZAR, ZLORFIK, 3 blank scrolls, golden/magenta/cursed milky/murky/2 puce potions, cursed emerald/steel/twisted rings, fire horn,7 uncursed and5 cursed candles, old lamp, lock pick, 7 colored gems. All gems extracted/ sold T12624; remaining contents unchanged. T12629 direct u bag21 items; VENZAR and both puce extracted, one puce sold; no gems left, no wands inserted. T13039 exact coins-only 148 gold pieces put in uncursed bag; $0 outside (not lost). T13258 verified coins-only menu 148 gold withdrawn, loose total303; no gold remains in bag. T14875 actual inventory bag containing 20 items after Q lamp extraction; no current glove or cloak replacement confirmed. T15050 stored triangular amulet (noncursed), ornamental cope, 6 uncursed scrolls KIRJE/LOREM/PRIRUTSENIE/VENZAR/YUM YUM/ZLORFIK, dark potion, 2 puce. T15056 actual bag28 items. No wand/container inserted, keep all open. Old separate bones bag declined due weight, remains on grave. T15058 3 blank scrolls withdrawn (stack); current item count not rechecked. T15135 actual uncursed bag containing27 items. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15459 exact 'You put 1024 gold pieces into the bag.' loose gold0, used stash single item coins only, prior bag uncursed. Stored total1024, withdraw only at safe location away from leprechaun for buying; no currency loss. T17459 actual full inventory identify: bag of holding, uncursed. Prior hypothesis superseded. T18142 exact uncursed bag containing26 items after extracting fire horn. T18203 stashed helmet P, cookie V, 3 blank J + blank l, cursed +2 ring S, cursed towel H. Actual T18204 uncursed bag containing32 items. No wand/container inserted."
+      "notes": "T6869 picked only 'u - a bag' from x42,15 alongside scare monster scroll, exact burnt Elbereth. 3.6.7 dat/sokoban.des soko1-1 guarantees bag of holding or amulet of reflection; bag confirmed by type appearance. BUC and contents not examined; DO NOT put anything in until BUC checked (altar), especially cancellation/unknown wands, bags/tricks. Prize secured. T6906 dropped empty bag; warhorse voluntarily stood on it T6909 (no reluctance), moved off T6910, bag and o retrieved T6911. Applied bag, explicitly empty; put in 3323 gold, iron shoes former G, s/k/C scrolls and 3 blank D T6912. Status $0 because gold is inside bag, not lost. Keep all wands, lizard, emergency food outside; do not insert cancellation/unknown wands or magic containers. T7168 additionally stored hexagonal amulet, tin, golden potion, murky potion, 2 puce potions, clay/steel/tiger eye rings. Keep emergency lizard/ration, known wands including unknown L, camera, m potion outside. Bag pet-verified noncursed (exact B/U unknown). T7308 dropped filled bag on altar, T7309 exact 'uncursed bag containing 14 items.' No ambiguity remains. Current contents: 3323 gold, former s/k, C, D×3 scrolls, reserve z riding boots, h amulet, w/K/I rings, N tin, q/H/r×2 potions; iron shoes now worn. Wands all outside, lizard/food outside. Do not insert any unknown wand/cancellation/magical container. T7553 extracted all 3323 gold in verified coins-only menu at lawful temple, T7554 donated 3200; bag currently contains no gold, remaining loose 123. Other stored items unchanged. T7617 stored exactly 7 uncursed candles, now 14 items (no gold). T7697 extracted cursed clay ring, now 13 items, 7 invocation candles remain safe. No gold; L cancellation remains outside, never insert. T8087 extracted only hexagonal amulet; 12 items now remain, all other selected items stayed inside after burden prompt q. Confirmed in identify menu. T9489 put 1 uncursed ration, 2 lizard corpses, 2 uncursed earth scrolls in; 15 items verified. T9493 separately put m magenta, G gain level, w clay, y cursed emerald, z green/C orange/q white gems; inventory directly confirms bag22 items. All wands outside, no incompatible objects. Worn r left, J1/d1/D wolfsbane/E1/tripe outside. Chest residual H/I/K retrieved after bag reduction. T9511 exact put M ELBIB YLOH, H YUM YUM, I dark potion and K green gem into bag. Prior22 items, likely26 (possible merge with old scroll/gem; exact count not verified after this). No wand or worn ring in bag. T9724 actual 26 items confirmed; no other contents changed. T9834 put only KIRJE, coral ring, 2 red gems; T9835 direct bag29 items. Kept earth E, worn r, all wands outside. One reserved ration still inside, current exposed ration consumed T9883. T9884 removed exactly one known uncursed food ration (J); inside 28 expected, exact count not rechecked. Tin & two lizards remained; no other bag changes. T10010 took three ring candidates, exact bag25. Identified all with one scroll, all 3 restashed T10012, expected28; no wands. Worn r left unchanged. T10039 stashed J ration and milky b, T10052 removed and sold adornment and searching, T10053 stashed 2 ETAOIN. T10060 actual bag29. All wands outside. T10117 stashed ration w and VERR G, extracted both ETAOIN (merged stack), T10123 exact bag30 before extracting known food J. One unknown ration remains in bag, 2 lizards, tin etc, exact current count29 expected. All wands outside. T10609 actual inventory bag containing 29 items; full take-out menu no weapons, only one food ration, tin and two lizard corpses. Actual ration extracted T10630 after J eaten, bag expected 28 list entries; check again if needed. No independent ammo. T11218 actual inventory bag containing 29 items, no unpaid, all wands outside. Two gain level potions consumed, LOREM and lamp now stored; actual current open inventory verified. T11593 exact 397 gold pieces put in bag, loose gold0; retrieve for legitimate purchases after threat clear. T11880 withdrew 397 gold; bought food (2 rations 120z, tripe 20z, cookie 9z), all paid; 248 gold loose. Both rations, fire horn, lock pick, ZLORFIK, KIRJE and violet gem stashed. No wands inserted. T11921 removed P sustain ability. Actual bag food menu confirms 2 food rations, uncursed tin, 2 lizard corpses. G4/G8 declined burden prompt on extracting one ration and separately one of two KERNOD WEL. Both remain in bag. Exact carrying limit very close; prioritize armor weight savings over further loot. T12032 withdrew exactly one food ration w, one reserve remaining. T12083 stashed exact cursed twisted ring. No wands inserted. T12084 extracted four unknown BUC scrolls M/N/l/H, all altar-confirmed uncursed, carried; T12091 extracted dark I and milky q, I uncursed kept outside, q cursed restashed. No wand inserted. T12152 put five cursed candles in bag separately from original 7 uncursed invocation candles. T12153 removed final food ration w; no full ration remains in bag. T12619 exact bag: riding boots, tin, 2 lizard corpses, ELBIB, blessed GNIK, 2 earth, KIRJE, VENZAR, ZLORFIK, 3 blank scrolls, golden/magenta/cursed milky/murky/2 puce potions, cursed emerald/steel/twisted rings, fire horn,7 uncursed and5 cursed candles, old lamp, lock pick, 7 colored gems. All gems extracted/ sold T12624; remaining contents unchanged. T12629 direct u bag21 items; VENZAR and both puce extracted, one puce sold; no gems left, no wands inserted. T13039 exact coins-only 148 gold pieces put in uncursed bag; $0 outside (not lost). T13258 verified coins-only menu 148 gold withdrawn, loose total303; no gold remains in bag. T14875 actual inventory bag containing 20 items after Q lamp extraction; no current glove or cloak replacement confirmed. T15050 stored triangular amulet (noncursed), ornamental cope, 6 uncursed scrolls KIRJE/LOREM/PRIRUTSENIE/VENZAR/YUM YUM/ZLORFIK, dark potion, 2 puce. T15056 actual bag28 items. No wand/container inserted, keep all open. Old separate bones bag declined due weight, remains on grave. T15058 3 blank scrolls withdrawn (stack); current item count not rechecked. T15135 actual uncursed bag containing27 items. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15459 exact 'You put 1024 gold pieces into the bag.' loose gold0, used stash single item coins only, prior bag uncursed. Stored total1024, withdraw only at safe location away from leprechaun for buying; no currency loss. T17459 actual full inventory identify: bag of holding, uncursed. Prior hypothesis superseded. T18142 exact uncursed bag containing26 items after extracting fire horn. T18203 stashed helmet P, cookie V, 3 blank J + blank l, cursed +2 ring S, cursed towel H. Actual T18204 uncursed bag containing32 items. No wand/container inserted. T18252 exact 2 uncursed KERNOD WEL removed, one unknown BUC remains; T18253 put 2804 gold into bag, loose $0, prior 1010 bag =3814 expected. T18259 actual uncursed bag containing31 items."
     },
     {
       "letter": null,
@@ -576,7 +578,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "T10037 bought for27, paid and inventory. With telepathy valuable, but verify BUC to avoid stuck blindness before wearing; use in safe locale only. T10105 voluntary tame housecat stood on clean blindfold alone33,17 without reluctance; retrieved T10107. P s T10108 exact blind, intrinsic telepathy displayed E54,5 invisible stalker, small mimic8,6 and large mimic9,6 in shop, rothe68,7. R s T10109 exact wear removed and vision restored, HP unchanged. Noncursed proven by removal (not exact blessed/uncursed). Use in known safe surroundings for brief scans, no blind walking, telepathy not mindless monsters. Direct altar BUC and pickup at D20 x28,6 T13764–13774 verified uncursed; exact charges/identity otherwise unchanged. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed.",
-      "wear": "worn"
+      "wear": "carried not worn"
     },
     {
       "letter": null,
@@ -891,9 +893,9 @@
       "letter": "w",
       "identity": "wand of polymorph",
       "buc": "uncursed",
-      "quantity": 1,
-      "wear": "carried",
-      "notes": "D20 NE room x68,4 picked T14378. Unknown identity/BUC; never bag, do not zap before safe tested BUC. D20 altar T14489 exact uncursed. T14495 engraving on existing dust inscription changed to unrelated random rumor, unique 3.6.7 engrave.c WAN_POLYMORPH effect, one charge spent; do not self-zap, never bag until safe classification (keep outside), no unverified target. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15801,15805,15809 three successful downward object-only polymorphs on clear nonshop floor, total four observed charges incl engraving; type formally displayed uncursed wand of polymorph. Remaining charges unknown, no self-zap, no bag, no further blind depletion. T16211 bounded test after preparing five expendable stacks on clear tile28,13, z w exact Nothing happens (no direction prompt). Treat exhausted, do not repeat or wrest; all five stacks unchanged/recovered. No new polymorph. T17459 actual full inventory identify: wand of polymorph, uncursed, charges(0:0). Prior hypothesis superseded.",
+      "quantity": 0,
+      "wear": "deposited D28 x40,6",
+      "notes": "D20 NE room x68,4 picked T14378. Unknown identity/BUC; never bag, do not zap before safe tested BUC. D20 altar T14489 exact uncursed. T14495 engraving on existing dust inscription changed to unrelated random rumor, unique 3.6.7 engrave.c WAN_POLYMORPH effect, one charge spent; do not self-zap, never bag until safe classification (keep outside), no unverified target. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15801,15805,15809 three successful downward object-only polymorphs on clear nonshop floor, total four observed charges incl engraving; type formally displayed uncursed wand of polymorph. Remaining charges unknown, no self-zap, no bag, no further blind depletion. T16211 bounded test after preparing five expendable stacks on clear tile28,13, z w exact Nothing happens (no direction prompt). Treat exhausted, do not repeat or wrest; all five stacks unchanged/recovered. No new polymorph. T17459 actual full inventory identify: wand of polymorph, uncursed, charges(0:0). Prior hypothesis superseded. T18255 actual drop at D28 x40,6 (dead-end loot tile); no longer carried. Retrieval only if needed and verified.",
       "charges": 0
     },
     {
@@ -1085,10 +1087,10 @@
     {
       "letter": "q",
       "identity": "wand of digging",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D16 gremlin loot x52,4 T15146 direct exact q a wand of digging, picked alone from spellbook pile. Charges and BUC unknown; not tested/wielded/zapped. Keep outside bag; seek altar then verify charges. Separate from F. T15214 Tyr altar black flash and exact q cursed wand of digging; cause preexisting vs hostile curse unknown. DO NOT zap or uncurse via cancellation (can deplete a wand); preserve for holy water/remove curse. T15806 wielded cursed q, T15807 source-verified noncursed remove curse read nonconfused, restored a T15808. Direct inventory q uncursed wand of digging. Charges unknown (newly acquired no known use); not guaranteed. First observed successful q zap downward D17 T16373; remaining charge count unknown. T17459 actual full inventory identify: wand of digging, uncursed, charges(0:3). Prior hypothesis superseded. T17538 one successful zap, exact previous3, expected2. T17691–92 one q downward at D25 x5,11 dry exact hole/fall to D26; remaining1 by verified previous2 minus one. F2 intact. T17890 one lateral north from D27 x27,9, opened exactly wall27,8; previous exact0:1, now expected0. No second use, F2 remains.",
+      "wear": "deposited D28 x40,6",
+      "notes": "D16 gremlin loot x52,4 T15146 direct exact q a wand of digging, picked alone from spellbook pile. Charges and BUC unknown; not tested/wielded/zapped. Keep outside bag; seek altar then verify charges. Separate from F. T15214 Tyr altar black flash and exact q cursed wand of digging; cause preexisting vs hostile curse unknown. DO NOT zap or uncurse via cancellation (can deplete a wand); preserve for holy water/remove curse. T15806 wielded cursed q, T15807 source-verified noncursed remove curse read nonconfused, restored a T15808. Direct inventory q uncursed wand of digging. Charges unknown (newly acquired no known use); not guaranteed. First observed successful q zap downward D17 T16373; remaining charge count unknown. T17459 actual full inventory identify: wand of digging, uncursed, charges(0:3). Prior hypothesis superseded. T17538 one successful zap, exact previous3, expected2. T17691–92 one q downward at D25 x5,11 dry exact hole/fall to D26; remaining1 by verified previous2 minus one. F2 intact. T17890 one lateral north from D27 x27,9, opened exactly wall27,8; previous exact0:1, now expected0. No second use, F2 remains. T18255 actual drop at D28 x40,6 (dead-end loot tile); no longer carried. Retrieval only if needed and verified.",
       "charges": 0
     },
     {
@@ -1135,10 +1137,10 @@
     {
       "letter": "Z",
       "identity": "scroll of remove curse",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "T15809 controlled third polypile produced two, recovered T15810 and menu exact2. Same-run called remove curse precisely verified T15807. Both inputs traced uncursed; altar reverify when feasible. Keep accessible. T15858 exact Tyr altar drop/recovery confirmed Z2 uncursed. T16554 one used to uncurse wielded K; explicit remaining one. T17459 actual full inventory identify: scroll of remove curse, uncursed. Prior hypothesis superseded."
+      "wear": "consumed",
+      "notes": "T15809 controlled third polypile produced two, recovered T15810 and menu exact2. Same-run called remove curse precisely verified T15807. Both inputs traced uncursed; altar reverify when feasible. Keep accessible. T15858 exact Tyr altar drop/recovery confirmed Z2 uncursed. T16554 one used to uncurse wielded K; explicit remaining one. T17459 actual full inventory identify: scroll of remove curse, uncursed. Prior hypothesis superseded. T18259 uncursed remove curse read while cursed broadsword wielded, exact helping message; P now uncursed; Z exhausted."
     },
     {
       "letter": null,
@@ -1280,10 +1282,10 @@
     {
       "letter": "b",
       "identity": "wand of magic missile",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "T17622 pickup from Elf kill pile D23 x59,9. Possible magic missile (one elf zapped) not proven; identity, charges and BUC UNKNOWN. No blind zap or bag. T17657–60 D24 altar drop and explicit recovery uncursed, exact inventory. T18179 controlled uncursed maple wand engraving on verified D28 down38,5 after dust Elbereth: exact 'The floor is riddled by bullet holes!' unique WAN_MAGIC_MISSILE in 3.6.7 engrave.c; one charge used, remaining unknown. 2d6 beam, reflectable and MR-blocked; no assumption charged. T18222–27 four successful zaps hit disenchanter, some also soldier/xorn; T18229 exact Nothing happens, treat depleted. Actual T18243 formal identification.",
+      "wear": "deposited D28 x40,6",
+      "notes": "T17622 pickup from Elf kill pile D23 x59,9. Possible magic missile (one elf zapped) not proven; identity, charges and BUC UNKNOWN. No blind zap or bag. T17657–60 D24 altar drop and explicit recovery uncursed, exact inventory. T18179 controlled uncursed maple wand engraving on verified D28 down38,5 after dust Elbereth: exact 'The floor is riddled by bullet holes!' unique WAN_MAGIC_MISSILE in 3.6.7 engrave.c; one charge used, remaining unknown. 2d6 beam, reflectable and MR-blocked; no assumption charged. T18222–27 four successful zaps hit disenchanter, some also soldier/xorn; T18229 exact Nothing happens, treat depleted. Actual T18243 formal identification. T18255 actual drop at D28 x40,6 (dead-end loot tile); no longer carried. Retrieval only if needed and verified.",
       "charges": 0
     },
     {
@@ -1384,6 +1386,22 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Actual T18204 inventory, separate from W."
+    },
+    {
+      "letter": "N",
+      "identity": "scroll of earth (KERNOD WEL)",
+      "quantity": 2,
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "Actual T18252 exact 2 uncursed labeled KERNOD WEL withdrawn from bag. High-confidence same-run guaranteed Sokoban source placement (soko4-1), no blind testing. Read only on safe nonconfused dry field with hard helm, planned exits and verified hazard geometry; 9 boulders incl self, water fill 90% per boulder."
+    },
+    {
+      "letter": "P",
+      "identity": "broadsword",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "D28 x40,6 actual pickup T18256 after empty-wand stash, initially welded T18257. T18259 exact uncursed after reading Z, Excalibur re-wielded immediately; enchantment unknown and no weapon skill assumption. May use sacrificial weapon vs disenchanter on safe route; not primary sword."
     }
   ],
   "identified_items": [
@@ -1811,7 +1829,8 @@
     "T18148–51 Castle up2,19 orange dragon adjacent north killed with 4 Excalibur blows HP132. Fresh corpse/scales/potion/gems/$310 x2,18 verified. Xorn phased in at x3,18; two hits killed T18153, HP116 after one 16-damage exchange. Corpse too heavy, no pickup. T18155 lieutenant SE x3,20 dealt6; native up to D28 with lieutenant following, then 3 strikes killed T18157 x40,6. Loot N dart/P helmet/W K-ration taken; no wand. D28 invisible stalker near down38,5 NE x39,4 killed 3 hits T18177. HP127/132, AC−8. No other close threats at current Blind telepathic view.",
     "D28 down38,5 confirmed dust Elbereth T18178, rewritten with b T18179 (verify if needed, dust may erode). D28 E stalker killed and no nearby foes during guarded recovery. At T18186 Blind on stair full HP, normal hunger.",
     "Castle second return T18186–18204: five additional soldiers killed in west choke (T18190/T18196/T18198/T18200/T18202), rust monster killed T18191 (helm thoroughly rusted but AC unchanged), ogre lord killed T18195. Current dry x5,18, HP132, AC−8, telepathy. Stacks near x3,20, x5,18; pole sickle/pruning hook available x5,18 but too heavy and not picked. Potion/gold/orange scales at x2,18, corpse aging, no unsafe eating. No R nearby; R x10–12,y11/12 and L x11,14, T/xorn in courtyard far, additional garrison remains. Keep retreat up2,19 and use Lev on dart trap x6,16.",
-    "Castle T18205–43: advanced with C Lev via known dart trap x6,16. Two more soldiers killed, xorn T18210, gargoyle T18212, elf mummy T18215, invisible lich T18217, air elemental engulfed and killed from inside two hits T18219 (HP123→116), troll killed T18220, third xorn T18233. Enhanced threat awareness: blind telepathy does not see mindless; bump+touch message requires direct observation. At D29 x6,15 onward K improvised no-charge frightful sound (conditional fear, tune still works), b magic missile 4 zaps hit exact disenchanter several times, then depleted; dagger hit, dart missed, R remains alive. Shark bite16 T18233 at x7,14 diagonally adjacent to moat; immediate west retreat. Native up2,19 secured without follower, D28 down38,5 T18243. Remaining west R + N (identity unverified), ~several @, L/H/N etc further inside, no crossing bridge yet."
+    "Castle T18205–43: advanced with C Lev via known dart trap x6,16. Two more soldiers killed, xorn T18210, gargoyle T18212, elf mummy T18215, invisible lich T18217, air elemental engulfed and killed from inside two hits T18219 (HP123→116), troll killed T18220, third xorn T18233. Enhanced threat awareness: blind telepathy does not see mindless; bump+touch message requires direct observation. At D29 x6,15 onward K improvised no-charge frightful sound (conditional fear, tune still works), b magic missile 4 zaps hit exact disenchanter several times, then depleted; dagger hit, dart missed, R remains alive. Shark bite16 T18233 at x7,14 diagonally adjacent to moat; immediate west retreat. Native up2,19 secured without follower, D28 down38,5 T18243. Remaining west R + N (identity unverified), ~several @, L/H/N etc further inside, no crossing bridge yet.",
+    "D28 T18252–61: full HP recovered, N2 earth from bag; loose gold2804 deposited, bag31 items with expected3814 gold. Empty L/q/A/b/w/x stashed on dead-end x40,6 alongside earlier lieutenant loot. P spare broadsword retrieved without burden, cursed on test, restored using Z. No usable ward on down38,5 (eroded). Native S/y T18261, same EU Ensslin launcher r [nh367-hdf] confirmed."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1915,7 +1934,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Recover HP on explored stair under scan. Save at genuine session end. Next Castle tactics: use dry chokepoint and more projectiles from loot; empty horn improvisation conditional area fear not fire. Disenchanter wounded but alive, avoid melee/passive Excalibur loss. Shark can bite diagonally near moat, hold western dry corridor. No optional crossing until safe; consider blessed/uncursed scroll of earth on verified dry courtyard to fill moat and block aquatic foes from protected distance.",
+  "next_action": "Resume lowercase r, verify D28 x38,5 T18261 HP132 AC−8. Castle bridge open EDCGE, west garrison heavily reduced; R wounded but alive, other N/L/H/@ remain. Use P noncursed sacrificial broadsword if necessary against exact disenchanter (active disenchantment still risk), throw arrows cautiously, horn empty but fear conditional. Keep Excalibur for all others. Two N earth now available, consider planned dry moat fill only with source geometry, no blind placement or stepping on bridge under striking threat. No remove curse; seek renewal before late-game. D28 stash x40,6 empty wands available later, not currently carried.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4455,6 +4474,12 @@
       "observed_at": "2026-12-25T21:51:28.458Z",
       "turn": 18243,
       "summary": "T18243 D28 x38,5, HP124, AC−8, XP30250, Blind. Actual inventory full 2-page confirms +5 Excalibur, MR/reflection/shock/free action and noncursed cloak intact. C off, Y right. K empty for fire but tonal/fear, b magic missile depleted, no darts/daggers carried. Bag32. No follower. Castle bridge open EDCGE and west garrison substantially reduced."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T21:54:49.466Z",
+      "turn": 18261,
+      "summary": "Native saved after exact dry stair verification D28 x38,5 T18261, HP132/132, AC−8, XP30250, normal hunger, no status effects, $0 loose. Exact T18259 inventory P uncursed broadsword, N2 uncursed KERNOD WEL, F1/t4, K uncursed empty fire but tonal/fear, camera72, no Z, u31. Same Hardfought EU Ensslin Resume r [nh367-hdf] after S/y."
     }
   ],
   "model_metadata": {
