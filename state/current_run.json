@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1243,
+  "sequence": 1244,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T02:01:43.329Z",
-  "checkpointed_at": "2026-12-25T02:01:43.329Z",
-  "base_revision": "642bdc696aa879e726b6389f4b663212aa82f0c3",
+  "observed_at": "2026-12-25T02:09:35.681Z",
+  "checkpointed_at": "2026-12-25T02:09:35.681Z",
+  "base_revision": "f0771e93b791c0bb3fbbc19a2c163fd944f07fb8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 9,
-    "turn": 9305,
-    "x": 4,
-    "y": 6
+    "turn": 9440,
+    "x": 22,
+    "y": 8
   },
   "stats": {
     "hp": 104,
@@ -33,14 +33,14 @@
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 74,
+    "gold": 136,
     "wisdom": 10,
     "strength": 18,
     "dexterity": 15,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 3232
+    "experience_points": 3343
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -197,16 +197,16 @@
     {
       "letter": "E",
       "identity": "scroll of earth (label KERNOD WEL)",
-      "quantity": 2,
+      "quantity": 3,
       "buc": "uncursed",
-      "notes": "Source dat/sokoban.des soko4-1 guarantees earth at map (2,11),(3,11); both actual same label recovered T3536/3538. Do not read without BUC and safe need. Altar T7332 direct exact uncursed."
+      "notes": "Source dat/sokoban.des soko4-1 guarantees earth at map (2,11),(3,11); both actual same label recovered T3536/3538. Do not read without BUC and safe need. Altar T7332 direct exact uncursed. T9367 D earth-label scroll tested uncursed, merged E3."
     },
     {
       "letter": "J",
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 2,
       "buc": "uncursed",
-      "notes": "T7802 altar merged both old J and bought r into 2 uncursed food rations; recovered exact J. T8884 Hungry; exact completed one food ration T8887, normal hunger restored, one remaining."
+      "notes": "T7802 altar merged both old J and bought r into 2 uncursed food rations; recovered exact J. T8884 Hungry; exact completed one food ration T8887, normal hunger restored, one remaining. T9368 F food ration tested uncursed at chaotic altar, merged J2."
     },
     {
       "letter": null,
@@ -265,9 +265,9 @@
     {
       "letter": "d",
       "identity": "lizard corpse",
-      "quantity": 2,
+      "quantity": 3,
       "buc": "unknown",
-      "notes": "Actual pickup T6846, inventory T6869. Durable anti-stoning emergency food; do not eat routinely. Prior dagger d on floor x48,15 (thrown at fog), retrieve if convenient; letter reassigned. T9293 killed new lizard, corpse picked T9294, inventory exact d 2 lizard corpses. Keep outside bag for stoning."
+      "notes": "Actual pickup T6846, inventory T6869. Durable anti-stoning emergency food; do not eat routinely. Prior dagger d on floor x48,15 (thrown at fog), retrieve if convenient; letter reassigned. T9293 killed new lizard, corpse picked T9294, inventory exact d 2 lizard corpses. Keep outside bag for stoning. T9392 additional lizard corpse recovered after safe three blows, merged d, three carried."
     },
     {
       "letter": "u",
@@ -395,25 +395,11 @@
       "notes": "Recovered pile D4 x11,15 T8151; altar Loki x9,3 T8171 directly uncursed. Unknown type, no blind wear."
     },
     {
-      "letter": "F",
-      "identity": "food ration",
-      "quantity": 1,
-      "buc": "unknown",
-      "notes": "T9234 picked food ration in north room39,3; exact separate F, J existing uncursed one. Altar BUC later."
-    },
-    {
-      "letter": "D",
-      "identity": "scroll of earth (label KERNOD WEL)",
-      "quantity": 1,
-      "buc": "unknown",
-      "notes": "T9188 recovered from x36,13 after pet movement; actual label matches known earth from Sokoban. Do not read blindly, separate E2 uncursed."
-    },
-    {
       "letter": "y",
       "identity": "emerald ring",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "T9181 pickup D8 x28,16, identity and BUC unknown; do not wear without safety/ID."
+      "buc": "cursed",
+      "notes": "T9181 pickup D8 x28,16, identity and BUC unknown; do not wear without safety/ID. T9365 altar black flash, T9366 exact cursed emerald ring y, do not wear."
     }
   ],
   "identified_items": [
@@ -466,6 +452,11 @@
       "appearance": "ebony wand",
       "identity": "wand of secret door detection",
       "confidence": "direct inventory T8583 after secret door revealed"
+    },
+    {
+      "appearance": "blessed tin",
+      "identity": "tin of tengu meat (consumed/discarded)",
+      "confidence": "T9370 actual odor tengu, declined and discarded T9371; no intrinsic."
     }
   ],
   "map_summary": [
@@ -598,7 +589,8 @@
     "Main D8 T9011–9144: confirmed up32,7 colon. Starting room x19–32 y5–7, fountain23,5 (later dried), picked16 gold25,6 T9018 now41. Open south passage27,8→27,11 east31,11; farlook distant q44,11 leocrotta. Official source lvl6 speed18 AC4 MR10 3 physical2d6 attacks max36/round; high threat. Retreated with tame cat to north room via27,7, twice untrap south door23,8 negative, opened safely T9037. West x23,10→17,10, confirmed boulder17,9, pushed twice (to17,7), bypassed diagonally17,8→16,7 preserving south retreat. Jaguar x7,7 farlook confirmed (different f from pet), lvl4 speed15 AC6 1d4/1d4/1d8; one F hit T9047 and dart hit T9048, let approach in corridor x13,7 and killed one Excalibur strike T9050 XP2958 no injury. Fresh 300 nutrition corpse safely eaten T9051–9062, Satiated then normal; one ration reserved. F recovered x9,7 T9064 auto-ready, dart b absent after throw (destroyed or elsewhere, not carried). Magic whistle T9065 pet10,7. West room x3–6 y5–7 open door7,7; red mold4,6 passive avoided, new f3,5 statue of jaguar verified; caveat two movements before farlook occurred because f filter overbroad, stop on any newly visible second f. South exit6,8→6,9→7,10→7,12→9,12→9,13 south room x2–11 y14–16, no visible down; east and west wall searches22 each negative. Return path, T9120 adjacent human mummy7,11 farlook, source lvl6 speed12 two2d4 claws, hit once and fled T9121 full HP, bypassed (last3,7). Return corridor x16,7→17,8→17,10→23,10 T9141. Leocrotta now x23,7 blocking return; farlook reconfirmed, G2/G8 used A fire north with clear beam, hit T9142, fountain23,5 dried; no damage until enemy moved to23,8, pet23,9 in beam path. Rejected repeat ray to protect pet. Side movement east24,10 T9143, enemy adjacent23,9 inflicted 4 HP to100. G2 assessed enemy wounded, HP enough for two hypothetical max36 rounds, no reliable escape vs speed18. One diagonal Excalibur strike T9144 killed, XP2998, HP101 regen, cat ate corpse and at23,9. No visible hostile; avoid further combat until restored.",
     "Main D8 T9144–9170: safe corridor east24,10→27,10, short checked searches HP101→103, whistle T9155 cat27,11, NE28,9 HP104, east37,9. Fire ant37,11 identified, official 3.6.7 lvl3 speed18 AC3 MR10 2d4 physical +2d4 fire bite, group generation, fire resistant; no hero fire resistance. G2/G8 used L cancel south at distance2 T9163 (no resist message, effect not formally verified), F dagger hit, foe adjacent37,10; new R37,12 farlook rust monster. One sword strike killed fire ant T9164 XP3026 unharmed, learned skill notification, rust monster ate F +0 dagger (confirmed lost). Rust monster lvl5 speed18 rust touch/passive no HP dice, can destroy armor/weapon; known rustproof Excalibur. A fire south T9165 hit and bounced, no HP loss; one sword strike killed T9166 XP3095, AC−8 unchanged. Next e37,12 farlook flaming sphere. L cancel south distance3 T9167, allowed approach with one search, then three individually assessed sword hits killed T9170 XP3156, no explosion/damage. Pet confirmed tame37,10, swapped, colon 'You see no objects here'; no fresh fire ant corpse available, no fire resistance. #enhance at safe37,10 selected long sword from Skilled and confirmed most skilled (Expert). No live hostile. Remaining ranged projectile absent; seek replacement, fire/cancel exact charges unknown. Nearby x23,9 '(' object seen after leocrotta, not investigated. Southern room from x37,11→37,12 unknown, east corridor y11 through44 etc now visible.",
     "Main D8 T9170–9305: from37,10 south37,12, rothe36,13 identified, one sword kill T9172 XP3166 no injury. Main down34,14 room25–38 y13–16, sink27,13, open east39,14. Pet ate rothe T9175. Emerald ring y x28,16 pickup T9181 unknown BUC. Pet-dropped scroll D KERNOD WEL x36,13 T9188 (known earth label, unknown BUC), no use. East route39,14→41,14→42,15→46,15→47,16→51,16, door52,16 twice untrap negative opened T9200. Southeast room53–66 y16–19 leprechaun66,16 identified, stayed remote; gold65,16 and food/corpse61,18 left (risk theft/unknown), no damage. North door54,15 twice untrap negative opened T9205, route54,13 west47,13→47,12 west44,12→43,11→37,11 links. Further north x41,11→40,10 north40,7 west37,7 north37,3→38,3 new small northern room38–41 y3–5; actual food ration F at39,3 T9234, no BUC known. Door42,4 checked twice opened T9239, corridor43,4 south43,8 then east49,8 to room47–55 y3–9. Gold33 x50,8 T9248 now74. Lamp flicker T9250, switched off T9251. South exit54,10→54,11 east60,11 south60,14. Search T9263 revealed secret door60,15, twice checked opened T9266 but floating eye60,16 blocks route (farlook); deliberately avoided without melee or charges. Pet initially in way, safe single search then retreat north, west to54,11→54,10→54,9→47,8→46,8→45,9→45,11 west. T9289 unexpected new jaguar39,11 (single f replacing out-of-sight pet) caused1 HP; G1 helper must stop on any newly visible f when pet identity continuity uncertain, even if only one f. Farlook jaguar, two Excalibur blows killed T9291, HP min100, XP3195; corpse39,11 left. New lizard38,11 farlook, two sword hits killed T9293 XP3232 no further HP loss. Corpse pickup T9294, inventory exact d2, F food ration plus J1, D earth scroll plus E2, emerald y, no projectiles, lamp off, armor unchanged. Returned37,11→37,13→34,14, whistle T9299 and T9305, controlled stationary search restored HP104 at T9304. Exact colon staircase down34,14, cat35,14, no visible hostile (statue3,5).",
-    "T9305 G3 ordinary first main D9 descent from D8 down34,14, colon confirmed, tame housecat35,14 confirmed farlook. Full104 AC−8 XL9 XP3232 Expert Excalibur, reflection, 2 lizard corpses, 2 rations+tripe, no ranged projectile/confirmed escape/MR/poison/fire, wand remaining uncertain; limited ordinary scout permitted with mapped return. Actual arrival D9 x4,6 'There is a staircase up here. You see here 19 gold pieces.' Gold not picked, held74. Room x2–6 y4–7, food glyph3,6 unknown, south open doorway6,8, east opening7,5. Cat5,6, no hostile/status; exact HP104/104 Pw19 AC−8 XL9. Native S then y at exact Really save? prompt; launcher logged in Ensslin with r) Resume last save [nh367-hdf] confirmed, zero further turns."
+    "T9305 G3 ordinary first main D9 descent from D8 down34,14, colon confirmed, tame housecat35,14 confirmed farlook. Full104 AC−8 XL9 XP3232 Expert Excalibur, reflection, 2 lizard corpses, 2 rations+tripe, no ranged projectile/confirmed escape/MR/poison/fire, wand remaining uncertain; limited ordinary scout permitted with mapped return. Actual arrival D9 x4,6 'There is a staircase up here. You see here 19 gold pieces.' Gold not picked, held74. Room x2–6 y4–7, food glyph3,6 unknown, south open doorway6,8, east opening7,5. Cat5,6, no hostile/status; exact HP104/104 Pw19 AC−8 XL9. Native S then y at exact Really save? prompt; launcher logged in Ensslin with r) Resume last save [nh367-hdf] confirmed, zero further turns.",
+    "Main D9 T9305–9440: up4,6 verified colon, picked19 gold T9306 ($93); tin b x3,6 T9307. Starting room x2–6 y4–7, east empty doorway7,5→8,5→8,6 east14,6→14,7 west11,7 south11,9→9,9→8,10 south8,12→7,13 south7,18. Southwest room x2–5 y18–19, squeaky board3,18 triggered T9333 no damage, avoid, picked43 gold3,19 T9334 ($136). Whistle pet T9335; bypassed trap via2,18→3,17 doorway, north3,13→4,13 north4,11→5,11→5,10→6,9 returns to start south6,8. Return through safe loop to7,18 then east16,18→17,18 open door→18,18. Chaotic altar Loki19,16 verified, no prayer/sacrifice. Ring y black flash, recovered cursed T9366. D earth uncursed merged E3 T9367; F ration uncursed merged J2 T9368; b tin amber flash blessed T9370. Source eat.c start_tin blessed quick open, consume_tin exact smell then choice. T9370 actual tengu; source 3.6.7 monst.c conveys poison/teleport/control; without teleport control uncontrolled teleportitis can permanently compromise safe travel, declined and discarded T9371, no intrinsic or nutrition. Excalibur auto-search T9365 revealed north door20,15, correctly targeted from20,16, twice untrap negative, key i unlocked T9373, opened T9375. North20,13 east25,13 north25,11, door25,10 twice untrap negative opened T9385. New room main D9 x16–29 y7–9, fountain29,7, sink26,7, down22,8, open south door25,10. Lizard farlook23,9; three checked sword blows killed T9390 XP3269 full HP, corpse T9392 d now3. East wall search22 no door; west wall x16,8 search7 found secret door15,7 T9429. Twice untrap negative, key unlocked T9431, opened actual shortcut to x14..11,y7 then14,6 west8,6→8,5→7,5→up4,6. Three distinct wolves15,7;14,7;12,7 farlook individually (official 3.6.7 lvl5 speed12 AC4 MR0 bite2d4, pack). Held single choke from16,7, killed two T9432/T9435 unharmed XP3343; avoided remaining wolf, last15,7 approaching (distance7 from hero). Unknown e seen8,6, not approached. Hero at down22,8 T9440, tame pet22,9, full104. Safe known return via newly opened shortcut but clear wolves before using on return. No new confirmed MR/poison/fire/escape. Improved helper tested pet identity at start via farlook and continuity; correctly interrupts any newly appearing single f after pet absent or distance discontinuity."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -626,7 +618,7 @@
     "Exact burned Elbereth at D7 x23,11 verified T7955, both snake and orc mummy fled. Stand on ward while threats assessed; do not assume permanent if attacking. A fire wand has at least three observed uses, remaining charges unknown."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Resume same nh367-hdf native save, verify exact T9305 main D9 x4,6 with up stair and 19 floor gold (not collected), pet5,6, full104 AC−8 and Expert long sword. Pick up gold and investigate food glyph3,6, no blind consumption. Scout observed room and safe passages; seek ranged replacements, resistance/escape/ID resources. Don't assume single f is pet after prior lost sight; farlook or trace identity. Lamp off low fuel, no known MR/poison/fire/escape. Continue strategic gates.",
+  "next_action": "T9440 main D9 down22,8 visually confirmed '>' (colon before descent); full104 AC−8 XL9 XP3343 gold136, pet22,9 confirm tame; wolf15,7 and unknown e8,6 distant. G3 ordinary first D10 limited scout: exact stair, shortest mapped return via15,7 but wolf/unknown e may require controlled response; no optional high threat. Expert weapon, reflection, 3 lizards, 2 uncursed rations, tripe; no ranged projectile, MR, poison, fire, independent escape. Safe descent avoids nearby pursuit; confirm arrival and return. Seek projectile and defensive resource acquisition.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1600,6 +1592,12 @@
       "observed_at": "2026-12-25T02:01:43.329Z",
       "turn": 9305,
       "summary": "Native r restored same account and 3.6.7-1 dwarven Valkyrie, exact main D9 x4,6 T9305, HP104/104 Pw19 AC−8 XL9 XP3232 held74, cat5,6. No turn elapsed; full-moon message. Initial checkpoint reconciled."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T02:09:35.681Z",
+      "turn": 9440,
+      "summary": "D9 mapped, chaotic altar BUC tests, cursed y, E3/J2, blessed tengu tin rejected, three lizards, gold136. Main down22,8 with shortened return via opened secret door15,7. Two wolves killed no injury, remaining distant15,7; unknown e8,6 and cat22,9. HP104 full, XP3343."
     }
   ],
   "model_metadata": {
