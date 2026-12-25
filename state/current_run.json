@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1267,
+  "sequence": 1268,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-25T04:19:24.583Z",
-  "checkpointed_at": "2026-12-25T04:19:24.583Z",
-  "base_revision": "a10bf360fb14e827ef084b652d54d4d9d831623e",
+  "status": "paused",
+  "observed_at": "2026-12-25T04:27:39.048Z",
+  "checkpointed_at": "2026-12-25T04:27:39.048Z",
+  "base_revision": "92241d10ecdf90f92ddd943c216088f4277028e5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 15,
-    "max_dungeon_level": 15,
-    "turn": 10728,
-    "x": 42,
-    "y": 15
+    "dungeon_level": 16,
+    "max_dungeon_level": 16,
+    "turn": 10836,
+    "x": 33,
+    "y": 18
   },
   "stats": {
     "hp": 104,
@@ -33,14 +33,14 @@
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 252,
+    "gold": 267,
     "wisdom": 11,
     "strength": 18,
     "dexterity": 15,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 4290
+    "experience_points": 4485
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -455,10 +455,10 @@
     {
       "letter": null,
       "identity": "potion called gain level",
-      "quantity": 1,
+      "quantity": 2,
       "buc": "unknown",
       "wear": "stored in bag u",
-      "notes": "T9490 chest obtained G, type mechanically confirmed by prior cursed potion monster effect, not formally identified; BUC check before drinking because cursed level teleport up. Stored T9493."
+      "notes": "T9490 chest obtained G, type mechanically confirmed by prior cursed potion monster effect, not formally identified; BUC check before drinking because cursed level teleport up. Stored T9493. T10738 second called gain level potion picked on D15 x38,15, temporarily burdened; immediately stashed in bag via a u s b, exact unencumbered message. Both BUC unknown; no drinking until checked."
     },
     {
       "letter": null,
@@ -590,6 +590,14 @@
       "quantity": 1,
       "wear": "carried",
       "notes": "Actual bag menu one ration at T10609; declined burden then. T10629 consumed known J; T10630 extracted sole remaining ration w without burden. No additional ration in bag confirmed."
+    },
+    {
+      "letter": "q",
+      "identity": "scroll labeled ZLORFIK",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 x53,9 pickup T10807 following wraith kill, no burden. Unidentified, don't read blindly."
     }
   ],
   "identified_items": [
@@ -805,7 +813,9 @@
     "Main D14 T10242–10395: from up47,16 east53,16 north53,15 east55,15 north55,14 east58,14, boulder59,14 bypassed north58,11 west54,11 north54,6 west53,6 north53,5 west51,5 north51,4 dead end; 6 searches found hidden door50,4, twice trap checked opened. Room x43..49 y4–7, 121 gold43,4 after 3 searches ($233). Puce potion43,5 left due burden warning (2 already stored). South door43,8 twice checked opened; south43,9→42,9 south42,12, door42,13 twice checked opened (initial diagonal target wrong, exact coordinate corrected); connects up room. Earlier gold71 in west-center room gathered before save still included. Returned up room west35,15→35,12 east38,12 north38,6 west27,7, 'counting money' ambient confirms possible shop somewhere, no location inferred. Brief blindfold scan T10317 farlook c65,14 is PYROLISK (fire gaze, not cockatrice); avoided far east, no fire resistance. Returned through26,7→24,7→24,10→23,10 south23,13 west22,13 south22,14 dead end. Back22,12→21,12 to initial room. South hidden door19,18 Excalibur auto-search T10336, checked twice opened; one search found hidden corridor19,19, 20 further searches negative (no more purposeless). West exit16,17→15,17→15,16 west13,16 north13,13→12,13 auto-search hidden door11,13 T10363, checked twice and open. West room x7..10 y13–17, no items/stairs; targeted searches x9,13 and7,14 each12 negative. Current x7,14 HP104 $233 XP3844, no monster. D14 down still unknown. Northwestern region largely uncharted; likely corridors/secret doors, prioritize unexplored branch from elsewhere or promising north wall. Last checkpoint gap 153 turns: crossed 150 by 3 during search, helper must dynamically cap by current turn; correct next. No HP/status new.",
     "D14 T10395–10491: further western wall searches negative; cockatrice x13,15 spotted T10425, source passive stoning hazard; fire horn, thrown darts and withdrawal west to9,13, second horn killed T10433, no corpse pickup. Two darts recovered. Giant zombie approached from17,16 T10461; fire horn and four darts, second horn killed T10466, XP4129 HP104; darts unrecovered. Do not eat zombie corpse at17,15. NW starting room search near17,12 negative so far, Wi11. Original terminal preserved despite interrupted wake, recovered live T10491. No new hostile visible. North-center room and eastern frontier beyond boulder59,14 still not fully searched. Pyrolisk65,14 known; no fire resistance.",
     "Main D14 T10491–10600: 12 searches NW corner27,5 after guard ambient message negative. Flaming sphere first visual25,7 T10521, farlook confirmed; withdrew east through38,6 and known up room without damage. East bypass boulder59,14 via58,15→59,15. Brief telepathy c65,14 and Q66,15 (quantum mechanic); source monst.c pyrolisk only AD_FIRE gaze, no melee; mhitu.c 2286+ requires canseemon, display.h visual separate from telepathy. At59,15 donned removable s, crossed known60,15→60,14 then two single tactile steps east to62,14, next east blocked. Removed blindfold behind intact wall, found hidden door63,14 T10563, twice trap negative. Gray ooze oozed under door, one sword blow killed T10565, HP104. Doffed sight again before opening, key i unlocked T10566, door open T10567. Q at63,14, three sword hits killed T10568 (missed us, no teleport). Telepathic farlook confirms pyrolisk64,15, moved to64,14 and two sword attacks killed T10572 while blind, no HP loss or fiery gaze. Removed blindfold T10573; no glob/corpse visible. Room x64..75 y14–18, north open passage70,13→70,8, door70,7 twice checked and opened. NE room x67..71 y4–6, down68,4, gold13 at69,5 recovered, studded leather armor68,5 left, dart trap69,4 auto-search revealed T10589 (avoid, no poison res). West door66,4 twice checked and opened. Shortcut65,4→65,5→64,6→63,7→57,7→56,7 connecting previously known upper corridor. D14 east map loop complete. Flaming sphere last observed36,15 at10546, may still roam; no fire resistance. Current x57,7 sighted full104 HP, XP4290, $246. No confirmed new intrinsic.",
-    "Main D15 T10609–10728: G3 limited ordinary scout after exact D14 down68,4 and full inventory, food J+bag spare, +3 Excalibur, AC−8, reflection/shock/cold/drain, speed, telepathy, proven conditional digging F with two observed charges; no MR/fire/poison, healing/ammo absent, avoid special rooms/refuse unknown threats. Initial D15 T10610 x12,4 full104; colon up confirmed. P/R blindfold scan found compact 12 insects x7/8 y11–16, farlook killer bee, avoid SW completely. Dark 2×2 arrival room x11..12 y4–5, door13,5 twice checked opened. East x18,5 hidden door19,5 auto-search, twice checked opened. Small room x20..22 y5–6, dull spellbook20,5 left. South opening20,7→20,8→20,9→21,10→22,11. T10623 hungry, returned small room20,6, known J eaten T10629, w (only reserve ration in bag) extracted T10630 after earlier burden refusal, normal hunger. Eastern corridor x23..27 y11, boulder28,11 actual farlook; 3 searches no trap, controlled pushes to32,11, bypass via31,10 north31,9 west29,9 northwest28,8 west to18,8/18,7 (loop to initial). East bypass from31,10→32,10→35,10→36,9→37,8→38,7→41,7→42,6 into large north room x43..56 y3–6. Farlook gnome mummy trapped in pit54,6; avoided pit and melee. Gold6 at56,5 acquired ($252). West closed door42,3 not explored, south open45,7. East exit57,6→58,6→59,7→61,8→64,8→64,9→65,9 east room x66..71 y8–11, j71,9 farlook statue ochre jelly not actual monster, avoided. Secret west door65,11 auto-search, twice checked opened, path64,11→62,11→61,10→55,10→55,9→54,8→45,8→42,8, connects previous north room south exit. Door sound T10712 prompted telepathy scan: c35,5 farlook actual cockatrice (avoid since no ranged), O32,15 ogre, e43,15 floating eye, :27,11 unidentified, bee cluster still x7/8 y11–16. R s T10713, sight restored. From42,8 east44,8→45,9→46,10→47,11→47,12, door47,13 twice checked opened. Southern room x42..55 y14–17, e43,15 stationary verified floating eye; no melee, route47,14 west42,14 south42,15. West door41,15 checked twice opened T10728. Actual no visible other hostile and no HP loss. Current x42,15 adjacent floating eye e43,15 (don't attack). Down unknown. Other western/southern region past41,15 contains ogre32,15, no poison, source 2d5 weapon, assess before combat. Never approach SW bees. No pets observed D15."
+    "Main D15 T10609–10728: G3 limited ordinary scout after exact D14 down68,4 and full inventory, food J+bag spare, +3 Excalibur, AC−8, reflection/shock/cold/drain, speed, telepathy, proven conditional digging F with two observed charges; no MR/fire/poison, healing/ammo absent, avoid special rooms/refuse unknown threats. Initial D15 T10610 x12,4 full104; colon up confirmed. P/R blindfold scan found compact 12 insects x7/8 y11–16, farlook killer bee, avoid SW completely. Dark 2×2 arrival room x11..12 y4–5, door13,5 twice checked opened. East x18,5 hidden door19,5 auto-search, twice checked opened. Small room x20..22 y5–6, dull spellbook20,5 left. South opening20,7→20,8→20,9→21,10→22,11. T10623 hungry, returned small room20,6, known J eaten T10629, w (only reserve ration in bag) extracted T10630 after earlier burden refusal, normal hunger. Eastern corridor x23..27 y11, boulder28,11 actual farlook; 3 searches no trap, controlled pushes to32,11, bypass via31,10 north31,9 west29,9 northwest28,8 west to18,8/18,7 (loop to initial). East bypass from31,10→32,10→35,10→36,9→37,8→38,7→41,7→42,6 into large north room x43..56 y3–6. Farlook gnome mummy trapped in pit54,6; avoided pit and melee. Gold6 at56,5 acquired ($252). West closed door42,3 not explored, south open45,7. East exit57,6→58,6→59,7→61,8→64,8→64,9→65,9 east room x66..71 y8–11, j71,9 farlook statue ochre jelly not actual monster, avoided. Secret west door65,11 auto-search, twice checked opened, path64,11→62,11→61,10→55,10→55,9→54,8→45,8→42,8, connects previous north room south exit. Door sound T10712 prompted telepathy scan: c35,5 farlook actual cockatrice (avoid since no ranged), O32,15 ogre, e43,15 floating eye, :27,11 unidentified, bee cluster still x7/8 y11–16. R s T10713, sight restored. From42,8 east44,8→45,9→46,10→47,11→47,12, door47,13 twice checked opened. Southern room x42..55 y14–17, e43,15 stationary verified floating eye; no melee, route47,14 west42,14 south42,15. West door41,15 checked twice opened T10728. Actual no visible other hostile and no HP loss. Current x42,15 adjacent floating eye e43,15 (don't attack). Down unknown. Other western/southern region past41,15 contains ogre32,15, no poison, source 2d5 weapon, assess before combat. Never approach SW bees. No pets observed D15.",
+    "Main D15 T10728–10774: from42,15 west door41,15 through40,15→39,15 adjacent : farlook iguana, one sword kill T10731 XP4300, fresh corpse eaten T10736. Pile contained second potion called gain level, picked b with burden T10738, immediately stashed a u s b, exact 'movements are now unencumbered'; both gain-level potions BUC unknown in bag. West through37,15→36,14→35,14→34,13→22,13, open passage22,14. Telepathy T10750: hive x7/8 y11–16 still clustered, c38,7 previously actual cockatrice, O43,14 ogre, e40,15 floating eye; removed blindfold. SW room x20..30 y15–18 contains down27,16. Avoid hive west. East door31,15 already open, corridor32,15→33,15 dead end, 8 searches negative; returned down27,16. G3 T10773 limited ordinary D16 scout: full104, normal hunger w ration/pear, lizard, +3 Excalibur, AC−8, reflection/shock/cold/drain, speed, telepathy, conditional digging F; no MR/fire/poison, no heal/ranged, avoid special rooms/threats. Source dungeon.def Rogue can be D15–18, actual D16 normal. T10774 D16 x52,3 full104 XP4300, up exact colon.",
+    "Main D16 T10774–10836: telepathy T10775 from up52,3 located Woodland-elf x23,5 (later29,6, disposition unknown), winter wolf cub59,13, wraith35,18. All farlook confirmed. R s T10776. Start room x52..58 y3–5 east extent unclear, south opening54,6→55,7→54,8→54,9. Winter wolf cub adjacent54,10 farlook, innate cold/reflection, two controlled sword blows kill T10783 XP4367 full104; no corpse. Down54,10→54,11 (boulder53,11 avoid), doorway54,12 south room x52..60 y13–18, gold15 at60,16 acquired $267. Door noise T10786, telepathy reassessed W41,19 and elf29,6, no immediate hostile R s. North room door57,12 twice trap negative opened; loop to57,11→54,11. Returning north at54,10 W53,9 farlook wraith; wielded Excalibur drain protection and blessed undead damage, two sword blows destroy T10805 XP4485 full104, no corpse. Scroll ZLORFIK q recovered53,9 T10807 unknown BUC. West boulder bypass53,9→52,9→52,10→51,11→40,11; adjacent t39,11 farlook lurker above. G2 voluntary melee fails (engulf/digestion threat, no ranged/heal), immediately retreat east to45,11→46,12→45,13→45,16→42,16→41,17→41,19, open door40,19 farlook. Dark Wraith-room x34..39 y17–19, west opening33,18 verified at T10836, visible corridor32,18; further west distant room x20..25 y18 with gold21,18 and u23,18 farlook statue of pony (not monster). Current native save33,18 HP104 all stats steady, no visible nearby hostile. Down unknown. Do not return west corridor t39,11 without clear threat plan. No pets observed D16."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -829,17 +839,18 @@
     "D11 southwest boulder16,13 blocked by unknown monster at17,13 (I marker, exact game message T9895). Never treat static remembered I glyph as actual monster identity/safety; no further pushes, no deliberate engagement. Known safe bypass south y15 and up-room corridor, verified no HP loss.",
     "D12 quest portal28,4 found and farlook magic portal, avoid until XL14+ and quest preparation. Norn summons not permission to enter prematurely.",
     "D13 giant beehive entered accidentally on door63,11, further single move after clear room warning was G7/G8 failure. Three adjacent killer bees65,10/11/12, no poison resistance. Avoid hive entirely; do not enter via63,11 or approach hole64,11. Correct helper precondition: evaluate current msg before any batch; ANY new special-room warning or unresolved message must block first action, not merely post-action stops.",
-    "D14 pyrolisk65,14 identified by actual blindfold telepathy T10317, fire gaze risk/no fire resistance. Avoid eastern boulder path unless required and protected. D14 no cats visible; do not assume killed."
+    "D14 pyrolisk65,14 identified by actual blindfold telepathy T10317, fire gaze risk/no fire resistance. Avoid eastern boulder path unless required and protected. D14 no cats visible; do not assume killed.",
+    "D15 hive x7/8 y11–16 telepathy confirmed killer bee; remained in place, avoid SW. Cockatrice last x38,7 D15, no melee without reliable plan. D16 lurker above39,11 farlook T10818, retreated east immediately without attack; can hide, no safe inference if glyph disappears. Avoid optional engagement, find other route. D16 Woodland-elf last29,6 telepathy, disposition unconfirmed. D16 wraith and winter wolf cub destroyed, no corpse; Excalibur still active."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
-    "Excalibur, five daggers and known uncursed dart b; lizard corpse anti-stoning; two food rations J/r, tin in bag, tripe for taming pet; known up3,2 and lawful temple x33,4 sanctuary.",
     "No confirmed teleport escape. L mechanically confirmed cancellation by actual uncursing ring, never bag/self-zap. Horn l fire/frost class inferred, exact element/charges unknown, can be strong ranged fallback when trajectory safe; A fire known but exact charge unknown; x striking likely depleted. Cold f sold. Magenta m unknown, no blind consumption. Prayer not assumed.",
     "Exact burned Elbereth at D7 x23,11 verified T7955, both snake and orc mummy fled. Stand on ward while threats assessed; do not assume permanent if attacking. A fire wand has at least three observed uses, remaining charges unknown.",
-    "First confirmed conditional independent escape: F wand of digging T10115 direct identification and actual engraved Elbereth, pet-tested noncursed, 1 observed charge, likely more fresh charges but exact unknown. Source NetHack3.6.7 dig.c zap_dig/digactualhole/dig_check: ordinary diggable floor nonstairs downward creates hole/possible fall, no-dig levels only pit or fail; avoid stairs, altars, portal, boulder or shop, water/lava, check target level/position. Horizontal digging through suitable rock may escape. No teleportation confirmed. Never spend blindly. Known Elbereth engraved33,17 D12, verify before reliance."
+    "First confirmed conditional independent escape: F wand of digging T10115 direct identification and actual engraved Elbereth, pet-tested noncursed, 1 observed charge, likely more fresh charges but exact unknown. Source NetHack3.6.7 dig.c zap_dig/digactualhole/dig_check: ordinary diggable floor nonstairs downward creates hole/possible fall, no-dig levels only pit or fail; avoid stairs, altars, portal, boulder or shop, water/lava, check target level/position. Horizontal digging through suitable rock may escape. No teleportation confirmed. Never spend blindly. Known Elbereth engraved33,17 D12, verify before reliance.",
+    "Current T10836: wielded +3 blessed rustproof expert Excalibur, known w food ration and pear, d lizard, conditional digging F two observed charges; no ranged projectiles, no known healing, fire horn seven uses likely depleted, camera v uncertain. No presumed teleport."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D15 T10728 x42,15, HP104, $252 XP4290, normal hunger. West open door41,15 leads toward known ogre32,15, beware additional threats; step only after live map checks, never swing at floating eye43,15 sighted. Alternative uncharted NW room door42,3, unknown cockatrice35,5; avoid direct encounter absent ranged or a clear source-backed equivalent. Seek poison/fire/MR and food/escape resources, down unknown. Keep next checkpoint within 150 turns.",
+  "next_action": "Authorized automated resume from native save D16 x33,18 T10836 HP104/104, $267 XP4485. Verify launcher same Ensslin [nh367-hdf], then actual status and west opening. West corridor32,18 visible leads toward room with gold21,18 and statue pony23,18. Pursue safe resource opportunities, avoid lurker above39,11 and NW Woodland-elf until verified disposition. Still no poison/fire/MR/known healing/projectiles; seek preparation, no special-level advancement. D15 hive fixed x7/8 y11–16. New scroll q unknown; two gain-level potions in bag, BUC check at altar before use. Current max depth16. Native pause only for execution window, not Stefan stop.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1957,6 +1968,12 @@
       "observed_at": "2026-12-25T04:19:24.583Z",
       "turn": 10728,
       "summary": "D15 arrival from D14 down68,4 T10610, verified up12,4, telepathy found isolated southwest killer bee cluster, avoided. No HP loss, current full104 XP4290 $252 on D15 x42,15, west door open, adjacent farlook-confirmed floating eye not attacked. J ration eaten T10629, sole reserve w extracted T10630, normal hunger, no burden. Actual full bag menu has no daggers or other weapons."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T04:27:39.048Z",
+      "turn": 10836,
+      "summary": "Native S y verified at D16 x33,18 T10836, full104 Pw19 AC−8 XL9 XP4485 $267, normal hunger unencumbered. Launcher explicitly Logged in as Ensslin; r Resume last save [nh367-hdf]. No nearby visible hostile. D15 and D16 descent and combat verified; no HP lost. Native save for session transition only; standing automation remains authorized."
     }
   ],
   "model_metadata": {
