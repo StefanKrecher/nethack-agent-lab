@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1470,
+  "sequence": 1471,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T18:43:07.314Z",
-  "checkpointed_at": "2026-12-25T18:43:07.314Z",
-  "base_revision": "65f50630fc596b605ec00a1de407cbc3e520cab7",
+  "observed_at": "2026-12-25T18:50:09.940Z",
+  "checkpointed_at": "2026-12-25T18:50:09.940Z",
+  "base_revision": "47a808aff02a1c446660ab3a98763cdac1971145",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 24,
     "max_dungeon_level": 25,
-    "turn": 17348,
-    "x": 15,
-    "y": 6
+    "turn": 17403,
+    "x": 36,
+    "y": 5
   },
   "stats": {
     "hp": 132,
@@ -65,10 +65,13 @@
     "T15200 live inventory confirms a blessed rustproof +3 Excalibur wielded, o reflection uncursed, r shock uncursed, U gray dragon scale mail and X+2 reflection shield worn, +2 speed boots and gauntlets unchanged, AC−11 St25. Curse can lock gear despite MR; no BUC assumption for unlabeled items until altar. MR reduced curse but did not prevent it.",
     "T15803–08 exact blessed rustproof +4 Excalibur wielded, T15807 nonconfused uncursed remove curse (read.c W_WEP and wornmask) with q wielded restored noncursed q and all cursed worn items; no direct exact BUC of unlabeled armor, but source ensures noncursed unless later curse. a restored immediately and HP132 throughout.",
     "T16501 explicit enlightenment: magic-protected, cold/shock/level-drain resistant, telepathic, automatic searching, infravision, stealthy, small defense bonus, guarded, very fast, reflection; piously aligned, lucky, can safely pray at that observed point. No poison/fire/sleep shown. T16510 lawful dwarf safe single-species master mind flayer genocide (not h class), verify result; alignment/luck not re-enlightened afterward.",
-    "T16552 verified reliable extrinsic levitation via uncursed C ring when worn; removed T16553, currently NOT active. Use on dry safe tile before entering water, never remove over hazardous terrain, guard against forced removal/curse; maintain return route. Not independent escape from engulf or drowning attacks."
+    "T16552 verified reliable extrinsic levitation via uncursed C ring when worn; removed T16553, currently NOT active. Use on dry safe tile before entering water, never remove over hazardous terrain, guard against forced removal/curse; maintain return route. Not independent escape from engulf or drowning attacks.",
+    "T17350–52 oilskin cloak T removed, direct D24 Loki altar exact uncursed +0 oilskin cloak, re-worn AC−11. Official 3.6.7 mhitu.c 832–860: noncursed oilskin cloak prevents grab/wrap via u_slip_free; cursed protection can fail 1/3; Lev alone does not prevent drowning AD_WRAP 1277–1290. This materially improves Medusa readiness while cloak stays worn and uncursed; verify if later malignant aura."
   ],
   "hypotheses": [],
-  "status_effects": [],
+  "status_effects": [
+    "Levitation from uncursed C (observed T17374)"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -151,7 +154,7 @@
       "identity": "expensive camera",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "Charges unknown; potential blind/flee response only after BUC/charge and applicable mechanics. Altar confirmed uncursed T2806–07, charges still unknown; potential blind/flee response. T7165 applied west at adjacent mountain nymph: 'The mountain nymph is blinded by the flash!' no theft. One charge consumed; source mkobj.c initial30–99, remaining exact unknown. Source uhitm.c near flash blind, 75% flee when eligible, not guarantee. Second verified flash T7215 adjacent wererat blinded, missed bite; killed T7216 no infection. Camera charges exact unknown. T8247 third observed successful camera flash west at adjacent owlbear, 'The owlbear is blinded by the flash! The owlbear turns to flee.' HP unchanged; do not assume guaranteed flee or remaining exact charges. T11285 fourth observed camera charge used adjacent east on giant spider, exact 'The giant spider is blinded by the flash!' no flee, misses. Source uhitm.c permanent blind at squared distance<3, 75% flee conditional, blindness not poison resistance. Two separate Excalibur blows killed spider T11286; no hits or poison. T13405 actual cockatrice blinded by flash east, no flee confirmed; one additional observed charge use. T13534 Olog blind, T13536 quantum mechanic blind/flee, T13539 diagonal attempt no confirmed flash, T13541 north exact Olog blinded. Do not equate flee or temporary blindness with inability to attack. T14884 north cardinal camera flash at invisible golden naga49,12, animation then I cleared; T14885 stationary telepathy actual naga48,12 no peaceful label, moved to48,11 next turn and did not cast during checked withdrawal; blind/flee likely but invisible target no explicit text, don't assume immunity. One additional observed use, exact remaining unknown. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed."
+      "notes": "Charges unknown; potential blind/flee response only after BUC/charge and applicable mechanics. Altar confirmed uncursed T2806–07, charges still unknown; potential blind/flee response. T7165 applied west at adjacent mountain nymph: 'The mountain nymph is blinded by the flash!' no theft. One charge consumed; source mkobj.c initial30–99, remaining exact unknown. Source uhitm.c near flash blind, 75% flee when eligible, not guarantee. Second verified flash T7215 adjacent wererat blinded, missed bite; killed T7216 no infection. Camera charges exact unknown. T8247 third observed successful camera flash west at adjacent owlbear, 'The owlbear is blinded by the flash! The owlbear turns to flee.' HP unchanged; do not assume guaranteed flee or remaining exact charges. T11285 fourth observed camera charge used adjacent east on giant spider, exact 'The giant spider is blinded by the flash!' no flee, misses. Source uhitm.c permanent blind at squared distance<3, 75% flee conditional, blindness not poison resistance. Two separate Excalibur blows killed spider T11286; no hits or poison. T13405 actual cockatrice blinded by flash east, no flee confirmed; one additional observed charge use. T13534 Olog blind, T13536 quantum mechanic blind/flee, T13539 diagonal attempt no confirmed flash, T13541 north exact Olog blinded. Do not equate flee or temporary blindness with inability to attack. T14884 north cardinal camera flash at invisible golden naga49,12, animation then I cleared; T14885 stationary telepathy actual naga48,12 no peaceful label, moved to48,11 next turn and did not cast during checked withdrawal; blind/flee likely but invisible target no explicit text, don't assume immunity. One additional observed use, exact remaining unknown. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T17361 successfully blinded/caused flee Quantum Mechanic, exact charge count unknown."
     },
     {
       "letter": null,
@@ -626,8 +629,8 @@
       "identity": "elven dagger",
       "quantity": 2,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "Thrown by hostile Woodland-elf, landed23,17 D16, actual pickup T10852 after abandoning empty j. No burden. Use as thrown projectile, do not wield unknown BUC. One only. Direct altar drop and exact uncursed pickup T11401–19. T11404 thrown north at wolf, dagger landed20,14; T11410 recovered exact uncursed at the ready. Exact corpse and dagger visible on30,5 T11598; recovered after eating centipede T11602, actual uncursed at the ready. T12333 hit ochre jelly at51,11; dagger unrecovered (possible under jelly, unverified). Do not count as available. T12403 exact uncursed elven dagger at original51,11 after jelly bypass; picked T12404 b at the ready. T12429 thrown SW from ward53,4 hit giant spider; direct floor weapon51,6 after spider moves, not yet recovered. T12441 exact uncursed elven dagger on51,6, recovered T12442 b at the ready. T12522–23 thrown east at giant beetle from59,10, hits. Recovered from pile62,10 T12532 exact P uncursed elven dagger. T13404 thrown and T13409 exact recovered. T15135 thrown at spotted jelly, recovered T15137, Q P exact ready; T15140 thrown at vampire; T15144 exact recovered P at ready. Thrown west T15152 hit ogre; no pickup afterward. Do not count as available. T15203 direct farlook & pickup P exact uncursed elven dagger at ready x20,13. T15554 thrown and recovered T15556 exact uncursed elven dagger, not ready. T15748 N altar uncursed recovered onto P stack exact2, inventory independently verified. T15750 Q P exact ready. T16142 gas spore killed from range4; single dagger recovered T16146, exact P one at ready. Second not recovered; do not assume. T16214 actual two thrown proves earlier D6 pickup report was count picked, not stack total; both P2 still present. Both hit giant spider and W third killed T16215. Exact P2 and W recovered T16218–19, Q P2 ready T16220. T16868 two thrown and recovered yellow light; T16912 one thrown at frost giant, exact P uncursed re-pickup T16942. T17251–52 two hits with dagger during protected Umber Hulk fight; exact both recovered and re-readied T17272. T17295–17300 direct battle use; not carried; verify recovery letters. T17301–03 directly retrieved original letter, no loss; m at ready, P2 not ready."
+      "wear": "carried at the ready",
+      "notes": "Thrown by hostile Woodland-elf, landed23,17 D16, actual pickup T10852 after abandoning empty j. No burden. Use as thrown projectile, do not wield unknown BUC. One only. Direct altar drop and exact uncursed pickup T11401–19. T11404 thrown north at wolf, dagger landed20,14; T11410 recovered exact uncursed at the ready. Exact corpse and dagger visible on30,5 T11598; recovered after eating centipede T11602, actual uncursed at the ready. T12333 hit ochre jelly at51,11; dagger unrecovered (possible under jelly, unverified). Do not count as available. T12403 exact uncursed elven dagger at original51,11 after jelly bypass; picked T12404 b at the ready. T12429 thrown SW from ward53,4 hit giant spider; direct floor weapon51,6 after spider moves, not yet recovered. T12441 exact uncursed elven dagger on51,6, recovered T12442 b at the ready. T12522–23 thrown east at giant beetle from59,10, hits. Recovered from pile62,10 T12532 exact P uncursed elven dagger. T13404 thrown and T13409 exact recovered. T15135 thrown at spotted jelly, recovered T15137, Q P exact ready; T15140 thrown at vampire; T15144 exact recovered P at ready. Thrown west T15152 hit ogre; no pickup afterward. Do not count as available. T15203 direct farlook & pickup P exact uncursed elven dagger at ready x20,13. T15554 thrown and recovered T15556 exact uncursed elven dagger, not ready. T15748 N altar uncursed recovered onto P stack exact2, inventory independently verified. T15750 Q P exact ready. T16142 gas spore killed from range4; single dagger recovered T16146, exact P one at ready. Second not recovered; do not assume. T16214 actual two thrown proves earlier D6 pickup report was count picked, not stack total; both P2 still present. Both hit giant spider and W third killed T16215. Exact P2 and W recovered T16218–19, Q P2 ready T16220. T16868 two thrown and recovered yellow light; T16912 one thrown at frost giant, exact P uncursed re-pickup T16942. T17251–52 two hits with dagger during protected Umber Hulk fight; exact both recovered and re-readied T17272. T17295–17300 direct battle use; not carried; verify recovery letters. T17301–03 directly retrieved original letter, no loss; m at ready, P2 not ready. T17373 both recovered after four ranged hits on Quantum Mechanic."
     },
     {
       "letter": null,
@@ -922,9 +925,9 @@
       "letter": "T",
       "identity": "+0 oilskin cloak",
       "quantity": 1,
-      "buc": "unknown after malignant aura T15171",
+      "buc": "uncursed",
       "wear": "worn",
-      "notes": "T15045 tight fit exact; AC−9→−10, source MC2, waterproof cloak. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching."
+      "notes": "T15045 tight fit exact; AC−9→−10, source MC2, waterproof cloak. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T17350–52 removed and direct altar exact uncursed +0, restored worn AC−11; verified wrap protection from source."
     },
     {
       "letter": "O",
@@ -1013,8 +1016,8 @@
       "identity": "ring of levitation",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried, not worn",
-      "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15224 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 100, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base200. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T16552 actual C worn on right hand, 'You start to float in the air!' formal ring of levitation and Lev status. T16553 R C exact 'You float gently to the floor', removed safely. Keep accessible; never remove over water or while no safe landing. T17130 wore on dry tile to prevent physical traps, traversed mapped route, exact T17197 removed and floated gently to dry floor on staircase. T17238 worn during mapped D24 route; thrown projectile while Lev caused 1HP collision per throw. T17256 removed dry doorway before eating, no adverse effect. T17273 worn for safe return, exact R C T17293 dry up37,4 no status."
+      "wear": "worn right hand",
+      "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15224 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 100, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base200. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T16552 actual C worn on right hand, 'You start to float in the air!' formal ring of levitation and Lev status. T16553 R C exact 'You float gently to the floor', removed safely. Keep accessible; never remove over water or while no safe landing. T17130 wore on dry tile to prevent physical traps, traversed mapped route, exact T17197 removed and floated gently to dry floor on staircase. T17238 worn during mapped D24 route; thrown projectile while Lev caused 1HP collision per throw. T17256 removed dry doorway before eating, no adverse effect. T17273 worn for safe return, exact R C T17293 dry up37,4 no status. T17374 worn dry, actual Lev."
     },
     {
       "letter": null,
@@ -1169,12 +1172,12 @@
       "notes": "D24 35,6 and52,9 T17200/17217 direct pickup, inventory T17218 explicit 2 black potions, type/BUC unknown, no blind quaff. T17341 exact altar pickup."
     },
     {
-      "letter": null,
+      "letter": "V",
       "identity": "scroll of light",
       "quantity": 1,
-      "buc": "unknown",
-      "wear": "stored in bag u",
-      "notes": "D24 east lit room70,6 direct : and pickup T17238. No blind read in risky dark area; cursed may extinguish light. T17315 direct storage."
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "D24 east lit room70,6 direct : and pickup T17238. No blind read in risky dark area; cursed may extinguish light. T17315 direct storage. T17352–53 retrieved and direct altar uncursed."
     },
     {
       "letter": null,
@@ -1617,7 +1620,8 @@
     "D24 NW room fully revealed x22..28 y3..5, hostile nurse killed31,4 with no corpse. 25,4 combat boots and red gem left; 25,3 buckled boots left, ration taken. 24,4 spider web triggered torn immediately St25, scroll KERNOD WEL retrieved/stashed. 25,5 PRIRUTSENIE retrieved. West exit x22,5 through corridor x21..17,5→16,6→room x12..15 y4..6. Native down15,6 visible, VENZAR BORGAVVE x13,6 taken and $57 x14,5. D24 x14,4 actual chaotic altar Loki with chest on tile; new unknown ring15,4. Need BUC safe (not pray/sacrifice), chest untrap before unlock/open; currently C off, dry. D24 ward x36,5 still left, not carried; safe fallback. Spider corpse33,5 left. No PR yet.",
     "D24 Loki altar14,4 actual falling rock trap revealed on west adjacent13,4, do not step; chest unlocked after 10 no-traps independent checks, opened no damage, milky potion blue/orange gems left. Cursed shuriken 8 and cursed PRIRUTSENIE left altar, no carrying. Ring15,4 uncursed ruby S recovered.",
     "D25 native arrival x6,11 from D24 down15,6. Dark floor around up stair, food glyph7,10. H x4,7 confirmed peaceful titan; g x4,16 confirmed hostile gremlin. No revealed water, level layout unknown; G7 not passed for water crossing or special level. Immediate native up available at current position. Keep distance gremlin (intrinsic theft at night; source-specific), no aggression titan.",
-    "D25 positively identified Medusa-2 from exact public 3.6.7_Released dat/medusa.des: up local4,9 matches actual x6,11; titan local2,5 actual4,7 peaceful; gremlin local2,14 actual4,16; dark left starting tower. Offset +2,+2. Source noteleport; electric eel cluster local10–11,13–15; jellyfish local1,1/0,8/4,19; magic trap local3,12 -> x5,14; east Medusa tower down/Perseus local68,10 (actual expected70,12, not observed), cobras/stone golems, angel, locked door. Source topology only, do not claim hidden current contents. Actual ':' confirmed up, immediate < returned to D24 down15,6 HP132, no follower. G7 crossing FAIL pending PR, route and independent recovery/control. D24 safe staging altar14,4."
+    "D25 positively identified Medusa-2 from exact public 3.6.7_Released dat/medusa.des: up local4,9 matches actual x6,11; titan local2,5 actual4,7 peaceful; gremlin local2,14 actual4,16; dark left starting tower. Offset +2,+2. Source noteleport; electric eel cluster local10–11,13–15; jellyfish local1,1/0,8/4,19; magic trap local3,12 -> x5,14; east Medusa tower down/Perseus local68,10 (actual expected70,12, not observed), cobras/stone golems, angel, locked door. Source topology only, do not claim hidden current contents. Actual ':' confirmed up, immediate < returned to D24 down15,6 HP132, no follower. G7 crossing FAIL pending PR, route and independent recovery/control. D24 safe staging altar14,4.",
+    "D24 SW route from down15,6 west to12,6→11,7..9→10,9→9,10→6,10→5,10 actual open door→dark tiny room x2..4 y10..12. Spiked pit x2,12 revealed safely with Lev; gem3,12 low value, no exit. Quantum mechanic exact hostile approached from southwest; camera blinded and fled, 4 ranged hits; telepathy T17370 relocated far east x52,9, not killed. All P2/W/m and arrow recovered. Mapped return to ward x36,5 T17403 via west room and NW corridor. Ward left on ground; source pickup.c 1516–29 second uncursed pickup dust; don't pick it up merely to transport."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1720,7 +1724,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D24 down15,6 T17348, safe return. D25 Medusa-2 verified; no crossing until G7 planned. Need PR, verified light for unlit start, relevant source for water/eel drowning and oilskin, cobra poison/blindness, gremlin, independent control & return. BUC light on Loki altar14,4, do not pray there. Use food/gear without unnecessary hazards. No further optional Medusa entry before readiness; consider earlier safe levels and identification.",
+  "next_action": "D24 x36,5 ward tile, T17403 full132 C Lev active. Medusa2 G7 prerequisites improving: uncursed oilskin wrap protection, shock ring, dual reflection, MR, light V, speed and healing, two rations; still PR unconfirmed and independent crowd control incomplete. Look telepathically at D24 SE dragon/group from safe location for isolated nonpoison PR corpse/other resource opportunities. Q last x52,9 blinded but not killed. Avoid throne room crowd, do not pick up used scare scroll c. Consider D23 safe alternate resource search or specific Medusa route only once G7 satisfied.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4056,6 +4060,12 @@
       "observed_at": "2026-12-25T18:43:07.314Z",
       "turn": 17348,
       "summary": "G7 assessment: official 3.6.7 dat/medusa.des medusa-2 fixed up (4,9), titan (2,5), gremlin (2,14), left room unlit, exact 2-cell offset from 3 actual observed glyphs. This is Medusa-2, not ordinary level. Medusa not yet seen/dead; no water crossed. Actual ':' confirmed native up and < returned to D24 down15,6, HP132/132, no visible follower. Source gremlin intrinsic theft only if night() <6 or >21 local server, timezone not verified, avoid melee when possible."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T18:50:09.940Z",
+      "turn": 17403,
+      "summary": "G4/G7 safe preparation after Medusa-2 reconnaissance: T removed, altar verified uncursed +0 oilskin cloak and re-worn T17352 AC−11; V scroll of light retrieved bag and altar exact uncursed T17353. Source read.c 1450–56 normal unconfused light illuminates and lightdamage; useful for dark starting tower. D24 SW Q hostile exact farlook, moved adjacent after corridor approach; camera v blinded/fled, P2/W/m all hit individually, G arrow missed, Q telepathy far east at52,9 T17370 (not killed). All ammo recovered, P2 at ready, G10, a wielded. SW dark room spiked pit revealed and avoided. Retreated to ward36,5 HP132, C lev active, no other status or new food; no PR. Eels can drown levitating hero without uncursed oilskin; source night checks <6/>21, don't assume time zone. Full moon event earlier."
     }
   ],
   "model_metadata": {
