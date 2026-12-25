@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1231,
+  "sequence": 1232,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T01:04:47.403Z",
-  "checkpointed_at": "2026-12-25T01:04:47.403Z",
-  "base_revision": "1729bde39784a75df3bbec74d6ee0746f95aeb86",
+  "observed_at": "2026-12-25T01:11:26.751Z",
+  "checkpointed_at": "2026-12-25T01:11:26.751Z",
+  "base_revision": "41ecd7f94a7750ce2c68bddc2cfcdb8a66ba0a97",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 8,
-    "turn": 8411,
-    "x": 36,
-    "y": 5
+    "turn": 8552,
+    "x": 35,
+    "y": 18
   },
   "stats": {
     "hp": 104,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 2779
+    "experience_points": 2810
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -282,7 +282,7 @@
       "enchantment": 0,
       "buc": "noncursed known",
       "quantity": 1,
-      "notes": "Recovered fourth +0 dagger x48,15 T6874, now F because lizard corpse d. Actual pickup. T8255 Q F explicitly +0 dagger at ready; t left near owlbear.",
+      "notes": "Recovered fourth +0 dagger x48,15 T6874, now F because lizard corpse d. Actual pickup. T8255 Q F explicitly +0 dagger at ready; t left near owlbear. T8420 projectile hit Green-elf, pet picked up dagger during meal then dropped in transverse corridor x35,18. Retrieved exactly F +0 dagger at ready T8552.",
       "wear": "quivered"
     },
     {
@@ -337,7 +337,7 @@
       "identity": "lamp (exact type unknown)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "Bought from Izchak T7582 18 gold, no debt. Price suggests oil lamp but not confirmed. BUC and fuel unknown; altar check before lighting. T7617 actual altar uncursed. Still no fuel or exact type verification. Carry outside bag and light only when needed. T7647 actual 'Your lamp is now on'; T7667 'Your lamp is now off.' Bought for18; source oil base10 and magic base50, likely oil, not formally identified; fuel unknown. Carry unlit in lit area, use only when needed. Relit T7733 for dark north room, presently lit; fuel exact unknown. Lamp off T7798 in temple, currently off. Relit T7834 before D7, verified on. T8036 lamp explicitly off in temple. T8103 lamp lit before descent, exact on. T8119 lamp off in lit main D3 after teleport."
+      "notes": "Bought from Izchak T7582 18 gold, no debt. Price suggests oil lamp but not confirmed. BUC and fuel unknown; altar check before lighting. T7617 actual altar uncursed. Still no fuel or exact type verification. Carry outside bag and light only when needed. T7647 actual 'Your lamp is now on'; T7667 'Your lamp is now off.' Bought for18; source oil base10 and magic base50, likely oil, not formally identified; fuel unknown. Carry unlit in lit area, use only when needed. Relit T7733 for dark north room, presently lit; fuel exact unknown. Lamp off T7798 in temple, currently off. Relit T7834 before D7, verified on. T8036 lamp explicitly off in temple. T8103 lamp lit before descent, exact on. T8119 lamp off in lit main D3 after teleport. T8416 lamp turned on in dark D7 corridor, presently lit."
     },
     {
       "letter": null,
@@ -377,10 +377,10 @@
     },
     {
       "letter": "j",
-      "identity": "ebony wand (unknown)",
+      "identity": "ebony wand (probable secret door detection; not formally identified)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "Actual pickup D7 x56,5 T7746. Unknown type/charges, carry outside bag (L known cancellation), BUC and safe ID near temple before reliance. T7802 altar exact uncursed. At safe x34,4 adjacent (not on altar) prior dust X verified, E j appended Z T7804, no visible special effect, no vanished engraving or automatic type identification. Source engrave.c narrows to ordinary no-feedback wands including nothing/undead turning/opening/locking/probing or secret door detection with no found secret; not known teleport/sleep/fire/digging, don't rely on escape. One observed charge used, no exact identity. Keep outside bag pending formal identification."
+      "notes": "Actual pickup D7 x56,5 T7746. Unknown type/charges, carry outside bag (L known cancellation), BUC and safe ID near temple before reliance. T7802 altar exact uncursed. At safe x34,4 adjacent (not on altar) prior dust X verified, E j appended Z T7804, no visible special effect, no vanished engraving or automatic type identification. Source engrave.c narrows to ordinary no-feedback wands including nothing/undead turning/opening/locking/probing or secret door detection with no found secret; not known teleport/sleep/fire/digging, don't rely on escape. One observed charge used, no exact identity. Keep outside bag pending formal identification. T8506 prompt text stale after actual cursor returned to hero; j selected in normal mode instead triggered 'You can't jump very far' and no movement. Reconciled normal state; T8507 z j from real cursor prompt (y0) then hero cursor and world turn increase, no direction prompt/effect. Repeated T8523 x62,7 z j at actual prompt, returned hero cursor and pet movement with no direction/effect; next ordinary move confirmed mode. Source 3.6.7 engrave.c and zap.c zapnodir→findit returns silently if none. Of prior candidates, secret door detection is sole no-direction type; high confidence, not formally identified. Three observed uses incl earlier engraving, exact charges unknown. Never bag or self-zap."
     },
     {
       "letter": "q",
@@ -578,7 +578,8 @@
     "Main D5 T8255–8293: Q F readied. x35,9 north35,7 east45,7 north45,5→48,5 south48,13 (brief x48,14 then back) east53,13→54,12 east59,12→60,13 east67,13. Open door67,14 verified. Sole entrance anti-magic field67,15 farlook exact; crossed T8287 with no MR, Pw19→13, no HP effect; left south67,16. Ring mail + puce potion x67,17 left (duplicate potion in bag, no need burden). Down67,18 verified. Whistle pulled tame cat to67,17, farlook confirmed, descent T8293 to main D6 x70,8, cat followed x70,10 tame. Dust inscription eroded 'E      ?', no protective assumption. Known Oracle statue C group far away.",
     "Main D6 T8293–8380: x70,8→73,8→open73,9→73,10→72,11 south72,16. Hidden/known rolling boulder trap72,17 avoided via71,17→70,18; pet six tiles away and did not trigger it. Werejackal69,14 identified, pursued slowly to69,19; no melee/live infection, used magic whistle repeatedly to pull pet away from possible combat and trap. West route x68,18→67,19→66,19 open door→57,19→57,18→56,18→55,18→54,17 avoiding known dart trap53,18, west48,17→47,18 west32,18 north32,8→31,7 west22,7 north22,4→28,4→28,3 east49,3; verified open50,3→54,3. Full Pw19 recovered. Last cat54,4; no known hostile near. Down staircase colon confirms.",
     "Main D6 x54,3 prior safe save restored; farlook tame housecat54,4, colon stair confirmed. T8381 main D7 x15,18, pet15,17, full104 Pw19 AC−8, no nearby hostile. Known main D7 up15,18 and Sokoban return up67,6, not ordinary down. G3 prior explored ordinary D7 with reflection, Excalibur, food, ranged and pet, verified exit/return and conditionally defensive tools, no optional special entry.",
-    "Main D7 T8381–8411: up15,18, pet15,17, east22,17 north22,11→21,10→21,6 east30,6→30,5. Green-elf drank swirly potion and rose through ceiling; source-confirmed cursed gain level, called gain level. Elf moved away, no combat. East corridor and open35,5 to36,5. Shocking sphere36,8 source level6 speed13 AD_ELEC4d6 MR0; z L south charged direction, advanced adjacent36,6; two Excalibur hits killed with no explosion, damage or status. XP2779. Whistle T8411 pet37,6. North door38,4 closed, not explored."
+    "Main D7 T8381–8411: up15,18, pet15,17, east22,17 north22,11→21,10→21,6 east30,6→30,5. Green-elf drank swirly potion and rose through ceiling; source-confirmed cursed gain level, called gain level. Elf moved away, no combat. East corridor and open35,5 to36,5. Shocking sphere36,8 source level6 speed13 AD_ELEC4d6 MR0; z L south charged direction, advanced adjacent36,6; two Excalibur hits killed with no explosion, damage or status. XP2779. Whistle T8411 pet37,6. North door38,4 closed, not explored.",
+    "Main D7 T8411–8552: north door38,4 twice untrap negative, opened safely, corridor38,3 ends (one search before elf encounter). Lamp lit T8416. Second Green-elf identified, pet swap safe, F ranged hit, two Excalibur blows killed T8421 HP102→104, fresh elf corpse eaten completely T8435 no sleep-resistance message. Excalibur auto-search exposed sleeping gas trap39,7, avoided. Cat picked up thrown F, later dropped x35,18 and recovered T8552. Lower room west door40,18 now verified open, corridor x39..34 y18 →34,17→33,16 north33,13 east34,13 north34,10 connects open35,10 central room. Northeast west door56,7 twice untrap negative opened, x55..46,7→46,6 dead end, ten searches no new tile. Ebony j two verified nondirectional silent tests here and x62,7; likely secret door detection not formally identified; no doors found. Ctrl+O shows D7 only up to Sokoban, main down still undiscovered. Return via x57,8→56,9→55,10→52,10→51,11→51,12→48,12→48,17→47,17→46,18→41,18→40,18→35,18. No other visible hostile. Need systematically search western unvisited area (blank x0–12), north dead end from38,3 or other walls."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -596,7 +597,8 @@
     "Ettin zombie at spiked pit49,12 destroyed T7994, no damage. Three daggers retained on floor/pit region, do not enter pit for replaceable loot; use two remaining daggers and dart after checking quiver.",
     "D8 level teleport trap x64,14 confirmed by explicit message; avoid, unexpectedly moved to main D3. No injury/status, adjacent glyph d is statue (verified). Character remains same and all stats match. Reassess strategy rather than automatically retrace long Mines route.",
     "Main D5 owlbear wounded from one dagger, camera blind/flee at T8247. Last x26,12 T8251, now out of view, not dead. Avoid returning for dagger unless verified safe; no grip/status observed.",
-    "Main D6 werejackal at69,14→69,19 T8312, not killed or neutralized; no visible d since T8312. Avoid backtracking toward southeast unprepared. Rolling boulder trigger72,17 and boulder75,17 remain; dart trap53,18 object masks trap. Do not rely on ambient snoring/howling as proof of monster location. No disease or HP damage."
+    "Main D6 werejackal at69,14→69,19 T8312, not killed or neutralized; no visible d since T8312. Avoid backtracking toward southeast unprepared. Rolling boulder trigger72,17 and boulder75,17 remain; dart trap53,18 object masks trap. Do not rely on ambient snoring/howling as proof of monster location. No disease or HP damage.",
+    "D7 sleeping gas trap39,7 directly discovered T8434, avoid even if elf corpse possible sleep resistance; no resistance message so unconfirmed. Second Green-elf killed T8421, 2 HP lost/regenerated. First Green-elf migrated upward with cursed gain level, not dead. D7 main down unknown, no excessive repetitive searches at one dead end."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -605,7 +607,7 @@
     "Exact burned Elbereth at D7 x23,11 verified T7955, both snake and orc mummy fled. Stand on ward while threats assessed; do not assume permanent if attacking. A fire wand has at least three observed uses, remaining charges unknown."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "T8411 Main D7 x36,5 HP104 Pw19 AC−8 XL9 XP2779, tame cat37,6. North closed door38,4 to unexplored area; check traps and open with key if appropriate, stop on new threats. Search for main down, no blind door/unknown item. Wand L five uses, A four, exact charges unknown. Need poison/MR and escape.",
+  "next_action": "T8552 D7 main x35,18 full104 AC−8 XL9 XP2810, housecat36,18, F dagger recovered and readied. Search for main down via western unvisited room perimeters/hidden corridors, avoid sleeping gas trap39,7; northeast and lower loop no down. Ebony j likely secret door detection, no-direction silent, test selectively at unexplored boundaries with verified prompt; lamp on. No new threats visible; MR/poison/fire resistance still missing.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1507,6 +1509,12 @@
       "observed_at": "2026-12-25T01:04:47.403Z",
       "turn": 8411,
       "summary": "Green-elf escaped upward after swirly potion, actual call prompt; official muse.c exact gain-level branch, named. Shocking sphere at36,8 identified, cancellation L south T8409 (direction prompt, sphere moved adjacent), T8410 two melee hits killed, HP104 and no shock explosion, XP2779. Cat retrieved with whistle T8411 at37,6."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T01:11:26.751Z",
+      "turn": 8552,
+      "summary": "Two checked door openings38,4 and56,7. Green-elf defeated after one ranged dagger and two controlled melee hits, HP min102 then full, elf corpse finished no resistance message. Trap39,7 explicitly found. New mapped lower loop to34,10, east dead end46,6 searched10, j two nondirectional silent tests, source likely secret detection. No further threats. Pet dropped dagger, exact F +0 at ready T8552 x35,18."
     }
   ],
   "model_metadata": {
