@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1363,
+  "sequence": 1364,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T11:16:55.465Z",
-  "checkpointed_at": "2026-12-25T11:16:55.465Z",
-  "base_revision": "f4056c21ad4dd39ba95582f2f6dd347923ea4916",
+  "observed_at": "2026-12-25T11:22:01.256Z",
+  "checkpointed_at": "2026-12-25T11:22:01.256Z",
+  "base_revision": "870dd540850d54f29e109dd527f38360c4be54fe",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,17 +20,17 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 20,
     "max_dungeon_level": 21,
-    "turn": 13885,
-    "x": 17,
-    "y": 9
+    "turn": 14010,
+    "x": 28,
+    "y": 6
   },
   "stats": {
-    "hp": 124,
-    "hp_max": 124,
-    "power": 21,
-    "power_max": 21,
+    "hp": 132,
+    "hp_max": 132,
+    "power": 22,
+    "power_max": 22,
     "ac": -7,
-    "xl": 11,
+    "xl": 12,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 435,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 12347
+    "experience_points": 20000
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -686,7 +686,7 @@
       "quantity": 1,
       "buc": "blessed",
       "wear": "carried",
-      "notes": "Izchak lighting store at x29,20 actual for sale18, bought and paid T12123. Likely ordinary oil lamp by price base10 + surcharge, not exact flashlight/magic ID; BUC before use, check actual lighting and fuel. Separate from old empty lamp in bag. T12148 lawful altar amber flash, direct g blessed lamp. T12150 applied exact 'Your lamp is now on', T12151 exact off. Function proven, fuel positive but exact duration unknown, keep extinguished on lit floors. T12184 actual switched on at Minetown down stair before descent; currently lit, exact fuel remaining unknown. T12601 exact 'Your lamp is now off.' in Minetown. T12673 switched on for dark west Minetown; still lit. T12774 exact lamp off in lit main D3. T13339 lamp on in D13 dark corridor. Exact lamp flickers T13835 and T13885, fuel low; currently lit, seek replacement/oil; no assumed duration."
+      "notes": "Izchak lighting store at x29,20 actual for sale18, bought and paid T12123. Likely ordinary oil lamp by price base10 + surcharge, not exact flashlight/magic ID; BUC before use, check actual lighting and fuel. Separate from old empty lamp in bag. T12148 lawful altar amber flash, direct g blessed lamp. T12150 applied exact 'Your lamp is now on', T12151 exact off. Function proven, fuel positive but exact duration unknown, keep extinguished on lit floors. T12184 actual switched on at Minetown down stair before descent; currently lit, exact fuel remaining unknown. T12601 exact 'Your lamp is now off.' in Minetown. T12673 switched on for dark west Minetown; still lit. T12774 exact lamp off in lit main D3. T13339 lamp on in D13 dark corridor. Exact lamp flickers T13835 and T13885, fuel low; currently lit, seek replacement/oil; no assumed duration. T13935 considerable flicker, T13960 about to go out, T13962 actual 'Your lamp is now off.' Low fuel reserve, not lit, do not assume useful full charge."
     },
     {
       "letter": null,
@@ -839,6 +839,14 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": " Direct altar BUC and pickup at D20 x28,6 T13764–13774 verified uncursed; exact charges/identity otherwise unchanged."
+    },
+    {
+      "letter": null,
+      "identity": "potion of gain level",
+      "quantity": 0,
+      "buc": "uncursed",
+      "wear": "consumed",
+      "notes": "T13967 picked G D20 x62,18, returned to chaotic altar28,6; T14009 exact uncursed, T14010 quaffed to XL12, 132/132HP, Pw22/22, XP20000."
     }
   ],
   "identified_items": [
@@ -1141,7 +1149,8 @@
     "New D20 x9,9 T13716 full124, room x4..17 y8..10, down stair x17,9 visible, closed east door18,9. No up or hostile identified, arrival via forced fall. Full exploration and return route required before voluntary descent.",
     "D20 T13716–13780: down17,9 verified, west starting room x4..17 y8..10, east door18,9→19,10→20,11..13→22,16→door23,16 south room x24..26 y15..19. Cloth spellbook26,18 left. North doorway24,14→24,13→25,12..10→27,9→27,8 altar room. Invisible stalker surprise hit5HP, retreated to room, blindfold and telepathy identified E, source monst.c speed12 AC3 4d4 physical only; waited on known tile25,17, two Excalibur blows killed T13748 for1 extra HP, no status except voluntary blindness removed immediately. Corpse25,16 left to avoid eat.c 60 turns stunned and temporary invis without preexisting Invis. FullHP recovered. Chaotic altar28,6, no priest seen; dropped/picked E ZLORFIK, e lockpick, F digging, A fire, s blindfold, w ration, d2 lizard, z cookie confirmed uncursed. Hidden north door28,4 revealed by Excalibur searching, opened; three explicit searches from doorway failed to reveal trap door28,3. First single step there forced D21 (not voluntary). D20 return stairs unknown. Avoid trap28,3; other exits east29,5/30,7 not explored.",
     "D21 initial T13780 x46,9, HP124/124, Pw21, XL11 XP12299, $346, normal status. Room x46..48 y7..9, % at47,7, B48,9 farlook exact raven, boulder43,9 west, opening45,9 and corridor44,9. No up/down visible. No confirmed pet on D21.",
-    "D21 T13780–13885: raven x48,9, two daggers hit then two sword blows killed, 1HP lost healed and both daggers recovered. Egg47,7 left. Yellow light50,8 at east door49,7; source mhitu.c explmu AD_BLND→mondata.c resists_blnd returns true if Blind; wore uncursed blindfold s, exact explosion and 'You seem unaffected by it', removed immediately. Telepathy showed dense room x55..60 y6..9 with mixed C/T/o/h/k/G/@, avoid unverified crowd. West path45,7 door→44..41,7→40,8→39,9→38,10..11→37,11 central room27..37 y7..11; chest31,8 left G4/G6 because source lock.c triggers trap when unlocking, trap.c possible instant poison. West door26,11 unlocked with i, opened. Corridor25,11→23,10 found secret passage→22,10→21,11–12→20,13→19,13..16→18,17→16,17→15,17 door→SW room11..14 y17..19, $28 collected11,18. Hungry T13852, ate w ration T13858, normal. Hidden north doors12,16 and14,16; opened12,16, route12,15→13,14/13→14,12..10→14,9–7. NW room13..16 y4..9; verified up16,6, $61 collected15,4, bear trap16,5 explicitly discovered and bypassed on route15,5→16,6. Native climb up exact, D20 return x17,9 T13885 HP124/124 $435 XP12347. D21 down remains unknown."
+    "D21 T13780–13885: raven x48,9, two daggers hit then two sword blows killed, 1HP lost healed and both daggers recovered. Egg47,7 left. Yellow light50,8 at east door49,7; source mhitu.c explmu AD_BLND→mondata.c resists_blnd returns true if Blind; wore uncursed blindfold s, exact explosion and 'You seem unaffected by it', removed immediately. Telepathy showed dense room x55..60 y6..9 with mixed C/T/o/h/k/G/@, avoid unverified crowd. West path45,7 door→44..41,7→40,8→39,9→38,10..11→37,11 central room27..37 y7..11; chest31,8 left G4/G6 because source lock.c triggers trap when unlocking, trap.c possible instant poison. West door26,11 unlocked with i, opened. Corridor25,11→23,10 found secret passage→22,10→21,11–12→20,13→19,13..16→18,17→16,17→15,17 door→SW room11..14 y17..19, $28 collected11,18. Hungry T13852, ate w ration T13858, normal. Hidden north doors12,16 and14,16; opened12,16, route12,15→13,14/13→14,12..10→14,9–7. NW room13..16 y4..9; verified up16,6, $61 collected15,4, bear trap16,5 explicitly discovered and bypassed on route15,5→16,6. Native climb up exact, D20 return x17,9 T13885 HP124/124 $435 XP12347. D21 down remains unknown.",
+    "D20 T13885–14010: returned down17,9 to altar via mapped safe southern route. East altar exit29,7→32,7→33..35,8→36,9→37 doorway→38..46,9/10 central room, 11 arrows43,10 left. D20 cave spiders identified source monst.c level1 speed12 physical1d2, nonpoisonous corpse conveys MR_POISON chance; five killed total here, first dagger hit with recovery, several surprise bites1HP in dark. Two fresh corpses44,10 T13986–89 and39,9 T13996–99 eaten safely, no poison resistance message. East exit47,10→48,10..13→49,14→50,15..16→51,17..18→54,18→55 door→SE room56..63 y14..18, potion gain level62,18 found, lamp low warning then extinguished to preserve remaining fuel. Returned exact route to altar28,6, G confirmed uncursed T14009 and quaffed T14010. XL12/20000, HP132/132 Pw22/22. No D20 up yet; unresolved east altar door29,5, potential secret door SE room. D20 forbidden trapdoor28,3. Distant u last x72,4 telepathy (unknown)."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1185,7 +1194,8 @@
     "G8 recovery T13476–13512 successful. Source 3.6.7 hack.c losehp: Upolyd subtracts u.mh, rehumanize when <1, returns before base damage; polyself.c checks Unchanging and base HP. Confirmed amulet reflection (not Unchanging), base healthy 124 before transform. Poison instant kill unlike direct physical losehp, avoid bat. Retreat via known36,16→39,16. Wall kicks east known solid wall source dokick.c 1–3 physical at Co>15, generate wounded leg, reduced form19→6 with bounded waits and bat-distance checks. More efficient nonpoison method source dothrow.c toss_up: ordinary nonpetrifying dagger onto own metallic helm limits damage to 1 before damage bonus, losehp; confirmed actual hard helmet, no worn damage bonus. Used b corroded dagger vertical throws and pickup each until form6→5→4→3→2→1→0, exact 'You return to dwarven form!' T13512 and full base124 HP, AC−7 XL11 XP11580. STOP immediately on reversion, no further intentional damage. Cat recalled alive tame; bat wandering, no confirmed death. This is legitimate controlled form recovery, not a save exploit. Do not copy if Unchanging/base HP unknown, poison or fragile/petrifying object, no metallic helmet, or nearby active hostile.",
     "D18 trap door x47,11 forced D20 transition despite previous searches around doorway. G2/G8: do not chain new unvisited corridor beyond doorway before local presearch; no known D18 up or D19 map. Actual full HP, no status. G7 voluntary further descent not justified before route and readiness.",
     "D20 trap door28,3 NOT revealed by three deliberate searches from door28,4, forced D21. Explicit evidence search cannot guarantee hidden trap absence. G7 applies to deliberate transitions; now need recover return route. Raven48,9 (speed20, physical/binding claw; see source verified), two tiles east, no active damage. Nearby corpse identity unknown. No pet visible.",
-    "D21 poison protection still absent; chest31,8 not opened because lock/untrap can trigger fatal needle/gas, G4/G6 block optional. East crowded room x55..60 y6..9 not explored; no intentional entry. Bear trap16,5 avoid. Up16,6→D20 down17,9 confirmed. Lamp flickers twice, food ration consumed, seek nutrition and light. Current D20 no nearby hostile visible."
+    "D21 poison protection still absent; chest31,8 not opened because lock/untrap can trigger fatal needle/gas, G4/G6 block optional. East crowded room x55..60 y6..9 not explored; no intentional entry. Bear trap16,5 avoid. Up16,6→D20 down17,9 confirmed. Lamp flickers twice, food ration consumed, seek nutrition and light. Current D20 no nearby hostile visible.",
+    "D20 lamp low, now OFF. Monster glyphs in dark can be remembered/stale (farlook 'dark part of a room'); actual bite and telepathy distinguish local cave spider. Do not equate no glyph with no threat; use verified brief stationary telepathy, beware mindless and darkness. Source cave spider nonpoisonous corpse, two eaten no confirmed intrinsic. XL12 closer to quest, no other capability change."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -1198,7 +1208,7 @@
     "Current e paid noncursed scare-monster scroll T12610; verified successful purchase/pickup. Source floor ward can protect against many nonimmune foes, not general teleport; leave e on floor if deployed and verify actual flee, don't assume retrieval/reuse."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D20 x17,9 on known down (D21 now returnable). Seek D20 up to D19/D18 along known safe routes; explore altar east exits29,5/30,7. Avoid trap28,3. Need food and light, no poison/MR/fire/heal. Do not delve further merely due depth.",
+  "next_action": "D20 x28,6 full132. Continue mapping from east altar door29,5 (not north trap28,3). Seek up route, food, source-verified poison/MR/fire/heal and lamp replacement. XL12, quest needs14. No voluntary deeper entry.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2892,6 +2902,12 @@
       "observed_at": "2026-12-25T11:16:55.465Z",
       "turn": 13885,
       "summary": "D21 raven killed 2 daggers +2 sword, daggers both recovered, no blindness. Yellow light blast prevented by blindfold, actual unaffected, normal sight restored. Dense east room excluded, optional chest deferred. $89 collected, ration consumed and hunger normal, bear trap detected and avoided. Verified up16,6 climbed to D20 x17,9 T13885 HP124/124 Pw21/21 AC−7 XL11 XP12347 $435; no adjacent threat, lamp low."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T11:22:01.256Z",
+      "turn": 14010,
+      "summary": "D20 east explored to SE room, G gain level found62,18 T13967, lamp low→off T13962. Five cave spiders killed including one dagger, both daggers retained; two fresh nonpoisonous corpses eaten with no intrinsic message. Return to altar28,6, exact uncursed G T14009, quaff G T14010 'Welcome to experience level 12', HP132/132 Pw22/22 AC−7 XL12 XP20000 $435 normal. No adjacent foe."
     }
   ],
   "model_metadata": {
