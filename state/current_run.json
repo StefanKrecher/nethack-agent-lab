@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1373,
+  "sequence": 1374,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T12:15:06.104Z",
-  "checkpointed_at": "2026-12-25T12:15:06.104Z",
-  "base_revision": "7a0bb8ae72a2fe116966b9cd4c714f763cd8cf4a",
+  "observed_at": "2026-12-25T12:19:43.663Z",
+  "checkpointed_at": "2026-12-25T12:19:43.663Z",
+  "base_revision": "2b6c5d1f526a4c7b3bcec06502c71f73249e391a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 21,
-    "turn": 14830,
-    "x": 36,
-    "y": 18
+    "turn": 14880,
+    "x": 47,
+    "y": 10
   },
   "stats": {
     "hp": 132,
     "hp_max": 132,
     "power": 22,
     "power_max": 22,
-    "ac": -7,
+    "ac": -6,
     "xl": 12,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -56,7 +56,8 @@
     "Extrinsic reflection from uncursed amulet of reflection o: identify T8087 and actual 'being worn' T8088. Protects against reflecting rays and Medusa gaze when worn; does not establish MR or other intrinsic resistances.",
     "Extrinsic shock resistance: T9491 direct identify black onyx as uncursed ring of shock resistance, T9492 worn left hand. Confirmed ring only, not intrinsic.",
     "T10108–09 blindfold mechanically verified removable and telepathy works with Blind; actual farlook E invisible stalker54,5, small mimic8,6/large mimic9,6, rothe68,7, no nearby hostile. Blindfold s noncursed now proven via successful removal. Use briefly from safe positions to assess intelligent monsters; not mindless monsters or traps.",
-    "T12009 actual +0 dwarvish mithril-coat h worn, noncursed from isolated voluntary pet step, +0 mummy wrapping B re-worn, AC−7. NetHack 3.6.7 objects.c mithril AC6 MC2 weight150, old plate AC7 MC2 weight450. Both armor types MC2; coat lighter and rust-resistant material. +0 plate g carried but not worn; sell to clear burden."
+    "T12009 actual +0 dwarvish mithril-coat h worn, noncursed from isolated voluntary pet step, +0 mummy wrapping B re-worn, AC−7. NetHack 3.6.7 objects.c mithril AC6 MC2 weight150, old plate AC7 MC2 weight450. Both armor types MC2; coat lighter and rust-resistant material. +0 plate g carried but not worn; sell to clear burden.",
+    "T14875 inventory reverified uncursed reflection amulet o worn, shock ring r, blessed rustproof +3 Excalibur a wielded. Leather gloves p explicitly worn then DESTROYED T14877, armor AC−6. No MR confirmed. Do not rely on stale protection record."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -119,12 +120,13 @@
       "enchantment": 1
     },
     {
-      "letter": "p",
+      "letter": null,
       "identity": "leather gloves",
       "enchantment": 0,
-      "quantity": 1,
+      "quantity": 0,
       "buc": "not cursed (pet-tested); blessed vs uncursed unknown",
-      "wear": "worn"
+      "wear": "destroyed by invisible spellcaster T14877",
+      "notes": "Actual exact 'Your gloves vanish!' AC−7→−6. No replacement gloves confirmed; do not touch/use cockatrice corpse or rely on former gloves."
     },
     {
       "letter": null,
@@ -1182,7 +1184,8 @@
     "D19 T14508–14541: down13,14 confirmed; dark room x7..17 y14..17, west door6,17 opened, corridor5,17→5,12→6,12→7,11..9. North doorway11,13, corridor11,12 uncharted alternate. Gold3 at10,16. Wood golem surprise13,15, mindless, killed four checked Excalibur blows without damage. Bag Q lamp extracted and lit; 7 uncursed invocation and5 cursed candles preserved. Brief blindfold telepathy revealed NW dense mixed group x3..5 y4..8 (warhorse, wraith, peaceful couatl, yeti, little dog and unclassified e,:,l,o,d); avoid voluntary entry. At T14541 after interrupted prior execution, actual live original tab shows x7,9 HP132/132, Z7,6 three north, not yet identified.",
     "D19 T14541–14654: orc zombie7,6 farlook; b dagger hit, sword destroyed at7,8, b recovered7,6 T14546, no damage. NW closed door6,4 adjacent known dense mixed group; did not open. Returned mapped west route to south room. North doorway11,13 and corridor11,12→14,12→15,11→17,10 ochre jelly exact farlook; avoided acid/engulf, withdrew. Southern room x7..20 y14..17, east exit21,17→30,17, single verified boulder push to32,17; diagonal bypass31,17↔32,16. East corridor32..45 y16 dead end, 22 deliberate searches including brief lamp illumination no extension. Brief telepathy T14636 distant d44,11 and same NW group; sight restored. Returned east exit21,17 T14654; no new visible threats, both lamps extinguished, full132HP.",
     "D19 T14654–14685: southern edge17,17 search5 negative. Ochre jelly caught up at15,17, retreated diagonally from16,17 via17,16→17,15→16,14→11,14, no damage. Jelly followed slowly into room, northern blocked corridor now clear; went 11,13→11,12→15,11→17,10→20,10. Leather golem20,9 identified, 3 individually verified sword attacks destroyed no damage, armor drops left. T21,8 farlook explicitly rock troll STATUE, not live hostile. Large dog19,8 attacked (bite4HP), then 3 checked sword hits killed, minimum126/132, no extra threats. Confirmed up21,6, climbed T14685 to D18 x62,5 HP129/132, same stats and no immediate hostile. D18 down62,5 arrival verified; D19 up21,6. D18 known trapdoor47,11 avoid; recover up through new NE room/previous map.",
-    "D18 T14685–14830: #terrain zero-turn confirmed down62,5, no known up. NE room west passage x58,5→56,5→55..52,4. Killer bee55,4 adjacent exact farlook, immediate one expert Excalibur kill with no damage given no poison resist and fast threat; blindfold telepathy no further bees. Door51,4 opened after search; room48..50 y3..5, $13 collected, south door48,6→48,10→49,11→49,12→49,13 west45,13→45,12→45,11, explicitly bypassed trapdoor47,11. Mapped return via45,10→44,9→43,8→42,8→43,7–5→42,5 through central room to34,6→31,6→31,7→30,8→29,8–10→28,11→27,12→26,13→25,14–16→24,16→23,16→22,15→23,15→23,14→23,13→22,12→21,12–10→17,10→16,9→15,8. Hidden door15,7 found by Excalibur, not opened. West x12,3/5/7/8 searches all negative; actual southwest route x13,8→14,9→15,10–18, locked door14,18. Blindfold showed peaceful black naga11,18, other @3,4 unknown distant, safely uncovered and unlocked via i and opened. Southwest dark room x5..13 y17–19, bypassed peaceful black naga. Verified up5,18, climbed T14830 D17 arrival x36,18 with full132 HP, $516 XP20722, no visible hostile, dust engraving ?||e e? not a valid ward. D17 down36,18 confirmed by transition; known pit D17 x8,17 avoid."
+    "D18 T14685–14830: #terrain zero-turn confirmed down62,5, no known up. NE room west passage x58,5→56,5→55..52,4. Killer bee55,4 adjacent exact farlook, immediate one expert Excalibur kill with no damage given no poison resist and fast threat; blindfold telepathy no further bees. Door51,4 opened after search; room48..50 y3..5, $13 collected, south door48,6→48,10→49,11→49,12→49,13 west45,13→45,12→45,11, explicitly bypassed trapdoor47,11. Mapped return via45,10→44,9→43,8→42,8→43,7–5→42,5 through central room to34,6→31,6→31,7→30,8→29,8–10→28,11→27,12→26,13→25,14–16→24,16→23,16→22,15→23,15→23,14→23,13→22,12→21,12–10→17,10→16,9→15,8. Hidden door15,7 found by Excalibur, not opened. West x12,3/5/7/8 searches all negative; actual southwest route x13,8→14,9→15,10–18, locked door14,18. Blindfold showed peaceful black naga11,18, other @3,4 unknown distant, safely uncovered and unlocked via i and opened. Southwest dark room x5..13 y17–19, bypassed peaceful black naga. Verified up5,18, climbed T14830 D17 arrival x36,18 with full132 HP, $516 XP20722, no visible hostile, dust engraving ?||e e? not a valid ward. D17 down36,18 confirmed by transition; known pit D17 x8,17 avoid.",
+    "D17 T14830–14880 Rogue level: native #terrain shows up%9,17 (prior exact ascent D16) and down%36,18. Blindfold showed 3 D, E,c,H and peaceful invisible golden naga at38,9 then40,9; no blind travel. From down room x34..37 y16..19 north doorway36,15→36,14→38,14 dust corrupted→49,14→49,13 doorway→room46..49 y9..12→west doorway45,9→43,9. At T14874 observed 'The blast of sleep gas hits it' twice, no HP effect; blindfold farlook orange dragon35,9 and yellow dragon32,9, third D27,11 and H25,11 unknown, E/c near NE but exact identity not confirmed. Source 3.6.7 monst.c dragons speed9 LVL15 AC−1, 3d8 bite and 1d4 claws; reflection breath protection verified worn. T14876 exact fingertip dust Elbereth43,9 verified via colon. At42,9 tried one west step near earlier naga; actual invisible block at41,9, exact 'Wait! There's something there you can't see! It screams! It bites! Something casts a spell at you! Your gloves vanish!' HP132→129 AC−7→−6. Hostile invisible caster identity uncertain (may be prior peaceful naga angered on contact; verify, do not assert). G8 retreat east to43,9, dust text already corrupted '?lberetn', then44,9→45,9→46,9→47,10 off line, HP132 restored. I41,9 remained in remembered view, no followup damage. Do not voluntarily approach without identifying invisible target and safer strategy, avoid c and new armor destruction. D17 northward cluster must not be blindly engaged; alternative from down room EAST doorway38,17 uncharted."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1233,7 +1236,8 @@
     "D19 Z7,6 in narrow corridor north, identity unknown; stop and farlook before movement. NW dense group not verified safe; no intentional entry. No native save after last interrupted window; live same character verified T14541, checkpoint reconciled before any more moves.",
     "D19 NW closed door6,4 blocks dense cluster; ochre jelly17,10 not defeated, last known northern branch. No known passage beyond east corridor45,16 despite bounded searches; distant d44,11 telepathy suggests room elsewhere. Both Q/g lamp low and off; no extra light assumed. Maintain known route and no optional descent.",
     "D19 jelly alive last15,15 within southern room; bypass success no damage. D18 return at62,5 new room, no immediate hostile visible but dark/unexplored western exit. Both lamps low/off; don't descend again. G3 ascent safer strategic return, G2 avoid jelly rather than passive acid, G0 farlook T statue distinction.",
-    "D17 same prior threat level; T14830 arrival x36,18, incomplete dust engraving not reliable. Former D17 hostile vampire and thrown daggers previously noted; do not assume gone. Both lamps low/off, no poison, MR, fire or confirmed teleport. D18 trapdoor47,11 safely bypassed. Telepathy peaceful black naga left untouched."
+    "D17 same prior threat level; T14830 arrival x36,18, incomplete dust engraving not reliable. Former D17 hostile vampire and thrown daggers previously noted; do not assume gone. Both lamps low/off, no poison, MR, fire or confirmed teleport. D18 trapdoor47,11 safely bypassed. Telepathy peaceful black naga left untouched.",
+    "CRITICAL new D17 invisible caster armor destruction T14877. No gloves; cockatrice/petrification risk, four lizards still available. Actual reflection o worn, no MR. Two adult dragons and unclassified D/H plus E/c, west corridor dangerous. Dust ward failed durability after single departure. Do not step toward stale last-known peaceful invisible coordinates; refresh telepathy before crossing; actual hostility not confirmed as same creature. Current off-axis room x47,10 full132 and AC−6, no visible nearby threat, I last41,9."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -1247,7 +1251,7 @@
     "New D20 T14045 M exact uncursed potion of extra healing, accessible outside bag, use before HP emergency when applicable. F exact uncursed but 4 prior charges expended, unknown remaining; camera conditional; no teleport."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D17 arrival verify map using #terrain, identify former Olog/vampire hazards via brief telepathy, known up route with no optional deeper descent. Seek nutrition and capability preparation, do not rely on degraded ward.",
+  "next_action": "Avoid west corridor spellcaster and dragon crowd; check brief telepathy from safe room then examine alternate route via south doorway and east doorway38,17 from down room. Seek replacement gloves and MR. Do not treat visible I as actual creature location without fresh sensing; preserve current character.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3001,6 +3005,12 @@
       "observed_at": "2026-12-25T12:15:06.104Z",
       "turn": 14830,
       "summary": "D18 killer bee one checked Excalibur hit, no poison or HP loss; gold13 collected; actual trapdoor47,11 bypassed via southern room; west branch through unlocked14,18, peaceful black naga avoided, found up5,18. Native climb verified D17 x36,18 T14830 HP132/132 Pw22/22 AC−7 XL12/20722 $516 normal hunger; degraded dust engraving."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T12:19:43.663Z",
+      "turn": 14880,
+      "summary": "D17 explored from down36,18 via north loop and west corridor; orange/yellow dragons farlook, sleep breath seen on others, reflection confirmed. Exact dust Elbereth verified T14876 then degraded. T14877 invisible block/bite/spell destroyed p gloves, AC−6. Safely escaped into east room x47,10 T14880 full132/132, Pw22/22 XL12/20722 $516. No new input pending. G8 checkpoint."
     }
   ],
   "model_metadata": {
