@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1299,
+  "sequence": 1300,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T06:16:07.725Z",
-  "checkpointed_at": "2026-12-25T06:16:07.725Z",
-  "base_revision": "8a6eb8aace95174af7247ba53b4ac6dd03f7592c",
+  "observed_at": "2026-12-25T06:18:16.115Z",
+  "checkpointed_at": "2026-12-25T06:18:16.115Z",
+  "base_revision": "da89fda6b705a22561222094b6918ee0e7fd63bf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 17,
-    "turn": 12009,
-    "x": 70,
-    "y": 8
+    "turn": 12018,
+    "x": 66,
+    "y": 10
   },
   "stats": {
     "hp": 124,
@@ -32,8 +32,8 @@
     "ac": -7,
     "xl": 11,
     "hunger": "normal",
-    "encumbrance": "burdened",
-    "gold": 53,
+    "encumbrance": "unencumbered",
+    "gold": 353,
     "wisdom": 11,
     "strength": 18,
     "dexterity": 15,
@@ -79,13 +79,13 @@
       "wear": "worn"
     },
     {
-      "letter": "g",
+      "letter": null,
       "identity": "plate mail",
       "enchantment": 0,
       "buc": "uncursed",
-      "quantity": 1,
-      "wear": "carried, no longer worn",
-      "notes": "Actual remove T1149, altar drop/pickup T1150–1151 verified uncursed +0 plate mail, re-wore T1156 AC−4. T12006 finish taking off mail; T12009 inventory confirms carried only. Sell for cash and capacity after successful replacement verified."
+      "quantity": 0,
+      "wear": "sold to Lucrezia",
+      "notes": "Actual remove T1149, altar drop/pickup T1150–1151 verified uncursed +0 plate mail, re-wore T1156 AC−4. T12006 finish taking off mail; T12009 inventory confirms carried only. Sell for cash and capacity after successful replacement verified. T12018 exact sold for 300 gold, unencumbered, no longer owned."
     },
     {
       "letter": "i",
@@ -960,7 +960,7 @@
     "New e scare monster scroll (T11457 successful pickup implies noncursed per 3.6.7 pickup.c). Conditional defensive floor ward, verify applicability; unlike permanent engraved Elbereth, cannot assume safe reuse/pickup. Keep accessible; no teleportation capability confirmed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Player70,8 public corridor near Lucrezia general store T12009, h +0 dwarvish mithril-coat worn and B wrapping worn, actual AC−7, HP124, burdened from carrying old plate g. Sell old plate g to Lucrezia (expected ~300z but verify) from shop interior, no trading unknown items. After sale verify unburdened and available gold; seek light source/tool shop, carry emergency ration outside, unknown IDs, healing/MR/poison prep, forward progress. Do not recover pet-carried sold goods; no fire rays. Cat near72,8, verified tame. Avoid peaceful G/watch. No prayer.",
+  "next_action": "Lucrezia general store player66,10 T12018 full124 HP AC−7, $353, unencumbered after plate sale. Armor capacity improved 300 weight at cost 1 AC, same suit MC2. Check inventory and take one emergency ration out of bag on clear public tile; seek useful unidentified ring/potion only after actual quote and strategic assessment, no blind wear/drink. Wand for sale69,10 is own prior depleted cold wand, do NOT rebuy; ring mail68,11 downgrade, do not buy. Goal next tool shop lantern/tin opener then focused ID, healing, poison/MR, move forward. Cat tame alive last T12011 whistle; new rumors of G combat mean verify after shop. No prayer/rays.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2270,6 +2270,12 @@
       "observed_at": "2026-12-25T06:16:07.725Z",
       "turn": 12009,
       "summary": "Shop safely exited after paid purchase, no debt. Clean public tile70,8 colon no objects, nearby G farlook peaceful gnomish wizard. Dropped h alone T11994, unencumbered; stepped71,8, cat voluntarily moved onto exact armor70,8 T11997 with no reluctance, separately farlook tame housecat. No forced teleport during test. Swapped and recovered h T11999 with temporary burden. T12001 removed wrapping; T12006 removed plate, AC−1; T12007 donned h, AC−7; T12009 wrapping re-worn. Exact inventory confirms h +0 dwarvish mithril-coat worn, g uncursed +0 plate mail not worn, B +0 mummy wrapping worn, Excalibur still active. HP124 throughout, $53, Burdened because old plate carried. G4/G6 pass via same-item voluntary BUC test and safe isolated locale; no prayer, no harmful item."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T06:18:16.115Z",
+      "turn": 12018,
+      "summary": "T12010 heard some noises, whistled T12011 cat reappeared, no HP loss. Reentered Lucrezia T12013. m-prefix pass and alternate path, no aggression. At66,10 T12017 dropped g, exact offer300; y T12018 'You sold an uncursed +0 plate mail for 300 gold pieces. Your movements are now unencumbered.' Actual $353, HP124 Pw21 AC−7 XL11 XP10344. Farlook actual wand of cold at69,10 for233 (own previously sold/depleted), ring mail at68,11 for133; neither purchased. Same +0 mithril equipped, net trade cost20 plus prior low-value sales, 300 weight saved. No unpaid."
     }
   ],
   "model_metadata": {
