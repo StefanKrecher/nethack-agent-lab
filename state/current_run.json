@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1437,
+  "sequence": 1438,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T16:23:57.762Z",
-  "checkpointed_at": "2026-12-25T16:23:57.762Z",
-  "base_revision": "509ecd0847f095ea00539ba8ae071353f1e8d774",
+  "observed_at": "2026-12-25T16:26:54.232Z",
+  "checkpointed_at": "2026-12-25T16:26:54.232Z",
+  "base_revision": "6e4bd0e6bfe6e4350ab5710a6802594f80897f95",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 16502,
+    "turn": 16511,
     "x": 54,
-    "y": 18
+    "y": 16
   },
   "stats": {
     "hp": 132,
@@ -63,7 +63,8 @@
     "T15045 oilskin cloak T +0 worn (MC2 source objects.c), T15056 O +2 speed boots worn and exact speed up a bit more; intrinsic+extrinsic very fast. Existing greased GDSM MR, reflection o and shock r, St25 gloves. AC−11.",
     "T15060 polished silver shield X worn, AC remains −11; source 3.6.7 shield of reflection, redundant with worn amulet o. GDSM MR, very fast boots, gauntlets+St25, oilskin MC2 unchanged. Full HP T15104.",
     "T15200 live inventory confirms a blessed rustproof +3 Excalibur wielded, o reflection uncursed, r shock uncursed, U gray dragon scale mail and X+2 reflection shield worn, +2 speed boots and gauntlets unchanged, AC−11 St25. Curse can lock gear despite MR; no BUC assumption for unlabeled items until altar. MR reduced curse but did not prevent it.",
-    "T15803–08 exact blessed rustproof +4 Excalibur wielded, T15807 nonconfused uncursed remove curse (read.c W_WEP and wornmask) with q wielded restored noncursed q and all cursed worn items; no direct exact BUC of unlabeled armor, but source ensures noncursed unless later curse. a restored immediately and HP132 throughout."
+    "T15803–08 exact blessed rustproof +4 Excalibur wielded, T15807 nonconfused uncursed remove curse (read.c W_WEP and wornmask) with q wielded restored noncursed q and all cursed worn items; no direct exact BUC of unlabeled armor, but source ensures noncursed unless later curse. a restored immediately and HP132 throughout.",
+    "T16501 explicit enlightenment: magic-protected, cold/shock/level-drain resistant, telepathic, automatic searching, infravision, stealthy, small defense bonus, guarded, very fast, reflection; piously aligned, lucky, can safely pray at that observed point. No poison/fire/sleep shown. T16510 lawful dwarf safe single-species master mind flayer genocide (not h class), verify result; alignment/luck not re-enlightened afterward."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -510,10 +511,10 @@
     },
     {
       "letter": "l",
-      "identity": "scroll labeled KIRJE",
-      "quantity": 2,
+      "identity": "scroll of genocide (KIRJE)",
+      "quantity": 1,
       "buc": "uncursed",
-      "notes": "T9512 obtained from second chest D10 x8,6, no identity inferred. T9834 exact put in bag, recheck letter upon extraction. T12084–12096 exact Tyr altar drop and pickup confirmed uncursed; carried letter N. Identity still unknown; no blind use. T12612–19 exact sale quote 113z, declined and recovered no-charge same verified letter. Inferred base price class only (unknown-item 3/8 rounded). No exact identity. T15050 put in u, exact output; not open inventory. T15749 direct bag extraction exact count/letter. T15783–15798 Lucrezia quote 225 total (3/8 rate; quantity 2), base 300, declined and exact recovered. Type remains unknown.",
+      "notes": "T9512 obtained from second chest D10 x8,6, no identity inferred. T9834 exact put in bag, recheck letter upon extraction. T12084–12096 exact Tyr altar drop and pickup confirmed uncursed; carried letter N. Identity still unknown; no blind use. T12612–19 exact sale quote 113z, declined and recovered no-charge same verified letter. Inferred base price class only (unknown-item 3/8 rounded). No exact identity. T15050 put in u, exact output; not open inventory. T15749 direct bag extraction exact count/letter. T15783–15798 Lucrezia quote 225 total (3/8 rate; quantity 2), base 300, declined and exact recovered. Type remains unknown. T16510 read one exact scroll of genocide, uncursed single-species master mind flayer, 'Wiped out all master mind flayers.' One uncursed retained. Never bless to genocide h class (dwarf self-death); consider blessed L class separately after BUC and exact targets.",
       "wear": "carried"
     },
     {
@@ -1199,7 +1200,8 @@
     },
     "Emerald ring = gain constitution, sink unique source effect and formal inventory -2 ring confirmed T16206; no PR. Cursed copy consumed, uncursed negative j retained not worn.",
     "Puce potion = potion of object detection, direct auto-ID via quaff T16457/58, formerly source-confirmed price group 150 and nymph association. Two known stored copies historically. K consumed.",
-    "Magenta potion = potion of enlightenment. Source 3.6.7 potion.c lines1959–1995: polymorph dipping emits Nothing happens/changes/poof, not Interesting; T16501 single expendable b arrow magenta p dip exact 'Interesting...' excluded poly. T16501–16502 direct uncursed quaff enlightenment. All other base200 outcomes safe in clear dry room."
+    "Magenta potion = potion of enlightenment. Source 3.6.7 potion.c lines1959–1995: polymorph dipping emits Nothing happens/changes/poof, not Interesting; T16501 single expendable b arrow magenta p dip exact 'Interesting...' excluded poly. T16501–16502 direct uncursed quaff enlightenment. All other base200 outcomes safe in clear dry room.",
+    "KIRJE = scroll of genocide, actual read T16510. Uncursed single monster selection exact master mind flayer, outcome Wiped out all master mind flayers. Second uncursed scroll remains; do not genocide h class as dwarf."
   ],
   "map_summary": [
     "D1 starting room x58–64,y15–17: up62,17 confirmed glyph, fountain61,15, west door57,16 unvisited, east65,16 explored. Cram ration63,16 acquired e.",
@@ -1497,7 +1499,8 @@
     "D20 T16420–16432: orc mummy25,16 identified (monst.c LVL5 speed10 AC5 single physical claw), two individually verified Excalibur blows killed, minimum131→132HP, aged orc corpse left. Route via west door23,16→22,16→21,13→20,11→19,9→17,9 down. White unicorn12,8 peaceful same alignment, not attacked. D21 x16,6 up, full132. CORRECTION: D20 altar28,6 CHAOTIC per prior T13716, not lawful (CP1433 next-action error).",
     "D21 T16432–16457: brief telepathy confirmed old dense NE room C/T/o/h/k/G/@ x54–59 y6–9, lone g elsewhere, no near threat. #terrain established down not yet mapped. New NW shortcut via17,5→18,5..6→20,8→21,9, bypass bear trap16,5. Central room gargoyle36,9 identified (monst.c LVL6 speed10 AC−4, max32 physical), P2 at distance5 &4 (1 hit), W/m hit, bow R 2 arrows missed, Excalibur a restored before contact, 2 individual sword blows killed T16453 full132 (historical death mechanism safely overcome). All 2 arrows + P2/W/m recovered, P2 ready. No corpse. Static boulders39,7/43,9 confirmed. Current36,9.",
     "D21 T16457–16495: planned bounded uncursed puce K potion test (base150 source objects.c: blindness/energy/invisibility/monster/object detection; horn ready, no immediate hostile). Exact 'You detect the presence of objects', auto-ID object detection. Revealed gold and potion53,16 in unmapped SE; NE high-density group/throne sound. Took natural alternate corridor from central x26,11→23,11→22,12→22,13→25..38,13→39,14→47,14→48,15→49,16, found hidden door50,15. Discovered NEW down staircase54,16, normal room. Potion at53,16 called water h picked T16495 BUC unknown. No HP loss, no hunger change. Two stored puce now type-known via same-run ID; no additional blind quaff.",
-    "D21 southeast room x49..56 y16–18, down54,16. Full132, no immediate hostile. T16501 actual uncursed enlightenment confirms: piously aligned, magic-protected, cold resistant, shock resistant, level-drain resistant, telepathic, automatic searching, infravision, stealthy, small defense bonus, guarded, very fast, reflection, lucky, 'You can safely pray.' NO poison/fire/sleep protection shown. Preserve emergency prayer until needed; eligibility verified at T16501 only, no later prayer or adverse alignment event. D22 potentially Medusa per 3.6.7 dungeon.def range21–28; G7 not met, no blind descent."
+    "D21 southeast room x49..56 y16–18, down54,16. Full132, no immediate hostile. T16501 actual uncursed enlightenment confirms: piously aligned, magic-protected, cold resistant, shock resistant, level-drain resistant, telepathic, automatic searching, infravision, stealthy, small defense bonus, guarded, very fast, reflection, lucky, 'You can safely pray.' NO poison/fire/sleep protection shown. Preserve emergency prayer until needed; eligibility verified at T16501 only, no later prayer or adverse alignment event. D22 potentially Medusa per 3.6.7 dungeon.def range21–28; G7 not met, no blind descent.",
+    "D21 T16502–16511: surveyed southeast room x49..57 y16–18, four searches from57,16 no new door. G4 controlled use of one uncursed l KIRJE base300 (verified price225/2 at 3/8 rate; only charging/genocide/punishment/stinking cloud; Z remove curse contingency + safe dry room, nonconfused, no PR so would cancel cloud). Exact scroll of genocide; selected text master mind flayer (single-species uncursed, not own dwarf h class), exact Wiped out all master mind flayers. Preserved second scroll. No damage/status change. x54,16 down stair native save S/y at T16511, same EU Ensslin launcher r [nh367-hdf]."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1592,7 +1595,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D21 new down54,16, full132. Enlightenment confirmed safe prayer at T16501 (no intervening curse/prayer yet), and lack of PR/fire/sleep. Need readiness before potential Medusa D22. Explore safe alternate SE/southern areas for food/equipment, or strategic return to D20 altar to BUC h and improve item identification/mobility. No blind descent, no crowd direct melee.",
+  "next_action": "Resume exact D21 down54,16 T16511 HP132 XL12 AC−11. D22 potentially Medusa and G7 unmet (no PR/fire/sleep/water crossing; no full ration). Native save after successful single-species master mind flayer genocide; one uncursed genocide l remains, consider blessing for L class, NEVER h class as dwarf. Prayer safe as of enlightenment T16501; genocide effect on alignment not re-enlightened; no prayer since. Continue resources: safe nonpoison PR sources, nutrition, formal ID, mobility; D20 chaotic altar for BUC of h new water; no main advancement into potential Medusa without prerequisites. Avoid NE throne room crowd; source verified alternate clear route now.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3730,6 +3733,12 @@
       "observed_at": "2026-12-25T16:23:57.762Z",
       "turn": 16502,
       "summary": "Enlightenment actual menu T16501 listed 'You can safely pray', piously aligned and lucky; MR, cold, shock, drain, telepathy, auto-search, infravision, stealth, small defense, guarded, very fast, reflection; no PR/fire/sleep. Normal status full132 after menu."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T16:26:54.232Z",
+      "turn": 16511,
+      "summary": "Actual 'Wiped out all master mind flayers.' T16510, full132. Moved onto D21 newly discovered down54,16 one turn later, saved via exact S/y and verified same account r Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
