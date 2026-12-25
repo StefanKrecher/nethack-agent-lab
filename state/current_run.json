@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1318,
+  "sequence": 1319,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T08:02:28.162Z",
-  "checkpointed_at": "2026-12-25T08:02:28.162Z",
-  "base_revision": "6fa204d6611dd0041a46e5a3f3c8265cb009be99",
+  "observed_at": "2026-12-25T08:03:17.055Z",
+  "checkpointed_at": "2026-12-25T08:03:17.055Z",
+  "base_revision": "b882435070d95f8e6c2c0e73a14c33b064ab79cc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 9,
+    "dungeon_level": 10,
     "max_dungeon_level": 17,
     "turn": 12558,
-    "x": 76,
-    "y": 9
+    "x": 74,
+    "y": 17
   },
   "stats": {
     "hp": 124,
@@ -1091,7 +1091,7 @@
     "New e scare monster scroll (T11457 successful pickup implies noncursed per 3.6.7 pickup.c). Conditional defensive floor ward, verify applicability; unlike permanent engraved Elbereth, cannot assume safe reuse/pickup. Keep accessible; no teleportation capability confirmed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Pet confirmed still eating on D10 and did not follow. Consider brief safe recovery from known adjacent stairs after checking no threats; then D8–Minetown logistics.",
+  "next_action": "Wait a bounded few observed game turns by safe up stair while pet finishes corpse (dogmove.c corpse duration 3+(600>>6)=12), verify tame adjacency and actual ascent. Then return to Minetown.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2515,6 +2515,12 @@
       "observed_at": "2026-12-25T08:02:28.162Z",
       "turn": 12558,
       "summary": "Actual T12558 Mines D9 x76,9 HP124/124 Pw21/21 AC−7 XL11 XP10653 $92; no local hostile. D10 cat remained eating after recall despite adjacency. D10 known return route safe and panther corpse consumed by pet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T08:03:17.055Z",
+      "turn": 12558,
+      "summary": "G3 bounded rescue, colon down D9 and known D10 up. Descended existing level, actual D10 x74,17 same turn, full124 HP. f75,16 still present, no hostile. Source 3.6.7 dogmove.c corpse eating duration and monst.c panther weight600 imply about12 turns; allow completion at safe stair."
     }
   ],
   "model_metadata": {
