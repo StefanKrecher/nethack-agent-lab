@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1433,
+  "sequence": 1434,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T16:11:04.084Z",
-  "checkpointed_at": "2026-12-25T16:11:04.084Z",
-  "base_revision": "90f92810a1e8b508c29ce1c67753d2eb7774b81d",
+  "observed_at": "2026-12-25T16:12:59.175Z",
+  "checkpointed_at": "2026-12-25T16:12:59.175Z",
+  "base_revision": "de1b96c98de498e7caca2e410d0f08b644f100bb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 20,
+    "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 16420,
-    "x": 26,
-    "y": 18
+    "turn": 16432,
+    "x": 16,
+    "y": 6
   },
   "stats": {
     "hp": 132,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 23122
+    "experience_points": 23172
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1483,7 +1483,8 @@
     "D16 T16342–16370: actual up52,3, verified pony statue23,18, west corridor 52,5→44,5→44,4→38,8→34,10→24,10→21,13→21,15→21,17→22,17 actual down. Full132 throughout. D17 Rogue arrival x9,17 beside known hole8,17, H distant in NE; down%36,18 historical.",
     "D17 T16370–16373: farlook confirmed existing hole8,17, telepathy showed three dragons x10,10/10,11/20,11, N45,10, O57,7, N63,3 and H12,5; none close. G3 rejected uncontrolled old hole (trap.c fall_through can be multi-level) and dangerous northern route. Blindfold off, one m east to bare ordinary floor10,17, no object, used q known uncursed digging wand >, exact 'You dig a hole through the floor. You fall through...' D18 x17,5 T16373 full132, no nearby enemy visible, up5,18 down62,5 historic. q had at least one charge, now one use, remaining unknown. F unchanged.",
     "D18 T16373–16410 safe shortcut via26,5 open door→28,5→29,6 diagonal bypass static boulder29,5→32,6→43,5→43,8→45,10→45,13→49,13→49,11→48,10→48,6→51,4→56,4→57,5→62,5 down. Trapdoor47,11 bypassed, no health loss. D19 arrived up21,6, T21,8 unknown; dark room, down13,14 historical.",
-    "D19 T16410–16420: farlook T21,8 statue of rock troll, but stepping adjacent triggered automatic discovery 'You find a rock troll posing as a statue.' T became ACTIVE and followed to20,9. Immediately no-fight south from20,8→20,9→20,10→19,10→18,10, then west route14,11→12,12→11,13→13,14 down. No contact or HP loss. D20 arrived actual up26,18 beneath cloth spellbook, full132. Important G2: farlook confirmed statue can be a disguised monster; ignore only exact location while still static and stop on message/movement."
+    "D19 T16410–16420: farlook T21,8 statue of rock troll, but stepping adjacent triggered automatic discovery 'You find a rock troll posing as a statue.' T became ACTIVE and followed to20,9. Immediately no-fight south from20,8→20,9→20,10→19,10→18,10, then west route14,11→12,12→11,13→13,14 down. No contact or HP loss. D20 arrived actual up26,18 beneath cloth spellbook, full132. Important G2: farlook confirmed statue can be a disguised monster; ignore only exact location while still static and stop on message/movement.",
+    "D20 T16420–16432: orc mummy25,16 identified (monst.c LVL5 speed10 AC5 single physical claw), two individually verified Excalibur blows killed, minimum131→132HP, aged orc corpse left. Route via west door23,16→22,16→21,13→20,11→19,9→17,9 down. White unicorn12,8 peaceful same alignment, not attacked. D21 x16,6 up, full132. CORRECTION: D20 altar28,6 CHAOTIC per prior T13716, not lawful (CP1433 next-action error)."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1577,7 +1578,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D20 up26,18; lawful altar known north x28,6, main down17,9. Verify both. Seek new resistances, nutrition, resources and D21 controlled exploration, not Medusa without gate.",
+  "next_action": "D21 current up16,6; known bear trap16,5. Explore mapped southwest / central paths, avoid old mixed NE group; locate down and safe resistance/food opportunities; do not enter unknown major special level until readiness assessed. No PR.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3691,6 +3692,12 @@
       "observed_at": "2026-12-25T16:11:04.084Z",
       "turn": 16420,
       "summary": "Rock troll statue disguise discovery at D19 T16411, bypass successful; arrival D20 up26,18 no damage."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T16:12:59.175Z",
+      "turn": 16432,
+      "summary": "D20 mummy killed/no lasting damage, peaceful white unicorn bypassed, D21 native stair arrival same gear full132."
     }
   ],
   "model_metadata": {
