@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1435,
+  "sequence": 1436,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T16:17:29.393Z",
-  "checkpointed_at": "2026-12-25T16:17:29.393Z",
-  "base_revision": "4edb871239ead1a14aa8d6e6c772ac7f975cbc14",
+  "observed_at": "2026-12-25T16:21:01.891Z",
+  "checkpointed_at": "2026-12-25T16:21:01.891Z",
+  "base_revision": "5e67ffb583e0edf6507a9a9c2f1cc170470eadcb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 21,
     "max_dungeon_level": 21,
-    "turn": 16457,
-    "x": 36,
-    "y": 9
+    "turn": 16495,
+    "x": 53,
+    "y": 16
   },
   "stats": {
     "hp": 132,
@@ -1116,6 +1116,14 @@
       "buc": "uncursed (source poly_obj preserves BUC; display not yet explicit)",
       "wear": "carried",
       "notes": "T15809 third downward poly produced, exact recovered T15810, prior same-run ward known. One fresh scroll, keep for emergency; source pickup.c may dust on later pick after drop. Do not read blindly, drop at own safe tile when applicable and verify actual flee."
+    },
+    {
+      "letter": "h",
+      "identity": "potion called water",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D21 potion detected at53,16 and retrieved T16495; no holy/unholy inference before BUC."
     }
   ],
   "identified_items": [
@@ -1189,7 +1197,8 @@
       "identity": "healing-family potion",
       "confidence": "hypothesis from leprechaun drink T11617, exact looks much better; source muse.c to distinguish healing vs extra/full, not yet identified"
     },
-    "Emerald ring = gain constitution, sink unique source effect and formal inventory -2 ring confirmed T16206; no PR. Cursed copy consumed, uncursed negative j retained not worn."
+    "Emerald ring = gain constitution, sink unique source effect and formal inventory -2 ring confirmed T16206; no PR. Cursed copy consumed, uncursed negative j retained not worn.",
+    "Puce potion = potion of object detection, direct auto-ID via quaff T16457/58, formerly source-confirmed price group 150 and nymph association. Two known stored copies historically. K consumed."
   ],
   "map_summary": [
     "D1 starting room x58–64,y15–17: up62,17 confirmed glyph, fountain61,15, west door57,16 unvisited, east65,16 explored. Cram ration63,16 acquired e.",
@@ -1485,7 +1494,8 @@
     "D18 T16373–16410 safe shortcut via26,5 open door→28,5→29,6 diagonal bypass static boulder29,5→32,6→43,5→43,8→45,10→45,13→49,13→49,11→48,10→48,6→51,4→56,4→57,5→62,5 down. Trapdoor47,11 bypassed, no health loss. D19 arrived up21,6, T21,8 unknown; dark room, down13,14 historical.",
     "D19 T16410–16420: farlook T21,8 statue of rock troll, but stepping adjacent triggered automatic discovery 'You find a rock troll posing as a statue.' T became ACTIVE and followed to20,9. Immediately no-fight south from20,8→20,9→20,10→19,10→18,10, then west route14,11→12,12→11,13→13,14 down. No contact or HP loss. D20 arrived actual up26,18 beneath cloth spellbook, full132. Important G2: farlook confirmed statue can be a disguised monster; ignore only exact location while still static and stop on message/movement.",
     "D20 T16420–16432: orc mummy25,16 identified (monst.c LVL5 speed10 AC5 single physical claw), two individually verified Excalibur blows killed, minimum131→132HP, aged orc corpse left. Route via west door23,16→22,16→21,13→20,11→19,9→17,9 down. White unicorn12,8 peaceful same alignment, not attacked. D21 x16,6 up, full132. CORRECTION: D20 altar28,6 CHAOTIC per prior T13716, not lawful (CP1433 next-action error).",
-    "D21 T16432–16457: brief telepathy confirmed old dense NE room C/T/o/h/k/G/@ x54–59 y6–9, lone g elsewhere, no near threat. #terrain established down not yet mapped. New NW shortcut via17,5→18,5..6→20,8→21,9, bypass bear trap16,5. Central room gargoyle36,9 identified (monst.c LVL6 speed10 AC−4, max32 physical), P2 at distance5 &4 (1 hit), W/m hit, bow R 2 arrows missed, Excalibur a restored before contact, 2 individual sword blows killed T16453 full132 (historical death mechanism safely overcome). All 2 arrows + P2/W/m recovered, P2 ready. No corpse. Static boulders39,7/43,9 confirmed. Current36,9."
+    "D21 T16432–16457: brief telepathy confirmed old dense NE room C/T/o/h/k/G/@ x54–59 y6–9, lone g elsewhere, no near threat. #terrain established down not yet mapped. New NW shortcut via17,5→18,5..6→20,8→21,9, bypass bear trap16,5. Central room gargoyle36,9 identified (monst.c LVL6 speed10 AC−4, max32 physical), P2 at distance5 &4 (1 hit), W/m hit, bow R 2 arrows missed, Excalibur a restored before contact, 2 individual sword blows killed T16453 full132 (historical death mechanism safely overcome). All 2 arrows + P2/W/m recovered, P2 ready. No corpse. Static boulders39,7/43,9 confirmed. Current36,9.",
+    "D21 T16457–16495: planned bounded uncursed puce K potion test (base150 source objects.c: blindness/energy/invisibility/monster/object detection; horn ready, no immediate hostile). Exact 'You detect the presence of objects', auto-ID object detection. Revealed gold and potion53,16 in unmapped SE; NE high-density group/throne sound. Took natural alternate corridor from central x26,11→23,11→22,12→22,13→25..38,13→39,14→47,14→48,15→49,16, found hidden door50,15. Discovered NEW down staircase54,16, normal room. Potion at53,16 called water h picked T16495 BUC unknown. No HP loss, no hunger change. Two stored puce now type-known via same-run ID; no additional blind quaff."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1579,7 +1589,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D21 central x36,9. Search/inspect plausible alternative exits, no chest unlock while no PR. Avoid dense NE mixed group. Seek safe PR/fire/sleep and food, identify down. No major gate breach.",
+  "next_action": "D21 current53,16 beside newly mapped down54,16. Assess gate for potential Medusa depth and D22; no blind water crossing. BUC h unknown. Explore SE room and maybe alternate exits/resource; known safe return via corridor.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3705,6 +3715,12 @@
       "observed_at": "2026-12-25T16:17:29.393Z",
       "turn": 16457,
       "summary": "Gargoyle eliminated with verified ranged+controlled melee; no damage, Excalibur wielded and drain resistance restored, all ammunition recovered P2 ready."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T16:21:01.891Z",
+      "turn": 16495,
+      "summary": "Object detection potion confirmed and natural southeast route found the D21 down stair at54,16; unknown BUC water retrieved at53,16, full132."
     }
   ],
   "model_metadata": {
