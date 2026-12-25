@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1352,
+  "sequence": 1353,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T10:01:52.507Z",
-  "checkpointed_at": "2026-12-25T10:01:52.507Z",
-  "base_revision": "211c80bffd39ca08d44c5045bd214d135805fab2",
+  "observed_at": "2026-12-25T10:05:30.773Z",
+  "checkpointed_at": "2026-12-25T10:05:30.773Z",
+  "base_revision": "0b48463f925c8a5c5bf5388663d98d39fec0f5da",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 17,
-    "turn": 13409,
-    "x": 16,
+    "turn": 13423,
+    "x": 19,
     "y": 5
   },
   "stats": {
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 11380
+    "experience_points": 11580
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -733,7 +733,7 @@
       "identity": "dagger (ordinary, corroded)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "at the ready",
+      "wear": "carried spare",
       "notes": "T12356 picked from pile62,10 with 22 gold, exact b a dagger. T12384 thrown west from62,11 hit ochre jelly and corroded; visible floor weapon60,11 after j moved, no recovery near jelly. Do not count as available. T12528 exact corroded dagger at60,11 after beetle kill, actual picked T12529 b at the ready. BUC unknown; do not wield blindly. T13136 altar recovered exact uncursed, no longer ready since Q stack readied. T13405 thrown east at cockatrice, T13408 recovered exact b uncursed corroded dagger at ready."
     },
     {
@@ -773,8 +773,8 @@
       "identity": "dagger",
       "quantity": 3,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D10 x65,11 exact 3 daggers T12535, no burden shown. Throw as projectile after G4 assessment; cursed possible slip, don't wield blindly. Combined with P one uncursed elven and b one corroded. T13134 exact 3 uncursed daggers altar recovered. T13136 Q Q ready, 3 available for successive throws. T13340–41 two fired east at telepathically detected bees from ward; both killed, daggers east corridor, only1 Q carried until recovered. T13346 and13347 both uncursed daggers recovered exact; 3 ready. T13403–04 three thrown against cockatrice, all3 recovered T13409 exact Q 3 uncursed daggers, no longer ready because b recovered first."
+      "wear": "at the ready",
+      "notes": "D10 x65,11 exact 3 daggers T12535, no burden shown. Throw as projectile after G4 assessment; cursed possible slip, don't wield blindly. Combined with P one uncursed elven and b one corroded. T13134 exact 3 uncursed daggers altar recovered. T13136 Q Q ready, 3 available for successive throws. T13340–41 two fired east at telepathically detected bees from ward; both killed, daggers east corridor, only1 Q carried until recovered. T13346 and13347 both uncursed daggers recovered exact; 3 ready. T13403–04 three thrown against cockatrice, all3 recovered T13409 exact Q 3 uncursed daggers, no longer ready because b recovered first. T13417 Q re-readied, fired3 at gnome mummy, all recovered from19,5 T13423."
     },
     {
       "letter": null,
@@ -815,6 +815,14 @@
       "buc": "uncursed",
       "wear": "merged into q",
       "notes": "T13346 recovered from D13 x37,18 pile together with Q dagger, not merged with q uncursed. Altar BUC before use. T13401 exact Tyr altar no flash, pickup merged q."
+    },
+    {
+      "letter": "e",
+      "identity": "cockatrice corpse",
+      "quantity": 1,
+      "buc": "not applicable/unknown",
+      "wear": "carried, NOT wielded",
+      "notes": "Fresh killed T13406, source 3.6.7 pickup.c fatal_corpse_mistake and wield.c cant_wield_corpse: protection requires worn gloves; direct inventory T13409 +0 leather gloves worn, Excalibur wielded. Picked e T13413 while protected. Wielded T13414 and hit rock troll T13417, exact turns to stone, no HP harm. Immediately re-wielded a Excalibur T13417, corpse only carried. Never wield while using stairs, traps, changing gloves, polymorph, confused, fumble, or uncontrolled movement. Never eat. Consider safely dropping on known floor before risk or rot; no weapon use unless G2/G4/G6 pass."
     }
   ],
   "identified_items": [
@@ -1105,7 +1113,8 @@
     "Main D13 T13328–13342 G8: known east corridor y18 from up26,17; at33,18 surprise exact 'The killer bee stings!' but HP124 unchanged, no poison/status. Prior hive leaked two bees west. Immediately d e dropped scare scroll at33,18, bee turned to flee, cats also flee; exact floor colon. Brief removable blindfold telepathy T13337 shows two a37,18/39,18 and remaining dense hive x65..68 y10–15. Lamp on T13339. Second telepathy T13340 a37,18/38,18, no pets in east firing line; fired Q east, two daggers hit and both killer bees killed exact, XP11174, HP unchanged. R s sight restored T13342, colon ward still present. No local a in latest blindfold check; two cats west. Avoid hive entirely, recover daggers only along known main corridor and with fresh threat check. Ward now floor, NOT carried.",
     "D13 T13342–13365: two east daggers at37,18/38,18 recovered and E remove curse (unknown BUC) from pile. Cat picked up scare ward T13344, dropped T13347 then carried T13348, don't count as fixed. Lamp lit. Safe corridor39,18→39,17→42,17→42,15→43,15. Telepathy T13355 shows hive a65..68 y10–15, no local bees; removed immediately, no threat. Quivering blob46,11 farlook: source speed1, one physical1d8 touch, no poisonous flag or passive; potential poison-res conveyance but no corpse after two hits, no poison acquired. Avoid spike pit47,12 via46,12→46,11→49,11. Whistle both tame cats49,10 and50,11 independently verified, colon down. D14 arrival47,16 T13365 full124/Pw21 AC−7 XL11 XP11227 $303 unencumbered normal hunger. Two cats x47,15/45,15, no immediate hostile. Regular staircase, not earlier dig hole.",
     "Main D14 T13365–13397: cat dropped scare scroll46,14 in up room, not recovered. Distant zruty36,15 exact farlook, moved east away no fight. Flaming sphere57,14 adjacent at56,14, G2/G8 source 3.6.7 monst.c speed13 4d6 fire explosion, mhitu.c explmu no repeat, dexterity halves chance, no inventory destruction in shown path. Chose one controlled Excalibur strike with HP124 and no other hostile instead of wasting conditional nearly-depleted cancellation or risking pets, exact hit and explosion, ducked, HP119. Natural recovery full T13383; no adverse status. Bypass boulder59,14 via58,11→54,11→54,7→63,7→65,4→66,4 open door→68,4 down. Avoid dart trap69,4. Whistle both tame adjacent69,4 and68,5, colon down. T13397 actual D15 up12,5 full124/Pw21 AC−7 XL11 XP11227 $303 unencumbered; f10,5/11,5. Altar x10,4 known; use for BUC of y and E. Avoid optional southwest hive; far j likely jelly x73,9, not close.",
-    "Main D15 T13397–13409: lawful Tyr altar at10,4 directly colon, y water uncursed, E remove curse confirmed uncursed merges q (2). No prayer. East from12,5 encountered actual cockatrice16,5. Five separate thrown daggers (first f multishot2, next1, t P, t b), all hit but alive; camera v east exact blinded. Source 3.6.7 uhitm.c passive AD_STON AT_WEAP safe with wielded weapon/gloves, mhitu.c active hiss causes 5-turn stoning, two outside lizards; after target moved14,5 and hero13,5, one sword strike killed T13406, HP unchanged, no stoning. Corpse14,5 left untouched, all five daggers recovered: b corroded ready, Q3/P1 carried. Rock troll T22,5 actual wand of cold zap during pickup T13409, whizzed past hero and hit housecat(s); HP124, both cats14,5/15,5 individually farlook tame afterwards, HP of cats unknown. Distant H approximately39,5 unclassified (could major threat). Native save from16,5, no more world actions; exact S/y and same Ensslin launcher Resume nh367-hdf verified. Next wake assess rock troll and H, protect pets from cold rays. No blind chase/corridor melee; reroute/retreat to known lawful altar room, avoid corpse14,5 pickup and SW hive."
+    "Main D15 T13397–13409: lawful Tyr altar at10,4 directly colon, y water uncursed, E remove curse confirmed uncursed merges q (2). No prayer. East from12,5 encountered actual cockatrice16,5. Five separate thrown daggers (first f multishot2, next1, t P, t b), all hit but alive; camera v east exact blinded. Source 3.6.7 uhitm.c passive AD_STON AT_WEAP safe with wielded weapon/gloves, mhitu.c active hiss causes 5-turn stoning, two outside lizards; after target moved14,5 and hero13,5, one sword strike killed T13406, HP unchanged, no stoning. Corpse14,5 left untouched, all five daggers recovered: b corroded ready, Q3/P1 carried. Rock troll T22,5 actual wand of cold zap during pickup T13409, whizzed past hero and hit housecat(s); HP124, both cats14,5/15,5 individually farlook tame afterwards, HP of cats unknown. Distant H approximately39,5 unclassified (could major threat). Native save from16,5, no more world actions; exact S/y and same Ensslin launcher Resume nh367-hdf verified. Next wake assess rock troll and H, protect pets from cold rays. No blind chase/corridor melee; reroute/retreat to known lawful altar room, avoid corpse14,5 pickup and SW hive.",
+    "Main D15 T13409–13423: rock troll cold beam while retreating through pets; one cat confirmed killed by cold bolt T13413, corpse16,5. Hero reflection worked repeated hits, one cat remains tame. Source 3.6.7 monst.c rock troll speed12 AC0 regen, weapon3d6/claw2d8/bite2d6, no stone resistance; G2/G4/G6 alternative to repeated melee: actual gloves+0 worn and Excalibur inventory T13409, pickup.c/wield.c protect from bare-hand corpse touch, uhitm.c CORPSE causes minstapetrify. Picked fresh e x14,5 with gloves, wielded on flat mapped corridor, approached16,5, first missed, second T13417 exact rock troll turns to stone; farlook confirms statue17,5, no revival risk assumed unless external magic. Restored a Excalibur immediately. Corpse carried, NOT wielded. Gnome mummy19/18,5 identified, three ranged hits + one sword kill, all3 daggers recovered x19,5, Q readied. Cat ate housecat corpse, remaining visible f16,5. Distant H moved, still unknown. No hero HP loss. Prior cat loss lesson: defensive reflection doesn't protect pets when enemy ray misses; retreat through pets swaps them into ray path. Avoid forcing pet escape if it exposes them; if safe, break line early or use known control before they move. No survivor health known."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1157,7 +1166,7 @@
     "Current e paid noncursed scare-monster scroll T12610; verified successful purchase/pickup. Source floor ward can protect against many nonimmune foes, not general teleport; leave e on floor if deployed and verify actual flee, don't assume retrieval/reuse."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Resume only existing Ensslin nh367-hdf save; actual D15 x16,5 T13409, rock troll22,5 with wand of cold, both tame cats14,5/15,5 survived ray but HP uncertain, distant H39,5 unknown. G2/G8 before any world action: verify live threat positions and source rock troll stats, prevent further pet line damage; known west route via corpse14,5 (do not pick/eat) to up12,4/altar10,4, reflect/cold res, no confirmed poison/MR/fire/healing. Q3 not ready, b corroded ready; can set Q only after actual menu and safe. Lamp on. No special hive or blind descent.",
+  "next_action": "D15 x19,5 full124, Q3 readied, Excalibur wielded, e cockatrice corpse carried (not wielded), one cat alive eating at16,5. Troll permanently petrified; don't attempt to loot statue without reliable method. H distant unknown, identify with telepathy only in safe position. Follow known south route via20,7→22,11→22,13→22,14→27,16, avoid SW hive. Use corpse optional only if verified gloves/flat safe floor and truly critical; otherwise drop safely before stairs.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2785,6 +2794,12 @@
       "observed_at": "2026-12-25T10:01:52.507Z",
       "turn": 13409,
       "summary": "Same existing EU hterm launcher logged in Ensslin, r Resume nh367-hdf. Restored version3.6.7-1 dwarven Valkyrie at D15 x16,5 T13409 exact HP124/Pw21 AC−7 XL11 XP11380 $303 and two visible f14,5/15,5, T22,5 H39,5. Full moon, no world turn consumed. G0 recovery PASS."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T10:05:30.773Z",
+      "turn": 13423,
+      "summary": "Actual D15 x19,5 T13423 full124/124 HP Pw21 AC−7 XL11 XP11580 $303. One cat killed by rock troll cold ray, second visible and alive. Rock troll petrified by protected corpse wield and hit, statue verified. Excalibur re-wielded; Gnome mummy destroyed, Q3 recovered. e corpse carried only. No hero injury."
     }
   ],
   "model_metadata": {
