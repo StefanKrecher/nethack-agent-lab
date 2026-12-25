@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1230,
+  "sequence": 1231,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T01:02:49.702Z",
-  "checkpointed_at": "2026-12-25T01:02:49.702Z",
-  "base_revision": "a5968a53c5f66bbe90b237ba0cd46eb49fb066e1",
+  "observed_at": "2026-12-25T01:04:47.403Z",
+  "checkpointed_at": "2026-12-25T01:04:47.403Z",
+  "base_revision": "1729bde39784a75df3bbec74d6ee0746f95aeb86",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 8,
-    "turn": 8381,
-    "x": 15,
-    "y": 18
+    "turn": 8411,
+    "x": 36,
+    "y": 5
   },
   "stats": {
     "hp": 104,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 2718
+    "experience_points": 2779
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -221,7 +221,7 @@
       "identity": "wand of cancellation (mechanically confirmed; display still called vanish ambiguous)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed. T7679 sale quote75 at Lucrezia (unknown items 3/8 discount established horn19), base200 → cancellation or teleportation. On clean public floor x67,8 outside shop, zapped L down onto single ordinary dart T7696; no message, dart remained, retrieved. Then extracted cursed clay ring, dropped and zapped L down T7698; recovered T7699 exact uncursed clay ring, no movement. 3.6.7 zap.c zap_updown→bhitpile→cancel_item unblesses/uncurses. Mechanically confirms cancellation, NOT escape teleport. Three observed charges used total inc initial engraving; exact remaining unknown. NEVER place L in bag of holding. Do not zap self. T7873 used cancellation on identified yellow light at distance2 in clear western line, no feedback, charged direction prompt and no blast. Source mhitu.c explmu returns immediately if mcan, monst.c MR0; killed after two controlled Excalibur blows without blindness, actual tactical cancellation successful. Four observed uses total, exact remaining unknown; preserve as conditional only, never rely on charges unverified."
+      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed. T7679 sale quote75 at Lucrezia (unknown items 3/8 discount established horn19), base200 → cancellation or teleportation. On clean public floor x67,8 outside shop, zapped L down onto single ordinary dart T7696; no message, dart remained, retrieved. Then extracted cursed clay ring, dropped and zapped L down T7698; recovered T7699 exact uncursed clay ring, no movement. 3.6.7 zap.c zap_updown→bhitpile→cancel_item unblesses/uncurses. Mechanically confirms cancellation, NOT escape teleport. Three observed charges used total inc initial engraving; exact remaining unknown. NEVER place L in bag of holding. Do not zap self. T7873 used cancellation on identified yellow light at distance2 in clear western line, no feedback, charged direction prompt and no blast. Source mhitu.c explmu returns immediately if mcan, monst.c MR0; killed after two controlled Excalibur blows without blindness, actual tactical cancellation successful. Four observed uses total, exact remaining unknown; preserve as conditional only, never rely on charges unverified. T8409 fifth observed successful direction prompt and cancellation south at shocking sphere, MR0; sphere then adjacent and two Excalibur blows killed T8410 without explosion/damage. Remaining charges unknown."
     },
     {
       "letter": "o",
@@ -451,6 +451,11 @@
       "appearance": "hexagonal amulet",
       "identity": "amulet of reflection",
       "confidence": "direct identify T8087 and wearing T8088"
+    },
+    {
+      "appearance": "swirly potion",
+      "identity": "potion of gain level",
+      "confidence": "mechanically confirmed by Green-elf rises through ceiling after drink, NetHack 3.6.7 muse.c MUSE_POT_GAIN_LEVEL cursed branch exact message, called gain level T8402; identity not formally discovered."
     }
   ],
   "map_summary": [
@@ -572,7 +577,8 @@
     "Main D5 T8222–8255: x3,5→8,5→8,7→9,8→10,9→12,9. Red mold F13,7 explicitly statue. Previously lost pet recovered, tame housecat farlook25,10 and magic whistle f teleported near14,9. Pet followed to x27,11; owlbear x25,12 identified. Controlled east retreat, t ranged hit T8246, camera T8247 blinded and explicit flee; no melee/grab. Pet detour x31,12→32,12→33,12→34,11, blocked diagonal to35,10 (load), wider x35,12→36,11→36,10→35,10→35,9. Owlbear last26,12 now unseen, not killed; dagger left28,11. Cat last35,10 tame. HP full, no status.",
     "Main D5 T8255–8293: Q F readied. x35,9 north35,7 east45,7 north45,5→48,5 south48,13 (brief x48,14 then back) east53,13→54,12 east59,12→60,13 east67,13. Open door67,14 verified. Sole entrance anti-magic field67,15 farlook exact; crossed T8287 with no MR, Pw19→13, no HP effect; left south67,16. Ring mail + puce potion x67,17 left (duplicate potion in bag, no need burden). Down67,18 verified. Whistle pulled tame cat to67,17, farlook confirmed, descent T8293 to main D6 x70,8, cat followed x70,10 tame. Dust inscription eroded 'E      ?', no protective assumption. Known Oracle statue C group far away.",
     "Main D6 T8293–8380: x70,8→73,8→open73,9→73,10→72,11 south72,16. Hidden/known rolling boulder trap72,17 avoided via71,17→70,18; pet six tiles away and did not trigger it. Werejackal69,14 identified, pursued slowly to69,19; no melee/live infection, used magic whistle repeatedly to pull pet away from possible combat and trap. West route x68,18→67,19→66,19 open door→57,19→57,18→56,18→55,18→54,17 avoiding known dart trap53,18, west48,17→47,18 west32,18 north32,8→31,7 west22,7 north22,4→28,4→28,3 east49,3; verified open50,3→54,3. Full Pw19 recovered. Last cat54,4; no known hostile near. Down staircase colon confirms.",
-    "Main D6 x54,3 prior safe save restored; farlook tame housecat54,4, colon stair confirmed. T8381 main D7 x15,18, pet15,17, full104 Pw19 AC−8, no nearby hostile. Known main D7 up15,18 and Sokoban return up67,6, not ordinary down. G3 prior explored ordinary D7 with reflection, Excalibur, food, ranged and pet, verified exit/return and conditionally defensive tools, no optional special entry."
+    "Main D6 x54,3 prior safe save restored; farlook tame housecat54,4, colon stair confirmed. T8381 main D7 x15,18, pet15,17, full104 Pw19 AC−8, no nearby hostile. Known main D7 up15,18 and Sokoban return up67,6, not ordinary down. G3 prior explored ordinary D7 with reflection, Excalibur, food, ranged and pet, verified exit/return and conditionally defensive tools, no optional special entry.",
+    "Main D7 T8381–8411: up15,18, pet15,17, east22,17 north22,11→21,10→21,6 east30,6→30,5. Green-elf drank swirly potion and rose through ceiling; source-confirmed cursed gain level, called gain level. Elf moved away, no combat. East corridor and open35,5 to36,5. Shocking sphere36,8 source level6 speed13 AD_ELEC4d6 MR0; z L south charged direction, advanced adjacent36,6; two Excalibur hits killed with no explosion, damage or status. XP2779. Whistle T8411 pet37,6. North door38,4 closed, not explored."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -599,7 +605,7 @@
     "Exact burned Elbereth at D7 x23,11 verified T7955, both snake and orc mummy fled. Stand on ward while threats assessed; do not assume permanent if attacking. A fire wand has at least three observed uses, remaining charges unknown."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "T8381 D7 main x15,18 full104 AC−8 XL9 XP2718; housecat15,17, verify tame. Search unexplored ordinary D7 for down stairs and useful resources, preserve pet and retreat via mapped up15,18. D7 x67,6 up is Sokoban branch, not main down. No blind opening doors or further depth without gate, maintain reflection. Need MR, poison/fire resistance and reliable escape.",
+  "next_action": "T8411 Main D7 x36,5 HP104 Pw19 AC−8 XL9 XP2779, tame cat37,6. North closed door38,4 to unexplored area; check traps and open with key if appropriate, stop on new threats. Search for main down, no blind door/unknown item. Wand L five uses, A four, exact charges unknown. Need poison/MR and escape.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1495,6 +1501,12 @@
       "observed_at": "2026-12-25T01:02:49.702Z",
       "turn": 8381,
       "summary": "T8380 exact down54,3 and adjacent tame housecat verified. Main D7 ordinary known arrival x15,18 T8381, cat15,17, full HP/Pw19 AC−8 XL9/2718. No other visible creature."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T01:04:47.403Z",
+      "turn": 8411,
+      "summary": "Green-elf escaped upward after swirly potion, actual call prompt; official muse.c exact gain-level branch, named. Shocking sphere at36,8 identified, cancellation L south T8409 (direction prompt, sphere moved adjacent), T8410 two melee hits killed, HP104 and no shock explosion, XP2779. Cat retrieved with whistle T8411 at37,6."
     }
   ],
   "model_metadata": {
