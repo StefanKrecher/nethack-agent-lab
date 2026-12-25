@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1441,
+  "sequence": 1442,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T16:37:05.719Z",
-  "checkpointed_at": "2026-12-25T16:37:05.719Z",
-  "base_revision": "1e8660a8b7b7235a1107e69ddd7fae903a7af4c0",
+  "observed_at": "2026-12-25T16:42:07.868Z",
+  "checkpointed_at": "2026-12-25T16:42:07.868Z",
+  "base_revision": "7df58c43e4bb497866c51f385fb00cc43dc0e412",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 20,
     "max_dungeon_level": 21,
-    "turn": 16553,
-    "x": 17,
+    "turn": 16590,
+    "x": 45,
     "y": 9
   },
   "stats": {
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 23326
+    "experience_points": 23503
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -686,12 +686,12 @@
       "notes": "T12032 removed exactly one of two paid rations; no burden. T12114 Hungry at Izchak entrance, ate T12120 'You finish eating the food ration.' normal hunger restored, one reserve ration remains in bag."
     },
     {
-      "letter": null,
+      "letter": "K",
       "identity": "twisted ring",
       "quantity": 1,
-      "buc": "cursed",
-      "wear": "stored in bag u",
-      "notes": "Lucrezia general store T12022/23 purchased for200 and paid. Source objects.c/shk.c probable base150 incl poison resistance, strength/stats, cold, shock, aggravation, see invisible, invisibility; exact appearance randomized, no identity inferred. Never blind wear; BUC and formal ID first. No additional potion (dark green200) bought. T12082 lawful Tyr altar exact black flash, T12083 pickup 'g - a cursed twisted ring.' Stashed T12083. Do not wear or uncurse blindly, identify first."
+      "buc": "uncursed",
+      "wear": "carried, not worn",
+      "notes": "Lucrezia general store T12022/23 purchased for200 and paid. Source objects.c/shk.c probable base150 incl poison resistance, strength/stats, cold, shock, aggravation, see invisible, invisibility; exact appearance randomized, no identity inferred. Never blind wear; BUC and formal ID first. No additional potion (dark green200) bought. T12082 lawful Tyr altar exact black flash, T12083 pickup 'g - a cursed twisted ring.' Stashed T12083. Do not wear or uncurse blindly, identify first. T16553 extracted cursed K, wielded as nonweapon (not worn) T16554, read one Z remove curse, restored Excalibur T16555, direct inventory 'an uncursed twisted ring'. Price150 candidate PR; no identity yet."
     },
     {
       "letter": "g",
@@ -816,10 +816,10 @@
     {
       "letter": "y",
       "identity": "clear potion (water)",
-      "quantity": 1,
+      "quantity": 2,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "T13175 clear potion found on D11 x46,12 after cat swap; pickup y exact. Does not merge with blessed j. No blind drinking or blessing. T13400 exact lawful Tyr altar BUC pickup unchanged uncursed. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed."
+      "notes": "T13175 clear potion found on D11 x46,12 after cat swap; pickup y exact. Does not merge with blessed j. No blind drinking or blessing. T13400 exact lawful Tyr altar BUC pickup unchanged uncursed. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T16570 second ordinary water recovered and merged y."
     },
     {
       "letter": null,
@@ -1106,10 +1106,10 @@
     {
       "letter": "Z",
       "identity": "scroll of remove curse (called, mechanically confirmed)",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "T15809 controlled third polypile produced two, recovered T15810 and menu exact2. Same-run called remove curse precisely verified T15807. Both inputs traced uncursed; altar reverify when feasible. Keep accessible. T15858 exact Tyr altar drop/recovery confirmed Z2 uncursed."
+      "notes": "T15809 controlled third polypile produced two, recovered T15810 and menu exact2. Same-run called remove curse precisely verified T15807. Both inputs traced uncursed; altar reverify when feasible. Keep accessible. T15858 exact Tyr altar drop/recovery confirmed Z2 uncursed. T16554 one used to uncurse wielded K; explicit remaining one."
     },
     {
       "letter": "c",
@@ -1122,10 +1122,10 @@
     {
       "letter": "h",
       "identity": "potion called water",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed (mechanically verified)",
-      "wear": "carried",
-      "notes": "D21 potion detected at53,16 and retrieved T16495; no holy/unholy inference before BUC. T16512 dip known uncursed y into h exact Interesting, source H2Opotion_dip would change BUC on holy/unholy. Both survived."
+      "wear": "merged into y",
+      "notes": "D21 potion detected at53,16 and retrieved T16495; no holy/unholy inference before BUC. T16512 dip known uncursed y into h exact Interesting, source H2Opotion_dip would change BUC on holy/unholy. Both survived. Formal altar drop/pickup T16569–70 exact uncursed y; merged into y."
     }
   ],
   "identified_items": [
@@ -1503,7 +1503,8 @@
     "D21 T16457–16495: planned bounded uncursed puce K potion test (base150 source objects.c: blindness/energy/invisibility/monster/object detection; horn ready, no immediate hostile). Exact 'You detect the presence of objects', auto-ID object detection. Revealed gold and potion53,16 in unmapped SE; NE high-density group/throne sound. Took natural alternate corridor from central x26,11→23,11→22,12→22,13→25..38,13→39,14→47,14→48,15→49,16, found hidden door50,15. Discovered NEW down staircase54,16, normal room. Potion at53,16 called water h picked T16495 BUC unknown. No HP loss, no hunger change. Two stored puce now type-known via same-run ID; no additional blind quaff.",
     "D21 southeast room x49..56 y16–18, down54,16. Full132, no immediate hostile. T16501 actual uncursed enlightenment confirms: piously aligned, magic-protected, cold resistant, shock resistant, level-drain resistant, telepathic, automatic searching, infravision, stealthy, small defense bonus, guarded, very fast, reflection, lucky, 'You can safely pray.' NO poison/fire/sleep protection shown. Preserve emergency prayer until needed; eligibility verified at T16501 only, no later prayer or adverse alignment event. D22 potentially Medusa per 3.6.7 dungeon.def range21–28; G7 not met, no blind descent.",
     "D21 T16502–16511: surveyed southeast room x49..57 y16–18, four searches from57,16 no new door. G4 controlled use of one uncursed l KIRJE base300 (verified price225/2 at 3/8 rate; only charging/genocide/punishment/stinking cloud; Z remove curse contingency + safe dry room, nonconfused, no PR so would cancel cloud). Exact scroll of genocide; selected text master mind flayer (single-species uncursed, not own dwarf h class), exact Wiped out all master mind flayers. Preserved second scroll. No damage/status change. x54,16 down stair native save S/y at T16511, same EU Ensslin launcher r [nh367-hdf].",
-    "D21 T16511–16548: water h tested by dipping known uncursed water y into h in safe room; exact 'Interesting...' source potion.c H2Opotion_dip would glow/change for holy/unholy; h ordinary water mechanically established, both retained. East and south D21 room surveyed, no new exit. Returned mapped SE route→22,13→23,11→20,8→18,5→17,5→16,6 avoiding bear trap, D20 up transition to down17,9 full132; u12,8 previously peaceful white unicorn. No G7 descent attempted."
+    "D21 T16511–16548: water h tested by dipping known uncursed water y into h in safe room; exact 'Interesting...' source potion.c H2Opotion_dip would glow/change for holy/unholy; h ordinary water mechanically established, both retained. East and south D21 room surveyed, no new exit. Returned mapped SE route→22,13→23,11→20,8→18,5→17,5→16,6 avoiding bear trap, D20 up transition to down17,9 full132; u12,8 previously peaceful white unicorn. No G7 descent attempted.",
+    "D20 T16553–16590: cursed twisted base150 K extracted, wielded not worn then read Z remove curse, restored a, actual K uncursed and Z1. No need to risk curse/time when testing later. At25,12 adjacent fog cloud25,11 source LVL3 speed1 engulf phys1d6, one sword destroyed, no damage. D20 altar28,6 exact Loki chaotic, h tested ordinary water and merged y2. No risky altar conversion (source pray.c 70% at XL12, potential minion). Python45,9 adjacent, speed3 AC5 phys wrap but no poison (monst.c), withdrew43,9, lit Q, P2/W/m all hit, moved44,9 and one sword killed T16584 fullHP. Fresh corpse consumed T16590 (100 nutrition), Q low warning T16585, extinguished, all four daggers retrieved P2 ready. No poison resistance. Source eat.c 1649–1657 ordinary corpse poison is bounded 1–15HP and 1–4 Str, NOT instant death from venomous attack; only actual fresh safe-to-consume type and isolated full-HP circumstances, horn, no inherent deadly other effects. Strength low cap `attrib.c losestr` maxHP cost if base<3; avoid repeated poisoning. G4 consider controlled poison conveying corpse ONLY if nutrition useful and safe bounded risk, not merely high-risk experiment."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1598,7 +1599,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D20 x17,9 full132; C known uncursed levitation removed and immediately available. Seek sustainable food and safe poison resistance acquisition; source 3.6.7 eat.c corpse poison bounded 1–15HP+1–4 Str (not instant death), but require fresh safe known corpse, full HP, no nearby enemies and horn. Do not equate with poisonous attack. Titanothere east (nutrition) and python, verify current route. No Medusa entry until remaining G7 gaps assessed.",
+  "next_action": "D20 x45,9, HP132, normal hunger. Seek titanothere (previous telepathy q56,16) for substantial safe food, fresh PR corpse opportunities if available. K ring candidate safe uncursed, not worn. C levitation confirmed. No new PR. Need decide progress gates based on actual readiness and source variants.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3760,6 +3761,12 @@
       "observed_at": "2026-12-25T16:37:05.719Z",
       "turn": 16553,
       "summary": "Controlled 3 ring tests D20 with telepathy verified only peaceful white unicorn near, distant python and titanothere. Y/p no Lev, removed; C exact uncursed ring of levitation, Lev confirmed and removed on dry floor. Full HP unchanged. Medusa mobility requirement now acquired; remaining poison/fire/sleep, food, escape readiness."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T16:42:07.868Z",
+      "turn": 16590,
+      "summary": "K uncursed via wielded remove curse; actual y2 water; fog cloud + python killed, fresh python consumed no damage, P2 ready and W/m recovered. Q low/off."
     }
   ],
   "model_metadata": {
