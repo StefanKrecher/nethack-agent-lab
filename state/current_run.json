@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1211,
+  "sequence": 1212,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T00:16:15.264Z",
-  "checkpointed_at": "2026-12-25T00:16:15.264Z",
-  "base_revision": "d8cab557406346f0bf2951c594774eebb1361b5f",
+  "observed_at": "2026-12-25T00:19:31.062Z",
+  "checkpointed_at": "2026-12-25T00:19:31.062Z",
+  "base_revision": "f9f7841aa11b916bab45f0324e09741479581c1a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 7,
-    "turn": 7834,
-    "x": 61,
-    "y": 5
+    "turn": 7879,
+    "x": 22,
+    "y": 13
   },
   "stats": {
     "hp": 104,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 2564
+    "experience_points": 2602
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -220,7 +220,7 @@
       "identity": "wand of cancellation (mechanically confirmed; display still called vanish ambiguous)",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed. T7679 sale quote75 at Lucrezia (unknown items 3/8 discount established horn19), base200 → cancellation or teleportation. On clean public floor x67,8 outside shop, zapped L down onto single ordinary dart T7696; no message, dart remained, retrieved. Then extracted cursed clay ring, dropped and zapped L down T7698; recovered T7699 exact uncursed clay ring, no movement. 3.6.7 zap.c zap_updown→bhitpile→cancel_item unblesses/uncurses. Mechanically confirms cancellation, NOT escape teleport. Three observed charges used total inc initial engraving; exact remaining unknown. NEVER place L in bag of holding. Do not zap self."
+      "notes": "T6554 engraving vanishes, source engrave.c possible cancellation, make invisible, teleportation. NOT individually identified; called vanish ambiguous. Avoid targeting hostile until resolved; one charge used. Altar T7332 direct exact uncursed. T7679 sale quote75 at Lucrezia (unknown items 3/8 discount established horn19), base200 → cancellation or teleportation. On clean public floor x67,8 outside shop, zapped L down onto single ordinary dart T7696; no message, dart remained, retrieved. Then extracted cursed clay ring, dropped and zapped L down T7698; recovered T7699 exact uncursed clay ring, no movement. 3.6.7 zap.c zap_updown→bhitpile→cancel_item unblesses/uncurses. Mechanically confirms cancellation, NOT escape teleport. Three observed charges used total inc initial engraving; exact remaining unknown. NEVER place L in bag of holding. Do not zap self. T7873 used cancellation on identified yellow light at distance2 in clear western line, no feedback, charged direction prompt and no blast. Source mhitu.c explmu returns immediately if mcan, monst.c MR0; killed after two controlled Excalibur blows without blindness, actual tactical cancellation successful. Four observed uses total, exact remaining unknown; preserve as conditional only, never rely on charges unverified."
     },
     {
       "letter": null,
@@ -375,6 +375,13 @@
       "quantity": 1,
       "buc": "uncursed",
       "notes": "Actual pickup D7 x56,5 T7746. Unknown type/charges, carry outside bag (L known cancellation), BUC and safe ID near temple before reliance. T7802 altar exact uncursed. At safe x34,4 adjacent (not on altar) prior dust X verified, E j appended Z T7804, no visible special effect, no vanished engraving or automatic type identification. Source engrave.c narrows to ordinary no-feedback wands including nothing/undead turning/opening/locking/probing or secret door detection with no found secret; not known teleport/sleep/fire/digging, don't rely on escape. One observed charge used, no exact identity. Keep outside bag pending formal identification."
+    },
+    {
+      "letter": "q",
+      "identity": "white gem (unknown)",
+      "quantity": 1,
+      "buc": "unknown",
+      "notes": "Actual pickup D7 x35,10 T7861 after adjacent search. Do not sell based on unrecognized gem quote; identify using identify or suitable touchstone."
     }
   ],
   "identified_items": [
@@ -513,7 +520,8 @@
     "Mines D7 T7739–7759: up61,5, NW x60,4→59,3 west55,3→55,4→56,5 ebony wand j pickup T7746; unknown BUC/type/charges. South56,6→55,7→54,8→54,9→54,10; nearby G54,10 identified peaceful previously; dwarf squeaky board message T7749, likely around x58,7 (exact trap square unverified, don't assume). West53,10→51,10→50,11. T7754 step diagonal onto previously unknown spiked pit x49,12, HP104→97, no poisoning/status; no monsters visible while trapped. Verified individual east moves, no new threat, regen98; 'You crawl to the edge of the pit' at T7759, then x50,12 and exact ^ visible at49,12. Avoid pit permanently; don't reenter. Current x50,12 HP98/104 Pw19 AC−8 XL9 XP2563 $9. Known peaceful G near x51,8/x52,8 previously gnome; other G/h distant, no hostile known. Resume from safe east path, regenerate on retreat or controlled exploration; stop if new threat. G2/G8 passed survival response, no deliberate trap exposure.",
     "T7759–7769: after pit, x50,12→51,11→52,10→54,10→54,9→54,8→55,7→56,6→57,5 east61,5. HP98→101 via natural recovery, no further injury. Dwarf wielded pickaxe at T7762, farlook x60,7 peaceful; crashing rock T7763 (possible excavation, exact cause unverified), no injury; G54,7 peaceful. Avoid pit49,12 and do not infer exact other trap positions. Confirmed up61,5 with ':' and ascended to Minetown D6 x48,4 T7769, full except 3 HP, no status. G3 chose safer strategic retreat for unknown wand BUC/ID before further D7 scouting.",
     "T7769–7808: returned from D7 via D6 x48,4 east51,4→52,5→52,6→52,7 open door→52,8 west49,8→48,7 west44,7→43,8 south43,14→42,15→41,14→40,13→39,12 west36,12→35,11 bypass peaceful G via34,11→33,10 north33,7→33,6 temple. Natural recovery full104 T7780. Lamp off T7798. Altar x33,4 BUC f/h/j/r/s/J T7799–7802 all exact uncursed; two J rations merged, all retrieved. At temple floor34,4 engraved dust X, read back, E j appended Z without feedback T7804; candidates no-feedback wands, cannot assume teleport. Left temple x33,7, used uncursed f T7808 exact strange whistling sound, version source confirms magic whistle, not formally identified until pet movement. No pet present on this level; keep tripe for taming. Current full104/104, no threats/status.",
-    "T7808–7834: known temple→north chamber route, bypass peaceful watchmen, newt x48,7 identified farlook and one Excalibur kill T7827, no injury, XP2564. No corpse. Returned D6 down48,4, lamp relit, : confirmed, descended into existing D7 up61,5 T7834. Full104/104 Pw19 AC−8, no adjacent hostile, G/h distant, no status. G3 PASS repeated known level with same retreat and supplies. D7 pit x49,12 remains visible; do not retrigger. Explore west through x54,8 to x49,8 or east/south without approaching known pit. No further descent before G3/G7."
+    "T7808–7834: known temple→north chamber route, bypass peaceful watchmen, newt x48,7 identified farlook and one Excalibur kill T7827, no injury, XP2564. No corpse. Returned D6 down48,4, lamp relit, : confirmed, descended into existing D7 up61,5 T7834. Full104/104 Pw19 AC−8, no adjacent hostile, G/h distant, no status. G3 PASS repeated known level with same retreat and supplies. D7 pit x49,12 remains visible; do not retrigger. Explore west through x54,8 to x49,8 or east/south without approaching known pit. No further descent before G3/G7.",
+    "T7834–7879 D7: from up61,5 west56,5 south56,6→55,7 then west50,7; peaceful dwarf and gnome lord verified. Western upper pocket dead end; x51,8→51,10→50,11→50,12. Newt fell into known pit T7846, not hero. Safely bypassed via49,13 west46,13→45,12 west to38,12 then36,12. Two peaceful G verified. Adjacent search then white gem q x35,10 T7861. Second gem x33,13 blocked by peaceful gnome, left (not presumed lost), later visible again. West along y12 x34→26,12. Yellow light x21,13 farlook: 3.6.7 monst.c level3 speed15 AC0, explosion AD_BLND10d20, no corpse; broad elemental resist, noeyes; severe blindness independent of HP. Aligned x26,13, y fired one dagger hit, foe advanced x24,13. G2/G8: at distance2 and no friendly in whole west trajectory, used confirmed L wand cancellation T7873 (source mhitu.c explmu returns if mcan, source cancel_monst and MR0). Foe adjacent x25,13 then hit twice using Excalibur; no blast/blindness, killed T7875 XP2602. Successful defensive resource use; do not assume further charges. Dagger y recovered x22,13 T7879; inventory actual y 2 uncursed quivered, all five daggers. Full HP104, no status. Current x22,13, west passage via x21,13/22,12; only far peaceful G. Continue limited scout, avoid pit49,12, not attempt uncertain light contact."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -533,7 +541,7 @@
     "No confirmed teleport escape. L mechanically confirmed cancellation by actual uncursing ring, never bag/self-zap. Horn l fire/frost class inferred, exact element/charges unknown, can be strong ranged fallback when trajectory safe; A fire known but exact charge unknown; x striking likely depleted. Cold f sold. Magenta m unknown, no blind consumption. Prayer not assumed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "T7834 D7 up61,5 full104. Lamp lit. Continue west via known x55,7 / x54,8 to new western junction x49,7/8; avoid ^49,12, squeaky board uncertain x58,7. Stop on unknown monster/status. Seek gear/resistances and safe return; no Mines' End until readiness.",
+  "next_action": "T7879 D7 Mines x22,13 HP104/104, Pw19, AC−8 XL9 XP2602. Yellow light neutralized by L and killed without blindness, all daggers recovered. White gem q carry for ID. Explore western/northern cavern frontiers with lamp. Do not rely on L remaining charges; if high threat, retreat. No further descent without G3/G7.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1315,6 +1323,12 @@
       "observed_at": "2026-12-25T00:16:15.264Z",
       "turn": 7834,
       "summary": "Repeated known Mines D7 descent from Minetown x48,4 to up61,5, full104 AC−8 XL9 XP2564, lamp lit. Newt safely killed en route. No nearby hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T00:19:31.062Z",
+      "turn": 7879,
+      "summary": "White gem q T7861. Identified yellow light, ranged hit, L cancellation T7873 with no blast, 2 controlled melee hits killed T7875 unharmed. Dagger recovered and inventory confirms y×2 quivered T7879. HP104 AC−8 XP2602 at x22,13."
     }
   ],
   "model_metadata": {
