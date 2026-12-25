@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1419,
+  "sequence": 1420,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-25T15:39:31.335Z",
-  "checkpointed_at": "2026-12-25T15:39:31.335Z",
-  "base_revision": "85a3c217eb48b309caad0425cd103b97107672e9",
+  "observed_at": "2026-12-25T15:44:07.747Z",
+  "checkpointed_at": "2026-12-25T15:44:07.747Z",
+  "base_revision": "4850ab977960fa4c9214b497c6178cc5265a9d55",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 21,
-    "turn": 16183,
-    "x": 32,
-    "y": 7
+    "turn": 16211,
+    "x": 28,
+    "y": 13
   },
   "stats": {
     "hp": 132,
@@ -424,10 +424,10 @@
     {
       "letter": null,
       "identity": "emerald ring",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "cursed",
-      "notes": "T9181 pickup D8 x28,16, identity and BUC unknown; do not wear without safety/ID. T9365 altar black flash, T9366 exact cursed emerald ring y, do not wear. T9493 verified put into uncursed bag; recover actual letter before use.",
-      "wear": "stored in bag u"
+      "notes": "T9181 pickup D8 x28,16, identity and BUC unknown; do not wear without safety/ID. T9365 altar black flash, T9366 exact cursed emerald ring y, do not wear. T9493 verified put into uncursed bag; recover actual letter before use. Exact h cursed copy withdrawn from bag, drop at clear sink; unique lesser water flow, call prompt, did not back up. Uncursed j retained.",
+      "wear": "sacrificed at D8 sink T16205"
     },
     {
       "letter": null,
@@ -873,7 +873,7 @@
       "buc": "uncursed",
       "quantity": 1,
       "wear": "carried",
-      "notes": "D20 NE room x68,4 picked T14378. Unknown identity/BUC; never bag, do not zap before safe tested BUC. D20 altar T14489 exact uncursed. T14495 engraving on existing dust inscription changed to unrelated random rumor, unique 3.6.7 engrave.c WAN_POLYMORPH effect, one charge spent; do not self-zap, never bag until safe classification (keep outside), no unverified target. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15801,15805,15809 three successful downward object-only polymorphs on clear nonshop floor, total four observed charges incl engraving; type formally displayed uncursed wand of polymorph. Remaining charges unknown, no self-zap, no bag, no further blind depletion."
+      "notes": "D20 NE room x68,4 picked T14378. Unknown identity/BUC; never bag, do not zap before safe tested BUC. D20 altar T14489 exact uncursed. T14495 engraving on existing dust inscription changed to unrelated random rumor, unique 3.6.7 engrave.c WAN_POLYMORPH effect, one charge spent; do not self-zap, never bag until safe classification (keep outside), no unverified target. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15801,15805,15809 three successful downward object-only polymorphs on clear nonshop floor, total four observed charges incl engraving; type formally displayed uncursed wand of polymorph. Remaining charges unknown, no self-zap, no bag, no further blind depletion. T16211 bounded test after preparing five expendable stacks on clear tile28,13, z w exact Nothing happens (no direction prompt). Treat exhausted, do not repeat or wrest; all five stacks unchanged/recovered. No new polymorph."
     },
     {
       "letter": "G",
@@ -990,11 +990,12 @@
     },
     {
       "letter": "j",
-      "identity": "emerald ring",
+      "identity": "-2 ring of gain constitution",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15222 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 75, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base150. Type not identified. No blind equip."
+      "wear": "carried, NOT worn",
+      "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15222 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 75, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base150. Type not identified. No blind equip. T16205 exact cursed duplicate dropped on sink27,13, message water flow seems lesser, source do.c unique RIN_GAIN_CONSTITUTION; called. T16206 uncursed j worn right hand exact -2 ring of gain constitution, Co17, immediately removed restored Co19. No PR. Recovered after failed polypile T16211.",
+      "enchantment": -2
     },
     {
       "letter": null,
@@ -1187,7 +1188,8 @@
       "appearance": "purple-red potion",
       "identity": "healing-family potion",
       "confidence": "hypothesis from leprechaun drink T11617, exact looks much better; source muse.c to distinguish healing vs extra/full, not yet identified"
-    }
+    },
+    "Emerald ring = gain constitution, sink unique source effect and formal inventory -2 ring confirmed T16206; no PR. Cursed copy consumed, uncursed negative j retained not worn."
   ],
   "map_summary": [
     "D1 starting room x58–64,y15–17: up62,17 confirmed glyph, fountain61,15, west door57,16 unvisited, east65,16 explored. Cram ration63,16 acquired e.",
@@ -1469,7 +1471,8 @@
     "Main D5 T16005–16032: up3,5→8,5→8,8→12,9; red mold13,7 exact statue. Horse16,9 exact hostile, advanced toward hero13,10; two P elven daggers hit east T16015, horse kicks/bites HP129 at14,10, one checked Excalibur kill T16016 XP22950. Recovered both at15,10 P2 ready T16017, HP132. Fresh horse corpse directly consumed T16017–16032, exact complete, hunger normal, no additional status. T16032–16056 through y9→22,10→27,10→28,11 (known uncursed orcish dagger left), east34,11 diagonal failed carrying too much, route35,12→36,12. Unexpected knife miss T16044, stationary blindfold telepathy found nine orcs incl exact Mordor orc43,12 and four in NE room x56–57 y4–8. Removed s immediately; north36,11→36,10→35,9→35,7→36,7→37,6→38,5 east48,5, avoided boulder42,12 and trap35,15. T16056–16073: x48,7 exact Mordor orc48,12; 2 P thrown south both hit. At48,9 orc read exact STRC PRST SKRZ KRK followed by Call prompt. Source muse.c strongly supports create monster (base200, no visible summon prompts call), not formal. Canceled naming; another orc knife killed injured ally; no XP. x48,11 exact Mordor orc49,12 one checked diagonal kill T16061. Attempt south48,12 knife glyph masked newly created/unseen black light; exact kaleidoscopic blast hallucination T16062, no damage: telepathy not sufficient vs mindless, MR did not prevent. Retreated north48,10 via m, applied known uncursed horn I T16063 actual 'Everything looks SO boring now.' Hallu removed. g blessed lamp turned on T16064, south to48,11, two blows to scimitar-wielding Mordor orc49,12 kill T16066, stepped south48,12 then another orc hit 2HP, exact south48,13 one blow kill T16067. Recovered P2 uncursed elven daggers and ready; HP full132 T16068. No extra loot from corpses, moved49,12→50,13→52,13, g lamp actual gone out T16071. x53,13→53,14→54,15→55,16; distant moving Mordor orc last57,12; no nearby visible hostile within 3, HP132 and unencumbered. Native S save y verified same EU logged in Ensslin r) Resume last save [nh367-hdf] at T16073. No new PR/fire/sleep.",
     "Main D5 T16073–16094 restored exact EU same character. x55,16→56,15→56,14 identified Mordor orc56,12; Q lamp on T16075, two P daggers north hit and killed T16076, retrieved both at56,12 T16077–78 after exact open door56,13 and selective loot. Three more exact Mordor orcs north at56–57,8/10 bypassed via58,12→59,12→60,13 east67,13, no contact. Presearched open door67,14, confirmed antimagic field67,15; GDSM MR known, stepped cardinal T16087 HP128, Pw22 unchanged, no status; left SW66,16 and bounded checked regeneration to132 T16092. Q lamp off, exact down67,18; > plus More actual main D6 up70,8 T16094; dust F weak old engraving not ward. No nearby hostile, distant Oracle statues and boulder75,17. Route north? known D6 outer route via73,8 south73,10→72,16→73,18 west68,18→67,19→56,18→55,18→51,17→47,18→32,18→32,8→30,7→22,7→22,4→28,4→28,3 east54,3. Avoid rolling trap72,17 and dart53,18, verify actual glyphs. Main D6 down54,3.",
     "Main D6 T16094–16149 new shorter passage. Up70,8→66,8→65,9 west47,9; all eight centaur-shaped C exact statues (forest/plains). Traversed outer ordinary Oracle room row9→row8 to37,8, no entry inner Delphi; h36,12 exact peaceful dwarf lord and Z44,10 kobold zombie, avoided. x34,9 facing wall33,9 with known corridor32,9 behind. [3.6.7 oracle.des] ordinary room, Delphi subroom, no shops; [dig.c zap_dig] bounded horizontal rock opening, no ray damage to actors, no shop/town. Deliberate one use F uncursed old digging west T16117 exact wall→doorway33,9, fifth observed successful charge; q second wand preserved. New shortcut x33,9→32,9→31,8→30,7 west22,7; saved substantial route away from rolling boulder/dart traps. x22,4→28,3 east47,3; e51,3 actual gas spore, farlook open door50,3, threw P east from dist4, exact kill T16142 no explosion damage. Presearched door and recovered single uncursed elven dagger at51,3, actual P one ready; second not recovered/possibly destroyed by explosion, don't count. x54,3 exact stair >/More, actual main D7 up15,18 T16149, 132 HP normal. No immediate enemy; down main30,16 in nearby central room, route known from reverse mapped path. East up67,6 is Sokoban not ordinary main stair.",
-    "Main D7 T16149–16183: x15,18→15,17 east22,17, distant troll14,18 exact farlook, bypassed north avoiding melee and corpse resurrection. Presearched doorway22,16→22,11; exact leprechaun18,8/17,9, loose$0, avoided via21,10→21,6 east28,6; presearched doorway29,6→30,5 east34,5; presearched open door35,5→36,5 south36,10 avoiding trap39,7. Door35,10 presearch and west34,10, ambient shoplifter sound only. South34,12→33,13→33,16 presearch door32,16 west31,16→30,16 exact ordinary down. > plus More actual main D8 up32,7 T16183, full132 HP normal. Sink27,13 mapped south room and down34,14; route from up32,7 via27,7→27,8 presearch open doorway→27,9 east37,9→37,11→37,12→37,13, then west toward actual sink. Verify current threats (f3,5 old statue, fresh objects in center)."
+    "Main D7 T16149–16183: x15,18→15,17 east22,17, distant troll14,18 exact farlook, bypassed north avoiding melee and corpse resurrection. Presearched doorway22,16→22,11; exact leprechaun18,8/17,9, loose$0, avoided via21,10→21,6 east28,6; presearched doorway29,6→30,5 east34,5; presearched open door35,5→36,5 south36,10 avoiding trap39,7. Door35,10 presearch and west34,10, ambient shoplifter sound only. South34,12→33,13→33,16 presearch door32,16 west31,16→30,16 exact ordinary down. > plus More actual main D8 up32,7 T16183, full132 HP normal. Sink27,13 mapped south room and down34,14; route from up32,7 via27,7→27,8 presearch open doorway→27,9 east37,9→37,11→37,12→37,13, then west toward actual sink. Verify current threats (f3,5 old statue, fresh objects in center).",
+    "Main D8 T16183–16211 from32,7→27,7 presearched doorway27,8→27,9 east37,9→37,11 presearched doorway37,12→37,13 west28,13→27,13 exact sink, colon no other objects. Bag ring menu exact d cursed emerald; only selected h extracted, inventory h cursed and j uncursed separately. G4 controlled sink drop h T16205 exact 'The water flow seems lesser now.', source 3.6.7 do.c dosinkring RIN_GAIN_CONSTITUTION (negative spe) unique; call gain constitution. j uncursed called, P j exact uncursed -2 ring gain constitution on right, Co17. Immediately R j exact removed Co19 T16206. No PR; cursed duplicate lost (no sink backup). At28,13 public clear nonshop floor colon no objects, five expendable stacks dropped only j negative, S redundant +2 gain strength, g exhausted lamp, N unknown YUM YUM base200, 2 of3 blank scroll J. z w one bounded test T16211 exact Nothing happens, no direction prompt; w exhausted. All unchanged recovered exact N, J3, j -2, S +2, g. No further polypile. No damage/status. Current x28,13 full132."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -1541,7 +1544,8 @@
     "Lucrezia source price 3/8 (base100→38, 2×100→75, 2×300→225; S56→150); no identify20/remove curse80 among checked scrolls. 100 class includes destroy armor/fire/teleport, 200 includes amnesia, 300 includes punishment/cloud/genocide/charging: no blind read. Unknown S and j both150 class, may include poison resistance but also invisibility/aggravation; no blind equip. Need formal ID. Candidate legitimate polypile of expendable duplicate 100-price scrolls outside shop: source zap.c zap_updown/bhitpile hits floor only (down, not self), obj_shudders and create_polymon paper golem possible, destroys items but no gear if only chosen own scrolls on exact clear tile. No wand in bag. Verify safe surroundings and source before executing; avoid beams/other items and never use within shop.",
     "Polypiling validated three successful downward charges; third plus earlier engraving =4 observed uses, remaining unknown. Do not spend remaining charge blindly, no self-zap or beam near NPCs. No PR/fire/sleep yet; S identified gain strength redundant, j emerald150 still unknown. Scare ward c fresh may be lost after pickup/drop; source inherited uncursed, direct altar for exact BUC when safely possible. Z2 uncursed by inheritance; no blessed effect assumed. No holy water yet. Scorpion hidden35,13 and cockatrice40,7 previously observed; do not return on blind route. Minetown east public67,8 safe at save, no unpaid.",
     "New safe ring ID route: same-run cursed emerald duplicate in bag vs uncursed j base150. Verified 3.6.7 do.c dosinkring: exact distinctive messages for all base150 types incl poison resistance rotten fruit, aggravate angry flies, see invisible air, invis no visible effect; drop only cursed duplicate on confirmed clear sink nonshop at main D8 x27,13 or D9 x26,7, no need to wear. Sacrifices one ring, tiny backup chance, otherwise lost/buried. Source objects.c base150 excludes hunger/teleport/poly sink effects. Call identity after message and verify retained uncursed copy; no claim until observed. No PR yet. Tin discarded rather than risk teleportitis.",
-    "New D5 T16062 hidden unseen black light exploded, Hallu despite MR; glyph ')' from knife masked monster. 3.6.7 telepathy cannot see mindless; ambient darkness requires actual light, 'm' prevents aggression not surprise contact. Direct horn I uncursed cured hallucination T16063. g exhausted T16071; Q low/off, consider lighting only where needed; use one action near unknowns and earlier caution, don't assume cleared square. Nearby Mordor orc last57,12 at save, many NE; use choke, actual movements, no blind batches. STRC strong create monster hypothesis via source + monster use, don't treat confirmed. Unknown emerald duplicate sink plan still pending; no PR/fire/sleep acquired."
+    "New D5 T16062 hidden unseen black light exploded, Hallu despite MR; glyph ')' from knife masked monster. 3.6.7 telepathy cannot see mindless; ambient darkness requires actual light, 'm' prevents aggression not surprise contact. Direct horn I uncursed cured hallucination T16063. g exhausted T16071; Q low/off, consider lighting only where needed; use one action near unknowns and earlier caution, don't assume cleared square. Nearby Mordor orc last57,12 at save, many NE; use choke, actual movements, no blind batches. STRC strong create monster hypothesis via source + monster use, don't treat confirmed. Unknown emerald duplicate sink plan still pending; no PR/fire/sleep acquired.",
+    "Sink-ID method succeeded but emerald is NOT PR: j formally −2 gain constitution, not worn, Co19. Cursed duplicate lost; do not infer other ring identities. w formally exhausted after exact Nothing happens, no repeat. Single cursed twisted base150 remains, could be PR or other; don't sacrifice sole potentially valuable copy blindly. Maintain survival-first calculated progression, seek fresh safe nonpoisonous conveyance corpses/formal identify rather than repeated town loops."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -1559,7 +1563,7 @@
     "T15808 q now exact uncursed wand of digging, newly acquired no observed use but charges unverified. F old uncursed digging backup. T15810 c fresh scroll called scare monster identified mechanically earlier, source-inherited uncursed (display unknown), outside bag, can drop on own tile as situational ward and verify. Two remove curse Z available, source-inherited uncursed, not blessed."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Main D8 up32,7 T16183, proceed to sink27,13 via mapped room/known route; exact sink and clear of other objects, reverify duplicate cursed emerald from bag, drop ONLY duplicate, read effect and identify. Do not lose retained j. No PR as yet.",
+  "next_action": "D8 x28,13 T16211 full132 no nearby hostile, sink test done. Move to normal down34,14, D9+ follow observed safe route; prioritize finding fresh conveyance-safe PR/fire corpses, food, escape, and identify. Do not endlessly backtrack. j negative not worn, no PR; w exhausted. Seek legitimate new resource opportunities, no dangerous blind ring/scroll use. D10 gray/black unicorn nonpoisonous potential but fast/teleport, use ranged with checked exits and no chase. Maintain MR/reflection and progression gates.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3589,6 +3593,12 @@
       "observed_at": "2026-12-25T15:39:31.335Z",
       "turn": 16183,
       "summary": "D7 safely bypassed troll/leprechaun and descended to D8 up32,7; full132 HP, XP23044, no status."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-25T15:44:07.747Z",
+      "turn": 16211,
+      "summary": "Sink-ID cursed duplicate exact lesser water flow, formal j −2 gain constitution, removed restored Co19. w exhausted; all five expendable stacks unchanged recovered. HP132, D8 x28,13."
     }
   ],
   "model_metadata": {
