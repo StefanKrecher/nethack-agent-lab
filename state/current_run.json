@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1624,
+  "sequence": 1625,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T05:49:43.243Z",
-  "checkpointed_at": "2026-12-26T05:49:43.243Z",
-  "base_revision": "0e94580efa41b319d8f94de17cf252316c6512c2",
+  "observed_at": "2026-12-26T05:52:48.569Z",
+  "checkpointed_at": "2026-12-26T05:52:48.569Z",
+  "base_revision": "0503d6c6780aa7d0bd373deb76f83c57196a986d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 12,
+    "dungeon_level": 13,
     "max_dungeon_level": 29,
-    "turn": 21032,
-    "x": 28,
-    "y": 4
+    "turn": 21049,
+    "x": 26,
+    "y": 17
   },
   "stats": {
     "hp": 148,
@@ -2084,7 +2084,8 @@
     "T20998–21001 fourth direct Excalibur hit NW from68,7 to67,6 killed Lord Surtur, exact 'You kill Lord Surtur!' and quest text 'then dies.' No damage on this level; battle min147/148. Moved dry to corpse67,6. Native menu selected y Orb and N silver bell, acknowledged artifact pickup text and temporary burden, actual i confirms both carried outside bag. No adjacent foes, Y restored T21001. Current Home4 x67,6 up33,10, down68,7. Bell source unique via nemesis, Orb identity exact. Quest not yet completed with Norn.",
     "Home1 actual successful Orb level teleport from Home4 T21004: source 3.6.7 teleport.c positive quest level maps relative to qstart, do.c u_on_rndspot via dungeon.c/mkmaze.c bad_location restricts ROOM/maze CORR/AIR and occupied/traps, not lava. Actual screenshot green hero x31,13 inside dry Norn shrine; status Home1 HP148 Pw32 unencumbered AC−13. Other @ are peaceful warriors and Norn (purple @37,12 prior known, verify). Warning2 at x34,8 outside north wall, H12,9 far; no immediate hostile glyph adjacent. Native safe shrine route to Norn from x31,13 via observed dry fields; use nofight m movement and actual screenshot to distinguish @ hero from warriors. Portal68,19 known peripheral route, no local teleport on Home1. No conflict near peaceful.",
     "Home1 T21005–21008 from green hero31,13 via32,12→33,12→34,12→35,12→36,12 using nofight m and observed dry tiles, actual Norn37,12 peaceful farlook. #chat east actual 'As you approach, the Norn rises and touches the Orb of Fate... You may take the Orb of Fate with you... You must now begin in Tyr's name to search for the Amulet of Yendor.' Quest complete verified narrative, actual i blessed Orb0:5 and N silver bell retained. Current green hero36,12, Norn37,12, warriors nearby, no adjacent hostile; warning2 north outside wall now x37,8. Stay n conflict off. Exit via east dry door45,12, then prior map x46,12→51,12→52,13 east→62,13→68,19 portal. Avoid known ^35,14, fire trap; no local teleport on Home1. Use exact current terrain and peaceful movement.",
-    "Home1 T21008–21032: Norn quest complete, peaceful m movement from36,12→37,13→38,13→41,13→42,12→44,12→45,12 exact open door, east via46–51,12→52,13 east→62,13, then63,14 Hungry. Consumed h ration in dry safe area, actual 'finish eating', hunger normal. Continued64,15→65,16→66,17→67,18, farlook SE magic portal68,19 exact, stepped actual portal effect. D12 return x28,4 same quest portal room, HP148/Pw32, unencumbered/no statuses. No visible adjacent hostile in exact arrival, door west/south known, D12 shop nearby. Warning check fresh before movement, Orb carried. Quest permanently completed verified Norn, Bell and Orb retained."
+    "Home1 T21008–21032: Norn quest complete, peaceful m movement from36,12→37,13→38,13→41,13→42,12→44,12→45,12 exact open door, east via46–51,12→52,13 east→62,13, then63,14 Hungry. Consumed h ration in dry safe area, actual 'finish eating', hunger normal. Continued64,15→65,16→66,17→67,18, farlook SE magic portal68,19 exact, stepped actual portal effect. D12 return x28,4 same quest portal room, HP148/Pw32, unencumbered/no statuses. No visible adjacent hostile in exact arrival, door west/south known, D12 shop nearby. Warning check fresh before movement, Orb carried. Quest permanently completed verified Norn, Bell and Orb retained.",
+    "Main D12 T21032–21049: portal28,4 avoided via27,4→26,5→26,6, farlook open door26,7, known corridor26,9/10→29,10→29,14→27,14→27,18→open door28,18. South room east to41,18 down (colon exact); new warning1 x43,12 became nymph glyph far6, avoided, no damage. Native > arrived D13 x26,17 (screen y offset +7 vs compressed AX, screenshot verified), full HP148/Pw32, no nearby opponent, distant warning1 x25,8 and27,13 (positions approx from screenshot) not on south/east route. Up26,17, known down49,11 and spike pit47,12, east hive avoid. No quest message after completion."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2226,7 +2227,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D12 x28,4 full HP/Pw32 unencumbered, no nearby hostile in arrival. Quest complete, Orb blessed y and Bell N accessible, Y/Z active, blessed u. Verify exact portal and current threats. Review D12 shop for healing/identify/holy supplies if safe; D15 altar prayer timeout since T20305 (~727 turns) exact unknown, need prayer eligibility via evidence. Proceed toward Castle/Gehennom via known stair route while Orb cooldown expires; source level teleport constraints, no zero/negative. Do not assume rapid levelport readiness after only28 turns. G7 Gehennom separate.",
+  "next_action": "D13 x26,17 full HP/Pw32, known path south/east via27,17→28,18→29..39,18→42,17→42,15→43,15→44,15→46,15→47,14→48,13→49,12→49,11 down, avoid spike47,12 and hive x65–68. Fresh map/warnings guard; coordinate parser may omit leading blank lines, use known offset and screenshot for CP. No local threat. Orb cooldown only45 turns after invoke; continue downward while elapsed, resupply D15 if safe.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5486,6 +5487,12 @@
       "observed_at": "2026-12-26T05:49:43.243Z",
       "turn": 21032,
       "summary": "Home1 Norn completed and safe exit through open eastern door. Hunger resolved with h ration, exact finish. Farlook portal68,19, native step triggered magic portal and actual D12 x28,4. Full HP148/Pw32 AC−13 normal hunger and unencumbered. Quest completed and both artifacts retained. No adjacent foe visible, no further movement."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T05:52:48.569Z",
+      "turn": 21049,
+      "summary": "D12 mapped south route avoiding portal, warning1 distant nymph, exact down41,18. Native > actual D13 up26,17, matched prior and screenshot, full HP/Pw32 AC−13, no nearby opponent, distant warning1 north. Unencumbered. A tool runtime replacement occurred before write; remote HEAD/CP unchanged verified, exact main controls/runtime CI reread, live screenshot unchanged before this single write."
     }
   ],
   "model_metadata": {
