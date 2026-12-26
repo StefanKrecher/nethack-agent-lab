@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1648,
+  "sequence": 1649,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T07:40:33.155Z",
-  "checkpointed_at": "2026-12-26T07:40:33.155Z",
-  "base_revision": "ea8808a58d45bfd36351259ec0b197d50b9bb98c",
+  "observed_at": "2026-12-26T07:43:03.938Z",
+  "checkpointed_at": "2026-12-26T07:43:03.938Z",
+  "base_revision": "098f59e5e423d1090bdb53514f49b61b6a59a601",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 30,
-    "turn": 21630,
-    "x": 56,
-    "y": 3
+    "turn": 21634,
+    "x": 10,
+    "y": 4
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
-    "power": 32,
+    "power": 3,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -1405,10 +1405,10 @@
     {
       "letter": "H",
       "identity": "C-ration",
-      "quantity": 3,
+      "quantity": 2,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Actual T18204 inventory. T18520 additional H3 (separate BUC stack, verify menu; prior H2 was same letter prior; exact total unknown until inventory). T18615 actual inventory H5. T18661 exactly 5 uncursed. T19474 one known uncursed C-ration eaten on safe D14 dry room, hunger normal. T21553 consumed one despite rotten message, hunger normal no status; exact i T21571 H3."
+      "notes": "Actual T18204 inventory. T18520 additional H3 (separate BUC stack, verify menu; prior H2 was same letter prior; exact total unknown until inventory). T18615 actual inventory H5. T18661 exactly 5 uncursed. T19474 one known uncursed C-ration eaten on safe D14 dry room, hunger normal. T21553 consumed one despite rotten message, hunger normal no status; exact i T21571 H3. T21631 C-ration consumed after local teleport hunger, no status."
     },
     {
       "letter": "J",
@@ -1659,10 +1659,10 @@
     {
       "letter": "x",
       "identity": "potion of water",
-      "buc": "uncursed (source conversion)",
+      "buc": "uncursed confirmed by altar",
       "quantity": 1,
-      "wear": "carried",
-      "notes": "T21627 polypile generated hallucination from one of 2 uncursed potions; actual x from pickup T21628. Source 3.6.7 zap.c preserves BUC and potion.c unicorn horn mixture water resets blessed/cursed/diluted. Exact T21629 dip I into hallucination 'The dark potion clears. x - a potion of water.' Not holy. Preserve for lawful altar prayer."
+      "wear": "on Tyr altar D15 x10,4 pending prayer",
+      "notes": "T21627 polypile generated hallucination from one of 2 uncursed potions; actual x from pickup T21628. Source 3.6.7 zap.c preserves BUC and potion.c unicorn horn mixture water resets blessed/cursed/diluted. Exact T21629 dip I into hallucination 'The dark potion clears. x - a potion of water.' Not holy. Preserve for lawful altar prayer. T21634 direct neutral altar drop; not carried until explicit pickup."
     }
   ],
   "identified_items": [
@@ -2181,7 +2181,8 @@
     "T21585–21608: complete u menu confirms 34 contents incl 3667z, 3 food rations, 12 uncursed candles, 2 lizards, 2 uncursed earth + one earth unknown BUC, blessed gold detection, blessed RC1, only restore ability/speed potions, two known oil lamps incl blessed backup. No concealed healing/water. x7,8 approached door: fog cloud engulfed and extinguished j; two sword hits killed fog form, rose as vampire lord x6,9, three checked Excal strikes destroyed, min141 HP and no drain. Relit j. Door8,8 untrap no traps, locked, key i unlock, opened T21593. Route x8,8→12,8→13,9→15,9→16,8; source spike pit16,7, initial search/untrap no known traps, swapped Z for C Lev confirmed T21599, crossed with no damage; T21600 actual auto-search 'You find a spiked pit' x16,7. North x16,5 air elemental immediately adjacent, farlook ID, source monst.c lvl8 speed36 AC2 1d10 engulf eyeless. Retreat cannot outrun/no local tele, G2/G8 emergency controlled Excal; three checked hits kill T21603, engulf debris min137, expelled and final blow south, HP regenerated142, no drain/unrelated effects. Relit j, north x16,4→15,3, farlook orc zombie west, one checked kill. x14,3→13,3→12,4→11,5→11,6. Auto-search revealed second door x10,6 (closed; not checked/unlocked yet). HP147/148 Pw32, XP88789, Lev C right, FA Y left, Z carried. Native S/y verified EU Ensslin launcher r [nh367-hdf] T21608, no adjacent monsters or prompts.",
     "T21608–24 exact restore from EU r version3.6.7-1. Door10,6 untrap none, locked, key unlocked/opened. Route9,6→8,6→7,5→7,4 Lev, x7,3 third hidden door6,3 found and untrap none/locked/key/opened. From door6,3 visual down stair3,3, nearby x5,3 source trap confirmed actual 'You find a sleeping gas trap' T21616. No sleep resistance confirmed, source trap.c only sleep resistance or breathless prevents rnd25 turns; FA/Lev not protection, not crossed. Reversed x7,3 closed door6,3; x7,4 exact 'You float over a spiked pit' T21619. Returned x9,6, closed/locked door10,6 with key. Removed C on dry tile safely, restored Z, one ghost touched 1HP; farlook Mike's ghost NE in wall, two checked Excal blows destroyed, HP full T21624. Isolated corridor closed west6,3 and locked east10,6, no visible immediate foe, warnings behind walls. No descent. Down stair exact mapped.",
     "T21625–29 controlled isolated floor experiment: colon empty, exact withdraw b one earth/Q restore ability/q speed, drop three and colon exact, zap k downward T21627 'shuddering vibrations', no golem or HP loss. Stop and inspect; actual floor x9,6 hallucination potion plus identify scroll only, one old potion lost. Actual q/x pickup. Source zap.c poly_obj BUC preserved; q uncursed identify read clear-eyed, R cursed magic lamp formal ID and k(0:4) formal ID. I horn into x hallucination, exact dark potion clears x water. Full HP/Pw, no immediate hostile; east10,6 still locked west6,3 closed. No further poly necessary.",
-    "T21629–30 controlled supply detour: y Orb invoked from safe Valley x9,6, Z TC, exact prompt 'To what level do you want to teleport? 15', submitted positive15, actual arrived main D15 x56,3 (screenshot green hero x518,y89). HP148/Pw32, normal, no adjacent visible hostile or warning in NE room; distant rock troll T17,5 outside lawful altar room, j far east. Actual altar `_` x10,4, room door13,5 remains closed; up x12,4 obscured by gem. No teleportation mana consumed, Orb cooldown reset. Need local controlled teleport or mapped walk. Source do_name.c getpos glyph '_' cycles observed/remembered altar terrain, target verify before selection."
+    "T21629–30 controlled supply detour: y Orb invoked from safe Valley x9,6, Z TC, exact prompt 'To what level do you want to teleport? 15', submitted positive15, actual arrived main D15 x56,3 (screenshot green hero x518,y89). HP148/Pw32, normal, no adjacent visible hostile or warning in NE room; distant rock troll T17,5 outside lawful altar room, j far east. Actual altar `_` x10,4, room door13,5 remains closed; up x12,4 obscured by gem. No teleportation mana consumed, Orb cooldown reset. Need local controlled teleport or mapped walk. Source do_name.c getpos glyph '_' cycles observed/remembered altar terrain, target verify before selection.",
+    "T21630–34 local ctrl+t with Z, actual '_' getpos matches lawful altar and screenshot cursor x10,4, period arrived Tyr altar HP148 Pw2, Hungry. H consumed T21631 normal hunger/H2. Walk east x12,4 confirms up staircase and black gem (left), i SE actual 'Unlock it?' declined, door13,5 remains locked; restored normal via Escape, back x10,4 colon 'altar to Tyr (lawful)'. x ordinary water neutral drop T21634. No visible adjacent foe or warning in room; distant warning1/2 outside locked door and hive far SW. G5 safe prayer plan recorded."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2310,7 +2311,8 @@
     "Air elemental source 3.6.7 monst.c LVL8 speed36 AC2, AT_ENGL AD_PHYS 1d10, eyeless, mindless, breathless/nonliving. Camera and death wand ineffective, cannot outrun; if already adjacent and full HP/half physical+6 Excal, checked individual sword strikes expedient emergency response. Actual min137 from148, engulf extinguished j, expelled changed relative direction (attack south after checking), kill3 hits. Relight known lamp only after safe. Fog cloud may vampire lord shapeshift, engulf snuffs lamp, no XP until final vampire killed. Excal drain res remains wielded, no level drain. Verified source spiked pit16,7 avoided with C Lev, discovered from adjacent T21600. C now active; source second pit7,4 and sleep gas5,3 ahead. FA does not guarantee sleep gas immunity; route around or verify exact mechanism. Do not remove C on pit/unsafe terrain, do not invoke Orb with Z off. No advance down stairs without G7 healing/recovery review.",
     "G7 fail further descent: actual sleep gas trap5,3 on sole access to down3,3, source trap.c case SLP_GAS_TRAP sleep resistance/breathless only; fall_asleep(-rnd(25),TRUE), not disarmable via untrap switch. Lev/FA not immunity. Seek sleep resistance (safe verified fresh corpse, e.g. orange dragon/elven monster with appropriate mechanics) or alternative safe controlled levelport after additional readiness. Do not step currently. G4/G6 controlled local alternative to replenish healing: k uncursed wand of polymorph from T21585, charges not known, source zap.c zap_updown + bhitpile downward floor targets only; poly_obj preserves BUC, shudder chance, very small golem chance. Current x9,6 known dry, full HP, no adjacent foe after exact ghost kill, east door locked and west closed. Before action colon verify truly clear floor; only own low-value bagged uncursed restore ability/speed potions and one known uncursed spare earth scroll (keep other earth, all important items in inventory/BoH) may be extracted and dropped individually. One checked downward zap with k only, never self/pile with critical items, verify actual contents, shudder/golem or new threat stops. Beneficial opportunities healing/water/identify/blank; do not assume any. If nothing happens treat k unconfirmed and do not wrest. This is cheaper than immediate long detour and does not threaten core kit; if fails, resupply via Orb, lastT21418 elapsed206, positive D15 or other mapped safe target with Z and no confusion. No premature repeat.",
     "G3 strategic resupply detour now preferred after successful poly yielded confirmed magic lamp and water. At x9,6 isolated full HP148/Pw32, Y FA left/Z TC right verified, no confusion/Amulet, no nearby visible foe, a+6/MR/reflection/Orb half/PR/FR/CR and very fast, z4/A1 conditional and one h open + protected backup. Source teleport.c level_tele accepts positive depth from Gehennom (not blocked by ordinary no-teleport), source rnd.c rnz(100) distribution uncertain, elapsed211 since T21418; under safe conditions bounded one invoke now (previous successful T21418 elapsed214), no repeat if cooldown fail. Destination D15 positive known safe lawful altar x10,4, up12,4, east room door13,5 known locked at T21091, current arrival random; use settled observation and local Ctrl+t with Z/Pw32 to verified dry altar/up if necessary, not blindly. R cursed magic lamp exact (do not rub cursed), x ordinary water source, plan holy water via one lawful prayer after checking current safety and inferred prayer timeout (last successful T20305, elapsed1324+, piety/luck positive, no later prayer). If holy water confirmed, read h blessed RC clear-eyed (source clears all exposed cursed including R/g) only on safe tile and ensure bag spare; dip R into known holy water and verify blessed, then safe rub once at a time; wielding lamp replaces Excal, restore immediately on outcome. Wish capability gap healing/sleep resistance; evaluate exact wish syntax. Do not claim wish until actual prompt. No actual healing yet, no ascension.",
-    "G3 D15 ARRIVAL PASS direct T21630 HP148 Pw32, no nearby foe/status. G3/G6 controlled local telemetry: actual remembered lawful altar10,4 visible `_`, prior direct colon and locked door13,5. Z worn, XL14, Pw32≥30, intrinsic teleportation proven; no level no-teleport. Can use Ctrl+t, exact position prompt, `_` cursor selection source do_name.c, verify actual cursor/location before `.`. Arrival verify no hostile; costs 30Pw, leaves Pw2, A blessed tele1 reserve. Alternative long mapped route passes troll/fire trap. Do not select arbitrary/wrong tile. If target invalid cancel and assess, no blind repeat. Pray only after confirming clear local space and safe door, positive luck/piety inferred, last prayer T20305 (>1325), one ordinary water x. No prayer if threats or uncertain major alignment; no repeat if fails. Rub R only after BUC blessed and safe source conditions."
+    "G3 D15 ARRIVAL PASS direct T21630 HP148 Pw32, no nearby foe/status. G3/G6 controlled local telemetry: actual remembered lawful altar10,4 visible `_`, prior direct colon and locked door13,5. Z worn, XL14, Pw32≥30, intrinsic teleportation proven; no level no-teleport. Can use Ctrl+t, exact position prompt, `_` cursor selection source do_name.c, verify actual cursor/location before `.`. Arrival verify no hostile; costs 30Pw, leaves Pw2, A blessed tele1 reserve. Alternative long mapped route passes troll/fire trap. Do not select arbitrary/wrong tile. If target invalid cancel and assess, no blind repeat. Pray only after confirming clear local space and safe door, positive luck/piety inferred, last prayer T20305 (>1325), one ordinary water x. No prayer if threats or uncertain major alignment; no repeat if fails. Rub R only after BUC blessed and safe source conditions.",
+    "G5/G6 water prayer assessment: D15 lawful Tyr exact, full HP, normal hunger, no status, in own alignment, recent restore full moon 'You are lucky!', known uncursed luckstone, prior Norn acceptance and repeated ordinary hostile kills, no observed anger or noncoaligned prayer, no Wizard killed/crowning confirmed. Last prayer T20305 actual successful water blessing, >1329 world turns elapsed, standard pleased() timeout rnz(350), distribution most <=700 and ~3–4% may exceed 1329 at XL14 if no extra penalties; hidden exact timeout cannot be claimed. Source pray.c can_pray thresholds and water_prayer(TRUE) conditional. Locked door13,5 verified by key Unlock prompt declined, known up12,4, no adjacent threat, HP148; only one bounded prayer for one ordinary x on coaligned altar in safe room. If any new threat/status/uncertain mode, stop. On failure do not retry, preserve R and inspect consequences. On success verify actual holy water then spend h blessed RC only with backup confirmed, dip R to bless; do not rub until formally blessed, no conflict and safe."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2344,7 +2346,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, Quest completed, first Attempt25 Gehennom entry verified. Obtain Candelabrum of Invocation and Book of the Dead, plan return logistics and strengthen emergency reserves before invocation. Preserve current character and avoid Attempt24 curse/charge failure chain.",
-  "next_action": "Actual D15 x56,3 T21630 fullHP/Pw32, no nearby visible foe. Ctrl+t controlled local teleport to known lawful altar x10,4, choose '_' in getpos only after actual prompt and observed target text/cursor; verify arrival and no hostiles. A1 backup. Drop x ordinary water (confirm BUC as needed) on Tyr altar, close/lock door13,5 if needed, G5 prayer with previous success T20305 and full moon lucky/known piety, no recent prayers. If actual holy water, use h blessed RC clear-eyed to clear R and g, verify R uncursed, dip R into holy water, verify blessed. Only safe #rub R, restore Excal. Cure gap sleep and healing, no ascension. Orb reset T21630, no early reinvoke.",
+  "next_action": "T21634 x10,4 Tyr altar, x water on floor, no active prompt, HP148 Pw3 normal hunger. Locked doorway13,5 and safe up12,4 verified, no local hostile. G5 one bounded #pray for water after fresh settled frame, last success20305 >1329, positive luck/piety inferred, no extra prayer; not guaranteed. Verify three-turn result and pickup exactly holy water only if observed; never repeat on rejection. Then use h blessed RC with backup in bag to uncurse R, dip R into holy water, check blessed. Source #rub wields lamp; safe isolated room, if wish prompt pick healing gap using source syntax, verify result, restore Excal. If no wish, preserve character/reassess. Orb reset21630, local Ctrl+t low Pw, A1 backup. No further input yet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5748,6 +5750,12 @@
       "observed_at": "2026-12-26T07:40:33.155Z",
       "turn": 21630,
       "summary": "y Orb invoke after elapsed211, exact positive15 prompt and submission. Actual arrived D15 x56,3 (screenshot), HP148/Pw32, no immediate hostile/status, lawful altar x10,4 visible in separate room. New cooldown starts21630. Source do_name.c cursor matching '_' verified, local teleport plan documented."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T07:43:03.938Z",
+      "turn": 21634,
+      "summary": "Controlled Ctrl+t from D15 NE room: actual '_' lawful altar cursor screenshot x10,4 and period arrival, Pw2, hunger fixed by H. Up12,4 known and east door13,5 confirmed locked (Unlock? declined). Back altar exact Tyr lawful, x water neutral drop. HP148/Pw3, no visible threat in room. Source prayer eligibility and bounded plan documented."
     }
   ],
   "model_metadata": {
