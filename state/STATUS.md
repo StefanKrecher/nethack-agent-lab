@@ -1,3 +1,17 @@
+# STATUS — Attempt 25 — 2026-12-26 10:56 UTC
+
+**Native saved Gehennom D31 x55,4 T22456 HP153/153 Pw32/32 AC−13 XL14/94770, St25 Dx17 Co19 In8 Wi13 Ch9, normal hunger, unencumbered, no statuses.** EU launcher actual Logged in as Ensslin, r [nh367-hdf] after verified S/y, 3.6.7-1. [CP1704](https://github.com/StefanKrecher/nethack-agent-lab/commit/442db1209b951b4a6700558a3d2d3ab11782a36b), [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/51937529110). T22340→22456 (+116), CP1702–1704. [L953-954](https://github.com/StefanKrecher/nethack-agent-lab/commit/7470fc7c19f44c9f3b1edbdf970fdd3c6268055c), [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/51937629276).
+
+## Current objective
+- Bell and Orb obtained; need Candelabrum and Book. D31 Asmodeus likely confirmed by actual telepathy, but palace entrance remains unverified. East maze x43,4→x76,15/17 further southeast explored: bottom x70–76 y20 dead ends; north x76,7 actual telepathy lurker above on ceiling, avoid engulf. West side corridor y8 x56 boulder moved to55,8, apparent dead end/wall; no need to go back to far southeast. Returned safe x55,4 with native save. Fully mapped route details in CP1703–1704. Explore unvisited central/western junctions, perhaps through initial west/upstairs region, with actual map/telepathy and verified source geometry. D31 no local tele; don't assume Asmodeus bribe or death wand works. Retreat on known north route. Keep character alive.
+- Two successful jumps over item glyphs (no actual traps confirmed), speed boots restored. Bugbear and zruty defeated safely, minimum149HP and full recovery. One wire ring b from corpse, BUC and identity unknown; no wear. Actual i v0:22.
+- Mandatory return Valley sleep trap5,3 reverse jump x4→7 with T, visible open door and dry landing; still NO sleep resistance. Other traps and resources listed in prior status retained below for reference. Orb last successful T22130, cooldown randomized; no premature retry.
+
+## Current inventory corrections
+- b wire ring newly acquired, no wear. Camera v confirmed0:22, P1 blessed full healing and h blessed RC accessible, bag34 includes two reserve P and one uncursed RC; q cursed blank/m Lev potion stowed. All other listed inventory as previous; no wishes or holy water. O speed boots on, T off, Y/Z active, conflict off, blindfold off. Full HP/Pw.
+
+## Prior status baseline (positions/charge counts superseded by above)
+
 # STATUS — Attempt 25 — 2026-12-26 10:28 UTC
 
 **Native saved Gehennom D31 x43,4 T22340 HP153/153 Pw32/32 AC−13 XL14/94528, St25 Dx17 Co19 In8 Wi13 Ch9, normal hunger, unencumbered, no statuses.** EU Hardfought launcher actual Logged in as Ensslin, r [nh367-hdf] after verified S/y, 3.6.7-1. [CP1701](https://github.com/StefanKrecher/nethack-agent-lab/commit/b233934209bf1b49444eea055d39d2d58d43cd8e), [CI success](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/51934613298). Native T22246→22340 (+94), CP1694–1701. [Candidate lessons L950–952](https://github.com/StefanKrecher/nethack-agent-lab/commit/504549074eb2b1b80aa4e773f59722c6fbcccdaa), [CI success](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/51934718116).
