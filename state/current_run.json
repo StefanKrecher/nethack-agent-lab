@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1749,
+  "sequence": 1750,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T15:30:34.486Z",
-  "checkpointed_at": "2026-12-26T15:30:34.486Z",
-  "base_revision": "7c527a3fd546375816926f289ec364c92fcf5aab",
+  "observed_at": "2026-12-26T15:41:35.385Z",
+  "checkpointed_at": "2026-12-26T15:41:35.385Z",
+  "base_revision": "d678de28d1145e6dbb6dfc11e9a144d95cab5ecf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Gehennom",
     "dungeon_level": 35,
     "max_dungeon_level": 35,
-    "turn": 23652,
-    "x": 8,
-    "y": 8
+    "turn": 23745,
+    "x": 46,
+    "y": 17
   },
   "stats": {
     "hp": 153,
     "hp_max": 153,
-    "power": 13,
+    "power": 24,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
-    "hunger": "normal",
+    "hunger": "satiated",
     "encumbrance": "unencumbered",
     "gold": 1170,
     "wisdom": 13,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 99448
+    "experience_points": 100143
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1791,6 +1791,14 @@
       "buc": "unknown",
       "wear": "carried outside bag",
       "notes": "Actual D35 pickup T23627. Source 3.6.7 apply.c use_stethoscope free first action per movement, cursed may hear own heartbeat; used east wall x29,4/5/6 T23638/39, all nothing special. No monster status checked yet."
+    },
+    {
+      "letter": "Q",
+      "identity": "potion of extra healing",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "Actual D35 grey elf loot T23695 Q potion of extra healing, BUC unknown; available after appropriate assessment."
     }
   ],
   "identified_items": [
@@ -2395,7 +2403,8 @@
     "D34 upper region x70,5→65,4→58,5→56,7→58,9→56,11→51,12→50,11→50,7→49,6→45,6→44,5→43,4→42,5→42,7→41,8→40,7→40,5→39,4→34,4. Upper west x34,4/5/6→36,6 and x40,8 verified dead ends. Other endpoint candidates x46,4, x16,4, x26,10, x28,10, x30,10, x68,10, x76,10, x8,14, x64,14, x10,20, x40,20, x50,20, x72,20. Prior route excludes hazards; warning numerals behind rock handled individually. Seek remaining unexplored frontiers; do not loop verified dead ends.",
     "D34 NATIVE DOWN x37,10 found T23618 and look-under `There is a staircase down here` confirmed T23620. Critical west-central route: spontaneous TC landed known frontier x16,4 then16,5→16,6→19,6→20,5→21,4→24,4→24,5→25,6→26,7 (gold)→27,8→28,7→29,6→30,7→31,8→32,9→33,10→37,10 DOWN. This connects near verified west route via x16,4→14,4→7,4 (known uninterrupted corridor with x9–16 section not wholly physically walked)→6,5 diagonally past boulder6,4→6,6→4,6→4,12→10,12→10,16→8,16→8,20→6,20→6,16→4,16→4,14→2,14→2,16 UP. Use short connector via x16,4 instead of lengthy eastern detour. No traps observed on connector. New frontier choice worked.",
     "D34 DOWN(37,10) actual descended T23621 to D35 native UP(8,8), colon confirmed; screenshot coordinate anchored same 9.1px*16px grid. D35 small visible dark room with gem at8,10, warning1 x12,16, no adjacent foe. G3 checked full HP/kit, native return, current destination potential Juiblex/Baalz ranges in 3.6.7 dat/dungeon.def; no named special-level message on arrival, actual layout not yet established. No irreversible transition beyond ordinary stair.",
-    "D35 initial dry room UP x8,8. Explored east through x14,8→x15,8 (H stethoscope)→15,7→16,6→20,6→20,8→23,9→23,6→(spontaneous TP target24,5 said Sorry, landed24,7)→24,6→26,6→27,5→28,4–6. East wall x29,4/5/6 stethoscope 'nothing special' all three. Returned 25,6→23,6→22,7→21,8→20,7→19,6→18,5→15,5→14,6→14,7→13,8→8,8 UP. Map no named special-level message, actual shape wall-bounded room maze. West start room x5–7,8/9 remains frontier; north wall x13–29,3; southeast unseen. Native DOWN unknown. Shapeshifter last seen curate x9,10 blinded/fleeing, avoid optional fight; warning1 east/south and3 x12,? distant."
+    "D35 initial dry room UP x8,8. Explored east through x14,8→x15,8 (H stethoscope)→15,7→16,6→20,6→20,8→23,9→23,6→(spontaneous TP target24,5 said Sorry, landed24,7)→24,6→26,6→27,5→28,4–6. East wall x29,4/5/6 stethoscope 'nothing special' all three. Returned 25,6→23,6→22,7→21,8→20,7→19,6→18,5→15,5→14,6→14,7→13,8→8,8 UP. Map no named special-level message, actual shape wall-bounded room maze. West start room x5–7,8/9 remains frontier; north wall x13–29,3; southeast unseen. Native DOWN unknown. Shapeshifter last seen curate x9,10 blinded/fleeing, avoid optional fight; warning1 east/south and3 x12,? distant.",
+    "D35 wall-bounded room maze route from UP(8,8): west to4,7→3,8→3,14→4,15→5,16→10,16 (giant mummy corpse nearby old)→11,16 web discovered, passed→12,17→20,17→21,16→22,15→23,14→24,13→26,13→27,14→28,15→29,16→30,16→31,15→32,14→37,14→38,13→39,12→39,10→38,9 grey elves→34,9→33,8→32,7→32,6→49,6→50,7→50,9→47,9→46,10→44,10→44,15→45,16→46,17. NEW sleep gas x46,17, action T23731→23745 woke full HP, route bypass by known floor x45,16→46,16→47,16 or x47,17 if safe. D35 west starting upper room x4,4→10,5 dead end; east room walls tested last block. D35 downstairs unknown. Current x46,17, south room local floor x42–48 y16–18, walls x49 and y19; northeast group x54–56 y4–6 (telepathy nurse, lieutenant, wayfarer), no nearby visible foe. Explore x47,16 and northern branches if verified, no re-entry sleep trap."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2566,7 +2575,8 @@
     "D34 newly discovered pit72,18 T23503, HP150 after fall, exited T23506 full health. No repeat: diagonal bypass via72,17 on safe mapped floor confirmed. Three soldier ants killed T23536/42/49. PR/AC/Orb kept losses minimal (1 and3 HP recovered); no new items. Deliberate Ctrl+t costs30Pw, currently Pw2; preserve last A teleport wand for emergency.",
     "D34 S visible at40,10 distance3 to east of current DOWN, identity unknown; avoid unnecessary contact. Warning 1/2/3 elsewhere. No adjacent monster or abnormal status. G3 before descent: HP153 full, speed/PR/FR/MR/dual reflection/FA/TC/Orb, +6 Excal, P1+h1 open; A tele0:1, death0:2, camera0:16, F dig0:1. Native current UP and DOWN known, return via western route. D35 destination and arrival verify before moving.",
     "D35 possible Juiblex or Baalz in version-specific ranges, source NetHack 3.6.7 dat/dungeon.def: Juiblex (4,4) and Baalz (6,4) relative to Gehennom Valley D30; monster source Juiblex speed3 AD_DISE engulf, AD_ACID spit, Baalz speed9 poison bite/stun gaze. Avoid optional boss engagement; preserve F dig for engulf and I horn for sickness, verify case before action. No new status. S remained D34 not seen at arrival.",
-    "D35 steam vortex identified and killed T23626, source 3.6.7 monst.c LVL7 speed22 ENGL FIRE1d8; mhitu.c gulpmu FR zero and no fire inventory destruction in that case, actual no damage. Shocking sphere explosion T23629 8HP lost (145) despite reflection and no intrinsic shock; recovered by T23634, no item-destruction text. H stethoscope BUC unknown, first use free per apply.c, cursed can give false heartbeat; no such message on three east-wall checks. Robber→ape→curate at T23649/50 confirms shape-changing enemy; camera v blinding/flee T23650 confirmed; no pursuit. v previous exact16, expected15, recheck safe. Save near stair; shapeshifter not adjacent."
+    "D35 steam vortex identified and killed T23626, source 3.6.7 monst.c LVL7 speed22 ENGL FIRE1d8; mhitu.c gulpmu FR zero and no fire inventory destruction in that case, actual no damage. Shocking sphere explosion T23629 8HP lost (145) despite reflection and no intrinsic shock; recovered by T23634, no item-destruction text. H stethoscope BUC unknown, first use free per apply.c, cursed can give false heartbeat; no such message on three east-wall checks. Robber→ape→curate at T23649/50 confirms shape-changing enemy; camera v blinding/flee T23650 confirmed; no pursuit. v previous exact16, expected15, recheck safe. Save near stair; shapeshifter not adjacent.",
+    "D35 sleep gas x46,17 actual14-turn sleep despite FA, fully woke without damage. Do not recross, use diagonal or T jumping boots. D35 web x11,16 seen and exited without restraint at St25. Fresh Grey-elf corpse eaten T23703, Satiated, NO 'wide awake' so sleep resistance not confirmed; no further food while satiated. Source 3.6.7 monst.c Grey-elf sleep conveyance, 350 nutrition; eat.c sleep gain message. Giant mummy destroyed 2 hits, 4HP lost then full; avoid old corpse. Three Grey-elves killed individually, max2HP loss recovered. Barrow wight destroyed one hit Excal drain protection. Y at34,8 is a statue of yeti, not monster. Telepathy T23718 identified 3 @ as nurse, lieutenant, wayfarer; blindfold promptly removed, Y/Z active; shapeshifting possibility remains. No equipment changes. New Q EH BUC unknown."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2601,7 +2611,7 @@
     "Current D32 no verified local teleport restriction; Z TC carried OFF because n crowd control right with Y free action left. Restore Z in genuinely safe moment before controlled teleport; ordinary wand A0:1 and intrinsic Pw32 are conditional on level and control. Orb last successful T22490→91, cooldown completely unverified at age60, don't invoke early. F dig0:1 last reserve, P1+2 protected, h1+uncursed reserve, v20. Native stair not yet located; priority map actual up."
   ],
   "objective": "D35 native UP confirmed and D34 short native return route documented. Map D35 native DOWN, identify applicable special level and threats, pursue invocation artifact progression with return readiness.",
-  "next_action": "Observe shapechanger x9,10 and use west starting room frontier x5–7,8/9 rather than repeating tested east walls. Avoid unnecessary close combat, D35 native DOWN unknown.",
+  "next_action": "D35 current sleep gas x46,17, awake/full health. Leave on verified floor x47,16 if safe; do not step back onto trap. Explore remaining room maze, east/north unvisited openings; avoid unnecessary multiple enemy engagement and do not eat while satiated. Preserve native UP and actual route.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6611,6 +6621,12 @@
       "observed_at": "2026-12-26T15:30:34.486Z",
       "turn": 23652,
       "summary": "15:30 UTC wake: original EU hterm launcher logged Ensslin with r [nh367-hdf] restored version 3.6.7-1 dwarven Valkyrie, D35 UP x8,8 T23652 HP153/153 Pw13/32 AC-13 XP14/99448 exactly checkpoint. Shapechanger x9,10 last curate, warning1/3 distant. Screenshot verified hero vs other @. Main approved SHA, runtime and CI verified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T15:41:35.385Z",
+      "turn": 23745,
+      "summary": "D35 southwest and central serpentine room route explored; mummy and 3 grey-elves and wight defeated, Q extra healing obtained, fresh Grey-elf corpse eaten without 'wide awake'; satiated. New sleep gas put hero to sleep then woke T23745, 153/153HP, Pw24/32 AC-13; no visible adjacent foe. Telepathy revealed northeast nurse/lieutenant/wayfarer; restored sight."
     }
   ],
   "model_metadata": {
