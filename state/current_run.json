@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1608,
+  "sequence": 1609,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T04:42:56.428Z",
-  "checkpointed_at": "2026-12-26T04:42:56.428Z",
-  "base_revision": "47be06e53a5101931817b1e75d546097c69b083f",
+  "observed_at": "2026-12-26T04:43:51.609Z",
+  "checkpointed_at": "2026-12-26T04:43:51.609Z",
+  "base_revision": "e6e70525899a0c3ca952a2f5510c2f9a362bbb02",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "The Quest",
     "dungeon_level": 3,
     "max_dungeon_level": 29,
-    "turn": 20605,
+    "turn": 20606,
     "x": 40,
     "y": 12
   },
@@ -1016,7 +1016,7 @@
       "identity": "ring of free action",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried not worn",
+      "wear": "worn left hand",
       "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15219 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 100, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base200. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T16550 temporary wear/remove exact uncursed, no Lev/status/teleport, type unknown. No repeat. T17459 actual full inventory identify: ring of free action, uncursed. Prior hypothesis superseded. T18145 actual equipped on right hand. T18920 full direct inventory confirms carried, NOT worn. T18939 actual verified swap on dry protected tile: worn left hand. T19031–32 actual inventory or exact put-in confirms in bag of holding u, letter stale; reverify letter on extraction. T19149 direct inventory confirmed worn left hand and current letter Y."
     },
     {
@@ -1065,7 +1065,7 @@
       "identity": "ring of conflict",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "worn left hand",
+      "wear": "carried not worn",
       "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15225 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 150, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base300. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T19544 direct complete identify and inventory exact ring of conflict, uncursed, letter n; not worn unless explicit. T20591 exact uncursed ring of conflict on left, opposed monsters actually attack each other; Y off, Z right retained. R menu at T20604 no Z o n, cancel via invalid i no turn/no gear removed."
     },
     {
@@ -2172,7 +2172,7 @@
     "T20350 q blessed potion of full healing directly verified, HP recovery now ready. Last wishing wand destroyed by legitimate wrest success; never assume further wishes. G7 improved with both controlled intrinsic teleport and healing/curse reserves, still requires current Pw>=30 and exact level restrictions."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Assess visible H44,11 and immediate stair status. If clear, restore Y free action before deeper movement; lower filler G7 requires actual alternative independent escape (F1 digging only if ordinary diggable floor), full HP, q, known FR, and arrival stairs. Do not approach goal without Pw regeneration and other readiness checks.",
+  "next_action": "On current exact down40,12, native > once to lower filler. Observe immediately, verify actual stair, nearby enemies/lava and safe route. If unsafe, retreat using native up or verified defensive option. No goal entry until full readiness.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5336,6 +5336,12 @@
       "observed_at": "2026-12-26T04:42:56.428Z",
       "turn": 20605,
       "summary": "G8 actual controlled Ctrl+t exact prompt, Pw32→2, cursor exact 'staircase down' and screenshot x40,12, '.' verified actual arrival hero on down at Home3. HP148 unchanged, no adjacent hostile, H44,11 distance4 and group west. n conflict still worn left, Z right; q healing ready. Portal/level restriction noteleport absent in actual locate. Preserve safe exit and confirm further G7; no on-demand teleport until energy regenerated."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T04:43:51.609Z",
+      "turn": 20606,
+      "summary": "G6 exact conflict n removed, Y uncursed free action worn left, Z stays right. HP148 Pw2, no adjacent hostile, H x44,11 distance4 and west group. G3/G7 bounded lower filler arrival PASS as safer alternative to remaining in exposed locate center: source Val-filb flags icedpools, INIT_MAP mines '.' 'L', no hardfloor/noteleport, actual stairs dry generation; source F digging remains one charge conditional on actual floor, q blessed healing, fire/poison resist, very fast, camera, verified local retreat via known current stair. On-demand teleport unavailable at Pw2; no assumption. Entry only on native stair; verify actual landing and immediate threat/return before moving, withdraw if necessary. Regenerate Pw>=30 before goal."
     }
   ],
   "model_metadata": {
