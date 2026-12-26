@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1758,
+  "sequence": 1759,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T16:09:46.321Z",
-  "checkpointed_at": "2026-12-26T16:09:46.321Z",
-  "base_revision": "33455e5b38be191f9c5c7e967eba08566ba9072e",
+  "observed_at": "2026-12-26T16:10:41.738Z",
+  "checkpointed_at": "2026-12-26T16:10:41.738Z",
+  "base_revision": "a23a5453ad6b381782fded5b6419b6d6f73572ed",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gehennom",
-    "dungeon_level": 36,
-    "max_dungeon_level": 36,
+    "dungeon_level": 37,
+    "max_dungeon_level": 37,
     "turn": 23822,
-    "x": 1,
-    "y": 19
+    "x": 66,
+    "y": 4
   },
   "stats": {
     "hp": 153,
@@ -2413,7 +2413,8 @@
     "D36 CONFIRMED Juiblex swamp: Juiblex appeared T23758 and drank invisibility, see invisible intrinsic confirmed via message; actual Juiblex x75,8 in water (adjacent diagonal), hero on native UP x74,7 dry, H x71,7 and x73,8, other possibly obscured, conflict n left/Z TC right active. Owlbear killed by storm giants under conflict. No adjacent forced engulf yet, no sickness. Full HP. Source 3.6.7 monst.c Juiblex speed3 AD_DISE engulf4d10, AD_ACID spit3d6. Avoid unnecessary close exposure; use verified dry north x74,6 to widen distance and let conflict handle group if safe. Never walk water.",
     "D36 dry native UP74,7→74,6→73,6→72,6→71,6→70,6→69,7→64,7. Levitation C activated on dry64,7; NW across water63,6→62,5→61,4→60,3 definitely dry floor (observed . before moving). Reverse route requires Lev for water; giant boulder on eastern path near65,7, reverify. D36 landing dry60,3, nearby dry60,2,61,3,62,3; no adjacent enemies T23768. Giants far east, imps south (at x60 y9–11), Juiblex no longer in immediate sight, not confirmed killed.",
     "D36 dry60,3 west along y3 (all x59→45 verified water, Lev throughout); full HP, no hazard encountered. Distant giant flame trap/board observed east, avoid. D36 south threats warning3, fungus and imps; no adjacent enemy at45,3. Other @ distant x7,15 (identity unknown); do not conflate with hero.",
-    "D36 native DOWN x1,19 verified ':' There is a staircase down here T23821. Actual route eastern dry64,7→63,6→62,5→61,4→dry60,3→WEST continuous y3 x59..10 (Lev active; dry pockets x35–39; Juiblex reappeared at35,3 but avoided)→south x10,4..7 (dry at7)→west x9..6,7→NW5,6→NW4,5→NW3,4→SW2,5→south2,6..10→SE3,11→4,11→5,11 dry→5,12→5,13→5,14→4,15→3,16→3,17→2,18→1,19 DOWN. Some steps over water, C Lev mandatory; re-equip on dry when returning. Trap x4,16 visible ^, web found when stepping x3,16 (glyph likely web underlying or adjacent, exact tile unverified). Do not rely on trap avoidance except Lev where applicable, actual safe route verified. Source general D36 noteleport and bounded stair placements, no local tele."
+    "D36 native DOWN x1,19 verified ':' There is a staircase down here T23821. Actual route eastern dry64,7→63,6→62,5→61,4→dry60,3→WEST continuous y3 x59..10 (Lev active; dry pockets x35–39; Juiblex reappeared at35,3 but avoided)→south x10,4..7 (dry at7)→west x9..6,7→NW5,6→NW4,5→NW3,4→SW2,5→south2,6..10→SE3,11→4,11→5,11 dry→5,12→5,13→5,14→4,15→3,16→3,17→2,18→1,19 DOWN. Some steps over water, C Lev mandatory; re-equip on dry when returning. Trap x4,16 visible ^, web found when stepping x3,16 (glyph likely web underlying or adjacent, exact tile unverified). Do not rely on trap avoidance except Lev where applicable, actual safe route verified. Source general D36 noteleport and bounded stair placements, no local tele.",
+    "D37 native UP x66,4 directly observed via ':' after descending D36 x1,19 with Lev off; irregular # corridor maze visible. Other monsters O at70,7 and e x71,8, distant; identity not yet confirmed. No native DOWN or branch known. D37 not confirmed special, do not infer mechanics from glyphs or depth; actual local teleport yet untested."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2591,7 +2592,8 @@
     "T23759 steam vortex farlook verified; Excal one hit destroyed T23761. Conflict let storm giants fight each other, prevented crowd; remained full HP except one 1-point hit, recovered. Escaped Juiblex without adjacency after T23758; no engulf/sickness observed, not killed. Conflict removed on dry x64,7 T23765, C uncursed levitation activated with exact float message and Lev, Z TC remains right, Y FA off; giant boulder missed. Crossed only while Lev verified; no adjacent aquatic monster. No oilskin or independent water mobility; if wrap/lev loss risk, do not voluntarily expose; restore Y on dry when terrain permits. Avoid D36 optional Juiblex and prioritize down stairs, no confirmed local teleport, do not rely on it.",
     "Operational validation correction: CP1754 CI 51970952724 rejected status 'saved' (not in schema enum). Native game save had independently succeeded; no game commands since. Valid status 'active' refers to alive ongoing run between native save episodic boundaries, as previous CP1748. Verify CI, no force push; preflight schema enum for future checkpoints.",
     "Juiblex exact version source dat/gehennom.des: no teleport, short sight, random traps sleep gas/antimagic/magic, possible jellyfish; source general stair region left x1–11 not actual hidden location. With lev active and peripheral route, maintain distance from unknown aquatic monsters. C/Y worn, Z off; re-equip TC when leaving this no-tele region if no longer need Lev. Helper string evaluation refused before action; actual T23779 screenshot unchanged; no secret access.",
-    "Juiblex appeared immediately east x35,3 even on no-tele level when hero moved to34,3 T23784, 'invisible Juiblex just misses!' (likely covetous behavior, actual method unverified). West single steps regained distance, no HP harm or sickness. Boss remains alive/unknown position; avoid on return with Lev and FA; F dig0:1 if engulfed, P blessed full healing if diseased. Earth elemental farlook x5,6, killed 2 strikes with full HP. Lizard farlook x5,12, killed 2 without damage. Long worm farlook x3,16, attacked head from4,15, 2 strikes with 1HP loss fully recovered; don't cut tail. Nurse drank speed potion, follows but no damage; last x3,18 two away from hero. D36 down clear, can descend; no need to fight nurse unless blocks. Source 3.6.7 mhitu.c AD_WRAP drowns if is_pool and !Swimming/!Amphibious after grab; Lev not sufficient. Avoid all unidentified aquatic monsters."
+    "Juiblex appeared immediately east x35,3 even on no-tele level when hero moved to34,3 T23784, 'invisible Juiblex just misses!' (likely covetous behavior, actual method unverified). West single steps regained distance, no HP harm or sickness. Boss remains alive/unknown position; avoid on return with Lev and FA; F dig0:1 if engulfed, P blessed full healing if diseased. Earth elemental farlook x5,6, killed 2 strikes with full HP. Lizard farlook x5,12, killed 2 without damage. Long worm farlook x3,16, attacked head from4,15, 2 strikes with 1HP loss fully recovered; don't cut tail. Nurse drank speed potion, follows but no damage; last x3,18 two away from hero. D36 down clear, can descend; no need to fight nurse unless blocks. Source 3.6.7 mhitu.c AD_WRAP drowns if is_pool and !Swimming/!Amphibious after grab; Lev not sufficient. Avoid all unidentified aquatic monsters.",
+    "D37 arrival full HP, Y FA right/Z TC left, C lev off, a Excal+6, MR reflected/PR/FR/CR/Orb, no sleep/shock resist. e eye class could be shocking/freezing/fire sphere or eye; farlook before contact, do not rely on reflection versus explosions. O far southeast unknown, avoid multiple enemies at once. Nurse did not follow on observed arrival."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2626,7 +2628,7 @@
     "Current D32 no verified local teleport restriction; Z TC carried OFF because n crowd control right with Y free action left. Restore Z in genuinely safe moment before controlled teleport; ordinary wand A0:1 and intrinsic Pw32 are conditional on level and control. Orb last successful T22490→91, cooldown completely unverified at age60, don't invoke early. F dig0:1 last reserve, P1+2 protected, h1+uncursed reserve, v20. Native stair not yet located; priority map actual up."
   ],
   "objective": "Survive Juiblex swamp and initial giant group, then find D36 native DOWN via verified dry/levitation route. No need to kill Juiblex if bypass is safer; if engulfed, execute preverified emergency immediately.",
-  "next_action": "D36 native DOWN x1,19 on dry, C off/Y right/Z left, full HP. Descend once after G7 assessment of equipped kit, verify actual arrival and native UP, avoid adjacent enemies. Nurse nearby x3,18 may follow; do not assume uncontested.",
+  "next_action": "D37 native UP66,4. Assess e and O using actual farlook if threatening; explore safe northern/eastern or western corridor frontiers; maintain known UP. D37 local teleport availability untested; position actual before any use. Do not ignore traps. Seek native down and Vlad branch as depth approaches 38–43; source generic region only.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6690,6 +6692,12 @@
       "observed_at": "2026-12-26T16:09:46.321Z",
       "turn": 23822,
       "summary": "Safely crossed north y3 to west, avoided surprise Juiblex, confirmed native staircase down x1,19. Killed earth elemental, lizard, long worm with <=1HP damage, recovered full. Exact C removal 'float gently to floor'; Z left, Y right, C off. HP153/153, power30, no status except Satiated."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T16:10:41.738Z",
+      "turn": 23822,
+      "summary": "G7 D36 down verified, Lev off and Y/Z restored, descended actual D37 via 'You descend the stairs', native UP66,4 via ':'. Full HP153/153, power30/32, AC−13, XP100900, T23822, Satiated."
     }
   ],
   "model_metadata": {
