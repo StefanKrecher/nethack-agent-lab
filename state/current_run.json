@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1628,
+  "sequence": 1629,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T06:04:00.317Z",
-  "checkpointed_at": "2026-12-26T06:04:00.317Z",
-  "base_revision": "ae3bfbb8c4415e54fa09e20e7938527601f861ca",
+  "observed_at": "2026-12-26T06:05:05.164Z",
+  "checkpointed_at": "2026-12-26T06:05:05.164Z",
+  "base_revision": "dd7dec7807a267b6401ec2a05ceab66446ff903d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 15,
+    "dungeon_level": 16,
     "max_dungeon_level": 29,
-    "turn": 21098,
-    "x": 10,
-    "y": 4
+    "turn": 21099,
+    "x": 52,
+    "y": 3
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
-    "power": 32,
+    "power": 2,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -2096,7 +2096,8 @@
     "Home1 T21008–21032: Norn quest complete, peaceful m movement from36,12→37,13→38,13→41,13→42,12→44,12→45,12 exact open door, east via46–51,12→52,13 east→62,13, then63,14 Hungry. Consumed h ration in dry safe area, actual 'finish eating', hunger normal. Continued64,15→65,16→66,17→67,18, farlook SE magic portal68,19 exact, stepped actual portal effect. D12 return x28,4 same quest portal room, HP148/Pw32, unencumbered/no statuses. No visible adjacent hostile in exact arrival, door west/south known, D12 shop nearby. Warning check fresh before movement, Orb carried. Quest permanently completed verified Norn, Bell and Orb retained.",
     "Main D12 T21032–21049: portal28,4 avoided via27,4→26,5→26,6, farlook open door26,7, known corridor26,9/10→29,10→29,14→27,14→27,18→open door28,18. South room east to41,18 down (colon exact); new warning1 x43,12 became nymph glyph far6, avoided, no damage. Native > arrived D13 x26,17 (screen y offset +7 vs compressed AX, screenshot verified), full HP148/Pw32, no nearby opponent, distant warning1 x25,8 and27,13 (positions approx from screenshot) not on south/east route. Up26,17, known down49,11 and spike pit47,12, east hive avoid. No quest message after completion.",
     "Main D13 T21049–21066: traversed verified south/east corridor from up26,17 via southern room and y18 corridor to x42,17/15 east room, then approach48,12→49,11 native down; avoided spike47,12 and beehive east. Distant warning1 moved north/west, disappeared as hero moved away; no contact. Arrival D14 up47,16 screenshot exact +2 raw AX row offset, HP148 Pw32, no hostile glyph/warning nearby. Known downstream D14 path x47,16→44,16→43,15→42,14→open door42,13→42,12/10→43,9/open door43,8→43,7→44,4 via north room and door50,4→51,4→52,5→53,6→54,7 east63,7→64,6→65,5→65,4/open door66,4→68,4 down. Avoid fire trap69,4 and boulder51,7. Verify exact live terrain and route.",
-    "Main D14 T21066–21090: mapped known route x47,16→42,14 north open door42,13→43,9/open door43,8, cardinal through then north-room x49,4 open east door50,4→51,4→54,7→56,7. Orb warning2 approaching from south; brief s blindfold then actual farlook xan, removed immediately, HP148; avoided leg injury by east corridor to64,6→65,4→66,4 verified open door→67,4→68,4 exact down, avoided fire trap69,4. Native > arrived D15 x12,4 first actual staircase up and black gem (left), warnings2/1 east outside shrine. Farlook closed door13,5; key i prompt 'Unlock it?' declined n, confirmed already locked, no opening. x12,4→11,4→10,4 exact 'There is an altar to Tyr (lawful) here.' H/T troll glyph x17,5 outside locked door last observed, no adjacent threat, HP148 Pw32 unencumbered. Native S/y verified same EU Ensslin launcher r [nh367-hdf]."
+    "Main D14 T21066–21090: mapped known route x47,16→42,14 north open door42,13→43,9/open door43,8, cardinal through then north-room x49,4 open east door50,4→51,4→54,7→56,7. Orb warning2 approaching from south; brief s blindfold then actual farlook xan, removed immediately, HP148; avoided leg injury by east corridor to64,6→65,4→66,4 verified open door→67,4→68,4 exact down, avoided fire trap69,4. Native > arrived D15 x12,4 first actual staircase up and black gem (left), warnings2/1 east outside shrine. Farlook closed door13,5; key i prompt 'Unlock it?' declined n, confirmed already locked, no opening. x12,4→11,4→10,4 exact 'There is an altar to Tyr (lawful) here.' H/T troll glyph x17,5 outside locked door last observed, no adjacent threat, HP148 Pw32 unencumbered. Native S/y verified same EU Ensslin launcher r [nh367-hdf].",
+    "T21099 controlled Ctrl+t out of D15 locked altar room, target > exact staircase down27,16, actual arrival HP148 Pw2, no nearby foes. Native > arrived D16 up52,3 full HP/Pw2, no immediate hostile; mapped prior west route to down22,17. No teleport power for second use yet."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2240,7 +2241,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "G3 local controlled teleport to exact known D15 down27,16 with actual Pw32 and Z, avoid troll/quantum mechanic/centaur outside locked room, then verify adjacent threats and return route, take ordinary mapped stairs for additional elapsed time toward Orb cooldown. q full healing, h RC open, f/A residual unknown, C Lev/Orb half damage. Prayer not currently proven eligible. G7 separate Castle/Gehennom.",
+  "next_action": "D16 known west route up52,3→52,5→44,5→44,4→38,8→34,10→24,10→21,13→21,15→21,17→22,17 down. Verify per step/warning/trap; avoid statue23,18, no blind wand use. Pw2 (not ready for controlled teleport); retreat on current level/stairs and q/f/A conditional. Orb invocation cooldown still unknown, ordinary travel while regenerating and accumulating >200 turns.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5524,6 +5525,12 @@
       "observed_at": "2026-12-26T06:04:00.317Z",
       "turn": 21098,
       "summary": "Recovery from exact launcher r version 3.6.7-1 same T21091. D15 Tyr altar x10,4. N Bell and f sleep altar tested exact uncursed; known uncursed confusion/hallucination converted by horn to exact i b2 water; no holy water yet. Brief telepathy Q/T/C outside locked east, restored sight, no HP harm. h blessed RC extracted, exact. G5 prayer not proven ready (source rnz(350) possible >793), defer rather than gamble. G3 planned Ctrl+t to mapped down27,16 dry (native screenshot), full HP/Pw, no nearby hostile, verified TC and prior local teleport. HP148 Pw32 AC−13."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T06:05:05.164Z",
+      "turn": 21099,
+      "summary": "G3 actual controlled teleport target exact staircase down27,16, Pw32→2, HP148; native > after no adjacent foes, actual D16 up52,3, full HP, normal status AC−13. Direct screenshot. Known mapped west route to down22,17. No nearby visible hostility; statue near down remains historical."
     }
   ],
   "model_metadata": {
