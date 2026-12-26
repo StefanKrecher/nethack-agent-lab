@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1609,
+  "sequence": 1610,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T04:43:51.609Z",
-  "checkpointed_at": "2026-12-26T04:43:51.609Z",
-  "base_revision": "e6e70525899a0c3ca952a2f5510c2f9a362bbb02",
+  "observed_at": "2026-12-26T04:44:44.343Z",
+  "checkpointed_at": "2026-12-26T04:44:44.343Z",
+  "base_revision": "67baf1e66f13d093d1716c40e072d5b9fd1c4309",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 3,
+    "dungeon_level": 4,
     "max_dungeon_level": 29,
     "turn": 20606,
-    "x": 40,
-    "y": 12
+    "x": 33,
+    "y": 10
   },
   "stats": {
     "hp": 148,
@@ -2049,7 +2049,8 @@
     "Quest Locate Home3 first arrival T20578: source Valkyrie.des 40×13 centered, up relative48,14→actual68,20, down relative20,6→expected40,12 unverified. Actual up and boulder on hero square. Eastern visible fire ant x54,6 and x54,18, giants H near58,10 &59,10; lava/pool clusters x54–59,y6–9, x56–59,y15–18. South outer row19–21 visible dry/ice, west/central dark/unobserved. Keep up68,20 as safe return; scan before movement, no crossing lava/pool and no assumption fixed terrain.",
     "Locate Home3 T20582: telepathy confirms dense center a/H x25..53 y10–16. Near east fire ant x59,21 and H x63,14 actual fire giant. One boulder throw missed, spontaneous target prompt; selected verified ice40,21 from63,21, successful with no Pw cost/HP loss. Hero south edge x40,21, row19–21 dry visible, central south dark/rock; pools x21..24,y18 and x54..59,y16–18. Actual source Val-loca down expected40,12; western entrance likely via x20,12 where raw map has open floor, verify. East boulder x63,21, original up68,20 clear route via southern edge.",
     "Locate T20583 spontaneous teleport from38,21 to observed ice10,21, no power spend. West perimeter x10,21→10,12 reveals central one-cell passage y12 x20..25, down40,12 visible actual >. Potion22,12 initially generic then covered by ant. Dense ants/H central passages, flesh golem x23,12 identified exactly; nearest a x22,12, giant x25,12. Retreat open west field and south route; preserve up68,20 as mapped return.",
-    "Locate T20605 actual controlled teleport from11,8→down40,12, cost30 Pw; safe clear arrival, H44,11 isolated distance4, west cluster x18..27, no adjacent enemies. Potion glyph44,12 and tool42,12, scroll36,13; only consider nearby if safe. Stair return to this map from lower filler known, central floor, west passage dense and avoid; direct teleport to previously mapped up68,20 once Pw>=30 may avoid lengthy return."
+    "Locate T20605 actual controlled teleport from11,8→down40,12, cost30 Pw; safe clear arrival, H44,11 isolated distance4, west cluster x18..27, no adjacent enemies. Potion glyph44,12 and tool42,12, scroll36,13; only consider nearby if safe. Stair return to this map from lower filler known, central floor, west passage dense and avoid; direct teleport to previously mapped up68,20 once Pw>=30 may avoid lengthy return.",
+    "Quest Home4 lower filler T20606: actual visible lava labyrinth, all } red lava on screenshot. Arrival up33,10 on dry small chamber, expected down68,7 visible actual >. Dry east path requires mapping around multiple lava regions; no adjacent enemy, H around60,6/61,17/9,19, a near52,9/56,10/72,12/60,14. Items tool26,9, armor33,8, ?26,14 and ?46,7, ?65,7, ring8,13; identity unknown. No assumption of walkable lava. Current Pw2, must regenerate before goal. Use visible-only BFS and verify tiles, no diagonal across dangerous lava; C lev and x water walking available if absolutely necessary but not active, WW allows lava only with FR and boot fireproof conditions; avoid relying on either untested for lava. F digging conditional."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2172,7 +2173,7 @@
     "T20350 q blessed potion of full healing directly verified, HP recovery now ready. Last wishing wand destroyed by legitimate wrest success; never assume further wishes. G7 improved with both controlled intrinsic teleport and healing/curse reserves, still requires current Pw>=30 and exact level restrictions."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "On current exact down40,12, native > once to lower filler. Observe immediately, verify actual stair, nearby enemies/lava and safe route. If unsafe, retreat using native up or verified defensive option. No goal entry until full readiness.",
+  "next_action": "Confirm exact up, telepathy if needed; compute visible dry route and safe rest, inspect useful nearby items only if safe (no unknown consumption). Regenerate energy; never step onto any } lava. Verify new level down/return and G7 before goal.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5342,6 +5343,12 @@
       "observed_at": "2026-12-26T04:43:51.609Z",
       "turn": 20606,
       "summary": "G6 exact conflict n removed, Y uncursed free action worn left, Z stays right. HP148 Pw2, no adjacent hostile, H x44,11 distance4 and west group. G3/G7 bounded lower filler arrival PASS as safer alternative to remaining in exposed locate center: source Val-filb flags icedpools, INIT_MAP mines '.' 'L', no hardfloor/noteleport, actual stairs dry generation; source F digging remains one charge conditional on actual floor, q blessed healing, fire/poison resist, very fast, camera, verified local retreat via known current stair. On-demand teleport unavailable at Pw2; no assumption. Entry only on native stair; verify actual landing and immediate threat/return before moving, withdraw if necessary. Regenerate Pw>=30 before goal."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T04:44:44.343Z",
+      "turn": 20606,
+      "summary": "G7 bounded native > to Home4 actual; screenshot confirms red lava around dry maze, up landing x33,10, no adjacent hostile, HP148 Pw2 AC−13. Visible down x68,7 but safe dry route not yet proven. Y/Z worn, q healing ready. Goal gate FAIL at Pw2 and unknown actual route; prepare."
     }
   ],
   "model_metadata": {
