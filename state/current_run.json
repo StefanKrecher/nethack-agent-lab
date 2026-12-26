@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1760,
+  "sequence": 1761,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T16:16:31.905Z",
-  "checkpointed_at": "2026-12-26T16:16:31.905Z",
-  "base_revision": "5dd36bc7f7737d977ec89aaee0faaa893f347c8d",
+  "observed_at": "2026-12-26T16:26:33.581Z",
+  "checkpointed_at": "2026-12-26T16:26:33.581Z",
+  "base_revision": "219e7f14ea45913b5cfc250ff8b65f4017243782",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 37,
     "max_dungeon_level": 37,
-    "turn": 23865,
-    "x": 24,
-    "y": 16
+    "turn": 23910,
+    "x": 15,
+    "y": 8
   },
   "stats": {
-    "hp": 136,
+    "hp": 153,
     "hp_max": 153,
-    "power": 20,
+    "power": 23,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 101149
+    "experience_points": 101357
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1748,10 +1748,10 @@
     {
       "letter": "m",
       "identity": "darts",
-      "quantity": 8,
+      "quantity": 2,
       "buc": "unknown",
-      "wear": "carried outside bag",
-      "notes": "Actual floor 8 darts at D33 x24,13, pickup T22887. Not wielded/quivered; potential ranged backup, BUC unknown. Confirm inventory before use; no blind throw near peaceful/other hazards."
+      "wear": "at the ready",
+      "notes": "Actual floor 8 darts at D33 x24,13, pickup T22887. Not wielded/quivered; potential ranged backup, BUC unknown. Confirm inventory before use; no blind throw near peaceful/other hazards. T23900–23904 eight thrown and hit ochre jelly, recovered only 2 actual T23907, at the ready."
     },
     {
       "letter": "q",
@@ -1802,6 +1802,14 @@
       "buc": "unknown",
       "wear": "carried outside bag",
       "notes": "Actual D35 grey elf loot T23695 Q potion of extra healing, BUC unknown; available after appropriate assessment."
+    },
+    {
+      "letter": "W",
+      "identity": "scroll of teleportation",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "D37 dry6,5 exact native pickup T23894; BUC unknown, not guaranteed escape until local teleport and BUC verified."
     }
   ],
   "identified_items": [
@@ -2415,7 +2423,8 @@
     "D36 dry60,3 west along y3 (all x59→45 verified water, Lev throughout); full HP, no hazard encountered. Distant giant flame trap/board observed east, avoid. D36 south threats warning3, fungus and imps; no adjacent enemy at45,3. Other @ distant x7,15 (identity unknown); do not conflate with hero.",
     "D36 native DOWN x1,19 verified ':' There is a staircase down here T23821. Actual route eastern dry64,7→63,6→62,5→61,4→dry60,3→WEST continuous y3 x59..10 (Lev active; dry pockets x35–39; Juiblex reappeared at35,3 but avoided)→south x10,4..7 (dry at7)→west x9..6,7→NW5,6→NW4,5→NW3,4→SW2,5→south2,6..10→SE3,11→4,11→5,11 dry→5,12→5,13→5,14→4,15→3,16→3,17→2,18→1,19 DOWN. Some steps over water, C Lev mandatory; re-equip on dry when returning. Trap x4,16 visible ^, web found when stepping x3,16 (glyph likely web underlying or adjacent, exact tile unverified). Do not rely on trap avoidance except Lev where applicable, actual safe route verified. Source general D36 noteleport and bounded stair placements, no local tele.",
     "D37 native UP x66,4 directly observed via ':' after descending D36 x1,19 with Lev off; irregular # corridor maze visible. Other monsters O at70,7 and e x71,8, distant; identity not yet confirmed. No native DOWN or branch known. D37 not confirmed special, do not infer mechanics from glyphs or depth; actual local teleport yet untested.",
-    "D37 native UP66,4→65,4→65,5→65,6→64,7→63,6→62,5→58,5→57,6→56,7→56,8→56,9→55,10→54,10→53,11→53,14 egg dead end; main connector 54,12→55,11→56,12→56,17→47,17→47,14→46,13→45,13→44,14→45,15→44,16→24,16. This is native walk route, full corridor mapping partly observed but no unseen assumptions. D37 UP known; no down yet. Current x24,16; west #23,16; north23–24,15 and14 visible, leading to unknown northwest. Warning2 last x23,10."
+    "D37 native UP66,4→65,4→65,5→65,6→64,7→63,6→62,5→58,5→57,6→56,7→56,8→56,9→55,10→54,10→53,11→53,14 egg dead end; main connector 54,12→55,11→56,12→56,17→47,17→47,14→46,13→45,13→44,14→45,15→44,16→24,16. This is native walk route, full corridor mapping partly observed but no unseen assumptions. D37 UP known; no down yet. Current x24,16; west #23,16; north23–24,15 and14 visible, leading to unknown northwest. Warning2 last x23,10.",
+    "D37 continued west route from24,16→23,15→23,14→22,13 squeaky board ^→west 21..18,13→17,14→17,15→16,16→west13,16→12,15→11,14→11,13 blue gem→11,12→11,11→12,10→12,9 gold→11,8→10,8→9,8→8,8→7,8→6,7→5,7→4,7→3,7→2,6→2,5→3,4→4,4→5,4→6,5 scroll W→7,5→8,5→9,5→10,5→11,4→12,4→13,4→14,4→15,4 dead end→14,4→15,5→14,6→15,7→15,8. D37 northern west route physically verified; current southward continuation visible x15,9–10 and x15–17,11. D37 native DOWN/branch not yet found. Avoid trap22,13 if alternate x22,14 floor; no damage observed. Caution mind flayer last suspected warning3 x12,14 and other warning3 x8,14; actual prior identified x9,11. Native UP66,4 known; preserve return route."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2596,7 +2605,8 @@
     "Juiblex appeared immediately east x35,3 even on no-tele level when hero moved to34,3 T23784, 'invisible Juiblex just misses!' (likely covetous behavior, actual method unverified). West single steps regained distance, no HP harm or sickness. Boss remains alive/unknown position; avoid on return with Lev and FA; F dig0:1 if engulfed, P blessed full healing if diseased. Earth elemental farlook x5,6, killed 2 strikes with full HP. Lizard farlook x5,12, killed 2 without damage. Long worm farlook x3,16, attacked head from4,15, 2 strikes with 1HP loss fully recovered; don't cut tail. Nurse drank speed potion, follows but no damage; last x3,18 two away from hero. D36 down clear, can descend; no need to fight nurse unless blocks. Source 3.6.7 mhitu.c AD_WRAP drowns if is_pool and !Swimming/!Amphibious after grab; Lev not sufficient. Avoid all unidentified aquatic monsters.",
     "D37 arrival full HP, Y FA right/Z TC left, C lev off, a Excal+6, MR reflected/PR/FR/CR/Orb, no sleep/shock resist. e eye class could be shocking/freezing/fire sphere or eye; farlook before contact, do not rely on reflection versus explosions. O far southeast unknown, avoid multiple enemies at once. Nurse did not follow on observed arrival.",
     "D37 T23837 'faint wave of psychic energy'. Blindfold briefly T23838 with telepathy showed distant h x9,14 (identity NOT confirmed, possible mind flayer), H x43,10, p x54,6 and x29,5, O near x63,4, Y x6,11. Blindfold off same T23838, vision restored. Source 3.6.7 monst.c mind flayer LVL9 speed12 AC5 MR90, 3 AD_DRIN tentacles + weapon; Int8 critical. mhitu.c AD_DRIN helmet blocks 7/8 each non-slip, successful brain drain can cause Int loss and amnesia, negative AC not sufficient. z death0:2 eligible living flayer if no magic resistance/reflection; zap.c ZT_DEATH no saving throw if hit/no MR but ray may miss. Prior genocide master only, do not assume normal gone. Avoid melee and preserve death ray; confirm identity and line, use camera/retreat if appropriate. Psychic wave not local threat proof.",
-    "D37 energy vortex at23,15 confirmed farlook. Deliberate west step from25,16→24,16 allowed same-action engulf, shocked and drained Pw, lamp out. Immediately attacked inside with Excal, passive electricity cost19HP and expelled; next east Excal kill. HP153→150→131→136, Pw32→26→20 (T23865). Gear and all exposed consumables/rings/wands exact i intact; lamp R relit successfully. Source 3.6.7 monst.c energy vortex LVL6 speed20, ENGL ELEC1d6/DREN2d6, passive ELEC0d4; uhitm.c passive AD_ELEC damage without destroy_item. Lesson: do not step into range unprotected when faster vortex can engulf within action. If at distance, equip r shock on safe turn or use ranged/flee, don't rely on TC or MR for engulf. Near unavoidable threat prioritize prompt Excal kill, monitor drain and HP. F dig is for non-whirly, not energy vortex. Dust vortex one hit previously no injury. No near visible enemy after energy kill; recover HP/Pw while maintaining route. Candidate warning2 x23,10."
+    "D37 energy vortex at23,15 confirmed farlook. Deliberate west step from25,16→24,16 allowed same-action engulf, shocked and drained Pw, lamp out. Immediately attacked inside with Excal, passive electricity cost19HP and expelled; next east Excal kill. HP153→150→131→136, Pw32→26→20 (T23865). Gear and all exposed consumables/rings/wands exact i intact; lamp R relit successfully. Source 3.6.7 monst.c energy vortex LVL6 speed20, ENGL ELEC1d6/DREN2d6, passive ELEC0d4; uhitm.c passive AD_ELEC damage without destroy_item. Lesson: do not step into range unprotected when faster vortex can engulf within action. If at distance, equip r shock on safe turn or use ranged/flee, don't rely on TC or MR for engulf. Near unavoidable threat prioritize prompt Excal kill, monitor drain and HP. F dig is for non-whirly, not energy vortex. Dust vortex one hit previously no injury. No near visible enemy after energy kill; recover HP/Pw while maintaining route. Candidate warning2 x23,10.",
+    "T23880 telepathy and farlook confirmed mind flayer x9,11; removed blindfold same T23881. No adjacent exposure or brain drain, Int8 unchanged T23910. Later warning3 x9→8→9 south, then two warning3 near x8/12,y14, identity of either now unverified. Keep distance, inspect h via farlook, use z death0:2 from verified ray line before melee. Helmet 7/8 per attack, not guarantee. D37 W teleport scroll unknown BUC new, don't read blindly. Squeaky board x22,13 exact E note, no harm. T23900–23904 eight darts hit stationary ochre jelly from2 away, insufficient to kill; ape approached then one Excal strike killed, no damage. Ochre jelly finally killed by one Excal strike T23906; 10 acid HP loss, no observed erosion text, recovered full T23910. Efficient future policy: assess ranged damage and pivot before wasting stack; use verified suitable ranged attack or bypass, retain acid risk. Recovered two actual darts m at ready, others lost. Save area x15,8 no visible adjacent threats, two warning3 at x8 and12,14 distance≥6. Exact HP153/153, Pw23/32."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2631,7 +2641,7 @@
     "Current D32 no verified local teleport restriction; Z TC carried OFF because n crowd control right with Y free action left. Restore Z in genuinely safe moment before controlled teleport; ordinary wand A0:1 and intrinsic Pw32 are conditional on level and control. Orb last successful T22490→91, cooldown completely unverified at age60, don't invoke early. F dig0:1 last reserve, P1+2 protected, h1+uncursed reserve, v20. Native stair not yet located; priority map actual up."
   ],
   "objective": "Survive Juiblex swamp and initial giant group, then find D36 native DOWN via verified dry/levitation route. No need to kill Juiblex if bypass is safer; if engulfed, execute preverified emergency immediately.",
-  "next_action": "D37 x24,16 HP136/153 Pw20/32, no abnormal status, normal hunger, R lit. Recover HP/Pw in demonstrably safe corridor with short checked search or movement; then explore north-west, watch for mind flayer and unknown warning2. Do not voluntarily approach energy vortex without preemptive shock resistance/ranged plan. Preserve z0:2 for mind flayer or equally critical living enemy.",
+  "next_action": "Resume only existing Ensslin nh367-hdf native save, verify D37 T23910 HP153/153 Pw23/32 AC−13 XL14 XP101357 x15,8. Continue cautiously south x15,9/10→x15–17,11 or alternative mapped corridor; unknown mind flayer nearby southwest/warning3, do not enter melee, use z death on verified alignment and target. Native DOWN/branch unknown; seek frontiers. Keep Y/Z, C off. W scroll tele unknown BUC, m2 darts ready. Native save confirmed.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6707,6 +6717,12 @@
       "observed_at": "2026-12-26T16:16:31.905Z",
       "turn": 23865,
       "summary": "D37 southwest corridor map, dust vortex killed, psychic wave and brief blindfold check; energy vortex engulf shock/Pw drain, immediate hit and expulsion, then kill. HP136/153 Pw20/32, all main kit and wands, Y right/Z left, P Q h R v0:14 x and bag verified exact inventory, R relit."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T16:26:33.581Z",
+      "turn": 23910,
+      "summary": "D37 west/north route, mind flayer confirmed telepathy/farlook, no melee; W scroll of teleportation picked up, eight darts hit ochre jelly then Excal kill, 10HP acid recovered; m2 darts ready. Native S/y verified EU menu Ensslin r [nh367-hdf] on safe dry x15,8, full HP153, Pw23 AC−13, no abnormal status, normal hunger."
     }
   ],
   "model_metadata": {
