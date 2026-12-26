@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1569,
+  "sequence": 1570,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T03:20:19.246Z",
-  "checkpointed_at": "2026-12-26T03:20:19.246Z",
-  "base_revision": "2030a7271779a74f48937c020528951a65e064ce",
+  "observed_at": "2026-12-26T03:22:08.318Z",
+  "checkpointed_at": "2026-12-26T03:22:08.318Z",
+  "base_revision": "59f2145b69a38a6a362f87834e9fa38ac4cb0161",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 2,
+    "dungeon_level": 1,
     "max_dungeon_level": 29,
-    "turn": 19950,
-    "x": 25,
-    "y": 8
+    "turn": 19964,
+    "x": 20,
+    "y": 3
   },
   "stats": {
     "hp": 148,
@@ -1420,13 +1420,13 @@
       "notes": "D28 x40,6 actual pickup T18256 after empty-wand stash, initially welded T18257. T18259 exact uncursed after reading Z, Excalibur re-wielded immediately; enchantment unknown and no weapon skill assumption. May use sacrificial weapon vs disenchanter on safe route; not primary sword. T18265–72 tested versus exact disenchanter, three misses (two Blind, one sight), changed back to a to avoid prolonging fight; P remains uncursed and unworn. T18568 actual inserted into u; encumbrance cleared."
     },
     {
-      "letter": "b",
+      "letter": null,
       "identity": "wand of wishing",
       "buc": "uncursed (fully identified, no blessed/cursed modifier; actual display omits uncursed on known charges)",
       "quantity": 1,
-      "wear": "carried",
+      "wear": "stored in bag u",
       "charges": 0,
-      "notes": "T18484 D29 NW tower x12,6 burned exact Elbereth and scroll called scare monster plus chest; i key unlock T18485, #loot take menu sole short wand, actual b pickup T18486. 3.6.7 castle.des lines139-144 guarantees wishing. mkobj.c 1020–26 rnd(3) fresh charges, recharged=0, random BUC via blessorcurse(17). No direct formal identity/BUC/charges yet. No curse aura observed. T18487 first wish granted 2 blessed charging scrolls. T18489 formal ID b a wand of wishing (0:0), then second blessed charging scroll consumed and inventory exact (1:3). NEVER recharge again. T18490 wished blessed green dragon tin, T18491 wished 3 holy water (one received), T18494 actual inventory wand (1:1). Remaining one ordinary and possible last wrest, no recharge ever. T19031–32 actual inventory or exact put-in confirms in bag of holding u, letter stale; reverify letter on extraction. T19546 exact retrieved b(1:1), zapped regular wish, exact blessed tin red dragon meat syntax. T19547 tin smelled red dragons, ate candied red dragon and 'You feel a momentary chill'; T19548 exact wand (1:0) stashed, no charge left except possible last wrest. NEVER recharge. No blind wrest. T19659 direct known wand (1:0) extracted on Home2 down stair, actual b; no additional recharge. Wrest possible one charge only. T19670–19802 221 individually verified z/b attempts all exact Nothing happens, no wrest message or wish prompt; source spe=0 still expected, recheck i if needed. No recharge. T19802 exact i (1:0) reconfirmed after 221 failures. T19805–19935 further 188 checked z/b attempts no success, total409, no wrest message or wish prompt. Stop due new Mordor orc group; no further attempts planned in unsafe location."
+      "notes": "T18484 D29 NW tower x12,6 burned exact Elbereth and scroll called scare monster plus chest; i key unlock T18485, #loot take menu sole short wand, actual b pickup T18486. 3.6.7 castle.des lines139-144 guarantees wishing. mkobj.c 1020–26 rnd(3) fresh charges, recharged=0, random BUC via blessorcurse(17). No direct formal identity/BUC/charges yet. No curse aura observed. T18487 first wish granted 2 blessed charging scrolls. T18489 formal ID b a wand of wishing (0:0), then second blessed charging scroll consumed and inventory exact (1:3). NEVER recharge again. T18490 wished blessed green dragon tin, T18491 wished 3 holy water (one received), T18494 actual inventory wand (1:1). Remaining one ordinary and possible last wrest, no recharge ever. T19031–32 actual inventory or exact put-in confirms in bag of holding u, letter stale; reverify letter on extraction. T19546 exact retrieved b(1:1), zapped regular wish, exact blessed tin red dragon meat syntax. T19547 tin smelled red dragons, ate candied red dragon and 'You feel a momentary chill'; T19548 exact wand (1:0) stashed, no charge left except possible last wrest. NEVER recharge. No blind wrest. T19659 direct known wand (1:0) extracted on Home2 down stair, actual b; no additional recharge. Wrest possible one charge only. T19670–19802 221 individually verified z/b attempts all exact Nothing happens, no wrest message or wish prompt; source spe=0 still expected, recheck i if needed. No recharge. T19802 exact i (1:0) reconfirmed after 221 failures. T19805–19935 further 188 checked z/b attempts no success, total409, no wrest message or wish prompt. Stop due new Mordor orc group; no further attempts planned in unsafe location. T19963 actual b put into bag (1:0), no wish. Confirm new letter before extraction."
     },
     {
       "letter": null,
@@ -1525,6 +1525,14 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "T19802 exact h2 uncursed, T19805 Hungry, T19809 finish eating one, normal restored, h1 remaining outside. No other food consumption."
+    },
+    {
+      "letter": null,
+      "identity": "potion of object detection",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "stored in bag u",
+      "notes": "Home2 x20,11 exact w acquired T19956, stashed T19963, no blind quaff."
     }
   ],
   "identified_items": [
@@ -2116,7 +2124,7 @@
     "T19544 n uncursed ring of conflict, Z uncursed ring teleport control identified directly, both carried not worn. Conflict is conditional crowd control, avoid near peaceful/pets/shop/priest; TC allows controlled teleport when legitimate source available, not teleportation intrinsically. No teleport scroll currently."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Home2 T19950 x25,8 full HP/AC−15, nearest o26,11 distance3; farlook or avoid. Inspect two western potion glyphs19,8 and20,11 on safe route; if no independent escape, evaluate alternate source or controlled return to main dungeon shops. Keep wishing b(1:0) protected until verified safe; no further blind attempts. Orc group east and known stair routes; no next level while G7 unresolved.",
+  "next_action": "Home1 x20,3 T19964 dry down stair, S+2 right, Y left, FR/PR, full HP. Three ants x23 y4/5/6 approach; stay on dry terrain, isolate with single actions and camera/Excalibur, no conflict near shrine. Return known route via x22,3→23,4/5→24,6/7/8→25,9→26,10→27,11→28,12, then shrine east door45,12 and dry route to portal68,19. Wear C Lev on verified dry tile if needed; don't cross lava. Assess actual threats. Seek legitimate independent teleport capability in main D12 shops or source-proven intrinsic teleport with Z plus XL14 and Pw32; no further optional quest descent till adequate. Prior 409 failed wrest, preserve wand for safe windows.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5046,6 +5054,12 @@
       "observed_at": "2026-12-26T03:20:19.246Z",
       "turn": 19950,
       "summary": "Home2 T19802 i exact wishing b(1:0), camera v0:50, bag u31 items, h2 food/H4 C, gear unchanged. Further controlled wrest tries (188, total409) all Nothing happens; interrupted on Hungry T19805, consumed h ration by T19809 and normal; new fire ant far at T19813, isolated and killed T19820 without damage, return stair. T19935 new orc group east, wrest stopped immediately. Mapped westward alternative loot: retreat via48,2→47,2→46,3→33,3→28,8→25,8; HP148/148 AC−15. Mordor orc disorientation and trap glyph65,7, one orc separated toward26,11, large east group x57–66, no voluntary group combat. Plan inspect two western potion glyphs x19,8 and20,11 with controlled avoidance/known melee if needed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T03:22:08.318Z",
+      "turn": 19964,
+      "summary": "Home2 western potion19,8 known oil (left);20,11 known object detection retrieved w, stashed. Isolated Mordor orc farlook and avoided with speed, larger group east; no damage or melee. Returned up stair27,21, colon verified, w and wishing b(1:0) stashed, climbed native <, exact Home1 x20,3 T19964 HP148/148 AC−15. No extra wish. Visible ants x23,y4/5/6 and near18,9; giants x11,6 and x37,7, peaceful warrior shrine. Goal independent escape missing; will return main D12 through known dry/ice route for resources, no deeper optional transition."
     }
   ],
   "model_metadata": {
