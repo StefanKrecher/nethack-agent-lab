@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1591,
+  "sequence": 1592,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T04:06:56.014Z",
-  "checkpointed_at": "2026-12-26T04:06:56.014Z",
-  "base_revision": "9cd93f7f1102edcf366e77f84a57c3b1eb864035",
+  "observed_at": "2026-12-26T04:08:21.752Z",
+  "checkpointed_at": "2026-12-26T04:08:21.752Z",
+  "base_revision": "6e80e1d3dbedad4efd682cb9bd47c2028ce84e14",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 29,
-    "turn": 20299,
-    "x": 12,
+    "turn": 20302,
+    "x": 10,
     "y": 4
   },
   "stats": {
@@ -1501,8 +1501,8 @@
       "identity": "potion of water",
       "quantity": 2,
       "buc": "uncursed",
-      "wear": "stored in bag u",
-      "notes": "Home2 water pickups T19603 and T19633, exact stashed T19606 and T19642. Not holy water until BUC verified. T20103 altar exact 2 uncursed water, NOT holy water, restashed."
+      "wear": "on lawful Tyr altar D15 x10,4",
+      "notes": "Home2 water pickups T19603 and T19633, exact stashed T19606 and T19642. Not holy water until BUC verified. T20103 altar exact 2 uncursed water, NOT holy water, restashed. T20302 both uncursed water removed from u, f dropped, colon exact 2 uncursed water on Tyr altar."
     },
     {
       "letter": null,
@@ -2139,7 +2139,7 @@
     "T20247 spontaneous teleport demonstrated from intrinsic even with only Pw8; no power expenditure for this random event, not controllably timed. Keep Z worn on teleportable levels; ANY target prompt interrupts movement immediately, choose verified legal destination, never send queued movement blindly."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Approach and verify lawful Tyr altar, assess shelter/threats and exact prayer eligibility before any water blessing. No prayer until verified safe; use holy water if available from other legitimate acquisition. Power regen ongoing.",
+  "next_action": "Perform one lawful water prayer now, then confirm actual blessing color and pick up exact water, no repeat if adverse or ambiguous. Preserve holy water as emergency curse recovery.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5201,6 +5201,12 @@
       "observed_at": "2026-12-26T04:06:56.014Z",
       "turn": 20299,
       "summary": "D14 blocking zruty identified, source 3.6.7 monst.c LVL9 speed8 AC3 attacks 3d4/3d4/3d6 physical, potential max42. G2 chose camera blind/flee then bypass at x53,5→54,6→54,7, outpaced east. No attacks or HP loss. Avoided boulder and dart trap69,4. Native D15 up12,4, known lawful altar10,4, HP148 Pw13 AC−13. Visible T x17,5 historically statue, no nearby live hostiles."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T04:08:21.752Z",
+      "turn": 20302,
+      "summary": "G5/G6 planned water prayer PASS based on direct T16501 enlightenment 'You can safely pray', piously aligned/lucky; no subsequent recorded prayer/anger/luck loss, T19575 Norn accepted (quest.c is_pure requires MIN_QUEST_ALIGN), current full moon lucky and uncursed luckstone, coaligned Tyr altar exact colon, >3800 turns since safe enlightenment, no present threat nearby by vision/telepathy (hive far SW, H/Q distant); HP148, no status, normal hunger. Source NetHack3.6.7 pray.c can_pray requires u.ublesscnt=0 when no trouble, nonnegative Luck/alignment, no anger, coaligned; prayer_done p_type3 water_prayer(TRUE) blesses water. Exact two uncursed potions placed on altar. Hidden values not claimed, inferred from verified history; check actual outcome immediately, no second prayer if rejected."
     }
   ],
   "model_metadata": {
