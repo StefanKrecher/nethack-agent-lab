@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1662,
+  "sequence": 1663,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T08:34:35.604Z",
-  "checkpointed_at": "2026-12-26T08:34:35.604Z",
-  "base_revision": "d6e558863629135cbd19b9a6112fae65547d7496",
+  "observed_at": "2026-12-26T08:36:09.970Z",
+  "checkpointed_at": "2026-12-26T08:36:09.970Z",
+  "base_revision": "bb69ea9de9f2f24355d918cc4662a9eb05092838",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 11,
+    "dungeon_level": 12,
     "max_dungeon_level": 30,
-    "turn": 21858,
-    "x": 38,
-    "y": 13
+    "turn": 21878,
+    "x": 45,
+    "y": 5
   },
   "stats": {
     "hp": 153,
     "hp_max": 153,
-    "power": 24,
+    "power": 25,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -2245,7 +2245,8 @@
     "D9 T21803–21823: farlook invisible Woodland-elf16,7, actual 3 hostile arrows missed; approached singly and one +6 Excalibur hit, elf read teleport then vanished. No chase, no XP change. Route east then south25,10→25,13→20,13→20,15→20,16→19,16 Loki altar. Tested q black flash cursed; b LOREM and x enlightenment uncursed, recovered. Drank x safe; complete audit confirms current resistances and unavailable prayer. No HP change.",
     "D9 T21823–21847: reversed safe altar route to fountain29,7, one #dip b only (explicit prompt) at T21834 exact 'Your scroll labeled LOREM IPSUM fades.' Spontaneous intrinsic teleport control prompt: underscore exact chaotic altar and screenshot cursor x19,16, period lands there, no Pw cost. BUC exact uncursed blank b, c write 'remove curse' T21836 Q uncursed, exact i c 0:11. Bagged Q T21837, h remains blessed/open, P open and 2 bagged. Extracted T blessed +1 jumping boots; safe dry test completed two south from altar19,16 to19,18; walked back, restored O very fast T21847. Native S/y verified EU Ensslin launcher r [nh367-hdf] same attempt.",
     "T21847–48 native resumed exact EU Ensslin 3.6.7-1 D9 altar, all stats match. One east step triggered intrinsic teleport; > cursor exact downstairs22,8, screenshot clear, period arrived no Pw cost. > descended D10 up36,5 T21848 full HP153 Pw23, no near hostile. Old gecko statue34,8 avoid, black unicorn killed previously, route36,9→36,10→36,11→35,12→32,12→32,13→32,14→33,15. Main travel until Orb sufficient cooldown.",
-    "D10 T21848–21858 known route36,5→36,9→36,10→36,12→32,12 over old unicorn loot (not picked)→32,13→32,14→33,15 exact down, > to D11 x38,13. No damage or enemy. D11 known I17,13 remote avoid. Down60,9 via39,12→40,12 mummy wrapping→41,12 open door→45,12→46,13 east63,13→64,12→64,9→60,9."
+    "D10 T21848–21858 known route36,5→36,9→36,10→36,12→32,12 over old unicorn loot (not picked)→32,13→32,14→33,15 exact down, > to D11 x38,13. No damage or enemy. D11 known I17,13 remote avoid. Down60,9 via39,12→40,12 mummy wrapping→41,12 open door→45,12→46,13 east63,13→64,12→64,9→60,9.",
+    "D11 T21858–21878 known route up38,13→39,12→40,12 mummy wrapping left→41,12 open doorway→45,12→46,13 east63,13→64,12→64,9→60,9; no damage or hostile; > arrives D12 upper stair45,5. Distant warn1 x43,9 and x43,12 previously jelly/monsters; no threat immediate. Orb age248. Use meaningful safe assessment from room then invoke controlled levelport Valley 30 after age≥250; source-verified no local tele within Valley, return by Orb before Amulet/stairs after, full HP and key supplies, known sleep trap bypass with T boots."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2417,7 +2418,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, completed Quest and first Gehennom entry, now D15 supply detour succeeded: three blessed full-healing (1 accessible/2 protected), HP153, Bell3, Orb, death wand4. Restore deeper readiness, acquire or plan sleep resistance/Valley trap route, obtain Candelabrum and Book, invocation only after gate. Protect current character and avoid Attempt24 curse/charge failure chain.",
-  "next_action": "Follow mapped D10 down to D11 then D12 if needed; when Orb age≥250 prepare controlled levelport to Valley, sleep gas bypass T jumping boots as documented.",
+  "next_action": "Brief safe assessment of D12 monsters via telepathy if needed, get to ≥T21880. Then G3/G7 controlled Orb positive 30 with Z active, only normal prompt, verify destination and full HP; use safe Valley route, jump past sleep gas per CP1660.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5905,6 +5906,12 @@
       "observed_at": "2026-12-26T08:34:35.604Z",
       "turn": 21858,
       "summary": "D11 arrival on known up38,13, HP153 Pw24, no immediate hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T08:36:09.970Z",
+      "turn": 21878,
+      "summary": "D12 arrival HP153/153 Pw25 AC−13 normal, no near enemy; distant Warning 1."
     }
   ],
   "model_metadata": {
