@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1796,
+  "sequence": 1797,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T19:33:05.913Z",
-  "checkpointed_at": "2026-12-26T19:33:05.913Z",
-  "base_revision": "99bea82d097ab2ba91d893b7a6753f9885476707",
+  "observed_at": "2026-12-26T19:34:32.373Z",
+  "checkpointed_at": "2026-12-26T19:34:32.373Z",
+  "base_revision": "36a815d83a3e9f14286e20ae1a74febd860f7fa2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gehennom",
-    "dungeon_level": 39,
+    "dungeon_level": 38,
     "max_dungeon_level": 40,
-    "turn": 24674,
-    "x": 55,
-    "y": 18
+    "turn": 24675,
+    "x": 4,
+    "y": 13
   },
   "stats": {
     "hp": 153,
@@ -883,7 +883,7 @@
       "quantity": 1,
       "buc": "blessed",
       "wear": "carried outside bag",
-      "notes": "Actual kill Surtur Home4 T20998-99, actual Quest item pickup text and direct i y glass orb named The Orb of Fate T21001. Source 3.6.7 include/artilist.h actual carried SPFX_WARN|SPFX_HSPDAM|SPFX_HPHDAM, SPFX_LUCK, Valkyrie role, LEV_TELE invocation; keep outside bag for damage-halving and warning. Source dat/Valkyrie.des generates blessed crystal ball5, actual BUC/charges not direct. Do not invoke via ordinary apply; #invoke levelport with TC Z and exact positive relative Quest level1 per teleport.c, no zero or negative. No invocation yet. T21004 actual #invoke y yielded 'To what level do you want to teleport?', positive exact '1' entered after source review, actual Home1 arrival; Orb stays carried, invocation cooldown now unknown (source rnz(100) etc). Do not assume ready again without verification. T21008 actual i after Norn thanks: 'the blessed Orb of Fate (0:5)' direct identity/BUC/charges; previous hypotheses superseded. The 5 refers to crystal ball charges, not the invocation cooldown. Orb carried outside bag. T21204 second invoke from Rogue with exact positive29 reached Castle dry western maze, Paw14 unchanged. Invocation cooldown reset now; no repeat until meaningful elapsed. T21418 third controlled invocation exact positive30 from Main Castle, actual Valley entry message and D30, full HP/Pw. Cooldown reset again; do not retry before sufficient elapsed. T21629 single checked invoke y after elapsed211, prompt exact level15, actual D15 arrival T21630. Cooldown reset now. T24462 actual successful controlled #invoke y exact positive 39, D40 noteleport→D39 x30,4, HP153 unchanged. Cooldown reset, no repeat until meaningful elapsed.",
+      "notes": "Actual kill Surtur Home4 T20998-99, actual Quest item pickup text and direct i y glass orb named The Orb of Fate T21001. Source 3.6.7 include/artilist.h actual carried SPFX_WARN|SPFX_HSPDAM|SPFX_HPHDAM, SPFX_LUCK, Valkyrie role, LEV_TELE invocation; keep outside bag for damage-halving and warning. Source dat/Valkyrie.des generates blessed crystal ball5, actual BUC/charges not direct. Do not invoke via ordinary apply; #invoke levelport with TC Z and exact positive relative Quest level1 per teleport.c, no zero or negative. No invocation yet. T21004 actual #invoke y yielded 'To what level do you want to teleport?', positive exact '1' entered after source review, actual Home1 arrival; Orb stays carried, invocation cooldown now unknown (source rnz(100) etc). Do not assume ready again without verification. T21008 actual i after Norn thanks: 'the blessed Orb of Fate (0:5)' direct identity/BUC/charges; previous hypotheses superseded. The 5 refers to crystal ball charges, not the invocation cooldown. Orb carried outside bag. T21204 second invoke from Rogue with exact positive29 reached Castle dry western maze, Paw14 unchanged. Invocation cooldown reset now; no repeat until meaningful elapsed. T21418 third controlled invocation exact positive30 from Main Castle, actual Valley entry message and D30, full HP/Pw. Cooldown reset again; do not retry before sufficient elapsed. T21629 single checked invoke y after elapsed211, prompt exact level15, actual D15 arrival T21630. Cooldown reset now. T24462 actual successful controlled #invoke y exact positive 39, D40 noteleport→D39 x30,4, HP153 unchanged. Cooldown reset, no repeat until meaningful elapsed. T24674 exact controlled #invoke y positive38, actual arrival D38 x4,13 west levregion T24675, HP153 unchanged. Cooldown reset.",
       "charges": 5
     },
     {
@@ -2451,7 +2451,8 @@
     "Native connection VERIFIED D39 UP x27,8 -> D38 DOWN x72,12 T24647, matching known Baalz level source. D38 x72,12 within small dry room floor x71–73,y12, walls at x70/74 and above/below, actual warnings 5 near x63,12 Baalzebub previously confirmed, 3 x68,12 and 2 x63,13, wall-separated. Native DOWN should be under hero (verify colon). D38 UP x8,5 known, D38 left-side maze mapped, but palace connector still not secured. D39 up x27,8 now confirmed native; Vlad branch still unknown. D38 local teleport blocked; do not fight Baalzebub unnecessarily.",
     "D38 DOWN x72,12 colon exact. Stationary telepathy scan T24648 confirmed barbed devil outside west wall x68,12, Baalz warning5 x63,12, other demons distant; blindfold removed T24649. One west step x71,12; H west reveals x70,12 secret door (closed '+'), barbed devil immediately outside x69,12. G2/G6 chose NOT to open; returned x72,12 one step and colon confirmed down; > returned D39 x27,8 actual no damage or pursuit. Thus native pair D38 DOWN72,12 ↔ D39 UP27,8 verified both ways. Palace door west of D38 down now revealed; opening during future route requires explicit threat/recovery plan, Baalz hostile.",
     "D39 x27,8 after roundtrip; C Lev restored. West from up x27,8→26,7→25,6→24,7–8 dead end. Return24,7→25,6→26,7→27,8→28,7 north to5→27,4 then west row4 through x21 armor left and x19→18,5→17,6→16,5→15,4→14,4 DEAD END. No current visible warnings. Native save T24666 x14,y4; return route x15,4→16,5→17,6→18,5→19,4→east through x22,4, then explore SOUTH x22,5–7 unvisited. Alternate x19/20,6 appears dead end, can verify if safe. D39 far west not explored; Vlad branch and native down still unknown. D39 native UP27,8 ↔D38 DOWN72,12 verified. D39 local teleport permitted, Pw4.",
-    "D39 from x14,4 back via15,4→16,5→17,6→18,5→19,4→20–21,4→22,5–7, started exploring south; west x21,8 attempted but spontaneous uncontrolled intrinsic teleport instead sent hero to x55,18 T24673. Full HP153, Pw6, AC−13, Lev only, gold3084, no adjacent visible foe. Prior source proven local teleport allowed, Z carried off while C Lev worn. D39 x22,7 now known; branch at x21,8 through x18,8 and south x22,9–10 still frontier. Current x55,18 on prior observed dry row18, west x54,18, east x56/57/58,18 visible floor. Nearby known gas x53,16; warnings2 x50,12 and x58,10,3 x55,11 not adjacent. No current visible threat. D39 native up27,8 ↔D38 down72,12 verified, Vlad still unknown."
+    "D39 from x14,4 back via15,4→16,5→17,6→18,5→19,4→20–21,4→22,5–7, started exploring south; west x21,8 attempted but spontaneous uncontrolled intrinsic teleport instead sent hero to x55,18 T24673. Full HP153, Pw6, AC−13, Lev only, gold3084, no adjacent visible foe. Prior source proven local teleport allowed, Z carried off while C Lev worn. D39 x22,7 now known; branch at x21,8 through x18,8 and south x22,9–10 still frontier. Current x55,18 on prior observed dry row18, west x54,18, east x56/57/58,18 visible floor. Nearby known gas x53,16; warnings2 x50,12 and x58,10,3 x55,11 not adjacent. No current visible threat. D39 native up27,8 ↔D38 down72,12 verified, Vlad still unknown.",
+    "D38 controlled Orb positive38 from D39 x55,18 exact prompt, actual west-region arrival T24675 x4,13 screenshot (known western corridor). Source dat/gehennom.des left TELEPORT_REGION confirmed by observed arrival, avoids hostile east palace room. No adjacent foe visible, warning1 around x9,16. Native UP8,5 known, native DOWN72,12 verified east room, closed secret70,12. If Vlad branch on D38, generation only left levregion x1–15 per source. Reassess, use C Lev to protect against accidental trapdoor now local teleport blocked; find actual western branching stair with observed map and `#terrain`/frontier, not source hidden state."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2657,7 +2658,8 @@
     "BFS shows local segment isolated unless crossing gas trap or other hazards. G3/G6 alternate strategy: use legitimate intrinsic controlled local teleport to known old x30,4 (not level teleport). Source mklev.c default noteleport=0; D39 generic maze likely permits but only live attempt can confirm. Source teleport.c dotele costs 30Pw and100 nutrition even if blocked; scrolltele checks noteleport; target invalid may random fallback. No Amulet or Wizard tower on D39; high HP, known MR/reflection, Y free action, P healing, A wand conditional remain. Z must be worn, no Conf/Stun. Abort cursor if uncertain; never choose unseen tile. If blocked, no repeat; safe known route or source-vetted jump across gas trap with T jumping boots as independent option.",
     "G7 arrival D38 rightmost room native stair, Baalz hostile invisible warning5 in west palace and other demons. Native immediate return to D39 verified path, but walls may include secret doors; prefer inspect from stair and avoid optional fight; if prince or multiple hostiles approach, retreat downward immediately, use P/h if required. D38 Pw2, local teleport unavailable. Orb cooldown ≥185 but readiness not guaranteed, needs Z if chosen. Source map west exit room secret door x70,y12 relative geometry; H from adjacent when safe.",
     "Barbed devil x69,12 immediately outside D38 secret closed door x70,12; LVL8 speed12 AC0 MR35 physical 2d4+2d4+3d4; Baalz warning5 x63,12, don't open door without clear strategic rationale and control. D38 bypass/left-side Vlad search may use Orb from other level when ready, source level teleport region left side. Avoid optional prince fight until necessary.",
-    "D39 C without Z caused actual uncontrolled intrinsic local teleport, despite no damage. Balance avoiding trapdoors with preserving TC, especially on known dry mapped routes; restore Z before strategic travel when no imminent risk. Lev cannot prevent gas sleep. Do not retry old movement after spontaneous teleport. No deliberate ^T until Pw>=30. Orb cooldown last T24462 now >200, not guaranteed; source positive depth and Z required. D38 source left teleport region x1–15 bypasses hostile Baalz east room, can consider levelport to D38 left to seek Vlad branch if strategic tradeoff justified."
+    "D39 C without Z caused actual uncontrolled intrinsic local teleport, despite no damage. Balance avoiding trapdoors with preserving TC, especially on known dry mapped routes; restore Z before strategic travel when no imminent risk. Lev cannot prevent gas sleep. Do not retry old movement after spontaneous teleport. No deliberate ^T until Pw>=30. Orb cooldown last T24462 now >200, not guaranteed; source positive depth and Z required. D38 source left teleport region x1–15 bypasses hostile Baalz east room, can consider levelport to D38 left to seek Vlad branch if strategic tradeoff justified.",
+    "D38 known no local teleport and prior actual trapdoor at24,18; C lev preferred on unknown floors. Orb cooldown reset T24675, no immediate reuse. D38 current warning1 x9,16 distant, other hidden monsters possible including titanothere and vampire lord; no blind walking. Unknown source of warning until observed."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2694,7 +2696,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Survive Juiblex swamp and initial giant group, then find D36 native DOWN via verified dry/levitation route. No need to kill Juiblex if bypass is safer; if engulfed, execute preverified emergency immediately.",
-  "next_action": "G3/G6/G7 PASS conditional: use Orb y controlled levelport to positive38, not D40 or further. D38 Baalz source dat/gehennom.des TELEPORT_REGION left x1–15 far from prince fixed eastern palace; actual landing random within legal region, reobserve immediately. Known native up8,5 and mapped left corridors, full HP, very fast, MR/reflection, Y free action and healing/curse reserves, F0:1 last anti-engulf, no local tele D38; Z worn, no Conf/Stun/Blind, Pw6 irrelevant for Orb. Last successful Orb T24462, elapsed212 but cooldown unknown; invoke once only, if prompt exact positive38 proceed. If tired/no prompt or uncertain, no repeat; use safe alternate D39 route. Goal check D38 west branch region, avoid optional prince combat and repeated long D39 loop. If levelport lands unexpectedly, stop and reassess.",
+  "next_action": "D38 x4,13, full HP153 Pw6 AC−13, Z left/Y right, sight. Check visible route/near threats; equip C Lev in safe dry position while keeping Y before new exploration. Locate potential Vlad branch in left region x1–15, source branch region if generated; use observed-only BFS/terrain and prioritize unvisited west arms rather than repeated eastern palace. Native UP8,5 is known, DOWN72,12 known but closed barbed devil door. Avoid arbitrary descent or repeated Orb until cooldown.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6986,6 +6988,12 @@
       "observed_at": "2026-12-26T19:33:05.913Z",
       "turn": 24674,
       "summary": "On dry D39 x55,18, colon no objects, exact removed C, floated gently to floor, exact Z uncursed worn left, Y retained. HP153/153, Pw6/32, AC−13, no abnormal status or adjacent foe. G3/G6/G7 pre-gate for target38 conditional using Orb; source levregion left and prior map confirmed, no guaranteed cooldown, no retry if not ready."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T19:34:32.373Z",
+      "turn": 24675,
+      "summary": "At T24674 #invoke y exact positive38 in controlled prompt, actual D38 west-region arrival x4,13 T24675 HP153/153 Pw6/32 AC−13 XL14/103477 gold3084, free action Y retained/Z left, sight normal, no Lev and no visible adjacent foe. G3/G6/G7 pass verified. Orb cooldown reset."
     }
   ],
   "model_metadata": {
