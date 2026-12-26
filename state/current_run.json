@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1552,
+  "sequence": 1553,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T02:33:31.706Z",
-  "checkpointed_at": "2026-12-26T02:33:31.706Z",
-  "base_revision": "866d1ae3fca9bd071dd15f220210c52ada36bd54",
+  "observed_at": "2026-12-26T02:35:13.033Z",
+  "checkpointed_at": "2026-12-26T02:35:13.033Z",
+  "base_revision": "39d4ed14adc1bf8a1c82db99f7291c1751901d8a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 29,
-    "turn": 19436,
-    "x": 27,
-    "y": 16
+    "turn": 19452,
+    "x": 10,
+    "y": 4
   },
   "stats": {
     "hp": 148,
@@ -79,7 +79,8 @@
     "MAJOR G7 capability gap addressed T18661: x blessed +1 water walking boots fully identified, removable dry verified, C uncursed levitation ring carried, independent terrain protection sources available simultaneously (different slots). T oilskin must be worn for grabbing protection; r shock optional alongside C for aquatic plan but analyze free action tradeoff; x/water walking not yet used over water, no aquatic crossing yet. m uncursed levitation potion is temporary additional backup, not sole reliance. T18661 armor L uncursed fireproof +2 protection MC3 and J uncursed +0 helmet, O speed boots re-worn before leaving. Fire/sleep resist not intrinsic confirmed.",
     "T18815 actual uncursed oilskin worn, eel bite and 'brushes against your leg' T18820, no grabbing; T18827 L fireproof +2 protection restored, T oilskin carried OFF for dry levels. For Medusa, explicitly re-equip T and x/C; no active Lev/Blind now. T18840 HP131 AC−15, no gear change observed beyond cloak/rings and one camera use.",
     "T19031 exact i x blessed +1 water walking boots worn; C uncursed levitation worn right, r uncursed shock resistance worn left, T uncursed oilskin worn, GDSM MR, dual reflection and PR, +5 Excalibur wielded. AC−8, HP140; intrinsic fast (not very fast). Independent mobility sources; shock HP resistance does NOT prevent destruction of rings/wands per src/mhitu.c AD_ELEC. Bagged b/F/t/Y/S/p to protect from shocks, l fire charge remains open for emergency; m Lev potion accessible. No effect from Hallu after I unicorn horn cured T19027.",
-    "T19149 dry standard kit restored; AC−15, Y free action left and S +2 protection right, O fireproof +2 speed boots (very fast), L fireproof +2 cloak protection MC3, U GDSM MR, X/o dual reflection, Excalibur +5 and PR/cold intrinsic. C/r and T/x carried, not active; no Lev, no shock resistance assumed. p regen carried."
+    "T19149 dry standard kit restored; AC−15, Y free action left and S +2 protection right, O fireproof +2 speed boots (very fast), L fireproof +2 cloak protection MC3, U GDSM MR, X/o dual reflection, Excalibur +5 and PR/cold intrinsic. C/r and T/x carried, not active; no Lev, no shock resistance assumed. p regen carried.",
+    "T19451 wielded blessed rustproof +6 expert Excalibur; no further enchant above +5 starting spe (2/3 evaporation per source wield.c)."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -87,11 +88,11 @@
     {
       "letter": "a",
       "identity": "Excalibur",
-      "enchantment": 5,
+      "enchantment": 6,
       "buc": "blessed",
       "quantity": 1,
       "wear": "wielded",
-      "notes": "Observed explicitly blessed rustproof +1 Excalibur wielded T2985, fountain disappears. Five individual dips: three rust, fourth curse, fifth artifact success removes curse and rust. T9170 #enhance exact menu long sword [Skilled] available; selected a, 'You are now most skilled in long sword.' Expert long sword confirmed for Excalibur. T10122 exact blessed rustproof +2 after one ETAOIN, T10123 exact blessed rustproof +3 after second. Both actual enchant weapon, confirmed inventory; skill Expert. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15803 read source-proven uncursed transformed enchant weapon, Excalibur glows blue and exact +4 blessed rustproof wielded inventory. Briefly wielded q for curse removal, restored a T15808. T15825 temporary uncursed dagger to open tin, restored +4 Excalibur T15827 actual wielded. T17661 D24 Loki altar: P uncursed enchant weapon read clear-eyed with +4 wielded, source read.c1362ff and wield.c806ff; exact inventory blessed rustproof +5 Excalibur verified."
+      "notes": "Observed explicitly blessed rustproof +1 Excalibur wielded T2985, fountain disappears. Five individual dips: three rust, fourth curse, fifth artifact success removes curse and rust. T9170 #enhance exact menu long sword [Skilled] available; selected a, 'You are now most skilled in long sword.' Expert long sword confirmed for Excalibur. T10122 exact blessed rustproof +2 after one ETAOIN, T10123 exact blessed rustproof +3 after second. Both actual enchant weapon, confirmed inventory; skill Expert. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T15803 read source-proven uncursed transformed enchant weapon, Excalibur glows blue and exact +4 blessed rustproof wielded inventory. Briefly wielded q for curse removal, restored a T15808. T15825 temporary uncursed dagger to open tin, restored +4 Excalibur T15827 actual wielded. T17661 D24 Loki altar: P uncursed enchant weapon read clear-eyed with +4 wielded, source read.c1362ff and wield.c806ff; exact inventory blessed rustproof +5 Excalibur verified. T19451 known uncursed b enchant weapon read clear-eyed at lawful Tyr altar D15; source 3.6.7 read.c SCR_ENCHANT_WEAPON +1, wield.c chwepon evaporation only if starting spe>5. Actual i blessed rustproof +6 wielded. Never further enchant at +6."
     },
     {
       "letter": null,
@@ -1470,17 +1471,17 @@
       "letter": "f",
       "identity": "scroll labeled PRIRUTSENIE",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "blessed",
       "wear": "carried",
-      "notes": "T18853 picked D28 x27,4. Do not read blindly."
+      "notes": "T18853 picked D28 x27,4. Do not read blindly. T19452 actual amber flash on Tyr altar and exact pickup blessed; identity unknown, do not read blindly."
     },
     {
       "letter": "b",
       "identity": "scroll of enchant weapon",
-      "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried",
-      "notes": "D18 T19282 exact : after pony kill; selective pickup b T19283. Test BUC at altar before reading, Excalibur +5. Verify 3.6.7 enchant weapon mechanics."
+      "quantity": 0,
+      "buc": "uncursed",
+      "wear": "consumed",
+      "notes": "D18 T19282 exact : after pony kill; selective pickup b T19283. Test BUC at altar before reading, Excalibur +5. Verify 3.6.7 enchant weapon mechanics. T19450 exact altar BUC and T19451 read; Excalibur +6 verified."
     }
   ],
   "identified_items": [
@@ -2060,7 +2061,7 @@
     "T19179 known j teleport scroll consumed to bypass D22 zoo; no confirmed teleport scroll remaining. Replace via safe acquisition, preserve F1 dig for conditional escape."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "D15 down27,16, return to up using known route. Avoid SW hive and NW troll/altar corridor if unnecessary. D12 quest portal and gain fire/sleep res/healing/escape.",
+  "next_action": "D15 x10,4 Tyr altar, safe full HP and +6 Excalibur. Return via up12,4 to D14, avoid dart trap69,4. Need D12 quest portal and resources.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4888,6 +4889,12 @@
       "observed_at": "2026-12-26T02:33:31.706Z",
       "turn": 19436,
       "summary": "D16 x23,17 farlook uncursed wand of secret door detection, prior depleted, left. Followed verified north corridor and up52,3; restored full HP148 naturally. Native ascent D15 down27,16, full HP, AC−15, no local hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T02:35:13.033Z",
+      "turn": 19452,
+      "summary": "D15 native down27,16 to lawful Tyr altar10,4 via mapped NW route. Former rock troll statue exact farlook and bypassed x16,5. BUC tested b enchant weapon uncursed; actual read +6 Excalibur exact inventory, f PRIRUTSENIE blessed but type still unknown. No injury."
     }
   ],
   "model_metadata": {
