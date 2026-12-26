@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1606,
+  "sequence": 1607,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T04:37:13.263Z",
-  "checkpointed_at": "2026-12-26T04:37:13.263Z",
-  "base_revision": "080ad03099802f78e249106467537a5bc7fd87aa",
+  "observed_at": "2026-12-26T04:41:59.792Z",
+  "checkpointed_at": "2026-12-26T04:41:59.792Z",
+  "base_revision": "05f117e0a2f557ccfd4ef780cdbf8cc29f419d6b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 3,
     "max_dungeon_level": 29,
-    "turn": 20590,
-    "x": 14,
-    "y": 12
+    "turn": 20604,
+    "x": 11,
+    "y": 8
   },
   "stats": {
     "hp": 148,
@@ -1016,7 +1016,7 @@
       "identity": "ring of free action",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "worn left hand",
+      "wear": "carried not worn",
       "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15219 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 100, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base200. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T16550 temporary wear/remove exact uncursed, no Lev/status/teleport, type unknown. No repeat. T17459 actual full inventory identify: ring of free action, uncursed. Prior hypothesis superseded. T18145 actual equipped on right hand. T18920 full direct inventory confirms carried, NOT worn. T18939 actual verified swap on dry protected tile: worn left hand. T19031–32 actual inventory or exact put-in confirms in bag of holding u, letter stale; reverify letter on extraction. T19149 direct inventory confirmed worn left hand and current letter Y."
     },
     {
@@ -1065,8 +1065,8 @@
       "identity": "ring of conflict",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15225 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 150, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base300. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T19544 direct complete identify and inventory exact ring of conflict, uncursed, letter n; not worn unless explicit."
+      "wear": "worn left hand",
+      "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15225 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 150, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base300. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T19544 direct complete identify and inventory exact ring of conflict, uncursed, letter n; not worn unless explicit. T20591 exact uncursed ring of conflict on left, opposed monsters actually attack each other; Y off, Z right retained. R menu at T20604 no Z o n, cancel via invalid i no turn/no gear removed."
     },
     {
       "letter": "E",
@@ -2171,7 +2171,7 @@
     "T20350 q blessed potion of full healing directly verified, HP recovery now ready. Last wishing wand destroyed by legitimate wrest success; never assume further wishes. G7 improved with both controlled intrinsic teleport and healing/curse reserves, still requires current Pw>=30 and exact level restrictions."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Temporarily remove Y and wear known uncursed n conflict on left; verify each. Approach only within safe control distance, observe monsters fighting; retreat west if multiple approach or HP falls, use early q/controlled teleport if needed. Avoid committing to narrow passage until cluster reduced.",
+  "next_action": "Ctrl+t, exact destination x40,12 verified farlook and cursor; select only if actual target prompt. Verify landing, HP/status/near threats immediately. Do not retry if outcome unexpected. Assess next level gate and restore FA safely.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5323,6 +5323,12 @@
       "observed_at": "2026-12-26T04:37:13.263Z",
       "turn": 20590,
       "summary": "G2/G4/G6 conflict tactic planned: nearest fire ant x22,12 dist8, flesh golem x23,12, H x25,12, many a/H deeper; no visible peaceful NPC or pet, no identified paralysis threat nearby. Source NetHack3.6.7 mon.c movemon Conflict checks couldsee, distu<=BOLT_LIM² and monster can see; mhitm.c fightm resist RING_CLASS and attacks adjacent monsters only, not guaranteed/one-turn delay. Known uncursed n ring conflict carried; Y FA and Z TC actual worn. Temporarily replace Y, retain Z (never allow uncontrolled intrinsic teleports), q healing/f holy water accessible, HP148/Pw32, open west retreat. Do not equate conflict with immunity, restore Y before unknown paralysis risks/peaceful NPC or end of operation. G6 gear change only far from threat and verified BUC."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T04:41:59.792Z",
+      "turn": 20604,
+      "summary": "G6 conflict n equipped left replacing Y, verified multiple actual ants attacking other ants/giants, giant killed ant with boulder. No HP loss; several boulder misses. Cluster remains >10 ants/giants around western entrance, G8 avoid swarm; current x11,8 with ant adjacent south and other ants approach. T20604 telepathy: known down40,12 unoccupied, nearest H approximately44,11 (distance4), ants near x41,19/y20 (distance7), remaining cluster concentrated west. Sight restored, farlook x40,12 exact staircase down, no current prompt. G6/G8 better than continued melee: use known controlled intrinsic teleport (Pw32 cost30) directly to mapped floor stair, verify arrival/adjacent enemies. This is safe known target with retreat down and high HP/q; no reliance on recharge after teleport. Lower filler permits digging unlike locate (F1 conditional), still must check arrival and recover Power before goal. Restore Y when safe; retain n until relocation to avoid spending multiple turns near adjacent ant."
     }
   ],
   "model_metadata": {
