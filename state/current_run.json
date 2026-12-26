@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1605,
+  "sequence": 1606,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T04:35:20.400Z",
-  "checkpointed_at": "2026-12-26T04:35:20.400Z",
-  "base_revision": "94bf649fdd3ed0eb8b6c8aa7663ed3b2e40a4974",
+  "observed_at": "2026-12-26T04:37:13.263Z",
+  "checkpointed_at": "2026-12-26T04:37:13.263Z",
+  "base_revision": "080ad03099802f78e249106467537a5bc7fd87aa",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 3,
     "max_dungeon_level": 29,
-    "turn": 20582,
-    "x": 40,
-    "y": 21
+    "turn": 20590,
+    "x": 14,
+    "y": 12
   },
   "stats": {
     "hp": 148,
@@ -2047,7 +2047,8 @@
     "Home1 actual T20510–20558 reentry via D12 portal; dry peripheral route x68,19 east to75,19, north75,1, west along y1 with brief y2 sidesteps around fire giant boulder lines; one boulder miss no HP loss; two H and new r group avoided. Northern detour along row1 to23,1 then SW22,2→21,3→20,3 actual down. One fire giant identified x37,8, distant second H, rat group last x22–23 y3–6. Warriors peaceful, none attacked. Home2 actual up27,21 and down49,3 visible, o pack north/east around50–58 y6–10 and lone o around24,12, a53,5, boulder51,4 and ^65,7, potion19,8, scroll74,5. No adjacent threat. Re-evaluate current identities, do not rush swarm.",
     "Home2 T20558–20577: bypassed orc group via up27,21→29,19→37,11→37,3→40,2→41,1→47,1→48,2→49,3 exact down. Lone Mordor orc identified (LVL3 speed5 AC10 1d6), distant group followed slowly; one knife throw missed, no contact, no damage. Return route known dry/ice, avoid boulder51,4 and teleport trap65,7, last o48,5/o44,3 and a53,5, none adjacent.",
     "Quest Locate Home3 first arrival T20578: source Valkyrie.des 40×13 centered, up relative48,14→actual68,20, down relative20,6→expected40,12 unverified. Actual up and boulder on hero square. Eastern visible fire ant x54,6 and x54,18, giants H near58,10 &59,10; lava/pool clusters x54–59,y6–9, x56–59,y15–18. South outer row19–21 visible dry/ice, west/central dark/unobserved. Keep up68,20 as safe return; scan before movement, no crossing lava/pool and no assumption fixed terrain.",
-    "Locate Home3 T20582: telepathy confirms dense center a/H x25..53 y10–16. Near east fire ant x59,21 and H x63,14 actual fire giant. One boulder throw missed, spontaneous target prompt; selected verified ice40,21 from63,21, successful with no Pw cost/HP loss. Hero south edge x40,21, row19–21 dry visible, central south dark/rock; pools x21..24,y18 and x54..59,y16–18. Actual source Val-loca down expected40,12; western entrance likely via x20,12 where raw map has open floor, verify. East boulder x63,21, original up68,20 clear route via southern edge."
+    "Locate Home3 T20582: telepathy confirms dense center a/H x25..53 y10–16. Near east fire ant x59,21 and H x63,14 actual fire giant. One boulder throw missed, spontaneous target prompt; selected verified ice40,21 from63,21, successful with no Pw cost/HP loss. Hero south edge x40,21, row19–21 dry visible, central south dark/rock; pools x21..24,y18 and x54..59,y16–18. Actual source Val-loca down expected40,12; western entrance likely via x20,12 where raw map has open floor, verify. East boulder x63,21, original up68,20 clear route via southern edge.",
+    "Locate T20583 spontaneous teleport from38,21 to observed ice10,21, no power spend. West perimeter x10,21→10,12 reveals central one-cell passage y12 x20..25, down40,12 visible actual >. Potion22,12 initially generic then covered by ant. Dense ants/H central passages, flesh golem x23,12 identified exactly; nearest a x22,12, giant x25,12. Retreat open west field and south route; preserve up68,20 as mapped return."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2170,7 +2171,7 @@
     "T20350 q blessed potion of full healing directly verified, HP recovery now ready. Last wishing wand destroyed by legitimate wrest success; never assume further wishes. G7 improved with both controlled intrinsic teleport and healing/curse reserves, still requires current Pw>=30 and exact level restrictions."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Explore safe visible south edge west toward x10 then north toward western access x20,12; reassess at any monster or trap. Retain controlled teleport for emergency, not randomly jump into unseen central hill.",
+  "next_action": "Temporarily remove Y and wear known uncursed n conflict on left; verify each. Approach only within safe control distance, observe monsters fighting; retreat west if multiple approach or HP falls, use early q/controlled teleport if needed. Avoid committing to narrow passage until cluster reduced.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5316,6 +5317,12 @@
       "observed_at": "2026-12-26T04:35:20.400Z",
       "turn": 20582,
       "summary": "G8 giant boulder throw missed, spontaneous intrinsic teleport after movement. Target exact ice40,21 (not pool/lava); actual arrival HP148 Pw32, no nearby visible hostile. Ant east x60,21 still alive. No deliberate teleport expended. Telepathy showed many center monsters, source map supports western perimeter approach; no entry into unseen center."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T04:37:13.263Z",
+      "turn": 20590,
+      "summary": "G2/G4/G6 conflict tactic planned: nearest fire ant x22,12 dist8, flesh golem x23,12, H x25,12, many a/H deeper; no visible peaceful NPC or pet, no identified paralysis threat nearby. Source NetHack3.6.7 mon.c movemon Conflict checks couldsee, distu<=BOLT_LIM² and monster can see; mhitm.c fightm resist RING_CLASS and attacks adjacent monsters only, not guaranteed/one-turn delay. Known uncursed n ring conflict carried; Y FA and Z TC actual worn. Temporarily replace Y, retain Z (never allow uncontrolled intrinsic teleports), q healing/f holy water accessible, HP148/Pw32, open west retreat. Do not equate conflict with immunity, restore Y before unknown paralysis risks/peaceful NPC or end of operation. G6 gear change only far from threat and verified BUC."
     }
   ],
   "model_metadata": {
