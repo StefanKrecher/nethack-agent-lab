@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1600,
+  "sequence": 1601,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T04:22:47.439Z",
-  "checkpointed_at": "2026-12-26T04:22:47.439Z",
-  "base_revision": "a2e8752f2f7e496076546815859280741db0785d",
+  "observed_at": "2026-12-26T04:27:41.836Z",
+  "checkpointed_at": "2026-12-26T04:27:41.836Z",
+  "base_revision": "95363ecd95c425b9ab3e9ce200aac625e43d8dbf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 1,
+    "dungeon_level": 2,
     "max_dungeon_level": 29,
-    "turn": 20510,
-    "x": 68,
-    "y": 19
+    "turn": 20558,
+    "x": 27,
+    "y": 21
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
-    "power": 31,
+    "power": 32,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -2043,7 +2043,8 @@
     "Home2 down49,3 and up27,21 connected via x49,4→48,5→47,6→46,7/8/9/10→45,10→44,11→43,12→42,13→41,14→40,15→39,16→38,17→37,16→33,16→32,17→31,18→30,19→29,19→28,20→27,21. Avoid boulders37,16 and other moving boulders; actual route dry ice/floor. Spider web74,8 torn. Giant last57,6 has boulder and can throw despite intermittent blindness; no claim cleared. No additional potion identity established.",
     "Home2 last observed fire giant killed x53,5 T19666; boulder51,4, do not step. Entire visible map clear of hostile glyphs at T19802 but random generation possible, map state fresh each action.",
     "Quest Home1 safer actual route avoids shrine entirely: from down20,3 via east22,3 north22,2→30,2 NE31,1 east along y1 to75,1, south x75 to19, then west to portal68,19. Dry/ice all verified, no } crossed; reverse viable conditional on current monsters. Portal return D12 x28,4 verified. Preserve this instead of shrine route with peaceful bodies/giants.",
-    "D9 alternate safe route from altar17,18 west corridor to7,18, north7,13→8,12→8,11→9,10→10,9→11,9→11,8→11,7→10,6→8,6→8,5→7,5→5,5→4,6 upstairs. Avoid trap3,18. New hidden door17,16 not needed. Distant n/a and invisible Woodland-elf may remain, avoid optional contact."
+    "D9 alternate safe route from altar17,18 west corridor to7,18, north7,13→8,12→8,11→9,10→10,9→11,9→11,8→11,7→10,6→8,6→8,5→7,5→5,5→4,6 upstairs. Avoid trap3,18. New hidden door17,16 not needed. Distant n/a and invisible Woodland-elf may remain, avoid optional contact.",
+    "Home1 actual T20510–20558 reentry via D12 portal; dry peripheral route x68,19 east to75,19, north75,1, west along y1 with brief y2 sidesteps around fire giant boulder lines; one boulder miss no HP loss; two H and new r group avoided. Northern detour along row1 to23,1 then SW22,2→21,3→20,3 actual down. One fire giant identified x37,8, distant second H, rat group last x22–23 y3–6. Warriors peaceful, none attacked. Home2 actual up27,21 and down49,3 visible, o pack north/east around50–58 y6–10 and lone o around24,12, a53,5, boulder51,4 and ^65,7, potion19,8, scroll74,5. No adjacent threat. Re-evaluate current identities, do not rush swarm."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2166,7 +2167,7 @@
     "T20350 q blessed potion of full healing directly verified, HP recovery now ready. Last wishing wand destroyed by legitimate wrest success; never assume further wishes. G7 improved with both controlled intrinsic teleport and healing/curse reserves, still requires current Pw>=30 and exact level restrictions."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Execute mapped dry/ice peripheral route x68,19→75,19→75,1→31,1→30,2→22,2→22,3→20,3. Avoid shrine, water/lava, new threats; no reliance on teleport/dig in Home1. Verify arrival at down.",
+  "next_action": "Resume only r [nh367-hdf], verify Home2 up27,21 T20558 full148/Pw32. Reassess visible monsters and existing mapped return/up and down49,3. G7 locate now materially supported by verified controlled intrinsic teleport and full-healing q, holy water/RC, FR/PR/MR/reflection/FA/very fast/+6 sword. Use one action at a time near monsters; teleport on allowed locate only if Pw>=30 and known safe target. Source validate lower locate hardfloor but teleportable; no blind descent, no reliance on prayer (T20305).",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5282,6 +5283,12 @@
       "observed_at": "2026-12-26T04:22:47.439Z",
       "turn": 20510,
       "summary": "D12 x28,4 farlook exact magic portal, deliberate NE from x27,5 after verified G7. Exact portal activated and Home1 'Once again, you are near the abode of the Norn.' Screenshot green hero portal68,19 and colon confirms portal. Full148, Pw31, AC−13. Two distant @ no current adjacent threat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T04:27:41.836Z",
+      "turn": 20558,
+      "summary": "Home1 no-teleport G7 route completed without HP loss: peripheral north/east traversal, two fire giants/rat pack bypassed, one actual boulder throw missed, no contact, no shrine. At native down20,3 colon exact, Home2 up27,21 arrival T20558 HP148 Pw32 (full), AC−13, XL14/81747, normal hunger, no visible nearby hostile, distant o/a pack. q blessed full healing, holy water f+spare, blessed RC and food preserved. S → Really save? → y → exact EU Hardfought launcher Logged in as: Ensslin with r Resume [nh367-hdf] verified. Session time boundary, automation continues."
     }
   ],
   "model_metadata": {
