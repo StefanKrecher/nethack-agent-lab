@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1791,
+  "sequence": 1792,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T19:21:28.637Z",
-  "checkpointed_at": "2026-12-26T19:21:28.637Z",
-  "base_revision": "230308d3b065bf646825fb3aaa267044ec2ac643",
+  "observed_at": "2026-12-26T19:23:27.093Z",
+  "checkpointed_at": "2026-12-26T19:23:27.093Z",
+  "base_revision": "7b85d4059976e7dfbde599266df0aa808b5b52c2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gehennom",
-    "dungeon_level": 38,
+    "dungeon_level": 39,
     "max_dungeon_level": 40,
-    "turn": 24647,
-    "x": 72,
-    "y": 12
+    "turn": 24650,
+    "x": 27,
+    "y": 8
   },
   "stats": {
     "hp": 153,
@@ -2448,7 +2448,8 @@
     "D39 woke safe x53,16, left onto52,16 then north to52,15 brass lantern left,52,14; near warning2 x50,13 and wall-separated, stop/reassess and choose south instead. Down x52 through19→51,20→50,19→49,18→48,19–20 dead end, H west negative. Back 48,19→49,18 stationary telepathy, warning2 x50,13 remained digit (mindless/otherwise not detected), @ x44,17 and U x36 y17 distant, sight restored. NE50,17, floor y16 then wall y15; this is also isolated dead-end arm. Visible map BFS from x50,17 excluding sleep53,16 and other trap tiles returns 19 reachable cells, zero frontiers. D39 native up/down/Vlad still unknown; target old safe landing x30,4 known dry, no live warning there. No boulder or doors between local target and prior route.",
     "D39 actual local controlled teleport T24641 from x50,17 to originally observed dry x30,4 after exact Z worn and ^T, confirmed green cursor target; no damage, power2/32. This bypasses isolated segment and known sleep trap. D39 LOCAL TELEPORT PERMITTED verified, unlike D38/D40. West/south branch x30,5–7 still unwalked; nearby warnings3 x31,10 and x32,11 (hezrou earlier). Current safe x30,4 known route east. No adjacent foe.",
     "D39 from x30,4 south straight to x30,7 then SW29,8; found < at x27,8 (farlook 'staircase up', #overview D39 no branch listing, colon exact 'There is a staircase up here'). Route through gold217 at x28,8 not picked up under Lev. Current x27,8 on verified UP, no adjacent threat; hezrou warnings3 x31,10 and x32,11 behind walls. Western arm x26,8 and x26,6–7 visible not explored. D39 native up inferred to D38, target/branch not yet confirmed. D38 previous native down unknown; Baalz layout source dat/gehennom.des has fixed down at (44,06) local map and branch/up random far west; prince (35,06), horned/barbed devil near, no local teleport. Relative geometry known, actual arrival verify. Goal recover native D38 down and backtracking route, don't enter combat if stair landing unsafe.",
-    "Native connection VERIFIED D39 UP x27,8 -> D38 DOWN x72,12 T24647, matching known Baalz level source. D38 x72,12 within small dry room floor x71–73,y12, walls at x70/74 and above/below, actual warnings 5 near x63,12 Baalzebub previously confirmed, 3 x68,12 and 2 x63,13, wall-separated. Native DOWN should be under hero (verify colon). D38 UP x8,5 known, D38 left-side maze mapped, but palace connector still not secured. D39 up x27,8 now confirmed native; Vlad branch still unknown. D38 local teleport blocked; do not fight Baalzebub unnecessarily."
+    "Native connection VERIFIED D39 UP x27,8 -> D38 DOWN x72,12 T24647, matching known Baalz level source. D38 x72,12 within small dry room floor x71–73,y12, walls at x70/74 and above/below, actual warnings 5 near x63,12 Baalzebub previously confirmed, 3 x68,12 and 2 x63,13, wall-separated. Native DOWN should be under hero (verify colon). D38 UP x8,5 known, D38 left-side maze mapped, but palace connector still not secured. D39 up x27,8 now confirmed native; Vlad branch still unknown. D38 local teleport blocked; do not fight Baalzebub unnecessarily.",
+    "D38 DOWN x72,12 colon exact. Stationary telepathy scan T24648 confirmed barbed devil outside west wall x68,12, Baalz warning5 x63,12, other demons distant; blindfold removed T24649. One west step x71,12; H west reveals x70,12 secret door (closed '+'), barbed devil immediately outside x69,12. G2/G6 chose NOT to open; returned x72,12 one step and colon confirmed down; > returned D39 x27,8 actual no damage or pursuit. Thus native pair D38 DOWN72,12 ↔ D39 UP27,8 verified both ways. Palace door west of D38 down now revealed; opening during future route requires explicit threat/recovery plan, Baalz hostile."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2652,7 +2653,8 @@
     "D39 fire trap66,18 and rock trap76,7. Lev does not prevent fire/rock traps, confirmed; helmet and FR mitigate, inspect after trap. Local teleport eligibility still not confirmed. Orb invoke cooldown after T24462. One tool denied movement falsely citing Blind; stopped, reread authorized controls and CP1784 at green CI, fresh screenshot/AX actually Lev only and exact dry destination, retry once succeeded; no bypass.",
     "Sleep resistance explicitly absent as demonstrated T24605→24630 SLP_GAS_TRAP x53,16; Lev and Free Action do not protect from gas sleep. Avoid re-crossing known trap; source trap.c SLP_GAS_TRAP check Sleep_resistance/breathless, duration rnd25, falling asleep was harmless this time only because isolated. Need seek safe opportunities for sleep resistance, no assumed protection from reflection against traps. Source dig.c crashing rock = monster tunneling, avoid reliance on wall barriers, distant U uncertain. Other warnings 2/3 around x49,12/x62,14, re-observe.",
     "BFS shows local segment isolated unless crossing gas trap or other hazards. G3/G6 alternate strategy: use legitimate intrinsic controlled local teleport to known old x30,4 (not level teleport). Source mklev.c default noteleport=0; D39 generic maze likely permits but only live attempt can confirm. Source teleport.c dotele costs 30Pw and100 nutrition even if blocked; scrolltele checks noteleport; target invalid may random fallback. No Amulet or Wizard tower on D39; high HP, known MR/reflection, Y free action, P healing, A wand conditional remain. Z must be worn, no Conf/Stun. Abort cursor if uncertain; never choose unseen tile. If blocked, no repeat; safe known route or source-vetted jump across gas trap with T jumping boots as independent option.",
-    "G7 arrival D38 rightmost room native stair, Baalz hostile invisible warning5 in west palace and other demons. Native immediate return to D39 verified path, but walls may include secret doors; prefer inspect from stair and avoid optional fight; if prince or multiple hostiles approach, retreat downward immediately, use P/h if required. D38 Pw2, local teleport unavailable. Orb cooldown ≥185 but readiness not guaranteed, needs Z if chosen. Source map west exit room secret door x70,y12 relative geometry; H from adjacent when safe."
+    "G7 arrival D38 rightmost room native stair, Baalz hostile invisible warning5 in west palace and other demons. Native immediate return to D39 verified path, but walls may include secret doors; prefer inspect from stair and avoid optional fight; if prince or multiple hostiles approach, retreat downward immediately, use P/h if required. D38 Pw2, local teleport unavailable. Orb cooldown ≥185 but readiness not guaranteed, needs Z if chosen. Source map west exit room secret door x70,y12 relative geometry; H from adjacent when safe.",
+    "Barbed devil x69,12 immediately outside D38 secret closed door x70,12; LVL8 speed12 AC0 MR35 physical 2d4+2d4+3d4; Baalz warning5 x63,12, don't open door without clear strategic rationale and control. D38 bypass/left-side Vlad search may use Orb from other level when ready, source level teleport region left side. Avoid optional prince fight until necessary."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2689,7 +2691,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Survive Juiblex swamp and initial giant group, then find D36 native DOWN via verified dry/levitation route. No need to kill Juiblex if bypass is safer; if engulfed, execute preverified emergency immediately.",
-  "next_action": "D38 x72,12 T24647 on arrival with HP153/153 AC−15 S left/Y right, sight. Verify colon DOWN. Safe first objective inspect small room and west boundary via H if no adjacent threat, source dat/gehennom.des fixed down and secret door; do not open blindly facing Baalz or approach warning3 without identifying. Consider whether safer to return D39 and explore west for Vlad, or controlled levelport back to D38 left region if appropriate; native down map now known. No unnecessary fight with Baalz.",
+  "next_action": "D39 x27,8 native UP, HP153/153 Pw2 AC−15 S left/Y right, sight. Explore unvisited west via x26,8 then north x26,7; re-equip C Lev on verified dry stair and keep Y for trapdoor protection. No adjacent foe; D39 local tele allowed, Z carried. Native UP to D38 verified both ways; don't reopen D38 palace door casually. Find Vlad branch and D39 down; if branch not on D39, consider D38 left via source-vetted Orb cooldown and Z, or D40 native stairs recovery.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6951,6 +6953,12 @@
       "observed_at": "2026-12-26T19:21:28.637Z",
       "turn": 24647,
       "summary": "D39 x27,8 exact up, C Lev removed T24646 on stair, S uncursed +2 worn left T24647. < returned D38 actual x72,12 full HP153/153 Pw2/32 AC−15, $3084, XL14/103477. No adjacent monster, warnings west 5/3/2, confirmed connection D39 up→D38 east room. No movement after arrival."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T19:23:27.093Z",
+      "turn": 24650,
+      "summary": "D38 native DOWN confirmed colon x72,12. T24648 farlook barbed devil x68,12; H west from71,12 T24649 revealed secret door70,12, remained closed. Gate avoided opening occupied-adjacent door; x72,12 and > returned D39 x27,8 T24650, no harm. HP153/153, S left/Y right, AC−15 Pw2, sight active, no Lev."
     }
   ],
   "model_metadata": {
