@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1622,
+  "sequence": 1623,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T05:45:47.280Z",
-  "checkpointed_at": "2026-12-26T05:45:47.280Z",
-  "base_revision": "229efb5b8155652547bd67ddebfe9d104d9c56da",
+  "observed_at": "2026-12-26T05:47:34.729Z",
+  "checkpointed_at": "2026-12-26T05:47:34.729Z",
+  "base_revision": "e8baa8848db1a09f5bba2e86171f546421147271",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "The Quest",
     "dungeon_level": 1,
     "max_dungeon_level": 29,
-    "turn": 21004,
-    "x": 31,
-    "y": 13
+    "turn": 21008,
+    "x": 36,
+    "y": 12
   },
   "stats": {
     "hp": 148,
@@ -92,7 +92,8 @@
     "T20838 Y free action left restored again after bounded conflict against two giants, Z TC right retained; n off. No observed HP damage or gremlin successful attack, no intrinsic theft observed.",
     "T20951 i exact standard MR/dual reflection/Excalibur+6/very fast/+2 protection cloak/HP148/Pw32, n conflict left/Z TC right active, Y carried NOT worn. C Lev off. No observed HP damage or status effect. Restore FA when safe.",
     "T20978 actual 'The sleep ray hits you! But it reflects from your shield! The sleep ray hits the fire giant.' No sleep/HP loss, direct shield reflection confirmed. Y restored T20985, Z maintained, n off. HP148 fully regenerated after one 12HP hit to136 T20966.",
-    "MAJOR T21001 Orb of Fate y now carried outside bag, source NetHack3.6.7 include/artilist.h SPFX_HSPDAM, SPFX_HPHDAM and SPFX_WARN/LUCK. Halves physical and spell damage while carried, warning active; not invisibility or MR by itself. Existing MR/reflection/PR/FR/very fast/Y FA/Z TC intact. Burdened due artifact weight, lighten safely before travel."
+    "MAJOR T21001 Orb of Fate y now carried outside bag, source NetHack3.6.7 include/artilist.h SPFX_HSPDAM, SPFX_HPHDAM and SPFX_WARN/LUCK. Halves physical and spell damage while carried, warning active; not invisibility or MR by itself. Existing MR/reflection/PR/FR/very fast/Y FA/Z TC intact. Burdened due artifact weight, lighten safely before travel.",
+    "T21008 Norn identifies artifact; exact i the blessed Orb of Fate (0:5), carried. Source SPFX_WARN, half physical/spell, luck. Blessing bag direct i 38 items. No harm, no status."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -860,10 +861,10 @@
       "letter": "y",
       "identity": "The Orb of Fate (glass orb)",
       "quantity": 1,
-      "buc": "unknown; generation blessed per source, not direct ID",
+      "buc": "blessed",
       "wear": "carried outside bag",
-      "notes": "Actual kill Surtur Home4 T20998-99, actual Quest item pickup text and direct i y glass orb named The Orb of Fate T21001. Source 3.6.7 include/artilist.h actual carried SPFX_WARN|SPFX_HSPDAM|SPFX_HPHDAM, SPFX_LUCK, Valkyrie role, LEV_TELE invocation; keep outside bag for damage-halving and warning. Source dat/Valkyrie.des generates blessed crystal ball5, actual BUC/charges not direct. Do not invoke via ordinary apply; #invoke levelport with TC Z and exact positive relative Quest level1 per teleport.c, no zero or negative. No invocation yet. T21004 actual #invoke y yielded 'To what level do you want to teleport?', positive exact '1' entered after source review, actual Home1 arrival; Orb stays carried, invocation cooldown now unknown (source rnz(100) etc). Do not assume ready again without verification.",
-      "charges": null
+      "notes": "Actual kill Surtur Home4 T20998-99, actual Quest item pickup text and direct i y glass orb named The Orb of Fate T21001. Source 3.6.7 include/artilist.h actual carried SPFX_WARN|SPFX_HSPDAM|SPFX_HPHDAM, SPFX_LUCK, Valkyrie role, LEV_TELE invocation; keep outside bag for damage-halving and warning. Source dat/Valkyrie.des generates blessed crystal ball5, actual BUC/charges not direct. Do not invoke via ordinary apply; #invoke levelport with TC Z and exact positive relative Quest level1 per teleport.c, no zero or negative. No invocation yet. T21004 actual #invoke y yielded 'To what level do you want to teleport?', positive exact '1' entered after source review, actual Home1 arrival; Orb stays carried, invocation cooldown now unknown (source rnz(100) etc). Do not assume ready again without verification. T21008 actual i after Norn thanks: 'the blessed Orb of Fate (0:5)' direct identity/BUC/charges; previous hypotheses superseded. The 5 refers to crystal ball charges, not the invocation cooldown. Orb carried outside bag.",
+      "charges": 5
     },
     {
       "letter": null,
@@ -2081,7 +2082,8 @@
     "Goal T20990–20994: outer dry x40,4 to39,4, final fire giant blinded/fled back, then hit and later killed at39,5 from dry39,4. Actual line into fortress: Lord Surtur farlook visible x39,12, giants around38/39,11, bridge x39,6 and portcullis x39,7. T20994 exact 'Lord Surtur picks up a glass orb.' Removed Y (no n equip), killed next adjacent fire giant; 'A boulder misses you... Lord Surtur suddenly appears!' now actual H38,4 adjacent WEST of hero39,4 on known fire trap. Quest dialogue 'Norn ... Orb of Fate ... first I must kill you'; initial two misses and one hit, HP147/148, no status. Actual prior W tile38,4 fire trap, avoid entering after boss death until loot method assessed. Boulder39,5 after miss, avoid; dry east40,4 etc, no adjacent other hostile. Surtur holding Orb, Bell likely quest inventory per source but unverified.",
     "Boss T20995–20998: adjacent Surtur x38,4 blinded by camera, fled; one verified Excalibur hit at x39,4, Surtur relocated to visible actual up67,14 (farlook exact Lord Surtur). Blessed A third effective charge self-zap controlled to previously observed dry x69,14, Pw32 remained, moved x68,14, two checked Excalibur hits (three total) then exact 'Lord Surtur escapes upstairs!' no additional damage, HP restored148. Native move onto proven up67,14 colon exact, <, arrived Home4 at down68,7 full HP/Pw32. Exact farlook adjacent NW x67,6 Lord Surtur, on dry tile known previous corpse field; no other visible hostile. No artifacts obtained yet. Left ring empty, Z right retained.",
     "T20998–21001 fourth direct Excalibur hit NW from68,7 to67,6 killed Lord Surtur, exact 'You kill Lord Surtur!' and quest text 'then dies.' No damage on this level; battle min147/148. Moved dry to corpse67,6. Native menu selected y Orb and N silver bell, acknowledged artifact pickup text and temporary burden, actual i confirms both carried outside bag. No adjacent foes, Y restored T21001. Current Home4 x67,6 up33,10, down68,7. Bell source unique via nemesis, Orb identity exact. Quest not yet completed with Norn.",
-    "Home1 actual successful Orb level teleport from Home4 T21004: source 3.6.7 teleport.c positive quest level maps relative to qstart, do.c u_on_rndspot via dungeon.c/mkmaze.c bad_location restricts ROOM/maze CORR/AIR and occupied/traps, not lava. Actual screenshot green hero x31,13 inside dry Norn shrine; status Home1 HP148 Pw32 unencumbered AC−13. Other @ are peaceful warriors and Norn (purple @37,12 prior known, verify). Warning2 at x34,8 outside north wall, H12,9 far; no immediate hostile glyph adjacent. Native safe shrine route to Norn from x31,13 via observed dry fields; use nofight m movement and actual screenshot to distinguish @ hero from warriors. Portal68,19 known peripheral route, no local teleport on Home1. No conflict near peaceful."
+    "Home1 actual successful Orb level teleport from Home4 T21004: source 3.6.7 teleport.c positive quest level maps relative to qstart, do.c u_on_rndspot via dungeon.c/mkmaze.c bad_location restricts ROOM/maze CORR/AIR and occupied/traps, not lava. Actual screenshot green hero x31,13 inside dry Norn shrine; status Home1 HP148 Pw32 unencumbered AC−13. Other @ are peaceful warriors and Norn (purple @37,12 prior known, verify). Warning2 at x34,8 outside north wall, H12,9 far; no immediate hostile glyph adjacent. Native safe shrine route to Norn from x31,13 via observed dry fields; use nofight m movement and actual screenshot to distinguish @ hero from warriors. Portal68,19 known peripheral route, no local teleport on Home1. No conflict near peaceful.",
+    "Home1 T21005–21008 from green hero31,13 via32,12→33,12→34,12→35,12→36,12 using nofight m and observed dry tiles, actual Norn37,12 peaceful farlook. #chat east actual 'As you approach, the Norn rises and touches the Orb of Fate... You may take the Orb of Fate with you... You must now begin in Tyr's name to search for the Amulet of Yendor.' Quest complete verified narrative, actual i blessed Orb0:5 and N silver bell retained. Current green hero36,12, Norn37,12, warriors nearby, no adjacent hostile; warning2 north outside wall now x37,8. Stay n conflict off. Exit via east dry door45,12, then prior map x46,12→51,12→52,13 east→62,13→68,19 portal. Avoid known ^35,14, fire trap; no local teleport on Home1. Use exact current terrain and peaceful movement."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2187,7 +2189,8 @@
     "G2 CRITICAL boss fight decision T20994: Surtur adjacent west x38,4, hero39,4 dry exterior HP147/148 AC−13, wield +6 blessed rustproof expert Excalibur, MR/reflection/FR/PR/very fast, Z TC, Y and n carried/LEFT EMPTY. Boss level15 speed12 MR50 AC2 two weapon2d10 plus claw AD_SAMU2d6, can throw boulder, heal/teleport toward upstairs and attack fleeing, source monst.c/wizard.c. Initial two misses and one hit1 HP. q blessed full heal outside bag, Pw32 deliberate TC escape to observed up67,14 if needed, A blessed residual unknown, C lev and m off. Camera source uhitm.c adjacent permanent blind, 75% flee not guaranteed, no immunity to physical. G2 PASS isolated fight: blind adjacent boss first then checked sword strikes; don't spend turn changing rings while adjacent unless necessary. Stop/reassess after HP loss especially <=100 or plausible lethal next exchange, early q/tele when needed. No bridge or lava crossing, no artifact touch until boss dead; if moves away reassess and avoid fire trap38,4. Other monsters not adjacent in actual settled frame. f sleep wand unknown BUC and charge, don't use blindly.",
     "G2 boss isolated on Home4 adjacent NW67,6, fullHP148 Pw32, no other adjacent foe. Prior permanent blind from adjacent flash, still cannot assume no attacks while fleeing. Three verified sword hits, fled upstairs, wounded but may heal/use stairs. Next one controlled sword attack NW, verify result, don't chase through lava. If he flees up, return known dry path/tele with A residual unknown or intrinsic full Pw, don't abandon safe route. q full healing ready. Y off, n off, restore after kill.",
     "Surtur DEAD verified, Orb/Bell secured and carried; current Burdened after pickup. Do not drop/bag Orb (loses carried defenses); remove excess weight using known safe bag u for nonmagical items (bow, arrows, spare boots/cloak, oil lamp) only, or leave expendable excess. Confirm unencumbered before travel. No adjacent threat. Bell BUC/charges unknown, no ringing. Return Norn required. G3 levelport via Orb invoke possible, source positive 1 in Quest means Home1; verify landing mechanics and actual destination before further action, no negative or zero. No ascension yet.",
-    "Burden resolved T21004 by bagging ordinary arrows/bow/spare WW/oilskin/known speed and depleted striking, blessing u with final holy water. A current residual unknown, one blessed remove curse bagged, no holy water remaining. Orb warning red digit2 outside shrine x34,8; do not treat as terrain; identify/avoid if approaches. Home1 actual nonteleport local/hardfloor; levelport invocation cooldown unknown, no repeat immediately. Return/consult peaceful Norn x37,12, do not attack or wear conflict. Source 3.6.7 mkmaze.c bad_location and teleport.c positive Quest level mapping."
+    "Burden resolved T21004 by bagging ordinary arrows/bow/spare WW/oilskin/known speed and depleted striking, blessing u with final holy water. A current residual unknown, one blessed remove curse bagged, no holy water remaining. Orb warning red digit2 outside shrine x34,8; do not treat as terrain; identify/avoid if approaches. Home1 actual nonteleport local/hardfloor; levelport invocation cooldown unknown, no repeat immediately. Return/consult peaceful Norn x37,12, do not attack or wear conflict. Source 3.6.7 mkmaze.c bad_location and teleport.c positive Quest level mapping.",
+    "Quest completed T21008, no need to return later. Orb actual blessed 0:5, Bell silver unknown charges/BUC; do not ring early. Home1 nonteleport local/hardfloor, warning2 north outside. Do not rely on warning-free room to attack peaceful. Move nofight east dry, inspect actual portal and arrival D12. Before Gehennom evaluate gear/kit and aspiration to quickly levelteleport only after confirmed cooldown; not yet tested outside Quest."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2221,7 +2224,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Home1 safely via #invoke Orb positive1 T21004, actual green hero x31,13 inside shrine, full148/Pw32, unencumbered, Y/Z active, y Orb and N Bell outside, blessed bag u. Different @ glyphs are peaceful warriors/Norn; use screenshot to locate hero and nofight movement to validated adjacent x36,12 or x36,13 (avoid ^35,14). Farlook Norn37,12, #chat or move adjacent as game requires, verify actual thanks/quest completion and artifact identity/charges. Avoid warning2 x34,8 outside and no conflict near Norn. Return portal68,19 via safe dry route and exit D12, then plan Castle/Gehennom readiness and levelport only with verified cooldown/target.",
+  "next_action": "Quest now COMPLETE. Hero x36,12 Home1 inside Norn shrine, HP148/Pw32, Y/Z active, n off, blessed Orb y(0:5) and N Bell outside. Exit safely via dry x37,13→east x42,13→43,12→45,12 broken door, avoid warrior @ and known trap35,14. Follow mapped dry route to actual portal68,19, no conflict near peaceful; inspect arrival D12. From main dungeon plan rapid but verified return to Castle/Gehennom: source Orb levelport cooldown unknown, no zero/negative ever, target exact positive known floor only if ready; assess kit (MR/reflection/PR/FR/half damage, healing q, TC, A residual uncertain, Lev, Bell). Obtain invocation artifacts and candles per gates. No Ascension yet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5469,6 +5472,12 @@
       "observed_at": "2026-12-26T05:45:47.280Z",
       "turn": 21004,
       "summary": "Selected eight verified nonexplosive items put in u, exact messages; took last holy water P and dipped uncursed u, actual light blue aura and unencumbered. #invoke y gave level prompt, exact positive1 typed/confirmed; actual Home1 arrived, green hero screenshot x31,13 within Norn shrine, HP148 Pw32 AC−13. Warning2 north outside wall, no adjacent hostile glyph; peaceful @ around. No quest thanks yet. G3 source landing verified ROOM/CORR not lava; no spontaneous local teleport relied on."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T05:47:34.729Z",
+      "turn": 21008,
+      "summary": "Home1 dry shrine hero36,12, Norn37,12 peaceful exact farlook; #chat east produced actual Norn quest-completed dialogue permits carrying Orb and directs search Amulet of Yendor. i exact y blessed Orb of Fate(0:5), N silver bell, u blessed bag containing38. HP148 Pw32 unencumbered AC−13. Quest verified completed, no attacks on peaceful. Warning2 north outside, no adjacent hostile."
     }
   ],
   "model_metadata": {
