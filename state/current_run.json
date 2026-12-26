@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1832,
+  "sequence": 1833,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T22:20:11.031Z",
-  "checkpointed_at": "2026-12-26T22:20:11.031Z",
-  "base_revision": "8d0dbab51256446e2bd92ba344f6ad9aa70ac31a",
+  "observed_at": "2026-12-26T22:22:31.983Z",
+  "checkpointed_at": "2026-12-26T22:22:31.983Z",
+  "base_revision": "6fbb36cc2ec1a7ddb43c9f2de76fe93fa7ada210",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Gehennom",
     "dungeon_level": 42,
     "max_dungeon_level": 42,
-    "turn": 25250,
-    "x": 63,
+    "turn": 25255,
+    "x": 62,
     "y": 10
   },
   "stats": {
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 110417
+    "experience_points": 111053
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1819,15 +1819,24 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried lit",
-      "notes": "T25237 exact extraction single from merged 12, 11 remain bag, T25238 flame burns brightly. Exact type/fuel unknown. Preserve seven reserve."
+      "notes": "T25237 exact extraction single from merged 12, 11 remain bag, T25238 flame burns brightly. Exact type/fuel unknown. Preserve seven reserve. T25255 exact uncursed partly used candle (lit)."
     },
     {
       "letter": "x",
       "identity": "oil lamp (blessed spare)",
       "quantity": 1,
       "buc": "blessed",
-      "wear": "carried unlit, exhausted",
-      "notes": "T25237 exact extraction from bag, apply said This oil lamp has no oil. Distinct from R and old x lantern."
+      "wear": "stowed in u bag of holding, exhausted",
+      "notes": "T25237 exact extraction from bag, apply said This oil lamp has no oil. Distinct from R and old x lantern. T25253 exact stash; x reused."
+    },
+    {
+      "letter": "x",
+      "identity": "wand of digging",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "charges": null,
+      "notes": "T25252 master lich drop D42 x62,10, actual farlook and colon known type. Free slot by stowing empty blessed lamp x. T25254 exact pickup x and direct i T25255. BUC and charge count unknown; do not rely on unverified charges or self-zap. Potential anti-engulf reserve after safe charge/BUC verification, existing F exact0:1."
     }
   ],
   "identified_items": [
@@ -2502,7 +2511,8 @@
     "D41 T25206–32 accurate visible row DOM parser: x52,4→51,4 native up→48,4. Stationary telepathy exact ordinary lich44,4 (not Master). Sight restored, approach x45,4, three single F4 killed T25212 with no damage. Under lich pit44,4 exact farlook; x44,4 crossing Lev actual 'You float over a pit.' Never remove C there. R lamp 'seems about to go out' T25211, no actual extinguish through T25232. Full row4 west corridor x51→23, pears34,4 left. Pursuing xan/floating eye/umber hulk far east, no attacks, last uncertain. x22,4 boulder and x22,6 boulder bypassed without manipulation via x23,4→22,5→21,6→20,7; exact dry routes in both directions. Warning2 NW mindless (unidentified, no telepathic glyph) behind wall. Then x20,8→20,9→21,10→22,11→22,12→22,13→21,14→20,13→19,12, continuous line west x16–18. Inner tower mob cluster dense at approx x33–41 y9–15 behind walls, avoid. D41 row DOM visible actual text including blanks, status at rows22/23, map rows1..21; parser verified current hero position; earlier AX compression unreliable for absolute y on sparse maps. No HP lost since master lich.",
     "D41 west row12 continuous x19→13, gold12,12 remains; north corridor12,11 to12,10 observed. R actual 'Your oil lamp has gone out' at T25236. G4/G6 safe x13,12 no nearby hostile, bag u blessed verified; r reverse menu stowed old brass lantern x and old uncursed lamp j only. Bag tools actual 12 merged uncursed candles, brass lantern, lockpick, magic whistle, blessed oil lamp, 2 uncursed oil lamps, towel. Selected 1a (partial stack #) and e blessed lamp; exact returned j one uncursed candle and x blessed oil lamp T25237. x applied actual 'This oil lamp has no oil' (no turn). j applied exact 'Your candle's flame burns brightly!' T25238. 11 unused candles remain protected (reserve seven for invocation; max four additional disposable). R and x exhausted outside, old j and lantern stowed. Other one uncursed bag oil lamp fuel unknown; don't assume. No HP/status harm; inventory slots now again full.",
     "D41 from x13,12→12,11→11,10→10,9→9,8→8,7→7,6→6,6→5,6→4,7→4,8→4,9→5,10→6,10→7,10→8,11→8,12→8,13→8,14 actual native staircase down ('There is a staircase down here.' T25249). South continuation 8,15/16 untraversed. No near foe, warning2 x16,10 distant and behind maze walls, full HP153. x12,12 gold and x4,10 weapon left. Candle j lit, 11 unused protected. Route physical and reversible incl diagonal turns around walls. G3 prepare D42 destination: native stair actual, MR/CR/FR/PR, FA, Orb, Excal, P/h reserves, light, normal hunger, no blind/encumbrance. Next remove C only on dry stair, > one then observe exact destination/prompt, no auto movement. D41 branch not yet found; D42 may host Vlad; investigate actual layout or return if necessary.",
-    "D41 native down8,14 ↔ D42 native up63,10 exact colon. T25249 C removed on dry stair, > actual descent. D42 arrival full HP153 and no adjacent foe, tool64,10 exact towel left. C restored dry at T25250; exact 'A master lich suddenly appears!' x62,10 adjacent west, drank invisibility; see invisible retains visual L. **Checkpoint order deviation** C was restored on dry arrival before level-transition CI; no lost HP, but should checkpoint verified arrival before subsequent turn-taking gear action. G2/G8 critical master lich, MR GDSM/CR/Orb half spell/FA, +6 Excal, P/h accessible, no observed curse. Source dungeon.def Vlad branch UP at Gehennom relative 9..13 (D38–42 given valley30); seek additional '<', not native down. Current D42 wizard3 expected inner tower no teleport, avoid. D42 map otherwise unknown."
+    "D41 native down8,14 ↔ D42 native up63,10 exact colon. T25249 C removed on dry stair, > actual descent. D42 arrival full HP153 and no adjacent foe, tool64,10 exact towel left. C restored dry at T25250; exact 'A master lich suddenly appears!' x62,10 adjacent west, drank invisibility; see invisible retains visual L. **Checkpoint order deviation** C was restored on dry arrival before level-transition CI; no lost HP, but should checkpoint verified arrival before subsequent turn-taking gear action. G2/G8 critical master lich, MR GDSM/CR/Orb half spell/FA, +6 Excal, P/h accessible, no observed curse. Source dungeon.def Vlad branch UP at Gehennom relative 9..13 (D38–42 given valley30); seek additional '<', not native down. Current D42 wizard3 expected inner tower no teleport, avoid. D42 map otherwise unknown.",
+    "D42 native up63,10 arrival battle: visible invisible master lich x62,10. Four single F4 Excal hits T25251–52 destroyed, full HP. Second L turn cast touch of death message; survived without HP loss due MR, confirmed gear audit afterward no curse/gear changes. Wound drop x62,10 exact wand digging. Stashed empty blessed lamp x into u on safe stair T25253; moved west with Lev, exact ':' dry wand. C removed dry, pickup exact x wand of digging T25254; C restored T25255, i full inventory confirms all core defenses, P/h, Bell/Orb, j partly used candle lit, u blessed 35 items, F dig0:1, x dig BUC/charges unknown, v camera0:7, k poly0:1, t0:3. Warning3 x64,8 behind wall, unknown; no adjacent visible hostile. D42 map row10 corridor x60–65, towel64,10 left."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2752,7 +2762,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Locate Vlad's Tower and secure Candelabrum, establish native Gehennom stairs and safe eventual Amulet return route; Book of the Dead still needed.",
-  "next_action": "D42 master lich adjacent west62,10, hero63,10 native up; one F4 Excal attack from stair, verify monster relocation, spell, HP, BUC. Do not chase unknown terrain; use multiple checked hits if isolated, no death wand against lich. Ready healing/RC, can retreat via verified dry native up only once C removed if safe; lich may follow. After kill gear audit, then explore outer D42 toward Vlad UP branch. Stop before inner tower. Candle j lit, 11 reserved unused.",
+  "next_action": "D42 x62,10 HP153 Lev, native up63,10 adjacent; unidentified warning3 x64,8 behind wall. Investigate with stationary short telepathy if no adjacent threat, then west outer corridor. Avoid unknown wand test in danger, retain F0:1. Seek second up stair for Vlad per dungeon.def; do not enter inner tower. Before next session save at dry safe observed tile and verify launcher.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7260,6 +7270,12 @@
       "observed_at": "2026-12-26T22:20:11.031Z",
       "turn": 25250,
       "summary": "G3 actual arrival D42 x63,10 native up, full HP; C restored from dry tile before CP (sequence deviation), master lich appeared west and drank invisibility, visual confirmed due SI. High-threat gate G2 next single F4. No blind prompt remaining; More acknowledged."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T22:22:31.983Z",
+      "turn": 25255,
+      "summary": "G2 master lich destroyed with four single Excal hits, actual touch of death message and no HP loss (MR). G4/G6 exact known digging wand retrieved after dry C removal and restored Lev; BUC/charges unknown. Core i 2-page audit unchanged, P/h and artifacts ready, candle lit."
     }
   ],
   "model_metadata": {
