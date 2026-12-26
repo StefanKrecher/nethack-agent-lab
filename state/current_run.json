@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1658,
+  "sequence": 1659,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T08:18:03.554Z",
-  "checkpointed_at": "2026-12-26T08:18:03.554Z",
-  "base_revision": "5e141c16e5647f16ca42a12a69b1dd9318ba9011",
+  "observed_at": "2026-12-26T08:21:56.192Z",
+  "checkpointed_at": "2026-12-26T08:21:56.192Z",
+  "base_revision": "58cca26500b28f64f5e82478cab5365ad6c637fd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 30,
-    "turn": 21803,
-    "x": 22,
-    "y": 8
+    "turn": 21823,
+    "x": 19,
+    "y": 16
   },
   "stats": {
     "hp": 153,
     "hp_max": 153,
-    "power": 19,
+    "power": 20,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -96,7 +96,8 @@
     "T21008 Norn identifies artifact; exact i the blessed Orb of Fate (0:5), carried. Source SPFX_WARN, half physical/spell, luck. Blessing bag direct i 38 items. No harm, no status.",
     "T21209 direct polymorph trap at D29 x2,8 activated, exact 'You step onto a polymorph trap!' Hero remained dwarven HP148 AC−13 XL14/attributes unchanged; MR GDSM actual i T21217 intact. Do not rely on unobserved trap protection if MR lost.",
     "T21466 exact i core armor and Excalibur+6 and Y/Z, q/h; v camera0:28, new c magic marker and k polymorph and x ruby confirmed. T21467–85 temporary right n conflict, kept Y FA left; exact removal and Z restore T21486. No HP harm, no curse/equipment/status changes.",
-    "T21526 exact inventory after lich curse: weapon blessed +6 Excalibur still wielded; MR GDSM uncursed, dual reflection o/X, armor L/O/J/B intact, Y left, n right uncursed active, Z carried uncursed, h blessed RC, u blessed bag35, y blessed Orb/N uncursed Bell, v camera26. q full healing and ruby x absent (direct frost destruction T21513); g amulet unchanging now cursed. No confirmed healing potion remains; all named previously uncursed gear displayed same except g. No stale BUC assumption for unlabeled c/k/z. Lich exact 'feel as if you need some help' source MGC_CURSE_ITEMS rndcurse, don't wield auxiliary tools until BUC checked after this event."
+    "T21526 exact inventory after lich curse: weapon blessed +6 Excalibur still wielded; MR GDSM uncursed, dual reflection o/X, armor L/O/J/B intact, Y left, n right uncursed active, Z carried uncursed, h blessed RC, u blessed bag35, y blessed Orb/N uncursed Bell, v camera26. q full healing and ruby x absent (direct frost destruction T21513); g amulet unchanging now cursed. No confirmed healing potion remains; all named previously uncursed gear displayed same except g. No stale BUC assumption for unlabeled c/k/z. Lich exact 'feel as if you need some help' source MGC_CURSE_ITEMS rndcurse, don't wield auxiliary tools until BUC checked after this event.",
+    "T21823 complete direct enlightenment audit (not speculative): unencumbered, expert long sword, piously aligned, MR, fire/cold/poison/drain resistant, see invisible, telepathic, warning, automatic searching, infravision, stealth, teleport and TC, small defense bonus, protected, half physical/spell, very fast, reflection, free action, lucky, extra luck, good luck does not time out, CAN NOT SAFELY PRAY. No sleep/shock/disintegration resistance shown; current Y/Z hands. Earlier obsolete gear entries superseded."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -1579,9 +1580,9 @@
       "letter": "w",
       "identity": "food ration",
       "buc": "unknown",
-      "quantity": 1,
+      "quantity": 2,
       "wear": "carried",
-      "notes": "T20510 selectively recovered food ration from rock troll loot, no weapons picked. Prior h1/H4 remain."
+      "notes": "T20510 selectively recovered food ration from rock troll loot, no weapons picked. Prior h1/H4 remain. T21798 picked additional food ration, no burden."
     },
     {
       "letter": "z",
@@ -1684,25 +1685,25 @@
       "letter": "b",
       "identity": "scroll labeled LOREM IPSUM",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "T21726–27 purchased Inuvik D12 x10,5 price178, paid exact. Unknown identity, do not read blindly. Candidate for controlled identification or recycling if justified."
+      "notes": "T21726–27 purchased Inuvik D12 x10,5 price178, paid exact. Unknown identity, do not read blindly. Candidate for controlled identification or recycling if justified. T21821–22 exact altar pickup uncursed."
     },
     {
       "letter": "q",
       "identity": "scroll of blank paper",
       "quantity": 1,
-      "buc": "unknown (must verify before writing)",
+      "buc": "cursed",
       "wear": "carried",
-      "notes": "T21728 purchased amnesia 267 and paid, T21743 dipped q in G ordinary water, exact 'Your scroll of amnesia fades.' Source trap.c scroll water_damage preserves BUC, not identified before dip. Test altar BUC, write second RC if safe, no blind read."
+      "notes": "T21728 purchased amnesia 267 and paid, T21743 dipped q in G ordinary water, exact 'Your scroll of amnesia fades.' Source trap.c scroll water_damage preserves BUC, not identified before dip. Test altar BUC, write second RC if safe, no blind read. T21820 black flash at Loki altar, exact pickup cursed; do not write cursed paper with uncursed marker."
     },
     {
       "letter": "x",
       "identity": "potion of enlightenment",
-      "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried",
-      "notes": "T21731 Inuvik purchased for267 and fully paid, source 3.6.7 potion.c cursed enlightenment only uneasiness; BUC check first to avoid waste. Quaff safely un/blessed for exact intrinsic and alignment/luck/prayer audit."
+      "quantity": 0,
+      "buc": "uncursed",
+      "wear": "consumed",
+      "notes": "T21731 Inuvik purchased for267 and fully paid, source 3.6.7 potion.c cursed enlightenment only uneasiness; BUC check first to avoid waste. Quaff safely un/blessed for exact intrinsic and alignment/luck/prayer audit. T21823 exact uncursed then quaffed, direct enlightenment report recorded."
     }
   ],
   "identified_items": [
@@ -2231,7 +2232,8 @@
     "T21696–21743: resumed exact D12 same EU version. Safe route from41,18 to16,5, short checked movement sequences using corrected map-only parser, fresh observation after each; stops on changes. Brief telepathy confirms mimic9,6 and mimic12,8, peaceful Inuvik. Removed s. Withdrew 1000z from u (2667 remain bagged). Purchased/paid separately LOREM 178 (b), amnesia267(q), enlightenment267(x), hallucination133(G), total845, $155 loose. All pay confirmations, no debt; mimics bypassed south row; Inuvik blocked exit, actual screenshot 'Really attack Inuvik?' declined n/Escape; m6 'Pardon me, Inuvik', exited safely. At x18,5 outside shop, I horn into G hallucination exact water, q amnesia dipped in G, fade to blank, no water remaining. #overview confirms closest BUC altar D9 chaotic Loki (D15 lawful next lower), D11/10 none known. No new status/HP loss.",
     "D12 T21743–21775: quest portal28,4 avoided, checked east door29,6 no trap, opened and discovered hidden south door28,7; east corridor joins known south return, no shortcut to up. Telepathy T21766 confirmed nymph43,12, two shop mimics and peaceful Inuvik; restored vision, bypassed jelly43,9 without attack, exact upper stair45,5 and < to D11 x60,9; HP153 full. D11 use established reverse route via64,9→64,12→63,13→46,13→45,12→41,12→38,13, avoid unseen I17,13. No local threat visible.",
     "D11 T21775–21793: exact previously mapped route from60,9 east to64,9 down64,12 SW63,13 west46,13 NW45,12 west to41,12 open doorway→40,12 mummy wrapping left→39,13→38,13 exact up and <. No damage, left historical unseen I remote. Arrived D10 33,15, black unicorn visible approximately33,11, possible fresh corpse glyph33–36,11; verify before any ingestion and do not chase unicorn.",
-    "D10 T21793–21803: black unicorn spontaneously attacked at doorway32,13 (missed all attacks); one Excalibur strike east at32,12 killed hostile unicorn T21795, no damage. Left horn/corpse, no need to eat; adjacent % was food ration (picked w). Route36,12→36,11→36,10→36,5 < to D9 x22,8. New visible @ around17,7; exact farlook before action, D9 altar Loki x19,16. Avoid any peaceful elf."
+    "D10 T21793–21803: black unicorn spontaneously attacked at doorway32,13 (missed all attacks); one Excalibur strike east at32,12 killed hostile unicorn T21795, no damage. Left horn/corpse, no need to eat; adjacent % was food ration (picked w). Route36,12→36,11→36,10→36,5 < to D9 x22,8. New visible @ around17,7; exact farlook before action, D9 altar Loki x19,16. Avoid any peaceful elf.",
+    "D9 T21803–21823: farlook invisible Woodland-elf16,7, actual 3 hostile arrows missed; approached singly and one +6 Excalibur hit, elf read teleport then vanished. No chase, no XP change. Route east then south25,10→25,13→20,13→20,15→20,16→19,16 Loki altar. Tested q black flash cursed; b LOREM and x enlightenment uncursed, recovered. Drank x safe; complete audit confirms current resistances and unavailable prayer. No HP change."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2367,7 +2369,8 @@
     "Sleep resistance acquisition: source 3.6.7 monst.c and eat.c givit MR_SLEEP convey chance monster lvl/15 if only intrinsic; orange dragon lvl15 MR_SLEEP only guaranteed if safe fresh corpse fully consumed, hostile elf-lord8/15, Elvenking9/15, Grey-elf6/15, Green-elf5/15, Woodland-elf4/15; not dwarf cannibal, verify actual hostile and corpse age, no peaceful attack. Exact 'You feel wide awake.' confirms. Flesh golem multiple convey choices, not reliable. No elves via D15 safe telepathy. Seek opportunistic suitable enemy along safe Main route; no optional deep transition for perfect kit. D14 east trap69,4 avoid. Last RC h now open, no protected replacement. Healing P1 +2 in BoH.",
     "D14 xan source speed18 and leg wounds, flash confirmed blind/flee but still attacked (missed). Controlled two sword hits killed no injury. Never assume flee prevents attacks. D13 east hive around x64–68, avoid; spike pit47,12 known SW of down49,11. D13 fresh arrival has no immediate threat, down return available. Sleep resistance still unconfirmed; safe telepathy and useful tool glyph south may aid. Keep h/P accessible and two P protected, no further prayer. Orb cooldown T21630 elapsed46, do not invoke now.",
     "D12 known general store Inuvik x6–14 y5–8; previous stocked unknown potions/scrolls (do not assume newly restocked), user has 3667 gold in bag; useful for targeted low-cost potions/identify/blank/water/curse or sleep resistance source. Avoid mimic glyphs in shop and quest portal x28,4. Source corpse sleep res probabilities recorded, no new confirmed resistance. Orb last21630 elapsed66, Pw10; do not invoke now; continue purposeful preparation with G3. Native save same attempt at D12 verified.",
-    "New D12 purchased assets paid b LOREM unknown, q blank BUC unknown (source converted from paid amnesia), x enlightenment BUC unknown. Do not write/use until BUC checked (or explicitly justified intrinsic audit), no blind scroll. Need safe BUC D9 altar and second RC; c ink26. Inuvik peaceful attack prompt appeared only because moved into blocked exit, declined and m6 nonattack. Maintain screenshot/AX check if ambiguous. Do not carry unpaid state; all four purchases verified, $155 loose/2667 bag. Orb last21630 age113, not ready by policy. D12 quest portal28,4 avoid. Map known west shop route and possible unknown east door29,6 in portal room, evaluate safe exploration/short route with actual observations; no blind new door."
+    "New D12 purchased assets paid b LOREM unknown, q blank BUC unknown (source converted from paid amnesia), x enlightenment BUC unknown. Do not write/use until BUC checked (or explicitly justified intrinsic audit), no blind scroll. Need safe BUC D9 altar and second RC; c ink26. Inuvik peaceful attack prompt appeared only because moved into blocked exit, declined and m6 nonattack. Maintain screenshot/AX check if ambiguous. Do not carry unpaid state; all four purchases verified, $155 loose/2667 bag. Orb last21630 age113, not ready by policy. D12 quest portal28,4 avoid. Map known west shop route and possible unknown east door29,6 in portal room, evaluate safe exploration/short route with actual observations; no blind new door.",
+    "G2/G4/G6 T21823: one deliberate fountain dip b uncursed LOREM to obtain usable blank for second RC, not reading unidentified. NetHack 3.6.7 src/fountain.c dipfountain calls water_damage(force TRUE) before random branch; src/trap.c water_damage transforms scroll blank preserving BUC. 50% return if damaged, otherwise 1/30 curse or 4/30 uncurse, 1/30 each demon/nymph/snakes, gush can make pools but never under hero and excludes next-to-door. Bound to ONE dip, full HP153 MR/PR/AC−13/half damage, known escape west, camera and death available; if hostile summoned single-action threat assessment, nymph prevent theft with ranged/escape and water avoid. Check BUC at altar before writing. Decline if immediate surroundings unsafe. Do not dip h, P or Excalibur, no repeated fountain farming. q cursed not use, preserve. Sleep resistance missing, seek opportunistic only. Orb last21630 age193; recharge uncertain until purposeful ≥200, use only with clear current plan."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2401,7 +2404,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, completed Quest and first Gehennom entry, now D15 supply detour succeeded: three blessed full-healing (1 accessible/2 protected), HP153, Bell3, Orb, death wand4. Restore deeper readiness, acquire or plan sleep resistance/Valley trap route, obtain Candelabrum and Book, invocation only after gate. Protect current character and avoid Attempt24 curse/charge failure chain.",
-  "next_action": "D11 to D10 then D9 Loki altar for BUC of q,b,x; avoid prayer on foreign altar. Seek safe hostile elf corpse only if encountered; then return toward Valley when Orb cooldown and kit readiness permit.",
+  "next_action": "Return to known fountain at D9 x29,7, confirm safe surroundings, dip only b unblessed once per verified source, BUC check at altar (if ambiguous) then write additional uncursed RC with c. If not safe, retain h and continue preparation toward Valley. Preserve character/save.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5865,6 +5868,12 @@
       "observed_at": "2026-12-26T08:18:03.554Z",
       "turn": 21803,
       "summary": "D9 arrival, full HP153 Pw19 AC-13 XP14/89308 gold155, no statuses. Black unicorn killed after hostile attacks. Acquired one food ration w."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T08:21:56.192Z",
+      "turn": 21823,
+      "summary": "D9 altar exact T21823 uncursed potion of enlightenment audit: magic/fire/cold/poison/drain protections and all listed active attributes; NO sleep/shock/disintegration, cannot pray. q cursed, b uncursed; x consumed, no other status/HP change."
     }
   ],
   "model_metadata": {
