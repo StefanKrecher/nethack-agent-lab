@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1646,
+  "sequence": 1647,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T07:34:54.018Z",
-  "checkpointed_at": "2026-12-26T07:34:54.018Z",
-  "base_revision": "71e6b661cee323d803ce1da279de15f613642bde",
+  "observed_at": "2026-12-26T07:38:46.658Z",
+  "checkpointed_at": "2026-12-26T07:38:46.658Z",
+  "base_revision": "00e503b895281f0264b8cab20870651ee1084057",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gehennom (Valley of the Dead)",
     "dungeon_level": 30,
     "max_dungeon_level": 30,
-    "turn": 21624,
+    "turn": 21629,
     "x": 9,
     "y": 6
   },
@@ -577,10 +577,10 @@
     {
       "letter": null,
       "identity": "potion of speed",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "notes": "D11 x59,6; T9833 initial burden warning declined, stashed N/P/O, T9835 pickup unburdened. Milky appearance potential ghost, never blind drink. Unknown actual identity/Buc. T10039 stashed for weight. T12084–12096 exact Tyr altar drop and pickup confirmed cursed; restashed after BUC. Identity still unknown; no blind use. T18495 extracted, T18496 blessed remove curse, T18500 exact uncursed restashed. Potion milky type now direct identified speed.",
-      "wear": "stored in bag u"
+      "notes": "D11 x59,6; T9833 initial burden warning declined, stashed N/P/O, T9835 pickup unburdened. Milky appearance potential ghost, never blind drink. Unknown actual identity/Buc. T10039 stashed for weight. T12084–12096 exact Tyr altar drop and pickup confirmed cursed; restashed after BUC. Identity still unknown; no blind use. T18495 extracted, T18496 blessed remove curse, T18500 exact uncursed restashed. Potion milky type now direct identified speed. T21625 both drawn and dropped; T21627 one lost, one became hallucination, converted to water. Do not retain as reserve.",
+      "wear": "polymorphed or shudder loss T21627"
     },
     {
       "letter": null,
@@ -1223,10 +1223,10 @@
     {
       "letter": null,
       "identity": "potion of restore ability",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "stored in bag u",
-      "notes": "D24 35,6 and52,9 T17200/17217 direct pickup, inventory T17218 explicit 2 black potions, type/BUC unknown, no blind quaff. T17341 exact altar pickup. T17459 actual full inventory identify: potion of restore ability, uncursed. Prior hypothesis superseded. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use."
+      "wear": "polymorphed or shudder loss T21627",
+      "notes": "D24 35,6 and52,9 T17200/17217 direct pickup, inventory T17218 explicit 2 black potions, type/BUC unknown, no blind quaff. T17341 exact altar pickup. T17459 actual full inventory identify: potion of restore ability, uncursed. Prior hypothesis superseded. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use. T21625 both drawn and dropped; T21627 one lost, one became hallucination, converted to water. Do not retain as reserve."
     },
     {
       "letter": null,
@@ -1421,10 +1421,10 @@
     {
       "letter": null,
       "identity": "scroll of earth (KERNOD WEL)",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "uncursed",
       "wear": "stored in bag u",
-      "notes": "Actual T18252 exact 2 uncursed labeled KERNOD WEL withdrawn from bag. High-confidence same-run guaranteed Sokoban source placement (soko4-1), no blind testing. Read only on safe nonconfused dry field with hard helm, planned exits and verified hazard geometry; 9 boulders incl self, water fill 90% per boulder. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use."
+      "notes": "Actual T18252 exact 2 uncursed labeled KERNOD WEL withdrawn from bag. High-confidence same-run guaranteed Sokoban source placement (soko4-1), no blind testing. Read only on safe nonconfused dry field with hard helm, planned exits and verified hazard geometry; 9 boulders incl self, water fill 90% per boulder. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use. T21625 one of two withdrawn, T21626 floor drop, T21627 transformed to identify and consumed; one plus separate unknown earth remain bagged."
     },
     {
       "letter": null,
@@ -1618,7 +1618,8 @@
       "buc": "uncursed",
       "quantity": 1,
       "wear": "carried outside bag",
-      "notes": "Actual named wand on Valley dry x66,18 and pickup T21429. BUC/charges unknown, no self-zap or blind use. Potential controlled spare-item polymorph only with version-specific gate and no risk to essential items. T21584–85 direct altar neutral drop/pick, actual uncursed. Charges unknown; no use in temple, potential golem and item destruction."
+      "notes": "Actual named wand on Valley dry x66,18 and pickup T21429. BUC/charges unknown, no self-zap or blind use. Potential controlled spare-item polymorph only with version-specific gate and no risk to essential items. T21584–85 direct altar neutral drop/pick, actual uncursed. Charges unknown; no use in temple, potential golem and item destruction. T21627 one successful controlled down-zap on 3 expendables, exact formal ID after one use (0:4). No additional use planned.",
+      "charges": 4
     },
     {
       "letter": "x",
@@ -1649,11 +1650,19 @@
     },
     {
       "letter": "R",
-      "identity": "lamp (likely magic lamp; not formally identified)",
+      "identity": "magic lamp",
       "buc": "cursed",
       "quantity": 1,
       "wear": "carried, unlit",
-      "notes": "T21578 actual floor lamp7,8; pickup R T21579, secret door8,8 discovered. T21583–84 altar exact black flash and cursed R. Source 3.6.7 objects.c only oil and magic share lamp description; current j is known oil lamp and R sighted clear-eyed 'lamp', strong hypothesis magic but formal ID required. Never rub/equip cursed; if magic lamp with genie, bless first to maximize wish odds. No holy water or water at present. Preserve in inventory/bag, seek safe return to lawful altar and source water."
+      "notes": "T21578 actual floor lamp7,8; pickup R T21579, secret door8,8 discovered. T21583–84 altar exact black flash and cursed R. Source 3.6.7 objects.c only oil and magic share lamp description; current j is known oil lamp and R sighted clear-eyed 'lamp', strong hypothesis magic but formal ID required. Never rub/equip cursed; if magic lamp with genie, bless first to maximize wish odds. No holy water or water at present. Preserve in inventory/bag, seek safe return to lawful altar and source water. T21628 exact formal identify 'R - a cursed magic lamp.' No rub. Bless after uncurse (h1 accessible, protected spare h), one ordinary water x now available to pray over outside Gehennom."
+    },
+    {
+      "letter": "x",
+      "identity": "potion of water",
+      "buc": "uncursed (source conversion)",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "T21627 polypile generated hallucination from one of 2 uncursed potions; actual x from pickup T21628. Source 3.6.7 zap.c preserves BUC and potion.c unicorn horn mixture water resets blessed/cursed/diluted. Exact T21629 dip I into hallucination 'The dark potion clears. x - a potion of water.' Not holy. Preserve for lawful altar prayer."
     }
   ],
   "identified_items": [
@@ -2170,7 +2179,8 @@
     "T21553–71: H ration corrected Hungry despite rotten message, exact 3 remaining; elf zombie24,14 ID by farlook, single sword kill T21555. Avoided human zombie and squeaky board23,14 via x24,15→23,15→22,14. Route west x21,14→20,13→16,13→15,14→11,14→10,13→9,13→8,12. Third variant OFF (actual west route open). Removed n at12,14 and restored Z right exact, Y FA left; no conflict near priestess. Entry message forbidding feeling, G8 pause and source priest.c + actual farlook peaceful priestess of Moloch, no hostility. x7,11 exact identify scroll, picked x, moved altar5,12 after priestess moved; drop/pick exact uncursed x, read gives 2 identifications c marker (0:49), z death wand(0:4), exact full i T21571. Altar x5,12, priestess x4,12 peaceful; visible container/tool glyph x7,8, distant warnings outside walls, no immediate hostile. No prayer/sacrifice.",
     "T21572–85: b2 altar neutral; withdrew blessed G confuse monster/P create monster, dipped each into one uncursed b ordinary water (source potion.c forced water_damage, trap.c preserves BUC), exact two blessed blanks sequential. c marker wrote h blessed RC, Q blessed identify. Actual h2, one stowed in u T21576, h1 accessible +1 protected. Q read identifies N Bell of Opening(0:3) and A blessed teleport(0:1), no more entries. c exact0:26; f/k charge unknown, k now verified uncursed. Temple NE x7,8 floor lamp R found just beside secret door8,8 auto-search revealed; returned altar, black flash, cursed R. Strong magic lamp possibility because j known oil lamp, verify formal ID and bless before rubbing. Actual i T21585 H3, h1, u34, c26, z4, A1, N3, R cursed, all defensive kit intact. Full HP/Pw; priestess peaceful x4,12, n off, Z/Y worn. No current water/healing. Door8,8 unopened.",
     "T21585–21608: complete u menu confirms 34 contents incl 3667z, 3 food rations, 12 uncursed candles, 2 lizards, 2 uncursed earth + one earth unknown BUC, blessed gold detection, blessed RC1, only restore ability/speed potions, two known oil lamps incl blessed backup. No concealed healing/water. x7,8 approached door: fog cloud engulfed and extinguished j; two sword hits killed fog form, rose as vampire lord x6,9, three checked Excal strikes destroyed, min141 HP and no drain. Relit j. Door8,8 untrap no traps, locked, key i unlock, opened T21593. Route x8,8→12,8→13,9→15,9→16,8; source spike pit16,7, initial search/untrap no known traps, swapped Z for C Lev confirmed T21599, crossed with no damage; T21600 actual auto-search 'You find a spiked pit' x16,7. North x16,5 air elemental immediately adjacent, farlook ID, source monst.c lvl8 speed36 AC2 1d10 engulf eyeless. Retreat cannot outrun/no local tele, G2/G8 emergency controlled Excal; three checked hits kill T21603, engulf debris min137, expelled and final blow south, HP regenerated142, no drain/unrelated effects. Relit j, north x16,4→15,3, farlook orc zombie west, one checked kill. x14,3→13,3→12,4→11,5→11,6. Auto-search revealed second door x10,6 (closed; not checked/unlocked yet). HP147/148 Pw32, XP88789, Lev C right, FA Y left, Z carried. Native S/y verified EU Ensslin launcher r [nh367-hdf] T21608, no adjacent monsters or prompts.",
-    "T21608–24 exact restore from EU r version3.6.7-1. Door10,6 untrap none, locked, key unlocked/opened. Route9,6→8,6→7,5→7,4 Lev, x7,3 third hidden door6,3 found and untrap none/locked/key/opened. From door6,3 visual down stair3,3, nearby x5,3 source trap confirmed actual 'You find a sleeping gas trap' T21616. No sleep resistance confirmed, source trap.c only sleep resistance or breathless prevents rnd25 turns; FA/Lev not protection, not crossed. Reversed x7,3 closed door6,3; x7,4 exact 'You float over a spiked pit' T21619. Returned x9,6, closed/locked door10,6 with key. Removed C on dry tile safely, restored Z, one ghost touched 1HP; farlook Mike's ghost NE in wall, two checked Excal blows destroyed, HP full T21624. Isolated corridor closed west6,3 and locked east10,6, no visible immediate foe, warnings behind walls. No descent. Down stair exact mapped."
+    "T21608–24 exact restore from EU r version3.6.7-1. Door10,6 untrap none, locked, key unlocked/opened. Route9,6→8,6→7,5→7,4 Lev, x7,3 third hidden door6,3 found and untrap none/locked/key/opened. From door6,3 visual down stair3,3, nearby x5,3 source trap confirmed actual 'You find a sleeping gas trap' T21616. No sleep resistance confirmed, source trap.c only sleep resistance or breathless prevents rnd25 turns; FA/Lev not protection, not crossed. Reversed x7,3 closed door6,3; x7,4 exact 'You float over a spiked pit' T21619. Returned x9,6, closed/locked door10,6 with key. Removed C on dry tile safely, restored Z, one ghost touched 1HP; farlook Mike's ghost NE in wall, two checked Excal blows destroyed, HP full T21624. Isolated corridor closed west6,3 and locked east10,6, no visible immediate foe, warnings behind walls. No descent. Down stair exact mapped.",
+    "T21625–29 controlled isolated floor experiment: colon empty, exact withdraw b one earth/Q restore ability/q speed, drop three and colon exact, zap k downward T21627 'shuddering vibrations', no golem or HP loss. Stop and inspect; actual floor x9,6 hallucination potion plus identify scroll only, one old potion lost. Actual q/x pickup. Source zap.c poly_obj BUC preserved; q uncursed identify read clear-eyed, R cursed magic lamp formal ID and k(0:4) formal ID. I horn into x hallucination, exact dark potion clears x water. Full HP/Pw, no immediate hostile; east10,6 still locked west6,3 closed. No further poly necessary."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2297,7 +2307,8 @@
     "G8 temple entry warning reassessed: source 3.6.7 priest.c intones noncoaligned 'forbidding feeling' without changing peaceful flag outside Sanctum; live farlook explicit peaceful priestess. n conflict OFF, Y/Z active; source do.c doaltarobj BUC effects independent of alignment. Safe single-step BUC/identify only, no prayer/sacrifice/attack/altar conversion. G4 now confirmed c(0:49) and z(0:4), both fully ID uncursed. Source potion.c H2Opotion_dip uncursed water uses forced water_damage; trap.c scroll to blank preserves BUC, consumes water; inspect exact stack counts and never dip essential RC. Before deeper G7 need healing reserve; inspect known tool glyph x7,8 safely, verify box traps/lock and contents; make spare blessed RC from bagged blessed confuse monster with one uncursed b water, verify c ink and result. Potential additional identify to verify A, f, k, N.",
     "G4 R lamp cursed, likely magic lamp only hypothesis (known oil lamp shown separately). Source objects.c oil/magic shared appearance; do not rub until formal ID and blessed. Need water/holy water and healing supplies. No prayer in Gehennom. Route to earlier lawful altar D15 via controlled Orb level teleport is legitimate (teleport.c level_tele disallows only Amulet/endgame/Sokoban, not generic no-teleport; get_level adapts depth). Current y lastT21418 elapsed167, cooldown uncertain rnz(100); wait useful tasks, do not invoke before ≥200–250 and verify Z worn, no confusion, positive known target only, safe arrival plan. G7 deeper optional transitions remain delayed until healing gap reviewed. No repeated idle turns near threats.",
     "Air elemental source 3.6.7 monst.c LVL8 speed36 AC2, AT_ENGL AD_PHYS 1d10, eyeless, mindless, breathless/nonliving. Camera and death wand ineffective, cannot outrun; if already adjacent and full HP/half physical+6 Excal, checked individual sword strikes expedient emergency response. Actual min137 from148, engulf extinguished j, expelled changed relative direction (attack south after checking), kill3 hits. Relight known lamp only after safe. Fog cloud may vampire lord shapeshift, engulf snuffs lamp, no XP until final vampire killed. Excal drain res remains wielded, no level drain. Verified source spiked pit16,7 avoided with C Lev, discovered from adjacent T21600. C now active; source second pit7,4 and sleep gas5,3 ahead. FA does not guarantee sleep gas immunity; route around or verify exact mechanism. Do not remove C on pit/unsafe terrain, do not invoke Orb with Z off. No advance down stairs without G7 healing/recovery review.",
-    "G7 fail further descent: actual sleep gas trap5,3 on sole access to down3,3, source trap.c case SLP_GAS_TRAP sleep resistance/breathless only; fall_asleep(-rnd(25),TRUE), not disarmable via untrap switch. Lev/FA not immunity. Seek sleep resistance (safe verified fresh corpse, e.g. orange dragon/elven monster with appropriate mechanics) or alternative safe controlled levelport after additional readiness. Do not step currently. G4/G6 controlled local alternative to replenish healing: k uncursed wand of polymorph from T21585, charges not known, source zap.c zap_updown + bhitpile downward floor targets only; poly_obj preserves BUC, shudder chance, very small golem chance. Current x9,6 known dry, full HP, no adjacent foe after exact ghost kill, east door locked and west closed. Before action colon verify truly clear floor; only own low-value bagged uncursed restore ability/speed potions and one known uncursed spare earth scroll (keep other earth, all important items in inventory/BoH) may be extracted and dropped individually. One checked downward zap with k only, never self/pile with critical items, verify actual contents, shudder/golem or new threat stops. Beneficial opportunities healing/water/identify/blank; do not assume any. If nothing happens treat k unconfirmed and do not wrest. This is cheaper than immediate long detour and does not threaten core kit; if fails, resupply via Orb, lastT21418 elapsed206, positive D15 or other mapped safe target with Z and no confusion. No premature repeat."
+    "G7 fail further descent: actual sleep gas trap5,3 on sole access to down3,3, source trap.c case SLP_GAS_TRAP sleep resistance/breathless only; fall_asleep(-rnd(25),TRUE), not disarmable via untrap switch. Lev/FA not immunity. Seek sleep resistance (safe verified fresh corpse, e.g. orange dragon/elven monster with appropriate mechanics) or alternative safe controlled levelport after additional readiness. Do not step currently. G4/G6 controlled local alternative to replenish healing: k uncursed wand of polymorph from T21585, charges not known, source zap.c zap_updown + bhitpile downward floor targets only; poly_obj preserves BUC, shudder chance, very small golem chance. Current x9,6 known dry, full HP, no adjacent foe after exact ghost kill, east door locked and west closed. Before action colon verify truly clear floor; only own low-value bagged uncursed restore ability/speed potions and one known uncursed spare earth scroll (keep other earth, all important items in inventory/BoH) may be extracted and dropped individually. One checked downward zap with k only, never self/pile with critical items, verify actual contents, shudder/golem or new threat stops. Beneficial opportunities healing/water/identify/blank; do not assume any. If nothing happens treat k unconfirmed and do not wrest. This is cheaper than immediate long detour and does not threaten core kit; if fails, resupply via Orb, lastT21418 elapsed206, positive D15 or other mapped safe target with Z and no confusion. No premature repeat.",
+    "G3 strategic resupply detour now preferred after successful poly yielded confirmed magic lamp and water. At x9,6 isolated full HP148/Pw32, Y FA left/Z TC right verified, no confusion/Amulet, no nearby visible foe, a+6/MR/reflection/Orb half/PR/FR/CR and very fast, z4/A1 conditional and one h open + protected backup. Source teleport.c level_tele accepts positive depth from Gehennom (not blocked by ordinary no-teleport), source rnd.c rnz(100) distribution uncertain, elapsed211 since T21418; under safe conditions bounded one invoke now (previous successful T21418 elapsed214), no repeat if cooldown fail. Destination D15 positive known safe lawful altar x10,4, up12,4, east room door13,5 known locked at T21091, current arrival random; use settled observation and local Ctrl+t with Z/Pw32 to verified dry altar/up if necessary, not blindly. R cursed magic lamp exact (do not rub cursed), x ordinary water source, plan holy water via one lawful prayer after checking current safety and inferred prayer timeout (last successful T20305, elapsed1324+, piety/luck positive, no later prayer). If holy water confirmed, read h blessed RC clear-eyed (source clears all exposed cursed including R/g) only on safe tile and ensure bag spare; dip R into known holy water and verify blessed, then safe rub once at a time; wielding lamp replaces Excal, restore immediately on outcome. Wish capability gap healing/sleep resistance; evaluate exact wish syntax. Do not claim wish until actual prompt. No actual healing yet, no ascension."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2331,7 +2342,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, Quest completed, first Attempt25 Gehennom entry verified. Obtain Candelabrum of Invocation and Book of the Dead, plan return logistics and strengthen emergency reserves before invocation. Preserve current character and avoid Attempt24 curse/charge failure chain.",
-  "next_action": "x9,6 Valley closed/locked corridor, full HP148/Pw32, Y/Z active, C/n off. G8 after ghost kill no immediate threat. Verify colon empty dry floor, if safe extract ONLY bagged uncursed restore ability/speed potions and 1 of 2 uncursed earth (leave another and unknown earth), drop exact items; controlled k uncursed downward zap once (source zap.c bhitpile) to seek healing/water/blank or identify. Verify result and stop on shudder/monster/unsafe changes. Otherwise controlled Orb positive D15 for resupply, Z on, cooldown elapsed206 now, plan with known maps and no assumed safe arrival. Before return to deeper Valley acquire sleep resistance or other verified alternate along x5,3 sleep trap. R cursed likely magic lamp: formal ID and bless, no rub until safe BUC. No prayer here.",
+  "next_action": "Full HP148/Pw32 x9,6 Valley isolated, no status Y left/Z right. R exact cursed magic lamp, x1 ordinary water, k0:4, z0:4, h1 accessible +1 bag. G3 one bounded Orb level teleport positive D15 (last T21418 elapsed211, cooldown unknown, no repeat if ignored). Verify exact prompt and target positive 15, fresh arrival before further turn; D15 lawful Tyr altar x10,4 known up12,4/east door13,5 previously locked, use local controlled teleport only if safe actual route or needed. Bless x with safe prayer on Tyr altar after checking eligibility and surrounding; h blessed RC to uncurse R then dip into verified holy water. Only rub blessed magic lamp in isolated safe tile, #rub wields lamp; restore Excal on completion. Prioritize healing and sleep resistance before deeper descent (known Valley sleep gas5,3). If prayer/Orb fail, preserve and plan alternatives. No gameplay action beyond current T21629 yet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5723,6 +5734,12 @@
       "observed_at": "2026-12-26T07:34:54.018Z",
       "turn": 21624,
       "summary": "Third locked hidden door6,3 opened; down3,3 visible, x5,3 sleeping gas actual search. Avoided trap per gate, confirmed second spiked pit7,4 crossed Lev and returned, closed west6,3 and locked east10,6. C removed dry and Z restored. Mike's ghost NE farlook, two checked hits destroyed, full HP148. Controlled alternate resupply test plan recorded; no input beyond observations yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T07:38:46.658Z",
+      "turn": 21629,
+      "summary": "Controlled k downward on only three confirmed expendable noncursed objects yielded one shudder loss, potion hallucination and scroll identify. q identify read clear-eyed, exact R cursed magic lamp, k wand polymorph(0:4). I dipped into x hallucination produced actual x potion water. Full HP, no status or golem. Prepare a single source-supported levelport detour and safe blessing prior to rubbing."
     }
   ],
   "model_metadata": {
