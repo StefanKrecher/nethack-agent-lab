@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1643,
+  "sequence": 1644,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T07:13:08.817Z",
-  "checkpointed_at": "2026-12-26T07:13:08.817Z",
-  "base_revision": "a5f323197a9c6b307cda09e6b64e34926905f207",
+  "observed_at": "2026-12-26T07:20:03.679Z",
+  "checkpointed_at": "2026-12-26T07:20:03.679Z",
+  "base_revision": "fccbc18bda4c40cd10f262e9a4e03ce580bae674",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gehennom (Valley of the Dead)",
     "dungeon_level": 30,
     "max_dungeon_level": 30,
-    "turn": 21571,
+    "turn": 21585,
     "x": 5,
     "y": 12
   },
@@ -290,8 +290,8 @@
       "identity": "wand of teleportation",
       "quantity": 1,
       "buc": "blessed",
-      "notes": "Exact native pickup T20844 from dead isolated fire giant loot x69,8; earlier another giant self-zapped iron wand moved, later explicit 'picks up a wand of teleportation'. BUC and charge count unknown; prior monster use may have exhausted it. Do not rely before source-verified safe BUC/charge test on dry safe tile, with Z active, actual target and aftermath. Old letter A reused. T20848 dipped A into f holy water, exact light blue aura => blessed from uncursed. T20889 blessed A zap NW from70,9 at boulder68,7 (source zap.c bhito rloco), actual boulder disappeared, corpses/loot relocated, > visible, no damage: one confirmed effective charge consumed, remaining unknown. No self-zap yet, known source tele() with Z control; preserve for emergency or identify; cannot assume remaining charge. T20948–49 actual self-zap via period direction, explicit controlled target prompt, cursor verified dry floor44,4 and arrival, Pw32 unchanged. Second actual effective charge used overall; remaining UNKNOWN. Actual T20951 i blessed A present, no exact charges. Proven independent self teleport function while charges last, but no guarantee remaining. T20995–96 third actual effective zap, self tele target69,14 near Surtur on Goal up67,14, Pw32 unchanged. Remaining charge UNKNOWN, no further reserve assumption. T21118 actual fourth effective charge, z A west from D16 x25 on known corridor, farlook incubus x19 (had drank speed); glyph disappeared, no hit/gear loss. Remaining unknown; no reliance upon charge.",
-      "charges": null,
+      "notes": "Exact native pickup T20844 from dead isolated fire giant loot x69,8; earlier another giant self-zapped iron wand moved, later explicit 'picks up a wand of teleportation'. BUC and charge count unknown; prior monster use may have exhausted it. Do not rely before source-verified safe BUC/charge test on dry safe tile, with Z active, actual target and aftermath. Old letter A reused. T20848 dipped A into f holy water, exact light blue aura => blessed from uncursed. T20889 blessed A zap NW from70,9 at boulder68,7 (source zap.c bhito rloco), actual boulder disappeared, corpses/loot relocated, > visible, no damage: one confirmed effective charge consumed, remaining unknown. No self-zap yet, known source tele() with Z control; preserve for emergency or identify; cannot assume remaining charge. T20948–49 actual self-zap via period direction, explicit controlled target prompt, cursor verified dry floor44,4 and arrival, Pw32 unchanged. Second actual effective charge used overall; remaining UNKNOWN. Actual T20951 i blessed A present, no exact charges. Proven independent self teleport function while charges last, but no guarantee remaining. T20995–96 third actual effective zap, self tele target69,14 near Surtur on Goal up67,14, Pw32 unchanged. Remaining charge UNKNOWN, no further reserve assumption. T21118 actual fourth effective charge, z A west from D16 x25 on known corridor, farlook incubus x19 (had drank speed); glyph disappeared, no hit/gear loss. Remaining unknown; no reliance upon charge. T21575 formal ID exact blessed (0:1), no local teleport on Valley, preserve.",
+      "charges": 1,
       "wear": "carried"
     },
     {
@@ -519,12 +519,12 @@
     },
     {
       "letter": "N",
-      "identity": "Bell of Opening (silver bell)",
+      "identity": "Bell of Opening",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "Actual direct pickup silver bell N from Lord Surtur's corpse T20999–21001; exact i N silver bell. Source 3.6.7 makemon.c MS_NEMESIS mongets BELL_OF_OPENING, objects.c unique appearance silver bell; identity confirmed by provenance/appearance, BUC/charges unknown not directly ID. Do not ring or recharge until invocation readiness. T21092 altar drop no flash and pickup exact N uncursed silver bell. Charges unknown, no ringing.",
+      "notes": "Actual direct pickup silver bell N from Lord Surtur's corpse T20999–21001; exact i N silver bell. Source 3.6.7 makemon.c MS_NEMESIS mongets BELL_OF_OPENING, objects.c unique appearance silver bell; identity confirmed by provenance/appearance, BUC/charges unknown not directly ID. Do not ring or recharge until invocation readiness. T21092 altar drop no flash and pickup exact N uncursed silver bell. Charges unknown, no ringing. T21575 formal identify the Bell of Opening(0:3), uncursed.",
       "wear": "carried outside bag",
-      "charges": null
+      "charges": 3
     },
     {
       "letter": null,
@@ -1126,10 +1126,10 @@
     {
       "letter": null,
       "identity": "scroll of create monster",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "blessed",
-      "wear": "stored in bag u",
-      "notes": "T15204 picked from golden naga corpse pile x22,12, unknown identity. T15217 Tyr altar amber flash, T15218 exact blessed scroll. Do not blind read, seek price ID. D12 Inuvik exact sale offer100 T15311 (declined; retrieved T15312 exact blessed no unpaid). Base200 likely via normal 1/2, includes create monster/taming/amnesia/earth; confirmed KIRJE earth excludes if current appearance known different. Do not blind read due amnesia etc. T15783–15798 Lucrezia quote 75 total (3/8 rate; quantity 1), base 200, declined and exact recovered. Type remains unknown. T16059 visible Mordor orc read this exact label, followed by Call prompt (declined). Source 3.6.7 muse.c MUSE_SCR_CREATE_MONSTER explicitly calls when no summoned monster visible and label unknown; base200 fits and known earth is different. Strong create monster hypothesis, not formally identified; don't read until safe planned use/verification. T17459 actual full inventory identify: scroll of create monster, blessed. Prior hypothesis superseded. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use."
+      "wear": "converted to blessed identify, consumed",
+      "notes": "T15204 picked from golden naga corpse pile x22,12, unknown identity. T15217 Tyr altar amber flash, T15218 exact blessed scroll. Do not blind read, seek price ID. D12 Inuvik exact sale offer100 T15311 (declined; retrieved T15312 exact blessed no unpaid). Base200 likely via normal 1/2, includes create monster/taming/amnesia/earth; confirmed KIRJE earth excludes if current appearance known different. Do not blind read due amnesia etc. T15783–15798 Lucrezia quote 75 total (3/8 rate; quantity 1), base 200, declined and exact recovered. Type remains unknown. T16059 visible Mordor orc read this exact label, followed by Call prompt (declined). Source 3.6.7 muse.c MUSE_SCR_CREATE_MONSTER explicitly calls when no summoned monster visible and label unknown; base200 fits and known earth is different. Strong create monster hypothesis, not formally identified; don't read until safe planned use/verification. T17459 actual full inventory identify: scroll of create monster, blessed. Prior hypothesis superseded. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use. T21573 P blessed withdrawn, dip fade, P blessed blank, c wrote Q blessed identify, read T21575."
     },
     {
       "letter": "K",
@@ -1449,7 +1449,7 @@
       "buc": "blessed",
       "quantity": 1,
       "wear": "carried outside bag",
-      "notes": "T18494 wrote two using blessed V marker and two uncursed J blanks, actual inventory 2 blessed scrolls of remove curse. Reserve for nonconfused urgent curse recovery, do not squander; protect against failure chain Attempt24. T18496 one read nonconfused on all exposed cursed gear, exact helpful message, remaining A1 blessed. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use. T21098 extracted from u, exact h blessed remove curse, emergency access."
+      "notes": "T18494 wrote two using blessed V marker and two uncursed J blanks, actual inventory 2 blessed scrolls of remove curse. Reserve for nonconfused urgent curse recovery, do not squander; protect against failure chain Attempt24. T18496 one read nonconfused on all exposed cursed gear, exact helpful message, remaining A1 blessed. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use. T21098 extracted from u, exact h blessed remove curse, emergency access. T21574 c marker wrote second blessed RC using G blessed blank. Actual h2 then one stowed T21576 explicit; h1 outside, one bag reserve."
     },
     {
       "letter": "l",
@@ -1488,10 +1488,10 @@
     {
       "letter": null,
       "identity": "scroll of confuse monster",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "blessed",
-      "wear": "stored in bag u",
-      "notes": "T18853 picked D28 x27,4. Do not read blindly. T19452 actual amber flash on Tyr altar and exact pickup blessed; identity unknown, do not read blindly. T19544 direct complete identify and inventory exact scroll of confuse monster, blessed, letter f; not worn unless explicit. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use."
+      "wear": "converted to blessed remove curse",
+      "notes": "T18853 picked D28 x27,4. Do not read blindly. T19452 actual amber flash on Tyr altar and exact pickup blessed; identity unknown, do not read blindly. T19544 direct complete identify and inventory exact scroll of confuse monster, blessed, letter f; not worn unless explicit. T19548 exact put into u to prevent fire trap damage. Recover actual letter before use. T21573 exact G withdrawn, water dip fade, G blessed blank, c wrote blessed RC."
     },
     {
       "letter": "b",
@@ -1597,9 +1597,9 @@
       "identity": "potion of water",
       "enchantment": null,
       "buc": "uncursed (source conversion)",
-      "quantity": 2,
-      "wear": "carried outside bag",
-      "notes": "T21095–96 actual horn dip into known uncursed confusion/hallucination, both clear and merged exact i b 2 potions of water. Source 3.6.7 potion.c mixtype. No holy water yet."
+      "quantity": 0,
+      "wear": "consumed blanking scrolls",
+      "notes": "T21095–96 actual horn dip into known uncursed confusion/hallucination, both clear and merged exact i b 2 potions of water. Source 3.6.7 potion.c mixtype. No holy water yet. T21572 altar direct uncursed b2; T21573/74 consumed both on blessed confuse/create scrolls transformed to blessed blanks."
     },
     {
       "letter": "c",
@@ -1608,17 +1608,17 @@
       "buc": "uncursed (fully identified)",
       "quantity": 1,
       "wear": "carried outside bag",
-      "notes": "Actual floor pickup Valley x65,12 T21420, separate from V blessed marker(1:6). BUC and charge unknown. Do not write until BUC/effect and paper verified; seek altar and safe blank scrolls. T21571 uncursed identify x from temple, formal ID exact (0:49), no cursed label; ink available, no recharge used.",
-      "charges": 49
+      "notes": "Actual floor pickup Valley x65,12 T21420, separate from V blessed marker(1:6). BUC and charge unknown. Do not write until BUC/effect and paper verified; seek altar and safe blank scrolls. T21571 uncursed identify x from temple, formal ID exact (0:49), no cursed label; ink available, no recharge used. T21574 wrote blessed RC (49→38), T21575 blessed identify (38→26), exact i T21585 0:26.",
+      "charges": 26
     },
     {
       "letter": "k",
       "identity": "wand of polymorph",
       "enchantment": null,
-      "buc": "unknown",
+      "buc": "uncursed",
       "quantity": 1,
       "wear": "carried outside bag",
-      "notes": "Actual named wand on Valley dry x66,18 and pickup T21429. BUC/charges unknown, no self-zap or blind use. Potential controlled spare-item polymorph only with version-specific gate and no risk to essential items."
+      "notes": "Actual named wand on Valley dry x66,18 and pickup T21429. BUC/charges unknown, no self-zap or blind use. Potential controlled spare-item polymorph only with version-specific gate and no risk to essential items. T21584–85 direct altar neutral drop/pick, actual uncursed. Charges unknown; no use in temple, potential golem and item destruction."
     },
     {
       "letter": "x",
@@ -1638,6 +1638,22 @@
       "wear": "carried outside bag",
       "notes": "Actual bone devil zapped crystal wand death ray T21507, killed vampire bat; ray missed hero. Killed west bone devil in 3 checked strikes T21511, selective pickup z at60,3 T21512. BUC/remaining charges unknown, one monster use confirmed. Actual i T21526. Source 3.6.7 zap.c ZT_DEATH demons, nonliving, vampshifters, MR immune; do NOT use on those or on self. Preserve for useful living target (e.g. Wizard only verified applicability later), verify BUC/charges and target. T21571 formal ID exact (0:4), no cursed label. Fully operational against eligible susceptible target; no use in Valley; no self-zap, avoid ricochet and immunity.",
       "charges": 4
+    },
+    {
+      "letter": null,
+      "identity": "scroll of remove curse",
+      "buc": "blessed",
+      "quantity": 1,
+      "wear": "stored in u blessed bag of holding",
+      "notes": "T21574 c magic marker generated second blessed RC from G blessed blank; T21576 actual single scroll stored in bag; h one remains open. Retrieve by actual menu, never assume letter."
+    },
+    {
+      "letter": "R",
+      "identity": "lamp (likely magic lamp; not formally identified)",
+      "buc": "cursed",
+      "quantity": 1,
+      "wear": "carried, unlit",
+      "notes": "T21578 actual floor lamp7,8; pickup R T21579, secret door8,8 discovered. T21583–84 altar exact black flash and cursed R. Source 3.6.7 objects.c only oil and magic share lamp description; current j is known oil lamp and R sighted clear-eyed 'lamp', strong hypothesis magic but formal ID required. Never rub/equip cursed; if magic lamp with genie, bless first to maximize wish odds. No holy water or water at present. Preserve in inventory/bag, seek safe return to lawful altar and source water."
     }
   ],
   "identified_items": [
@@ -2151,7 +2167,8 @@
     "Valley north loop T21486–21526: x46,8 east to55,8→56,7 bone devil cursed crossbow, camera blinded, f sleep two rays missed; second bone devil, one gain level rose through ceiling; n right restored, Y retained, advanced x57..62,7→63,6→64,5→63,4→62,3. Known dart trap62,3 triggered, missed (PR/AC); remember avoidance if possible. New bone devil west zapped crystal death wand, killed bat; hero missed. f third ray hit, sleep effect uncertain. Two adjacent demons, conflict; moved61,3, three sword hits killed western bone devil, pickup z death wand60,3. Adjacent invisible lich x59,3 cast rndcurse, four checked sword hits killed; q blessed full healing and ruby potion x shattered by cold despite CR. Another bone devil summoned; disengaged west x59,3→58,3→57,3→56,4→55,5 (magic whistle left)→52,5 (wraith two hits killed); conflict observed demons fight each other, second blocking bone devil x51,5 killed three hits, no prolonged chase. Orc mummy one hit, gnome zombie one kill. North x50,3→49→48→47→46,3; anti-magic field45,3 discovered adjacent west, Z44,3 and far bats. HP recovered148, full Pw32. No further movement; exact inventory restored knowledge.",
     "T21526–21535: anti-magic field45,3 exact farlook, unavoidable east-west narrow portion, source trap.c MR+Orb max2d4, actual HP148→144 (no power/status loss). Elf zombie killed, conflict caused undead fights and kills. At x44,3 a vampire shapeshifter killed in one sword hit. Moved x43,3→42,3→41,3, giant zombie hit twice min142, regenerated. At40,3 killed vampire bat but it immediately rose as vampire (no XP until actual form destroyed); three checked sword hits destroyed vampire, HP restored148. Continued west x39→38,3, conflict giant zombie killed remaining bat, & eastern x46,3 and Z41,4 distant, none adjacent. Source variant second not yet resolved; x38,3 western room, next evaluate actual west/north route versus south at37..39,y5. Native S/y verified exact same EU Ensslin launcher r [nh367-hdf] after safe save T21535. n conflict remains right, Y left, Z carried (restore before Orb and near peaceful priest/G).",
     "T21539–52: variant2 OFF (x31,5 actual wall). At x33,10 a magic trap triggered blind/deaf and spawned killer bees, lemures, elf-lords. Applied verified I horn; both statuses clear, min147 HP, conflict dispersed swarm into peer attacks. With single checked sword actions killed five lemures; exited trap and moved southwest/west to x27,14 T21552. No adjacent higher threat; visible Z24,14 three west, i28,15 one SE. Others blocked by bends/walls behind; hungry. Browser accessibility reset recovered exact same terminal after control/CP/CI reread, no replay. Next route not yet verified beyond x24.",
-    "T21553–71: H ration corrected Hungry despite rotten message, exact 3 remaining; elf zombie24,14 ID by farlook, single sword kill T21555. Avoided human zombie and squeaky board23,14 via x24,15→23,15→22,14. Route west x21,14→20,13→16,13→15,14→11,14→10,13→9,13→8,12. Third variant OFF (actual west route open). Removed n at12,14 and restored Z right exact, Y FA left; no conflict near priestess. Entry message forbidding feeling, G8 pause and source priest.c + actual farlook peaceful priestess of Moloch, no hostility. x7,11 exact identify scroll, picked x, moved altar5,12 after priestess moved; drop/pick exact uncursed x, read gives 2 identifications c marker (0:49), z death wand(0:4), exact full i T21571. Altar x5,12, priestess x4,12 peaceful; visible container/tool glyph x7,8, distant warnings outside walls, no immediate hostile. No prayer/sacrifice."
+    "T21553–71: H ration corrected Hungry despite rotten message, exact 3 remaining; elf zombie24,14 ID by farlook, single sword kill T21555. Avoided human zombie and squeaky board23,14 via x24,15→23,15→22,14. Route west x21,14→20,13→16,13→15,14→11,14→10,13→9,13→8,12. Third variant OFF (actual west route open). Removed n at12,14 and restored Z right exact, Y FA left; no conflict near priestess. Entry message forbidding feeling, G8 pause and source priest.c + actual farlook peaceful priestess of Moloch, no hostility. x7,11 exact identify scroll, picked x, moved altar5,12 after priestess moved; drop/pick exact uncursed x, read gives 2 identifications c marker (0:49), z death wand(0:4), exact full i T21571. Altar x5,12, priestess x4,12 peaceful; visible container/tool glyph x7,8, distant warnings outside walls, no immediate hostile. No prayer/sacrifice.",
+    "T21572–85: b2 altar neutral; withdrew blessed G confuse monster/P create monster, dipped each into one uncursed b ordinary water (source potion.c forced water_damage, trap.c preserves BUC), exact two blessed blanks sequential. c marker wrote h blessed RC, Q blessed identify. Actual h2, one stowed in u T21576, h1 accessible +1 protected. Q read identifies N Bell of Opening(0:3) and A blessed teleport(0:1), no more entries. c exact0:26; f/k charge unknown, k now verified uncursed. Temple NE x7,8 floor lamp R found just beside secret door8,8 auto-search revealed; returned altar, black flash, cursed R. Strong magic lamp possibility because j known oil lamp, verify formal ID and bless before rubbing. Actual i T21585 H3, h1, u34, c26, z4, A1, N3, R cursed, all defensive kit intact. Full HP/Pw; priestess peaceful x4,12, n off, Z/Y worn. No current water/healing. Door8,8 unopened."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2275,7 +2292,8 @@
     "CRITICAL LEARNING T21513 invisible lich AD_COLD shattered sole q blessed full healing and x ruby despite intrinsic cold resistance. Source 3.6.7 mhitu.c AD_COLD damage negated but if monster lvl>rn2(20) destroy_item(POTION_CLASS,AD_COLD). Resistances do not protect exposed inventory; once additional healing found, bag backup/primary when entering cold/fire/shock melee and extract only for use on protected tile; maintain accessible emergency response without assuming an exposed item survives. q lost; G7 further major transitions FAIL until resource-gap review/alternate capabilities. Lich curse exact rndcurse (mcastu.c MGC_CURSE_ITEMS), g cursed, core kit/h RC intact T21526. Do not spend final h for nonworn g; restore Z when safe, BUC checks at altar. Death wand z unknown charges/BUC, source immune demons/undead/vampshifters/MR (zap.c), no use here. Bone devil summon observed; avoid unnecessary melee, conflict caused peer battles and disengagement. New trap anti-magic x45,3 west adjacent, source trap.c MR + half damage 2d4 actual max8 (not cumulative), no floor bypass observed, HP148; only bounded crossing if actual route confirmed and no overwhelming adjacent foe, no Lev benefit. Record following effects. Nearby Z44,3 and B41; n conflict right active, Y active.",
     "Native save T21535 in dry northern corridor x38,3 full HP148/Pw32, no adjacent foe. Giant zombie last41,4 dist3 and bone devil46,3 dist8 to east, west older unidentified warnings. n conflict right active, Y FA left; no local teleport on Valley, Z carried uncursed, restore before Orb or leaving/near peaceful. Actual antimag field45,3 cost4 HP (source max8 MR+Orb); do not retraverse unnecessarily. Vampire bat kill may immediately rise as vampire; exact second final kill after three hits, no level drain while Excal held. q lost; prioritize healing and curse reserve before deeper optional descent. Actual source alternate map variant2 not yet confirmed, take observed dry route.",
     "G8 interruption: attempted west movement blocked by review due Hungry and surrounding group; no input executed, T21552 unchanged. G0 PASS settled same Ensslin D30; G5 FAIL unattended rest; G2/G8: immediate hunger correction is lower risk than approaching unknown zombie. Full HP148, AC−13, FA, poison resistance, half physical, very fast; single adjacent slow lemure i28,15 with weak claw, last missed; conflict on, Z24,14 distant, no visible immediate high-damage target. Apply only known uncursed C-ration H, short food action, recheck after each prompt/result, stop on adverse change; other safer option clear adjacent lemure first if it approaches. No blind onward movement until hunger normal and route/threat reassessed. Magic trap exact observed x33,10 avoid on return.",
-    "G8 temple entry warning reassessed: source 3.6.7 priest.c intones noncoaligned 'forbidding feeling' without changing peaceful flag outside Sanctum; live farlook explicit peaceful priestess. n conflict OFF, Y/Z active; source do.c doaltarobj BUC effects independent of alignment. Safe single-step BUC/identify only, no prayer/sacrifice/attack/altar conversion. G4 now confirmed c(0:49) and z(0:4), both fully ID uncursed. Source potion.c H2Opotion_dip uncursed water uses forced water_damage; trap.c scroll to blank preserves BUC, consumes water; inspect exact stack counts and never dip essential RC. Before deeper G7 need healing reserve; inspect known tool glyph x7,8 safely, verify box traps/lock and contents; make spare blessed RC from bagged blessed confuse monster with one uncursed b water, verify c ink and result. Potential additional identify to verify A, f, k, N."
+    "G8 temple entry warning reassessed: source 3.6.7 priest.c intones noncoaligned 'forbidding feeling' without changing peaceful flag outside Sanctum; live farlook explicit peaceful priestess. n conflict OFF, Y/Z active; source do.c doaltarobj BUC effects independent of alignment. Safe single-step BUC/identify only, no prayer/sacrifice/attack/altar conversion. G4 now confirmed c(0:49) and z(0:4), both fully ID uncursed. Source potion.c H2Opotion_dip uncursed water uses forced water_damage; trap.c scroll to blank preserves BUC, consumes water; inspect exact stack counts and never dip essential RC. Before deeper G7 need healing reserve; inspect known tool glyph x7,8 safely, verify box traps/lock and contents; make spare blessed RC from bagged blessed confuse monster with one uncursed b water, verify c ink and result. Potential additional identify to verify A, f, k, N.",
+    "G4 R lamp cursed, likely magic lamp only hypothesis (known oil lamp shown separately). Source objects.c oil/magic shared appearance; do not rub until formal ID and blessed. Need water/holy water and healing supplies. No prayer in Gehennom. Route to earlier lawful altar D15 via controlled Orb level teleport is legitimate (teleport.c level_tele disallows only Amulet/endgame/Sokoban, not generic no-teleport; get_level adapts depth). Current y lastT21418 elapsed167, cooldown uncertain rnz(100); wait useful tasks, do not invoke before ≥200–250 and verify Z worn, no confusion, positive known target only, safe arrival plan. G7 deeper optional transitions remain delayed until healing gap reviewed. No repeated idle turns near threats."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2309,7 +2327,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, Quest completed, first Attempt25 Gehennom entry verified. Obtain Candelabrum of Invocation and Book of the Dead, plan return logistics and strengthen emergency reserves before invocation. Preserve current character and avoid Attempt24 curse/charge failure chain.",
-  "next_action": "At Moloch altar5,12 clear-eyed HP148/Pw32, Y/Z worn, n off; priestess x4,12 peaceful verified, no immediate hostiles. BUC-check b water/k wand as needed; inspect x7,8 tool/container for healing; extract low-value blessed confuse monster from u then dip in confirmed uncursed b water (not h RC), use identified c marker(0:49) on confirmed blank to write blessed remove curse backup. Consider second blank from low-value scroll to write identify, confirm needs; do not use death wand z(0:4) against undead/demons/MR. Keep safe and replenish healing; no major transition until gate review.",
+  "next_action": "Temple5,12 HP148/Pw32, Y FA left/Z TC right, n off, priest peaceful; h1 accessible +1 blessed RC bagged, c26, z4, A1, N3, k uncursed unverified charges, R cursed lamp likely magic (formal ID required), no water or healing. Prioritize a safe upper-level replenishment detour using Orb only when cooldown reasonably elapsed >=200–250 (last21418) and verified route/target; D15 lawful altar and D12 store previously mapped, investigate water and healing inventory/shops, bless R then identify/rub if valid. Do not descend deeper without review. If useful, map west secret-door route x8,8→x10,6→x6,3 with key; hostile warnings east, no conflict near priest; never cross unsafe gate. Preserve character.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5683,6 +5701,12 @@
       "observed_at": "2026-12-26T07:13:08.817Z",
       "turn": 21571,
       "summary": "H ration consumed T21553 normal hunger, no damage. West route verified, third variant OFF, n removed/Z worn before peaceful Moloch priestess (actual farlook). Temple x7,11 scroll identify picked, altar uncursed, read gave exact c magic marker(0:49) and z wand death(0:4), i confirmed both and H3/Y/Z/n off. HP/Pw full, altar5,12, no immediate hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T07:20:03.679Z",
+      "turn": 21585,
+      "summary": "At Moloch altar converted two blessed low-value scrolls via two confirmed uncursed waters to blessed blank paper; c wrote RC and identify. h2 verified, one stored; Q ID N Bell(0:3), A blessed tele(0:1). Exact i c(0:26), z(0:4), H3, h1 + bag reserve, u34. Temple lamp R x7,8 found, secret door8,8 revealed automatically; altar confirmed R cursed (not rubbed), k uncursed. HP148/Pw32 normal."
     }
   ],
   "model_metadata": {
