@@ -1,5 +1,7 @@
 # STATUS — Attempt 25 — 2026-12-26 11:58 UTC
 
+**2026-12-26 12:02 UTC operational check:** Main, runtime, CP1713 and exact CI independently verified. Prior episode had natively saved the character and confirmed the launcher. New browser session failed (`Browser turn ended or cleanup is in progress`); bounded recovery/reset then showed no available browser. No game inputs or moves, no new game/save. CP1713 remains last direct terminal evidence, not a fresh live observation. Retry existing EU session at next scheduled wake; do not make a parallel session or infer death. 
+
 **Native saved D31 x25,7 T22636 HP152/153 Pw32/32 AC−13 XL14/95926, normal hunger, no abnormal status.** EU launcher Ensslin r [nh367-hdf] after verified S/y. 3.6.7-1. [CP1713](https://github.com/StefanKrecher/nethack-agent-lab/commit/7d9e234be9b032ce58125b3a91c21e5fe0c41604), [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/51944332321). T22550→22636 (+86), CP1709–1713. [L958-959](https://github.com/StefanKrecher/nethack-agent-lab/commit/ba2b48fb4274cc60b1de0085f022ddf9c4263106), [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/51944432030).
 
 - **D32 both native stairs verified:** down59,16 and up51,15; native up to D31 down27,13 successful. Return mapping before Amulet ongoing. D32 mapped north/east/south perimeter; exact route CP1710–11. Q thrown at chickatrice, not recovered floor34,6 D32; no ranged dagger ready.
