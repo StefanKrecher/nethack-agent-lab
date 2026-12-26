@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1744,
+  "sequence": 1745,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T15:14:59.729Z",
-  "checkpointed_at": "2026-12-26T15:14:59.729Z",
-  "base_revision": "c392fb0db37b04b6f8b92a6ef7c60f91a1bb91c3",
+  "observed_at": "2026-12-26T15:19:03.680Z",
+  "checkpointed_at": "2026-12-26T15:19:03.680Z",
+  "base_revision": "f340887b88428baa9dedac9837e2b04730617b27",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 34,
     "max_dungeon_level": 34,
-    "turn": 23602,
+    "turn": 23620,
     "x": 37,
-    "y": 4
+    "y": 10
   },
   "stats": {
     "hp": 153,
     "hp_max": 153,
-    "power": 8,
+    "power": 10,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -2384,7 +2384,8 @@
     "D33 native stair-to-stair physically verified in both directions: DOWN(44,4)→44,5→44,6→43,6 (2 black gems)→42,6→42,5→42,4→36,4→36,6→34,6→34,10 UP. No traps on route. Descended native DOWN T23394 to D34 native UP(2,16), HP153 AC-13. D34 down still unknown.",
     "D34 west-to-east explored corridor at T23491. UP2,16→2,14→4,14→4,16→6,16→6,20→8,20→8,16→10,16→10,12→4,12→4,6→6,6→6,5→7,4 diagonally past boulder6,4→14,4 (known floor 9–14 via controlled TP)→14,10→16,10→16,8→22,8→22,10→24,10→24,11→25,12 diagonal past boulder24,12→28,12→28,11→29,10→30,11→31,12→35,12→36,13→35,14 past boulder36,14→31,14→30,15→29,16→28,17→29,18; TP to36,16 (mapped corridor via 34,18→34,16, not yet walked). Then36,19→37,20→38,19→38,16→43,16→44,17→43,18 via verified TC→42,19→43,20→47,20→46,19→47,18→49,18→50,17→50,16→52,16. Native DOWN still unknown. NW x4,4, SW x2,20, x7,14, x32,16 dead ends. Need verify two skipped connecting path segments before Amulet; native UP already verified.",
     "D34 southeast route x52,16→52,15→53,14→59,14→60,15→60,19→61–66,20 (TC but later walked reverse)→70,20. New pit72,18 alternate bypass71,18→72,17→73,18 verified in reverse. x76,18 dead end. From64,20→64,19→65,18→68,18→68,17→69,16→70,15→70,14→74,14→74,15→75,16→76,15→76,14 ring mail→76,13→75,12→74,11→74,5→73,4→71,4→70,5. x68,4 left dead end. Upper region connected via deliberate TC x68,4→60,4 then actual path60,4→65,4→66,5→67,6→68,6→68,7→68,8→69,8→70,7→70,5, confirming bridge. Remaining D34 native DOWN unknown; investigate upper region x58,4 and x34,4 frontier.",
-    "D34 upper region x70,5→65,4→58,5→56,7→58,9→56,11→51,12→50,11→50,7→49,6→45,6→44,5→43,4→42,5→42,7→41,8→40,7→40,5→39,4→34,4. Upper west x34,4/5/6→36,6 and x40,8 verified dead ends. Other endpoint candidates x46,4, x16,4, x26,10, x28,10, x30,10, x68,10, x76,10, x8,14, x64,14, x10,20, x40,20, x50,20, x72,20. Prior route excludes hazards; warning numerals behind rock handled individually. Seek remaining unexplored frontiers; do not loop verified dead ends."
+    "D34 upper region x70,5→65,4→58,5→56,7→58,9→56,11→51,12→50,11→50,7→49,6→45,6→44,5→43,4→42,5→42,7→41,8→40,7→40,5→39,4→34,4. Upper west x34,4/5/6→36,6 and x40,8 verified dead ends. Other endpoint candidates x46,4, x16,4, x26,10, x28,10, x30,10, x68,10, x76,10, x8,14, x64,14, x10,20, x40,20, x50,20, x72,20. Prior route excludes hazards; warning numerals behind rock handled individually. Seek remaining unexplored frontiers; do not loop verified dead ends.",
+    "D34 NATIVE DOWN x37,10 found T23618 and look-under `There is a staircase down here` confirmed T23620. Critical west-central route: spontaneous TC landed known frontier x16,4 then16,5→16,6→19,6→20,5→21,4→24,4→24,5→25,6→26,7 (gold)→27,8→28,7→29,6→30,7→31,8→32,9→33,10→37,10 DOWN. This connects near verified west route via x16,4→14,4→7,4 (known uninterrupted corridor with x9–16 section not wholly physically walked)→6,5 diagonally past boulder6,4→6,6→4,6→4,12→10,12→10,16→8,16→8,20→6,20→6,16→4,16→4,14→2,14→2,16 UP. Use short connector via x16,4 instead of lengthy eastern detour. No traps observed on connector. New frontier choice worked."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2552,7 +2553,8 @@
     "D33 anti-magic field x72,17 confirmed colon, T23333 HP148 then recovered. D33 poisoned spiked pit x68,11 actual T23339, poison resistance confirmed, 4 checked crawl attempts T23342 then moved away T23343 full HP. Avoid both on return by safe jump/levitation if necessary. Warning2 north x68–70,6 identity unknown. Inventory T23279 exact confirms G death and w cold (both charges/BUC unknown), x brass lantern, z0:2, P/h accessible.",
     "D33 sleep gas x40,7 previously bypassed only with risk; use verified jump over if retracing. Free action does not prevent gas sleep. Gelatinous cube killed and freshly eaten with controlled teleport staying on tile; no new resistance message, do not claim shock/sleep.",
     "D34 warnings 1/3 frequently behind rock; approach in verified single actions, stop for identified monsters. D34 fire trap x66,11 avoid; wolf x34,14 identified by farlook, killed one hit after bite 1 HP (recovered); no new items picked up.",
-    "D34 newly discovered pit72,18 T23503, HP150 after fall, exited T23506 full health. No repeat: diagonal bypass via72,17 on safe mapped floor confirmed. Three soldier ants killed T23536/42/49. PR/AC/Orb kept losses minimal (1 and3 HP recovered); no new items. Deliberate Ctrl+t costs30Pw, currently Pw2; preserve last A teleport wand for emergency."
+    "D34 newly discovered pit72,18 T23503, HP150 after fall, exited T23506 full health. No repeat: diagonal bypass via72,17 on safe mapped floor confirmed. Three soldier ants killed T23536/42/49. PR/AC/Orb kept losses minimal (1 and3 HP recovered); no new items. Deliberate Ctrl+t costs30Pw, currently Pw2; preserve last A teleport wand for emergency.",
+    "D34 S visible at40,10 distance3 to east of current DOWN, identity unknown; avoid unnecessary contact. Warning 1/2/3 elsewhere. No adjacent monster or abnormal status. G3 before descent: HP153 full, speed/PR/FR/MR/dual reflection/FA/TC/Orb, +6 Excal, P1+h1 open; A tele0:1, death0:2, camera0:16, F dig0:1. Native current UP and DOWN known, return via western route. D35 destination and arrival verify before moving."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2586,8 +2588,8 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c .",
     "Current D32 no verified local teleport restriction; Z TC carried OFF because n crowd control right with Y free action left. Restore Z in genuinely safe moment before controlled teleport; ordinary wand A0:1 and intrinsic Pw32 are conditional on level and control. Orb last successful T22490→91, cooldown completely unverified at age60, don't invoke early. F dig0:1 last reserve, P1+2 protected, h1+uncursed reserve, v20. Native stair not yet located; priority map actual up."
   ],
-  "objective": "D31-D33 native return paths verified, D34 native UP confirmed and western-to-eastern corridor traversal progressing; find D34 native DOWN and confirm full physical return path before advancing deeper for Candelabrum and Book.",
-  "next_action": "Explore remaining D34 mapped corridors/endpoint frontiers; choose known x16,4 or x26,10 on spontaneous TC, especially west-central blank area. Deliberate TC unavailable until Pw30. Current x37,4; native DOWN unknown. One ration q accessible, one reserve in bag, no magic mapping scroll confirmed.",
+  "objective": "Native return stairs D31–D34 now mapped and D34 short western connector discovered. Continue via D34 native DOWN to D35 only after destination threat assessment; establish native UP/DOWN before further descent.",
+  "next_action": "Assess D35 expected version-specific special-level risks and current nearby S identity if necessary; then native descend via x37,10 and immediately observe D35 arrival; if unexpected threat, retreat via actual native UP. Confirm x14–16,4 observed connector on future D34 return.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6567,6 +6569,12 @@
       "observed_at": "2026-12-26T15:14:59.729Z",
       "turn": 23602,
       "summary": "Upper west explored and dead ends confirmed; fourth soldier ant killed T23563, HP stayed153; inventory T23591 confirms intact +6 Excal, MR/reflection, O/L/Y/Z, camera0:16, death0:2, P1/h1, bag34 before food retrieval. Hungry T23598, ate q by T23601, exact two rations in bag, withdrew one q T23602; normal hunger."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T15:19:03.680Z",
+      "turn": 23620,
+      "summary": "D34 target frontier x16,4 spontaneous teleport led to previously unobserved short west-central passage; actual down staircase x37,10 and colon confirmed. HP153/153, AC-13 Pw10/32, XP14/99264. S x40,10 three tiles east; no engagement."
     }
   ],
   "model_metadata": {
