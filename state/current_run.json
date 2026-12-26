@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1857,
+  "sequence": 1858,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T23:46:38.797Z",
-  "checkpointed_at": "2026-12-26T23:46:38.797Z",
-  "base_revision": "86d5dced340199e050ef74586543186c11f4ffbd",
+  "observed_at": "2026-12-26T23:51:54.507Z",
+  "checkpointed_at": "2026-12-26T23:51:54.507Z",
+  "base_revision": "a13ea84018338d753bd0ba11c3143774ddfd1cc4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Vlad's Tower",
-    "dungeon_level": 41,
+    "branch": "Gehennom",
+    "dungeon_level": 42,
     "max_dungeon_level": 42,
-    "turn": 25595,
-    "x": 21,
-    "y": 13
+    "turn": 25615,
+    "x": 70,
+    "y": 20
   },
   "stats": {
     "hp": 153,
@@ -2547,7 +2547,8 @@
     "D40 reverse main route proven up27,11→26,11→26,10→26,9→west20,9→19,10→20,11→east23,11→24,12→23,13→west20,13. Vlad harassed once at26,10 and struck at20,13, HP back to151. Fifth confirmed Excal hit west into Vlad on down19,13; exact 'Vlad the Impaler escapes down the ladder!' T25591. No immediate opponent. D40 down19,13 one west.",
     "Vlad pursuit D41 bottom actual x21,13 up ladder arrived T25593. HP153 restored. Visible warning3 niche x21,15 and inert known statues, no warning5. Do not assume Vlad still on this level; use telepathy and check branch exit, he may have continued down.",
     "D41 pursuit arrival had no Vlad warning even under confirmed Blind intrinsic telepathy, colon ladder only; hypothesis not confirmed: failed migration placement or escaped branch. Source muse.c MUSE_DN_LADDER migrates to ledger+1 MIGR_LADDER_UP; dog.c mon_arrive can fail placement and m_into_limbo retry next visit, mon.c drops special objs on limbo. One bounded ordinary reentry: climbed back D40 from bottom and actual at down19,13 HP153 T25594, no warning5. Next reenter D41 once, inspect exact live map and telepathy. No hidden game state accessed.",
-    "One bounded ordinary reentry D40→D41 actual again x21,13, no warning5. T25595 actual blocked teleport. Hypothesis Vlad escaped via branch into D42, not yet observed; source muse.c MUSE_SSTAIRS migrate to ledger_no(sstairs.tolev). No death evidence. Don't loop stairs."
+    "One bounded ordinary reentry D40→D41 actual again x21,13, no warning5. T25595 actual blocked teleport. Hypothesis Vlad escaped via branch into D42, not yet observed; source muse.c MUSE_SSTAIRS migrate to ledger_no(sstairs.tolev). No death evidence. Don't loop stairs.",
+    "Bottom reverse route verified x21,13→east via25,13,26,12,27,12,28,11→door30,11→32,11→33,12–14→32,15→31,16→30,17→west20,17→19,16→18,15→17,14/13/12→18,11 native branch down. Guard stopped when warning3 too near; fresh control/checkpoint/CI verified, safe stationary telepathy, warning3 moved to21,11 behind solid wall x20 and warning2 east, reevaluated distance and exact floor/exit, no HP harm. D42 arrival second up70,20 actual farlook Vlad x71,20 directly east, boulder72,20. Entire pursuit explained by special stair escape, no missing actor now. Other warnings1 distant only."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2799,7 +2800,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Locate Vlad's Tower and secure Candelabrum, establish native Gehennom stairs and safe eventual Amulet return route; Book of the Dead still needed.",
-  "next_action": "Follow confirmed bottom reverse route to branch down18,11 (central east to30,11, southeast perimeter, west y17 then north). Check for actual Candelabrum or Vlad via direct observations. D42 arrival second up70,20 is mapped; reverify telepathy once there. Preserve 10 unused candles; j getting short, replace surplus only when expires in safe position. No optional niche opening.",
+  "next_action": "G2/G3 PASS: direct exact Vlad adjacent east from full HP153 on branch-up x70,20 with Excal/MR/Orb/FA and P ready. Hold staircase and single Excal forcefight east, observe; Vlad covetous may relocate to native up63,10 or other stair; avoid pursuit if HP decreases substantially, retain retreat and heal. No local teleport and C off, dry. Kill and verify Candelabrum drop, pick up only after exact ground object evidence (one free slot from R stow).",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7457,6 +7458,12 @@
       "observed_at": "2026-12-26T23:46:38.797Z",
       "turn": 25595,
       "summary": "Ordinary reentry actual D41 x21,13 HP153/153 no Vlad warning. No further repeat; search branch exit/D42, source supports conditional special stair migration."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T23:51:54.507Z",
+      "turn": 25615,
+      "summary": "Returned entire known bottom perimeter, route guard stopped near moving warning and passed after actual threat reassessment. D41 branch exit colon down, descend D42 second up70,20, exact farlook east x71,20 Vlad the Impaler, HP153/153. Actual objective located."
     }
   ],
   "model_metadata": {
