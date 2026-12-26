@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1847,
+  "sequence": 1848,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T23:30:34.743Z",
-  "checkpointed_at": "2026-12-26T23:30:34.743Z",
-  "base_revision": "6f89bb9ef61b8423ddfb23736d319b5831e9d8d7",
+  "observed_at": "2026-12-26T23:31:27.993Z",
+  "checkpointed_at": "2026-12-26T23:31:27.993Z",
+  "base_revision": "c65ca03d759775e50c41b3b12132ca00cb30167c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Vlad's Tower",
-    "dungeon_level": 41,
+    "dungeon_level": 40,
     "max_dungeon_level": 42,
-    "turn": 25533,
-    "x": 21,
+    "turn": 25534,
+    "x": 19,
     "y": 13
   },
   "stats": {
@@ -2537,7 +2537,8 @@
     "MAJOR D42 second UP found x70,20 T25494 ':' exact staircase up (distinct from native up63,10 and down8,20). Source dungeon.def Vlad branch up relative Gehennom9..13, current last eligible D42; strongly indicates Vlad entry but verify branch on actual arrival. Route from NE box60,8 back via known path to76,8, then76,9→76,10→76,11. Stationary telepathy clear immediate area; helper compactStep('s') refused action because multiple '@' (telepathic creatures), but subsequent ':' erroneously sent at removal prompt, actual 'You don't have that object.' No turn/movement/HP changed; observed More then exact R prompt, k('s') restored sight. Never use compactStep for menu if multiple hero glyphs; stop after helper halt. Dry colon and C removed at76,11. Six individually verified south boulder pushes x76,12→76,18, hero76,17; C restored and bypass75,18→74,18→73,18→72,19→71,20 (boulder72,20 bypass)→70,20 second up. Chickatrice x69,18 exact farlook (speed4 AC8 passive/active stoning) separated corner, last warning1 x69,18, not adjacent. d2 uncursed lizard corpses and gloves/Excal ready, no known stoning intrinsic. Full HP153. Source tower.des 3.6.7 bottom tower3 non-diggable walls, noteleport/hardfloor, branch entry local2,5, up ladder5,7, random opponents and dragon behind locked door, four trapped niches. Tower2 up ladder11,5/down3,7, two demons, 2 hell hound pups, winter wolf; chests contain life saving and strangulation, exact layouts random; never blindly wear unknown amulet. Tower1 Vlad speed26 level28 AC−6 MR80, weapon2d10+bite drain1d12 per src/monst.c, regen, covetous Candelabrum; Excal drain resist, MR/half spell/phys/defenses, camera conditional, no death/sleep reliance. Retreat via known ladders/stair, no local teleport. Need controlled arrival and gate before all branches. Source maze fixed geometry general, no hidden state inference.",
     "Vlad's Tower D41 actual arrival (18,11) from D42 second up (70,20); overview explicitly shows D42 stairs up to Vlad's Tower level 41 and Vlad's Tower Level 41 <- You are here. Adjacent large dog SW (17,12) not indicated peaceful; warning glyphs east/south. Bottom ladder route requires actual exploration; no teleport/hardfloor per source.",
     "Vlad bottom perimeter route from branch down18,11 via17,12–14→18,15→19,16→20,17→east along y17 to30,17→31,16→32,15→33,14–12→32,11→31,11; door x30,11 closed. Large dog and disguised small mimic killed without loss. Telepathy T25514 confirms cockatrice29,10, white dragon28,11, d/f/q/m in interior; dynamic positions. Blindfold off and normal sight T25515; full HP.",
-    "Vlad bottom D41 central east door x30,11: two negative #untrap tests, key i unlocked, opened. Held x31,11 then door x30,11: white dragon (5 sword blows), winter wolf cub (2), cockatrice (sleep ray hit but remained active; 2 Excal hits, no hissing/Stoning; lizard ready), titanothere (2) killed; conflict killed a mimic and petrified another winter wolf cub, panther statue at27,11 and winter wolf statue28,10 exact farlook. Max damage observed 7HP, fully regenerated. Central route x29,11→28,11→27,12→26,12→25,13→west to21,13 actual colon 'There is a ladder up here.' Optional hidden doors/niches left alone. Last confirmed warning3 x21,15 behind door/wall."
+    "Vlad bottom D41 central east door x30,11: two negative #untrap tests, key i unlocked, opened. Held x31,11 then door x30,11: white dragon (5 sword blows), winter wolf cub (2), cockatrice (sleep ray hit but remained active; 2 Excal hits, no hissing/Stoning; lizard ready), titanothere (2) killed; conflict killed a mimic and petrified another winter wolf cub, panther statue at27,11 and winter wolf statue28,10 exact farlook. Max damage observed 7HP, fully regenerated. Central route x29,11→28,11→27,12→26,12→25,13→west to21,13 actual colon 'There is a ladder up here.' Optional hidden doors/niches left alone. Last confirmed warning3 x21,15 behind door/wall.",
+    "Vlad middle D40 actual arrival at x19,13 after ladder; two adjacent discovered hidden doors west18,13 and south19,14, warning2 x19,7 x23,7 x27,15 away, no immediate hostile. Source tower2 offset +16,+6; ladder up local11,5 -> x27,11 expected, route via x24,12 north/left winding main central corridor and locked x26,10, validate actual map. Avoid optional niche doors and chests; one strangulation, one life saving."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2788,7 +2789,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Locate Vlad's Tower and secure Candelabrum, establish native Gehennom stairs and safe eventual Amulet return route; Book of the Dead still needed.",
-  "next_action": "G0 PASS restore exact T25533, account Ensslin EU version 3.6.7-1 confirmed, no status/prompt. G3/G7 tower2 source layout/known protections and ladder retreat; ascend after CI and observe, checkpoint actual arrival before any other major action. n conflict left,Y FA right, C off, lizard/P accessible, no teleport or hardfloor dig; avoid optional niches and unknown amulets.",
+  "next_action": "G3/G7 passed actual middle arrival, after green CI verify current position/retreat down; proceed east on main corridor cautiously, telepathy for visible/near warnings, avoid optional doors/niches, inspect door and control threats before passage to up ladder. n conflict active and Y free action, HP153.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7386,6 +7387,12 @@
       "observed_at": "2026-12-26T23:30:34.743Z",
       "turn": 25533,
       "summary": "EU launcher r [nh367-hdf] restored Version 3.6.7-1, Velkommen Ensslin dwarven Valkyrie, exact status HP153/153 Pw32/32 AC-13 XP113166 T25533, x21,13 D41, normal hunger/no status. No input since restore except acknowledgment."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T23:31:27.993Z",
+      "turn": 25534,
+      "summary": "Colon confirmed upward ladder, < exact climb up, D40 arrival x19,13 with HP153/153 Pw32/32 AC-13 XP113166; two hidden doors found, three distant warning2 behind walls."
     }
   ],
   "model_metadata": {
