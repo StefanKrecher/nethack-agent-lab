@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1603,
+  "sequence": 1604,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T04:33:08.949Z",
-  "checkpointed_at": "2026-12-26T04:33:08.949Z",
-  "base_revision": "30543c2a12e8b96b46e9c2841b9563d490555e0c",
+  "observed_at": "2026-12-26T04:33:55.360Z",
+  "checkpointed_at": "2026-12-26T04:33:55.360Z",
+  "base_revision": "4222a549517f5600e606d90871527a3bf1f029d4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "The Quest",
-    "dungeon_level": 2,
+    "dungeon_level": 3,
     "max_dungeon_level": 29,
-    "turn": 20577,
-    "x": 49,
-    "y": 3
+    "turn": 20578,
+    "x": 68,
+    "y": 20
   },
   "stats": {
     "hp": 148,
@@ -2045,7 +2045,8 @@
     "Quest Home1 safer actual route avoids shrine entirely: from down20,3 via east22,3 north22,2→30,2 NE31,1 east along y1 to75,1, south x75 to19, then west to portal68,19. Dry/ice all verified, no } crossed; reverse viable conditional on current monsters. Portal return D12 x28,4 verified. Preserve this instead of shrine route with peaceful bodies/giants.",
     "D9 alternate safe route from altar17,18 west corridor to7,18, north7,13→8,12→8,11→9,10→10,9→11,9→11,8→11,7→10,6→8,6→8,5→7,5→5,5→4,6 upstairs. Avoid trap3,18. New hidden door17,16 not needed. Distant n/a and invisible Woodland-elf may remain, avoid optional contact.",
     "Home1 actual T20510–20558 reentry via D12 portal; dry peripheral route x68,19 east to75,19, north75,1, west along y1 with brief y2 sidesteps around fire giant boulder lines; one boulder miss no HP loss; two H and new r group avoided. Northern detour along row1 to23,1 then SW22,2→21,3→20,3 actual down. One fire giant identified x37,8, distant second H, rat group last x22–23 y3–6. Warriors peaceful, none attacked. Home2 actual up27,21 and down49,3 visible, o pack north/east around50–58 y6–10 and lone o around24,12, a53,5, boulder51,4 and ^65,7, potion19,8, scroll74,5. No adjacent threat. Re-evaluate current identities, do not rush swarm.",
-    "Home2 T20558–20577: bypassed orc group via up27,21→29,19→37,11→37,3→40,2→41,1→47,1→48,2→49,3 exact down. Lone Mordor orc identified (LVL3 speed5 AC10 1d6), distant group followed slowly; one knife throw missed, no contact, no damage. Return route known dry/ice, avoid boulder51,4 and teleport trap65,7, last o48,5/o44,3 and a53,5, none adjacent."
+    "Home2 T20558–20577: bypassed orc group via up27,21→29,19→37,11→37,3→40,2→41,1→47,1→48,2→49,3 exact down. Lone Mordor orc identified (LVL3 speed5 AC10 1d6), distant group followed slowly; one knife throw missed, no contact, no damage. Return route known dry/ice, avoid boulder51,4 and teleport trap65,7, last o48,5/o44,3 and a53,5, none adjacent.",
+    "Quest Locate Home3 first arrival T20578: source Valkyrie.des 40×13 centered, up relative48,14→actual68,20, down relative20,6→expected40,12 unverified. Actual up and boulder on hero square. Eastern visible fire ant x54,6 and x54,18, giants H near58,10 &59,10; lava/pool clusters x54–59,y6–9, x56–59,y15–18. South outer row19–21 visible dry/ice, west/central dark/unobserved. Keep up68,20 as safe return; scan before movement, no crossing lava/pool and no assumption fixed terrain."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2168,7 +2169,7 @@
     "T20350 q blessed potion of full healing directly verified, HP recovery now ready. Last wishing wand destroyed by legitimate wrest success; never assume further wishes. G7 improved with both controlled intrinsic teleport and healing/curse reserves, still requires current Pw>=30 and exact level restrictions."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Native > one transition to locate, verify actual arrival, adjacent threats, status, up stair and return map; no unchecked further move. If isolated safe, establish actual target down and terrain/escape.",
+  "next_action": "Brief telepathy from safe up to identify threat locations; restore sight. Explore mapped/visible dry south edge toward expected down40,12, avoid lava and cluster, use stair/controlled teleport if immediate danger. Do not descend farther before G7.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5302,6 +5303,12 @@
       "observed_at": "2026-12-26T04:33:08.949Z",
       "turn": 20577,
       "summary": "G7 locate entry PASS: verified Home2 actual down49,3, full HP148/Pw32, q blessed full-healing, F digging conditional not for hardfloor, f holy water + spare bag and blessed RC, FR/PR/cold/MR/reflection/FA/very fast/+6 expert, Z TC, food, horn, camera. Source Valkyrie.des Locate hardfloor/icedpools central non-diggable map, dry up offmap, down center, high density giants/fire ants (speed18) and fire traps. Fire resistance doesn't protect all inventory, do not fight swarm. Normal teleport allowed; Pw32 sufficient one controlled use, select actual known safe destination. Arrival must be observed before any move, immediate up retreat if dangerous; no assumptions of safe room."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T04:33:55.360Z",
+      "turn": 20578,
+      "summary": "Native > Home2→Locate first narrative 'entrance to the cave of Surtur'; actual Home3 x68,20 up stair and boulder, HP148 Pw32 AC−13, no nearby visible hostile. Ants/giants distant east of central hill. Source hardfloor/teleport permitted; map and route plan need live confirmation. G0 verified arrival."
     }
   ],
   "model_metadata": {
