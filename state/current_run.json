@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1592,
+  "sequence": 1593,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T04:08:21.752Z",
-  "checkpointed_at": "2026-12-26T04:08:21.752Z",
-  "base_revision": "6e80e1d3dbedad4efd682cb9bd47c2028ce84e14",
+  "observed_at": "2026-12-26T04:09:25.577Z",
+  "checkpointed_at": "2026-12-26T04:09:25.577Z",
+  "base_revision": "4390c790646e3e67f60eb72b38ed2969c103b2a8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 29,
-    "turn": 20302,
+    "turn": 20305,
     "x": 10,
     "y": 4
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
-    "power": 13,
+    "power": 14,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -85,7 +85,8 @@
     "T19545 intrinsic permanent see invisible acquired from actual blessed W quaff; source 3.6.7 potion.c POT_SEE_INVISIBLE sets HSee_invisible FROMOUTSIDE when blessed. Do not lose via gremlin; no time-limited assumption. Critical protection against invisible threats in earlier runs.",
     "T19547 exact 'You consume candied red dragon. You feel a momentary chill.' permanent intrinsic fire resistance via 3.6.7 eat.c givit FIRE_RES, red dragon level15 conveys MR_FIRE. No further FR assumption if gremlin theft or polymorph risk.",
     "T20197 fresh leprechaun corpse consumed, actual 'Blecch! Rotten food! Everything suddenly goes dark. You feel very jumpy.' Intrinsic teleportation acquired per NetHack 3.6.7 eat.c givit TELEPORT; temporary food blindness. Z uncursed teleport-control ring worn, Y free action remains left; S off AC−13. No HP loss.",
-    "T20199 second application of uncursed unicorn horn cured rotten-food blindness; exact 'You can see again.' Ctrl+t then explicit controlled target prompt, Pw32→2; cursor selected verified dry floor x31,16 from x19,5; actual hero arrival x31,16 adjacent D7 down. Intrinsic teleport and worn Z control both function. No HP cost; 30 Pw, 100 nutrition source; check before reliance."
+    "T20199 second application of uncursed unicorn horn cured rotten-food blindness; exact 'You can see again.' Ctrl+t then explicit controlled target prompt, Pw32→2; cursor selected verified dry floor x31,16 from x19,5; actual hero arrival x31,16 adjacent D7 down. Intrinsic teleport and worn Z control both function. No HP cost; 30 Pw, 100 nutrition source; check before reliance.",
+    "T20305 successful lawful water prayer: shimmering invulnerable light, finish, potions glow light blue, Tyr well-pleased, surrounding light blue aura. Source pray.c pleased favor case4 uncurses open inventory (except opposite alignment helm); no item glow reported, no actual curse changes inferred. Prayer timeout reset by pleased rnz(350), exact unknown; do not assume prayer available again. Two holy waters f acquired."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -1497,12 +1498,12 @@
       "notes": "D12 Inuvik pink potion base50, bought for67 and paid T19536. T19544 formal identify, exact uncursed. Consider bless for permanent intrinsic, source potion.c, holy water budget. T19545 #dip W into known y holy water blue aura and exact i blessed; quaff W clear-eyed 'slime mold juice', permanent HSee_invisible|FROMOUTSIDE from verified 3.6.7 potion.c. No longer carried."
     },
     {
-      "letter": null,
-      "identity": "potion of water",
+      "letter": "f",
+      "identity": "potions of holy water",
       "quantity": 2,
-      "buc": "uncursed",
-      "wear": "on lawful Tyr altar D15 x10,4",
-      "notes": "Home2 water pickups T19603 and T19633, exact stashed T19606 and T19642. Not holy water until BUC verified. T20103 altar exact 2 uncursed water, NOT holy water, restashed. T20302 both uncursed water removed from u, f dropped, colon exact 2 uncursed water on Tyr altar."
+      "buc": "blessed",
+      "wear": "carried outside bag",
+      "notes": "Home2 water pickups T19603 and T19633, exact stashed T19606 and T19642. Not holy water until BUC verified. T20103 altar exact 2 uncursed water, NOT holy water, restashed. T20302 both uncursed water removed from u, f dropped, colon exact 2 uncursed water on Tyr altar. T20305 altar prayer exact light blue glow, Tyr well-pleased, light blue aura, colon 2 holy water and pickup f exact."
     },
     {
       "letter": null,
@@ -2136,10 +2137,11 @@
     "T19544 n uncursed ring of conflict, Z uncursed ring teleport control identified directly, both carried not worn. Conflict is conditional crowd control, avoid near peaceful/pets/shop/priest; TC allows controlled teleport when legitimate source available, not teleportation intrinsically. No teleport scroll currently.",
     "T20197 intrinsic teleportation now confirmed; worn teleport control. Pending deliberate controlled #teleport/ctrl+t verification with sufficient power, nutrition and known lawful target on ordinary level after clearing blindness. Not reliable on no-teleport levels, stuns, Amulet restrictions or resource exhaustion.",
     "G7 materially improved: actual controlled intrinsic teleport tested T20199, cost 30 Pw. Can rely only when XL>=12, Pw>=30, adequate nutrition, no blocking status/level restriction, known safe destination, control ring worn. Currently only Pw2 so recharge/regen before Quest; not a substitute for emergency consumables on no-teleport levels.",
-    "T20247 spontaneous teleport demonstrated from intrinsic even with only Pw8; no power expenditure for this random event, not controllably timed. Keep Z worn on teleportable levels; ANY target prompt interrupts movement immediately, choose verified legal destination, never send queued movement blindly."
+    "T20247 spontaneous teleport demonstrated from intrinsic even with only Pw8; no power expenditure for this random event, not controllably timed. Keep Z worn on teleportable levels; ANY target prompt interrupts movement immediately, choose verified legal destination, never send queued movement blindly.",
+    "T20305 two exact holy water potions carried f, plus blessed remove curse in bag. Direct water prayer succeeded. Keep one protected reserve and one accessible, target only verified item via dip; avoid re-prayer until time/conditions verified."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Perform one lawful water prayer now, then confirm actual blessing color and pick up exact water, no repeat if adverse or ambiguous. Preserve holy water as emergency curse recovery.",
+  "next_action": "Split holy water between open inventory and protected bag (verify count/letter). Seek healing, power recharge, return Quest only after G7. Preserve safe prayer history T20305.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5207,6 +5209,12 @@
       "observed_at": "2026-12-26T04:08:21.752Z",
       "turn": 20302,
       "summary": "G5/G6 planned water prayer PASS based on direct T16501 enlightenment 'You can safely pray', piously aligned/lucky; no subsequent recorded prayer/anger/luck loss, T19575 Norn accepted (quest.c is_pure requires MIN_QUEST_ALIGN), current full moon lucky and uncursed luckstone, coaligned Tyr altar exact colon, >3800 turns since safe enlightenment, no present threat nearby by vision/telepathy (hive far SW, H/Q distant); HP148, no status, normal hunger. Source NetHack3.6.7 pray.c can_pray requires u.ublesscnt=0 when no trouble, nonnegative Luck/alignment, no anger, coaligned; prayer_done p_type3 water_prayer(TRUE) blesses water. Exact two uncursed potions placed on altar. Hidden values not claimed, inferred from verified history; check actual outcome immediately, no second prayer if rejected."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T04:09:25.577Z",
+      "turn": 20305,
+      "summary": "G5/G6 verified one successful Tyr prayer, exact shimmering light, finish, potions light blue, Tyr well-pleased, hero light blue aura. Colon exact 2 potions holy water, pickup f exact. HP148 Pw14 AC−13, no threat/status. Prayer reset timeout, no repeat."
     }
   ],
   "model_metadata": {
