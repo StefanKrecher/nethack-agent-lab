@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1585,
+  "sequence": 1586,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T03:51:41.405Z",
-  "checkpointed_at": "2026-12-26T03:51:41.405Z",
-  "base_revision": "89fa32b3f28a0a0e951af7453415ea90b3acfb4a",
+  "observed_at": "2026-12-26T03:52:45.962Z",
+  "checkpointed_at": "2026-12-26T03:52:45.962Z",
+  "base_revision": "bc0d5d7bb4e92b91d42a8490a4da8e63416cc096",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 11,
     "max_dungeon_level": 29,
-    "turn": 20234,
-    "x": 38,
-    "y": 15
+    "turn": 20247,
+    "x": 60,
+    "y": 11
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
-    "power": 6,
+    "power": 8,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -2135,10 +2135,11 @@
     "T19179 known j teleport scroll consumed to bypass D22 zoo; no confirmed teleport scroll remaining. Replace via safe acquisition, preserve F1 dig for conditional escape.",
     "T19544 n uncursed ring of conflict, Z uncursed ring teleport control identified directly, both carried not worn. Conflict is conditional crowd control, avoid near peaceful/pets/shop/priest; TC allows controlled teleport when legitimate source available, not teleportation intrinsically. No teleport scroll currently.",
     "T20197 intrinsic teleportation now confirmed; worn teleport control. Pending deliberate controlled #teleport/ctrl+t verification with sufficient power, nutrition and known lawful target on ordinary level after clearing blindness. Not reliable on no-teleport levels, stuns, Amulet restrictions or resource exhaustion.",
-    "G7 materially improved: actual controlled intrinsic teleport tested T20199, cost 30 Pw. Can rely only when XL>=12, Pw>=30, adequate nutrition, no blocking status/level restriction, known safe destination, control ring worn. Currently only Pw2 so recharge/regen before Quest; not a substitute for emergency consumables on no-teleport levels."
+    "G7 materially improved: actual controlled intrinsic teleport tested T20199, cost 30 Pw. Can rely only when XL>=12, Pw>=30, adequate nutrition, no blocking status/level restriction, known safe destination, control ring worn. Currently only Pw2 so recharge/regen before Quest; not a substitute for emergency consumables on no-teleport levels.",
+    "T20247 spontaneous teleport demonstrated from intrinsic even with only Pw8; no power expenditure for this random event, not controllably timed. Keep Z worn on teleportable levels; ANY target prompt interrupts movement immediately, choose verified legal destination, never send queued movement blindly."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Return to D12 via mapped D11 route, no optional combat. Inspect new I if near; verify stairs. Regen power, obtain healing, consider lawful altar for holy water before deeper quest.",
+  "next_action": "Native descent known D11 down to D12, verify arrival and re-evaluate healing/holy water and power readiness. Do not equate random teleport with on-demand escape.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5164,6 +5165,12 @@
       "observed_at": "2026-12-26T03:51:41.405Z",
       "turn": 20234,
       "summary": "D10 : exact statue of gecko. Discovered hidden passage near x36,13; isolated giant bat one sword blow killed T20231. U glyph in stair room avoided. Native D11 at known up38,15, no adjacent visible hostile, HP148 Pw6 AC−13."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T03:52:45.962Z",
+      "turn": 20247,
+      "summary": "D11 spontaneous intrinsic controlled teleport triggered while walking at x58,15. Exact target prompt stopped batch correctly. Cursor to known down x60,11, exact staircase down then '.' confirmed actual arrival; ':' exact. Pw8 unchanged, HP148, no turn additional or threat observed."
     }
   ],
   "model_metadata": {
