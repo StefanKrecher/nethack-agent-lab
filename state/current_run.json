@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1738,
+  "sequence": 1739,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T14:43:25.630Z",
-  "checkpointed_at": "2026-12-26T14:43:25.630Z",
-  "base_revision": "6650a27f288e8ded12d4280e943891ef75d2a8dd",
+  "observed_at": "2026-12-26T14:44:31.873Z",
+  "checkpointed_at": "2026-12-26T14:44:31.873Z",
+  "base_revision": "0824a1c55883b55c1d715c9312f099c6afd1f556",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "Gehennom",
-    "dungeon_level": 33,
+    "dungeon_level": 34,
     "max_dungeon_level": 34,
-    "turn": 23381,
-    "x": 34,
-    "y": 10
+    "turn": 23394,
+    "x": 2,
+    "y": 16
   },
   "stats": {
     "hp": 153,
     "hp_max": 153,
-    "power": 18,
+    "power": 20,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -2380,7 +2380,8 @@
     "D33 return exploration from x40,8→41,8→42,9→41,10→40,10→40,11→40,12→40,13→41,14→42,15 ($37 left)→42,20 east to46,20 north to46,13, boulder pushed to46,12, diagonal bypass47,12→52,12→52,18→50,18→50,16 dead end. Return52,14→49,14→48,15→48,20 east long passage66,20→66,16→65,16 (x brass lantern picked)→64,17→64,18→62,18→62,17→61,16→60,15→60,14. Forest centaur drank FH once, killed three checked sword strikes; x61,14 loot included G new death wand and188 gold, both recovered. North branch 58,14→58,10 dead end. Current x61,14 safe, east x62,14→63,14→64,14 unexplored. D33 native return route not yet linked to up34,10; must finish eastern maze to connect west. No adjacent monster, normal hunger.",
     "D33 continued from61,14→66,14→66,12→65,12→64,11→64,10→65,10→66,9→66,7→65,6→64,6→64,4. North corridor x54,4 dead end. East64,4→72,4→72,5→73,6→74,5→74,4→76,4→76,8→74,8→74,9→75,10→76,11→76,14→74,14→74,16→76,16→76,18→74,18→74,20→68,20→68,18→72,18→72,17 ANTI-MAGIC FIELD actual −5 HP, full recovered next action. x72,16→70,16→70,12→68,12→68,11 poisoned SPIKED PIT actual, PR resisted poison, HP150 and recovered153; 4 verified climb attempts, crawled edge T23342; moved north68,10 T23343. Next east69,10→70,10→north through actual opening, warning2 at x68/70,y6 beyond walls, identify before melee. D33 native return route not yet connected; east maze exploration ongoing.",
     "D33 eastern perimeter x70,6 dead end. Jumping boots T skipped known spiked pit x68,11 and anti-magic field x72,17 on verified floor targets; speed boots O restored by T23374. Explore western exit x36,4 near native DOWN instead of repeating dead-end eastern route.",
-    "D33 native UP x34,10 verified by look-under T23381. From spontaneous TC landing x38,4, walked x37,4→36,4→36,5→36,6→35,6→34,6→34,7→34,8→34,9→34,10. This is safe western connector; return from x38,4 toward native DOWN x44,4 via x42,4→42,5→42,6→43,6→44,6→44,5→44,4 (confirm)."
+    "D33 native UP x34,10 verified by look-under T23381. From spontaneous TC landing x38,4, walked x37,4→36,4→36,5→36,6→35,6→34,6→34,7→34,8→34,9→34,10. This is safe western connector; return from x38,4 toward native DOWN x44,4 via x42,4→42,5→42,6→43,6→44,6→44,5→44,4 (confirm).",
+    "D33 native stair-to-stair physically verified in both directions: DOWN(44,4)→44,5→44,6→43,6 (2 black gems)→42,6→42,5→42,4→36,4→36,6→34,6→34,10 UP. No traps on route. Descended native DOWN T23394 to D34 native UP(2,16), HP153 AC-13. D34 down still unknown."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2581,7 +2582,7 @@
     "Current D32 no verified local teleport restriction; Z TC carried OFF because n crowd control right with Y free action left. Restore Z in genuinely safe moment before controlled teleport; ordinary wand A0:1 and intrinsic Pw32 are conditional on level and control. Orb last successful T22490→91, cooldown completely unverified at age60, don't invoke early. F dig0:1 last reserve, P1+2 protected, h1+uncursed reserve, v20. Native stair not yet located; priority map actual up."
   ],
   "objective": "D34 accidentally reached by trapdoor; immediately establish native D34 up and D33 down to map D33 return. Then continue deeper for remaining invocation artifacts only after safe retreat plan.",
-  "next_action": "Reverse verified western connector and follow northern corridor to native DOWN x44,4, confirm on tile, then descend D34 native UP x2,16; find D34 native down.",
+  "next_action": "Explore D34 corridors for native DOWN while preserving known UP and avoiding D34 fire trap x66,11. Warning 1 distant near x7,10; reassess on approach.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6525,6 +6526,12 @@
       "observed_at": "2026-12-26T14:43:25.630Z",
       "turn": 23381,
       "summary": "Spontaneous controlled teleport x70,18→38,4 T23375, then western connector physically walked; 'There is a staircase up here' x34,10. HP153/153 AC-13 Pw18/32."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T14:44:31.873Z",
+      "turn": 23394,
+      "summary": "D33 UP to DOWN path walked, look-under staircase down, descended and D34 displayed at x2,16 with HP153/153, AC-13 Pw20/32."
     }
   ],
   "model_metadata": {
