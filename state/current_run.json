@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1667,
+  "sequence": 1668,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T08:43:21.510Z",
-  "checkpointed_at": "2026-12-26T08:43:21.510Z",
-  "base_revision": "2c0693b4b51a41acd666621fcd1a3bf58ca050a8",
+  "observed_at": "2026-12-26T08:45:14.399Z",
+  "checkpointed_at": "2026-12-26T08:45:14.399Z",
+  "base_revision": "2026492fa4b0aa2be457ec15f21c3bd0a70fbeaf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 15,
+    "dungeon_level": 16,
     "max_dungeon_level": 30,
-    "turn": 21929,
-    "x": 12,
-    "y": 4
+    "turn": 21937,
+    "x": 52,
+    "y": 3
   },
   "stats": {
     "hp": 153,
     "hp_max": 153,
-    "power": 29,
+    "power": 0,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -2250,7 +2250,8 @@
     "T21878–80 telepathy confirmed distant shop mimics + Inuvik, nymph43,12, no local threat. Blindfold restored. At44,5 dry T21880 clear full HP and Z active, #invoke y yielded exact 'You feel that the Orb of Fate is ignoring you.' No levelport prompt or movement; cooldown NOT ready. Source 3.6.7 artifact.c arti_invoke if obj.age>monstermoves adds d(3,10) to hidden deadline; rnd.c rnz(100) can extend to nearly1000 when rne(4) max5 at XL14, so age250 not guarantee. Do not retry early. Use normal mapped stair route via D13+ while recovering power; maybe reconsider only after ≥500 since success and meaningful progress or approach Castle/Valley normally. No blind waiting.",
     "D12 T21880–21891 x44,5→41,8/9 then41,10 open door→41,11→40,11→39,12→38,13→37,13→37,15→41,18 down, jelly and nymph bypassed no contact, > to D13. D13 warning1 remote NW, east hive avoid, spike pit47,12 avoid, x26,18 initial coordinate to verify against screenshot. No immediate enemy seen.",
     "D13 T21891–21906 screenshot corrected arrival26,17 (prior CP y18 misread). Known route27,18→39,18→40,17→42,17→42,15→44,15→45,14→46,13→46,12→47,11→49,11. Warning1 behind west wall, individually moved away, no contact, spike47,12 and hive avoided. > to D14 x47,16 full HP153 Pw28. D14 prior down68,4 exact adjacent known trap69,4. Route47,16→44,16→43,15→42,14→42,13 doorway→42,12/10→43,9→43,8 doorway→43,7→44,4 via north room and door50,4→51,4→52,5→53,6→54,7 east63,7→64,6→65,5→65,4/open door66,4→68,4 down, avoid boulders, G3 verify. Local teleport only at Pw30 if target exact down and no risk.",
-    "D14 T21906–21929 mapped route47,16→42,14 doorway→42,10→43,9→43,8→49,4→50,4 open door→51,4→54,7 east63,7→65,5→65,4→66,4→68,4 exact down; avoided boulders and trap69,4. > to D15 x12,4 upper stair with black gem, visible T17,5 and warn2 x18,5 in corridor, warn1 x17,7. No adjacent threat. Avoid expensive confrontation if controlled teleport available when Pw30; down27,16 actual map confirm. T and warnings need identity/telepathy before movement toward them. Last prayer21637, not safe earlier."
+    "D14 T21906–21929 mapped route47,16→42,14 doorway→42,10→43,9→43,8→49,4→50,4 open door→51,4→54,7 east63,7→65,5→65,4→66,4→68,4 exact down; avoided boulders and trap69,4. > to D15 x12,4 upper stair with black gem, visible T17,5 and warn2 x18,5 in corridor, warn1 x17,7. No adjacent threat. Avoid expensive confrontation if controlled teleport available when Pw30; down27,16 actual map confirm. T and warnings need identity/telepathy before movement toward them. Last prayer21637, not safe earlier.",
+    "D15 T21929–21937 T17,5 previously statue rock troll not monster, telepathy shows Q18,5, C17,7, o18,6, H remote, hive SW. Removed s visibility, retreated to altar10,4, bounded checked wait for Pw29→30 with no local threat/HP change. Ctrl+t, > target exact down27,16 and screenshot clear, period actual landing HP153 Pw0 T21937, > to D16 up52,3. Known down22,16; distant u23,17 avoid/assess before approach. No combat. No prayer at Tyr."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2423,7 +2424,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, completed Quest and first Gehennom entry, now D15 supply detour succeeded: three blessed full-healing (1 accessible/2 protected), HP153, Bell3, Orb, death wand4. Restore deeper readiness, acquire or plan sleep resistance/Valley trap route, obtain Candelabrum and Book, invocation only after gate. Protect current character and avoid Attempt24 curse/charge failure chain.",
-  "next_action": "D15 assess T/warn2 via farlook/telepathy while in safe Tyr altar room; check regeneration to Pw30, then controlled local teleport to down after actual known clear landing. If threat closing use safe stairs or controlled tactics.",
+  "next_action": "D16 mapped route to down22,16, classify visible unicorn if approach; avoid boulder/traps. Continue toward Valley using stairs when Orb tired.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5941,6 +5942,12 @@
       "observed_at": "2026-12-26T08:43:21.510Z",
       "turn": 21929,
       "summary": "D15 arrival HP153 Pw29, full health, T and warn2 distant east corridor."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T08:45:14.399Z",
+      "turn": 21937,
+      "summary": "D16 arrival HP153/153 AC−13 normal Pw0 after verified direct teleport bypass D15 group, XP unchanged."
     }
   ],
   "model_metadata": {
