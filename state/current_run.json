@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1692,
+  "sequence": 1693,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T09:54:43.934Z",
-  "checkpointed_at": "2026-12-26T09:54:43.934Z",
-  "base_revision": "3e34299a604707459fdf6ff78e7974f171d9c677",
+  "observed_at": "2026-12-26T09:57:14.420Z",
+  "checkpointed_at": "2026-12-26T09:57:14.420Z",
+  "base_revision": "a0826efa98f9fd786b9ca9485ffe2509eb5d37a1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 30,
     "max_dungeon_level": 30,
-    "turn": 22240,
-    "x": 41,
-    "y": 3
+    "turn": 22246,
+    "x": 35,
+    "y": 8
   },
   "stats": {
     "hp": 153,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 94189
+    "experience_points": 94206
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -2284,7 +2284,8 @@
     "T22197–22210 passed east dry via x46..55,8→56,7→62,7→63,6→64,5→63,4. Killer bee at actual dart trap62,3 'The killer bee is hit by a dart!' then single attack NW killed bee without HP damage. Stepped north x63,3 full HP, no close visible or warning; dart trap x62,3 under weapon glyph, don't mistake glyph for safe terrain. G7 source trap.c dotrap: Levitation avoids pit/hole/bear trap but not DART_TRAP, so do not swap Lev for this. PR/cold/half phys reduce dart risk, yet planned useful rehearsal of actual physical jumping over intermediate trap via blessed T boots. From safe x63,3 verify x62,3 and 61,3, landing x60,3 clear dry visible. Swap O off→T on only while no adjacent threat, check status every action; #jump targeting exact x60,3 horizontally west3; verify actual passed over dart trap/no status/hp/landing then restore O on dry. If other threat appears before jump, abort or return O; don't deliberately land on trap. After crossing continue west via x57,3→56,4→55,5. Keep n/Y. No workaround for sleep gas until actual test later.",
     "G7 ACTUAL T22210–20: dry start63,3 HP153; removed O boots T22212 AC−10, second killer bee appeared61,3; stopped gear swap, farlook confirmed, single Q throw west killed with no damage. W T jumping boots T22214 AC−12, no near threat. # jump Return exact 'Where do you want to jump?', cursor 4×3 with actual target 'floor of a room' x60,3 and screenshot, . validated exact 'You pass right over a dart trap.' Landing x60,3 T22215 HP153 unchanged. Removed T T22217, restored O T22219 exact speed increased/AC−13. Step x61,3 verified no trap (uncursed dagger), picked Q T22220 exact. This is actual intermediate-trap jump proof in live 3.6.7-1 Valley. Known dart x62,3 hidden under weapon; never step there blindly. Sleep gas at5,3 still unattempted; same 3.6.7 source dothrow.c intermediate trap semantics, use exact verified route. Next west x60,3→59,3..57,3→56,4→55,5 west52,5→51,5 etc; keep Y/n until Moloch temple.",
     "T22220–30 went west via61,3→57,3→56,4→55,5→51,5→50,4→49,3→46,3; known items avoided/left. Lemure farlook confirmed killed one blow; bone devil threw dart, wielding crossbow welded, two & ahead x42,3 and x43,4, minor demon further. G7 known anti-magic trap45,3 directly W, impassable wall below/above at trap junction. Source 3.6.7 trap.c case ANTI_MAGIC: MR wearer takes rnd4 plus rnd4 for Orb half-damage (not cumulative), no energy drain; no Magicbane or other carry-MR artifact. Thus 2–8 HP maximum, not curse/status; prior actual 4HP. With nearby mobile foes and current HP153, PR/MC3/MR/reflection/Orb/very fast, deliberate single crossing to retain full speed/AC preferable to 8-turn boot swap near enemies. Verify no enemy on landing, no other status; if unusual damage/status retreat. Bone devil source monst.c LVL9 speed15 AC−1 MR40, 3d4 weapon and 2d4 poison sting; PR active and half physical, crossbow actually welded on one. Other & unknown, exact farlook before deliberate contact, camera/death/P available, keep n/Y and do not chase. Checkpoint before trap.",
-    "T22230–40: stepped onto known anti-magic45,3, actual 'You feel sluggish' 7HP, no power loss. Bone devil lightning whizzed by, caused flash blindness (not direct hit); immediately I restored 'You can see again' T22231. Adjacent bone devil farlook and 4 controlled sword strikes; it used wand create monster, spawned Grey-elf whose attacks missed, conflict bone devil fought elf. First bone devil killed T22233, moved off trap west x44,3; exact Grey-elf hostile attack and no peaceful label, one hit, second bone devil killed elf; second bone devil farlook SW and two strikes killed T22235. 'unnaturally quiet' T22235, possible deaf but no visible status; two I attempts 'Nothing happens', later actual 'You hear some noises in the distance' T22239 shows hearing back. Exact two-page i T22237 confirms all outside items unchanged, camera0:24, H1, O on/T off, Q1, n right/Y left, h/P/N/z/A/l/f/t etc intact, lit j, bag32. Later x43→42→41,3, isolated farlook lemure killed one blow, HP full153 at T22240. Route west via40→39→38,3, verify actual obstacles and warnings. Avoid known MAGIC trap33,10 (blind/deaf/summon), ideally diagonal detour on adjacent floor not jump unless safe. Priestess Moloch peaceful remove n and restore Z before exposure."
+    "T22230–40: stepped onto known anti-magic45,3, actual 'You feel sluggish' 7HP, no power loss. Bone devil lightning whizzed by, caused flash blindness (not direct hit); immediately I restored 'You can see again' T22231. Adjacent bone devil farlook and 4 controlled sword strikes; it used wand create monster, spawned Grey-elf whose attacks missed, conflict bone devil fought elf. First bone devil killed T22233, moved off trap west x44,3; exact Grey-elf hostile attack and no peaceful label, one hit, second bone devil killed elf; second bone devil farlook SW and two strikes killed T22235. 'unnaturally quiet' T22235, possible deaf but no visible status; two I attempts 'Nothing happens', later actual 'You hear some noises in the distance' T22239 shows hearing back. Exact two-page i T22237 confirms all outside items unchanged, camera0:24, H1, O on/T off, Q1, n right/Y left, h/P/N/z/A/l/f/t etc intact, lit j, bag32. Later x43→42→41,3, isolated farlook lemure killed one blow, HP full153 at T22240. Route west via40→39→38,3, verify actual obstacles and warnings. Avoid known MAGIC trap33,10 (blind/deaf/summon), ideally diagonal detour on adjacent floor not jump unless safe. Priestess Moloch peaceful remove n and restore Z before exposure.",
+    "T22240–46 west x41→40→39→38,3→39,4→38,5→37,6; farlook Lemure SW confirmed, two sword strikes kill full HP. Then x36,7→35,8. Actual distant bone devil drinks gain level potion at roughly x32,13, visible &; no nearby foes. Magic trap33,10 below visible, do not step; possible dry detour x35,8→34,9→34,10→33,11→32,12 (verify actual terrain and foes, screenshot map coordinate y=AX index+2); safe source-supported same intermediate jump if geometry/near foes permit, no Lev assumption. No close warnings at save, outer walls with distant warnings. S and actual prompt 'Really save? [yn] (n)', y then verified Hardfought Europe Logged in as Ensslin r [nh367-hdf] same account. T22246 HP153/153. Next episode resume, verify inventory/date/checkpoint, follow gate; avoid potion-enhanced bone devil or controlled source-based response; remove n before peaceful priest, restore Z, then proceed to sleep gas jump at5,3. No ascension yet."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2460,7 +2461,7 @@
     "Orb y carried grants half physical/spell, Warning and luck; invoke LEV_TELE per src/artifact.c and teleport.c. With Z TC and no Conf/Stun/Amulet, level_tele positive input 1 in Quest adds depth_start−1, clamps to quest start; valid means Home1, no zero/negative ever. Need G3 safe arrival/landing mechanics and burden resolve before invoking; source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/teleport.c ."
   ],
   "objective": "Legitimate ascension, completed Quest, now returned to Valley D30 with full HP, Bell3, Orb, death wand4, three blessed full-healing (1 accessible/2 protected). G2 controlled passage through central graveyard, then safe jumping boots bypass sleep gas and descent to Gehennom. Obtain Candelabrum and Book, invocation only after gate.",
-  "next_action": "x41,3 HP153; anti-magic and lightning incident fully resolved, inventory intact. Continue west via38,3→39,4→38,5→37,6→36,7→35,8→34,9 then avoid known magic33,10 via alternate dry field or jumping if no nearby threats. G2 individual threat checks; safe native save before actual execution boundary.",
+  "next_action": "Resume same native save at T22246 x35,8; south-west to x34,9 and plan dry detour around magic trap33,10 via34,10→33,11→32,12. Verify actual map and distant bone devil (gain level) before contact; maintain conflict/Y until near peaceful temple, remove n/restore Z. Dart jump actual proven; sleep gas still pending.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6128,6 +6129,12 @@
       "observed_at": "2026-12-26T09:54:43.934Z",
       "turn": 22240,
       "summary": "Anti-magic 7HP and separate lightning flash blindness cured via I, both bone devils and lemure defeated, Grey-elf killed by conflict, verified full outside inventory T22237 including v0:24. HP153 restored Pw28 AC−13 XP94189 no statuses T22240 x41,3."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T09:57:14.420Z",
+      "turn": 22246,
+      "summary": "Valley x35,8 T22246 HP153/153 Pw28 AC−13 XL14 XP94206 normal hunger, n right/Y left/O on/T off, all items intact from last i. One more lemure killed, distant bone devil gain level. S/y verified EU Ensslin launcher r [nh367-hdf]."
     }
   ],
   "model_metadata": {
