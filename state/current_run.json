@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1579,
+  "sequence": 1580,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T03:43:21.344Z",
-  "checkpointed_at": "2026-12-26T03:43:21.344Z",
-  "base_revision": "3d6a3f49240db24a8dc069db2f81d9536cbe3607",
+  "observed_at": "2026-12-26T03:46:14.626Z",
+  "checkpointed_at": "2026-12-26T03:46:14.626Z",
+  "base_revision": "bf3312d2b56d71ee76bc3239d6f720c4207a8a42",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 29,
-    "turn": 20168,
-    "x": 30,
-    "y": 16
+    "turn": 20197,
+    "x": 19,
+    "y": 5
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
     "power": 32,
     "power_max": 32,
-    "ac": -15,
+    "ac": -13,
     "xl": 14,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 81319
+    "experience_points": 81365
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -83,10 +83,13 @@
     "T19451 wielded blessed rustproof +6 expert Excalibur; no further enchant above +5 starting spe (2/3 evaporation per source wield.c).",
     "T19544 uncursed luckstone M carried, benefits luck persistence/stone luck. n Conflict and Z teleport control known but not worn; W uncursed see invisible known but not consumed. Source verify blessing gives permanent SI before use.",
     "T19545 intrinsic permanent see invisible acquired from actual blessed W quaff; source 3.6.7 potion.c POT_SEE_INVISIBLE sets HSee_invisible FROMOUTSIDE when blessed. Do not lose via gremlin; no time-limited assumption. Critical protection against invisible threats in earlier runs.",
-    "T19547 exact 'You consume candied red dragon. You feel a momentary chill.' permanent intrinsic fire resistance via 3.6.7 eat.c givit FIRE_RES, red dragon level15 conveys MR_FIRE. No further FR assumption if gremlin theft or polymorph risk."
+    "T19547 exact 'You consume candied red dragon. You feel a momentary chill.' permanent intrinsic fire resistance via 3.6.7 eat.c givit FIRE_RES, red dragon level15 conveys MR_FIRE. No further FR assumption if gremlin theft or polymorph risk.",
+    "T20197 fresh leprechaun corpse consumed, actual 'Blecch! Rotten food! Everything suddenly goes dark. You feel very jumpy.' Intrinsic teleportation acquired per NetHack 3.6.7 eat.c givit TELEPORT; temporary food blindness. Z uncursed teleport-control ring worn, Y free action remains left; S off AC−13. No HP loss."
   ],
   "hypotheses": [],
-  "status_effects": [],
+  "status_effects": [
+    "Blind (rotten-food effect; duration unknown)"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -1021,8 +1024,8 @@
       "identity": "ring of teleport control",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15220 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 150, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base300. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T19544 direct complete identify and inventory exact ring of teleport control, uncursed, letter Z; not worn unless explicit."
+      "wear": "worn on right hand",
+      "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15220 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 150, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base300. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T19544 direct complete identify and inventory exact ring of teleport control, uncursed, letter Z; not worn unless explicit. T20196 explicit uncursed ring of teleport control on right hand, replaced S."
     },
     {
       "letter": "p",
@@ -1258,7 +1261,7 @@
       "identity": "ring of protection",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "right hand",
+      "wear": "carried, not worn",
       "notes": "T17342–45 found D24 x15,4, actual uncursed after altar. Type unknown; no blind equip. T17459 actual full inventory identify: ring of protection, uncursed, enchantment 2. Prior hypothesis superseded. T17514 actual worn AC−13. T17582 actual re-worn AC−13. T18129 malignant aura; exact T18142 cursed +2 ring, DO NOT WEAR until uncursed. T18203 exact moved to u bag of holding. Current letter reset on withdrawal. T18495 extracted cursed, T18496 blessed remove curse, T18499 exact uncursed +2 worn. AC−9→−11. T18615 actual re-worn AC−15. T18920 full direct inventory confirms carried, NOT worn. T18939 actual verified swap on dry protected tile: worn right hand. T19031–32 actual inventory or exact put-in confirms in bag of holding u, letter stale; reverify letter on extraction. T19149 direct inventory confirmed worn right hand and current letter S. T19549 removed on dry floor, AC−13. T19593 actual uncursed +2 ring of protection worn right, AC−15. T19971 removed on dry stair-side ice. T20027 exact worn +2 ring of protection, AC−15.",
       "enchantment": 2
     },
@@ -1516,7 +1519,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Home2 x77,14 exact wand of striking picked T19637; charges and BUC unknown, no blind zap (cursed backlash possible). Potential ranged control and remote drawbridge destruction only with safe distance and confirmed mechanics. Do not rely on charges. T20099–20100 direct altar drop/pick exact uncursed, charges still unknown."
+      "notes": "Home2 x77,14 exact wand of striking picked T19637; charges and BUC unknown, no blind zap (cursed backlash possible). Potential ranged control and remote drawbridge destruction only with safe distance and confirmed mechanics. Do not rely on charges. T20099–20100 direct altar drop/pick exact uncursed, charges still unknown. T20187–90 three verified zaps into isolated leprechaun: two hit, one missed. Remaining charges unknown."
     },
     {
       "letter": "h",
@@ -2131,10 +2134,11 @@
     "T18765 final exact kit unchanged except known l fire0:1, v camera0:67; x water walking boots, C Lev, T oilskin all carried (O speed, L protection, Y/S worn). m uncursed potion Lev, M extra healing and I unicorn horn, A1 blessed RC, y1 holy water, b1:1, F1. No Castle teleport; current NW locked door and peaceful giant inside. Next choose proactive s and controlled return from tower, not uncontrolled levelport.",
     "T19149 actual F wand digging (0:1), t undead turning (0:4) accessible; b wishing (1:1) protected in u still. No charging; preserve conditional downward digging and j teleport scroll. Camera v 0:55, full HP, no known healing potion.",
     "T19179 known j teleport scroll consumed to bypass D22 zoo; no confirmed teleport scroll remaining. Replace via safe acquisition, preserve F1 dig for conditional escape.",
-    "T19544 n uncursed ring of conflict, Z uncursed ring teleport control identified directly, both carried not worn. Conflict is conditional crowd control, avoid near peaceful/pets/shop/priest; TC allows controlled teleport when legitimate source available, not teleportation intrinsically. No teleport scroll currently."
+    "T19544 n uncursed ring of conflict, Z uncursed ring teleport control identified directly, both carried not worn. Conflict is conditional crowd control, avoid near peaceful/pets/shop/priest; TC allows controlled teleport when legitimate source available, not teleportation intrinsically. No teleport scroll currently.",
+    "T20197 intrinsic teleportation now confirmed; worn teleport control. Pending deliberate controlled #teleport/ctrl+t verification with sufficient power, nutrition and known lawful target on ordinary level after clearing blindness. Not reliable on no-teleport levels, stuns, Amulet restrictions or resource exhaustion."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Investigate D7 isolated teleport-granting monsters via telepathy; only safe engagements, verify corpse safety and ring of teleport control; no deeper Quest until independent escape gate met.",
+  "next_action": "Cure food blindness with known unicorn horn if applicable; verify effect. Test controlled intrinsic teleport in safe mapped dry ordinary-level square (power32, XL14, normal hunger).",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5124,6 +5128,12 @@
       "observed_at": "2026-12-26T03:43:21.344Z",
       "turn": 20168,
       "summary": "Human mummy killed on D8 without HP loss; safe route to upstair; verified D7 arrival at known downstair (30,16), HP148/148 AC-15 XL14/81319. No nearby visible monsters; ordinary command mode."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T03:46:14.626Z",
+      "turn": 20197,
+      "summary": "D7 leprechaun identified, killed after 2 successful wand hits and Excalibur, no HP loss; corpse verified fresh, Z fitted first, consumed and 'You feel very jumpy' plus temporary blindness. Distant troll south no adjacent threat."
     }
   ],
   "model_metadata": {
