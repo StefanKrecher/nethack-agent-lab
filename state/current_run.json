@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1851,
+  "sequence": 1852,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T23:36:15.614Z",
-  "checkpointed_at": "2026-12-26T23:36:15.614Z",
-  "base_revision": "6331218f019b5fa2fd7e6ea1bb4d3f8d03309203",
+  "observed_at": "2026-12-26T23:39:38.389Z",
+  "checkpointed_at": "2026-12-26T23:39:38.389Z",
+  "base_revision": "e664dcb31549723cb2716598e6692775bcfbffe9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Vlad's Tower",
     "dungeon_level": 39,
     "max_dungeon_level": 42,
-    "turn": 25555,
-    "x": 27,
+    "turn": 25576,
+    "x": 25,
     "y": 11
   },
   "stats": {
-    "hp": 153,
+    "hp": 141,
     "hp_max": 153,
     "power": 32,
     "power_max": 32,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 113166
+    "experience_points": 113603
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -2541,7 +2541,8 @@
     "Vlad middle D40 actual arrival at x19,13 after ladder; two adjacent discovered hidden doors west18,13 and south19,14, warning2 x19,7 x23,7 x27,15 away, no immediate hostile. Source tower2 offset +16,+6; ladder up local11,5 -> x27,11 expected, route via x24,12 north/left winding main central corridor and locked x26,10, validate actual map. Avoid optional niche doors and chests; one strangulation, one life saving.",
     "Vlad middle D40 down19,13 colon confirmed; east x20–23,y13→24,12→23,11→west x20,11→19,10→20,9→east26,9; locked door26,10 two negative #untrap tests/key unlock/open, then26,10→26,11→27,11 COLON upward ladder. All niche doors bypassed, no fights/damage, real route back known.",
     "Vlad top D39 arrival x27,11, closed locked door directly west26,11, warning5 x22,11 (expected Vlad but verify), warning1 at x19/23/27 y7 and y15 behind niche walls. Same source offset +16,+6, safe down ladder under current hero expected; confirm with colon. No Lev or status. Full HP153.",
-    "Top x27,11 actual colon down ladder. Telepathy T25552 and farlook exact Vlad the Impaler x22,11; 5 bats/1 wolf display in six niches behind walls. Blindfold off. Door26,11 two exact negative #untrap tests, then key unlocked, still closed. No local teleport observed T25554. R ANDOVA BEGARIN scroll bagged to free slot."
+    "Top x27,11 actual colon down ladder. Telepathy T25552 and farlook exact Vlad the Impaler x22,11; 5 bats/1 wolf display in six niches behind walls. Blindfold off. Door26,11 two exact negative #untrap tests, then key unlocked, still closed. No local teleport observed T25554. R ANDOVA BEGARIN scroll bagged to free slot.",
+    "Vlad top route from down27,11→door26,11→25,11→25,10→25,9→west door24,9 opened→19,9→inner door19,10 opened→19,11. One vampire fog→vampire killed; Vlad blinding thrown white potion, unicorn horn restored sight, Excal drain protection worked, minimum HP136. Four single Excal hits landed, repeated covetous teleport to down27,11 then harassment. Actual at25,11 T25576 'You hit Vlad the Impaler! Vlad the Impaler escapes down the ladder!' Now Vlad left level, no immediate hostile. On next action traverse x26,11→27,11 and follow down promptly, verify arrival and use single strikes. Upper niche doors not explored. Candle j getting short T25563."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2793,7 +2794,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Locate Vlad's Tower and secure Candelabrum, establish native Gehennom stairs and safe eventual Amulet return route; Book of the Dead still needed.",
-  "next_action": "G2/G4/G6/G7 PASS for opening from down ladder. Actual full i T25550 confirms n conflict left,Y FA right, a blessed rustproof +6 Excal wielded, dragon armor MR and reflection, Orb, d2 uncursed lizards, P blessed full healing open, q2 food, h RC; camera0:7. Vlad exact, known speed/damage/covetous; hold ladder; open west door with one action, observe and select single attacks when adjacent. Can retreat > immediately with no lev or prompt; use healing early, no chase. No local teleport actual. Avoid all niche fights.",
+  "next_action": "G2/G3/G7: Vlad wounded, explicit escaped down ladder. Safely move one step east to door26,11 then27,11, colon down and follow promptly. Arrival could be adjacent, HP141/153, P ready, Y FA/n conflict, Excal and Orb. If below ~120 or significantly falling use P, don't chase blindly. Checkpoint actual middle arrival. Hold ladder when possible to prevent further escape.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7415,6 +7416,12 @@
       "observed_at": "2026-12-26T23:36:15.614Z",
       "turn": 25555,
       "summary": "Top ladder colon down. Full inventory T25550 verified core gear and emergency items, R scroll stowed T25551. Exact telepathic farlook Vlad x22,11 T25552, blindfold removed; door west twice inspected negative and key unlocked T25555. HP153 unchanged. G2/3/7 prepared."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T23:39:38.389Z",
+      "turn": 25576,
+      "summary": "Opened top doors, vampire slain. Vlad threw blinding potion; I unicorn horn cured. Four successful Excal hits then exact Vlad escapes down ladder! HP141/153 XP113603, no Blind/drain, x25,11. Current native retreat two steps east."
     }
   ],
   "model_metadata": {
