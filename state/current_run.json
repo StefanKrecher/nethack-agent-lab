@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1754,
+  "sequence": 1755,
   "run_id": "attempt-25",
-  "status": "saved",
-  "observed_at": "2026-12-26T15:51:30.914Z",
-  "checkpointed_at": "2026-12-26T15:51:30.914Z",
-  "base_revision": "70007354796a741b12ef1e3ee197b87bf43a6d62",
+  "status": "active",
+  "observed_at": "2026-12-26T15:52:32.883Z",
+  "checkpointed_at": "2026-12-26T15:52:32.883Z",
+  "base_revision": "e84dee2d74786a8d20435759a07f933dda09c58b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -2586,7 +2586,8 @@
     "D35 sleep gas x46,17 actual14-turn sleep despite FA, fully woke without damage. Do not recross, use diagonal or T jumping boots. D35 web x11,16 seen and exited without restraint at St25. Fresh Grey-elf corpse eaten T23703, Satiated, NO 'wide awake' so sleep resistance not confirmed; no further food while satiated. Source 3.6.7 monst.c Grey-elf sleep conveyance, 350 nutrition; eat.c sleep gain message. Giant mummy destroyed 2 hits, 4HP lost then full; avoid old corpse. Three Grey-elves killed individually, max2HP loss recovered. Barrow wight destroyed one hit Excal drain protection. Y at34,8 is a statue of yeti, not monster. Telepathy T23718 identified 3 @ as nurse, lieutenant, wayfarer; blindfold promptly removed, Y/Z active; shapeshifting possibility remains. No equipment changes. New Q EH BUC unknown.",
     "G2/G3/G7 D36 arrival high-risk storm giant group; dry stair with verified escape, HP153 AC-13, PR/FR/MR/dual reflection/half physical/spell, a Excal+6; camera v expected15, P/Q and h ready, A tele0:1, F dig0:1, Y FA/Z TC worn; C lev and r shock carried not active. Avoid water without verified lev; do not fight 3 giants simultaneously without control. Source 3.6.7 monst.c storm giant weapon attack; conflict known and unequipped is option if safely swapped, but preserve TC for swamp. Camera blind/flee nearest first or retreat native stair when safe; inspect enemy movement after each action. No game turn since arrival.",
     "Juiblex critical sickness if engulfed: source 3.6.7 dig.c zap_dig: swallowed non-whirly monster hp→1 then expels, verified F dig0:1 reserved. Immediately zap F if swallowed (direction as required), verify expulsion; cure any confirmed sickness urgently with known blessed P full healing (potion.c healup cures sickness if not cursed) or known uncursed I horn (apply.c probabilistic, 35.4% zero, never rely on single attempt); repeated disease shortens timer to Sick/3+1 (mhitu.c diseasemu), do not wait. Q extra healing unknown BUC may not cure if cursed. Do not rely on death wand vs demon. Keep TC and no voluntarily enter water. Current n conflict active Y free action OFF; restore promptly after group. See invisible active.",
-    "T23759 steam vortex farlook verified; Excal one hit destroyed T23761. Conflict let storm giants fight each other, prevented crowd; remained full HP except one 1-point hit, recovered. Escaped Juiblex without adjacency after T23758; no engulf/sickness observed, not killed. Conflict removed on dry x64,7 T23765, C uncursed levitation activated with exact float message and Lev, Z TC remains right, Y FA off; giant boulder missed. Crossed only while Lev verified; no adjacent aquatic monster. No oilskin or independent water mobility; if wrap/lev loss risk, do not voluntarily expose; restore Y on dry when terrain permits. Avoid D36 optional Juiblex and prioritize down stairs, no confirmed local teleport, do not rely on it."
+    "T23759 steam vortex farlook verified; Excal one hit destroyed T23761. Conflict let storm giants fight each other, prevented crowd; remained full HP except one 1-point hit, recovered. Escaped Juiblex without adjacency after T23758; no engulf/sickness observed, not killed. Conflict removed on dry x64,7 T23765, C uncursed levitation activated with exact float message and Lev, Z TC remains right, Y FA off; giant boulder missed. Crossed only while Lev verified; no adjacent aquatic monster. No oilskin or independent water mobility; if wrap/lev loss risk, do not voluntarily expose; restore Y on dry when terrain permits. Avoid D36 optional Juiblex and prioritize down stairs, no confirmed local teleport, do not rely on it.",
+    "Operational validation correction: CP1754 CI 51970952724 rejected status 'saved' (not in schema enum). Native game save had independently succeeded; no game commands since. Valid status 'active' refers to alive ongoing run between native save episodic boundaries, as previous CP1748. Verify CI, no force push; preflight schema enum for future checkpoints."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -6661,6 +6662,12 @@
       "observed_at": "2026-12-26T15:51:30.914Z",
       "turn": 23768,
       "summary": "Steam vortex identity/kill, safe conflict retreat; exact removal n and wearing C plus Lev. Crossed four NW steps from dry64,7 onto dry60,3, full HP. Native S y confirmed menu Logged in as Ensslin r [nh367-hdf], no extra turn."
+    },
+    {
+      "kind": "checkpoint_validation",
+      "observed_at": "2026-12-26T15:52:32.883Z",
+      "turn": 23768,
+      "summary": "CP1754 CI explicitly failed invalid status only; same verified native save state preserved; corrected to schema-valid active. No gameplay or game-state changes."
     }
   ],
   "model_metadata": {
