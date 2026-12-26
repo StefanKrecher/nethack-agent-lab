@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1580,
+  "sequence": 1581,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T03:46:14.626Z",
-  "checkpointed_at": "2026-12-26T03:46:14.626Z",
-  "base_revision": "bf3312d2b56d71ee76bc3239d6f720c4207a8a42",
+  "observed_at": "2026-12-26T03:47:15.430Z",
+  "checkpointed_at": "2026-12-26T03:47:15.430Z",
+  "base_revision": "d7534c5be8ca86d9e3e6d1a869b0efa6c4756fce",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 29,
-    "turn": 20197,
-    "x": 19,
-    "y": 5
+    "turn": 20199,
+    "x": 31,
+    "y": 16
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
-    "power": 32,
+    "power": 2,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -84,12 +84,11 @@
     "T19544 uncursed luckstone M carried, benefits luck persistence/stone luck. n Conflict and Z teleport control known but not worn; W uncursed see invisible known but not consumed. Source verify blessing gives permanent SI before use.",
     "T19545 intrinsic permanent see invisible acquired from actual blessed W quaff; source 3.6.7 potion.c POT_SEE_INVISIBLE sets HSee_invisible FROMOUTSIDE when blessed. Do not lose via gremlin; no time-limited assumption. Critical protection against invisible threats in earlier runs.",
     "T19547 exact 'You consume candied red dragon. You feel a momentary chill.' permanent intrinsic fire resistance via 3.6.7 eat.c givit FIRE_RES, red dragon level15 conveys MR_FIRE. No further FR assumption if gremlin theft or polymorph risk.",
-    "T20197 fresh leprechaun corpse consumed, actual 'Blecch! Rotten food! Everything suddenly goes dark. You feel very jumpy.' Intrinsic teleportation acquired per NetHack 3.6.7 eat.c givit TELEPORT; temporary food blindness. Z uncursed teleport-control ring worn, Y free action remains left; S off AC−13. No HP loss."
+    "T20197 fresh leprechaun corpse consumed, actual 'Blecch! Rotten food! Everything suddenly goes dark. You feel very jumpy.' Intrinsic teleportation acquired per NetHack 3.6.7 eat.c givit TELEPORT; temporary food blindness. Z uncursed teleport-control ring worn, Y free action remains left; S off AC−13. No HP loss.",
+    "T20199 second application of uncursed unicorn horn cured rotten-food blindness; exact 'You can see again.' Ctrl+t then explicit controlled target prompt, Pw32→2; cursor selected verified dry floor x31,16 from x19,5; actual hero arrival x31,16 adjacent D7 down. Intrinsic teleport and worn Z control both function. No HP cost; 30 Pw, 100 nutrition source; check before reliance."
   ],
   "hypotheses": [],
-  "status_effects": [
-    "Blind (rotten-food effect; duration unknown)"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -2135,10 +2134,11 @@
     "T19149 actual F wand digging (0:1), t undead turning (0:4) accessible; b wishing (1:1) protected in u still. No charging; preserve conditional downward digging and j teleport scroll. Camera v 0:55, full HP, no known healing potion.",
     "T19179 known j teleport scroll consumed to bypass D22 zoo; no confirmed teleport scroll remaining. Replace via safe acquisition, preserve F1 dig for conditional escape.",
     "T19544 n uncursed ring of conflict, Z uncursed ring teleport control identified directly, both carried not worn. Conflict is conditional crowd control, avoid near peaceful/pets/shop/priest; TC allows controlled teleport when legitimate source available, not teleportation intrinsically. No teleport scroll currently.",
-    "T20197 intrinsic teleportation now confirmed; worn teleport control. Pending deliberate controlled #teleport/ctrl+t verification with sufficient power, nutrition and known lawful target on ordinary level after clearing blindness. Not reliable on no-teleport levels, stuns, Amulet restrictions or resource exhaustion."
+    "T20197 intrinsic teleportation now confirmed; worn teleport control. Pending deliberate controlled #teleport/ctrl+t verification with sufficient power, nutrition and known lawful target on ordinary level after clearing blindness. Not reliable on no-teleport levels, stuns, Amulet restrictions or resource exhaustion.",
+    "G7 materially improved: actual controlled intrinsic teleport tested T20199, cost 30 Pw. Can rely only when XL>=12, Pw>=30, adequate nutrition, no blocking status/level restriction, known safe destination, control ring worn. Currently only Pw2 so recharge/regen before Quest; not a substitute for emergency consumables on no-teleport levels."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Cure food blindness with known unicorn horn if applicable; verify effect. Test controlled intrinsic teleport in safe mapped dry ordinary-level square (power32, XL14, normal hunger).",
+  "next_action": "Return toward D12 via mapped stairs while power regenerates; rest only in observed safe position if needed. Seek additional healing/holy water and reassess Quest Gate G7 with current power and actual level restrictions.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5134,6 +5134,12 @@
       "observed_at": "2026-12-26T03:46:14.626Z",
       "turn": 20197,
       "summary": "D7 leprechaun identified, killed after 2 successful wand hits and Excalibur, no HP loss; corpse verified fresh, Z fitted first, consumed and 'You feel very jumpy' plus temporary blindness. Distant troll south no adjacent threat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T03:47:15.430Z",
+      "turn": 20199,
+      "summary": "Horn success removed blindness; Ctrl+t exact target prompt, selected known dry x31,16, confirmed arrival, Pw2/32 HP148/148 AC−13. Controlled intrinsic teleport is verified."
     }
   ],
   "model_metadata": {
