@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1860,
+  "sequence": 1861,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T23:56:18.177Z",
-  "checkpointed_at": "2026-12-26T23:56:18.177Z",
-  "base_revision": "0a6a7de4dc3318e00649c28fbb4078b7684df127",
+  "observed_at": "2026-12-26T23:57:43.865Z",
+  "checkpointed_at": "2026-12-26T23:57:43.865Z",
+  "base_revision": "26f027602a40ca501224fbbb38a4c0df2a23079a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 42,
     "max_dungeon_level": 42,
-    "turn": 25626,
+    "turn": 25627,
     "x": 76,
-    "y": 15
+    "y": 13
   },
   "stats": {
     "hp": 153,
@@ -2552,7 +2552,8 @@
     "One bounded ordinary reentry D40→D41 actual again x21,13, no warning5. T25595 actual blocked teleport. Hypothesis Vlad escaped via branch into D42, not yet observed; source muse.c MUSE_SSTAIRS migrate to ledger_no(sstairs.tolev). No death evidence. Don't loop stairs.",
     "Bottom reverse route verified x21,13→east via25,13,26,12,27,12,28,11→door30,11→32,11→33,12–14→32,15→31,16→30,17→west20,17→19,16→18,15→17,14/13/12→18,11 native branch down. Guard stopped when warning3 too near; fresh control/checkpoint/CI verified, safe stationary telepathy, warning3 moved to21,11 behind solid wall x20 and warning2 east, reevaluated distance and exact floor/exit, no HP harm. D42 arrival second up70,20 actual farlook Vlad x71,20 directly east, boulder72,20. Entire pursuit explained by special stair escape, no missing actor now. Other warnings1 distant only.",
     "D42 Vlad adjacent east hit once T25616 (sixth total) then fled; actual telepathy T25618 sees V at native up63,10 (Vlad identity inferred from exact pursuit, reverify farlook before attacking). Other c at70,19 and64,20, inner tower cluster behind walls. Direct camera flash blinded chickatrice70,19 and turned fleeing, bypassed via71,20→72,19, blindfold on/off safely, C Lev worn left replacing n, Y right. No HP harm.",
-    "D42 verified reverse from72,19→73,18→74,18→75,18→76,17→76,16→76,15. Candle warning triggered halt; fresh tool/controls and current state verified. No immediate threats, actual inventory j lit low and u bag38, v0:6. Snuffed/dropped old j on known dry76,15 and took exactly one of ten unused candles; j lit bright, 9 unused bag (reserve7). No HP damage."
+    "D42 verified reverse from72,19→73,18→74,18→75,18→76,17→76,16→76,15. Candle warning triggered halt; fresh tool/controls and current state verified. No immediate threats, actual inventory j lit low and u bag38, v0:6. Snuffed/dropped old j on known dry76,15 and took exactly one of ten unused candles; j lit bright, 9 unused bag (reserve7). No HP damage.",
+    "After bright replacement j, north76,14→76,13; actual message 'A mysterious force prevents you from teleporting! The hair on the back of your neck stands up.' Stop batch, full HP no new status/warning nearby. Meaning of hair message not yet identified; inspect before next movement. Native S/y verified EU Ensslin r [nh367-hdf] same character."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2804,7 +2805,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Locate Vlad's Tower and secure Candelabrum, establish native Gehennom stairs and safe eventual Amulet return route; Book of the Dead still needed.",
-  "next_action": "Continue north from76,15 along newly verified route above. Fresh candle j lit, C Lev left Y FA right, Vlad last telepathy63,10. Use single movement after explicit 'burns brightly' and controlled routes thereafter. Save at safe boundary; preserve seven candles.",
+  "next_action": "Native save exact D42 x76,13 T25627 HP153/153 AC−13 Pw32/32 XP113603 Lev, C left Y right, n off, bright j plus 9 unused. Restore same EU account/version and verify exact state/CI. Investigate 'hair on the back of your neck stands up' message (no status/HP change) and actual nearby threats, then north known floor76,12→76,11→76,10→76,9→76,8→75,8→74,7→73,6→72,6→71,6→70,7→71,8→72,9→73,10→74,11→73,12→72,12→71,12→70,11→69,10→68,11→67,12→66,11→65,10→64,10→63,10 native up; observe and adapt. Vlad last telepathy V at63,10 T25618, exact identity farlook if close. Stay safe on mapped stair; if Vlad flees upstairs need follow, do not claim killed. G2/3/7, P heal ready, reserve 7 candles, native down8,20. Verify C off dry before native ascent.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7480,6 +7481,12 @@
       "observed_at": "2026-12-26T23:56:18.177Z",
       "turn": 25626,
       "summary": "At D42 x76,15 HP153/153 Lev. Bright new uncursed candle j lit after low warning, exact 9 remaining reserve candles. Current map and warnings checked; no immediate foe."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T23:57:43.865Z",
+      "turn": 25627,
+      "summary": "D42 east corridor x76,13 saved after fresh new bright candle j; HP153 no damage, Lev. Batch stopped on blocked teleport/hair message; no adjacent warning visible. Native S/y exact EU menu same Ensslin r [nh367-hdf]."
     }
   ],
   "model_metadata": {
