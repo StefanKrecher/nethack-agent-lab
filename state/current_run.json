@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1613,
+  "sequence": 1614,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-26T05:11:29.800Z",
-  "checkpointed_at": "2026-12-26T05:11:29.800Z",
-  "base_revision": "e2a69519285721a5815f63df61afce14c40a644b",
+  "observed_at": "2026-12-26T05:16:29.848Z",
+  "checkpointed_at": "2026-12-26T05:16:29.848Z",
+  "base_revision": "a701a3e12ca970d34c93ea35ccda0c58075a1800",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "The Quest",
     "dungeon_level": 4,
     "max_dungeon_level": 29,
-    "turn": 20844,
-    "x": 69,
-    "y": 8
+    "turn": 20889,
+    "x": 70,
+    "y": 9
   },
   "stats": {
     "hp": 148,
     "hp_max": 148,
-    "power": 23,
+    "power": 27,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -282,8 +282,8 @@
       "letter": "A",
       "identity": "wand of teleportation",
       "quantity": 1,
-      "buc": "unknown",
-      "notes": "Exact native pickup T20844 from dead isolated fire giant loot x69,8; earlier another giant self-zapped iron wand moved, later explicit 'picks up a wand of teleportation'. BUC and charge count unknown; prior monster use may have exhausted it. Do not rely before source-verified safe BUC/charge test on dry safe tile, with Z active, actual target and aftermath. Old letter A reused.",
+      "buc": "blessed",
+      "notes": "Exact native pickup T20844 from dead isolated fire giant loot x69,8; earlier another giant self-zapped iron wand moved, later explicit 'picks up a wand of teleportation'. BUC and charge count unknown; prior monster use may have exhausted it. Do not rely before source-verified safe BUC/charge test on dry safe tile, with Z active, actual target and aftermath. Old letter A reused. T20848 dipped A into f holy water, exact light blue aura => blessed from uncursed. T20889 blessed A zap NW from70,9 at boulder68,7 (source zap.c bhito rloco), actual boulder disappeared, corpses/loot relocated, > visible, no damage: one confirmed effective charge consumed, remaining unknown. No self-zap yet, known source tele() with Z control; preserve for emergency or identify; cannot assume remaining charge.",
       "charges": null,
       "wear": "carried"
     },
@@ -1503,10 +1503,10 @@
     {
       "letter": "f",
       "identity": "potion of holy water",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "blessed",
       "wear": "carried outside bag",
-      "notes": "Home2 water pickups T19603 and T19633, exact stashed T19606 and T19642. Not holy water until BUC verified. T20103 altar exact 2 uncursed water, NOT holy water, restashed. T20302 both uncursed water removed from u, f dropped, colon exact 2 uncursed water on Tyr altar. T20305 altar prayer exact light blue glow, Tyr well-pleased, light blue aura, colon 2 holy water and pickup f exact. T20306 split one into u, f exact one remains open."
+      "notes": "Home2 water pickups T19603 and T19633, exact stashed T19606 and T19642. Not holy water until BUC verified. T20103 altar exact 2 uncursed water, NOT holy water, restashed. T20302 both uncursed water removed from u, f dropped, colon exact 2 uncursed water on Tyr altar. T20305 altar prayer exact light blue glow, Tyr well-pleased, light blue aura, colon 2 holy water and pickup f exact. T20306 split one into u, f exact one remains open. T20848 open holy water consumed blessing A; one holy water remains protected in u."
     },
     {
       "letter": null,
@@ -2066,7 +2066,8 @@
     "Quest Home4 lower filler T20606: actual visible lava labyrinth, all } red lava on screenshot. Arrival up33,10 on dry small chamber, expected down68,7 visible actual >. Dry east path requires mapping around multiple lava regions; no adjacent enemy, H around60,6/61,17/9,19, a near52,9/56,10/72,12/60,14. Items tool26,9, armor33,8, ?26,14 and ?46,7, ?65,7, ring8,13; identity unknown. No assumption of walkable lava. Current Pw2, must regenerate before goal. Use visible-only BFS and verify tiles, no diagonal across dangerous lava; C lev and x water walking available if absolutely necessary but not active, WW allows lava only with FR and boot fireproof conditions; avoid relying on either untested for lava. F digging conditional.",
     "Home4 T20612–20748: retrieved lamp j26,9; ?26,14 exact enchant weapon deliberately left (Excalibur +6). Retreat 32,12→31,13→26,14 dry; 3 identified fire ants each killed single sword strike, no damage. T20632 spontaneous controlled teleport from26,14→down68,7 verified cursor 'staircase down' and arrival. Two giant kills and one giant beetle kill at east pocket; camera blinded both giants, each two sword attacks. One boulder missed and now boulder displayed x68,7 over known down; clear via safe push direction or confirmed striking before descent, do not push into lava from hazardous tile. Corpse+pear69,8; dry route from down68,7→69,8→69,9→70,9→71,9→72,9→73,10 verified. Two giants and fire ant around68–70 y5–7 still alive/attacking one another; lone H34,8 far. Saved x73,10 with no adjacent foe. Up33,10. Avoid all } lava, no Lev active.",
     "Home4 T20749–20764: conflict confirmed further fire giant and fire ant killed; surviving H used scroll of teleportation with shudder, then zapped self with iron wand and moved from69,8 to47,5; likely teleportation wand, not possession or definitive identity. Native dry approach x73,10→72,9→71,8→70,9→69,9→69,8→68,7. Actual 'There is a staircase down here' and two giant corpses (boulder removed by monster; no push needed). Spontaneous controlled tele at T20762 remained known down68,7. x67,6 corpse only; x66,6→65,7 scroll identify y picked, read nonconfused; j uncursed oil lamp and k wand striking0:2 exact. Distant giant x42,9 and H34,8 last. No adjacent monster, no damage.",
-    "Home4 T20765–20844: gremlin arrived on stair68,7, camera from safe range blinded and fled, self-zapped speed monster; two k zaps hit/resisted then miss, one sword hit when adjacent, spontaneous TC escaped to73,10. Gremlin killed by known fire trap around x63–65,y5 (exact square uncertain; ^ now63,5, avoid). More fire ants/giants approached while per-action monitored rest regen Pw14→23; fire ant killed with one blow and another giant pair fought under n, one killed, restored Y. Surviving giant picked up wand teleport and speed, camera blinded, advanced dry x74,11→73,10→72,9→71,9→70,9 and two sword attacks at H69,8 killed. Boulder stack x69,8: diagonal push moved one onto down68,7, second blocked; moved dry x69,9 then pushed north into lava69,7 from distance2 (source do.c squared distance>2 no HP splash), exact splash/sink, arrived x69,8 HP148. Down68,7 now boulder 0 again; can push NW from69,8 onto known dry67,6 if clear and no trap, verify one step. Pickup menu two exact wands, A teleportation and z speed monster; gems/corpses left. Ants x65,12 (distance4), x63,11 distance6, far x34,8. No adjacent threat."
+    "Home4 T20765–20844: gremlin arrived on stair68,7, camera from safe range blinded and fled, self-zapped speed monster; two k zaps hit/resisted then miss, one sword hit when adjacent, spontaneous TC escaped to73,10. Gremlin killed by known fire trap around x63–65,y5 (exact square uncertain; ^ now63,5, avoid). More fire ants/giants approached while per-action monitored rest regen Pw14→23; fire ant killed with one blow and another giant pair fought under n, one killed, restored Y. Surviving giant picked up wand teleport and speed, camera blinded, advanced dry x74,11→73,10→72,9→71,9→70,9 and two sword attacks at H69,8 killed. Boulder stack x69,8: diagonal push moved one onto down68,7, second blocked; moved dry x69,9 then pushed north into lava69,7 from distance2 (source do.c squared distance>2 no HP splash), exact splash/sink, arrived x69,8 HP148. Down68,7 now boulder 0 again; can push NW from69,8 onto known dry67,6 if clear and no trap, verify one step. Pickup menu two exact wands, A teleportation and z speed monster; gems/corpses left. Ants x65,12 (distance4), x63,11 distance6, far x34,8. No adjacent threat.",
+    "Home4 T20845–20889: boulder push NW from69,8 and N from68,8 blocked by heard monster, I later visible a68,6; no blindly repeat. Retreat dry x69,9→70,9→71,9→72,9→73,10→74,11. A blessed using f holy water T20848, no harm. Per-action monitored waits Pw23→27. Return x74,11→73,10→72,9→71,9→70,9; exact boulder0 at68,7, no adjacent foe. Blessed A zap NW from two-tile distance; source NetHack3.6.7 zap.c bhito WAN_TELEPORTATION rloco; actual map >68,7 now clear, source tile69,8 also clear, assorted loot relocated. No damage. Three a near north x69,6/70,5/70,4, a65,12 distance5. Current x70,9, nearest a distance3."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2163,7 +2164,8 @@
     "Wrest 409 unsuccessful attempts is empirically unlucky (~3.4% upstream iid probability), not proof of disabled mechanic; no more repeated zaps near threats. New large Mordor orc group east, likely weapon ranged risk; avoid alignment and group engagement, use known single-target control. Last isolated o26,11 not yet farlook; x65,7 observed trap and disorientation (likely teleport trap, verify), a53,5 stationary formerly giant corpse+ant statue, not automatically alive. Current food h1/H4 + bag2. G7 still unresolved escape, seek observed loot rather than stagnate.",
     "G7 Goal FAIL currently: Pw13<30, stairs obstructed by boulder, conflict n active, Y free action off; hostile giant picked up wand, boulders and scroll; avoid drawbridge/portcullis with striking threat. Goal source Val-goal lava moat, nondiggable fortress, teleport permitted; exact observed layout required. Restore free action once conflict no longer needed, verify clear down, power>=30, full HP, q, and defined dry/Lev crossing and return plan. New j lamp unknown type/BUC: do not rub blind, avoid burning last holy water without evaluating blessing and curse; one spare in bag.",
     "New teleportation-like iron wand carried by retreating fire giant, not acquired. Source read.c SCR_IDENTIFY cval>=1 nonconfused regardless BUC; actual two items ID. Lamp oil; no magic lamp wish available. G7 still FAIL at Pw14<30, stair now clear, FA restored; restore Pw at verified safe location, then source/goal gate.",
-    "New teleportation wand A potentially solves independent escape gap but BUC/charges unknown (monster self-use); do not rely until safe test. z speed monster known identity only. k striking depleted after two checked uses, no reliable charge. Gremlin threat successfully avoided intrinsic theft; source monste.c AD_CURS, mhitu.c nighttime 1/10 after hit. Avoid fire trap ^63,5. Current down68,7 blocked by single pushed boulder; from69,8 NW pushes to67,6 known dry if no foe, not lava. Do not assume more than one or successful displacement. Two fire ants approaching from west/south: handle before optional manipulation. Goal G7 FAIL Pw23<30 and A unverified."
+    "New teleportation wand A potentially solves independent escape gap but BUC/charges unknown (monster self-use); do not rely until safe test. z speed monster known identity only. k striking depleted after two checked uses, no reliable charge. Gremlin threat successfully avoided intrinsic theft; source monste.c AD_CURS, mhitu.c nighttime 1/10 after hit. Avoid fire trap ^63,5. Current down68,7 blocked by single pushed boulder; from69,8 NW pushes to67,6 known dry if no foe, not lava. Do not assume more than one or successful displacement. Two fire ants approaching from west/south: handle before optional manipulation. Goal G7 FAIL Pw23<30 and A unverified.",
+    "Goal still FAIL at Pw27<30. A confirmed one effective charge but residual unknown, no cursed backfire now blessed; do not assume further charges. Down clear after A zap; three ants north may now approach via newly open stair. Keep Y/Z, isolate fire ants on dry choke, avoid all lava. q healing, one holy water bagged and RC backup."
   ],
   "escape_options": [
     "Camera v proven two prior flashes, exact charges unknown; conditional blind/flee.",
@@ -2191,10 +2193,11 @@
     "T20305 two exact holy water potions carried f, plus blessed remove curse in bag. Direct water prayer succeeded. Keep one protected reserve and one accessible, target only verified item via dip; avoid re-prayer until time/conditions verified.",
     "T20350 q blessed potion of full healing directly verified, HP recovery now ready. Last wishing wand destroyed by legitimate wrest success; never assume further wishes. G7 improved with both controlled intrinsic teleport and healing/curse reserves, still requires current Pw>=30 and exact level restrictions.",
     "T20748 Pw13/32, still below 30 deliberate teleport cost; spontaneous teleport to mapped safe stair succeeded without power, not controllably timed. q blessed full healing directly verified, f open holy water and one bag reserve, F digging(0:1), v camera exact42. n conflict active and Y carried; Z retained.",
-    "New exact A wand of teleportation, accessible, charge/BUC UNKNOWN, not yet reliable. Source 3.6.7 zap.c self teleport and teleport.c restrictions, Z control retained. Use one holy water only in safe position to resolve curse uncertainty if necessary and test controlled target after reviewing risk; alternative regain Pw>=30. k striking(0:0) not counted. v expected39, q blessed full healing."
+    "New exact A wand of teleportation, accessible, charge/BUC UNKNOWN, not yet reliable. Source 3.6.7 zap.c self teleport and teleport.c restrictions, Z control retained. Use one holy water only in safe position to resolve curse uncertainty if necessary and test controlled target after reviewing risk; alternative regain Pw>=30. k striking(0:0) not counted. v expected39, q blessed full healing.",
+    "A blessed teleportation wand T20848, source self tele() and object rloco. At T20889 one actual successful directed object teleport cleared stair68,7 (no damage). Remaining charges unknown; do not rely as guaranteed independent self escape before charge confirmation; Pw27/32 now near threshold. One holy water remains bagged; blessed RC also protected."
   ],
   "objective": "Legitimate ascension, survival and capability gates; early-game stabilize, avoid optional melee, map stairs, acquire armor/food, safe Excalibur XL5 and independent escape resources. Apply Attempt24 postmortem rules: fresh BUC on tool switching, explicit charge/food/curse budgets and Wizard plan.",
-  "next_action": "Reconcile nearby fire ants from x69,8, full HP and Y/Z worn, no conflict. Isolate threats then verify safe dry stair-clearing push NW from69,8→68,7, boulder to67,6. New A teleportation wand and z speed, BUC/charges UNKNOWN; obtain safe BUC via holy dip if justified, verify a controlled activation and exact result without spending last known intrinsic power; don't presume residual charge. Continue power recovery >=30 and goal gate (Surtur, lava bridge, escape).",
+  "next_action": "From x70,9 full148 Pw27, verify clear down68,7, isolate approaching ants (farlook and checked +6 blows), recover Pw>=30/full32 without unnecessary combat, then G7 goal readiness with source-specific lava and drawbridge avoidance, no descent until safe. A blessed wand, one tested object teleport charge used, remaining unknown; reserve. Y/Z active; C Lev carried for dry equip/restore FA on dry. Verify down with colon and no nearby threat before native >.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5388,6 +5391,12 @@
       "observed_at": "2026-12-26T05:11:29.800Z",
       "turn": 20844,
       "summary": "Home4 x69,8 HP148/148 Pw23 AC−13 XL14 XP82671. Gremlin killed by fire trap after safe withdrawal, no HP harm. One fire ant and one giant killed personally; conflict killed second giant. Giant explicitly picked up teleportation wand and speed wand. Cleared boulder stack via one dry push and one straight push into lava from distance2; no molten splash HP. Picked A wand of teleportation and z wand of speed monster directly, charge/BUC unknown. Down68,7 blocked with pushed boulder. No adjacent threat, Y/Z active."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-26T05:16:29.848Z",
+      "turn": 20889,
+      "summary": "A dip holy water exact light-blue aura T20848, blessed established. At T20889 from dry x70,9 z A northwest under exact direction prompt; after actual settled screenshot boulder and loot removed from down68,7, > visible, Pw27 HP148 unchanged. One charged use verified, residual unknown. No monsters adjacent; ant near69,6 distance3; no active prompt."
     }
   ],
   "model_metadata": {
