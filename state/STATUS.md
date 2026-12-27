@@ -1,3 +1,7 @@
+## 2026-12-27 15:53 UTC — Attempt 25 confirmed death, postmortem archived
+- Attempt25 Val-Dwa-Fem-Law 3.6.7-1 died on D43, max D50, T29625, XL15/187 max HP, acid-less terminal illness from Demogorgon after Orcus summoned demons. Score 677650, genuine Amulet of Yendor carried. No ascension. EU original logged-in launcher explicitly Resume last save [none]. Public scoreboard not reachable by current lookup; public dumplog pending, no invented link.
+- Final CP2014 verified green; archived `runs/attempt-25/final_checkpoint.json`, `runs/attempt-25/report.md`; candidate lessons on `LESSONS_LEARNED.md` green CI. Main unmodified. Human notified once. Next attempt authorized under same v3.1 production and standard character policy only after archive. New candidates: deterministic disease-cure and escape reserves, anti-gating Demonbane, resolve Orcus before return, cursed gain-level option with mysterious-force caveat, pre-equip correct rings, preserve temperature-vulnerable medicines, verify keyboard mode. Existing run-specific facts must be reset.
+
 ## 2026-12-27 15:04 UTC — interrupted browser availability
 - Attempt 25 remains natively saved at verified CP2008 (D45, T29506, HP183/187, genuine Amulet carried); no new turns or terminal input in this episode.
 - Approved main SHA and runtime HEAD, exact CI and checkpoint verified. Original browser returned “Browser turn ended or cleanup is in progress”; documented recovery and one REPL reset yielded no available browser. Environment remains attached; no parallel connection started.
