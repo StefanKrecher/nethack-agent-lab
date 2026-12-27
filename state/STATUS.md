@@ -1,3 +1,6 @@
+## 2026-12-27 20:58 UTC — CP2077
+Attempt 26 saved at Minetown D7 (34,16), T4308, XL5 HP58/58 AC−2 Pw7/7 gold71, Hungry. D6 down at (71,17) found after extensive dark exploration; magic marker secured. Both rothes defeated; retreat and verified Elbereth restored full HP. Tuktoyaktuk general store discovered, likely Tyr temple nearby (audible prayer); no debt. Resume exact save and eat known food outside shop before exploration. Native save and authenticated resume launcher verified; CP2077 validate green. No ascension yet.
+
 ## 2026-12-27 20:31 UTC — CP2071
 Attempt26, NetHack 3.6.7-1 Val-Dwa-Fem-Law, saved T3914 Mines D6 (11,19), full 58 HP, AC−2, XL5, Pw7/7, $71. Blindness resolved without injury, hobbit killed, Mines D6 reached and extensively mapped. No visible down stair yet; known terrain checked T3900. Remaining frontiers noted. Native save and authenticated resume launcher verified; CP2071 validation green. No ascension yet.
 
