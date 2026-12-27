@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2006,
+  "sequence": 2007,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T14:32:53.983Z",
-  "checkpointed_at": "2026-12-27T14:32:53.983Z",
-  "base_revision": "77bc5313ba48197fc8d6446db60fc7f28bf53360",
+  "observed_at": "2026-12-27T14:39:43.487Z",
+  "checkpointed_at": "2026-12-27T14:39:43.487Z",
+  "base_revision": "cc1cbc74aadd68fa66f9be575a77b0754866d6ef",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "Gehennom",
-    "dungeon_level": 47,
+    "dungeon_level": 46,
     "max_dungeon_level": 50,
-    "turn": 29325,
-    "x": 38,
-    "y": 14
+    "turn": 29396,
+    "x": 70,
+    "y": 8
   },
   "stats": {
     "hp": 187,
     "hp_max": 187,
-    "power": 5,
+    "power": 10,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 207452
+    "experience_points": 208277
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1779,12 +1779,12 @@
       "notes": "Actual floor 8 darts at D33 x24,13, pickup T22887. Not wielded/quivered; potential ranged backup, BUC unknown. Confirm inventory before use; no blind throw near peaceful/other hazards. T23900–23904 eight thrown and hit ochre jelly, recovered only 2 actual T23907, at the ready. T25676 one dart fired NE at flaming sphere; hit, float recoil against wall Ouch 1HP; projectile not recovered. T27790 explicit selected drop while Lev at x34,14; recover at return, recheck item letters. T27820 all selected stash recovered (except shattered G)."
     },
     {
-      "letter": "q",
+      "letter": null,
       "identity": "food ration",
-      "quantity": 3,
+      "quantity": 2,
       "buc": "unknown",
-      "wear": "stowed in u bag",
-      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count. T26485 actual q food ration acquired from Green-elf loot; 2 by previous count. T28035 food ration eaten only after Hungry, one remains.; T28389 acquired additional food ration q, currently two expected; verify actual i.; actual 4 rations stacked and stowed to reduce injury encumbrance; retrieve when Hungry or before endgame.; T28490 one ration retrieved by exact quantity 1 and eaten T28494 Hungry; three remain bag."
+      "wear": "stowed in blessed bag u",
+      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count. T26485 actual q food ration acquired from Green-elf loot; 2 by previous count. T28035 food ration eaten only after Hungry, one remains.; T28389 acquired additional food ration q, currently two expected; verify actual i.; actual 4 rations stacked and stowed to reduce injury encumbrance; retrieve when Hungry or before endgame.; T28490 one ration retrieved by exact quantity 1 and eaten T28494 Hungry; three remain bag. T29333 exact bag3 rations, T29334 extracted one z, T29337 ate it on Hungry. Two left protected."
     },
     {
       "letter": "w",
@@ -2983,7 +2983,8 @@
     "D50 native up65,17 used successfully T29242 to D49 native down14,16 (center). T29244 equipped C lev left after removing TC, crossed fire15,16 protected b, then 16,15→17,14→18,13→19,12→20,11 dry, evaded ogre king one hit HP182, continued21,10→23,10, gargoyle blocked24,9 killed T29251 (steth Lv9 HP28 AC−4, two hits). At T29250 automatic 'You sense your surroundings (For instructions type a ?)' was browse_map/getpos per src/detect.c, Escape safely closed, no world turn. 24,9→25,8→26,9→27,10→28,9→29,8→30,8→31,8→32,8 fire escaped→33,8. Black pudding Lv15 HP48 AC6 blocked34,9: h wand cancellation SE T29258, stethoscope verified cancelled; two Excalibur hits killed T29259, no split or equipment corrosion, HP187. 34,9→33,10, removed Lev dry, TC left restored, stepped on native up32,10 and b healing withdrawn. T29264 native ascent successful to D48 x72,6 newly confirmed native down; D48 known native up9,6 on earlier run. Map east end partially unexplored; use mapping/terrain route or controlled teleport if actual teleport ability/charge verified, Amulet can cause teleport failure. Native save confirmed Ensslin EU launcher r Resume nh367-hdf.",
     "D48 native down72,6→68,6→68,4→66,4→66,8→61,8, discovered NE connections. T29275 black glow; full i audit: actual C lev cursed and w wand poly(0:0) cursed; q Amulet, a blessed Excal, U MR, X reflection, all worn gear including Z TC/Y FA remained intact and uncursed; blessed u and y. Source 3.6.7 zap.c cancel_item always unbless/uncurse and does not change ring of levitation type; bhito WAN_CANCELLATION applies to floor objects. Dropped C on isolated tile61,8, stepped east62,8, z h west T29276; long worm arrived adjacent on ring, steth Lv13 HP46 AC5, killed in two individually checked hits, HP187. T29278 picked up only exact C uncursed ring of levitation from pile, verified effect. No corpse. h remaining charges unknown; never bag. Current map x61,8 dry and no nearby threat, power29. Need reach known native up9,6. Ctrl+t requires30 Pw, current TC and intrinsic verified; Amulet 1/3 fail, no random destination if actual prompt and verified target.",
     "D48 x61,8→60,8→60,9 Pw30 T29280; brief telepathy via s showed no intelligent enemy within close range of known native stair9,6 (storm giants south y12–14). Removed s, ^T T29281 prompted exact controlled target (no Amulet failure). Chose coordinates9,6 from60,9 using getpos, actual hero teleported to9,6; colon explicitly staircase up. Pw30→0 and no HP loss; spent100 nutrition, no hunger status yet. Native < succeeded D47 down40,20 T29282 full HP. D47 up still unlocated; known north/west path from prior trapdoor36,16→37,16→38,17→38,20→40,20. Explore actual observed maze with frontiers, avoid optional mobs, source rules. Do not rely on at-will TP until power>=30. Spontaneous tele control can target known stairs only once found.",
-    "D47 from native down40,20→39,20→38,19→38,17→37,16 (xan blocked west, killed 2 strikes no injury, Grimtooth left at36,16)→36,16→34,16→34,18→32,18; gargoyle at32,17 Lv9 HP37 AC−4 destroyed 2 strikes T29291 full HP; north to32,14 stone golem Lv20 HP60, 3 attacks destroyed T29295 (min183), statue at32,13. 32,13→32,10→30,10→30,8→31,8. Cockatrice two tiles east, threw j elven dagger at distance2 T29301 then killed approaching c with one Excal strike. No stoning, no corpse eaten. Recovered j at33,8 T29303. East to38,8→38,4→42,4, clairvoyance expanded center-east map T29310; 42,4→42,10→40,10 discovered level teleporter at40,9, avoid. West34,10 then35,10→36,11→36,12→35,12→34,13→34,14→38,14. Clairvoyance expanded further T29325. Current 38,14 safe, native up still unknown. Candidate observed frontiers using cardinal BFS (known .# only): x47,14 via 8866662266666; 43,20 via886666222222226; 44,20; 46,20; 47,20; 47,12; 36,20 via88666622442244224422; choose safe current route and revisit full maps from actual terminal. West map edge around x28? Need systematically reach west/east frontier. Native save and launcher Ensslin/r verified."
+    "D47 from native down40,20→39,20→38,19→38,17→37,16 (xan blocked west, killed 2 strikes no injury, Grimtooth left at36,16)→36,16→34,16→34,18→32,18; gargoyle at32,17 Lv9 HP37 AC−4 destroyed 2 strikes T29291 full HP; north to32,14 stone golem Lv20 HP60, 3 attacks destroyed T29295 (min183), statue at32,13. 32,13→32,10→30,10→30,8→31,8. Cockatrice two tiles east, threw j elven dagger at distance2 T29301 then killed approaching c with one Excal strike. No stoning, no corpse eaten. Recovered j at33,8 T29303. East to38,8→38,4→42,4, clairvoyance expanded center-east map T29310; 42,4→42,10→40,10 discovered level teleporter at40,9, avoid. West34,10 then35,10→36,11→36,12→35,12→34,13→34,14→38,14. Clairvoyance expanded further T29325. Current 38,14 safe, native up still unknown. Candidate observed frontiers using cardinal BFS (known .# only): x47,14 via 8866662266666; 43,20 via886666222222226; 44,20; 46,20; 47,20; 47,12; 36,20 via88666622442244224422; choose safe current route and revisit full maps from actual terminal. West map edge around x28? Need systematically reach west/east frontier. Native save and launcher Ensslin/r verified.",
+    "D47 restored38,14→38,12→42,12→42,14→47,14. Hungry T29333; exact bag3 rations, withdrew1 z and ate T29337 safely; 2 protected rations remain. 47,14→52,14→52,16→54,16→54,12→52,12 spontaneous TC T29346 selected known west28,10, actual exact relocation with no damage. 28,10→27,10 telepathy invisible demilich24,8, removed s. West to21,10, demilich Lv21 HP103 AC−2 adjacent NE, 5 checked attacks, it fled, not killed; no HP loss nor actual black glow. Continued20,10→20,8→16,8; incubus Lv9 HP44 killed two hits. 16,9→16,12→14,12→14,4→4,4, Olog-hai Lv19 HP96 AC−4 west; evaded via4,5→4,12→4,18, minHP182 quickly recovered. 4,18→6,18→6,17 nalfeshnee L16 HP51 AC−1 two hits killed→6,15 red naga two attacks killed→6,14→8,14→8,12→6,12→6,8. Actual native up7,8 found, stepped and colon verified. T29389 spontaneous Amulet disorientation failed once with no movement; correctly continued. Native < succeeded D46 x70,8 T29396. D46 known previous native UP28,6, new native DOWN70,8. Avoid known traps x52,4 fire;16,6 fire;6,10 arrow;66,10 bear;38,12 portal (Wizard tower);38,11/37,12/39,12/38,13 squeaky;64,16 trapdoor (already descended earlier). Need get to upper stairs through safe map or TC when Pw>=30. Preserve food."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3238,7 +3239,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D47 x38,14 restored; native up unknown. Traverse safe observed frontier path, explore remaining maze in bounded batches. q genuine Amulet retained; no corpse consumption.",
+  "next_action": "D46 native down70,8 full HP, genuine q Amulet carried, Y FA/Z TC worn; b healing accessible, C uncursed, 2 protected rations. Native up28,6 known. Navigate dry paths, avoid fake Wizard portal, water and known trapdoor; do not enter Wizard tower again. Use spontaneous TC if offered safe known upstairs (Amulet disorientation possible) or ^T only Pw>=30; ordinary stairs. Eat single safe ration only when Hungry; secure more food on upper levels if accessible.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8790,6 +8791,12 @@
       "observed_at": "2026-12-27T14:32:53.983Z",
       "turn": 29325,
       "summary": "EU Ensslin launcher Resume nh367-hdf loaded version3.6.7-1 exact D47 x38,14 T29325 HP187 Pw5 AC−13. Same Valkyrie."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T14:39:43.487Z",
+      "turn": 29396,
+      "summary": "D47 native up7,8 found and verified; climbed to D46 x70,8 at HP187 and no status. Consumed single ration at Hungry, 2 remain. No corpse."
     }
   ],
   "model_metadata": {
