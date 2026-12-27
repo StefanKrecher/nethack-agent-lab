@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1953,
+  "sequence": 1954,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T09:04:49.567Z",
-  "checkpointed_at": "2026-12-27T09:04:49.567Z",
-  "base_revision": "86d0c0e3eca953fec6d8eb461441ec8baf9d4262",
+  "observed_at": "2026-12-27T09:07:21.553Z",
+  "checkpointed_at": "2026-12-27T09:07:21.553Z",
+  "base_revision": "f5c4b15f30830a9bdbf6c2bff644ad1d80dc8cb7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Wizard's Tower top (wizard1)",
     "dungeon_level": 40,
     "max_dungeon_level": 46,
-    "turn": 27790,
-    "x": 34,
-    "y": 14
+    "turn": 27812,
+    "x": 40,
+    "y": 11
   },
   "stats": {
     "hp": 187,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 173889
+    "experience_points": 175928
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1788,8 +1788,8 @@
       "identity": "brass lantern",
       "quantity": 1,
       "buc": "unknown",
-      "wear": "carried outside bag, exhausted",
-      "notes": "T23265 picked up at D33 x65,16. Backup light; fuel and BUC unverified, don't assume; T24070 actual lamp on; fuel duration unknown, BUC unverified. D40 actual 'Your lantern is getting dim' T24976,25026,25076,25101, still lit at save. Near expiry, exact fuel unobserved. T25126 'Your lantern has run out of power.' Treat exhausted. T25236 directly put into bag; old letter reused. Extracted T26166 together with one candle, actual T26167 'Your lamp has run out of power.' Earlier known exhausted T25126 already; avoid repeat test, can stash or discard when safe; retain seven ritual candles."
+      "wear": "temporary stash on dry floor Wizard1 x34,14",
+      "notes": "T23265 picked up at D33 x65,16. Backup light; fuel and BUC unverified, don't assume; T24070 actual lamp on; fuel duration unknown, BUC unverified. D40 actual 'Your lantern is getting dim' T24976,25026,25076,25101, still lit at save. Near expiry, exact fuel unobserved. T25126 'Your lantern has run out of power.' Treat exhausted. T25236 directly put into bag; old letter reused. Extracted T26166 together with one candle, actual T26167 'Your lamp has run out of power.' Earlier known exhausted T25126 already; avoid repeat test, can stash or discard when safe; retain seven ritual candles. T27791 exact lamp out of power; T27792 dropped dry with stash."
     },
     {
       "letter": "G",
@@ -1957,10 +1957,10 @@
     {
       "letter": "b",
       "identity": "C-ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "wear": "carried",
-      "notes": "T26362 exact pickup b; one ration reserve, safe nutrition type."
+      "wear": "consumed T27811 after Hungry",
+      "notes": "T26362 exact pickup b; one ration reserve, safe nutrition type. T27811 bland C-ration exact, hunger cleared."
     },
     {
       "letter": "k",
@@ -2053,6 +2053,14 @@
       "quantity": 1,
       "wear": "temporary stash on dry floor Wizard1 x34,14",
       "notes": "T27551 extracted for identification, scroll revealed only e. No blind wear. E mirror stashed earlier. T27790 explicit selected drop while Lev at x34,14; recover at return, recheck item letters."
+    },
+    {
+      "letter": "f",
+      "identity": "Book of the Dead (papyrus spellbook)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "T27807 exact success squeezing into inner gap x39,12 after staging reduced weight, T27808 farlook papyrus on Wizard death square x40,11, T27809 removed C only on dry, T27810 comma exact 'f - a papyrus spellbook.' Official 3.6.7 src/objects.c unique Book of the Dead appearance papyrus, dat/yendor.des guaranteed Book at Wizard x40,11. Actual possession verified, BUC unknown; do not read outside invocation. T27812 C Lev re-worn dry."
     }
   ],
   "identified_items": [
@@ -2833,7 +2841,8 @@
     "Wizard1 x35,14 opened moat door. From x36,14 retreated to x34,14 and lured fire giant away from krakens, killed two blows, dropped boulder in doorway. On dry tile temporarily removed C, pushed boulder from x35→x36→moat x37,14 successfully filled water ('Now you can cross it!'), restored C on dry x36,14. Q/R active throughout. Xan killed at door. Dry x36,15 reached; line NE x37,14 filled dry, x38,13 water, x39,12 inner diggable wall, x40,11 Wizard last confirmed. 14 safely verified empty F zap attempts T27612–25, no wrest yet; last thrown paralysis potion cost 1HP only, FA active. New ranged enemy far east at x43,15 demon and x44,14 Y; identify/monitor. G death reserve untouched.",
     "T27637 carnivorous ape killed at x35,14 door; oilskin grip prevention confirmed in actual message. Marilith blinded and fled, one Excalibur hit, remains alive and wanders southern walkway; x39,15 at last check. T27646 kraken killed with five Excal blows from dry x36,14 (four HP lost then recovered). T27729 F last charge finally wrested on dry x36,15 and direction NE verified; F turned to dust T27730. Source inner wall x39,12 likely opened, but farlook says unexplored (dark), not direct confirmation. HP187 AC−8 Lev, water defenses and G reserve active. No actual water entry yet.",
     "MAJOR T27777→78 Wizard of Yendor killed by G death ray; exact observed message. Prior blindfold telepathy T27731 farlook Wizard x40,11; after crossing to x38,13 visible wizard quaffed speed and inner diagonal opening x39,12 '.' confirmed. Hell hound behind Wizard used fire breath, reflection shield reflected. Book of the Dead NOT acquired. Attempted NE diagonal x38,13→x39,12 failed 'You are carrying too much to get through.' Source 3.6.7 src/hack.c cant_squeeze_thru: inv_weight()+weight_cap()>600 prohibits squeeze between two rock blockers. Need temporarily reduce actual weight <=600 on DRY protected tile without risking invocation artifacts or bag contents; alternatively wrest remaining x digging and open orthogonal wall x39,13 from x38,13, with safe retreat. Do not drop bag over water. T27731–51 killed marilith, vampire lord (bat transformed), multiple giant eels/krakens/piranha with Q preventing wraps. Retreated dry x34,14 and regenerated to187/187; T27786 native S/y verified same EU Ensslin launcher r [nh367-hdf]. No loss beyond F destroyed and G used; G normal depleted. Retain all Q/R/C/Y water kit; return route from x34,14 via x35,14→36,14→37,14 dry bridge→38,13 water→39,12 dry diagonal gap when weight resolved. Hell hound last near x40,12, remaining aquatic threats possible. Wizard dead, may resurrect with time; prioritize Book retrieval next session.",
-    "TEMPORARY STASH — x34,14 Wizard1 dry room. T27787 7 uncursed candles removed from u, T27788 all attached to P Candelabrum unlit; T27789 e uncursed remove curse retrieved. T27790 multi-drop on dry tile while Lev: bag u blessed containing 41 items explicitly intact on floor; 3084 gold, E pyramidal amulet, g unchanging, m dart, j elven dagger, T jumping boots, O speed boots, L protection cloak, q2 food rations, r shock ring, A zinc wand, w cold, W lightning, f sleep, t undead turning, K fire horn. G empty death wand shattered from drop while levitating; not retained. All exact reduced inventory: o reflection, a Excal+6, J/B/R/X/Q/U armor, b C-ration, D wolfsbane, d lizard, e RC, n/Y/C/S/p/Z rings, x digging empty/l fire0:1/k slow, P7 candles unlit N Bell0:3, s blindfold z lantern v camera0:2 V marker1:6 y Orb0:5 i key H stethoscope I unicorn horn M luckstone. Estimated actual weight ~567 from 3.6.7 objects.c, Book adds20 (<600 threshold), actual squeeze still must verify. Return promptly to x34,14 and recover all staged items on dry with Lev removed only then. Essential N/P/Orb, Q/R/C/Y, MR/dual reflection/Excal, RC and l lizard etc retained."
+    "TEMPORARY STASH — x34,14 Wizard1 dry room. T27787 7 uncursed candles removed from u, T27788 all attached to P Candelabrum unlit; T27789 e uncursed remove curse retrieved. T27790 multi-drop on dry tile while Lev: bag u blessed containing 41 items explicitly intact on floor; 3084 gold, E pyramidal amulet, g unchanging, m dart, j elven dagger, T jumping boots, O speed boots, L protection cloak, q2 food rations, r shock ring, A zinc wand, w cold, W lightning, f sleep, t undead turning, K fire horn. G empty death wand shattered from drop while levitating; not retained. All exact reduced inventory: o reflection, a Excal+6, J/B/R/X/Q/U armor, b C-ration, D wolfsbane, d lizard, e RC, n/Y/C/S/p/Z rings, x digging empty/l fire0:1/k slow, P7 candles unlit N Bell0:3, s blindfold z lantern v camera0:2 V marker1:6 y Orb0:5 i key H stethoscope I unicorn horn M luckstone. Estimated actual weight ~567 from 3.6.7 objects.c, Book adds20 (<600 threshold), actual squeeze still must verify. Return promptly to x34,14 and recover all staged items on dry with Lev removed only then. Essential N/P/Orb, Q/R/C/Y, MR/dual reflection/Excal, RC and l lizard etc retained.",
+    "MAJOR T27810 BOOK ACQUIRED. Reduced load succeeded T27807 x38,13→x39,12 tight diagonal, then T27808 x40,11 dry Wizard death square, farlook papyrus spellbook. Removed Lev only on dry and comma acquired f papyrus spellbook; source unique Book of the Dead. C-ration eaten only after Hungry, T27812 Lev restored on dry. Four squeaky boards around center and antimagic x40,10; avoid. Current x40,11 HP187/187 and water Q/R/C/Y active. Return southwest x39,12→38,13 water→37,14 dry bridge→36,14→35,14→34,14 STASH, do not forget. New piranha or aquatic threats possible; fourth kraken and hell hound killed. z depleted lantern also staged x34,14."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3087,8 +3096,8 @@
     "CURRENT D38 at T24195: verified NO LOCAL TELEPORT T24178; intrinsic/A wand/ring/scroll are not escape here. Retreat along observed dry corridors or native up8,5; v camera conditional sighted foe, F digging0:1 conditional emergency nonwhirly engulfer, z death0:2 eligible nonresistant target, P blessed full healing open plus reserve, h blessed RC. No assumption of levelport; separate gate. Older entries are historical.",
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
-  "objective": "Acquire Book of the Dead after confirmed Wizard kill, return safely and prepare invocation.",
-  "next_action": "IMMEDIATE: verify staged load and dry crossing, proceed x35,14→36,14→37,14 (dry fill)→38,13 water→39,12 dry gap. Q/R/C/Y all verified, no other active effects; estimated 567 weight plus Book20. Fight only blocking foes, verify Wizard not resurrected, step to x40,11 and acquire genuine Book. Lev must be dropped only on confirmed dry floor to pick up; re-enable before returning over water; recover whole stash promptly. Bag and equipment are temporarily at x34,14, NOT forgotten.",
+  "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
+  "next_action": "Return immediately via x39,12→38,13 water→37,14 dry fill→36,14→35,14→34,14. Q/R/C/Y active; Book, P7 candles unlit N Bell0:3 and Orb intact. Recover intact bag and all temporary stash on dry, only remove Lev on confirmed dry. Then re-equip standard dry loadout; assess Book BUC on lawful altar, RC and levelport via Orb from tower when safe. Do not read Book until invocation.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8322,6 +8331,12 @@
       "observed_at": "2026-12-27T09:04:49.567Z",
       "turn": 27790,
       "summary": "Seven uncursed candles attached to P; e RC retained. Dry multi-drop at x34,14 verified bag u 41 items remains intact on floor, G0:0 shattered, all other selected items landed, gold0, actual reduced inventory verified. HP187 AC-8 Lev. Source objects.c estimate 567 + Book20."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T09:07:21.553Z",
+      "turn": 27812,
+      "summary": "Actual squeeze success T27807, exact f papyrus spellbook pickup T27810 on Wizard's verified death square. Source uniquely identifies Book. T27811 Hungry resolved with C-ration, T27812 Lev restored. HP187 AC-8. Bell and Candelabrum 7 candles retained. Stash remains x34,14."
     }
   ],
   "model_metadata": {
