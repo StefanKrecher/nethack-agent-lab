@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1957,
+  "sequence": 1958,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T09:20:51.367Z",
-  "checkpointed_at": "2026-12-27T09:20:51.367Z",
-  "base_revision": "ad660788b2b3f7167f6f00053c0f712646394bac",
+  "status": "paused",
+  "observed_at": "2026-12-27T09:27:47.297Z",
+  "checkpointed_at": "2026-12-27T09:27:47.297Z",
+  "base_revision": "9c9a1a2e400ac4040363c587b71a7aaed5ad15c3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 30,
     "max_dungeon_level": 46,
-    "turn": 27857,
-    "x": 5,
-    "y": 12
+    "turn": 27947,
+    "x": 7,
+    "y": 3
   },
   "stats": {
     "hp": 187,
@@ -33,14 +33,14 @@
     "xl": 15,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 3084,
+    "gold": 84,
     "wisdom": 15,
     "strength": 25,
     "dexterity": 17,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 175928
+    "experience_points": 176837
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -127,7 +127,9 @@
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "temporary clairvoyance (source-confirmed priest blessing T27857; no exact remaining duration)"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -2868,7 +2870,8 @@
     "MAJOR T27810 BOOK ACQUIRED. Reduced load succeeded T27807 x38,13→x39,12 tight diagonal, then T27808 x40,11 dry Wizard death square, farlook papyrus spellbook. Removed Lev only on dry and comma acquired f papyrus spellbook; source unique Book of the Dead. C-ration eaten only after Hungry, T27812 Lev restored on dry. Four squeaky boards around center and antimagic x40,10; avoid. Current x40,11 HP187/187 and water Q/R/C/Y active. Return southwest x39,12→38,13 water→37,14 dry bridge→36,14→35,14→34,14 STASH, do not forget. New piranha or aquatic threats possible; fourth kraken and hell hound killed. z depleted lantern also staged x34,14.",
     "T27813–20 all artifact recovery and return succeeded: x40,11→39,12→38,13→37,14 dry bridge→36,14→35,14→34,14. Removed Lev only after reaching dry x34,14; all 18 surviving stash entries incl blessed bag u 41 items and 3084 gold recovered. Exact full inventory T27826 verifies f papyrus book, P uncursed 7 candles attached unlit, N Bell0:3, y blessed Orb0:5, e uncursed RC, q2 food rations, d lizard, Q/R/C carried OFF, O/L worn, Z/Y active, h new letter depleted sleep. No status, HP187 AC-13. No stash loss except depleted G shattered during initial Lev drop. Book BUC unknown; source uniquely identifies; do not read outside invocation.",
     "MAJOR T27827 controlled Orb levelport out of Wizard1 verified via #invoke y exact positive30 D30 Valley arrival x12,4 HP187/187 AC-13, no nearby visible hostile; Moloch altar x5,12 near west, known spiked pit16,7. Source 3.6.7 teleport.c level_tele excludes Amulet/endgame/Sokoban but not no-local-teleport Wizard tower; source artifact.c LEV_TELE calls level_tele. Orb last success T27827, new hidden cooldown rnz(100); avoid blind retries. D30 no local tp. BUC check Book on altar with peaceful priestess, no sacrifice/prayer, then prepare endgame and use Orb D46 only when sufficient cooldown.",
-    "T27827–46 Valley route safe x12,4→12,3→16,3→16,6→16,7 spiked pit via Lev→16,8 dry and Z restored→15,9→13,9→12,8→7,8→7,12→5,12 Moloch altar. Priestess peaceful no prayer/sacrifice. Book uncursed confirmed T27846. Bag audit 41 objects: 2667 gold, two lizard corpses, blessed gold detection, two earth, unknown ANDOVA, uncursed lev potion, object detect, known spare kit, poly wand0:1, no healing or charging. One lizard retrieved G, d retained one, one protected. W/w/h/K/z exhausted known tools stowed safe, new w poly0:1 extracted. T27852 controlled poly own five surplus floor items at5,14: redundant amulet vs poison, one of two earth, ANDOVA, object detect potion and exhausted lamp; results F octagonal amulet, K teleport scroll, create monster and leash left, potion lost; no hostile, HP full. Altar T27854–57 exact F and E uncursed unknown amulets, K uncursed teleport. No healing gained. All 3 invocation artifacts noncursed, 7 candles unlit N0:3."
+    "T27827–46 Valley route safe x12,4→12,3→16,3→16,6→16,7 spiked pit via Lev→16,8 dry and Z restored→15,9→13,9→12,8→7,8→7,12→5,12 Moloch altar. Priestess peaceful no prayer/sacrifice. Book uncursed confirmed T27846. Bag audit 41 objects: 2667 gold, two lizard corpses, blessed gold detection, two earth, unknown ANDOVA, uncursed lev potion, object detect, known spare kit, poly wand0:1, no healing or charging. One lizard retrieved G, d retained one, one protected. W/w/h/K/z exhausted known tools stowed safe, new w poly0:1 extracted. T27852 controlled poly own five surplus floor items at5,14: redundant amulet vs poison, one of two earth, ANDOVA, object detect potion and exhausted lamp; results F octagonal amulet, K teleport scroll, create monster and leash left, potion lost; no hostile, HP full. Altar T27854–57 exact F and E uncursed unknown amulets, K uncursed teleport. No healing gained. All 3 invocation artifacts noncursed, 7 candles unlit N0:3.",
+    "T27857 actual donation 3000 in-game gold to peaceful Moloch priestess, exact 'Thou art indeed a pious individual. I bestow upon thee a blessing.' source 3.6.7 priest.c 200*XL<=offer<400*XL and remaining<2offer gives timed clairvoyance rn1(500,500), regardless coalignment. Open gold84, bag gold2667. Valley route back via7,8→12,8→13,9→16,8→16,7 pit Lev→16,6→16,3→12,4→11,6→10,6→9,6→7,5→7,4 hidden pit Lev→7,3 dry. C off and Z restored. Tried T jumping boots from7,3, verified 4,3 'dark part of a room (illegal)' because no light, canceled ESC; tested all remaining oil lamps W/b/c, all no oil. Restored O speed boots, AC−13. Safe bounded monitored wait for Orb, interrupted by ghost touches: Andreas, Adri, Robert identified by farlook of blank glyphs and destroyed with individual Excal attacks; full HP recovered. T27947 one Orb invoke y failed 'ignoring you', age120 from T27827 and added hidden d(3,10) cooldown. No teleport prompt. Native S/y verified same EU Ensslin launcher r [nh367-hdf] at T27947 x7,3 HP187 Pw33 AC−13 XL15 XP176837. All 3 noncursed invocation artifacts held. No actual user pause. Next strategy avoid repeated fruitless waiting, solve dark trap jump. Source apply.c use_candelabrum outside invoking halves candle age (unused seven candles previously verified) and can snuff immediately; reserve use only if no safer lighting. If considering short light to enable verified 3-tile jump, calculate fuel margin and ensure ritual candles remain attached and unlit after, never leave burning; alternatively find another safe light or wait meaningful cooldown. No sleep trap deliberately triggered."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3123,7 +3126,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "Orb cooldown since T27827 (30 turns at CP). Proceed via known Valley temple→16,8→16,6 (Lev pit16,7)→12,4→11,6→9,6→7,5→7,3 (Lev over pit7,4) and jump safely across sleep gas5,3 to native down3,3 if suitable, make meaningful progress and look for useful safe healing/digging/portal supplies. Invoke controlled positive46 only when reasonable cooldown elapsed, no blind retries. Earth source dat/endgame.des/makemon.c guarantees Elvenking pickaxe in starting Earth cavern, minotaur destroyed by prior genocide so no guaranteed wand; Orb crystal ball 5 charges and INT8 failure risk, Amulet warmth when worn and systematic maps backup, blessed gold detection can detect traps when confused. Avoid risking viable character for perfect gear.",
+  "next_action": "Resume Attempt25 T27947 D30 Valley x7,3 HP187 AC−13 normal, Z/Y and standard combat kit, P seven uncursed candles unlit N0:3 f uncursed Book. Orb last success T27827, failed T27947 (hidden cooldown extended), do not retry promptly. Known down3,3 via open door6,3 and sleeping gas trap5,3. T jump failed because x4,3 dark; all four spare oil lamps and lantern empty. Next choose verified safe option: check whether closer dry doorway x6,3 gives valid jump target4,3 with T; if still dark, consider brief Candelabrum light only after source fuel analysis (all 7 unused, outside invocation halves age; light just for jump, immediately snuff, verify seven remain), or safe alternative source. Do not knowingly trigger sleep unless no safer option and threat audit. Continue D31 native progress/cooldown and obtain supplies if safe; Orb controlled positive46 after meaningful elapsed time. Book/P/N confirmed noncursed. Preserve all artifacts.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8381,6 +8384,12 @@
       "observed_at": "2026-12-27T09:20:51.367Z",
       "turn": 27857,
       "summary": "Book f uncursed verified on Moloch altar. All three invocation artifacts known safe BUC. Bag audit no heal/charging; extra lizard, K uncursed teleport and F/E uncursed unknown amulets. Bounded poly did not produce healing. HP187 AC-13 normal, priestess peaceful."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T09:27:47.297Z",
+      "turn": 27947,
+      "summary": "Temp clairvoyance from actual 3000 in-game gold donation source-vetted. Known safe trap bypass via Lev success; jumping canceled due target dark, all three remaining oil lamps empty. Three ghosts killed, HP187; one controlled Orb invocation failed, no move. Native S/y verified same account r save. All 3 noncursed artifacts held."
     }
   ],
   "model_metadata": {
