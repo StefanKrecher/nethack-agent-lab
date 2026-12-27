@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2066,
+  "sequence": 2067,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-27T20:01:23.561Z",
-  "checkpointed_at": "2026-12-27T20:01:23.561Z",
-  "base_revision": "03c51d779f698ef53f57a6a016d3d204e713e0e3",
+  "status": "active",
+  "observed_at": "2026-12-27T20:04:11.792Z",
+  "checkpointed_at": "2026-12-27T20:04:11.792Z",
+  "base_revision": "3c467244f47f2e6d5ea5635055c6009b6e4db2cf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -339,7 +339,7 @@
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Authorized continuation: restore Attempt26 exactly T3488 Mines D5 (53,14) HP58/58 AC−2 XL5, still Blind. G8 emergency priority: no new exploration or attack while blind; retreat further east via known (54,14),(55,15),(56,15),(57,14) etc if hostile pursues. Controlled one-action searching in verified safe location without hostile telepathy glyph within 5, reassess after each; yellow light blindness 10d20 turns; no known cure, do not use unidentified cyan potion blindly; Elbereth unverified while Blind. When vision returns, re-check inventory and threat positions, remove hostile hobbit at range or controlled combat, go down staircase (43,16) only when safe. Keep weight <=600 and checkpoint-budget clamp. Safe native save verified.",
+  "next_action": "Resolve blindness safely: retreat from hobbit and manes if needed, use controlled rest at known remote safe tile, telepathy for threats; no blind exploration. Once sight restored, return toward down (43,16) using known map and safe combat.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -653,6 +653,12 @@
       "observed_at": "2026-12-27T20:01:23.561Z",
       "turn": 3488,
       "summary": "Mines D5 (53,14), HP58/58 Pw7/7 AC−2 XL5 $71 Dx13 Blind. Floating eye eliminated entirely at range and weapons recovered; manes killed. Hobbit caused yellow light explosion T3470, Blind and full HP; retreated 18 turns through verified map and no injury. S/y then authenticated Ensslin launcher resume nh367-hdf observed. Blindness persists, no ascension."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T20:04:11.792Z",
+      "turn": 3488,
+      "summary": "Authenticated Ensslin launcher resumed saved nh367-hdf game. Exact 3.6.7-1 post-release build 8b4a575d7e9df6eacf187bfed899886b4b79e5f6; hero (53,14), HP58/58 Pw7/7 AC−2 XL5 $71 Blind, Mines map and turn match CP2066. Vi movement restored, zero turns. Authorized control files reverified sequentially after transient connector response failure."
     }
   ],
   "model_metadata": {
