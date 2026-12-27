@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1937,
+  "sequence": 1938,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T07:08:36.848Z",
-  "checkpointed_at": "2026-12-27T07:08:36.848Z",
-  "base_revision": "1f23c6fd15b936e70e8697258dabced3e38a6ff3",
+  "observed_at": "2026-12-27T07:12:27.055Z",
+  "checkpointed_at": "2026-12-27T07:12:27.055Z",
+  "base_revision": "88bd1f649a462c64fb830f62a87771b5419e3ead",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Wizard's Tower bottom (wizard3); portal from D46 verified",
     "dungeon_level": 42,
     "max_dungeon_level": 46,
-    "turn": 27381,
-    "x": 29,
-    "y": 16
+    "turn": 27404,
+    "x": 35,
+    "y": 13
   },
   "stats": {
     "hp": 179,
     "hp_max": 179,
-    "power": 19,
+    "power": 21,
     "power_max": 32,
-    "ac": -8,
+    "ac": -13,
     "xl": 14,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 148980
+    "experience_points": 153084
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -116,14 +116,13 @@
     "T27239 n uncursed conflict LEFT; Y free action RIGHT remains. Z teleport control carried off, C levitation off, s blindfold removed again T27265. Bounded crowd-control while no TC, spontaneous tele uncontrolled. D46 cold touch resisted, exposed sleeping potion R shattered; no other known loss from curse spell yet, inspect inventory.",
     "T27291 exact inventory and native Lev: Q uncursed +0 oilskin cloak worn, R blessed +1 water walking boots worn, C uncursed levitation LEFT, Y free action RIGHT, Z TC carried OFF, n conflict OFF, O +2 speed boots and L +2 protection cloak carried, GDSM MR/dual reflection/half physical/spell preserved. AC−8, slower than O. Oilskin prevents initial AD_WRAP when uncursed per mhitu.c; redundancy C/R prevents immersion, but no guarantee against all hazards. Restore combat kit only on confirmed dry safe tile after moat operation.",
     "T27316 fully restored dry combat kit: C Lev removed40,12, Z TC LEFT, Y FA RIGHT, Q oilskin removed, L cloak protection +2 donned, R WW boots removed and O +2 speed donned, very fast message, AC−13. Q oilskin and R WW accessible outside bag; C carried. G death effective against kraken T27295, six normal charges expected from previously exact0:7, reverify if needed.",
-    "T27381 water configuration Q oilskin, R water walking, C levitation left, Y retained; AC−8, HP179, no teleport control worn on noteleport Wizard3. No water entry yet."
+    "T27381 water configuration Q oilskin, R water walking, C levitation left, Y retained; AC−8, HP179, no teleport control worn on noteleport Wizard3. No water entry yet.",
+    "T27404 full dry kit restored: L fireproof+2 protection MC3, O fireproof+2 speed boots very fast, Z TC left, Y FA right, MR GDSM and reflection o/X unchanged; Q/R/C carried off. AC−13 HP179 no Lev/Blind."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
   ],
-  "status_effects": [
-    "Levitation from uncursed C left ring; water walking R +1 blessed and noncursed Q oilskin cloak worn; Y free action right, MR and dual reflection retained. No Blind, hunger normal, no encumbrance."
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -643,8 +642,8 @@
       "identity": "wand of digging",
       "quantity": 1,
       "buc": "uncursed",
-      "notes": "T10056 Inuvik paid267. Price base200 (teleportation/cancellation/polymorph/create monster) or base150 with unknown surcharge, exact type unknown. No blind zap, no bag, secure BUC and safe engraving test outside shop; charges unknown. T10111 voluntary tame housecat stood on isolated marble wand33,17 without reluctance, recovered T10114. E F on verified dust 'test' T10115 directly identified wand of digging and engraved exact Elbereth in floor, one observed charge; source mkobj.c initial 4–8 if fresh generated, actual remaining not formally known, do not assume. 3.6.7 dig.c zap_dig: down on ordinary diggable non-stair clear floor creates hole when Can_dig_down, may fail/pit on restricted levels, up/on stairs makes falling rock, no blind use; horizontal escape through diggable rock. Never bag any wand. T10179–80 G8 emergency z F down from ordinary bare floor D13 x64,11: exact 'You dig a hole through the floor. You fall through...' and D14 HP104 unchanged. SECOND observed charge, exact remaining unknown. Actual independent escape proven, conditional on allowed floor. Do not use on stair or restricted geometry. T12391–92 third successful observed charge z F west from63,10, actual new corridor y10 from62 west through57; avoid uncertain remaining charges. Source 3.6.7 dig.c zap_dig: swallowed non-whirly, sets monster HP1 and expels if wand actually charged; not guaranteed with depleted wand. T13539–40 fourth successful observed use z F down from D17 ordinary bare floor8,17 exact hole and fall D18. Olog AND pet followed through hole, so does not guarantee escaping adjacent enemies. Exact charges remaining unknown; likely limited. Direct altar BUC and pickup at D20 x28,6 T13764–13774 verified uncursed; exact charges/identity otherwise unchanged. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T16117 successful horizontal zap west from34,9 through Oracle outer wall; fifth observed use (exact remaining unknown), opened doorway33,9, no NPC harm. q backup untouched. T17459 actual full inventory identify: wand of digging, uncursed, charges(0:2). Prior hypothesis superseded. T17974 one F east from D27 x50,9, opened wall51,9; prior2→1 expected. Preserve last charge. T19031–32 actual inventory or exact put-in confirms in bag of holding u, letter stale; reverify letter on extraction. T19149 direct inventory confirmed carried and current letter F.",
-      "charges": 1,
+      "notes": "T10056 Inuvik paid267. Price base200 (teleportation/cancellation/polymorph/create monster) or base150 with unknown surcharge, exact type unknown. No blind zap, no bag, secure BUC and safe engraving test outside shop; charges unknown. T10111 voluntary tame housecat stood on isolated marble wand33,17 without reluctance, recovered T10114. E F on verified dust 'test' T10115 directly identified wand of digging and engraved exact Elbereth in floor, one observed charge; source mkobj.c initial 4–8 if fresh generated, actual remaining not formally known, do not assume. 3.6.7 dig.c zap_dig: down on ordinary diggable non-stair clear floor creates hole when Can_dig_down, may fail/pit on restricted levels, up/on stairs makes falling rock, no blind use; horizontal escape through diggable rock. Never bag any wand. T10179–80 G8 emergency z F down from ordinary bare floor D13 x64,11: exact 'You dig a hole through the floor. You fall through...' and D14 HP104 unchanged. SECOND observed charge, exact remaining unknown. Actual independent escape proven, conditional on allowed floor. Do not use on stair or restricted geometry. T12391–92 third successful observed charge z F west from63,10, actual new corridor y10 from62 west through57; avoid uncertain remaining charges. Source 3.6.7 dig.c zap_dig: swallowed non-whirly, sets monster HP1 and expels if wand actually charged; not guaranteed with depleted wand. T13539–40 fourth successful observed use z F down from D17 ordinary bare floor8,17 exact hole and fall D18. Olog AND pet followed through hole, so does not guarantee escaping adjacent enemies. Exact charges remaining unknown; likely limited. Direct altar BUC and pickup at D20 x28,6 T13764–13774 verified uncursed; exact charges/identity otherwise unchanged. T15200 inventory explicit BUC reverified after malignant aura T15171; current BUC as displayed. T16117 successful horizontal zap west from34,9 through Oracle outer wall; fifth observed use (exact remaining unknown), opened doorway33,9, no NPC harm. q backup untouched. T17459 actual full inventory identify: wand of digging, uncursed, charges(0:2). Prior hypothesis superseded. T17974 one F east from D27 x50,9, opened wall51,9; prior2→1 expected. Preserve last charge. T19031–32 actual inventory or exact put-in confirms in bag of holding u, letter stale; reverify letter on extraction. T19149 direct inventory confirmed carried and current letter F. T27390 last confirmed charge F horizontal east opened Wizard3 inner wall x33,13; now expected0:0, no normal charge.",
+      "charges": 0,
       "wear": "carried"
     },
     {
@@ -1790,9 +1789,9 @@
       "identity": "wand of death",
       "quantity": 1,
       "buc": "uncursed",
-      "charges": null,
+      "charges": 3,
       "wear": "carried outside bag",
-      "notes": "T23279 actual selective pickup from forest centaur loot at D33 x61,14, no zap by monster observed. New separate wand, BUC and exact charges unknown. Must verify before use; existing z(0:2) remains only confirmed charged death wand. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T25757 direct formal identify exact wand of death (0:7); prior altar showed uncursed. Seven confirmed normal charges, reserve primarily Wizard of Yendor and critical living foes. Source zap.c ZT_DEATH excludes demons, nonliving, vampshifters and resists_magm; mondata.c no innate MR via generic MR100, Wizard has MR_FIRE|MR_POISON and no AD_MAGM but worn GDSM/other extrinsic MR or reflection possible. Verify line and actual target, wand death heals Rider Death; never zap Death. Preserve all seven unless survival requires."
+      "notes": "T23279 actual selective pickup from forest centaur loot at D33 x61,14, no zap by monster observed. New separate wand, BUC and exact charges unknown. Must verify before use; existing z(0:2) remains only confirmed charged death wand. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T25757 direct formal identify exact wand of death (0:7); prior altar showed uncursed. Seven confirmed normal charges, reserve primarily Wizard of Yendor and critical living foes. Source zap.c ZT_DEATH excludes demons, nonliving, vampshifters and resists_magm; mondata.c no innate MR via generic MR100, Wizard has MR_FIRE|MR_POISON and no AD_MAGM but worn GDSM/other extrinsic MR or reflection possible. Verify line and actual target, wand death heals Rider Death; never zap Death. Preserve all seven unless survival requires. T27389 I wand category direct G (0:3) after 2 kraken and slime; reserve Wizard and critical threats."
     },
     {
       "letter": "H",
@@ -1840,8 +1839,8 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried outside bag",
-      "charges": null,
-      "notes": "T25252 master lich drop D42 x62,10, actual farlook and colon known type. Free slot by stowing empty blessed lamp x. T25254 exact pickup x and direct i T25255. BUC and charge count unknown; do not rely on unverified charges or self-zap. Potential anti-engulf reserve after safe charge/BUC verification, existing F exact0:1. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T26319 one successful east zap from30,20 broke outer wall31,20, exact opened route to32,20. Remaining charges unknown; F0:1 reserve maintained. T26477 second verified south horizontal zap from74,16 opens wall74,17, bypassing magic trap73,16. Remaining charges unknown; F0:1 protected. T26584 third observed horizontal zap west from46,10 opening stone45,10; actual new passage; remaining unknown."
+      "charges": 0,
+      "notes": "T25252 master lich drop D42 x62,10, actual farlook and colon known type. Free slot by stowing empty blessed lamp x. T25254 exact pickup x and direct i T25255. BUC and charge count unknown; do not rely on unverified charges or self-zap. Potential anti-engulf reserve after safe charge/BUC verification, existing F exact0:1. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T26319 one successful east zap from30,20 broke outer wall31,20, exact opened route to32,20. Remaining charges unknown; F0:1 reserve maintained. T26477 second verified south horizontal zap from74,16 opens wall74,17, bypassing magic trap73,16. Remaining charges unknown; F0:1 protected. T26584 third observed horizontal zap west from46,10 opening stone45,10; actual new passage; remaining unknown. T27389 selection exact Nothing happens, no prompt; depleted."
     },
     {
       "letter": "R",
@@ -1980,6 +1979,32 @@
       "buc": "unknown",
       "wear": "stowed in u bag of holding; letter stale",
       "notes": "D45 x72,20 exact known ring of free action picked up A T26849; native stash into bag u T26850 explicitly confirmed. No BUC assumption; before use verify safe remove test/altar if available. Current Y remains worn."
+    },
+    {
+      "letter": "c",
+      "identity": "concave amulet (unidentified)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried, NOT worn",
+      "notes": "T27397 direct pickup on Wizard3 ladder; do not remove reflection or blind wear, identify when safe. Old c magic marker0:0 bagged."
+    },
+    {
+      "letter": "Q",
+      "identity": "oilskin cloak",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried off",
+      "enchantment": 0,
+      "notes": "T27399 exact removed on dry ladder; retains grab protection when worn; must restore before water return."
+    },
+    {
+      "letter": "R",
+      "identity": "water walking boots",
+      "quantity": 1,
+      "buc": "blessed",
+      "wear": "carried off",
+      "enchantment": 1,
+      "notes": "T27389 I exact worn, T27402 removed on dry ladder. Independent backup with C."
     }
   ],
   "identified_items": [
@@ -2747,7 +2772,8 @@
     "D46 actual real fakewiz1: x42,12 dry east shore, water41,12–15, wall40,12 dug from42,12 west (x wand accepted, charge consumed, exact floor afterward). T27295 G death ray southwest from42,13 while telepathy verified kraken40,15 behind water line; exact 'You kill the kraken!', no damage. Silver dragon approached41,12; killed from dry42,12 T27304, max loss10. Lev/WW/oilskin enabled crossing water41,12 to dry40,12→39,12, actual magic portal38,12 discovered T27306, exact farlook T27308. Erinys38,13 killed T27308, no adjacent threats. Board39,12 and38,11, intact portal38,12. Restored full combat kit on dry40,12, HP179, AC−13, Z+Y restored, oilskin Q/WW R/C accessible.",
     "MAJOR Wizard3: D46 portal38,12 direct activation T27316, D42 x49,17 at T27317 'hair on back of neck stands up', colon exact magic portal under feet. Map shows previously explored exterior plus actual inner section, matches source dat/yendor.des local25,11 with +24,+6 offset. T27318 telepathy confirmed wolf49,14, ordinary lich39,12, vampire bat35,14; three/four aquatic ; at36,10/32,11/32,14/38,14, bee class group41–42/13–17, distant demons and humans. Actual ladder unknown. S removed T27319, HP179, no adjacent threat, full combat kit, n/C/s OFF.",
     "Wizard3 T27346 dry route: return portal49,17; wolf at49,16 changed to vampire lord then destroyed T27320 without HP loss. North entry room49,12→47,12 hidden door47,11 opened; north47,11→47,10 morning star→47,9 discovered hidden door48,8, open from48,9. Door48,8→48,7→west along y7 via secret door40,7 opened from41,7; west37..30,7 scroll of enchant weapon left, no use as Excal+6; x29,8→29,13 southern dead end. Return29,12→29,11→28,10 hidden door27,10 FOUND (CLOSED). Current safe side. Telepathy T27345: rust monster26,7, hezrou26,11, elf-lord25,11, additional humanlike warnings, trolls/demons exterior west; inner moat krakens and lich observed earlier. No adjacency through closed wall, no HP loss; exact save verified. S off.",
-    "Wizard3 reached south-west gate x30,16 by x27,10 west gate, x26,12-14 to x29,16. Gated combat defeated four elf-lords, rust monster, two hezrou, Olog-hai (corpse x26,13 now warning4 possible revival), black dragon and invisible ordinary lich. Inner gate x30,16 closed; dry x31,15-17 directly observed, fish moat beyond. Kraken and two giant eels telepathically verified. Return portal x49,17 via previously mapped east route. Current safe dry x29,16."
+    "Wizard3 reached south-west gate x30,16 by x27,10 west gate, x26,12-14 to x29,16. Gated combat defeated four elf-lords, rust monster, two hezrou, Olog-hai (corpse x26,13 now warning4 possible revival), black dragon and invisible ordinary lich. Inner gate x30,16 closed; dry x31,15-17 directly observed, fish moat beyond. Kraken and two giant eels telepathically verified. Return portal x49,17 via previously mapped east route. Current safe dry x29,16.",
+    "T27383–27404 Wizard3 second moat completed: dry x31,16→31,15→31,14→31,13; G death east from31,16 killed kraken34,16 T27384, G NE from31,15 killed kraken32,14 T27386, then green slime adjacent31,16 missed after s off, G south killed T27387. No HP lost; never touch/eat slime. x digging no charge T27389; verified F0:1, east from31,13 T27390 opened x33,13 dry; Q/R/C water kit traversed one water tile32,13→33,13 T27391, vampire bat→vampire lord destroyed x34,13 T27392. Inner ladder x35,13 actual colon 'There is a ladder up here', x34,13 and35,12/14 squeaky boards. C removed on dry ladder, c marker0:0 stashed and unknown concave amulet c picked T27397. Z left restored, Q removed L worn, R removed O worn; AC−13 HP179. Red naga west of moat breath seen T27402, no damage, no adjacent threat at x35,13. Return is via x34,13→33,13→32,13 water (equip Q/R/C first)→31,13 dry shore; x31,16 inner gate open, green slime corpse at31,16 must not eat; Olog revived on western route earlier."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3002,7 +3028,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "Open inner gate, use verified water safeguards Q oilskin, R water walking, C levitation left, Y free action right; reflection/MR retained. Re-scan eels/kraken, use ranged control if clear, use dry corridor south to shortest crossing and verify inner wall dig; do not eat dragon/troll corpse. Restore normal gear upon dry arrival before ladder.",
+  "next_action": "Ascend verified ladder x35,13 with full kit into Wizard2. Observe and classify immediately; prior source layout zoo/ladder; retreat down same verified ladder if crowd, bounded n conflict only when source confirms no local tele and safe to swap. Preserve G0:3 for Wizard/critical threats; no known charged digging, source upper tower route may use ordinary doors. No new water before Q/R/C restore.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8140,6 +8166,12 @@
       "observed_at": "2026-12-27T07:08:36.848Z",
       "turn": 27381,
       "summary": "Recovery: exact same live frame x29,16 HP179 Pw19 AC−8 Lev T27381; no gameplay after CP1936 CI schema rejection (stats hp/power must scalars and map_summary array). Preserve prior map entries, repair only representations, increment seq once and require CI. No game turns between CP1936→1937."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T07:12:27.055Z",
+      "turn": 27404,
+      "summary": "T27404 Wizard3 x35,13 HP179/179 Pw21/32 AC-13 XP153084 normal, no statuses. Ladder colon confirmed, 2 kraken and 1 green slime killed, F last charge used, G exact0:3, no water damage, full kit restored. CP1936 schema rejection repaired by green CP1937 before gameplay; now scalar fields and map array preflight."
     }
   ],
   "model_metadata": {
