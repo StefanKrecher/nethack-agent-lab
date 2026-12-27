@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1905,
+  "sequence": 1906,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T03:31:17.841Z",
-  "checkpointed_at": "2026-12-27T03:31:17.841Z",
-  "base_revision": "29411afb49aaff5a1bfd8654ee037e0a799e9776",
+  "observed_at": "2026-12-27T03:41:45.146Z",
+  "checkpointed_at": "2026-12-27T03:41:45.146Z",
+  "base_revision": "8becb2947f535d15a63ce11db6dcbe75d32f0d30",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gehennom (D43, exact level subtype not yet identified)",
     "dungeon_level": 43,
     "max_dungeon_level": 43,
-    "turn": 26210,
-    "x": 24,
-    "y": 7
+    "turn": 26331,
+    "x": 32,
+    "y": 4
   },
   "stats": {
-    "hp": 179,
+    "hp": 176,
     "hp_max": 179,
     "power": 32,
     "power_max": 32,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 120535
+    "experience_points": 121727
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -116,7 +116,9 @@
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Lev"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -1756,10 +1758,10 @@
     {
       "letter": "q",
       "identity": "food ration",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2."
+      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count."
     },
     {
       "letter": "w",
@@ -1834,7 +1836,7 @@
       "buc": "uncursed",
       "wear": "carried outside bag",
       "charges": null,
-      "notes": "T25252 master lich drop D42 x62,10, actual farlook and colon known type. Free slot by stowing empty blessed lamp x. T25254 exact pickup x and direct i T25255. BUC and charge count unknown; do not rely on unverified charges or self-zap. Potential anti-engulf reserve after safe charge/BUC verification, existing F exact0:1. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified."
+      "notes": "T25252 master lich drop D42 x62,10, actual farlook and colon known type. Free slot by stowing empty blessed lamp x. T25254 exact pickup x and direct i T25255. BUC and charge count unknown; do not rely on unverified charges or self-zap. Potential anti-engulf reserve after safe charge/BUC verification, existing F exact0:1. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T26319 one successful east zap from30,20 broke outer wall31,20, exact opened route to32,20. Remaining charges unknown; F0:1 reserve maintained."
     },
     {
       "letter": "R",
@@ -1887,10 +1889,10 @@
     {
       "letter": "j",
       "identity": "scroll of light",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "unknown",
       "wear": "stored in bag u; letter stale",
-      "notes": "T25976 large box44,16 two negative untrap, opened safely, only two light scrolls recovered. BUC check before reading or blanking. T26040 exact placed into bag of holding."
+      "notes": "T25976 large box44,16 two negative untrap, opened safely, only two light scrolls recovered. BUC check before reading or blanking. T26040 exact placed into bag of holding. T26331 exact extracted one, one remains protected."
     },
     {
       "letter": "Q",
@@ -1923,7 +1925,15 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried outside bag, lit",
-      "notes": "T26166 exact one recovered from eight; T26167 declined Attach to candelabrum, lit separate. Seven untouched in bag, no more dispensable candles."
+      "notes": "T26166 exact one recovered from eight; T26167 declined Attach to candelabrum, lit separate. Seven untouched in bag, no more dispensable candles. T26292 getting short, still lit T26331; reserve7 untouched."
+    },
+    {
+      "letter": "A",
+      "identity": "scroll of light",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried outside bag",
+      "notes": "T26331 exact one extracted from two; read only on safe nonconfused dry ground, source read.c ordinary radius5 blessed9 cursed darkens."
     }
   ],
   "identified_items": [
@@ -2660,7 +2670,8 @@
     "MAJOR G3/G6 T26088–89: controlled Orb of Fate invocation on safe D30 x7,3 elapsed151 since prior use returned exact prompt 'To what level do you want to teleport?'; positive42 entered, actual arrival D42 x6,17, full HP179/179 Pw31 AC−13, no statuses. Corrected branch-clamp hypothesis verified: within Gehennom target D42 succeeds. Orb cooldown restarted T26089; no instant reuse. Known D42 down8,20, exact map, hero in western corridor with &21,16 remote behind maze walls, warning2 x14,20 distant; no adjacent threat. Need confirm x6,18/19/20 and x7,20 dry/trap-safe, use C levitation for unknown pit/trapdoors where appropriate, remove before native stair on verified safe dry tile. G3 inspect D43 arrival immediately. D42 no native local teleport assumption; Y free action and Z control worn. No heal, G0:7 reserved, no need to reenter Vlad branch.",
     "D42 native down confirmed x8,20 after safe Lev route x6,17→6,18→6,19→7,20→8,20. Candle getting short T26090; eight unused bag, seven reserve, one disposable remains. Lev removed dry stair, Z TC restored left/Y FA right, full HP. Actual D43 arrival from native down at x5,20 T26095, direct ':' staircase UP. Dark bottom corridor, visible x3..7,20 with walls y19/21. No adjacent foe/warning or status; current subtype unknown. Source NetHack3.6.7 dat/dungeon.def wizard1 offset(11,6), wizard2/3 consecutive, fakewiz1/2 -6..-3 of Gehennom; cannot infer subtype from depth. Source dat/yendor.des fake towers identical moat geometry, real fakewiz1 central portal to wizard3; fakewiz2 amulet. Wizard3 no teleport/hardfloor, portal entry at local25,11, upper ladder11,7 behind moat with L and vampire lord; wizard2 ladders12,1 and14,11, zoo; wizard1 ladder6,5 and Wizard local16,5 guarded by hell hound/vampire lord/moat eels/krakens, Book local16,5. Need match actual map, never assume hidden state. Wizard source monst.c LVL30 speed12 AC−8 MR100, claw2d12 AD_SAMU steals invocation/quest items, spells, regenerative/flying/teleport, fire/poison resist; actual wand death ray bypasses generic MR if no extrinsic antimagic/reflection. G0:7 kept ready. Source wizard.c covetous strategy wants Book/cand/Bell, may teleport adjacent, heal via stairs/rloc inside tower. Need oilskin and independent levitation/water walking before moat, restore all defenses after. Seek actual lighting supplies/known safe route; candle may expire soon.",
     "D43 known native UP x5,20. Direct telepathy scan from up T26096 showed groups of intelligent mimics around x44–47 north and x64–70 east, distant demons at14,8/28,8/28,10, vampire bat etc; no adjacent. Restored sight; overview D43 no subtype annotation. C Lev left Y FA right, Z off for trap prevention. Full HP throughout. Western maze route x5,20→3,20→2,19→2,18 [dead-end north2,16→4,16]→6,18→6,12 [dead-end north6,8]→4,12→4,14→2,14→2,10→4,10→4,8→2,8→2,6→2,4→10,4→10,6→16,6→16,10→15,10→14,11 diagonal bypass boulder14,10→14,12→20,12→20,10→18,10→18,8→20,8→20,6. Alternate explored from2,6 east8,6 south8,13 ended at gold8,14 (unexplored beyond). Warning3 x14,8 locked beyond walls, several distant warning3/4, single-step when near. T26132 exact wisdom increased14→15. T26159 actual 'A mysterious force prevents you from teleporting!' D43 no local teleport verified. Adjacent SE x21,7 E farlook earth elemental; slow wallpassing foe, 3 individually verified Excal hits destroyed, no HP harm. Candle b consumed T26165, exact 8 unused protected remain, no lit light. Last disposable candle may be extracted individually or use source-verified scroll light safe nonconfused test (curse darkens only; blessed9 radius, ordinary5). Need preserve 7 unused for ritual. Current x20,6 safe from adjacent visible foes, warning3 x20,4 behind wall; verify telepathy and gear before prep. Actual D43 type unknown but no teleport consistent with real Wizard level or restricted maze.",
-    "D43 T26166–26210: candle b gone; prior exact 8 uncursed candles in bag, partial 1a extracted one k only, seven reserved. z brass lantern extracted but exact exhausted, prior recorded already T25126: redundant test consumed one action, do not repeat; k lit separately after declining attach. Route x20,6→22,6→22,14→24,14; telepathy small mimic mimicking boulder24,12, farlook confirmed, sight restored, x24,13 then exact reveal and two strikes killed, no damage. x24,12→26,12→26,14→26,16→24,16→24,18 DEAD END, return same path to26,12→26,8→24,8→24,6→28,6. Warning4 x28,12 not revealed by telepathy (mindless or not sensed, unknown exact); avoid assuming harmless. x28,8 farlook hezrou, another x29,8 actual same. Removed C on dry x28,6, n conflict left equipped with Y right; x28,7 actual hezrous fight each other. First 2 blows kill, second 3 blows kill, min171/179 (8HP loss), no disabling status. An Ogre King x29,8 exact farlook appeared next; G2 avoided third fight, retreated via28,6→27,6→26,6→25,6→24,6→24,7, full HP recovered. B unidentified x26,6 transient; no adjacent warning at24,7, remote1 x28,6 and3 x28,8. Current x24,7 dry, n conflict on, Y FA right; C/Z carried OFF. G3 no local tele D43; Orb last used26089, elapsed121, do not immediately retry without meaningful route. T26210 native S/y verified EU Ensslin launcher r [nh367-hdf] same save. No owner pause. Need preserve seven ritual candles, source read.c light scroll safe nonconfused controlled test as secondary lighting; seek fresh lamps/candles. Current D43 outer maze still no down/portal observed; continue from west route toward28,7 then east at28,8 as actual threats allow, maintain known return. Ogre king and warning4 possibly mobile. Keep conflict if group relevant and no peaceful targets; use C on safe dry when single threats clear, Y retained. Avoid needless fights and prioritize Book."
+    "D43 T26166–26210: candle b gone; prior exact 8 uncursed candles in bag, partial 1a extracted one k only, seven reserved. z brass lantern extracted but exact exhausted, prior recorded already T25126: redundant test consumed one action, do not repeat; k lit separately after declining attach. Route x20,6→22,6→22,14→24,14; telepathy small mimic mimicking boulder24,12, farlook confirmed, sight restored, x24,13 then exact reveal and two strikes killed, no damage. x24,12→26,12→26,14→26,16→24,16→24,18 DEAD END, return same path to26,12→26,8→24,8→24,6→28,6. Warning4 x28,12 not revealed by telepathy (mindless or not sensed, unknown exact); avoid assuming harmless. x28,8 farlook hezrou, another x29,8 actual same. Removed C on dry x28,6, n conflict left equipped with Y right; x28,7 actual hezrous fight each other. First 2 blows kill, second 3 blows kill, min171/179 (8HP loss), no disabling status. An Ogre King x29,8 exact farlook appeared next; G2 avoided third fight, retreated via28,6→27,6→26,6→25,6→24,6→24,7, full HP recovered. B unidentified x26,6 transient; no adjacent warning at24,7, remote1 x28,6 and3 x28,8. Current x24,7 dry, n conflict on, Y FA right; C/Z carried OFF. G3 no local tele D43; Orb last used26089, elapsed121, do not immediately retry without meaningful route. T26210 native S/y verified EU Ensslin launcher r [nh367-hdf] same save. No owner pause. Need preserve seven ritual candles, source read.c light scroll safe nonconfused controlled test as secondary lighting; seek fresh lamps/candles. Current D43 outer maze still no down/portal observed; continue from west route toward28,7 then east at28,8 as actual threats allow, maintain known return. Ogre king and warning4 possibly mobile. Keep conflict if group relevant and no peaceful targets; use C on safe dry when single threats clear, Y retained. Avoid needless fights and prioritize Book.",
+    "D43 T26210–26331: numeric movement active (k opened kick prompt, canceled no turn). At26,6 ogre king and vampire bat fight under conflict; 2 Excal hits kill ogre, min167 HP; vampire bat transformed, 3 vampire strikes destroy, no drain. At30,6 restore C Lev left, n off with Y FA. Northern dead end x30,4→12,4; southern dead end x28,10. Return via known route, Hungry T26262, q one ration eaten normal T26265. Pit fiend x6,4 (speed6 two weapon attacks4d2+grab2d4, source monst.c), min174, grabbed then released when third hit triggers monster escape scroll (not confirmed killed); fully recovered. Alternative west x8,13→9,14→10,15→10,20→12,20→12,18→14,18 (tinning kit left)→14,19→15,20→18,20 [18,18 dead end]→16,19→16,16→17,16→18,15 (verified diagonal bypass boulder18,16)→19,14→20,14→20,16→22,16→22,17→21,18→20,19→21,20→30,20 dead end. G4/G6 3.6.7 dig.c source confirms horizontal maze dig opens ONE ordinary wall, hardfloor not same as wall nondiggability. x uncursed digging at30,20 east success, new route31,20→32,20→32,12→32,10→32,8. Skeleton at32,7 identified, four Excal blows destroyed, min175, no speed loss message. x32,7→32,4 dead end, at32,4 HP176; no adjacent foe or new dangerous status, warning1 x34,5 and2 x34,7 beyond wall. Candle getting short T26292; bag exact2 scroll light, partial extraction one, actual A one, one protected; seven ritual candles untouched. Next return x32,10 and go east when checked; preserve native up5,20 route, new east cut verified. No native down yet."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2914,7 +2925,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "D43 x24,7 T26210 exact restored after connection closed and authorized normal login. Full HP, conflict and FA. Continue toward x28,6/7 after current threat scan; preserve seven ritual candles; verify Book route, no local teleport, no blind water crossing.",
+  "next_action": "D43 x32,4 T26331 HP176/179 Lev; C left/Y right, n/Z off, A one light scroll ready, k short still lit, seven untouched. Return south to32,10 then explore east; warnings 1/2 behind wall,4 farther east, single step near them. Source-confirmed horizontal digging shortcut x31,20 already opened. When candle expires, use actual A light scroll from safe clear-eyed area where it benefits exploration, then evaluate. No local tele. Locate native down or exact tower access. Do not attempt moat before oilskin+redundant mobility.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7860,6 +7871,12 @@
       "observed_at": "2026-12-27T03:31:17.841Z",
       "turn": 26210,
       "summary": "EU original tab disconnected, normal c/login returned Ensslin native r nh367-hdf; restored exact version 3.6.7-1 D43 x24,7 T26210 HP179/179 Pw32/32 AC-13 XL14/120535 gold3084, no status. G0 verified. No gameplay change."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T03:41:45.146Z",
+      "turn": 26331,
+      "summary": "Ogre/vampire destroyed, pit fiend escaped after releasing, q eaten, boulder bypassed without pushing; x east zap opened wall31,20 and east maze now accessible, skeleton destroyed. Exact A light extracted; seven candles untouched. D43 x32,4 HP176/179, Pw32/32 AC-13 XL14/121727, Lev."
     }
   ],
   "model_metadata": {
