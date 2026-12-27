@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1974,
+  "sequence": 1975,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T11:11:23.771Z",
-  "checkpointed_at": "2026-12-27T11:11:23.771Z",
-  "base_revision": "1b9cd01044512fc93f17fadad55006561da79df7",
+  "observed_at": "2026-12-27T11:20:51.187Z",
+  "checkpointed_at": "2026-12-27T11:20:51.187Z",
+  "base_revision": "b7e1cfe1d0716da0b56039c983312621f9db238a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 48,
     "max_dungeon_level": 48,
-    "turn": 28410,
-    "x": 24,
-    "y": 12
+    "turn": 28470,
+    "x": 70,
+    "y": 13
   },
   "stats": {
     "hp": 187,
     "hp_max": 187,
-    "power": 31,
+    "power": 8,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -36,11 +36,11 @@
     "gold": 84,
     "wisdom": 15,
     "strength": 25,
-    "dexterity": 17,
+    "dexterity": 16,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 185341
+    "experience_points": 185571
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -128,7 +128,9 @@
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "wounded legs inferred after land mine T28464 (Dex17→16 and Burdened, exact timeout unknown)"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -1006,8 +1008,8 @@
       "identity": "oilskin cloak",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "stowed in u bag of holding",
-      "notes": "T15045 tight fit exact; AC−9→−10, source MC2, waterproof cloak. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T17350–52 removed and direct altar exact uncursed +0, restored worn AC−11; verified wrap protection from source. T17459 actual full inventory identify: oilskin cloak, uncursed, enchantment 0. Prior hypothesis superseded. T18920 full direct inventory confirms worn. T18939 actual verified swap on dry protected tile: carried, NOT worn. T19031–32 actual inventory or exact put-in confirms worn; reverify letter on extraction. T19149 direct inventory confirmed carried and current letter T. T21002 exact successful put-in message; old letter may be reused, reverify on extraction.",
+      "wear": "stowed in u blessed bag T28470",
+      "notes": "T15045 tight fit exact; AC−9→−10, source MC2, waterproof cloak. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T17350–52 removed and direct altar exact uncursed +0, restored worn AC−11; verified wrap protection from source. T17459 actual full inventory identify: oilskin cloak, uncursed, enchantment 0. Prior hypothesis superseded. T18920 full direct inventory confirms worn. T18939 actual verified swap on dry protected tile: carried, NOT worn. T19031–32 actual inventory or exact put-in confirms worn; reverify letter on extraction. T19149 direct inventory confirmed carried and current letter T. T21002 exact successful put-in message; old letter may be reused, reverify on extraction.; temporarily stowed on dry land due wounded-leg burden. Retrieve and wear appropriate kit BEFORE any water or jumping.",
       "enchantment": 0
     },
     {
@@ -1363,8 +1365,8 @@
       "quantity": 1,
       "buc": "blessed",
       "enchantment": 1,
-      "wear": "carried outside bag, not worn",
-      "notes": "T17667 pickup K, T17674 altar blessed, dry wear T17680 AC−12 no Lev/speed message; exact +1 when bagged T17689. Unknown type, not levitation. Not established water walking. T18661 identify exact blessed +1 jumping boots, dry wear/remove tested and rebagged T18663. T21837 actual bag menu exact blessed +1 jumping boots, extracted T. T21839 O removed, T21841 T worn AC−12, #jump target verified floor x19,18 two south from altar19,16; period moved there T21842 HP153 full. Returned to altar T21843, removed T T21845, O speed boots re-worn T21847 exact speed message AC−13. T accessible, not worn. T24715 worn; #jump exact x23,4 from21,4, T24716 actual 'You pass right over a magic trap.' HP153 unchanged. Removed T24718, retained."
+      "wear": "stowed in u blessed bag T28470",
+      "notes": "T17667 pickup K, T17674 altar blessed, dry wear T17680 AC−12 no Lev/speed message; exact +1 when bagged T17689. Unknown type, not levitation. Not established water walking. T18661 identify exact blessed +1 jumping boots, dry wear/remove tested and rebagged T18663. T21837 actual bag menu exact blessed +1 jumping boots, extracted T. T21839 O removed, T21841 T worn AC−12, #jump target verified floor x19,18 two south from altar19,16; period moved there T21842 HP153 full. Returned to altar T21843, removed T T21845, O speed boots re-worn T21847 exact speed message AC−13. T accessible, not worn. T24715 worn; #jump exact x23,4 from21,4, T24716 actual 'You pass right over a magic trap.' HP153 unchanged. Removed T24718, retained.; temporarily stowed on dry land due wounded-leg burden. Retrieve and wear appropriate kit BEFORE any water or jumping."
     },
     {
       "letter": null,
@@ -1769,10 +1771,10 @@
     {
       "letter": "q",
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 4,
       "buc": "unknown",
-      "wear": "carried outside bag",
-      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count. T26485 actual q food ration acquired from Green-elf loot; 2 by previous count. T28035 food ration eaten only after Hungry, one remains.; T28389 acquired additional food ration q, currently two expected; verify actual i."
+      "wear": "stowed in u bag T28469",
+      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count. T26485 actual q food ration acquired from Green-elf loot; 2 by previous count. T28035 food ration eaten only after Hungry, one remains.; T28389 acquired additional food ration q, currently two expected; verify actual i.; actual 4 rations stacked and stowed to reduce injury encumbrance; retrieve when Hungry or before endgame."
     },
     {
       "letter": "w",
@@ -2000,18 +2002,18 @@
       "identity": "oilskin cloak",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried, not worn",
+      "wear": "stowed in u blessed bag T28470",
       "enchantment": 0,
-      "notes": "T27399 exact removed on dry ladder; retains grab protection when worn; must restore before water return."
+      "notes": "T27399 exact removed on dry ladder; retains grab protection when worn; must restore before water return.; temporarily stowed on dry land due wounded-leg burden. Retrieve and wear appropriate kit BEFORE any water or jumping."
     },
     {
       "letter": "R",
       "identity": "water walking boots",
       "quantity": 1,
       "buc": "blessed",
-      "wear": "carried, not worn",
+      "wear": "stowed in u blessed bag T28470",
       "enchantment": 1,
-      "notes": "T27389 I exact worn, T27402 removed on dry ladder. Independent backup with C."
+      "notes": "T27389 I exact worn, T27402 removed on dry ladder. Independent backup with C.; temporarily stowed on dry land due wounded-leg burden. Retrieve and wear appropriate kit BEFORE any water or jumping."
     },
     {
       "letter": "h",
@@ -2117,6 +2119,14 @@
       "buc": "unknown",
       "wear": "carried outside bag — NEVER PUT INTO BAG OF HOLDING",
       "notes": "Actual exact pickup D48 x24,12 T28410. Only use after source-verifying target and effect; no bag interaction."
+    },
+    {
+      "letter": "z",
+      "identity": "pick-axe",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "stowed in u blessed bag T28450",
+      "notes": "Actual pick-axe found on Elvenking corpse D48 58,19; picked up T28449 then stowed to eliminate Burdened. Essential independent digging for Plane of Earth; never wield before BUC/curse risk evaluated; retrieve before endgame. This z is NOT prior brown potion, which remains in bag."
     }
   ],
   "identified_items": [
@@ -2915,7 +2925,8 @@
     "D37 UP66,4→67,5→68,6→69,7→70,8→71,9→70,10→69,11→68,12→69,13→70,14→71,15→70,16→69,17→65,17 verified native DOWN. D38 arrival UP8,5 Baalzebub adjacent, resisted poison and controlled verified +6 Excal blows. Baalzebub escaped upstairs T28296; not pursued, NOT killed. At D38 x7,4 invoked Orb after 204 purposeful turns since failed T28092, prompt accepted positive 46. Actual D46 arrival x53,4 T28297 full HP187, no status; Orb succeeded (new cooldown starts). All artifacts carried, location of invocation square unknown, prior native UP28,6; avoid Wizard portal38,12 moat. Investigate candidate squares source-vetted via observed map, no hidden info.",
     "D46 T28301 crystal ball (Orb y originally 0:5) two failures Hallu/Blind cured immediately I unicorn horn, third succeeded using ^ trap detection, two charges estimated left. Legitimate map identifies D46 trap x4,4 rust;52,4 fire;16,6 fire;6,10 arrow;66,10 bear;38,11 squeaky;37,12 squeaky;38,12 magic portal (avoid);39,12 squeaky;38,13 squeaky;38,16 rust;64,16 trapdoor;22,18 trapdoor;30,18 statue;62,18 dart. NO Vibrating Square. Source dat/dungeon.def Gehennom (20,5) D30 entry means actual invocation D48–52 (bottom minus one), so earlier D46 objective was mistaken. D46 route from Orb53,4→54,4→54,6→52,6, unknown warning5 approached south, retreated via54,4→53,4; stashed b gold detection, e remove curse, K teleport, z brown potion; known fire trap52,4 FR 'You are uninjured', Book glowed but remained intact; crossed west via51,4→50,5→50,6→49,6 bone devil killed→48,6→48,4→46,4→46,9→45,10→44,11→44,13→45,14→48,14 dead end. Retrieved e,K; b,z remain bag. K consumed T28331 for controlled local teleport to safe mapped 62,8 after telepathy check. Southeast path62,8→63,8→64,9→64,12→65,12→66,13→66,14→65,14→64,15→64,16 known trapdoor, actual D47 x36,16 T28344 HP187. Source fall_through refuses Sanctum before invocation; descent intentional because D46 maze native down still unknown and avoids mind flayer and warning5.",
     "D47 trapdoor arrival36,16→37,16→38,17→38,20→39,20→40,20 native DOWN found and colon verified T28349. D48 native UP9,6 T28350, stethoscope east leocrotta34/34 AC4, killed one hit. Master lich teleported adjacent west, cold touch resisted, then east during combat; killed exact 'You destroy the master lich! The master lich’s body crumbles into dust' T28352, HP187 intact. Elf-lord farlook x11,6 (distance2), not attacked. Warning5 west x5,4 and south x8,11 unknown. Native UP9,6 colon exact, S/y native save verified original EU Ensslin launcher r [nh367-hdf] T28352. No actual VS found yet; D48 minimum possible invocation depth. D47 up still not mapped; D47 native down40,20 and D48 up9,6 known.",
-    "D48 from UP9,6→10,6 potion healing b acquired after shapechanger elf-lord killed; mastodon129 HP slowed with k then killed (HP min160, recovered187). x11,6→12,5→13,4→26,4→26,6→27,6→28,7→28,9→27,10 bypass boulder28,10, spontaneous controlled tele28,4 T28376. x29,4→30,5→30,6 dead end, back31,4 defeated succubus, x32,4 dead end scroll create monster left. Giant mummy killed29,4. Back28,5→28,9→27,10→26,9→25,8→24,8 ration q actual→18,8→18,7→17,6→16,7→16,10→20,11. Blindfold scan confirmed storm giant group x12,8/x13,10/south; isolated one giant HP87 at19,12 killed, picked c teleport wand T28404. x19,12→14,12→14,11→13,10; giant group and boulder volleys west, retreated to14,12 and spontaneous TC exact mapped wand24,12 T28410: h cancellation acquired. Clairvoyance still mapping intermittently (Escape exits map browse mode). Current x24,12 dry HP187 and no adjacent foe; south x24,13→24,14→24,15→24,16 while east wall separates threats. D48 native down or Vibrating Square not yet observed."
+    "D48 from UP9,6→10,6 potion healing b acquired after shapechanger elf-lord killed; mastodon129 HP slowed with k then killed (HP min160, recovered187). x11,6→12,5→13,4→26,4→26,6→27,6→28,7→28,9→27,10 bypass boulder28,10, spontaneous controlled tele28,4 T28376. x29,4→30,5→30,6 dead end, back31,4 defeated succubus, x32,4 dead end scroll create monster left. Giant mummy killed29,4. Back28,5→28,9→27,10→26,9→25,8→24,8 ration q actual→18,8→18,7→17,6→16,7→16,10→20,11. Blindfold scan confirmed storm giant group x12,8/x13,10/south; isolated one giant HP87 at19,12 killed, picked c teleport wand T28404. x19,12→14,12→14,11→13,10; giant group and boulder volleys west, retreated to14,12 and spontaneous TC exact mapped wand24,12 T28410: h cancellation acquired. Clairvoyance still mapping intermittently (Escape exits map browse mode). Current x24,12 dry HP187 and no adjacent foe; south x24,13→24,14→24,15→24,16 while east wall separates threats. D48 native down or Vibrating Square not yet observed.",
+    "D48 from24,12→24,17→25,18→27,18→28,17→28,16→26,15 pushed boulder26,14 north one; rust monster28,13 and disenchanter29,20 via blindfold farlook. Avoided with controlled Ctrl+t dry mapped34,14 T28420 Pw31→1. D48 SECOND fake Wizard-type moat observed x35–41 y13–15; stayed dry, no portal/travel to moat. 34,14→34,16→38,16→38,17→40,18 dead end→38,17→39,16→45,16→46,17→46,18→52,18→52,20 dead end→51,18→48,17→48,16 dead end→47,18→46,17→45,16 carnivorous ape west and confirmed disenchanter SW (105 HP AC-10). h cancellation SW zapped; no actual cancellation feedback captured before spontaneous TC, so monster cancellation NOT confirmed, did not melee. T28441 spontaneous tele to mapped dry56,14 escaped both. 56,14→56,16→55,16→54,17→54,19→55,20→58,20 killed Elvenking north, FA resisted paralysis potion, x58,19 loot pick-axe z & 2 food rations; z stowed, burden removed. Route58,19→58,18→58,16→60,16→60,14→62,14→62,12 push boulder north twice→62,11→63,10 bypass→66,10→66,12→70,12 triggered land mine T28464 & pit, HP182 and wounded leg Dx16/Burdened. Individually verified escape T28467–68 to70,13 HP187. Food q4, T jumping, R waterwalking and Q oilskin stowed individually (only these items), exact status no encumbrance T28470. Need retrieve before water/jumps; no dangerous wands in bag. Current 70,13 dry; x70,14/x71,14 observed floor. No down or VS found; D48 map extends most east and south but unexplored north-east; actual invocation still unknown, likely deeper because fakewiz special geometry."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3170,7 +3181,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "Explore D48 lower east corridors from24,12, use safe path and spontaneous/local controlled teleport if needed. No confirmed invocation square, no visible down yet. Keep h cancellation and A unknown zinc OUTSIDE bag. Avoid storm giant group, mind flayers, disenchanters; current b healing and c teleport valuable new resources. Check actual inventory before use.",
+  "next_action": "Continue D48 east border from70,13, beware known pit70,12, retain Y/Z, avoid disenchanters, watch wounded-leg recovery/Dex. Locate native downs or legitimate trapdoor; do not assume there is a VS on this level. Pickaxe and 4 food rations secured in bag; Q/R/T stowed, retrieve before hazards. c teleport, h cancellation (charge spent once, effectiveness unconfirmed), b healing open.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8530,6 +8541,12 @@
       "observed_at": "2026-12-27T11:11:23.771Z",
       "turn": 28410,
       "summary": "D48 full HP187, Pw31, AC-13, XP185341. Actual b healing, c teleport wand, h cancellation wand, additional q ration acquired. Multiple controlled isolated fights, giant mob avoided via exact mapped controlled teleport. No Amulet or invocation yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T11:20:51.187Z",
+      "turn": 28470,
+      "summary": "Actual z pickaxe and q4 rations secured in blessed bag after Elvenking kill. Land mine T28464, pit escape verified, recovered full HP187, unencumbered restored by stowing Q/R/T/q. Dex16 (wounded legs inferred), AC-13 Pw8, no other status. D48 x70,13."
     }
   ],
   "model_metadata": {
