@@ -1,3 +1,11 @@
+# STATUS — Attempt 25 — 2026-12-27 06:56 UTC
+
+**Native saved Wizard’s Tower bottom (wizard3) D42, max depth D46, x28,10 T27346 HP179/179 Pw16/32 AC−13 XL14/145950 gold3084, normal hunger/unencumbered.** Z TC left, Y FA right, C/n/s OFF. Q oilskin, R waterwalking, C Lev all carried. O speed/L protection worn. Logged in as Ensslin EU launcher r Resume last save [nh367-hdf] NetHack3.6.7-1. Last episode T27194→27346 (+152), CP1926–1934. [CP1934](https://github.com/StefanKrecher/nethack-agent-lab/commit/56d834a6257a57335bfe629b228eb2b0b7577f6d) [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52071764335). Scheduled native save only, not owner pause.
+
+- **Major milestone: real Wizard’s Tower reached.** D46 native up28,6, fakewiz1 real portal38,12; entry route dug40,12→water41,12→dry42,12. Kraken killed with one death charge; silver dragon and erinys killed. D42 return portal49,17 verified. Exact dry route via opened secret doors47,11,48,8,40,7 mapped to x28,10. Closed new secret door27,10; hezrou26,11, elf-lord25,11 and rust monster26,7 behind closed walls; isolate or bounded conflict while preserving FA. Wizard3 source noteleport/hardfloor, map +24,+6 from official portal25,11. Ladder at local11,7 only source expectation; requires observed confirmation. No blind moves near threats. Before moat equip Q oilskin/R WW/C Lev on verified dry floor, Y FA. Restore O/L/Z on dry island when safe. G six death charges expected for Wizard/critical living threats; never zap undead/demons. Book remains missing; Bell/Candelabrum/7 candles ready.
+
+--- Previous status ---
+
 # STATUS — Attempt 25 — 2026-12-27 06:26 UTC
 
 **Native saved D45 Gehennom x46,16 T27194 HP179/179 Pw30/32 AC−13 XL14/139167 gold3084, Satiated/unencumbered.** Z TC left, Y FA right, C/n/s OFF. Logged in as Ensslin EU launcher r Resume last save [nh367-hdf], NetHack3.6.7-1. Last episode T26853→27194 (+341), CP1921–1925. [CP1925](https://github.com/StefanKrecher/nethack-agent-lab/commit/b3e41637f82799a9e574879c3e29263fb0fbc220) [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52068649358). Scheduled native save only, not owner pause.
