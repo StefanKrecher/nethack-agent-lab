@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2042,
+  "sequence": 2043,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-27T17:38:53.959Z",
-  "checkpointed_at": "2026-12-27T17:38:53.959Z",
-  "base_revision": "fc320894019c58160a9f59a5caab735f5a929c25",
+  "observed_at": "2026-12-27T17:47:45.277Z",
+  "checkpointed_at": "2026-12-27T17:47:45.277Z",
+  "base_revision": "1384804ebbdc5ecda78b1661cc9df2299f644a63",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 6,
     "max_dungeon_level": 7,
-    "turn": 1494,
-    "x": 34,
-    "y": 12
+    "turn": 1625,
+    "x": 39,
+    "y": 9
   },
   "stats": {
     "hp": 39,
@@ -185,10 +185,10 @@
     {
       "letter": "q",
       "identity": "food ration",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "Sokoban x43,15 T1322 and under boulder H x41,15 T1325; inventory T1327 confirms 2 food rations. Eat only on hunger."
+      "notes": "Sokoban x43,15 T1322 and under boulder H x41,15 T1325; inventory T1327 confirms 2 food rations. Eat only on hunger. T1528 Hungry, ate one q at T1534, normal hunger restored, no adverse status; 1 remaining."
     },
     {
       "letter": "r",
@@ -238,7 +238,8 @@
     "D7 start native up x13,7. Gold19 at9,7 acquired T1215, total45. Exit x12,9→12,10→17,10→18,11→18,13→19,13; boulder20,13 bypass u to20,12→21,12→22,13→22,17. Second up stair x11,17 reached T1246, one dog adjacent T1255. Climbed second stair T1256 to Sokoban first level (display Dlvl:6), actual x38,10 down stair. Observed full puzzle with pits and boulders, map row6 '------  -----', row7 '|....|  |...|', row8 '|.0..----.0.|', row9 '|.0..=d..0..|' (ring/pet positions dynamic), row10 '|..---@---0.|', row11 '|---------.---', row12 '|..^^^<|.....|', row13 '|..----|0....|', row14 '--^|   |.0...|', row15 ' |^-----.0...|', row16 ' |..^^^^0.0..|', row17 ' |..----------', row18 ' ----'. Leftmost col32 on rows6–14,33 on bottom rows. Exact x/y and layout must be verified before any push, no boulder moves yet. One tame dog entered, observed at T1256. Orange under entry stair picked T1257; ring glyph on row9 but currently hidden under pet or moved. Normal hunger, HP39/39 AC0 XL3. No known threats.",
     "Sokoban 1 confirmed exact 3.6.7 soko4-1 layout from https://nethackwiki.com/wiki/Source:NetHack_3.6.7/dat/sokoban.des with map origin (32,6); Wiki nickname 1b https://nethackwiki.com/wiki/Sokoban_Level_1b but current 5.0 trap/solution differences must be checked against exact 3.6.7 initial pits. Source boulders A34,8 B42,8 C34,9 D41,9 E42,10 F40,13 G41,14 H41,15 I40,16 J42,16; pits x35,36,37 y12, x34 y14/15, x36–39 y16. Actual map T1327 after solved moves: A35,8; C34,8; B42,8; D35,9; E42,13; F40,13; G41,14; H40,15; I removed, J42,16. First pit x39,16 filled T1327. Remaining eight pits x36-38,16; x34,14 and15; x35-37,12. Pet initially obstructed A and C push destinations, marker I behind boulder; verified dog elsewhere then each push succeeded. D right once then left seven verified, E down three, H left one, I left into pit. Never move diagonally between blocking rocks/boulders; avoid pits outright. Actual coordinate x40,16, dog x42,15. Fourth food glyph x35,16 west of remaining pits. Do not follow current Wiki post-5.0 J lll blindly: in 3.6.7 next pit x38,16 requires J42,16 left FOUR, verify using 3.3/3.6.7 solution/calculator before proceeding. Ring o x37,9, wand p x44,14, two food rations q, orange n. Inventory readback confirms all. Saved native T1327, authenticated launcher resume nh367-hdf.",
     "Sokoban T1327–1363: validated full puzzle using orthogonal path search on 3.6.7 source/observed map: J→38,16 (4 left) T1336, E→37,16 T1355; both confirmed pits filled. Next G at41,14 (target36,16); character41,13. G push south blocked by pet behind boulder (I at41,15, no turn consumed T1363); don't blindly retry, wait until tame pet observed elsewhere then push only expected destination. Remaining boulders A35,8 B42,8 C34,8 D35,9 F40,13 G41,14 H40,15; remaining pits36,16;34,15;34,14;35,12;36,12;37,12. Plan finish G,H,F,B,D,C in that order. Repl scope mismatch caught by helper before command; actual puzzle and live state reverified, no additional input. Verified controls/CI; reconcile mutable helper state against screen before further commands.",
-    "Sokoban T1363–1494: pure observed-map orthogonal BFS planning validated all remaining pushes; rebuilt mutable state object after CUA REPL lexical binding mismatch. T1374 G filled36,16; T1377 tin r x35,16, T1379/T1381 two READ ME scrolls s (fixed earth locations source-confirmed). Acid blob farlook x42,11 T1389; waited behind dog, pet killed T1393 without hero passive acid exposure. T1408 H filled34,15; T1435 F filled34,14; golden naga hatchling farlook at41,16 T1478, pet fought, no longer visible after T1488 (death unconfirmed); hero stayed away. T1494 B filled35,12. Remaining boulders A35,8 C34,8 D35,9; remaining pits36,12 and37,12. Hero x34,12, tame dog x33,13. Inventory readback: 2 food rations q, orange n, tin r, 2 READ ME s, ring o, light wand p and g, cloak d/high boots l. Full HP, normal hunger."
+    "Sokoban T1363–1494: pure observed-map orthogonal BFS planning validated all remaining pushes; rebuilt mutable state object after CUA REPL lexical binding mismatch. T1374 G filled36,16; T1377 tin r x35,16, T1379/T1381 two READ ME scrolls s (fixed earth locations source-confirmed). Acid blob farlook x42,11 T1389; waited behind dog, pet killed T1393 without hero passive acid exposure. T1408 H filled34,15; T1435 F filled34,14; golden naga hatchling farlook at41,16 T1478, pet fought, no longer visible after T1488 (death unconfirmed); hero stayed away. T1494 B filled35,12. Remaining boulders A35,8 C34,8 D35,9; remaining pits36,12 and37,12. Hero x34,12, tame dog x33,13. Inventory readback: 2 food rations q, orange n, tin r, 2 READ ME s, ring o, light wand p and g, cloak d/high boots l. Full HP, normal hunger.",
+    "Sokoban T1494–1625: kobold shaman farlook T1498 at42,16; retreated via west chokepoint and pet. T1507 dog killed golden naga hatchling, hero lost only1 HP; pet grew from little dog into dog (T1508 ate naga corpse); recovered full HP T1512. Shaman cast heal T1517, isolated adjacent; one controlled longsword attack killed T1518 no HP loss. T1528 Hungry, one known food ration q consumed T1534 and normal status restored, 1 ration remains plus orange/tin. T1591 D filled x36,12, eight of nine pits filled. Last C remains at34,8; spare A35,8; last pit37,12. Hero39,9 T1625. Green mold x37,9 farlook T1612 (stationary passive acid, avoid melee); adult dog not visible near player, not confirmed dead, last seen earlier in lower room. No direct attack on mold; wait or use controlled ranged attack as safe alternative. Exact map matches planned solver, C plan remaining validated."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -249,7 +250,7 @@
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Finish D→36,12 then C→37,12 using validated orthogonal BFS on exact observed map, one push per observation with pet/monster stops. A remains spare. Check all pits filled then safely climb native up x38,12. Do not ignore new monsters.",
+  "next_action": "Resolve stationary green mold x37,9 without direct passive acid exposure: wait briefly for verified dog, or use safe ranged dagger if necessary; no unverified attacks. Finish C only into last pit37,12 (all other pits filled) with source-based orthogonal path. Observe threats/HP/status each action; preserve food. Then confirm up stairs at38,12.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -419,6 +420,12 @@
       "observed_at": "2026-12-27T17:38:53.959Z",
       "turn": 1494,
       "summary": "7/9 pits confirmed filled (I,J,E,G,H,F,B). Exact map two pits remaining, position34,12, HP39/39 AC0 XL3 $45. Two earth location scrolls and tin acquired; dog alive, no adverse status."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T17:47:45.277Z",
+      "turn": 1625,
+      "summary": "Eight pits filled. Remaining C34,8, A35,8 and final pit37,12; hero39,9 HP39/39 AC0 XL3 $45. Green mold37,9 confirmed. Dog grew adult; consumed one ration while Hungry, normal restored."
     }
   ],
   "model_metadata": {
