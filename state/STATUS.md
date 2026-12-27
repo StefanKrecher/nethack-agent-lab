@@ -1,3 +1,8 @@
+## 2026-12-27 14:27 UTC — Attempt 25, CP2005
+- Amulet q intact, D47 reached by controlled intrinsic teleport to D48 upstairs and native ascent. D47 partial maze explored; native upstairs not yet observed. Native saved D47 x38,14 T29325 HP187/187, Pw5/33 AC−13 XL15. EU launcher explicitly Ensslin and Resume last save nh367-hdf. CP2005 read-back and CI green.
+- Black glow cursed levitation ring; source-proven cancellation on isolated floor tile restored exact uncursed C. Main equipment still intact. Cockatrice safely defeated with ranged dagger followed by Excalibur, no stoning. No corpses consumed.
+- Next: systematically resolve D47 upstairs via safe visible frontiers, then D46 known upstairs28,6; continue surface return. No ascension yet; schedule remains active. No main writes.
+
 ## 2026-12-27 13:57 UTC — Attempt 25, CP2001
 - **Genuine Amulet of Yendor obtained** on D50 T29191 and inventory independently verified, after killing the high priestess T29190. User informed. No ascension yet.
 - Ascended D50 and D49 successfully, native save on D48 T29264, x72,6, HP187/187, Pw27/33, AC−13, XL15. EU launcher explicitly Ensslin and Resume last save nh367-hdf. TC left, FA right, C Lev ring carried, b healing open. Amulet q carried, not worn. No corpses eaten. CP2001 read-back and CI green.
