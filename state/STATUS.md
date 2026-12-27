@@ -1,3 +1,8 @@
+## 2026-12-27 13:26 UTC — Attempt 25, CP1996
+- Scheduled slice completed with the same living Val-Dwa-Fem-Law 3.6.7-1 character safely natively saved on D50 (Sanctum), T29134, coordinate21,15, HP186/187, Pw16/33, AC−13, XL15. Native EU launcher explicitly shows Ensslin and Resume last save [nh367-hdf]. No Amulet yet.
+- Invoked D49 and entered D50 earlier. Moved through undead and demons using Excalibur, Orb and conflict; both healing potions packed into blessed bag before predictable fire perimeter. Located and opened actual secret temple door21,13. Last visible demon at door; restore, assess, prepare accessible healing and secure temple. Do not eat corpses. Continue single-owner production schedule, not user-paused.
+- CP1996 read-back + CI validated; candidate lessons updated. No main edits.
+
 ### 2026-12-27 12:30–13:00 UTC — Attempt 25, CP1992
 INVOCATION SUCCESS on D49 T29041, x14,16 at newly created downstairs to Moloch's Sanctum. HP187/187, Pw8/33, AC−13, XL15. Native up x32,10 verified; physical return with lev/waterwalking and fire resistance planned. Post-ritual inventory all 3 artifacts uncursed intact, Book formally identified, Bell0:2, P7 snuffed. Healing protected in bag, 3 rations, new digging wand, TC intrinsic but c depleted. No Amulet yet. Native save and CP1992 readback/CI verified. Automatic continuation to Sanctum authorized.
 
