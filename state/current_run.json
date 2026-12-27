@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2054,
+  "sequence": 2055,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-27T18:45:29.287Z",
-  "checkpointed_at": "2026-12-27T18:45:29.287Z",
-  "base_revision": "ae2b980a83d5766ce7d8d36adab2e356e7aa26ce",
+  "observed_at": "2026-12-27T18:53:31.158Z",
+  "checkpointed_at": "2026-12-27T18:53:31.158Z",
+  "base_revision": "386ad10b9848692e44d6ae0ddfa6e07e7e1e9715",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Sokoban",
     "dungeon_level": 5,
     "max_dungeon_level": 7,
-    "turn": 2470,
-    "x": 29,
+    "turn": 2614,
+    "x": 32,
     "y": 17
   },
   "stats": {
-    "hp": 32,
+    "hp": 47,
     "hp_max": 47,
     "power": 4,
     "power_max": 4,
@@ -45,7 +45,8 @@
   "confirmed_protections": [
     "Actual worn uncursed +3 small shield, AC6. Intrinsic cold resistance from 3.6.7 Valkyrie role initialization is source-backed; not independently enlightened.",
     "Actual +0 banded mail worn T580, AC0 (was6), confirmed inventory. Pet voluntarily stepped on isolated item without reluctance T571; BUC likely noncursed, not formally identified.",
-    "Intrinsic telepathy from fresh floating eye corpse, T2158 exact 'You feel a strange mental acuity.' 3.6.7 intrinsic works when blind, not general sight. No blindfold yet."
+    "Intrinsic telepathy from fresh floating eye corpse, T2158 exact 'You feel a strange mental acuity.' 3.6.7 intrinsic works when blind, not general sight. No blindfold yet.",
+    "Intrinsic permanent fire resistance acquired T2611 from fresh fire ant corpse on verified Elbereth, exact 'You feel a momentary chill.' 3.6.7 eat.c givit FIRE_RES HFire_resistance |= FROMOUTSIDE. Does not confer item-fire protection; keep inventory protected."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -102,14 +103,6 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "Copper appearance D2 x28,8 picked T106. Pet voluntarily stepped on isolated item T120 with no reluctant message, retrieved T123; engraved T123–124, exact lit field and wand of light. One charge used; further charges unknown."
-    },
-    {
-      "letter": "h",
-      "identity": "scroll labeled JUYED AWK YACC",
-      "quantity": 0,
-      "buc": "uncursed",
-      "wear": "destroyed",
-      "notes": "D2 x31,7 picked T111; unidentified. T2192 Fire Ant attack burned scroll, exact message."
     },
     {
       "letter": "i",
@@ -230,6 +223,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Sokoban 2 under I x32,13 T2168. Preserve for pony taming if useful."
+    },
+    {
+      "letter": "h",
+      "identity": "lichen corpse",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Dog killed lichen T2496, dropped corpse T2553; picked selectively T2598. Lichen corpse nonrotting source-backed food reserve, eat only when Hungry."
     }
   ],
   "identified_items": [
@@ -273,7 +274,8 @@
     "Sokoban 2 T2102–2160: floating eye farlook34,17 T2107; avoided melee/paralysis, adult dog initially reluctant. Threw corroded dagger b at confirmed eye x36,16 T2135 (no hero status loss), moved around via north safe route, dog picked dagger T2142 and dropped T2146. Retrieved b T2152, second verified ranged throw T2153 killed eye, no paralysis. Fresh corpse and dagger at35,15, actual no Satiated, normal hunger, no nearby threat. 3.6.7 source monst.c SIZ10,10 no poison/acid flags, eat.c canchoke only when Satiated. Exact selection ate fresh corpse T2158, 'strange mental acuity' confirms intrinsic telepathy, no adverse status. Recovered b T2159. All remaining boulders unchanged (A28,9 B32,11 C34,10 D28,11 E30,11 F35,10 G28,12 H31,12 I32,13 J29,14); remaining holes44..49 y16. Current35,15, dog34,15.",
     "Sokoban 2 T2160–2217: I moved via validated route, carrot v picked T2168. I now33,17; no new filled holes. Fire ant farlook27,16 T2186. Retreat toward dog and north chokepoint, but second fire ant appeared T2192; two fast multi-attacks caused HP47→37 and burned two unknown scrolls e/h, then further retreat north33,12 HP31/47 T2193. Emergency E dust with fingertip 'Elbereth' exactly entered T2194; both ants turned to flee, no additional damage. Colon verified exact Elbereth T2194,2201,2209,2217. Stayed without attacks, controlled search actions, HP recovered34/47 T2217. Adult dog fought two fire ants; dog on fire T2201, alive last confirmed T2209 (current not visible, no confirmed death); one ant x33,11 or x34,11 at T2217 visible fleeing (verify exact position after restore), other not visible/death not confirmed. Native save confirmed on intact Elbereth at33,12, no game action after save. Current boulders A28,9 B32,11 C34,10 D28,11 E30,11 F35,10 G28,12 H31,12 I33,17 J29,14. Six holes x44..49 y16 unchanged. s2r idx14, I→44,16 remains. Do NOT continue routine puzzle until HP restored and fire ants handled.",
     "Sokoban 2 emergency recovery T2217–2323: exact Elbereth tile33,12 confirmed at restore and every four individually observed searches via colon; no HP loss during protected regeneration. Fire ants intermittently flee; dog seen alive T2241 and T2277. Ants not visible after T2265; deaths not directly confirmed. Red naga hatchling attacked by dog T2312–2322, turned to flee, now not visible, no confirmed death. Dog visible32,12 at T2323. HP fully restored47/47, AC0 XL4, hunger normal. Boulders unchanged since prior save, I33,17; six holes44..49 y16. Elbereth on33,12 verified intact. Avoid direct melee with fast fire ants; preemptively engrave safe square if any reappears. Continue only cautious observed route, halt on new threats. No healing consumables used.",
-    "Sokoban2 T2323–2470: red naga hatchling attacked upon leaving Elbereth; killed one strike T2325. Fresh corpse34,14 source-confirmed MR_FIRE/MR_POISON conveyed,100 nutrition/no poisonous flag; started meal despite fire ant warning (error), interrupted T2327, new exact Elbereth34,14 repelled ant. Resumed on verified safe tile and finished T2338, no resistance message, HP47. Known old Elbereth33,12 visibly eroded T2366; do not rely on it. I filled44,16 T2384, seven holes now filled, five remaining45–49 y16. J29,14 not yet moved; pony/unicorn behind holes; retreat west. Homunculus farlook32,17 T2393, preemptive exact Elbereth35,15 repelled, ranged dagger hit T2399 but survived. Dagger retrieved T2404. Multiple attempts to move past it failed; dust Elbereth at30,17 misspelled 'Elberetb' T2407, not trusted. Dog repeatedly slept from homunculus bite. T2432 Hungry, ate one q on intact Elbereth T2438; 1 ration remains. Homunculus drank brilliant blue potion and looked better T2440 (healing family, exact ID unknown). Hero engaged adjacent T2441–42, sleep incurred (error), 16 HP loss; dog killed homunculus T2451 and hero woke, HP30/47. No other monsters attacked during sleep. Corpse x28,16 is poisonous per 3.6.7 and left. Fire ant reappeared, returned29,17 and re-engraved exact Elbereth T2453 then T2458 after erosion. Verified search regeneration to HP32/47 T2470, dog alive28,17, no ant currently visible (unconfirmed kill). Current boulders A28,9 B32,11 C34,10 D28,11 E30,11 F35,10 G28,12 H31,12 J29,14; I removed. Five holes45–49 y16. Current s2r idx15. Strength increase T2415 message, exact status should verify before relying on 18. Do not leave protected tile until full HP and threats resolved."
+    "Sokoban2 T2323–2470: red naga hatchling attacked upon leaving Elbereth; killed one strike T2325. Fresh corpse34,14 source-confirmed MR_FIRE/MR_POISON conveyed,100 nutrition/no poisonous flag; started meal despite fire ant warning (error), interrupted T2327, new exact Elbereth34,14 repelled ant. Resumed on verified safe tile and finished T2338, no resistance message, HP47. Known old Elbereth33,12 visibly eroded T2366; do not rely on it. I filled44,16 T2384, seven holes now filled, five remaining45–49 y16. J29,14 not yet moved; pony/unicorn behind holes; retreat west. Homunculus farlook32,17 T2393, preemptive exact Elbereth35,15 repelled, ranged dagger hit T2399 but survived. Dagger retrieved T2404. Multiple attempts to move past it failed; dust Elbereth at30,17 misspelled 'Elberetb' T2407, not trusted. Dog repeatedly slept from homunculus bite. T2432 Hungry, ate one q on intact Elbereth T2438; 1 ration remains. Homunculus drank brilliant blue potion and looked better T2440 (healing family, exact ID unknown). Hero engaged adjacent T2441–42, sleep incurred (error), 16 HP loss; dog killed homunculus T2451 and hero woke, HP30/47. No other monsters attacked during sleep. Corpse x28,16 is poisonous per 3.6.7 and left. Fire ant reappeared, returned29,17 and re-engraved exact Elbereth T2453 then T2458 after erosion. Verified search regeneration to HP32/47 T2470, dog alive28,17, no ant currently visible (unconfirmed kill). Current boulders A28,9 B32,11 C34,10 D28,11 E30,11 F35,10 G28,12 H31,12 J29,14; I removed. Five holes45–49 y16. Current s2r idx15. Strength increase T2415 message, exact status should verify before relying on 18. Do not leave protected tile until full HP and threats resolved.",
+    "Sokoban2 T2470–2614: status exact St18 Dx12 Co19 In7 Wi10 Ch10. Guarded Elbereth regeneration at29,17; dog killed lichen T2496 then picked/dropped corpse. Goblin farlook27,15 T2558, low danger, turned to flee. Dog repeatedly fought surviving fire ant, but confirmed killed by fire ant T2569; no other pet currently proven on Sokoban (second earlier D6 unconfirmed). HP fully healed T2584. Ranged dagger hit fire ant T2582; renewed verified Elbereth T2583 and waited till distance safe, retrieved dagger and lichen corpse by exact menu T2598. Second ranged throw missed T2602; renewed exact Elbereth T2603. Isolated fleeing adjacent fire ant killed with one longsword strike T2604, no damage. Fresh corpse30,17, source 3.6.7 fire ant SIZ10,10 MR_FIRE, no M1_POIS, not satiated. Exact Elbereth renewed T2607 after typo; T2611 finished eating and 'momentary chill' = confirmed intrinsic permanent fire resistance via 3.6.7 eat.c. HP47/47 throughout. Recovered dagger T2614 at32,17. Current boulders unchanged A28,9 B32,11 C34,10 D28,11 E30,11 F35,10 G28,12 H31,12 J29,14; five holes45–49 y16. J idx15. Dog dead, no active threats visible at last observation. Ant group not all independently confirmed dead; one actual kill. Need recruit pony with carrot if safe and observed (pony/gray unicorn beyond holes)."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -281,13 +283,14 @@
     "D6 second pit x25,15 concealed under old corpse: item tiles may conceal traps. Rabid rat bite is CON poison; avoid direct melee absent poison resistance. Two separate confirmed rabid rats neutralized via pet displacement and controlled retreats T1062 and T1118; no HP lost or poison.",
     "Monkey has item theft; retreat from adjacency is not reliable. At T1955 shield was stolen despite attempted kiting, recovered via pet. For future monkey, avoid exposure, position adult pet between, use lethal controlled ranged/isolated strike rather than allow repeated adjacent theft. Never assume shield AC after theft; recover and verify wear.",
     "Fire ants 3.6.7 speed18 and two attacks, item destruction. Two appeared, caused 16 HP loss and burned e/h at T2192–93 despite pet and retreat. Fire resistance not confirmed; must avoid melee and proactively engrave exact Elbereth before group approaches, use actual safe chokepoint, never assume lone ant or pet screen sufficient. Current emergency protection Elbereth exact, do not move/attack until reassessment. HP34/47, dog status unresolved.",
-    "Repeated homunculus retreat failed; deliberate melee T2442 caused sleep and 16 HP loss despite full HP and dog nearby. Do not repeat this risk without intrinsic sleep resistance, reliable ranged kill, or protected positioning. Elbereth dust can misspell or erode even while stationary; verify exact frequently (same tile). Do not begin food while warning/hostile nearby even if source confirms corpse safe."
+    "Repeated homunculus retreat failed; deliberate melee T2442 caused sleep and 16 HP loss despite full HP and dog nearby. Do not repeat this risk without intrinsic sleep resistance, reliable ranged kill, or protected positioning. Elbereth dust can misspell or erode even while stationary; verify exact frequently (same tile). Do not begin food while warning/hostile nearby even if source confirms corpse safe.",
+    "Adult dog died to fire ant T2569 despite Elbereth protecting hero. Now no verified pet on current level; do not rely on pet screen. Fire resistance now intrinsic, but scroll/potion destruction can still occur and physical bite remains. Avoid sleep/poison without protection. Consider safely taming pony with carrot (not unicorn)."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Emergency recover HP32→47 on exact Elbereth29,17 with observed individual searches and frequent colon; if erosion renew immediately. Dog alive and homunculus confirmed killed; fire ant not confirmed dead, early Elbereth/avoidance. Only after recovery continue J→45,16; ensure no actual imminent threat. Verify strength exact and inventory.",
+  "next_action": "Resume J→45,16 with exact s2 state and no current pet. Verify every new threat; use range/Elbereth preemptively, now fire resistance intrinsic. Retrieve any safe gear, consider safe pony taming when within throw line and identity verified. Preserve green? no assumptions on other resistances. Remaining hole45..49. HP47/47.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -529,6 +532,12 @@
       "observed_at": "2026-12-27T18:45:29.287Z",
       "turn": 2470,
       "summary": "Seven holes filled, J remains at29,14. Homunculus sleep incident T2442–51 loss16 HP, dog killed it, hero awake. HP32/47 recovered on exact Elbereth29,17, AC0, dog alive. No observed resistance from naga corpse; one ration consumed Hungry."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T18:53:31.158Z",
+      "turn": 2614,
+      "summary": "Dog confirmed killed T2569. Fire ant killed T2604 one controlled sword strike following ranged hit. T2611 fire resistance exact 'momentary chill' source-proven. HP47/47 AC0 XL4, dagger b recovered, lichen corpse h acquired. Seven holes filled, J untouched."
     }
   ],
   "model_metadata": {
