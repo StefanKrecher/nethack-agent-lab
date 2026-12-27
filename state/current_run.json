@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1868,
+  "sequence": 1869,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T00:18:50.144Z",
-  "checkpointed_at": "2026-12-27T00:18:50.144Z",
-  "base_revision": "7d24c3b315931ffd27f29328582d5619918175c7",
+  "observed_at": "2026-12-27T00:20:18.322Z",
+  "checkpointed_at": "2026-12-27T00:20:18.322Z",
+  "base_revision": "1d0e4a9cc3ef1081260cff6d75dbf39774286cf5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gehennom",
     "dungeon_level": 41,
     "max_dungeon_level": 42,
-    "turn": 25678,
+    "turn": 25679,
     "x": 20,
     "y": 7
   },
@@ -1687,17 +1687,17 @@
       "letter": "P",
       "identity": "potion of full healing",
       "buc": "blessed",
-      "quantity": 0,
-      "wear": "consumed T25677",
-      "notes": "T21638 successful blessed magic lamp djinni first rub, exact For what do you wish, submitted 3 blessed potions of full healing, P3 granted. Excal restored T21639. T21640 altar amber flash all 3 and exact pickup 3 blessed. T21641 put 2 in u, one P accessible. Use before lethal damage, protect from known cold/fire/shock when safe. T22312 temporarily stashed; exact T22318 retrieved one blessed P, 2 remain in u. T23094 protected in bag before fire trap; T23098 exact retrieved P one blessed, two reserves protected. T25677 actual blessed full heal used at HP122/153 after Vlad double attacks; healed max161 and following bite/hit left147/161. Two blessed full healing still protected in bag as last known; retrieve 1 before pursuit."
+      "quantity": 1,
+      "wear": "carried outside bag",
+      "notes": "T21638 successful blessed magic lamp djinni first rub, exact For what do you wish, submitted 3 blessed potions of full healing, P3 granted. Excal restored T21639. T21640 altar amber flash all 3 and exact pickup 3 blessed. T21641 put 2 in u, one P accessible. Use before lethal damage, protect from known cold/fire/shock when safe. T22312 temporarily stashed; exact T22318 retrieved one blessed P, 2 remain in u. T23094 protected in bag before fire trap; T23098 exact retrieved P one blessed, two reserves protected. T25677 actual blessed full heal used at HP122/153 after Vlad double attacks; healed max161 and following bite/hit left147/161. Two blessed full healing still protected in bag as last known; retrieve 1 before pursuit. T25679 actual after selecting 1 of 2 blessed from bag, P new accessible blessed full healing, one protected remains."
     },
     {
       "letter": null,
       "identity": "potion of full healing",
       "buc": "blessed",
-      "quantity": 2,
+      "quantity": 1,
       "wear": "stored in u blessed bag of holding",
-      "notes": "T21641 exact You put 2 blessed potions of full healing into the bag of holding. Backup stock protected from elemental item destruction. Verify actual extraction letters and safe timing. One P open."
+      "notes": "T21641 exact You put 2 blessed potions of full healing into the bag of holding. Backup stock protected from elemental item destruction. Verify actual extraction letters and safe timing. One P open. T25678 exact two, T25679 one extracted, one remains."
     },
     {
       "letter": "b",
@@ -2812,7 +2812,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Locate Vlad's Tower and secure Candelabrum, establish native Gehennom stairs and safe eventual Amulet return route; Book of the Dead still needed.",
-  "next_action": "G8 recovered HP147/161, P consumed. On current safe tile x20,7 verify no adjacent threat, check inventory and bag potions, extract exactly one blessed full healing (prior reserve2, leave one protected). Reassess known Vlad stair-block plan, proceed NE21,6→22,5→23,4, east row4 to51,4. Stop on actual new warning/status; known pit44,4 Lev, no removal. Use A blessed wand teleport0:1 directed at Vlad when standing on up if needed, occupy stair immediately after verified empty; heal early at HP<129 due new max. Do not spend final reserve needlessly.",
+  "next_action": "G8 recovered and verified P accessible T25679, one reserve bag. Hero x20,7 HP147/161 Lev. Warn2 x24,4 north corridor behind y5 wall; step to x21,6 only after current map and threat assessment, identify any visible foe. Continue verified route NE22,5→23,4→east row4 (avoid pit44,4 via Lev). Vlad last telepathy51,4. A teleport0:1 directed monster stair strategy remains; verify inventory and aim. Hold staircase once reached.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7536,6 +7536,12 @@
       "observed_at": "2026-12-27T00:18:50.144Z",
       "turn": 25678,
       "summary": "Flaming sphere exploded unaffected by FR; Vlad hit and bit twice, HP122/153, P blessed full healing used, max161 current147 following attacks. Excal strike again and Vlad vanished. Actual x20,7 Lev, no immediate hostile; restore accessible healing."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T00:20:18.322Z",
+      "turn": 25679,
+      "summary": "At x20,7 confirmed two blessed full healing in bag; selected one stack quantity, exact 'P - a blessed potion of full healing.' one remains protected. HP147/161 Lev; no immediate enemy."
     }
   ],
   "model_metadata": {
