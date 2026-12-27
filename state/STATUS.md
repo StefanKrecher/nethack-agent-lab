@@ -1,3 +1,6 @@
+## 2026-12-27 19:28 UTC — CP2062
+Attempt 26, NetHack 3.6.7-1 Val-Dwa-Fem-Law, saved T3088 at verified Gnomish Mines entrance (D4, 53,14). HP58/58 AC−2 XL5 Pw7/7 gold71. Sokoban2 blocked by unseen creature behind J, preserved puzzle; controlled retreat yielded 9 shuriken (7 remaining), backup knife, two BUC-verified armor upgrades and XL5. D4 fountain found but Excalibur dipping deferred until adequate poison/escape protection. D3 second down stair (66,13) verified by Ctrl+o as Mines. Adjacent shrieker, peaceful gnome lord, no active threats. Native save and authenticated resume launcher verified; CP2062 4f0fa25, CI 52159799637 successful. Next scheduled window resumes same character. No ascension yet.
+
 ## 2026-12-27 18:57 UTC — CP2056
 Attempt 26, NetHack 3.6.7-1 Val-Dwa-Fem-Law, saved at T2641, D5 Sokoban 2, HP47/47 AC0 XL4. Seven holes filled; J staged (35,15), hero (35,16), five holes left. Goblin defeated; adult dog lost to a fire ant earlier. Intrinsic fire resistance and telepathy confirmed. Native save and authenticated resume launcher verified; next authorized scheduled window can resume exact character. CP2056 commit db880a5, validation run 52156021276 successful. No ascension yet.
 
