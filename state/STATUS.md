@@ -1,3 +1,12 @@
+# STATUS — Attempt 25 — 2026-12-27 05:57 UTC
+
+**Native saved D45 Gehennom x67,20 T26853 HP179/179 Pw29/32 AC−13 XL14/137447 gold3084, Satiated/unencumbered. Z teleport control left, Y free action right, C/n/s OFF.** Same EU Ensslin launcher r [nh367-hdf] 3.6.7-1. Last episode T26539→26853 (+314), CP1915–1920. New Attempt25 max D45. [CP1920](https://github.com/StefanKrecher/nethack-agent-lab/commit/28d1fb102aba4ff475587a088746108cf368234e) [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52065684640). Scheduled native save, not owner pause.
+
+- **Current objective:** Book of the Dead, Bell+Cand secured. D45 native up21,20, no down or moat confirmed yet. Extensive east and south maze route documented; current safe southern corridor x67,20, next west/NW x66,20/19. Local TC works. Grey-elf injured but not killed; Nazgul destroyed, red dragon remote previously. No food until hunger returns to normal. **Permanent intrinsic shock resistance NEW**, fresh blue dragon corpse T26735 exact message and D45 shocking sphere immunity verified. Spare FA ring stashed u BUC unknown; worn Y intact. G death0:7 reserved for eligible Wizard; seven ritual candles exact protected, no ordinary heal/light. No blind water crossing; retrieve oilskin and water-walking boots from bag u and verify BUC/new letters before actual moat.
+- D44 full map, native down48,15 actual traversed, up67,18; inferred return route documented (not entirely walked). Known sleep gas71,18, rolling boulder70,5/70,10, rust27,10, anti-magic55,10; avoid. Controlled at-will teleport 30Pw verified, currently 29. Current state safely native saved.
+
+---
+
 # STATUS — Attempt 25 — 2026-12-27 04:59 UTC
 
 **Native saved D44 Gehennom up67,18 T26539 HP179/179 Pw32/32 AC−13 XL14/134417 gold3084, normal hunger/unencumbered. Z teleport control left, Y free action right, C/n/s OFF.** Same EU Ensslin launcher r [nh367-hdf] 3.6.7-1. Last episode T26432→26539 (+107), CP1909–1914. New Attempt25 max D44. [CP1914](https://github.com/StefanKrecher/nethack-agent-lab/commit/eeeec7454b4c4397fdbf99910616679dcfabd2e6) [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52059820061). Scheduled native save, not owner pause.
