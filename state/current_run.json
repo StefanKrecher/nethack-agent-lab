@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2018,
+  "sequence": 2019,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-27T16:03:27.790Z",
-  "checkpointed_at": "2026-12-27T16:03:27.790Z",
-  "base_revision": "ae9449bdd4d1fc03abab25d943729c2bc0e89121",
+  "observed_at": "2026-12-27T16:07:50.061Z",
+  "checkpointed_at": "2026-12-27T16:07:50.061Z",
+  "base_revision": "8d5981b5a255878e592bc5564112fbca2a48ec61",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 2,
     "max_dungeon_level": 2,
-    "turn": 77,
-    "x": 18,
-    "y": 16
+    "turn": 124,
+    "x": 31,
+    "y": 7
   },
   "stats": {
     "hp": 18,
@@ -33,7 +33,7 @@
     "xl": 1,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 0,
+    "gold": 7,
     "wisdom": 10,
     "strength": 17,
     "dexterity": 12,
@@ -46,7 +46,9 @@
     "Actual worn uncursed +3 small shield, AC6. Intrinsic cold resistance from 3.6.7 Valkyrie role initialization is source-backed; not independently enlightened."
   ],
   "hypotheses": [
-    "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map."
+    "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
+    "Pine wand f may be cancellation, make invisible or teleportation based on source engrave.c and observed prior engraving vanished. No confirmed identity; don't zap hero/pet or bag until verified.",
+    "Pet tests on f/g observed voluntary walking over isolated wand without reluctance; likely noncursed at test, not exact BUC identification."
   ],
   "status_effects": [],
   "inventory": [
@@ -81,13 +83,52 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "Actual start inventory, consume only on hunger."
+    },
+    {
+      "letter": "e",
+      "identity": "scroll labeled STRC PRST SKRZ KRK",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D2 x23,15 picked T84, do not read blindly."
+    },
+    {
+      "letter": "f",
+      "identity": "pine wand (unidentified)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D2 x28,6 picked T103, isolated dog stepped voluntarily with no reluctant message T113, picked back T115. Likely noncursed; BUC not formally identified. Engraving T116–117 caused old engraving to vanish, possible cancellation/make invisible/teleportation, not confirmed. One charge used."
+    },
+    {
+      "letter": "g",
+      "identity": "wand of light",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Copper appearance D2 x28,8 picked T106. Pet voluntarily stepped on isolated item T120 with no reluctant message, retrieved T123; engraved T123–124, exact lit field and wand of light. One charge used; further charges unknown."
+    },
+    {
+      "letter": "h",
+      "identity": "scroll labeled JUYED AWK YACC",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D2 x31,7 picked T111; unidentified."
     }
   ],
-  "identified_items": [],
+  "identified_items": [
+    {
+      "appearance": "copper wand",
+      "identity": "wand of light",
+      "confidence": "Direct terminal T123–124: A lit field surrounds you; You write in the dust with a wand of light."
+    }
+  ],
   "map_summary": [
     "D1 initial position51,3 on native upstairs (colon exact), pet d at52,3, tool glyph at53,4. Start room visible x51–54 y3–5; exit around54,6. No known other stairs. No previous run map or item appearance carried over.",
     "D1 from native up51,3 to chest52,4 (untrap found no trap at T3; not guaranteed trap-free; chest not opened), doorway53,6→53,7→53,8→53,9→52,9→51,9→50,9→49,9→49,8→48,8→47,8→46,8 dead-end. Three searches found no hidden door. South branching52–53,10 and east x54 onward at y9 still unexplored. Pet last seen around53,9/10; current not visible, no confirmed death. No adjacent foes, full HP. Native S/y verified EU Ensslin Resume last save nh367-hdf.",
-    "D1 route from west dead-end46,8→49,8→50,9→64,9→64,3→73,3 eastern empty room; back64,8→63,9→60,8 doorway→60,3→61,3 flail left→62,3 exact native down. Dog adjacent61,4 when descending. D1 native up51,3 and chest52,4 unopened; west dead-end three searches unsuccessful, other areas inaccessible/unexplored. D2 arrival x18,16, pet x19,15, F glyph x20,16, weapon x21,15 and scroll x23,15. Full HP; native up to confirm. No additional inventory or damage."
+    "D1 route from west dead-end46,8→49,8→50,9→64,9→64,3→73,3 eastern empty room; back64,8→63,9→60,8 doorway→60,3→61,3 flail left→62,3 exact native down. Dog adjacent61,4 when descending. D1 native up51,3 and chest52,4 unopened; west dead-end three searches unsuccessful, other areas inaccessible/unexplored. D2 arrival x18,16, pet x19,15, F glyph x20,16, weapon x21,15 and scroll x23,15. Full HP; native up to confirm. No additional inventory or damage.",
+    "D2 T77–124: native up18,16; Lichen x20,16 identified, dog killed after one hero miss; no damage, dog carries/drops corpse, hero did not eat. Nine orcish arrows21,15 left. Scroll e at23,15. Starting room door27,13 opened and crossed orthogonally, corridor27,12→27,11→26,11→26,10→25,10→25,9→25,6. North room x23–31 y6–8, exits23,9 closed,25,9 doorway,31,9 and32,7 open; pine/copper wands, 7 gold, second scroll obtained. Engraving on31,7 tested both wands after isolated pet tests; g light identified, f engraving vanish ambiguous. Last inscription Elbereth T124, not assumed durable. Full HP18/18 no threats seen; dog near31,10."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared."
@@ -96,7 +137,7 @@
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "D2 x18,16 T77; confirm native up; farlook F before voluntary approach (fungus may have passive or status risk). Let pet handle fungus when practical. Inspect and retrieve worthwhile safe loot, explore only observed routes. Full HP18/18, starter gear only.",
+  "next_action": "D2 x31,7 T124 full HP, g light, f unknown erase-type wand. Explore east open doorway32,7, map with dog. Preserve scrolls for identification. Do not rely on f as escape until confirmed. Early HP low, no healing.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -122,6 +163,12 @@
       "observed_at": "2026-12-27T16:03:27.790Z",
       "turn": 77,
       "summary": "Number_pad again reset to1, set0 verified. Explored D1 known safe corridors and empty eastern room, reached exact down62,3 with dog adjacent. <not used> Native > resulted in D2 x18,16 T77 HP18/18."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T16:07:50.061Z",
+      "turn": 124,
+      "summary": "Retrieved D2 two scrolls and two wands, isolated dog tests without reluctance, f engraving vanish ambiguous, g actual wand of light identified. 7 gold total. D2 x31,7, T124 no health damage."
     }
   ],
   "model_metadata": {
