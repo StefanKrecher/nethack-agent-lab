@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1948,
+  "sequence": 1949,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T08:36:15.794Z",
-  "checkpointed_at": "2026-12-27T08:36:15.794Z",
-  "base_revision": "8bcefd0eeae5c377314119d7548b1c1cf9133691",
+  "observed_at": "2026-12-27T08:41:14.396Z",
+  "checkpointed_at": "2026-12-27T08:41:14.396Z",
+  "base_revision": "47e8e80fb285803cd9e8c8e691bfa3fea16d7b81",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Wizard's Tower top (wizard1)",
     "dungeon_level": 40,
     "max_dungeon_level": 46,
-    "turn": 27585,
-    "x": 34,
-    "y": 14
+    "turn": 27625,
+    "x": 36,
+    "y": 15
   },
   "stats": {
-    "hp": 187,
+    "hp": 186,
     "hp_max": 187,
     "power": 33,
     "power_max": 33,
-    "ac": -13,
+    "ac": -8,
     "xl": 15,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 161618
+    "experience_points": 162371
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -120,12 +120,15 @@
     "T27404 full dry kit restored: L fireproof+2 protection MC3, O fireproof+2 speed boots very fast, Z TC left, Y FA right, MR GDSM and reflection o/X unchanged; Q/R/C carried off. AC−13 HP179 no Lev/Blind.",
     "T27425 n uncursed conflict LEFT replacing Z on exact no-teleport Wizard2; Y free action RIGHT retained. Restore Z after bounded zoo operation, before entering ordinary teleport levels. MR dual reflection speed O cloak L +6 Excal and drain resistance unchanged.",
     "T27481 standard restored Z left/Y free action right, n, C and s off. T27472 I d armor confirms B gloves and all normal kit intact.",
-    "T27560 blessed remove curse after malignant aura, no confusion; open inventory noncursed per 3.6.7 read.c, h consumed. C successfully removed dry T27564, Z left exact T27565, Y right retained. HP187 AC−13, no statuses."
+    "T27560 blessed remove curse after malignant aura, no confusion; open inventory noncursed per 3.6.7 read.c, h consumed. C successfully removed dry T27564, Z left exact T27565, Y right retained. HP187 AC−13, no statuses.",
+    "T27595 and T27610 exact C levitation LEFT, Y free action RIGHT, Q uncursed +0 oilskin and R blessed +1 water walking boots worn; Z/O/L off. T27625 thrown paralysis potion 'You stiffen momentarily' confirms free action; not immobilized."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Lev"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -993,7 +996,7 @@
       "identity": "cloak of protection",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "worn",
+      "wear": "carried, not worn",
       "notes": " T15050 put in u, exact output; not open inventory. T18495 extracted, T18496 uncurse, T18500 wear exact cloak of protection +2 in inventory, AC−10→−15. T18661 exact uncursed fireproof +2 worn. T18920 full direct inventory confirms carried, NOT worn. T18939 actual verified swap on dry protected tile: worn. T19031–32 actual inventory or exact put-in confirms carried, NOT worn; reverify letter on extraction. T19149 direct inventory confirmed worn and current letter L.",
       "enchantment": 2
     },
@@ -1011,7 +1014,7 @@
       "identity": "fireproof speed boots",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "worn",
+      "wear": "carried, not worn",
       "notes": "T15056 exact feel speed up a bit more and inventory +2 speed boots worn; source grants extrinsic very fast. Iron shoes k removed, carried noncursed. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T17459 actual full inventory identify: fireproof speed boots, uncursed, enchantment 2. Prior hypothesis superseded. T18920 full direct inventory confirms carried, NOT worn. T18939 actual verified swap on dry protected tile: worn. T19031–32 actual inventory or exact put-in confirms carried, NOT worn; reverify letter on extraction. T19615 exact i being worn fireproof +2, very fast. T24713 temporarily removed, restored T24720 actual speed message, +2 AC effect. T24840 removed safely, T24847 exact O restored, AC−13.",
       "enchantment": 2
     },
@@ -1062,7 +1065,7 @@
       "identity": "ring of teleport control",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "on left hand",
+      "wear": "carried, not worn",
       "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15220 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 150, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base300. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T19544 direct complete identify and inventory exact ring of teleport control, uncursed, letter Z; not worn unless explicit. T20196 explicit uncursed ring of teleport control on right hand, replaced S. T21563 put on after n removed, exact T21571 i. T21598 removed hardfloor/no local tele to use Lev C at pit; restore before Orb and leaving Valley. T21623 exact restored right hand. T22260 restored right, exact. T22499 removed right to enable conflict; exact i T22550 carried. T22761 actual worn right. T23769 exact removal on dry. T23822 exact worn left on D36 DOWN. T24264 actual removed left. D38 local teleport blocked; restore before leaving no-teleport or any deliberate authorized levelport. T24462 exact uncursed worn left for Orb. T24465 exact removed for Lev trapdoor avoidance. T24640 actual uncursed Z left; Ctrl+T prompt exact, target x30,4 verified green cursor; actual successful controlled local teleport to x30,4 D39 T24641, Pw32→2, HP153 unchanged. D39 local teleport permitted. T24641 removed left to restore Lev. T24674 actual uncursed Z left; Y retained. T24676 removed after D38 arrival. T25752 exact worn left, Y retained; Orb level teleport positive15 and controlled local ^T to lawful Tyr altar10,4, Pw2. T25937 removed left on D30, no-local teleport."
     },
     {
@@ -1095,7 +1098,7 @@
       "identity": "ring of levitation",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried not worn",
+      "wear": "on left hand",
       "notes": "Recovered native Attempt24 bones T15051; second blessed q read T15052 exact helping message, source remove curse all open inventory. Ring identity and charges/BUC beyond noncursed not presumed. Do not blindly wear rings or amulet. Shield, horn and dagger useful after verification. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T15224 lawful Tyr altar drop and direct pickup exact uncursed after curse incident. D12 Inuvik T15313–15320 exact offer 100, declined and recovered exact uncursed same letter; source 3.6.7 shk.c getprice/set_cost and objects.c, full normal 1/2 offer (150 ring quote proves no 3/8 discount because no base400 or enchant price adjustment for rings), base200. Type not identified. No blind equip. T15748 exact uncursed ring stashed, freed letter. T16552 actual C worn on right hand, 'You start to float in the air!' formal ring of levitation and Lev status. T16553 R C exact 'You float gently to the floor', removed safely. Keep accessible; never remove over water or while no safe landing. T17130 wore on dry tile to prevent physical traps, traversed mapped route, exact T17197 removed and floated gently to dry floor on staircase. T17238 worn during mapped D24 route; thrown projectile while Lev caused 1HP collision per throw. T17256 removed dry doorway before eating, no adverse effect. T17273 worn for safe return, exact R C T17293 dry up37,4 no status. T17374 worn dry, actual Lev. T17416 dry D24 removed, T17420 donned in Medusa tower, T17426 removed dry stair. T17514 dry removal before combat. T17581 exact dry removal. T18067 worn on dry stair. T18554 removed in dry south alcove x55,14, no damage. T18920 full direct inventory confirms worn right hand. T18939 actual verified swap on dry protected tile: carried. T19031–32 actual inventory or exact put-in confirms worn right hand; reverify letter on extraction. T19149 direct inventory confirmed carried and current letter C. T19549 explicit worn and Lev. T19592 exact removed on dry Quest Home down stair, floated gently to floor. T19972 exact C uncursed levitation worn, Lev AC−13. T20026 exact removed at dry corridor x16,5, Lev cleared. T21599 applied after removing Z; direct uncursed right hand, Lev verified. Keep through second source pit7,4; remove only on verified dry safe not trap, restore Z before Orb. T21623 safely removed on dry x9,6. T23765 actual start to float and Lev status; active on dry landing. T23821 exact removed on verified dry D36 DOWN; float gently to floor. T24407 exact Lev active, Y right retained. Lev prevents trapdoor falling per fall_through except Sokoban, source trap.c. Remove only on verified dry safe landing, before push/stepping stair. T24455 actual removed on dry x47,20, floated gently to floor. T24465 exact uncursed left, Lev; Y right retained. T24523 landed on verified dry x52,10, T24525 restored left after single push and diagonal bypass. T24640 removed at dry x50,17, floated gently to floor. T24642 exact restored left after controlled teleport. T24646 safely removed on dry D39 native up x27,8. T24651 exact C uncursed left, Lev restored for new floor. T24674 exact removed on verified dry x55,18 after uncontrolled teleport. T24677 exact C left after D38 west arrival. T24711 removed safely at dry x21,4, T24721 restored after jump and O; Lev active. T24838 removed on known dry x55,11. T24848 exact C uncursed on left hand, Lev active after successful jump. T24861 actual C Lev restored left after Umber Hulk; Y right retained. T25189 removed safely on verified dry D40 down; not restored on D41 arrival before native save. T25190 actual uncursed C left, Lev; Y right retained. T25264 removed on verified dry D42 x55,4, three single pushes, no Lev at save. T25284 restored C dry at23,4, Y right retained. T25495 removed dry D42 second up before ascending. T25620 exact float and left hand worn, Y right retained. T25647 removed dry D42 x64,10 and floated gently to floor; then native up63,10 to D41. T25650 restored on known dry D41 down8,14 after Vlad retreated; Y right retained. T25719 removed dry up51,4. T26199 removed on verified dry D43 x28,6, floated gently to floor."
     },
     {
@@ -1916,7 +1919,7 @@
       "buc": "unknown",
       "charges": null,
       "wear": "carried outside bag",
-      "notes": "T26039 D30 x44,3 exact selective pickup after trap jump. BUC and charge count unknown; never blindly zap, use as conditional future ray/engraving after source/BUC evaluation."
+      "notes": "T26039 D30 x44,3 exact selective pickup after trap jump. BUC and charge count unknown; never blindly zap, use as conditional future ray/engraving after source/BUC evaluation. T27606 sixth verified lightning bolt east from doorway toward krakens, two hits but no kill confirmed; remaining unknown."
     },
     {
       "letter": "j",
@@ -1996,7 +1999,7 @@
       "identity": "oilskin cloak",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried off",
+      "wear": "worn",
       "enchantment": 0,
       "notes": "T27399 exact removed on dry ladder; retains grab protection when worn; must restore before water return."
     },
@@ -2005,7 +2008,7 @@
       "identity": "water walking boots",
       "quantity": 1,
       "buc": "blessed",
-      "wear": "carried off",
+      "wear": "worn",
       "enchantment": 1,
       "notes": "T27389 I exact worn, T27402 removed on dry ladder. Independent backup with C."
     },
@@ -2825,7 +2828,8 @@
     "T27472 red dragon killed from36,9. At37,10 actual pile chickatrice corpse that sergeant wielded. I Armor proved B uncursed thoroughly rusty +0 gauntlets of power worn, O fireproof+2 speed boots and core kit intact; c concave amulet put in u bag T27473, selectively picked chickatrice corpse c with gloves and immediately stashed c into u T27474 (not wielded/eaten, no exposure now; do not extract unless verified need and gloves/terrain). Killed last adjacent vrock T27475. Via36,11→36,12 (Q statue)→35,13 (bow)→35,14→35,15 exact hidden door35,16, opened and passed→35,17, closed behind T27480. Actual farlook pit fiend36,13 statue, purple worm37,13 statue, stalker38,11 statue; Conflict killed many through petrification. Green-elf38,15 remained behind; no need to kill. n removed T27481 and Z restored left; Y retained. Full HP, no status. I h exact G0:1, F0:0, l0:1, W unknown, w/f/x depleted; all carried, not lost. I e exact d one uncursed lizard corpse, q2 food rations, b1 C-ration, D wolfsbane. Current safe south corridor x35,17, zoo gate35,16 CLOSED. Source wizard2 path west along y17 to x30,17 then secret door x30,16, west hall to x26,13 north, x28,10 and x31,10 east to narrow x31,7 and secret x32,7 toward ladder36,7; verify actual tiles. Avoid center zoo return unless necessary.",
     "T27482–27514 Wizard2 route to upper ladder VERIFIED: from south gate35,16 closed behind x35,17→west y17; spiked pit31,17 T27483 hit 2HP, poison resistance prevents spike poisoning; C Lev worn left out of pit, Z off/Y right. Secret gate30,16 opened from30,17; flaming sphere30,15 exploded harmlessly T27487 (FR), magic trap29,15 found and bypassed x30,15→30,14 and west y14. Gate26,13 open, elf-lords volley at entry26,13; killed three elf-lords in controlled choke with no HP loss; fourth fled and left. x26,12 scroll remove curse on ground, x25,14 object-detection potion left; x26,10→27,9→secret28,10 opened and through via28,9; x28,11 stone golem29,12 killed T27503, octagonal amulet28,12 left (unidentified). x29,11→31,11 opened gate31,10; north31,9→31,8→31,7, opened secret32,7, east to actual ladder36,7 colon confirms up. Lev C removed on dry ladder, Z restored left; HP179. T27514 exact 'You climb up the ladder', D40 Wizard1 x30,11 (+24,+6 source offset local6,5), full HP179/179 and AC−13. No statuses, no immediately adjacent visible threat; nearby warnings to west/east separated by walls. Confirm native down ladder with colon. Major top tower milestone; Wizard/Book not obtained. Source dat/yendor.des wizard1 inner moat at x37–43, target Wizard x40,11, moat inner walls DIGGABLE, outer walls fixed nondiggable. East route from western entry requires secret doors and bypass south or north; identify from observed layout. F0:0, x depletion, G0:1, d1 anti-stone. Seek actual charged digging option from safe floor/loot, wrest one from F/x only if safe dry straight/diagonal alignment and no threats, 1/121 per spe0 zap per src/zap.c; don't use precious G until Wizard/instant emergency. Cleared prior zoo using conflict/long ranged plus emergency lizard.",
     "Wizard1 actual T27515 telepathy Wizard of Yendor x40,11 (source local16,5 +24,+6), hell hound41,11, vampire bat40,12, seven+ aquatic ; around moat, mumak26,11, vrock30,13 and bone devil32,13 behind walls, other enemies. Native down ladder x30,11 verified colon, T27529 sleep gas trap30,10 caused 13 turns asleep, no damage; avoid it explicitly even with Lev. Dust engraving on ladder smudged E?Re?9th, NOT protective; A zinc wand engraving T27530 erased text (cancellation/make invisible/teleport class ambiguity, NOT digging; never bag unknown A), charge consumed, no other useful effect. x29,10→secret29,9→29,8 west room; scroll identify at28,7 picked T27535 but spiked pit28,7, C Lev worn to float out. Mumak at27,7/28,8 avoided by retreat east; x31,8 secret door32,8 opened, three soldier ants killed with Excal no harm. x33,8→34,8 closed door32,8 behind, rust monster statue appearance34,7 turned into large mimic on attempted step (farlook statue is NOT proof against mimic), killed T27545. Checked x35,7 through x35,11 via exact H from x34 at each y: ALL five 'You hear nothing special', no secret door on that reachable stretch. In dead-end34,11 e lock pick and E mirror put in bag (i key still carried), extracted concave e and pyramidal E amulets, read identified c: e uncursed amulet versus poison (redundant intrinsic, stashed again), E pyramidal remains carried unID, do not wear blindly. Need next route via west wing x25,8→x26,9 through old west halls x25/26,10–13→secret27,14 toward south/east; actual map required. T27556 from32,8 west return, master lich appeared at30,7 adjacent hero30,8: curse malignant aura, summoned invisible stalker31,8, master lich killed T27558 using 3 Excal blows (no death wand), stalker killed T27560; XL15 and HPmax187 Pwmax33. G0:1 unchanged. h blessed remove curse direct verified, read T27560 exact helping message; uncursed off-hand scroll still bagged (retrieve if needed), all open inventory uncursed, no new curse seen. Wand at30,7 lich drop likely create monster, unverified; inspect only if safe. Returned via29,8→29,9→29,10→30,11 avoiding sleep trap, HP187; C removed safely, Z left and Y right restored. Native S/y verified EU Ensslin launcher r [nh367-hdf] same session. No Book yet.",
-    "Wizard1 west route from ladder x30,11 via 29,10→29,9→29,8→27,8→26,9→26,14. Hidden door x27,14 automatically found then vrock opened; cleared mumak (one 14 HP hit), balrog, vrock, bone devil, gremlin. Avoid observed trap x29,14 (bypass y13 or y15); rust monster statue/other glyphs not assumed hostile. Actual secret door to moat x35,14 auto-discovered and opened from x34,14, no water crossed. Create monster wand x30,7 left. Return route known."
+    "Wizard1 west route from ladder x30,11 via 29,10→29,9→29,8→27,8→26,9→26,14. Hidden door x27,14 automatically found then vrock opened; cleared mumak (one 14 HP hit), balrog, vrock, bone devil, gremlin. Avoid observed trap x29,14 (bypass y13 or y15); rust monster statue/other glyphs not assumed hostile. Actual secret door to moat x35,14 auto-discovered and opened from x34,14, no water crossed. Create monster wand x30,7 left. Return route known.",
+    "Wizard1 x35,14 opened moat door. From x36,14 retreated to x34,14 and lured fire giant away from krakens, killed two blows, dropped boulder in doorway. On dry tile temporarily removed C, pushed boulder from x35→x36→moat x37,14 successfully filled water ('Now you can cross it!'), restored C on dry x36,14. Q/R active throughout. Xan killed at door. Dry x36,15 reached; line NE x37,14 filled dry, x38,13 water, x39,12 inner diggable wall, x40,11 Wizard last confirmed. 14 safely verified empty F zap attempts T27612–25, no wrest yet; last thrown paralysis potion cost 1HP only, FA active. New ranged enemy far east at x43,15 demon and x44,14 Y; identify/monitor. G death reserve untouched."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3080,7 +3084,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "Verify exact T/status after door opens; inspect resources in dry safety. Seek safe access to Wizard1 inner wall with water defenses verified; if no charged digging, consider known recharge resources or bounded last-charge wrest on appropriate inner wall. Preserve G death charge.",
+  "next_action": "Assess ranged threats and restore HP if needed; dry x36,15 is aligned NE through verified source inner wall x39,12 to Wizard center x40,11. Continue bounded single verified F wrest attempts only with full HP, Lev, no adjacent threat, stop at any new message/status. On wrest verify directional prompt then NE and inspect opened wall before using reserved death charge or crossing. Retreat west through x36,14 and x35,14 if threatened.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8284,6 +8288,12 @@
       "observed_at": "2026-12-27T08:36:15.794Z",
       "turn": 27585,
       "summary": "At x34,14 D40 Wizard1 HP187/187, Pw33/33 AC-13 XP161618. Found hidden door x35,14 and opened; no water crossed. Local route cleared balrog, vrock, bone devil, gremlin, mumak. Trap x29,14 observed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T08:41:14.396Z",
+      "turn": 27625,
+      "summary": "At x36,15 HP186/187 AC-8 Lev and no paralysis despite thrown potion. Moat x37,14 filled by actual successful boulder push; Q/R and C active. Cleared fire elemental and fire giant, xan. Fourteen failed F wrest attempts; no direction prompt."
     }
   ],
   "model_metadata": {
