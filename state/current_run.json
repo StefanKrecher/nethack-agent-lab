@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2013,
+  "sequence": 2014,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T15:43:15.128Z",
-  "checkpointed_at": "2026-12-27T15:43:15.128Z",
-  "base_revision": "4ea213bb57ba9a90b12fc163cc752d636e27259f",
+  "status": "dead",
+  "observed_at": "2026-12-27T15:48:49.313Z",
+  "checkpointed_at": "2026-12-27T15:48:49.313Z",
+  "base_revision": "8d2c7314d5904789f2bb9af74634b863a554de88",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gehennom",
     "dungeon_level": 43,
     "max_dungeon_level": 50,
-    "turn": 29612,
-    "x": 65,
-    "y": 19
+    "turn": 29625,
+    "x": 74,
+    "y": 13
   },
   "stats": {
-    "hp": 187,
+    "hp": 0,
     "hp_max": 187,
     "power": 30,
     "power_max": 33,
@@ -135,12 +135,15 @@
     "G0/G2/G6/G7 ritual preflight PASS at T29038: actual dry VS14,16 no adjacent warning/monster, HP187, no Blind/Conf/Stun/Hallu, all artifact BUC verified. Source NetHack3.6.7 src/apply.c use_candelabrum and use_bell, src/spell.c deadbook + objects.c zero delay Book: apply P on exact VS yields 7 candles glow strangely, apply N shrill sound marks age, immediately read f (moves-age<5). Verify each output, stop if artifact cursed or monster/status/prompt. mkinvokearea in src/mklev.c creates center downstairs, fire trap ring1, dry rings2/3 and6, water moat4/5. Native up32,10 outside altered area. After invocation do NOT enter Sanctum until verified actual layout and safe return plan, HP/BUC. Simulated from actual clean terrain and source transformation gave passable 22-step route center14,16→15,16(FIRE),16,15→17,14→18,13(moat),19,12(moat),20,11(dry)→21,10→23,10→24,9→25,8→26,9→27,10→28,9→29,8→30,8→31,8→32,8(known FIRE)→33,8→34,9→33,10→32,10 native up. Recheck actual map after ritual; boulder at28,8 avoid. For moat C lev worn while preserving Y free action, replace Z only briefly or retrieve blessed R waterwalking backup; verify ground before upstairs. Keep healing/scrolls protected for fire traps; retrieve healing when no imminent fire. Controlled local teleport Amulet has 1/3 disorientation fail (source teleport.c scrolltele), never rely solely on it. D50 Sanctum noteleport/hardfloor/nommap, non-diggable walls (dat/gehennom.des); native up right, top temple left, source secret-door route and fire perimeter, priest must be defeated and genuine Amulet picked; do not eat corpses. Before Sanctum reverify exit and kit; return through known native stairs with map checks, earlier D48/D47 gaps to map as required. Endgame: Plane Earth retrieve pickaxe (check cursed risk) and use confirmed digging wand horizontally, portal randomly outside starting lower-right region; amulet worn for periodic hot/warm signals per wizard.c, use terrain search; Air requires C lev, prioritize east portal x57–78 and avoid air elementals; Fire FR protected, safe dry/lev route, portal random outside start; Water bubble movement, verify actual positions; Astral identify correct lawful high altar via actual priest/altar, conflict if situational and keep FA, manage Riders without unnecessary fight, only offer genuine Amulet. Need source check specific next phase; no claim of guaranteed success. Three protected rations, healing b in bag, Excal, MR/reflection, FA, unchanging, lizards, unicorn horn, speed. No direct life saving. Current plan adequate to perform ritual without yet descending; all actions individually verified.",
     "G6/G7 ritual successful verified all 3 artifacts, exact staircase. Candelabrum snuffed preserving remaining fuel. No status or damage. b healing protected in bag, retrieve before Sanctum if safe; keep protected before temperature hazards. Bell charge used once T29039 (live count to verify). New broad moat requires levitation/water walking if physical return.",
     "T29042 actual accessible b potion healing again; 3 food rations protected. D50 up staircase exact x65,17. Full HP and kit at arrival. No changes to artifact BUC since T29041.",
-    "Genuine Amulet of Yendor in possession from Sanctum high priestess; mission now return journey, not completed."
+    "Genuine Amulet of Yendor in possession from Sanctum high priestess; mission now return journey, not completed.",
+    "Final disclose: MR, FR, CR, shock, poison, drain resist, see invisible, telepathy, warning, very fast, reflection, free action, half physical/spell, unchanging, conflict, intrinsic teleport. Death from terminal illness despite these protections; disease is distinct from poison."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "TermIll"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -2989,7 +2992,8 @@
     "D45 return: original native down55,20; Olog revived on corpse54,20; sergeant killed53,20, e wand dug west wall51,20 (4th observed successful dig), kited Olog west to45,20. Spontaneous TC to verified up21,20, climbed D44 x48,15.",
     "D44 route from down48,15 to up67,18 verified T29515–49; avoided boulders50,10/67,17, newly detected bear trap67,10, old traps55,10/70,10/71,18. Full HP throughout. At native up67,18 exact colon, < produced 'A mysterious force momentarily surrounds you...' and relocated to D45 x10,6, HP187 intact; no successful D43 ascent. D45 up21,20 still known.",
     "D45 recovery from mysterious force x10,6→12,6 Green-elf identified/2-hit killed, down to12,10→10,10. Pickaxe z successfully used on isolated walls x10,11, x12,15 and x20,19; each followed by Excal a exact re-wield. Path10,10→10,12→12,12→12,14→12,16→13,17→14,17→15,16→19,16→20,17→20,18→20,19→21,20 exact native up. D44 arrival x48,15, T29577 with full HP. New openings reusable if mysterious force repeats.",
-    "D44 second return: vampire bat transformed into vampire on death, destroyed with Excal in 2 controlled strikes, HP187 intact; no corpse consumption. Repeated map-verified safe route down48,15→up67,18, avoided known traps and dynamic boulders. Ascended successfully D43 native down65,19 T29612."
+    "D44 second return: vampire bat transformed into vampire on death, destroyed with Excal in 2 controlled strikes, HP187 intact; no corpse consumption. Repeated map-verified safe route down48,15→up67,18, avoided known traps and dynamic boulders. Ascended successfully D43 native down65,19 T29612.",
+    "D43 final: Orcus alive and attacked hero east of down65,19, zapped repeated death rays (reflected), malignant auras. Attempted prior east route toward known 74,17 wall breach. At T29619 Orcus summoned hezrou, master lich appeared and Demogorgon appeared in cloud of smoke while replacing Z TC with n conflict. Surrounded. First horn successfully cured TermIll/Stun T29621; repeated disease attacks T29621–24 after attempts to escape north. Healing potion froze/shattered T29622 despite intrinsic cold resistance. Unicorn horn partially cured Stun but failed repeated disease reapplication; exact 'You die from your illness.' at T29625. Tombstone 'poisoned by Demogorgon', D43, 677650 points, 2751 gold, 29625 moves, XL15/187max. End inventory confirms genuine Amulet carried, cursed reflection shield and speed boots still working, uncursed MR GDSM, blessed Orb of Fate, +6 Excalibur, conflict/free action, uncursed levitation and TC, unicorn horn +0, no healing or curative potion, wand dig e0:1, h cancellation0:0, c teleport0:0, death wand in bag0:0; second unblessed horn in bag. Final attributes confirm poison resistance but no protection from disease. EU launcher Ensslin Resume last save [none]."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3243,8 +3247,8 @@
     "CURRENT D38 at T24195: verified NO LOCAL TELEPORT T24178; intrinsic/A wand/ring/scroll are not escape here. Retreat along observed dry corridors or native up8,5; v camera conditional sighted foe, F digging0:1 conditional emergency nonwhirly engulfer, z death0:2 eligible nonresistant target, P blessed full healing open plus reserve, h blessed RC. No assumption of levelport; separate gate. Older entries are historical.",
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
-  "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D43 Orcus town native down65,19; consult actual map and prior known up, no local teleport assumption (D43 known no-teleport). Orcus status last historical relocated, high threats around altar. Avoid optional combat/loot; use known safe dry route and conflict if necessary.",
+  "objective": "Attempt 25 ended; preserve verified result, postmortem and candidate lessons before starting another run.",
+  "next_action": "No active save. Confirm public record when available; archive final checkpoint and report; update candidate lessons, validate CI, only then initialize new standardized attempt.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8838,6 +8842,12 @@
       "observed_at": "2026-12-27T15:43:15.128Z",
       "turn": 29612,
       "summary": "Repeated D44 route fully verified after setback, safely destroyed vampire with Excal. Native D43 ascent successful, x65,19 full HP/Pw30, Amulet unchanged."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T15:48:49.313Z",
+      "turn": 29625,
+      "summary": "Exact terminal death 'You die from your illness.' Final disclosure 'You died from terminal illness' and tombstone 'poisoned by Demogorgon'; 677650 points, 2751 Au, D43, maxHP187, XL15, T29625. Genuine Amulet in disclosed inventory. Server returned logged-in Ensslin launcher with r Resume [none]. No ascension."
     }
   ],
   "model_metadata": {
