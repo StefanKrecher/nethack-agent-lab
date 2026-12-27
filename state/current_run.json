@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1950,
+  "sequence": 1951,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T08:48:38.655Z",
-  "checkpointed_at": "2026-12-27T08:48:38.655Z",
-  "base_revision": "c6f77e783867004c1368f40491db483ec8a87c54",
+  "status": "paused",
+  "observed_at": "2026-12-27T08:56:39.062Z",
+  "checkpointed_at": "2026-12-27T08:56:39.062Z",
+  "base_revision": "65a1ab030e782be82bded37e735bedcbc709e08f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Wizard's Tower top (wizard1)",
     "dungeon_level": 40,
     "max_dungeon_level": 46,
-    "turn": 27730,
-    "x": 36,
-    "y": 15
+    "turn": 27786,
+    "x": 34,
+    "y": 14
   },
   "stats": {
     "hp": 187,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 164160
+    "experience_points": 173889
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1795,9 +1795,9 @@
       "identity": "wand of death",
       "quantity": 1,
       "buc": "uncursed",
-      "charges": 1,
+      "charges": 0,
       "wear": "carried outside bag",
-      "notes": "T23279 actual selective pickup from forest centaur loot at D33 x61,14, no zap by monster observed. New separate wand, BUC and exact charges unknown. Must verify before use; existing z(0:2) remains only confirmed charged death wand. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T25757 direct formal identify exact wand of death (0:7); prior altar showed uncursed. Seven confirmed normal charges, reserve primarily Wizard of Yendor and critical living foes. Source zap.c ZT_DEATH excludes demons, nonliving, vampshifters and resists_magm; mondata.c no innate MR via generic MR100, Wizard has MR_FIRE|MR_POISON and no AD_MAGM but worn GDSM/other extrinsic MR or reflection possible. Verify line and actual target, wand death heals Rider Death; never zap Death. Preserve all seven unless survival requires. T27389 I wand category direct G (0:3) after 2 kraken and slime; reserve Wizard and critical threats. T27457 exact I h (0:2), after T27455 west killed purple worm + winged gargoyle together. Keep at least one for Wizard. T27469 G death ray missed corpse-wielding sergeant, charge spent; expected0:1, verify later. T27481 actual0:1 verified. Reserve for Wizard or immediate survival."
+      "notes": "T23279 actual selective pickup from forest centaur loot at D33 x61,14, no zap by monster observed. New separate wand, BUC and exact charges unknown. Must verify before use; existing z(0:2) remains only confirmed charged death wand. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T25757 direct formal identify exact wand of death (0:7); prior altar showed uncursed. Seven confirmed normal charges, reserve primarily Wizard of Yendor and critical living foes. Source zap.c ZT_DEATH excludes demons, nonliving, vampshifters and resists_magm; mondata.c no innate MR via generic MR100, Wizard has MR_FIRE|MR_POISON and no AD_MAGM but worn GDSM/other extrinsic MR or reflection possible. Verify line and actual target, wand death heals Rider Death; never zap Death. Preserve all seven unless survival requires. T27389 I wand category direct G (0:3) after 2 kraken and slime; reserve Wizard and critical threats. T27457 exact I h (0:2), after T27455 west killed purple worm + winged gargoyle together. Keep at least one for Wizard. T27469 G death ray missed corpse-wielding sergeant, charge spent; expected0:1, verify later. T27481 actual0:1 verified. Reserve for Wizard or immediate survival. T27777 direct NE ray from x38,13 through verified open x39,12 to Wizard at x40,11. Exact 'You kill the Wizard of Yendor!' last regular charge spent; G depleted, may wrest only in future if necessary."
     },
     {
       "letter": "H",
@@ -2830,7 +2830,8 @@
     "Wizard1 actual T27515 telepathy Wizard of Yendor x40,11 (source local16,5 +24,+6), hell hound41,11, vampire bat40,12, seven+ aquatic ; around moat, mumak26,11, vrock30,13 and bone devil32,13 behind walls, other enemies. Native down ladder x30,11 verified colon, T27529 sleep gas trap30,10 caused 13 turns asleep, no damage; avoid it explicitly even with Lev. Dust engraving on ladder smudged E?Re?9th, NOT protective; A zinc wand engraving T27530 erased text (cancellation/make invisible/teleport class ambiguity, NOT digging; never bag unknown A), charge consumed, no other useful effect. x29,10→secret29,9→29,8 west room; scroll identify at28,7 picked T27535 but spiked pit28,7, C Lev worn to float out. Mumak at27,7/28,8 avoided by retreat east; x31,8 secret door32,8 opened, three soldier ants killed with Excal no harm. x33,8→34,8 closed door32,8 behind, rust monster statue appearance34,7 turned into large mimic on attempted step (farlook statue is NOT proof against mimic), killed T27545. Checked x35,7 through x35,11 via exact H from x34 at each y: ALL five 'You hear nothing special', no secret door on that reachable stretch. In dead-end34,11 e lock pick and E mirror put in bag (i key still carried), extracted concave e and pyramidal E amulets, read identified c: e uncursed amulet versus poison (redundant intrinsic, stashed again), E pyramidal remains carried unID, do not wear blindly. Need next route via west wing x25,8→x26,9 through old west halls x25/26,10–13→secret27,14 toward south/east; actual map required. T27556 from32,8 west return, master lich appeared at30,7 adjacent hero30,8: curse malignant aura, summoned invisible stalker31,8, master lich killed T27558 using 3 Excal blows (no death wand), stalker killed T27560; XL15 and HPmax187 Pwmax33. G0:1 unchanged. h blessed remove curse direct verified, read T27560 exact helping message; uncursed off-hand scroll still bagged (retrieve if needed), all open inventory uncursed, no new curse seen. Wand at30,7 lich drop likely create monster, unverified; inspect only if safe. Returned via29,8→29,9→29,10→30,11 avoiding sleep trap, HP187; C removed safely, Z left and Y right restored. Native S/y verified EU Ensslin launcher r [nh367-hdf] same session. No Book yet.",
     "Wizard1 west route from ladder x30,11 via 29,10→29,9→29,8→27,8→26,9→26,14. Hidden door x27,14 automatically found then vrock opened; cleared mumak (one 14 HP hit), balrog, vrock, bone devil, gremlin. Avoid observed trap x29,14 (bypass y13 or y15); rust monster statue/other glyphs not assumed hostile. Actual secret door to moat x35,14 auto-discovered and opened from x34,14, no water crossed. Create monster wand x30,7 left. Return route known.",
     "Wizard1 x35,14 opened moat door. From x36,14 retreated to x34,14 and lured fire giant away from krakens, killed two blows, dropped boulder in doorway. On dry tile temporarily removed C, pushed boulder from x35→x36→moat x37,14 successfully filled water ('Now you can cross it!'), restored C on dry x36,14. Q/R active throughout. Xan killed at door. Dry x36,15 reached; line NE x37,14 filled dry, x38,13 water, x39,12 inner diggable wall, x40,11 Wizard last confirmed. 14 safely verified empty F zap attempts T27612–25, no wrest yet; last thrown paralysis potion cost 1HP only, FA active. New ranged enemy far east at x43,15 demon and x44,14 Y; identify/monitor. G death reserve untouched.",
-    "T27637 carnivorous ape killed at x35,14 door; oilskin grip prevention confirmed in actual message. Marilith blinded and fled, one Excalibur hit, remains alive and wanders southern walkway; x39,15 at last check. T27646 kraken killed with five Excal blows from dry x36,14 (four HP lost then recovered). T27729 F last charge finally wrested on dry x36,15 and direction NE verified; F turned to dust T27730. Source inner wall x39,12 likely opened, but farlook says unexplored (dark), not direct confirmation. HP187 AC−8 Lev, water defenses and G reserve active. No actual water entry yet."
+    "T27637 carnivorous ape killed at x35,14 door; oilskin grip prevention confirmed in actual message. Marilith blinded and fled, one Excalibur hit, remains alive and wanders southern walkway; x39,15 at last check. T27646 kraken killed with five Excal blows from dry x36,14 (four HP lost then recovered). T27729 F last charge finally wrested on dry x36,15 and direction NE verified; F turned to dust T27730. Source inner wall x39,12 likely opened, but farlook says unexplored (dark), not direct confirmation. HP187 AC−8 Lev, water defenses and G reserve active. No actual water entry yet.",
+    "MAJOR T27777→78 Wizard of Yendor killed by G death ray; exact observed message. Prior blindfold telepathy T27731 farlook Wizard x40,11; after crossing to x38,13 visible wizard quaffed speed and inner diagonal opening x39,12 '.' confirmed. Hell hound behind Wizard used fire breath, reflection shield reflected. Book of the Dead NOT acquired. Attempted NE diagonal x38,13→x39,12 failed 'You are carrying too much to get through.' Source 3.6.7 src/hack.c cant_squeeze_thru: inv_weight()+weight_cap()>600 prohibits squeeze between two rock blockers. Need temporarily reduce actual weight <=600 on DRY protected tile without risking invocation artifacts or bag contents; alternatively wrest remaining x digging and open orthogonal wall x39,13 from x38,13, with safe retreat. Do not drop bag over water. T27731–51 killed marilith, vampire lord (bat transformed), multiple giant eels/krakens/piranha with Q preventing wraps. Retreated dry x34,14 and regenerated to187/187; T27786 native S/y verified same EU Ensslin launcher r [nh367-hdf]. No loss beyond F destroyed and G used; G normal depleted. Retain all Q/R/C/Y water kit; return route from x34,14 via x35,14→36,14→37,14 dry bridge→38,13 water→39,12 dry diagonal gap when weight resolved. Hell hound last near x40,12, remaining aquatic threats possible. Wizard dead, may resurrect with time; prioritize Book retrieval next session."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3084,8 +3085,8 @@
     "CURRENT D38 at T24195: verified NO LOCAL TELEPORT T24178; intrinsic/A wand/ring/scroll are not escape here. Retreat along observed dry corridors or native up8,5; v camera conditional sighted foe, F digging0:1 conditional emergency nonwhirly engulfer, z death0:2 eligible nonresistant target, P blessed full healing open plus reserve, h blessed RC. No assumption of levelport; separate gate. Older entries are historical.",
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
-  "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "Verify live state and actual NE opening before crossing: use telepathy and cautious observation from dry x37,14 filled bridge; if needed examine adjacent water x38,13 with Q/R/C all active. Identify Marilith and new enemies, retreat if multiple. Confirm Wizard position before G death ray; F destroyed, x spare empty wand remains.",
+  "objective": "Acquire Book of the Dead after confirmed Wizard kill, return safely and prepare invocation.",
+  "next_action": "Resume exact Attempt25 T27786 D40 Wizard1 x34,14 HP187/187 AC-8 Lev. G4: verify weight reduction plan from 3.6.7 src/hack.c cant_squeeze_thru threshold <=600. Temporarily leaving protected bag on dry safe short-return point may suffice; first assess contents/weight, preserve N Bell/P Candelabrum and Orb, avoid dropping bag over water and hostile loot risk; alternative wrest x spare empty wand to open cardinal wall. Confirm actual squeeze and step to Wizard death square x40,11, verify Book pickup (land only on dry). Do not delay unnecessarily because Wizard resurrection. No new user pause; scheduled save.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8301,6 +8302,12 @@
       "observed_at": "2026-12-27T08:48:38.655Z",
       "turn": 27730,
       "summary": "F wrest confirmed T27729, selected NE direction from dry x36,15 and T27730 wand of digging turns to dust. No status/HP loss; exact wall not yet visible. One kraken and carnivorous ape killed, marilith blinded/fleeing but alive. W depleted. G reserved."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T08:56:39.062Z",
+      "turn": 27786,
+      "summary": "T27777–78 exact Wizard kill by G death ray through observed gap, no Book acquired; tight diagonal failed due carrying too much. Retreated dry and fully healed, x34,14 D40 HP187 Pw33 AC-8 XP173889 Lev. Native S/y verified logged in Ensslin launcher Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
