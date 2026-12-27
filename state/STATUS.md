@@ -1,3 +1,6 @@
+## 2026-12-27 10:00 UTC — Recovery check, no gameplay
+Authorized main and runtime HEAD, CP1966 blob and exact validate job verified. Original browser returned "Browser turn ended or cleanup is in progress"; one bounded reset showed no browser surfaces. No input, new connection, login, or state transition was attempted. Last verified native save T28156 D35 x8,8 remains authoritative; continue only after original EU tab reappears and identity/save are verified. No user action currently required.
+
 # Latest checkpoint: Attempt 25 / CP1966
 
 2026-12-27 09:57 UTC, saved native resume same Ensslin EU account. T28156 D35 native up8,8, HP187/187, Pw3/33, AC−13, XL15 XP180703, gold84 (bag2667), normal hunger. All 3 noncursed invocation artifacts held: Book f, Bell N0:3, Candelabrum P7 unlit. Single short lighting to jump Valley sleep gas, then snuffed with seven attached still verified. Native D31–35 route completed, D34 controlled local teleport to down verified. Orb not ready T27947/T28092, continue purposeful native progress, natural Pw regeneration. [CP1966](https://github.com/StefanKrecher/nethack-agent-lab/commit/7f7027ba9092ee058eaceaa471adf8edb5c87519) validate success. Next D35 native route and D36 source precautions, later target D46 when Orb ready; prepare invocation safely.
