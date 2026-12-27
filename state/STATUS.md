@@ -1,3 +1,6 @@
+## 2026-12-27 21:58 UTC — CP2092
+Attempt 26 saved on D5 at turn 4937, XL6, HP69/69, AC-2. Native save and authenticated resume launcher verified; checkpoint commit 80a308317d874836302f7ab51f1b62489d504997 and validation 52177626800 successful. Next objective: safe return to Sokoban. No ascension yet.
+
 ## 2026-12-27 21:30 UTC — CP2085
 Attempt 26 saved D6 Mines (36,9), T4599, HP58/58 AC−2 XL5, St18/01, gold3, normal hunger. Minetown successfully supplied blessed +1 strength ring, holy water, blessed long sword, verified uncursed eucalyptus leaf (deterministic sickness cure), food ration and other BUC-verified food. Pine wand source-backed teleportation from floor-object test. Return toward upper Mines/Sokoban: poisonous centipede last seen(34,9) T4598, concealed after safe retreat; avoid voluntary melee and verify actual frame. Native save and authenticated resume launcher verified; CP2085 validate green. No ascension yet.
 
