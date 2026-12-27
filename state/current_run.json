@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1976,
+  "sequence": 1977,
   "run_id": "attempt-25",
-  "status": "paused",
-  "observed_at": "2026-12-27T11:27:35.620Z",
-  "checkpointed_at": "2026-12-27T11:27:35.620Z",
-  "base_revision": "9c7ac6d4836f52b0d57103c380df0d0d29465e4c",
+  "status": "active",
+  "observed_at": "2026-12-27T11:32:18.815Z",
+  "checkpointed_at": "2026-12-27T11:32:18.815Z",
+  "base_revision": "9602a0a628ea73c98664f7e984138dd39f53897a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -3183,7 +3183,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "Resume original EU save D48 x46,8 T28511. Verify actual CI and live. Reassess source-verified Orb levelport high positive depth (cannot enter uninvoked Sanctum; cap to invocation, verify source), last success T28297 214 turns ago; may be eligible, avoid repeated cooldown failures. Otherwise explore remaining northern corridor and verify native descent. D48 has huge maze with no VS yet; avoid moat, known pit70,12 and disenchanters. Keep bagged water kit/food/pickaxe accessible before relevant transitions. All artifacts still unlit/noncursed. Scheduled save, automation remains authorized.",
+  "next_action": "Try one Orb level teleport after 214+ turns since last success; source confirms any positive >= bottom clamps to invocation before ritual, target 53 only if exact prompt. If cooldown not ready, avoid repetition and continue mapping.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8555,6 +8555,12 @@
       "observed_at": "2026-12-27T11:27:35.620Z",
       "turn": 28511,
       "summary": "D48 x46,8 HP187/187 Pw11/33 AC-13 XL15 XP186100, normal hunger unencumbered Dx16. Actual inventory verifies Book uncursed, P7 unlit, Bell0:3, Orb0:2, new healing/teleport/cancellation/pickaxe resources. Native S/y verified same EU Ensslin r [nh367-hdf] launcher."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T11:32:18.815Z",
+      "turn": 28511,
+      "summary": "Same EU Ensslin launcher nh367-hdf restored, 3.6.7-1 built May 23, exact D48 x46,8 T28511 HP187/187 Pw11/33 AC-13 XL15 XP186100, Dx16, no discrepancy."
     }
   ],
   "model_metadata": {
