@@ -1,3 +1,6 @@
+## 2026-12-27 17:27 UTC — CP2039
+Attempt 26, NetHack 3.6.7-1: native save verified in Sokoban 1 (soko4-1 / Wiki 1b), T1327, HP39/39 AC0 XL3, gold45. Reached Oracle, D7 and Sokoban; two rabid rats neutralized without direct melee via pets. One dog followed into Sokoban, second alive when last seen at D6. Acquired high boots, dwarvish cloak, twisted ring, second light wand, two food rations and orange. First pit filled, remaining exact 3.6.7 puzzle recorded; current wiki uses changed 5.0 trap layout, verify each future push. Checkpoint 2039 validated by CI 52145094806; next scheduled continuation authorized, no owner pause.
+
 ## 2026-12-27 16:57 UTC — CP2031
 Attempt 26, NetHack 3.6.7-1: native save verified on D5 down stair, T846, HP25/26 AC0 XL2, both tame dogs alive and visible. Normal nutrition, no food reserve; prioritize safe food acquisition. Pine wand remains uncertain, cyan potion unidentified. Next scheduled continuation: restore and verify exact state; reassess pets and D6 descent. Checkpoint 2031 validated by CI 52141316219. No owner pause.
 
