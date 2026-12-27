@@ -1,3 +1,8 @@
+## 2026-12-27 13:57 UTC — Attempt 25, CP2001
+- **Genuine Amulet of Yendor obtained** on D50 T29191 and inventory independently verified, after killing the high priestess T29190. User informed. No ascension yet.
+- Ascended D50 and D49 successfully, native save on D48 T29264, x72,6, HP187/187, Pw27/33, AC−13, XL15. EU launcher explicitly Ensslin and Resume last save nh367-hdf. TC left, FA right, C Lev ring carried, b healing open. Amulet q carried, not worn. No corpses eaten. CP2001 read-back and CI green.
+- High priest retreat to regenerate prevented escalation; extra-healing loss on fire trap was preventable and corrected with protective packing before later crossings. Cancellation stopped pudding splitting. Return route native D48 up9,6; verify actual path or legitimate controlled teleport if capability confirmed. Need climb toward surface and then all planes. Continue autonomous schedule and preserve same save. No main writes.
+
 ## 2026-12-27 13:26 UTC — Attempt 25, CP1996
 - Scheduled slice completed with the same living Val-Dwa-Fem-Law 3.6.7-1 character safely natively saved on D50 (Sanctum), T29134, coordinate21,15, HP186/187, Pw16/33, AC−13, XL15. Native EU launcher explicitly shows Ensslin and Resume last save [nh367-hdf]. No Amulet yet.
 - Invoked D49 and entered D50 earlier. Moved through undead and demons using Excalibur, Orb and conflict; both healing potions packed into blessed bag before predictable fire perimeter. Located and opened actual secret temple door21,13. Last visible demon at door; restore, assess, prepare accessible healing and secure temple. Do not eat corpses. Continue single-owner production schedule, not user-paused.
