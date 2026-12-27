@@ -1,3 +1,8 @@
+## 2026-12-27 14:58 UTC — Attempt 25, CP2008
+- **Amulet intact; two more levels ascended**. D47 up7,8 discovered; D46 up28,6 reached via controlled spontaneous teleport after safe moat bypass and two controlled wall openings. Native save on D45 x55,20 T29506 HP183/187, Pw20/33 AC−13 XL15. EU launcher explicitly Ensslin and Resume last save nh367-hdf. CP2008 read-back and CI green.
+- 2 protected rations remain after one consumed on Hungry; no corpses eaten. Pickaxe z retrieved and source-proven isolated cancellation performed (BUC display still unknown, mechanically uncursed); not yet wielded. b healing open, C Lev ring carried, Y FA/Z TC worn; q genuine Amulet. Olog-hai corpse x54,20 may revive. Next native up21,20, continue ascent safely.
+- Resume automatic schedule, no ascension yet. No writes on main. Candidate lessons for this slice documented in CP2008; later consolidate into LESSONS_LEARNED.md.
+
 ## 2026-12-27 14:27 UTC — Attempt 25, CP2005
 - Amulet q intact, D47 reached by controlled intrinsic teleport to D48 upstairs and native ascent. D47 partial maze explored; native upstairs not yet observed. Native saved D47 x38,14 T29325 HP187/187, Pw5/33 AC−13 XL15. EU launcher explicitly Ensslin and Resume last save nh367-hdf. CP2005 read-back and CI green.
 - Black glow cursed levitation ring; source-proven cancellation on isolated floor tile restored exact uncursed C. Main equipment still intact. Cockatrice safely defeated with ranged dagger followed by Excalibur, no stoning. No corpses consumed.
