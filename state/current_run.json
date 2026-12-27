@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1965,
+  "sequence": 1966,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T09:56:20.709Z",
-  "checkpointed_at": "2026-12-27T09:56:20.709Z",
-  "base_revision": "0d50df66fa7f0b4c0cc61ec9507aa58a6e2b670f",
+  "status": "paused",
+  "observed_at": "2026-12-27T09:57:20.143Z",
+  "checkpointed_at": "2026-12-27T09:57:20.143Z",
+  "base_revision": "ba7caa420bd48f8fb8aad9e7eb836b56d15d198a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -2885,7 +2885,8 @@
     "D31 complete inner route T28092–28126 from hall32,13→32,10→31,9→30,8→28,8→27,8→27,7 west19,7→18,8 (new actual spiked pit19,8, avoided)→18,9 open door→18,10→17,10→16,11→16,14; lurker above16,15 engulfed, 3 Excal hits killed and freed HP186, recovered. 16,14→15,15→16,16→17,16→18,16→19,15→19,12→20,12 open door. Brief telepathy identified zruty and horned devils, sight restored; killed zruty and horned devil from doorway. Cross anti-magic21,12 once with MR, HP183, then21,13→22,13 horned devil killed; 23,13→24,13→25,14 confirmed dry alternate bypassed sleep gas25,13, then26,13 NR9 scroll left, down27,13 verified. Brown potion z retains unknown, other potion at25,14 gone. T28126 actual > native D32 up51,15 full HP187 AC−13. Y at52,13 and warning2 distant, identify before approach. D32 native down59,16 known. Orb last success T27827, second failed T28092; progress via known D32 onward and reconsider after substantially more game turns.",
     "D32 native up51,15→51,14→52,13 (owlbear killed),53,12→52,11→52,10→53,9 dust vortex destroyed→56,9→57,10→57,12 (arrow and dagger missed from invisible elf-lord, no pursuit)→58,13→58,16→59,16 native down, exact > D33 up34,10 at T28140. HP187 AC−13, no statuses; prior D33 stair-to-stair route verified UP34,10→34,6→36,6→36,4→42,4→42,5→42,6→43,6→44,6→44,5→44,4 DOWN, avoid known trapdoor34,12 and sleeping gas40,7, no crossing near them needed. Orb still cooldown, native short routes.",
     "D33 native UP34,10→34,6→36,6→36,4→42,4→42,6→43,6→44,6→44,5→44,4 DOWN exact, no traps or combat. T28155 D34 up2,16 actual HP187 Pw33 AC−13. D34 prior local controlled teleport successful, native down likely observed glyph x37,10 (verify farlook and prior history), use Ctrl+t if target and surrounding safe, not blind. Z left FA right maintained.",
-    "D34 T28155–56 local Ctrl+t with Z, Pw33→3; target symbol > cycled to verified prior native down37,10, actual selection and colon 'There is a staircase down here', HP187. Native > arrived D35 up8,8 T28156, HP187 AC−13 Pw3, no immediate hostile. Target D35 native down likely observed glyph far east y8, verify prior map. No more local teleport until Pw>=30, use safe walking/regen. Orb cooldown remains."
+    "D34 T28155–56 local Ctrl+t with Z, Pw33→3; target symbol > cycled to verified prior native down37,10, actual selection and colon 'There is a staircase down here', HP187. Native > arrived D35 up8,8 T28156, HP187 AC−13 Pw3, no immediate hostile. Target D35 native down likely observed glyph far east y8, verify prior map. No more local teleport until Pw>=30, use safe walking/regen. Orb cooldown remains.",
+    "T28156 scheduled native S/y at D35 up8,8, HP187 Pw3 AC−13 XL15 XP180703 gold84, normal hunger, no adverse status; exact EU launcher Logged in as Ensslin and r Resume last save nh367-hdf. All three invoc artifacts noncursed, P seven candles unlit. No user pause; next schedule authorized."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3140,7 +3141,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D35 native up8,8. Verify known D35 DOWN from map history and walk short safe observed route; Pw3 after D34 local teleport, natural recharge. D36 Juiblex no-local-teleport hazards, source and previous route before crossing. All artifacts held. Orb last failure T28092, only 64 elapsed; no prompt retry before meaningful additional turns.",
+  "next_action": "Resume Attempt25 T28156 D35 x8,8 HP187 AC−13 Pw3, native up, standard Z/Y and L/O kit. Verify D35 DOWN from previous map and live observations, purposeful native progress, natural Pw regeneration. Orb last successful T27827 and failed T27947/T28092; do not retry promptly, wait substantial travel. D36 Juiblex no-local-teleport hazards. P7 candles unlit N0:3 f uncursed Book retained. Native save verified.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8446,6 +8447,12 @@
       "observed_at": "2026-12-27T09:56:20.709Z",
       "turn": 28156,
       "summary": "Controlled D34 local teleport exact x37,10, colon verified, native D35 arrival x8,8 full HP Pw3 AC−13. No hostile adjacent. All artifacts preserved."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T09:57:20.143Z",
+      "turn": 28156,
+      "summary": "Exact native S/y same Ensslin launcher r nh367-hdf confirmed after D35 native up arrival. HP187 AC−13 Pw3, no turn changes on save."
     }
   ],
   "model_metadata": {
