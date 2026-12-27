@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1986,
+  "sequence": 1987,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T12:31:12.165Z",
-  "checkpointed_at": "2026-12-27T12:31:12.165Z",
-  "base_revision": "7c080343d5b8cbcece434135b6fda309ec0a28b0",
+  "observed_at": "2026-12-27T12:40:22.509Z",
+  "checkpointed_at": "2026-12-27T12:40:22.509Z",
+  "base_revision": "423d0e5ddc6f8a353a009b93b3990ec5f994d71c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 49,
     "max_dungeon_level": 49,
-    "turn": 28909,
-    "x": 44,
-    "y": 6
+    "turn": 28988,
+    "x": 13,
+    "y": 16
   },
   "stats": {
-    "hp": 187,
+    "hp": 175,
     "hp_max": 187,
-    "power": 24,
+    "power": 32,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 191780
+    "experience_points": 193130
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -129,7 +129,8 @@
     "T28700 bag extraction exact e uncursed scroll remove curse, T28701 read while clear-headed, source src/read.c SCR_REMOVE_CURSE uncursed affects worn items. Actual inventory B uncursed thoroughly rusty +0 gauntlets of power worn, St25; ring swap now possible. Remaining kit and 3 artifacts intact N0:3, P7 attached, f uncursed, y0:0, no spare known remove curse. Bag43; q gold detection protected inside.",
     "T28753 after malignant aura actual full i: X uncursed +1 reflection shield (lost blessing), g uncursed unchanging, U GDSM, Excal +6 blessed rustproof, B uncursed gauntlets, L/O/Y/Z uncursed worn, all 3 artifacts usable, Orb blessed0:0, bag blessed43. Wizard teleported alive. No additional curse-removal resource known.",
     "T28765 Wizard killed again; MR and reflection still active, no observed curse aura in last fight. Health minimum161 and recovered187. Ration gained and stowed; bag now44 estimated, 4 food rations. Wounded leg Dx16 temporary after bear trap73,4; unencumbered T28790, controlled teleport escaped. No unknown/cancellation wands bagged.",
-    "T28843 actual green slime touch while g unchanging worn 'You are unaffected'; killed with 2 Excal hits, no HP loss. B uncursed post-T28753 verified, wounded leg healed T28803, ring Z,Y remain worn. All 3 artifacts last verified intact T28753, no subsequent aura/theft observed. No healing consumed, 4 food rations in bag, no new unknown wand/amulet acquired."
+    "T28843 actual green slime touch while g unchanging worn 'You are unaffected'; killed with 2 Excal hits, no HP loss. B uncursed post-T28753 verified, wounded leg healed T28803, ring Z,Y remain worn. All 3 artifacts last verified intact T28753, no subsequent aura/theft observed. No healing consumed, 4 food rations in bag, no new unknown wand/amulet acquired.",
+    "T28988 actual inventory after ochre jelly acid: new e wand digging (unknown BUC/charges), old x uncursed wand digging depleted. Excal+6 blessed rustproof unchanged, X uncursed reflection, U MR, B uncursed gauntlets, J helmet, L/O protection/speed, g unchanging, Y FA, Z TC, c wand teleport used five observed zaps, N Bell0:3, P seven unlit, Book f all unchanged and uncursed, y blessed0:0, u blessed43 distinct entries. No erosion/curse observed."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
@@ -2131,6 +2132,14 @@
       "buc": "unknown",
       "wear": "stowed in u blessed bag T28450",
       "notes": "Actual pick-axe found on Elvenking corpse D48 58,19; picked up T28449 then stowed to eliminate Burdened. Essential independent digging for Plane of Earth; never wield before BUC/curse risk evaluated; retrieve before endgame. This z is NOT prior brown potion, which remains in bag."
+    },
+    {
+      "letter": "e",
+      "identity": "wand of digging",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried outside bag",
+      "notes": "Actual D49 T28988 picked from x13,16 after ochre jelly. New wand separate from depleted x. Charges unknown; likely usable but not assumed. Preserve for Plane Earth/escape; never zap downward here before exact level restrictions verified."
     }
   ],
   "identified_items": [
@@ -2937,7 +2946,8 @@
     "D49 T28659–28699: x6,20→18,20→18,18→26,18 (green slime adjacent; avoided north)→26,16 isolated hell hound pup Lv10 HP51 AC4 killed in 3 individually checked strikes, HP187; advanced26,15→26,12 discovered fire trap25,12, avoided east→28,12 nurse invisible Lv16 HP81 AC0 blocking28,13, killed in 4 checks, lowest HP186 and recovered187 immediately; no corpses eaten. Route28,13→28,14→30,14→30,16→28,16→28,18→32,18→32,20→34,20→34,18→36,18→36,20→40,20→40,19 pushed boulder north once. Stethoscope identified shocking sphere NW39,18 Lv9 HP40 AC4. Avoided explosion/inventory risk instead of attack using intrinsic Ctrl+t (Pw31→1) to exact known dry20,10 T28699. No VS nor native up yet. West border and southern corridors substantially mapped; central-west, northeast/east and remaining connecting paths unexplored. T28699 native save verified Really save? yes → actual launcher logged Ensslin with r) Resume last save [nh367-hdf].",
     "D49 T28701–28753: x20,10→20,8→21,8; hell hound Lv18 HP86 AC2 attacked, fire breath reflected, 4 verified Excal hits killed it. x22,7→28,5→27,4 then Grey-elf Lv9 HP40 AC9 arrows, isolated killed x23,4 after 2 hits, minimum 186. Fire vortex swallowed x23,4, fire resistance no HP loss, killed 3 hits. Loot mundane no food taken. x22,4→12,4 closes north horizontal; x13,4→16,6 spontaneous TC T28727 to18,7. x18,8→12,8→12,9 spontaneous target12,10 T28732, x12,14 (white gem)→8,14→8,10, pushed boulder7,10 west to6,10, bypass diagonal6,9→6,6→3,6; attempted east to7,6 T28748 Wizard returned adjacent west (Lv31 HP138 AC−8). Individually checked attacks west twice then Wizard relocated south, used gain level Lv32 HP96/139. Malignant aura T28750, Excal resists. HP min182, no item theft reported; attacked south twice, Wizard east then hit east T28753, it teleported away (not dead). Current6,6 HP185/187 safe immediate corridor, no adjacent foes, WIZARD ALIVE AND MAY RETURN. Full inventory i T28753: X changed blessed→uncursed but still reflection, all other critical gear uncursed, P7 unlit and N0:3 & uncursed f intact, B gloves still uncursed, u43 blessed; no known remove curse remains. Do not assume Wizard gone; reverify after every aura. No VS nor up found.",
     "D49 T28753–28800: x6,6→6,8→9,8 ceiling rock trap, hard helmet prevented major injury; x10,8 harp left, x10,9 Wizard returned NW then fled after 2 hits, T28760 spontaneous TC targeted known dry57,10. x58,10 food ration e picked T28761; later stashed T28790, total 4 rations in bag. x58,9→58,8 wraith Lv9 HP40 AC4 destroyed 2 hits; Wizard returned N58,7 immediately dealt 26 HP total (HP161/187), stethoscope confirmed Lv32 HP48/139, 2 individually checked hits killed T28765, HP167. No curse/steal reported that encounter; healed naturally during exploration, current HP187. x58,7→58,4→64,4→64,8→73,8→74,7→74,6→70,6→70,7→69,8→68,7→68,4→73,4 bear trap wounded leg Dx16 and burden, stowed exact ration and unencumbered, spontaneous TC escaped onto74,4 T28791, then x76,4→76,12→68,12. Wis16 improved through exercise at T28787. Current68,12 dry, boulder68,11, side path72,13; warnings mostly distant. Avoid bear trap73,4 and ceiling rock trap9,8. Native up and VS remain unlocated. D49 far eastern north portion mapped; eastern south and central gaps remain.",
-    "D49 T28800–28909: 68,12→72,12→72,15 leg healed Dx17; large mimic disguised as statue73,16 identified and killed 3 hits, no damage, pyramidal amulet left. x72,16→76,16→76,20 pushed boulder75,20 west, bypass74,19→74,16→73,18→72,20 pushed boulder repeatedly west through66,20, x66,16→68,18 spiked pit (HP183, climbed out T28830)→70,18→70,14→60,14→60,16→58,16→58,14 T28843 green slime Lv9 HP56 adjacent north; with actual g unchanging worn, touch exact 'You are unaffected', killed 2 strikes HP187; x57,14 baluchitherium Lv21 HP94 AC5 from58,13, isolated 3 checked strikes killed, HP179 lowest then full. x58,13→58,12→66,12→66,10→60,10→62,9→62,8→60,8→60,6→62,6→62,5→61,4 winged gargoyle Lv13 HP59 AC−2 fought twice then monster teleported away, not killed. x60,4→52,4 avoided pursuing cockatrice (no melee), pushed boulder51,4 west and bypass50,5→50,6→56,6→51,6, diagonal52,7 revealed level teleport trap but 'wrenching sensation' no change, actual D49 stays. x52,8→48,8→48,4→44,4→44,5 sleep gas (21 turns, woke full HP)→44,6 T28909. Current full HP, no status, no VS/up seen. Much of east x50–76 explored. Remaining major unmapped regions x30–48 middle/south and x8–24 lower/center; approach known x44,6 east45,6 floor frontier first, then southeast x45,18 etc, and western frontier x14,9 or x3,16/8,19. Avoid known sleep gas44,5 and52,20, bear73,4, pit68,18 and fire32,8/25,12. Native UP remains essential for return, no invocation or Amulet yet. T28909 exact native save and launcher Ensslin with r) Resume last save [nh367-hdf] confirmed."
+    "D49 T28800–28909: 68,12→72,12→72,15 leg healed Dx17; large mimic disguised as statue73,16 identified and killed 3 hits, no damage, pyramidal amulet left. x72,16→76,16→76,20 pushed boulder75,20 west, bypass74,19→74,16→73,18→72,20 pushed boulder repeatedly west through66,20, x66,16→68,18 spiked pit (HP183, climbed out T28830)→70,18→70,14→60,14→60,16→58,16→58,14 T28843 green slime Lv9 HP56 adjacent north; with actual g unchanging worn, touch exact 'You are unaffected', killed 2 strikes HP187; x57,14 baluchitherium Lv21 HP94 AC5 from58,13, isolated 3 checked strikes killed, HP179 lowest then full. x58,13→58,12→66,12→66,10→60,10→62,9→62,8→60,8→60,6→62,6→62,5→61,4 winged gargoyle Lv13 HP59 AC−2 fought twice then monster teleported away, not killed. x60,4→52,4 avoided pursuing cockatrice (no melee), pushed boulder51,4 west and bypass50,5→50,6→56,6→51,6, diagonal52,7 revealed level teleport trap but 'wrenching sensation' no change, actual D49 stays. x52,8→48,8→48,4→44,4→44,5 sleep gas (21 turns, woke full HP)→44,6 T28909. Current full HP, no status, no VS/up seen. Much of east x50–76 explored. Remaining major unmapped regions x30–48 middle/south and x8–24 lower/center; approach known x44,6 east45,6 floor frontier first, then southeast x45,18 etc, and western frontier x14,9 or x3,16/8,19. Avoid known sleep gas44,5 and52,20, bear73,4, pit68,18 and fire32,8/25,12. Native UP remains essential for return, no invocation or Amulet yet. T28909 exact native save and launcher Ensslin with r) Resume last save [nh367-hdf] confirmed.",
+    "D49 T28909–28988: x44,6→46,6→46,8→44,8 found teleport trap43,8, stepping caused wrenching sensation and stayed D49, no TC prompt. x42,9→42,8, wand c self-zap controlled dry35,4 T28915. x34,5→34,6→33,6 multiple enemies H,x,@; withdrew34,6, killed xan (no wounded legs), isolated ettin Lv15 HP64 AC3 killed 3 hits, min181; Elvenking Lv13 HP69 AC9 fought individually from32,4, min179 and killed T28926, mundane loot left. x31,4→30,4 pushed boulder south to30,8 from30,7. c self-zap again controlled20,17 T28930 (five observed zaps total since acquisition; actual remaining unknown). x20,16→20,12→22,12→22,16→24,16→24,12 dead end next to known fire trap25,12; back via24,16→22,16→21,12→20,13→20,16→19,16, hell hound pup killed 2 strikes. x18,15→18,10→14,10→14,8→12,11→12,13 stalker invisible Lv12 HP61 AC3 killed 3 strikes, no significant HP loss. x13,14→14,12→16,12→16,18→10,18→10,19→8,19→8,18→4,18→4,16 closes western loop, back4,18→6,18 pushed boulder6,17 north then bypass7,16→12,16; ochre jelly at13,16 Lv9 HP34 AC8, 2 hits killed, passive acid HP175 (−12) no erosion messages; Excal rustproof. x13,16 picked e wand digging T28988 exact inventory e new unknown BUC/charges, x old depleted remains. Full inventory i actual all critical protections intact, g unchanging worn, X uncursed reflection shield, U GDSM, B uncursed gloves, Z,Y, L/O worn, three artifacts uncursed and intact N0:3 P7 unlit f Book, y blessed0:0, u blessed43 distinct stacks (4 ration total), b healing open. Current x13,16 HP175/187, no immediate threats, next x14,16 known floor. Western central gaps nearly mapped; still small gap x10,10–12 and x8,12, lower center/right x30–48 and x45–56 lower connectors. Need native up/VS, no Amulet yet."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3192,7 +3202,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D49 T28909 x44,6 restored exactly. Continue east45,6 dry frontier, central north/south and remaining western gaps, locate native up plus exact VS before ritual. Avoid known traps. No Amulet or invocation yet.",
+  "next_action": "D49 x13,16 HP175 no status, Pw32 available controlled intrinsic teleport. E new digging wand verified, all artifact BUC intact. Continue x14,16 then use mapped frontier scan to central gaps, prioritize known native up and VS. Source verify ritual before offering. No Amulet/invocation yet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8624,6 +8634,12 @@
       "observed_at": "2026-12-27T12:31:12.165Z",
       "turn": 28909,
       "summary": "EU Hardfought launcher Ensslin r) Resume [nh367-hdf] restored NetHack 3.6.7-1 dwarven Valkyrie lawful, D49 x44,6 HP187/187 Pw24/33 AC−13 XL15 XP191780 exact prior save. No prompt or statuses."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T12:40:22.509Z",
+      "turn": 28988,
+      "summary": "New e wand of digging and full i, all critical protections and three artifacts present/intact, bag43. D49 x13,16, HP175/187 Pw32 AC−13 XL15 no status. No VS/up or invocation yet."
     }
   ],
   "model_metadata": {
