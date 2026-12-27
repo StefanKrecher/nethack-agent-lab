@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1942,
+  "sequence": 1943,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T07:31:23.290Z",
-  "checkpointed_at": "2026-12-27T07:31:23.290Z",
-  "base_revision": "780624253abc2247eee51691fd00449a825a48db",
+  "observed_at": "2026-12-27T07:37:08.331Z",
+  "checkpointed_at": "2026-12-27T07:37:08.331Z",
+  "base_revision": "d57729a5b94f9cca95c8881700b0a26dd741492d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Wizard's Tower middle (wizard2)",
     "dungeon_level": 41,
     "max_dungeon_level": 46,
-    "turn": 27457,
-    "x": 39,
-    "y": 7
+    "turn": 27471,
+    "x": 36,
+    "y": 9
   },
   "stats": {
-    "hp": 179,
+    "hp": 178,
     "hp_max": 179,
     "power": 26,
     "power_max": 32,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 156019
+    "experience_points": 157076
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1790,9 +1790,9 @@
       "identity": "wand of death",
       "quantity": 1,
       "buc": "uncursed",
-      "charges": 2,
+      "charges": 1,
       "wear": "carried outside bag",
-      "notes": "T23279 actual selective pickup from forest centaur loot at D33 x61,14, no zap by monster observed. New separate wand, BUC and exact charges unknown. Must verify before use; existing z(0:2) remains only confirmed charged death wand. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T25757 direct formal identify exact wand of death (0:7); prior altar showed uncursed. Seven confirmed normal charges, reserve primarily Wizard of Yendor and critical living foes. Source zap.c ZT_DEATH excludes demons, nonliving, vampshifters and resists_magm; mondata.c no innate MR via generic MR100, Wizard has MR_FIRE|MR_POISON and no AD_MAGM but worn GDSM/other extrinsic MR or reflection possible. Verify line and actual target, wand death heals Rider Death; never zap Death. Preserve all seven unless survival requires. T27389 I wand category direct G (0:3) after 2 kraken and slime; reserve Wizard and critical threats. T27457 exact I h (0:2), after T27455 west killed purple worm + winged gargoyle together. Keep at least one for Wizard."
+      "notes": "T23279 actual selective pickup from forest centaur loot at D33 x61,14, no zap by monster observed. New separate wand, BUC and exact charges unknown. Must verify before use; existing z(0:2) remains only confirmed charged death wand. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T25757 direct formal identify exact wand of death (0:7); prior altar showed uncursed. Seven confirmed normal charges, reserve primarily Wizard of Yendor and critical living foes. Source zap.c ZT_DEATH excludes demons, nonliving, vampshifters and resists_magm; mondata.c no innate MR via generic MR100, Wizard has MR_FIRE|MR_POISON and no AD_MAGM but worn GDSM/other extrinsic MR or reflection possible. Verify line and actual target, wand death heals Rider Death; never zap Death. Preserve all seven unless survival requires. T27389 I wand category direct G (0:3) after 2 kraken and slime; reserve Wizard and critical threats. T27457 exact I h (0:2), after T27455 west killed purple worm + winged gargoyle together. Keep at least one for Wizard. T27469 G death ray missed corpse-wielding sergeant, charge spent; expected0:1, verify later."
     },
     {
       "letter": "H",
@@ -2786,7 +2786,8 @@
     "T27383–27404 Wizard3 second moat completed: dry x31,16→31,15→31,14→31,13; G death east from31,16 killed kraken34,16 T27384, G NE from31,15 killed kraken32,14 T27386, then green slime adjacent31,16 missed after s off, G south killed T27387. No HP lost; never touch/eat slime. x digging no charge T27389; verified F0:1, east from31,13 T27390 opened x33,13 dry; Q/R/C water kit traversed one water tile32,13→33,13 T27391, vampire bat→vampire lord destroyed x34,13 T27392. Inner ladder x35,13 actual colon 'There is a ladder up here', x34,13 and35,12/14 squeaky boards. C removed on dry ladder, c marker0:0 stashed and unknown concave amulet c picked T27397. Z left restored, Q removed L worn, R removed O worn; AC−13 HP179. Red naga west of moat breath seen T27402, no damage, no adjacent threat at x35,13. Return is via x34,13→33,13→32,13 water (equip Q/R/C first)→31,13 dry shore; x31,16 inner gate open, green slime corpse at31,16 must not eat; Olog revived on western route earlier.",
     "T27404 native up ladder Wizard3 x35,13 reached Wizard2 D41 x38,17, full HP179 and AC−13. Source dat/yendor.des wizard2 ladder local14,11 confirms +24,+6 offset. Dense warnings in sealed central zoo north of wall y16, 'You hear a chugging sound.' No visible adjacent threat or prompt. Source wizard2 FLAGS noteleport,hardfloor, all tower walls nondiggable; known general map east secret-door route may bypass zoo. Actual return ladder confirm colon.",
     "Wizard2 actual safe east bypass from down38,17→41,17→door42,17→43,17→43,15→door43,14→43,13→46,13→door46,14→46,15→48,15→49,14→49,12→door49,11→49,10→48,9→door48,8→48,7→west y7. Source all walls nondiggable, north corridor ends before ladder room. Zoo mandatory route through north door39,8 to south door expected35,16, then lower west maze to upper ladder source36,7. Dense zoo telepathy T27405 revealed chickatrices, undead, demons etc. Marilith LVL10 HP43 AC-6 from H at39,7, killed T27433 max HP loss2; Z removed and n conflict left on dry48,8, Y retained; no local teleport actual warnings. Door39,8 opened from39,7, conflict causes crowd fight. Killed lieutenant, carnivorous ape, vampire bat, quantum mechanic, ettin, 1 orc-captain by W zap. W south from39,8 T27443 damaged Q, red dragon and kill; T27447 conflict killed yeti between observation and input, so attack moved to38,10 adjacent chickatrice/trapper; immediately retreated39,9 then39,8, no petrification/grab. W lightning south T27448 hit two chickatrices; T27449 exact three chickatrice kills, no HP harm. Still zoo contains pit fiend/other demons, red dragon, disenchanter, troll, guard/sergeant, bats and unknown warnings. Some corpses chickatrice: never pick up/eat, gloves and no barehand. Return dry route above. Current north doorway x39,8 with HP175/179, AC−13, n conflict left Y FA right, no adjacent c visible.",
-    "T27449+ Wizard2 north zoo: x39,8→39,9→38,9; Grey-elf37,9 killed T27451. Exact farlook T27449 'a statue of a yeti' x38,10: Conflict opponents stoned by chickatrices can leave same monster glyph; attack direction can move rather than attack. Recheck farlook especially after conflict. Telepathy T27451 verified winged gargoyle36,9, purple worm36,10, trapper37,11. T27453 F sleep wand f attempted against trapper37,10 from39,10: exact 'Nothing happens' no direction, depleted; unexpected energy vortex engulfed, electrical resist no HP damage. H exact energy vortex lvl9 HP32/63 AC2; 2 Excal attacks destroyed T27454, Pw27→25, HP179, conflict moved vortex to39,9. G west T27455 from39,9, telepathy exact purple worm37,9 clear line also winged gargoyle36,9: both killed, one charge; actual G0:2 and F0:0 confirmed T27457 I h after vortex, l0:1 intact, f present but depleted, W present unknown charges, Y/n rings intact before. Retreat from39,9→39,8→39,7, s removed, door39,8 CLOSED T27457. Current dry corridor x39,7 behind closed door; no visible adjacent hostile; HP179/179, no statuses, normal hunger. Native S/y verified EU Ensslin launcher r [nh367-hdf] same session. Zoo still includes at least trapper behind wall37,10, red dragon, other demons (pit fiend reported), troll; telepathy also second worm south around38,12–13, species unknown; classify fresh before movement. Do not rely on unknown or empty wands. No confirmed digging charge; F0:0 and x 'Nothing happens'; vanilla 3.6.7 zap.c zappable has 1/121 per zap at spe0, last wrested charge only when exact prompt, safe dry aligned position only if no better resource. Seek fresh digging tool/charge in zoo loot on safe tiles, preserve G0:2 for Wizard and emergency. Wizard1 inner wall diggable per yendor.des; no unverified hidden state."
+    "T27449+ Wizard2 north zoo: x39,8→39,9→38,9; Grey-elf37,9 killed T27451. Exact farlook T27449 'a statue of a yeti' x38,10: Conflict opponents stoned by chickatrices can leave same monster glyph; attack direction can move rather than attack. Recheck farlook especially after conflict. Telepathy T27451 verified winged gargoyle36,9, purple worm36,10, trapper37,11. T27453 F sleep wand f attempted against trapper37,10 from39,10: exact 'Nothing happens' no direction, depleted; unexpected energy vortex engulfed, electrical resist no HP damage. H exact energy vortex lvl9 HP32/63 AC2; 2 Excal attacks destroyed T27454, Pw27→25, HP179, conflict moved vortex to39,9. G west T27455 from39,9, telepathy exact purple worm37,9 clear line also winged gargoyle36,9: both killed, one charge; actual G0:2 and F0:0 confirmed T27457 I h after vortex, l0:1 intact, f present but depleted, W present unknown charges, Y/n rings intact before. Retreat from39,9→39,8→39,7, s removed, door39,8 CLOSED T27457. Current dry corridor x39,7 behind closed door; no visible adjacent hostile; HP179/179, no statuses, normal hunger. Native S/y verified EU Ensslin launcher r [nh367-hdf] same session. Zoo still includes at least trapper behind wall37,10, red dragon, other demons (pit fiend reported), troll; telepathy also second worm south around38,12–13, species unknown; classify fresh before movement. Do not rely on unknown or empty wands. No confirmed digging charge; F0:0 and x 'Nothing happens'; vanilla 3.6.7 zap.c zappable has 1/121 per zap at spe0, last wrested charge only when exact prompt, safe dry aligned position only if no better resource. Seek fresh digging tool/charge in zoo loot on safe tiles, preserve G0:2 for Wizard and emergency. Wizard1 inner wall diggable per yendor.des; no unverified hidden state.",
+    "T27458–27471 Wizard2 zoo: reopened north door39,8, telepathy exact long worm39,12 (NOT purple), trapper37,10, sergeant38,11. W two southwest zaps from39,8 killed trapper T27460; W five confirmed successful zaps total since T27443, remaining unknown. w cold selection T27463 exact Nothing happens, no direction; depleted. Killed werewolf, vrock, troll (corpse35,9; beware resurrection). Red dragon35,10 wounded twice. CRITICAL G8: Sergeant37,10 adjacent SE wielded CHICKATRICE CORPSE from zoo despite chickatrices killed, hit at T27468 causing Stone. E d immediately cured ('feel limber') T27469 but corpse hit again, partly eaten lizard on own square. G death southeast missed sergeant; one charge expended, not reliable. Excal hit, 'limbs stiffening' T27470, e offered exact uncursed partly eaten lizard on floor; y resumed meal, feel limber, finished corpse; sergeant missed. Stone cleared. Two additional Excal blows killed sergeant T27471. HP178, no Stone or other statuses. One remaining d lizard expected (verify), G expected0:1, reserve Wizard unless immediate survival. Corpse of chickatrice at37,10 potentially still usable by other monsters; don't handle without confirmed worn gloves; consider bag isolated safely if needed, avoid further exposure. Current x36,9 red dragon35,10 adjacent, vrock/demon34,9, other warnings. Conflict n active, Y right. Retreat east known tiles if pressure; target dragon if safe or move away. Before exposing any @ inspect actual wielded weapon via observed combat, stethoscope doesn't reveal inventory; prioritize any corpse-wielder over all ordinary monsters."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3041,7 +3042,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "Open zoo door39,8 from safe x39,7, use bounded Conflict with Y retained, identify and avoid engulfers and disenchanters, clear controlled southern route to expected door35,16. G0:2 (reserve Wizard and survival).",
+  "next_action": "First eliminate/avoid red dragon35,10 and vrock, no Stone after two successful lizard cures; guard against any opponent wielding chickatrice corpse. Verify d count and G exact later when safe. Priority safe southern exit35,16. Avoid unknown humanoid corpse weapons; use ranged and retreat. Only one G expected, preserve unless life emergency.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8209,6 +8210,12 @@
       "observed_at": "2026-12-27T07:31:23.290Z",
       "turn": 27457,
       "summary": "EU launcher Ensslin r nh367-hdf restored exact 3.6.7-1 and T27457 D41 Wizard2 x39,7 HP179/179 Pw26/32 AC−13 XL14 XP156019 normal, no statuses, door39,8 closed, no game turn."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T07:37:08.331Z",
+      "turn": 27471,
+      "summary": "T27468–71 G8 actual double stoning by sergeant with chickatrice corpse; lizard cure, repeated hit, G miss, sword hit, exact partly eaten lizard resume cure, Stone cleared, then sergeant killed. HP178/179 AC−13, no statuses. Corrected tactical plan: corpse wielders are critical even after monsters killed. Trapper killed by W."
     }
   ],
   "model_metadata": {
