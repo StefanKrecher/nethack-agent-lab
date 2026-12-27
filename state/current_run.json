@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1939,
+  "sequence": 1940,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T07:13:41.333Z",
-  "checkpointed_at": "2026-12-27T07:13:41.333Z",
-  "base_revision": "bfdd3f2fefcb4dd323ab5a042745e1d5243f2c94",
+  "observed_at": "2026-12-27T07:21:14.973Z",
+  "checkpointed_at": "2026-12-27T07:21:14.973Z",
+  "base_revision": "2d7ce7d20de1adb7b08913a00316c0cf269cda26",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Wizard's Tower middle (wizard2)",
     "dungeon_level": 41,
     "max_dungeon_level": 46,
-    "turn": 27404,
-    "x": 38,
-    "y": 17
+    "turn": 27449,
+    "x": 39,
+    "y": 8
   },
   "stats": {
-    "hp": 179,
+    "hp": 175,
     "hp_max": 179,
-    "power": 21,
+    "power": 27,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 153084
+    "experience_points": 154834
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -117,7 +117,8 @@
     "T27291 exact inventory and native Lev: Q uncursed +0 oilskin cloak worn, R blessed +1 water walking boots worn, C uncursed levitation LEFT, Y free action RIGHT, Z TC carried OFF, n conflict OFF, O +2 speed boots and L +2 protection cloak carried, GDSM MR/dual reflection/half physical/spell preserved. AC−8, slower than O. Oilskin prevents initial AD_WRAP when uncursed per mhitu.c; redundancy C/R prevents immersion, but no guarantee against all hazards. Restore combat kit only on confirmed dry safe tile after moat operation.",
     "T27316 fully restored dry combat kit: C Lev removed40,12, Z TC LEFT, Y FA RIGHT, Q oilskin removed, L cloak protection +2 donned, R WW boots removed and O +2 speed donned, very fast message, AC−13. Q oilskin and R WW accessible outside bag; C carried. G death effective against kraken T27295, six normal charges expected from previously exact0:7, reverify if needed.",
     "T27381 water configuration Q oilskin, R water walking, C levitation left, Y retained; AC−8, HP179, no teleport control worn on noteleport Wizard3. No water entry yet.",
-    "T27404 full dry kit restored: L fireproof+2 protection MC3, O fireproof+2 speed boots very fast, Z TC left, Y FA right, MR GDSM and reflection o/X unchanged; Q/R/C carried off. AC−13 HP179 no Lev/Blind."
+    "T27404 full dry kit restored: L fireproof+2 protection MC3, O fireproof+2 speed boots very fast, Z TC left, Y FA right, MR GDSM and reflection o/X unchanged; Q/R/C carried off. AC−13 HP179 no Lev/Blind.",
+    "T27425 n uncursed conflict LEFT replacing Z on exact no-teleport Wizard2; Y free action RIGHT retained. Restore Z after bounded zoo operation, before entering ordinary teleport levels. MR dual reflection speed O cloak L +6 Excal and drain resistance unchanged."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
@@ -2774,7 +2775,8 @@
     "Wizard3 T27346 dry route: return portal49,17; wolf at49,16 changed to vampire lord then destroyed T27320 without HP loss. North entry room49,12→47,12 hidden door47,11 opened; north47,11→47,10 morning star→47,9 discovered hidden door48,8, open from48,9. Door48,8→48,7→west along y7 via secret door40,7 opened from41,7; west37..30,7 scroll of enchant weapon left, no use as Excal+6; x29,8→29,13 southern dead end. Return29,12→29,11→28,10 hidden door27,10 FOUND (CLOSED). Current safe side. Telepathy T27345: rust monster26,7, hezrou26,11, elf-lord25,11, additional humanlike warnings, trolls/demons exterior west; inner moat krakens and lich observed earlier. No adjacency through closed wall, no HP loss; exact save verified. S off.",
     "Wizard3 reached south-west gate x30,16 by x27,10 west gate, x26,12-14 to x29,16. Gated combat defeated four elf-lords, rust monster, two hezrou, Olog-hai (corpse x26,13 now warning4 possible revival), black dragon and invisible ordinary lich. Inner gate x30,16 closed; dry x31,15-17 directly observed, fish moat beyond. Kraken and two giant eels telepathically verified. Return portal x49,17 via previously mapped east route. Current safe dry x29,16.",
     "T27383–27404 Wizard3 second moat completed: dry x31,16→31,15→31,14→31,13; G death east from31,16 killed kraken34,16 T27384, G NE from31,15 killed kraken32,14 T27386, then green slime adjacent31,16 missed after s off, G south killed T27387. No HP lost; never touch/eat slime. x digging no charge T27389; verified F0:1, east from31,13 T27390 opened x33,13 dry; Q/R/C water kit traversed one water tile32,13→33,13 T27391, vampire bat→vampire lord destroyed x34,13 T27392. Inner ladder x35,13 actual colon 'There is a ladder up here', x34,13 and35,12/14 squeaky boards. C removed on dry ladder, c marker0:0 stashed and unknown concave amulet c picked T27397. Z left restored, Q removed L worn, R removed O worn; AC−13 HP179. Red naga west of moat breath seen T27402, no damage, no adjacent threat at x35,13. Return is via x34,13→33,13→32,13 water (equip Q/R/C first)→31,13 dry shore; x31,16 inner gate open, green slime corpse at31,16 must not eat; Olog revived on western route earlier.",
-    "T27404 native up ladder Wizard3 x35,13 reached Wizard2 D41 x38,17, full HP179 and AC−13. Source dat/yendor.des wizard2 ladder local14,11 confirms +24,+6 offset. Dense warnings in sealed central zoo north of wall y16, 'You hear a chugging sound.' No visible adjacent threat or prompt. Source wizard2 FLAGS noteleport,hardfloor, all tower walls nondiggable; known general map east secret-door route may bypass zoo. Actual return ladder confirm colon."
+    "T27404 native up ladder Wizard3 x35,13 reached Wizard2 D41 x38,17, full HP179 and AC−13. Source dat/yendor.des wizard2 ladder local14,11 confirms +24,+6 offset. Dense warnings in sealed central zoo north of wall y16, 'You hear a chugging sound.' No visible adjacent threat or prompt. Source wizard2 FLAGS noteleport,hardfloor, all tower walls nondiggable; known general map east secret-door route may bypass zoo. Actual return ladder confirm colon.",
+    "Wizard2 actual safe east bypass from down38,17→41,17→door42,17→43,17→43,15→door43,14→43,13→46,13→door46,14→46,15→48,15→49,14→49,12→door49,11→49,10→48,9→door48,8→48,7→west y7. Source all walls nondiggable, north corridor ends before ladder room. Zoo mandatory route through north door39,8 to south door expected35,16, then lower west maze to upper ladder source36,7. Dense zoo telepathy T27405 revealed chickatrices, undead, demons etc. Marilith LVL10 HP43 AC-6 from H at39,7, killed T27433 max HP loss2; Z removed and n conflict left on dry48,8, Y retained; no local teleport actual warnings. Door39,8 opened from39,7, conflict causes crowd fight. Killed lieutenant, carnivorous ape, vampire bat, quantum mechanic, ettin, 1 orc-captain by W zap. W south from39,8 T27443 damaged Q, red dragon and kill; T27447 conflict killed yeti between observation and input, so attack moved to38,10 adjacent chickatrice/trapper; immediately retreated39,9 then39,8, no petrification/grab. W lightning south T27448 hit two chickatrices; T27449 exact three chickatrice kills, no HP harm. Still zoo contains pit fiend/other demons, red dragon, disenchanter, troll, guard/sergeant, bats and unknown warnings. Some corpses chickatrice: never pick up/eat, gloves and no barehand. Return dry route above. Current north doorway x39,8 with HP175/179, AC−13, n conflict left Y FA right, no adjacent c visible."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3029,7 +3031,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "Confirm down ladder x38,17, brief safe telepathy to classify zoo. Prefer east dry door route around zoo; avoid exposing crowd if possible. No local teleport; conflict if necessary but retain FA and restore TC before leaving tower. Source wizard1 inner moat diggable, currently F/x depleted; seek legitimate viable digging alternative or controlled charged/wrest route from safe dry ground before upper moat.",
+  "next_action": "Resolve remaining Zoo threat from north doorway; use n conflict to reduce numbers, individual actions, re-read exact target immediately before moving/attacking because monster may die between frames. Identify warning or R/t before advancing; do not melee disenchanter or cockatrice, use ranged/avoid, G0:3 reserve Wizard. Find south door35,16 after actual path; no level transition until safe. Restore standard ring before next water operation. F/x empty, upper tower dig gap remains.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8179,6 +8181,12 @@
       "observed_at": "2026-12-27T07:13:41.333Z",
       "turn": 27404,
       "summary": "Exact 'You climb up the ladder', D41 x38,17 HP179/179 Pw21/32 AC−13 XL14 XP153084 normal, no statuses, no prompt. Dense warning cluster to north sealed off by wall."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T07:21:14.973Z",
+      "turn": 27449,
+      "summary": "T27449 exact triple chickatrice kills via W from doorway, HP175/179 Pw27/32 AC−13 XP154834, x39,8; no new status. T27447 attack reached stale square after Conflict kill, retreated immediately. G0:3 reserved, W three charged zaps this episode, remaining unknown."
     }
   ],
   "model_metadata": {
