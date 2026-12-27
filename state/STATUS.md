@@ -1,3 +1,6 @@
+### 2026-12-27 12:30–13:00 UTC — Attempt 25, CP1992
+INVOCATION SUCCESS on D49 T29041, x14,16 at newly created downstairs to Moloch's Sanctum. HP187/187, Pw8/33, AC−13, XL15. Native up x32,10 verified; physical return with lev/waterwalking and fire resistance planned. Post-ritual inventory all 3 artifacts uncursed intact, Book formally identified, Bell0:2, P7 snuffed. Healing protected in bag, 3 rations, new digging wand, TC intrinsic but c depleted. No Amulet yet. Native save and CP1992 readback/CI verified. Automatic continuation to Sanctum authorized.
+
 ### 2026-12-27 12:00–12:30 UTC — Attempt 25, CP1985
 Actual D49 T28909 x44,6, HP187/187 Pw24/33 AC−13 XL15. Gauntlets uncursed enabling ring swaps; Wizard reappeared, teleported twice and was killed again T28765; survived minimum161 HP and recovered full. Green slime contact ineffective with worn unchanging. East maze extensively explored, remaining central/western gaps and native up/VS to locate. All three invocation artifacts last verified uncursed and intact, none stolen, Bell0:3 and P7 unlit. No invocation or Amulet yet. Checkpoint 1985 and native save verified; automatic continuation authorized, same character. Four food rations, healing potion open. No known remove curse remains.
 
