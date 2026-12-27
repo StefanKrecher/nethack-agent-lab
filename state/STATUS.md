@@ -1,3 +1,6 @@
+## 2026-12-27 16:57 UTC — CP2031
+Attempt 26, NetHack 3.6.7-1: native save verified on D5 down stair, T846, HP25/26 AC0 XL2, both tame dogs alive and visible. Normal nutrition, no food reserve; prioritize safe food acquisition. Pine wand remains uncertain, cyan potion unidentified. Next scheduled continuation: restore and verify exact state; reassess pets and D6 descent. Checkpoint 2031 validated by CI 52141316219. No owner pause.
+
 ## 2026-12-27 16:28 UTC — Attempt 26 CP2024
 - D3 native safe save x4,6 T458 after D4 retreat, max depth4, XL2 HP25/26 Pw2/2 AC6, no adverse status. Initial D1–D3 exploration, 3 wands (light confirmed, f erase-type, i no special engraving), 2 scrolls (one cursed), 1 spellbook, 1 food ration, 10 gold. D3 chaotic altar20,15 verified six BUC states. Weapon +1 sword, shield +3. No ordinary corpses consumed.
 - D4 homunculus sleep threat identified in advance. Ranged knife missed and attempted pet-based disengagement still caused one sleep bite, immediate wake. Retreated natively up, actual homunculus escaped downstairs; dog last on D4 and not currently visible. D3 save verified original EU logged-in Ensslin Resume [nh367-hdf] and CP2024 exact CI green. No new run or user pause. Next: restore same save, check keyboard mode, seek armor/food and recover pet safely; avoid voluntary status-inflicting melee at low AC. Main untouched.
