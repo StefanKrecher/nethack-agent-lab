@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1862,
+  "sequence": 1863,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T00:01:38.133Z",
-  "checkpointed_at": "2026-12-27T00:01:38.133Z",
-  "base_revision": "5855d4c1c53e2c89a694339937f22a33e53e1b0c",
+  "observed_at": "2026-12-27T00:05:33.101Z",
+  "checkpointed_at": "2026-12-27T00:05:33.101Z",
+  "base_revision": "fff28c3cd4594211610132ea06eda900cbc6b37a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gehennom",
     "dungeon_level": 42,
     "max_dungeon_level": 42,
-    "turn": 25627,
-    "x": 76,
-    "y": 13
+    "turn": 25643,
+    "x": 67,
+    "y": 12
   },
   "stats": {
     "hp": 153,
@@ -2553,7 +2553,8 @@
     "Bottom reverse route verified x21,13→east via25,13,26,12,27,12,28,11→door30,11→32,11→33,12–14→32,15→31,16→30,17→west20,17→19,16→18,15→17,14/13/12→18,11 native branch down. Guard stopped when warning3 too near; fresh control/checkpoint/CI verified, safe stationary telepathy, warning3 moved to21,11 behind solid wall x20 and warning2 east, reevaluated distance and exact floor/exit, no HP harm. D42 arrival second up70,20 actual farlook Vlad x71,20 directly east, boulder72,20. Entire pursuit explained by special stair escape, no missing actor now. Other warnings1 distant only.",
     "D42 Vlad adjacent east hit once T25616 (sixth total) then fled; actual telepathy T25618 sees V at native up63,10 (Vlad identity inferred from exact pursuit, reverify farlook before attacking). Other c at70,19 and64,20, inner tower cluster behind walls. Direct camera flash blinded chickatrice70,19 and turned fleeing, bypassed via71,20→72,19, blindfold on/off safely, C Lev worn left replacing n, Y right. No HP harm.",
     "D42 verified reverse from72,19→73,18→74,18→75,18→76,17→76,16→76,15. Candle warning triggered halt; fresh tool/controls and current state verified. No immediate threats, actual inventory j lit low and u bag38, v0:6. Snuffed/dropped old j on known dry76,15 and took exactly one of ten unused candles; j lit bright, 9 unused bag (reserve7). No HP damage.",
-    "After bright replacement j, north76,14→76,13; actual message 'A mysterious force prevents you from teleporting! The hair on the back of your neck stands up.' Stop batch, full HP no new status/warning nearby. Meaning of hair message not yet identified; inspect before next movement. Native S/y verified EU Ensslin r [nh367-hdf] same character."
+    "After bright replacement j, north76,14→76,13; actual message 'A mysterious force prevents you from teleporting! The hair on the back of your neck stands up.' Stop batch, full HP no new status/warning nearby. Meaning of hair message not yet identified; inspect before next movement. Native S/y verified EU Ensslin r [nh367-hdf] same character.",
+    "D42 verified routed north76,13→76,8, Vlad ambushed at76,8 while hero76,9, HP141 then one Excal strike hit (7th confirmed) and teleported. Continued via75,8→74,7→73,6→72,6→71,6→70,7→71,8→72,9→73,10→74,11→73,12→72,12→71,12→70,11→69,10→68,11→67,12, HP fully regenerated. Stationary telepathy and actual farlook exact Vlad at native up63,10 T25642. Blindfold off T25643. Nearby route x66,11→65,10→64,10 known dry; Vlad faster, can warp adjacent; use G2 single actions and Excal, retreat known path and P; no local teleport. C Lev left Y FA right, remove Lev on confirmed dry before transition if needed."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2806,7 +2807,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Locate Vlad's Tower and secure Candelabrum, establish native Gehennom stairs and safe eventual Amulet return route; Book of the Dead still needed.",
-  "next_action": "G0 PASS exact EU account, 3.6.7-1 restore, T25627 x76,13 D42 Lev HP153, no pending prompt. Hair message resolved via sounds.c morgue ambient; use current confirmed floor north x76,12 and verified return route toward Vlad last at native up63,10. C left,Y right,n off, j bright and nine unused. Keep single risk actions, P heal ready, remove C on dry before ascend.",
+  "next_action": "G2/G3: confirmed Vlad63,10 by exact telepathic farlook, hero67,12 full HP, normal sight, C Lev/FA, known dry route retreat, no nearby other threats. Move one step NW66,11 only after current map/positions verify; reassess Vlad/HP after each action. Strike only exact adjacent monster, catch him on native up; follow normal up if he flees, remove C on dry tile before ascent. Heal early if HP falls near120.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7494,6 +7495,12 @@
       "observed_at": "2026-12-27T00:01:38.133Z",
       "turn": 25627,
       "summary": "EU r [nh367-hdf] version 3.6.7-1 restored, exact name/status and hero x76,13 D42 HP153/153 AC−13, XP113603 Lev. Source sounds.c confirms hair message ambient from level morgue and undead; no status. G0 verified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T00:05:33.101Z",
+      "turn": 25643,
+      "summary": "D42 native staircase pursuit, one additional Excal hit Vlad at76,8, minimum141HP recovered. Exact telemetry farlook Vlad x63,10 T25642, blindfold removed; current x67,12 HP153/153 Lev. Gate resynchronized after menu-sequence tool denial by individual checked prompts."
     }
   ],
   "model_metadata": {
