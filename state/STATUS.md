@@ -1,3 +1,6 @@
+## 2026-12-27 23:25 UTC — CP2108
+Attempt 26 saved at T5725, Sokoban D5 (44,16), HP69/69, XL6, AC-2. Both visited Sokoban levels solved; next room contains dangerous killer bees with poison resistance still unconfirmed. Secured unicorn horn h, BUC unknown, ate unicorn corpse safely under exact marker Elbereth T5669 (no poison resistance message). Native save verified; CP2108 commit 6fcf7c16294a0b7fdd6614942102aed495d7121d validation 52187886889 successful. Delayed previous CI resolved. Candidate lessons updated and validated. Next objective: safe strategic withdrawal/repositioning, poison protection and reliable ranged control before continuing. No ascension yet.
+
 ## 2026-12-27 22:28 UTC — CP2103
 Attempt 26: both Sokoban levels explicitly Solved in the dungeon overview. All twelve holes filled at turn 5524; gray unicorn pacified via source-verified gem gift T5525. Native save at T5529, Sokoban D5 (44,16), HP59/69, XL6, AC-2. Checkpoint commit 0c545c8f589a99220eb07c69daf89450cc341f33 and validate 52181206442 successful. Prize room not yet entered; next recover HP and food, inspect zoo risks, claim reward. No ascension yet.
 
