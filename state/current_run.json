@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1884,
+  "sequence": 1885,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T01:06:52.584Z",
-  "checkpointed_at": "2026-12-27T01:06:52.584Z",
-  "base_revision": "1d924be0b9b710c6374a41ac14aac324f2542272",
+  "observed_at": "2026-12-27T01:09:13.588Z",
+  "checkpointed_at": "2026-12-27T01:09:13.588Z",
+  "base_revision": "4aece214ce2f9a9e28f4d8524107c3819f66b5b9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 42,
-    "turn": 25755,
+    "turn": 25757,
     "x": 10,
     "y": 4
   },
@@ -1625,7 +1625,7 @@
       "buc": "uncursed (fully identified)",
       "quantity": 1,
       "wear": "carried outside bag",
-      "notes": "Actual floor pickup Valley x65,12 T21420, separate from V blessed marker(1:6). BUC and charge unknown. Do not write until BUC/effect and paper verified; seek altar and safe blank scrolls. T21571 uncursed identify x from temple, formal ID exact (0:49), no cursed label; ink available, no recharge used. T21574 wrote blessed RC (49→38), T21575 blessed identify (38→26), exact i T21585 0:26. T21836 written uncursed remove curse Q using uncursed b blank, exact i c 0:11 (15 ink consumed).",
+      "notes": "Actual floor pickup Valley x65,12 T21420, separate from V blessed marker(1:6). BUC and charge unknown. Do not write until BUC/effect and paper verified; seek altar and safe blank scrolls. T21571 uncursed identify x from temple, formal ID exact (0:49), no cursed label; ink available, no recharge used. T21574 wrote blessed RC (49→38), T21575 blessed identify (38→26), exact i T21585 0:26. T21836 written uncursed remove curse Q using uncursed b blank, exact i c 0:11 (15 ink consumed). T25756 successfully wrote cursed identify with prior0:11, actual remaining 0–4 by cost, not yet inspected. Need recharge source or new marker. V blessed1:6 intact.",
       "charges": 11
     },
     {
@@ -1708,10 +1708,10 @@
     {
       "letter": "q",
       "identity": "scroll of blank paper",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "cursed",
-      "wear": "stowed in u bag of holding",
-      "notes": "T21728 purchased amnesia 267 and paid, T21743 dipped q in G ordinary water, exact 'Your scroll of amnesia fades.' Source trap.c scroll water_damage preserves BUC, not identified before dip. Test altar BUC, write second RC if safe, no blind read. T21820 black flash at Loki altar, exact pickup cursed; do not write cursed paper with uncursed marker. T22312 put into u to guard from fire, retained there; former letter not valid."
+      "wear": "consumed T25756 to write cursed identify",
+      "notes": "T21728 purchased amnesia 267 and paid, T21743 dipped q in G ordinary water, exact 'Your scroll of amnesia fades.' Source trap.c scroll water_damage preserves BUC, not identified before dip. Test altar BUC, write second RC if safe, no blind read. T21820 black flash at Loki altar, exact pickup cursed; do not write cursed paper with uncursed marker. T22312 put into u to guard from fire, retained there; former letter not valid. Extracted exact cursed b, G4 source write.c cost14 random7–13, c0:11 5/7 success. Cursed paper+uncursed marker yields cursed scroll, read.c cursed identify one item if nonconfused. Actual Q cursed identify, read and identified G0:7."
     },
     {
       "letter": "x",
@@ -1785,7 +1785,7 @@
       "buc": "uncursed",
       "charges": null,
       "wear": "carried outside bag",
-      "notes": "T23279 actual selective pickup from forest centaur loot at D33 x61,14, no zap by monster observed. New separate wand, BUC and exact charges unknown. Must verify before use; existing z(0:2) remains only confirmed charged death wand. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified."
+      "notes": "T23279 actual selective pickup from forest centaur loot at D33 x61,14, no zap by monster observed. New separate wand, BUC and exact charges unknown. Must verify before use; existing z(0:2) remains only confirmed charged death wand. T25754–55 lawful Tyr altar drop, no flash, exact recovered uncursed. G/x charges not identified. T25757 direct formal identify exact wand of death (0:7); prior altar showed uncursed. Seven confirmed normal charges, reserve primarily Wizard of Yendor and critical living foes. Source zap.c ZT_DEATH excludes demons, nonliving, vampshifters and resists_magm; mondata.c no innate MR via generic MR100, Wizard has MR_FIRE|MR_POISON and no AD_MAGM but worn GDSM/other extrinsic MR or reflection possible. Verify line and actual target, wand death heals Rider Death; never zap Death. Preserve all seven unless survival requires."
     },
     {
       "letter": "H",
@@ -2577,7 +2577,8 @@
     "T25719 D41 up51,4 dry, Vlad destroyed but mass summoned attackers remain; ring conflict worn left after removing levitation, free action right, blindfold worn. Candelabrum not yet acquired; expected vicinity 52,4 unverified. Yeti west and multiple demons, warning 2 east.",
     "T25726 native retreat D41 up51,4 to D40 down6,20 with Candelabrum. D40 visible near hero empty (warning4 x4,17 distance3); remote H and M x40–41,20. D41 crowd persists on east/west; ring conflict n left, Y right; blindfold off.",
     "D40 x6,20 native down: Olog-hai zapped striking at distance (Boing MR), approached x6,19, killed after 3 measured strikes T25738; summoned wumpus also killed after 3 strikes T25740. Both corpses x6,19; Olog can revive, monitor. No visible adjacent monsters T25751; distant H M at x40–41,20. Ring conflict and regeneration off, Y free action right, sight. Candle getting short T25750 (verify exact individual candle and supply separately).",
-    "D15 controlled Orb detour from D40 x6,20, exact positive15 T25752, arrived x24,16 safe; local ctrl+t with Z, lawful altar target '_' actual D15 Tyr x10,4. Door13,5 closed, rock troll17,5 behind it; no adjacent enemies. T25754–55 P uncursed Candelabrum 0 candles, G/w/x/W all uncursed (charges G/x unknown), cursed wire ring left. Full HP179, Pw2. Bag menu confirms 9 uncursed candles, 1 cursed blank paper, ANDOVA scroll, two earth, blessed gold detect, 1 uncursed remove curse, only potion levitation; no hidden healing. Bag open on Do what with bag? default q (no item selected)."
+    "D15 controlled Orb detour from D40 x6,20, exact positive15 T25752, arrived x24,16 safe; local ctrl+t with Z, lawful altar target '_' actual D15 Tyr x10,4. Door13,5 closed, rock troll17,5 behind it; no adjacent enemies. T25754–55 P uncursed Candelabrum 0 candles, G/w/x/W all uncursed (charges G/x unknown), cursed wire ring left. Full HP179, Pw2. Bag menu confirms 9 uncursed candles, 1 cursed blank paper, ANDOVA scroll, two earth, blessed gold detect, 1 uncursed remove curse, only potion levitation; no hidden healing. Bag open on Do what with bag? default q (no item selected).",
+    "T25756–57 on lawful Tyr altar D15 x10,4, no adjacent threats. Bag retrieved cursed blank b only, protected uncursed RC retained. Source-vetted c marker0:11 wrote Q cursed identify, read clear-eyed and selected exact G, actual G wand death (0:7). No RC consumed; major defensive resource verification. Source zap.c/mondata.c/monst.c Wizard susceptible to death magic on successful ray unless reflection/actual antimagic, no assumption certainty. Both RC reserves retained."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2830,8 +2831,8 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "Supply detour: prepare charging/identification, seek fresh healing or defensive reserve. Do not spend final blessed remove curse casually. Evaluate known uncursed RC on wielded cursed blank paper or other wetting/holy water to make blank; source write.c charging ink base16 random8–15, c exact0:11 only 50% chance, V6 insufficient. Identify G and x charges before risk. Preserve 7 clean candles unlit until invocation. Consider safe lawful altar prayer if actual prayer history permits; no unknown action. Continue toward Book after meaningful supply preparation.",
-  "pending_prompt": "Bag of holding action menu, default q; no extraction selected; close/reobserve before gameplay.",
+  "next_action": "Evaluate safe co-aligned prayer at D15 altar (last confirmed T21634–38 well-pleased, >4100 turns later; verify state/Luck/anger unknown, no prayer in Gehennom). Seek healing resources via mapped known floors, avoid long purposeless detours. G0:7 is now verified primary Wizard control, retain two RC reserves and candles. Orb levelport cooldown reset T25752: do not retry too early.",
+  "pending_prompt": null,
   "evidence": [
     {
       "kind": "direct_terminal_observation",
@@ -7650,6 +7651,12 @@
       "observed_at": "2026-12-27T01:06:52.584Z",
       "turn": 25755,
       "summary": "Actual D15 altar Tyr, HP179/179 Pw2/32, Z left/Y right; P/W/G/w/x uncursed direct pickup, cursed wire ring remains. Bag exact 9 candles and no healing."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T01:09:13.588Z",
+      "turn": 25757,
+      "summary": "G uncursed wand of death (0:7) exactly identified via Q cursed identify written with c; source verified. HP179/179 Pw2/32, no status effects."
     }
   ],
   "model_metadata": {
