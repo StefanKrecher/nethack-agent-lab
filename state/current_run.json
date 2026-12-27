@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1870,
+  "sequence": 1871,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T00:22:37.089Z",
-  "checkpointed_at": "2026-12-27T00:22:37.089Z",
-  "base_revision": "028b88a1f1334c82efb3aa8b3a3701a03e207a97",
+  "observed_at": "2026-12-27T00:25:07.623Z",
+  "checkpointed_at": "2026-12-27T00:25:07.623Z",
+  "base_revision": "294cad57d12bd09aa5b4fa7d923bea10de897736",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,13 +20,13 @@
     "branch": "Gehennom",
     "dungeon_level": 41,
     "max_dungeon_level": 42,
-    "turn": 25685,
-    "x": 24,
+    "turn": 25690,
+    "x": 28,
     "y": 4
   },
   "stats": {
-    "hp": 163,
-    "hp_max": 163,
+    "hp": 146,
+    "hp_max": 171,
     "power": 32,
     "power_max": 32,
     "ac": -13,
@@ -1687,9 +1687,9 @@
       "letter": "P",
       "identity": "potion of full healing",
       "buc": "blessed",
-      "quantity": 1,
-      "wear": "carried outside bag",
-      "notes": "T21638 successful blessed magic lamp djinni first rub, exact For what do you wish, submitted 3 blessed potions of full healing, P3 granted. Excal restored T21639. T21640 altar amber flash all 3 and exact pickup 3 blessed. T21641 put 2 in u, one P accessible. Use before lethal damage, protect from known cold/fire/shock when safe. T22312 temporarily stashed; exact T22318 retrieved one blessed P, 2 remain in u. T23094 protected in bag before fire trap; T23098 exact retrieved P one blessed, two reserves protected. T25677 actual blessed full heal used at HP122/153 after Vlad double attacks; healed max161 and following bite/hit left147/161. Two blessed full healing still protected in bag as last known; retrieve 1 before pursuit. T25679 actual after selecting 1 of 2 blessed from bag, P new accessible blessed full healing, one protected remains."
+      "quantity": 0,
+      "wear": "consumed T25688",
+      "notes": "T21638 successful blessed magic lamp djinni first rub, exact For what do you wish, submitted 3 blessed potions of full healing, P3 granted. Excal restored T21639. T21640 altar amber flash all 3 and exact pickup 3 blessed. T21641 put 2 in u, one P accessible. Use before lethal damage, protect from known cold/fire/shock when safe. T22312 temporarily stashed; exact T22318 retrieved one blessed P, 2 remain in u. T23094 protected in bag before fire trap; T23098 exact retrieved P one blessed, two reserves protected. T25677 actual blessed full heal used at HP122/153 after Vlad double attacks; healed max161 and following bite/hit left147/161. Two blessed full healing still protected in bag as last known; retrieve 1 before pursuit. T25679 actual after selecting 1 of 2 blessed from bag, P new accessible blessed full healing, one protected remains. T25688 second blessed full heal used at129/163 after 3 Vlad attacks from full (34 damage); max171, actual HP158 after continued attacks, then horn cure and combat HP146. Last known blessed reserve1 in bag; extract before more risk."
     },
     {
       "letter": null,
@@ -2560,7 +2560,8 @@
     "D41 x8,14 actual farlook Vlad x8,13. First H stethoscope north exact `Status of Vlad the Impaler (chaotic): Level 31 HP 45(131) AC -6, scared.` no world turn or HP loss. Eleventh Excal hit T25649 landed; Vlad disappeared, no kill message. Restored C on dry down T25650, HP138. Need pursue toward native up51,4 via earlier fully verified D41 reverse path.",
     "D41 return spiral to21,14 verified from prior down8,14 via earlier known route, moving warning2 and walls handled with singles and exact mapping. Telepathy T25659 V at native up51,4; Vlad ambushed at20,13, twelfth Excal hit T25667; xan x22,13 exactly identified and killed three strikes, boot scratch no status/AC change. Vlad ambushed again at22,13 NE of hero21,14. H first-use T25669 actual HP126/131 AC−6 LVL31 (prior H45/131 at T25649), confirms regeneration/heal along long pursuit. Land mine x20,14 found, avoid. Hero HP136, C Lev Y FA. Source src/teleport.c u_teleport_mon permits directed wand relocation despite no-local-teleport, exceptional priests/riders/engulf only; src/zap.c WAN_TELEPORTATION uses u_teleport_mon. A blessed wand teleport exact0:1 confirmed earlier; tactical plan: when Vlad on native up51,4, verify path/charge, if safe use A to move Vlad away, immediately step onto vacated stair if actual verified empty then HOLD and attack when adjacent, don't chase off stairs. Warp can occur same enemy turn so verify; only one normal charge, no blind repeat. Alternative wait adjacent until Vlad harasses off stair and step onto stair. No need to risk optional magic or teleportation of hero.",
     "D41 return path x21,14→22,13→22,12→22,11→21,10→20,9→20,8→20,7. Telepathy T25674 confirmed V at51,4; W29,4 and U47,5 inside/adjacent, warning2 x23,4 approach. Flaming sphere exact farlook22,5; dart hit, sphere moved21,6, Excal hit then exploded, intrinsic FR saved damage ('You seem unaffected by it'). Vlad ambushed at20,6 with repeated physical hits/bites, hero dropped122HP. P blessed full healing used early, max increased153→161, actual147/161 after enemy attack. One more sword hit T25678 Vlad vanished; 14 confirmed hits cumulatively (no kill). No immediate monster, nearby warning2 x25,4 dist5/walls, x14,8 dist6. H/RC/Excal/Y/C status unchanged by observed text; check actual inventory safe. Need replenish open healing from protected bag before moving.",
-    "D41 NE x20,7→21,6→22,5; Vlad ambushed from21,6, 15th Excal strike hit; wraith23,4 killed 2 strikes, wand loot left. x23,4→24,4, repeated Vlad hit/bite (HP132 min), 16th Excal hit T25684, Vlad visible at native up51,4. Also observed U row4 x35–36 and d around40–43 moving west, exact identities needed when close. Source potion.c POT_EXTRA_HEALING always heals even if cursed, used Q T25685 from safe x24,4, full HP163/163 max+2; P1 open/P1 bag retained. Lev on, no Blind/Stun/Conf; land mine20,14 avoid. Need get to native up51,4 and block stair with verified A once to avoid repeated prolonged chase."
+    "D41 NE x20,7→21,6→22,5; Vlad ambushed from21,6, 15th Excal strike hit; wraith23,4 killed 2 strikes, wand loot left. x23,4→24,4, repeated Vlad hit/bite (HP132 min), 16th Excal hit T25684, Vlad visible at native up51,4. Also observed U row4 x35–36 and d around40–43 moving west, exact identities needed when close. Source potion.c POT_EXTRA_HEALING always heals even if cursed, used Q T25685 from safe x24,4, full HP163/163 max+2; P1 open/P1 bag retained. Lev on, no Blind/Stun/Conf; land mine20,14 avoid. Need get to native up51,4 and block stair with verified A once to avoid repeated prolonged chase.",
+    "D41 east row4 x24→28. At28,4 Vlad ambush three attack cycles in one action HP163→129; P blessed full heal used early, max171, post attacks158, hulk gaze Conf despite MR. Source mhitu.c gazemu AD_CONF checks canseemon/couldsee/mcansee/cooldown; blindfold + telepathy before approaching can protect visual gaze, do not move/aim while Conf. I unicorn horn cured ('You feel less confused now', status removed), HP146 after Vlad hit/bite. Seventeenth confirmed Excal strike west at27,4 made Vlad retreat to native up51,4. Hell hound x35,4 breathed fire through hulk x33,4, ray whizzed by hero; no item destruction text. C Lev Y FA, no current Conf. Threats U33,4 (exact umber hulk) and d35,4 (exact hell hound), Vlad51,4. No adjacent foe currently. Need use last protected P accessible, but avoid multiple fights; H stethoscope, A relocation plan. Max observed multiattack damage34 in single turn; earlier ratio heuristic alone insufficient."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2813,7 +2814,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Locate Vlad's Tower and secure Candelabrum, establish native Gehennom stairs and safe eventual Amulet return route; Book of the Dead still needed.",
-  "next_action": "D41 x24,4 HP163 full Lev. North row4 east to51,4 known; U at35,4 and d at40,4 plus V51,4; exact farlook before dangerous engagement (umber hulk confusion, MR/telepathy/horn, avoid gaze if possible; canine identity unknown). Move checked short groups until threat near, then singles. Vlad may harass warp; strike if adjacent, monitor HP strictly and P1 open. Use A0:1 directed at exact Vlad on native up51,4 when adjacent and route safe; step onto stair if vacated, HOLD it. Pit44,4 Lev, no removal there. Native up check and preserve C until dry ascent needed. Do not spend P at high HP unnecessarily; conserve final protected full healing.",
+  "next_action": "G8 recovered from Conf and max171 HP146. Current x28,4, exact U33,4 and d35,4, Vlad at51,4, no adjacent threat. Put known s blindfold only after exact prompt from current safe position to block gaze; use telepathy and avoid blind multi-@ parser. Retrieve last protected P1 blessed in bag at safe point (verify exact menu), no more healing reserve; do not fight recklessly. Approach hulk one action while Blind only if safe (Excal damage, horn if Conf); otherwise retreat/safe native save by limit. Need prioritize standing on upstairs via A directed teleport on Vlad when on stair. If impossible reassess alternatives (native levelport via Orb to above, controlled safe approach) instead of repeated chase. Never move or aim with Conf.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7549,6 +7550,12 @@
       "observed_at": "2026-12-27T00:22:37.089Z",
       "turn": 25685,
       "summary": "Wraith killed, failed Vlad ambush repeated; 16th hit and observed Vlad at51,4. Q known extra healing used from x24,4 HP132, actual fully healed HP163/163. No status except Lev. P1 open, P1 protected."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T00:25:07.623Z",
+      "turn": 25690,
+      "summary": "At x28,4 T25688 Vlad 3 attack cycles HP163→129; P blessed full healing used, max171. Umber gaze caused Conf, I horn exact cure T25689, then 17th confirmed hit made Vlad retreat. Hell hound fire hit hulk and whizzed by hero, HP146/171, no status except Lev."
     }
   ],
   "model_metadata": {
