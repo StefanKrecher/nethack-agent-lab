@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1983,
+  "sequence": 1984,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T12:11:45.260Z",
-  "checkpointed_at": "2026-12-27T12:11:45.260Z",
-  "base_revision": "5a8554d106329e805d41416cdd3965b3bef9752a",
+  "observed_at": "2026-12-27T12:17:58.905Z",
+  "checkpointed_at": "2026-12-27T12:17:58.905Z",
+  "base_revision": "10a57338ead9d9b904c100dc5b37a145e17a47ce",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,27 +20,27 @@
     "branch": "Gehennom",
     "dungeon_level": 49,
     "max_dungeon_level": 49,
-    "turn": 28753,
-    "x": 6,
-    "y": 6
+    "turn": 28800,
+    "x": 68,
+    "y": 12
   },
   "stats": {
-    "hp": 185,
+    "hp": 187,
     "hp_max": 187,
-    "power": 6,
+    "power": 12,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 84,
-    "wisdom": 15,
+    "wisdom": 16,
     "strength": 25,
-    "dexterity": 17,
+    "dexterity": 16,
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 189226
+    "experience_points": 190846
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -127,7 +127,8 @@
     "T28511 actual i all: uncursed GDSM/U, L protection, O speed, Y right, Z left, X/o reflection, Excal +6 blessed rustproof. B cursed gloves functional. P uncursed 7 unlit, N0:3, Book f uncursed, Orb0:2, e uncursed remove curse, b healing, c teleport and h cancellation, A zinc outside bag, l fire0:1, d/G lizards and I horn. u blessed bag containing43 items; pickaxe, 3 rations, Q/R/T and blessed gold detection protected therein.",
     "T28631 live i: g uncursed amulet unchanging worn, o reflection carried (X blessed shield reflection still worn); B cursed rusty gauntlets prevent swapping rings, St25. Excal+6, U GDSM MR, L fireproof protection +2, O fireproof speed +2, Y free action RIGHT, Z TC LEFT. All 3 artifacts: uncursed papyrus Book f, uncursed P7 unlit, Bell N0:3. y Orb0:0, b healing, c teleport wand used third observed self-zap T28632 (unknown charges), h cancellation and A zinc outside blessed bag u44; e remove curse and blessed gold detection protected in bag, 3 rations, pickaxe and alternate boots/cloak. I unicorn horn and d/G lizards open. Sleep gas at52,20 no lasting effects; avoid. Current HP187, Pw27, Dx17, no burden.",
     "T28700 bag extraction exact e uncursed scroll remove curse, T28701 read while clear-headed, source src/read.c SCR_REMOVE_CURSE uncursed affects worn items. Actual inventory B uncursed thoroughly rusty +0 gauntlets of power worn, St25; ring swap now possible. Remaining kit and 3 artifacts intact N0:3, P7 attached, f uncursed, y0:0, no spare known remove curse. Bag43; q gold detection protected inside.",
-    "T28753 after malignant aura actual full i: X uncursed +1 reflection shield (lost blessing), g uncursed unchanging, U GDSM, Excal +6 blessed rustproof, B uncursed gauntlets, L/O/Y/Z uncursed worn, all 3 artifacts usable, Orb blessed0:0, bag blessed43. Wizard teleported alive. No additional curse-removal resource known."
+    "T28753 after malignant aura actual full i: X uncursed +1 reflection shield (lost blessing), g uncursed unchanging, U GDSM, Excal +6 blessed rustproof, B uncursed gauntlets, L/O/Y/Z uncursed worn, all 3 artifacts usable, Orb blessed0:0, bag blessed43. Wizard teleported alive. No additional curse-removal resource known.",
+    "T28765 Wizard killed again; MR and reflection still active, no observed curse aura in last fight. Health minimum161 and recovered187. Ration gained and stowed; bag now44 estimated, 4 food rations. Wounded leg Dx16 temporary after bear trap73,4; unencumbered T28790, controlled teleport escaped. No unknown/cancellation wands bagged."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
@@ -2933,7 +2934,8 @@
     "D49 actual invocation level VERIFIED by source 3.6.7 src/teleport.c level_tele(): with Inhell and !u.uevent.invoked, requested positive >= bottom clamped to bottom-1, pline Sorry...; T28511 Orb invocation accepted after214 turns since previous success, exact input53, actual 'Sorry...' and D49 at12,5 T28512 HP187/187. Therefore current run Sanctum D50; D49 is invocation level. Native up unknown, fresh maze. All three artifacts held noncursed, P7 unlit and N0:3, Orb0:2 before ritual. No VS yet. Do not descend via trapdoor or read Book outside exact ritual.",
     "D49 T28512–28659: x12,5→13,4→14,6→20,4→28,5→23,6→20,10→24,8→26,10→28,8→33,8→35,10→36,8→38,6→36,4→42,4→42,6→40,12→43,12→45,10→50,10→52,12→54,8→56,6→56,12→54,14→50,15. Arch-lich shapechanger fled after hits; summoned owlbear/fire elemental/couatl eliminated, later xorn shapechanger killed, not confirmed same. Orb crystal-ball last two attempts failed blindness/hallucination, cured with unicorn horn; now 0:0. Fire trap32,8 and antimagic43,12, no lasting loss. Winged gargoyle, fire vortex and vampire bat/vampire defeated; green slime avoided by repositioning and unchanging amulet. Spontaneous TC T28605 safely targeted50,16. Route50,16→46,16→46,20→52,20 sleep gas (slept 17 turns, woke full HP, now marked ^)→54,20→54,18→56,18 dead end. Cursed gauntlets prevented ring removal (actual shift+r offered g only); did not risk known gas again, used c self-teleport to dry mapped12,6 T28632. West route12,6→10,5→9,4 diagonal bypass boulder10,4→2,4→2,8→4,8→4,10→2,10→2,12→6,12→6,14→2,14→2,20→6,20. Current safe full HP x6,20, next east floor7,20. Native up and VS remain unlocated. Continue central/southern/eastern maze; need actual native up for return. No Amulet, invocation not yet performed.",
     "D49 T28659–28699: x6,20→18,20→18,18→26,18 (green slime adjacent; avoided north)→26,16 isolated hell hound pup Lv10 HP51 AC4 killed in 3 individually checked strikes, HP187; advanced26,15→26,12 discovered fire trap25,12, avoided east→28,12 nurse invisible Lv16 HP81 AC0 blocking28,13, killed in 4 checks, lowest HP186 and recovered187 immediately; no corpses eaten. Route28,13→28,14→30,14→30,16→28,16→28,18→32,18→32,20→34,20→34,18→36,18→36,20→40,20→40,19 pushed boulder north once. Stethoscope identified shocking sphere NW39,18 Lv9 HP40 AC4. Avoided explosion/inventory risk instead of attack using intrinsic Ctrl+t (Pw31→1) to exact known dry20,10 T28699. No VS nor native up yet. West border and southern corridors substantially mapped; central-west, northeast/east and remaining connecting paths unexplored. T28699 native save verified Really save? yes → actual launcher logged Ensslin with r) Resume last save [nh367-hdf].",
-    "D49 T28701–28753: x20,10→20,8→21,8; hell hound Lv18 HP86 AC2 attacked, fire breath reflected, 4 verified Excal hits killed it. x22,7→28,5→27,4 then Grey-elf Lv9 HP40 AC9 arrows, isolated killed x23,4 after 2 hits, minimum 186. Fire vortex swallowed x23,4, fire resistance no HP loss, killed 3 hits. Loot mundane no food taken. x22,4→12,4 closes north horizontal; x13,4→16,6 spontaneous TC T28727 to18,7. x18,8→12,8→12,9 spontaneous target12,10 T28732, x12,14 (white gem)→8,14→8,10, pushed boulder7,10 west to6,10, bypass diagonal6,9→6,6→3,6; attempted east to7,6 T28748 Wizard returned adjacent west (Lv31 HP138 AC−8). Individually checked attacks west twice then Wizard relocated south, used gain level Lv32 HP96/139. Malignant aura T28750, Excal resists. HP min182, no item theft reported; attacked south twice, Wizard east then hit east T28753, it teleported away (not dead). Current6,6 HP185/187 safe immediate corridor, no adjacent foes, WIZARD ALIVE AND MAY RETURN. Full inventory i T28753: X changed blessed→uncursed but still reflection, all other critical gear uncursed, P7 unlit and N0:3 & uncursed f intact, B gloves still uncursed, u43 blessed; no known remove curse remains. Do not assume Wizard gone; reverify after every aura. No VS nor up found."
+    "D49 T28701–28753: x20,10→20,8→21,8; hell hound Lv18 HP86 AC2 attacked, fire breath reflected, 4 verified Excal hits killed it. x22,7→28,5→27,4 then Grey-elf Lv9 HP40 AC9 arrows, isolated killed x23,4 after 2 hits, minimum 186. Fire vortex swallowed x23,4, fire resistance no HP loss, killed 3 hits. Loot mundane no food taken. x22,4→12,4 closes north horizontal; x13,4→16,6 spontaneous TC T28727 to18,7. x18,8→12,8→12,9 spontaneous target12,10 T28732, x12,14 (white gem)→8,14→8,10, pushed boulder7,10 west to6,10, bypass diagonal6,9→6,6→3,6; attempted east to7,6 T28748 Wizard returned adjacent west (Lv31 HP138 AC−8). Individually checked attacks west twice then Wizard relocated south, used gain level Lv32 HP96/139. Malignant aura T28750, Excal resists. HP min182, no item theft reported; attacked south twice, Wizard east then hit east T28753, it teleported away (not dead). Current6,6 HP185/187 safe immediate corridor, no adjacent foes, WIZARD ALIVE AND MAY RETURN. Full inventory i T28753: X changed blessed→uncursed but still reflection, all other critical gear uncursed, P7 unlit and N0:3 & uncursed f intact, B gloves still uncursed, u43 blessed; no known remove curse remains. Do not assume Wizard gone; reverify after every aura. No VS nor up found.",
+    "D49 T28753–28800: x6,6→6,8→9,8 ceiling rock trap, hard helmet prevented major injury; x10,8 harp left, x10,9 Wizard returned NW then fled after 2 hits, T28760 spontaneous TC targeted known dry57,10. x58,10 food ration e picked T28761; later stashed T28790, total 4 rations in bag. x58,9→58,8 wraith Lv9 HP40 AC4 destroyed 2 hits; Wizard returned N58,7 immediately dealt 26 HP total (HP161/187), stethoscope confirmed Lv32 HP48/139, 2 individually checked hits killed T28765, HP167. No curse/steal reported that encounter; healed naturally during exploration, current HP187. x58,7→58,4→64,4→64,8→73,8→74,7→74,6→70,6→70,7→69,8→68,7→68,4→73,4 bear trap wounded leg Dx16 and burden, stowed exact ration and unencumbered, spontaneous TC escaped onto74,4 T28791, then x76,4→76,12→68,12. Wis16 improved through exercise at T28787. Current68,12 dry, boulder68,11, side path72,13; warnings mostly distant. Avoid bear trap73,4 and ceiling rock trap9,8. Native up and VS remain unlocated. D49 far eastern north portion mapped; eastern south and central gaps remain."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3188,7 +3190,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D49 x6,6 HP185, Wizard alive fled; preserve MR/reflection and artifacts. Explore remaining frontiers from dry routes, consider Bell once if near unexplored cluster. Before ritual confirm return route/VS/BUC. All important current artifact BUC verified. No Amulet or invocation yet.",
+  "next_action": "D49 x68,12 HP187/187, Wizard killed T28765 may return later. Continue eastern south branch x72,13 and locate native up/VS. If safe use Bell once only (reserve at least one charge). Uncursed artifact kit reverify before ritual. No Amulet yet. Avoid known traps; wounded leg temporary, no burden.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8602,6 +8604,12 @@
       "observed_at": "2026-12-27T12:11:45.260Z",
       "turn": 28753,
       "summary": "Wizard of Yendor returned T28748; fought to low HP and teleported away not killed. Malignant aura removed shield blessing only among identified critical kit. Actual i T28753 all artifacts uncursed and intact, B uncursed, y blessed. D49 x6,6 HP185/187 AC−13."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T12:17:58.905Z",
+      "turn": 28800,
+      "summary": "Actual T28765 You kill the Wizard of Yendor; HP min161 then full187 T28800. D49 x68,12, Pw12 AC−13 XL15 XP190846 Dx16 Wi16, no encumbrance. Four rations protected. No invocation or Amulet yet."
     }
   ],
   "model_metadata": {
