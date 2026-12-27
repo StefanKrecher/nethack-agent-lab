@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2015,
+  "sequence": 2016,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-27T15:55:30.159Z",
-  "checkpointed_at": "2026-12-27T15:55:30.159Z",
-  "base_revision": "9703f41a492a21955e055fa3eae7f49d8dcf57cf",
+  "status": "paused",
+  "observed_at": "2026-12-27T15:57:49.492Z",
+  "checkpointed_at": "2026-12-27T15:57:49.492Z",
+  "base_revision": "6ac9be17ef9a77f17ad72eafc739f4a444d36c6d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 1,
-    "turn": 1,
-    "x": 51,
-    "y": 3
+    "turn": 19,
+    "x": 46,
+    "y": 8
   },
   "stats": {
     "hp": 18,
@@ -85,7 +85,8 @@
   ],
   "identified_items": [],
   "map_summary": [
-    "D1 initial position51,3 on native upstairs (colon exact), pet d at52,3, tool glyph at53,4. Start room visible x51–54 y3–5; exit around54,6. No known other stairs. No previous run map or item appearance carried over."
+    "D1 initial position51,3 on native upstairs (colon exact), pet d at52,3, tool glyph at53,4. Start room visible x51–54 y3–5; exit around54,6. No known other stairs. No previous run map or item appearance carried over.",
+    "D1 from native up51,3 to chest52,4 (untrap found no trap at T3; not guaranteed trap-free; chest not opened), doorway53,6→53,7→53,8→53,9→52,9→51,9→50,9→49,9→49,8→48,8→47,8→46,8 dead-end. Three searches found no hidden door. South branching52–53,10 and east x54 onward at y9 still unexplored. Pet last seen around53,9/10; current not visible, no confirmed death. No adjacent foes, full HP. Native S/y verified EU Ensslin Resume last save nh367-hdf."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared."
@@ -94,7 +95,7 @@
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Verify keyboard/normal prompt, inspect nearby tool and pet-safe route, explore D1 with health checks and no blind advances. Ensure readback and CI before turning; save natively at upcoming slice boundary.",
+  "next_action": "Next slice restore exact D1 x46,8 T19 HP18/18. Verify number_pad mode (resets on resume) and normal prompt. Return along known corridor toward branching east/south near x53,9, maintain pet and safe route, avoid blind chest opening/unknown hazards. No gameplay paused by owner; scheduled handoff.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -102,6 +103,12 @@
       "observed_at": "2026-12-27T15:55:30.159Z",
       "turn": 1,
       "summary": "Previous Attempt25 confirmed death, archived final/report, lessons and status CI green. Existing same-account EU launcher r [none], p nh367-hdf selected exact version 3.6.7-1; no random selection, explicitly Val-Dwa-Fem-Law and accepted. T1 D1 x51,3 full18/18 HP Pw1/1 AC6, St17 Dx12 Co19 In7 Wi10 Ch10, pet adjacent. Start inventory a+1 longsword, b+0 dagger, c uncursed+3 shield, d uncursed ration. Colon verifies native up."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T15:57:49.492Z",
+      "turn": 19,
+      "summary": "At T19 D1 x46,8 full HP18/18, Pw1, AC6, no adverse status, native save exact confirmation and same EU logged-in launcher Resume last save nh367-hdf. D1 chest check no trap found, not opened; no items taken or damage."
     }
   ],
   "model_metadata": {
