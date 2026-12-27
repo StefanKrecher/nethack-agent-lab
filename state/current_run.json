@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2056,
+  "sequence": 2057,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-27T18:57:36.256Z",
-  "checkpointed_at": "2026-12-27T18:57:36.256Z",
-  "base_revision": "e53108ab3c77d6591236834e1590442251b8dc83",
+  "status": "active",
+  "observed_at": "2026-12-27T19:03:16.730Z",
+  "checkpointed_at": "2026-12-27T19:03:16.730Z",
+  "base_revision": "1c4d098d6ed914fef8b34405e7f0387af03172e3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -291,7 +291,7 @@
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Authorized scheduled continuation: restore exact version/state, then finish verified Sokoban stage J→(45,16) using single-action threat gates and source-validated orthogonal solution. Next H→(30,12) staging, B→(46,16), C→(47,16), F→(48,16), G→(29,12) staging, D→(28,10) staging, E→(49,16). Treat pony/unicorn individually when accessible; preserve carrot for taming pony. No new game.",
+  "next_action": "Finish stage J Sokoban 2, using verified orthogonal solver and per-step gates.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -545,6 +545,12 @@
       "observed_at": "2026-12-27T18:57:36.256Z",
       "turn": 2641,
       "summary": "At T2641 hero (35,16), HP47/47 Pw4/4 AC0 XL4 $45, J at (35,15); seven holes filled. Goblin killed T2629. S then y at confirmed Really save? displayed authenticated Hardfought launcher Ensslin with r) Resume last save [nh367-hdf]."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T19:03:16.730Z",
+      "turn": 2641,
+      "summary": "Authenticated Ensslin launcher resumed saved nh367-hdf game. Verified exact 3.6.7-1 post-release build 8b4a575d7e9df6eacf187bfed899886b4b79e5f6; hero (35,16), HP47/47 Pw4/4 AC0 XL4 $45, map and turn match CP2056. Vi movement restored, no turn consumed."
     }
   ],
   "model_metadata": {
