@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1945,
+  "sequence": 1946,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T07:48:05.572Z",
-  "checkpointed_at": "2026-12-27T07:48:05.572Z",
-  "base_revision": "9e237dc482c1039d1bbb040a1dd323d6f2ece1a3",
+  "status": "paused",
+  "observed_at": "2026-12-27T07:56:10.411Z",
+  "checkpointed_at": "2026-12-27T07:56:10.411Z",
+  "base_revision": "14b533a6d51b84b33f141475edd251b6c15b04a8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,17 +20,17 @@
     "branch": "Wizard's Tower top (wizard1)",
     "dungeon_level": 40,
     "max_dungeon_level": 46,
-    "turn": 27514,
+    "turn": 27565,
     "x": 30,
     "y": 11
   },
   "stats": {
-    "hp": 179,
-    "hp_max": 179,
-    "power": 30,
-    "power_max": 32,
+    "hp": 187,
+    "hp_max": 187,
+    "power": 33,
+    "power_max": 33,
     "ac": -13,
-    "xl": 14,
+    "xl": 15,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 3084,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 159098
+    "experience_points": 160183
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -119,7 +119,8 @@
     "T27381 water configuration Q oilskin, R water walking, C levitation left, Y retained; AC−8, HP179, no teleport control worn on noteleport Wizard3. No water entry yet.",
     "T27404 full dry kit restored: L fireproof+2 protection MC3, O fireproof+2 speed boots very fast, Z TC left, Y FA right, MR GDSM and reflection o/X unchanged; Q/R/C carried off. AC−13 HP179 no Lev/Blind.",
     "T27425 n uncursed conflict LEFT replacing Z on exact no-teleport Wizard2; Y free action RIGHT retained. Restore Z after bounded zoo operation, before entering ordinary teleport levels. MR dual reflection speed O cloak L +6 Excal and drain resistance unchanged.",
-    "T27481 standard restored Z left/Y free action right, n, C and s off. T27472 I d armor confirms B gloves and all normal kit intact."
+    "T27481 standard restored Z left/Y free action right, n, C and s off. T27472 I d armor confirms B gloves and all normal kit intact.",
+    "T27560 blessed remove curse after malignant aura, no confusion; open inventory noncursed per 3.6.7 read.c, h consumed. C successfully removed dry T27564, Z left exact T27565, Y right retained. HP187 AC−13, no statuses."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
@@ -2032,6 +2033,22 @@
       "buc": "unknown",
       "wear": "stowed in u bag of holding; stale letter",
       "notes": "T27474 confirmed isolated in bag immediately after selective gloved pickup at37,10. High hazard: never eat, never touch barehanded, never wield without gloves and safe dry trap-free stable footing. Do not rely on freshness; can rot. Primary purpose secure from hostile pickup."
+    },
+    {
+      "letter": "e",
+      "identity": "amulet versus poison",
+      "buc": "uncursed",
+      "quantity": 1,
+      "wear": "stowed in u bag of holding; stale letter",
+      "notes": "T27551 identify exact concave amulet, redundant PR; T27552 stowed."
+    },
+    {
+      "letter": "E",
+      "identity": "pyramidal amulet (unidentified)",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried, NOT worn",
+      "notes": "T27551 extracted for identification, scroll revealed only e. No blind wear. E mirror stashed earlier."
     }
   ],
   "identified_items": [
@@ -2806,7 +2823,8 @@
     "T27449+ Wizard2 north zoo: x39,8→39,9→38,9; Grey-elf37,9 killed T27451. Exact farlook T27449 'a statue of a yeti' x38,10: Conflict opponents stoned by chickatrices can leave same monster glyph; attack direction can move rather than attack. Recheck farlook especially after conflict. Telepathy T27451 verified winged gargoyle36,9, purple worm36,10, trapper37,11. T27453 F sleep wand f attempted against trapper37,10 from39,10: exact 'Nothing happens' no direction, depleted; unexpected energy vortex engulfed, electrical resist no HP damage. H exact energy vortex lvl9 HP32/63 AC2; 2 Excal attacks destroyed T27454, Pw27→25, HP179, conflict moved vortex to39,9. G west T27455 from39,9, telepathy exact purple worm37,9 clear line also winged gargoyle36,9: both killed, one charge; actual G0:2 and F0:0 confirmed T27457 I h after vortex, l0:1 intact, f present but depleted, W present unknown charges, Y/n rings intact before. Retreat from39,9→39,8→39,7, s removed, door39,8 CLOSED T27457. Current dry corridor x39,7 behind closed door; no visible adjacent hostile; HP179/179, no statuses, normal hunger. Native S/y verified EU Ensslin launcher r [nh367-hdf] same session. Zoo still includes at least trapper behind wall37,10, red dragon, other demons (pit fiend reported), troll; telepathy also second worm south around38,12–13, species unknown; classify fresh before movement. Do not rely on unknown or empty wands. No confirmed digging charge; F0:0 and x 'Nothing happens'; vanilla 3.6.7 zap.c zappable has 1/121 per zap at spe0, last wrested charge only when exact prompt, safe dry aligned position only if no better resource. Seek fresh digging tool/charge in zoo loot on safe tiles, preserve G0:2 for Wizard and emergency. Wizard1 inner wall diggable per yendor.des; no unverified hidden state.",
     "T27458–27471 Wizard2 zoo: reopened north door39,8, telepathy exact long worm39,12 (NOT purple), trapper37,10, sergeant38,11. W two southwest zaps from39,8 killed trapper T27460; W five confirmed successful zaps total since T27443, remaining unknown. w cold selection T27463 exact Nothing happens, no direction; depleted. Killed werewolf, vrock, troll (corpse35,9; beware resurrection). Red dragon35,10 wounded twice. CRITICAL G8: Sergeant37,10 adjacent SE wielded CHICKATRICE CORPSE from zoo despite chickatrices killed, hit at T27468 causing Stone. E d immediately cured ('feel limber') T27469 but corpse hit again, partly eaten lizard on own square. G death southeast missed sergeant; one charge expended, not reliable. Excal hit, 'limbs stiffening' T27470, e offered exact uncursed partly eaten lizard on floor; y resumed meal, feel limber, finished corpse; sergeant missed. Stone cleared. Two additional Excal blows killed sergeant T27471. HP178, no Stone or other statuses. One remaining d lizard expected (verify), G expected0:1, reserve Wizard unless immediate survival. Corpse of chickatrice at37,10 potentially still usable by other monsters; don't handle without confirmed worn gloves; consider bag isolated safely if needed, avoid further exposure. Current x36,9 red dragon35,10 adjacent, vrock/demon34,9, other warnings. Conflict n active, Y right. Retreat east known tiles if pressure; target dragon if safe or move away. Before exposing any @ inspect actual wielded weapon via observed combat, stethoscope doesn't reveal inventory; prioritize any corpse-wielder over all ordinary monsters.",
     "T27472 red dragon killed from36,9. At37,10 actual pile chickatrice corpse that sergeant wielded. I Armor proved B uncursed thoroughly rusty +0 gauntlets of power worn, O fireproof+2 speed boots and core kit intact; c concave amulet put in u bag T27473, selectively picked chickatrice corpse c with gloves and immediately stashed c into u T27474 (not wielded/eaten, no exposure now; do not extract unless verified need and gloves/terrain). Killed last adjacent vrock T27475. Via36,11→36,12 (Q statue)→35,13 (bow)→35,14→35,15 exact hidden door35,16, opened and passed→35,17, closed behind T27480. Actual farlook pit fiend36,13 statue, purple worm37,13 statue, stalker38,11 statue; Conflict killed many through petrification. Green-elf38,15 remained behind; no need to kill. n removed T27481 and Z restored left; Y retained. Full HP, no status. I h exact G0:1, F0:0, l0:1, W unknown, w/f/x depleted; all carried, not lost. I e exact d one uncursed lizard corpse, q2 food rations, b1 C-ration, D wolfsbane. Current safe south corridor x35,17, zoo gate35,16 CLOSED. Source wizard2 path west along y17 to x30,17 then secret door x30,16, west hall to x26,13 north, x28,10 and x31,10 east to narrow x31,7 and secret x32,7 toward ladder36,7; verify actual tiles. Avoid center zoo return unless necessary.",
-    "T27482–27514 Wizard2 route to upper ladder VERIFIED: from south gate35,16 closed behind x35,17→west y17; spiked pit31,17 T27483 hit 2HP, poison resistance prevents spike poisoning; C Lev worn left out of pit, Z off/Y right. Secret gate30,16 opened from30,17; flaming sphere30,15 exploded harmlessly T27487 (FR), magic trap29,15 found and bypassed x30,15→30,14 and west y14. Gate26,13 open, elf-lords volley at entry26,13; killed three elf-lords in controlled choke with no HP loss; fourth fled and left. x26,12 scroll remove curse on ground, x25,14 object-detection potion left; x26,10→27,9→secret28,10 opened and through via28,9; x28,11 stone golem29,12 killed T27503, octagonal amulet28,12 left (unidentified). x29,11→31,11 opened gate31,10; north31,9→31,8→31,7, opened secret32,7, east to actual ladder36,7 colon confirms up. Lev C removed on dry ladder, Z restored left; HP179. T27514 exact 'You climb up the ladder', D40 Wizard1 x30,11 (+24,+6 source offset local6,5), full HP179/179 and AC−13. No statuses, no immediately adjacent visible threat; nearby warnings to west/east separated by walls. Confirm native down ladder with colon. Major top tower milestone; Wizard/Book not obtained. Source dat/yendor.des wizard1 inner moat at x37–43, target Wizard x40,11, moat inner walls DIGGABLE, outer walls fixed nondiggable. East route from western entry requires secret doors and bypass south or north; identify from observed layout. F0:0, x depletion, G0:1, d1 anti-stone. Seek actual charged digging option from safe floor/loot, wrest one from F/x only if safe dry straight/diagonal alignment and no threats, 1/121 per spe0 zap per src/zap.c; don't use precious G until Wizard/instant emergency. Cleared prior zoo using conflict/long ranged plus emergency lizard."
+    "T27482–27514 Wizard2 route to upper ladder VERIFIED: from south gate35,16 closed behind x35,17→west y17; spiked pit31,17 T27483 hit 2HP, poison resistance prevents spike poisoning; C Lev worn left out of pit, Z off/Y right. Secret gate30,16 opened from30,17; flaming sphere30,15 exploded harmlessly T27487 (FR), magic trap29,15 found and bypassed x30,15→30,14 and west y14. Gate26,13 open, elf-lords volley at entry26,13; killed three elf-lords in controlled choke with no HP loss; fourth fled and left. x26,12 scroll remove curse on ground, x25,14 object-detection potion left; x26,10→27,9→secret28,10 opened and through via28,9; x28,11 stone golem29,12 killed T27503, octagonal amulet28,12 left (unidentified). x29,11→31,11 opened gate31,10; north31,9→31,8→31,7, opened secret32,7, east to actual ladder36,7 colon confirms up. Lev C removed on dry ladder, Z restored left; HP179. T27514 exact 'You climb up the ladder', D40 Wizard1 x30,11 (+24,+6 source offset local6,5), full HP179/179 and AC−13. No statuses, no immediately adjacent visible threat; nearby warnings to west/east separated by walls. Confirm native down ladder with colon. Major top tower milestone; Wizard/Book not obtained. Source dat/yendor.des wizard1 inner moat at x37–43, target Wizard x40,11, moat inner walls DIGGABLE, outer walls fixed nondiggable. East route from western entry requires secret doors and bypass south or north; identify from observed layout. F0:0, x depletion, G0:1, d1 anti-stone. Seek actual charged digging option from safe floor/loot, wrest one from F/x only if safe dry straight/diagonal alignment and no threats, 1/121 per spe0 zap per src/zap.c; don't use precious G until Wizard/instant emergency. Cleared prior zoo using conflict/long ranged plus emergency lizard.",
+    "Wizard1 actual T27515 telepathy Wizard of Yendor x40,11 (source local16,5 +24,+6), hell hound41,11, vampire bat40,12, seven+ aquatic ; around moat, mumak26,11, vrock30,13 and bone devil32,13 behind walls, other enemies. Native down ladder x30,11 verified colon, T27529 sleep gas trap30,10 caused 13 turns asleep, no damage; avoid it explicitly even with Lev. Dust engraving on ladder smudged E?Re?9th, NOT protective; A zinc wand engraving T27530 erased text (cancellation/make invisible/teleport class ambiguity, NOT digging; never bag unknown A), charge consumed, no other useful effect. x29,10→secret29,9→29,8 west room; scroll identify at28,7 picked T27535 but spiked pit28,7, C Lev worn to float out. Mumak at27,7/28,8 avoided by retreat east; x31,8 secret door32,8 opened, three soldier ants killed with Excal no harm. x33,8→34,8 closed door32,8 behind, rust monster statue appearance34,7 turned into large mimic on attempted step (farlook statue is NOT proof against mimic), killed T27545. Checked x35,7 through x35,11 via exact H from x34 at each y: ALL five 'You hear nothing special', no secret door on that reachable stretch. In dead-end34,11 e lock pick and E mirror put in bag (i key still carried), extracted concave e and pyramidal E amulets, read identified c: e uncursed amulet versus poison (redundant intrinsic, stashed again), E pyramidal remains carried unID, do not wear blindly. Need next route via west wing x25,8→x26,9 through old west halls x25/26,10–13→secret27,14 toward south/east; actual map required. T27556 from32,8 west return, master lich appeared at30,7 adjacent hero30,8: curse malignant aura, summoned invisible stalker31,8, master lich killed T27558 using 3 Excal blows (no death wand), stalker killed T27560; XL15 and HPmax187 Pwmax33. G0:1 unchanged. h blessed remove curse direct verified, read T27560 exact helping message; uncursed off-hand scroll still bagged (retrieve if needed), all open inventory uncursed, no new curse seen. Wand at30,7 lich drop likely create monster, unverified; inspect only if safe. Returned via29,8→29,9→29,10→30,11 avoiding sleep trap, HP187; C removed safely, Z left and Y right restored. Native S/y verified EU Ensslin launcher r [nh367-hdf] same session. No Book yet."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3061,7 +3079,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "Wizard1: confirm ladder back x30,11. Safe telepathic scan of threats, match observed west chambers and route to dry moat perimeter. Keep G0:1 for exact Wizard target, use Excal and other resources for ordinary monsters. Resolve lack of charged digging tool before entering water or confronting Wizard. Known Q/R/C water kit all carried; only equip on safe dry footing. No local teleport and no portal shortcut assumed; preserve retreat.",
+  "next_action": "Scheduled native save only. Resume D40 Wizard1 x30,11 T27565 HP187/187 Pw33/33 AC−13 XL15 XP160183 normal, Z left/Y right, C/Q/R carried off. G exact0:1, d one lizard, l fire0:1, F/x/w/f depleted; W at least five successful charges, remaining unknown, k slow unknown. h blessed RC consumed after master lich aura; protected uncursed RC in bag u. Wizard exact x40,11 seen. West outer wall x35,y7–11 lacks secret door, route south/east via alternate west corridor (x29,10→29,9→x26,8 then west/south around wall, source wizard1 map). Avoid x30,10 sleep gas and x28,7 spiked pit; C Lev dry where appropriate, keep FA. Seek charged digging option; safe dry F/x wrest fallback 1/121 per verified attempt when aligned toward diggable inner wall, never waste wrest on nondiggable outer wall. Use Q/R/C water safeguards before moat, identify aquatics. G reserve Wizard unless immediate survival.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8247,6 +8265,12 @@
       "observed_at": "2026-12-27T07:48:05.572Z",
       "turn": 27514,
       "summary": "MAJOR T27514 after actual upper ladder36,7, D40 Wizard1 x30,11 HP179/179 Pw30/32 AC−13 XL14 XP159098 normal, no statuses. C off, Z left and Y right. No immediate adjacent visible creature. No Book yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T07:56:10.411Z",
+      "turn": 27565,
+      "summary": "T27565 native S/y same Ensslin EU launcher r nh367-hdf, exact D40 wizard1 x30,11 HP187/187 Pw33/33 AC−13 XL15 XP160183; no statuses. Wizard seen telepathically at40,11 T27515. Master lich/stalker defeated; h blessed RC resolved possible curse. West door search negative y7-11. No Book acquired."
     }
   ],
   "model_metadata": {
