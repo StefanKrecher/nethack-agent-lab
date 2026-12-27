@@ -1,3 +1,6 @@
+## 2026-12-27 21:30 UTC — CP2085
+Attempt 26 saved D6 Mines (36,9), T4599, HP58/58 AC−2 XL5, St18/01, gold3, normal hunger. Minetown successfully supplied blessed +1 strength ring, holy water, blessed long sword, verified uncursed eucalyptus leaf (deterministic sickness cure), food ration and other BUC-verified food. Pine wand source-backed teleportation from floor-object test. Return toward upper Mines/Sokoban: poisonous centipede last seen(34,9) T4598, concealed after safe retreat; avoid voluntary melee and verify actual frame. Native save and authenticated resume launcher verified; CP2085 validate green. No ascension yet.
+
 ## 2026-12-27 20:58 UTC — CP2077
 Attempt 26 saved at Minetown D7 (34,16), T4308, XL5 HP58/58 AC−2 Pw7/7 gold71, Hungry. D6 down at (71,17) found after extensive dark exploration; magic marker secured. Both rothes defeated; retreat and verified Elbereth restored full HP. Tuktoyaktuk general store discovered, likely Tyr temple nearby (audible prayer); no debt. Resume exact save and eat known food outside shop before exploration. Native save and authenticated resume launcher verified; CP2077 validate green. No ascension yet.
 
