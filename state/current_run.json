@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2103,
+  "sequence": 2104,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-27T22:27:58.301Z",
-  "checkpointed_at": "2026-12-27T22:27:58.301Z",
-  "base_revision": "c97f11e49128bbe0e74dd238f1e2a64844f6c360",
+  "status": "active",
+  "observed_at": "2026-12-27T23:02:05.232Z",
+  "checkpointed_at": "2026-12-27T23:02:05.232Z",
+  "base_revision": "9d16b2e59180958619d0b8bd98a7f91cd930a84d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -350,7 +350,7 @@
     "Uncursed f wand of teleportation identified through successful isolated floor-object zap T4555; self-zap only if emergency and level permits, exact charges remaining unknown. Keep reserve, verify level restrictions. 3.6.7 u_teleport_mon allows beam on monsters even no-teleport levels, but bhito also teleports boulders; do not shoot through Sokoban boulder absent explicit safe puzzle alternative."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Resume exact save and confirm Sokoban solved. Verify peaceful unicorn, locate horse, recover HP without avoidable threats, and prepare before prize-room door; assess nutrition (only eucalyptus disease cure) and actual zoo threats. Do not rush reward. No Ascension yet.",
+  "next_action": "Recover HP in safe area, verify peaceful gray unicorn and horse, prepare for reward room and food. Check prayer eligibility when hungry (last prayer T4433).",
   "pending_prompt": null,
   "evidence": [
     {
@@ -934,6 +934,12 @@
       "observed_at": "2026-12-27T22:27:58.301Z",
       "turn": 5529,
       "summary": "Both Sokoban levels explicitly Solved via Ctrl+o; final hole filled T5524; gray unicorn pacified using source-verified gem gift T5525; native save S/y at44,16 T5529 HP59/69 AC-2 XL6, launcher Ensslin authenticated resume confirmed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T23:02:05.232Z",
+      "turn": 5529,
+      "summary": "Normal Hardfought connection closed at wake; reconnected and authenticated existing Ensslin account using authorized private credentials without disclosure to repo. Native resume at Sokoban D5 (44,16), HP59/69, Pw8/8, AC-2 XL6, T5529, exact v 3.6.7-1 hardfought build 8b4a575d7e9df6eacf187bfed899886b4b79e5f6; matches checkpoint. Browser kernel had reset; reconstructed visible terminal read and no turn consumed."
     }
   ],
   "model_metadata": {
