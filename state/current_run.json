@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1975,
+  "sequence": 1976,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T11:20:51.187Z",
-  "checkpointed_at": "2026-12-27T11:20:51.187Z",
-  "base_revision": "b7e1cfe1d0716da0b56039c983312621f9db238a",
+  "status": "paused",
+  "observed_at": "2026-12-27T11:27:35.620Z",
+  "checkpointed_at": "2026-12-27T11:27:35.620Z",
+  "base_revision": "9c7ac6d4836f52b0d57103c380df0d0d29465e4c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 48,
     "max_dungeon_level": 48,
-    "turn": 28470,
-    "x": 70,
-    "y": 13
+    "turn": 28511,
+    "x": 46,
+    "y": 8
   },
   "stats": {
     "hp": 187,
     "hp_max": 187,
-    "power": 8,
+    "power": 11,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 185571
+    "experience_points": 186100
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -123,13 +123,14 @@
     "T27560 blessed remove curse after malignant aura, no confusion; open inventory noncursed per 3.6.7 read.c, h consumed. C successfully removed dry T27564, Z left exact T27565, Y right retained. HP187 AC−13, no statuses.",
     "T27595 and T27610 exact C levitation LEFT, Y free action RIGHT, Q uncursed +0 oilskin and R blessed +1 water walking boots worn; Z/O/L off. T27625 thrown paralysis potion 'You stiffen momentarily' confirms free action; not immobilized.",
     "T27826 exact dry kit restored, Y FA RIGHT and Z TC LEFT, O +2 speed boots very fast, L fireproof+2 protection MC3, Q/R/C carried off. GDSM MR/dual reflection/Excal+6/Orb retained. All 41 bag items and prior dry stash recovered except already shattered depleted G.",
-    "T28352 exact full live inventory: Excal+6 blessed rustproof wielded, U uncursed greased GDSM, X blessed shield & o uncursed reflection amulet, L fireproof protection +2, O fireproof speed +2, Y free action RIGHT, Z TC LEFT. B gauntlets power cursed (observed change after lich magic) still worn and functioning St25; no need remove curse until critical. C/Q/R carried off. Book f uncursed, P uncursed 7 attached still unlit, N Bell0:3, y blessed Orb 0:2, e uncursed remove curse open. K consumed T28331; b gold detection and z unknown brown potion in bag, u blessed bag containing38. d and G lizards, I horn, l fire0:1, v camera0:2, A unknown zinc wand outside bag. No immediate curse to artifacts observed, reverify before ritual."
+    "T28352 exact full live inventory: Excal+6 blessed rustproof wielded, U uncursed greased GDSM, X blessed shield & o uncursed reflection amulet, L fireproof protection +2, O fireproof speed +2, Y free action RIGHT, Z TC LEFT. B gauntlets power cursed (observed change after lich magic) still worn and functioning St25; no need remove curse until critical. C/Q/R carried off. Book f uncursed, P uncursed 7 attached still unlit, N Bell0:3, y blessed Orb 0:2, e uncursed remove curse open. K consumed T28331; b gold detection and z unknown brown potion in bag, u blessed bag containing38. d and G lizards, I horn, l fire0:1, v camera0:2, A unknown zinc wand outside bag. No immediate curse to artifacts observed, reverify before ritual.",
+    "T28511 actual i all: uncursed GDSM/U, L protection, O speed, Y right, Z left, X/o reflection, Excal +6 blessed rustproof. B cursed gloves functional. P uncursed 7 unlit, N0:3, Book f uncursed, Orb0:2, e uncursed remove curse, b healing, c teleport and h cancellation, A zinc outside bag, l fire0:1, d/G lizards and I horn. u blessed bag containing43 items; pickaxe, 3 rations, Q/R/T and blessed gold detection protected therein."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
   ],
   "status_effects": [
-    "wounded legs inferred after land mine T28464 (Dex17→16 and Burdened, exact timeout unknown)"
+    "Dx16 (wounded legs inferred after land mine and Xan, no burden); timeout unknown"
   ],
   "inventory": [
     {
@@ -1771,10 +1772,10 @@
     {
       "letter": "q",
       "identity": "food ration",
-      "quantity": 4,
+      "quantity": 3,
       "buc": "unknown",
-      "wear": "stowed in u bag T28469",
-      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count. T26485 actual q food ration acquired from Green-elf loot; 2 by previous count. T28035 food ration eaten only after Hungry, one remains.; T28389 acquired additional food ration q, currently two expected; verify actual i.; actual 4 rations stacked and stowed to reduce injury encumbrance; retrieve when Hungry or before endgame."
+      "wear": "stowed in u bag",
+      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count. T26485 actual q food ration acquired from Green-elf loot; 2 by previous count. T28035 food ration eaten only after Hungry, one remains.; T28389 acquired additional food ration q, currently two expected; verify actual i.; actual 4 rations stacked and stowed to reduce injury encumbrance; retrieve when Hungry or before endgame.; T28490 one ration retrieved by exact quantity 1 and eaten T28494 Hungry; three remain bag."
     },
     {
       "letter": "w",
@@ -2110,7 +2111,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "Actual selective pickup from storm giant loot x19,12 T28404; charges/Buc unknown. Can target self on tele-enabled levels; preserve for urgent escapes, 1% cursed explosion risk if cursed."
+      "notes": "Actual selective pickup from storm giant loot x19,12 T28404; charges/Buc unknown. Can target self on tele-enabled levels; preserve for urgent escapes, 1% cursed explosion risk if cursed.; T28474 and T28494 two successful self-zaps with controlled targets 50,12 and36,4; exact remaining charges UNKNOWN."
     },
     {
       "letter": "h",
@@ -2926,7 +2927,8 @@
     "D46 T28301 crystal ball (Orb y originally 0:5) two failures Hallu/Blind cured immediately I unicorn horn, third succeeded using ^ trap detection, two charges estimated left. Legitimate map identifies D46 trap x4,4 rust;52,4 fire;16,6 fire;6,10 arrow;66,10 bear;38,11 squeaky;37,12 squeaky;38,12 magic portal (avoid);39,12 squeaky;38,13 squeaky;38,16 rust;64,16 trapdoor;22,18 trapdoor;30,18 statue;62,18 dart. NO Vibrating Square. Source dat/dungeon.def Gehennom (20,5) D30 entry means actual invocation D48–52 (bottom minus one), so earlier D46 objective was mistaken. D46 route from Orb53,4→54,4→54,6→52,6, unknown warning5 approached south, retreated via54,4→53,4; stashed b gold detection, e remove curse, K teleport, z brown potion; known fire trap52,4 FR 'You are uninjured', Book glowed but remained intact; crossed west via51,4→50,5→50,6→49,6 bone devil killed→48,6→48,4→46,4→46,9→45,10→44,11→44,13→45,14→48,14 dead end. Retrieved e,K; b,z remain bag. K consumed T28331 for controlled local teleport to safe mapped 62,8 after telepathy check. Southeast path62,8→63,8→64,9→64,12→65,12→66,13→66,14→65,14→64,15→64,16 known trapdoor, actual D47 x36,16 T28344 HP187. Source fall_through refuses Sanctum before invocation; descent intentional because D46 maze native down still unknown and avoids mind flayer and warning5.",
     "D47 trapdoor arrival36,16→37,16→38,17→38,20→39,20→40,20 native DOWN found and colon verified T28349. D48 native UP9,6 T28350, stethoscope east leocrotta34/34 AC4, killed one hit. Master lich teleported adjacent west, cold touch resisted, then east during combat; killed exact 'You destroy the master lich! The master lich’s body crumbles into dust' T28352, HP187 intact. Elf-lord farlook x11,6 (distance2), not attacked. Warning5 west x5,4 and south x8,11 unknown. Native UP9,6 colon exact, S/y native save verified original EU Ensslin launcher r [nh367-hdf] T28352. No actual VS found yet; D48 minimum possible invocation depth. D47 up still not mapped; D47 native down40,20 and D48 up9,6 known.",
     "D48 from UP9,6→10,6 potion healing b acquired after shapechanger elf-lord killed; mastodon129 HP slowed with k then killed (HP min160, recovered187). x11,6→12,5→13,4→26,4→26,6→27,6→28,7→28,9→27,10 bypass boulder28,10, spontaneous controlled tele28,4 T28376. x29,4→30,5→30,6 dead end, back31,4 defeated succubus, x32,4 dead end scroll create monster left. Giant mummy killed29,4. Back28,5→28,9→27,10→26,9→25,8→24,8 ration q actual→18,8→18,7→17,6→16,7→16,10→20,11. Blindfold scan confirmed storm giant group x12,8/x13,10/south; isolated one giant HP87 at19,12 killed, picked c teleport wand T28404. x19,12→14,12→14,11→13,10; giant group and boulder volleys west, retreated to14,12 and spontaneous TC exact mapped wand24,12 T28410: h cancellation acquired. Clairvoyance still mapping intermittently (Escape exits map browse mode). Current x24,12 dry HP187 and no adjacent foe; south x24,13→24,14→24,15→24,16 while east wall separates threats. D48 native down or Vibrating Square not yet observed.",
-    "D48 from24,12→24,17→25,18→27,18→28,17→28,16→26,15 pushed boulder26,14 north one; rust monster28,13 and disenchanter29,20 via blindfold farlook. Avoided with controlled Ctrl+t dry mapped34,14 T28420 Pw31→1. D48 SECOND fake Wizard-type moat observed x35–41 y13–15; stayed dry, no portal/travel to moat. 34,14→34,16→38,16→38,17→40,18 dead end→38,17→39,16→45,16→46,17→46,18→52,18→52,20 dead end→51,18→48,17→48,16 dead end→47,18→46,17→45,16 carnivorous ape west and confirmed disenchanter SW (105 HP AC-10). h cancellation SW zapped; no actual cancellation feedback captured before spontaneous TC, so monster cancellation NOT confirmed, did not melee. T28441 spontaneous tele to mapped dry56,14 escaped both. 56,14→56,16→55,16→54,17→54,19→55,20→58,20 killed Elvenking north, FA resisted paralysis potion, x58,19 loot pick-axe z & 2 food rations; z stowed, burden removed. Route58,19→58,18→58,16→60,16→60,14→62,14→62,12 push boulder north twice→62,11→63,10 bypass→66,10→66,12→70,12 triggered land mine T28464 & pit, HP182 and wounded leg Dx16/Burdened. Individually verified escape T28467–68 to70,13 HP187. Food q4, T jumping, R waterwalking and Q oilskin stowed individually (only these items), exact status no encumbrance T28470. Need retrieve before water/jumps; no dangerous wands in bag. Current 70,13 dry; x70,14/x71,14 observed floor. No down or VS found; D48 map extends most east and south but unexplored north-east; actual invocation still unknown, likely deeper because fakewiz special geometry."
+    "D48 from24,12→24,17→25,18→27,18→28,17→28,16→26,15 pushed boulder26,14 north one; rust monster28,13 and disenchanter29,20 via blindfold farlook. Avoided with controlled Ctrl+t dry mapped34,14 T28420 Pw31→1. D48 SECOND fake Wizard-type moat observed x35–41 y13–15; stayed dry, no portal/travel to moat. 34,14→34,16→38,16→38,17→40,18 dead end→38,17→39,16→45,16→46,17→46,18→52,18→52,20 dead end→51,18→48,17→48,16 dead end→47,18→46,17→45,16 carnivorous ape west and confirmed disenchanter SW (105 HP AC-10). h cancellation SW zapped; no actual cancellation feedback captured before spontaneous TC, so monster cancellation NOT confirmed, did not melee. T28441 spontaneous tele to mapped dry56,14 escaped both. 56,14→56,16→55,16→54,17→54,19→55,20→58,20 killed Elvenking north, FA resisted paralysis potion, x58,19 loot pick-axe z & 2 food rations; z stowed, burden removed. Route58,19→58,18→58,16→60,16→60,14→62,14→62,12 push boulder north twice→62,11→63,10 bypass→66,10→66,12→70,12 triggered land mine T28464 & pit, HP182 and wounded leg Dx16/Burdened. Individually verified escape T28467–68 to70,13 HP187. Food q4, T jumping, R waterwalking and Q oilskin stowed individually (only these items), exact status no encumbrance T28470. Need retrieve before water/jumps; no dangerous wands in bag. Current 70,13 dry; x70,14/x71,14 observed floor. No down or VS found; D48 map extends most east and south but unexplored north-east; actual invocation still unknown, likely deeper because fakewiz special geometry.",
+    "D48 continued 70,13→71,14→72,14→72,12→74,12 dead end (pit70,12 avoid). c teleport wand used self T28474 exact target mapped dry50,12, full HP. 50,12→50,10→48,10→48,13→47,14→45,14→44,13→45,12→46,12 dead end, back44,13→43,13→42,12→42,11→42,10 revealed kraken west41,10, immediate retreat north42,9→42,8, west to34,8 dry. No contact with water or drowning. Hungry T28488; at safe dry34,8 retrieved a single ration from four in bag via 1+a; temporarily Burdened, consumed q T28494, no hunger/status and unencumbered. c teleport wand second self-zap T28494 exact safe36,4. Rust monster, energy vortex, Xan and gremlin eliminated with individually verified hits; gremlin took no significant HP and no observed intrinsic loss (reverify if needed). Xan scratches boot, Dx16 unchanged. 36,4→39,4 dead end→37,4→36,5→37,6→46,6→46,8. Current x46,8 HP187 no burden, no adjacent foes, distant warning4 x42/43,10 near moat. D48 explored large lower, east, central and partial north areas but native down or actual VS still not found. D48 moat fakewiz geometry likely implies deeper actual invocation. Next explored/seen north corridor x42–52 y4, x48,6 etc accessible with bounded controlled level teleport if Orb available, or safe mapping. Last Orb levelport success T28297 (214 turns ago), no failure since. Prefer ready Orb levelport target positive high depth 52–53, source get_level caps uninvoked bottom to invocation; must verify exact teleport.c behavior before use; preserve all three artifacts."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3181,7 +3183,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "Continue D48 east border from70,13, beware known pit70,12, retain Y/Z, avoid disenchanters, watch wounded-leg recovery/Dex. Locate native downs or legitimate trapdoor; do not assume there is a VS on this level. Pickaxe and 4 food rations secured in bag; Q/R/T stowed, retrieve before hazards. c teleport, h cancellation (charge spent once, effectiveness unconfirmed), b healing open.",
+  "next_action": "Resume original EU save D48 x46,8 T28511. Verify actual CI and live. Reassess source-verified Orb levelport high positive depth (cannot enter uninvoked Sanctum; cap to invocation, verify source), last success T28297 214 turns ago; may be eligible, avoid repeated cooldown failures. Otherwise explore remaining northern corridor and verify native descent. D48 has huge maze with no VS yet; avoid moat, known pit70,12 and disenchanters. Keep bagged water kit/food/pickaxe accessible before relevant transitions. All artifacts still unlit/noncursed. Scheduled save, automation remains authorized.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8547,6 +8549,12 @@
       "observed_at": "2026-12-27T11:20:51.187Z",
       "turn": 28470,
       "summary": "Actual z pickaxe and q4 rations secured in blessed bag after Elvenking kill. Land mine T28464, pit escape verified, recovered full HP187, unencumbered restored by stowing Q/R/T/q. Dex16 (wounded legs inferred), AC-13 Pw8, no other status. D48 x70,13."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T11:27:35.620Z",
+      "turn": 28511,
+      "summary": "D48 x46,8 HP187/187 Pw11/33 AC-13 XL15 XP186100, normal hunger unencumbered Dx16. Actual inventory verifies Book uncursed, P7 unlit, Bell0:3, Orb0:2, new healing/teleport/cancellation/pickaxe resources. Native S/y verified same EU Ensslin r [nh367-hdf] launcher."
     }
   ],
   "model_metadata": {
