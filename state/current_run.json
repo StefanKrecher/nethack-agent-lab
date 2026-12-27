@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1998,
+  "sequence": 1999,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T13:37:28.159Z",
-  "checkpointed_at": "2026-12-27T13:37:28.159Z",
-  "base_revision": "39cbd1c8f7f955f5d3deb5f363349a3ce6577f4d",
+  "observed_at": "2026-12-27T13:44:32.970Z",
+  "checkpointed_at": "2026-12-27T13:44:32.970Z",
+  "base_revision": "d96372055a331518ff766b512eb4ac0e4ae5ae2b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 50,
     "max_dungeon_level": 50,
-    "turn": 29154,
+    "turn": 29191,
     "x": 20,
-    "y": 19
+    "y": 9
   },
   "stats": {
-    "hp": 126,
+    "hp": 163,
     "hp_max": 187,
-    "power": 17,
+    "power": 21,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 201981
+    "experience_points": 204500
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -134,7 +134,8 @@
     "T28993 actual exact one food ration consumed Hungry→normal, HP187; count 3 rations remain protected bag. e digging wand one verified horizontal charge used T28998 to open37,10, charge count otherwise unknown. Wizard absent in immediate area, last killed T28765. 3 invocation artifacts stable T28988.",
     "G0/G2/G6/G7 ritual preflight PASS at T29038: actual dry VS14,16 no adjacent warning/monster, HP187, no Blind/Conf/Stun/Hallu, all artifact BUC verified. Source NetHack3.6.7 src/apply.c use_candelabrum and use_bell, src/spell.c deadbook + objects.c zero delay Book: apply P on exact VS yields 7 candles glow strangely, apply N shrill sound marks age, immediately read f (moves-age<5). Verify each output, stop if artifact cursed or monster/status/prompt. mkinvokearea in src/mklev.c creates center downstairs, fire trap ring1, dry rings2/3 and6, water moat4/5. Native up32,10 outside altered area. After invocation do NOT enter Sanctum until verified actual layout and safe return plan, HP/BUC. Simulated from actual clean terrain and source transformation gave passable 22-step route center14,16→15,16(FIRE),16,15→17,14→18,13(moat),19,12(moat),20,11(dry)→21,10→23,10→24,9→25,8→26,9→27,10→28,9→29,8→30,8→31,8→32,8(known FIRE)→33,8→34,9→33,10→32,10 native up. Recheck actual map after ritual; boulder at28,8 avoid. For moat C lev worn while preserving Y free action, replace Z only briefly or retrieve blessed R waterwalking backup; verify ground before upstairs. Keep healing/scrolls protected for fire traps; retrieve healing when no imminent fire. Controlled local teleport Amulet has 1/3 disorientation fail (source teleport.c scrolltele), never rely solely on it. D50 Sanctum noteleport/hardfloor/nommap, non-diggable walls (dat/gehennom.des); native up right, top temple left, source secret-door route and fire perimeter, priest must be defeated and genuine Amulet picked; do not eat corpses. Before Sanctum reverify exit and kit; return through known native stairs with map checks, earlier D48/D47 gaps to map as required. Endgame: Plane Earth retrieve pickaxe (check cursed risk) and use confirmed digging wand horizontally, portal randomly outside starting lower-right region; amulet worn for periodic hot/warm signals per wizard.c, use terrain search; Air requires C lev, prioritize east portal x57–78 and avoid air elementals; Fire FR protected, safe dry/lev route, portal random outside start; Water bubble movement, verify actual positions; Astral identify correct lawful high altar via actual priest/altar, conflict if situational and keep FA, manage Riders without unnecessary fight, only offer genuine Amulet. Need source check specific next phase; no claim of guaranteed success. Three protected rations, healing b in bag, Excal, MR/reflection, FA, unchanging, lizards, unicorn horn, speed. No direct life saving. Current plan adequate to perform ritual without yet descending; all actions individually verified.",
     "G6/G7 ritual successful verified all 3 artifacts, exact staircase. Candelabrum snuffed preserving remaining fuel. No status or damage. b healing protected in bag, retrieve before Sanctum if safe; keep protected before temperature hazards. Bell charge used once T29039 (live count to verify). New broad moat requires levitation/water walking if physical return.",
-    "T29042 actual accessible b potion healing again; 3 food rations protected. D50 up staircase exact x65,17. Full HP and kit at arrival. No changes to artifact BUC since T29041."
+    "T29042 actual accessible b potion healing again; 3 food rations protected. D50 up staircase exact x65,17. Full HP and kit at arrival. No changes to artifact BUC since T29041.",
+    "Genuine Amulet of Yendor in possession from Sanctum high priestess; mission now return journey, not completed."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
@@ -1980,7 +1981,7 @@
       "quantity": 1,
       "charges": null,
       "wear": "carried, not used",
-      "notes": "T26463 exact pickup x73,15. No prior appearance identification. Safe testing only after BUC/effect assessment. T26494 controlled dust engraving from D44 stair full HP/no nearby threat; exact 'The bugs on the floor slow down!' unique WAN_SLOW_MONSTER per 3.6.7 engrave.c. One charge used, remaining/Buc unknown. Do not rely without assessment. One additional zap east T27632 toward marilith; actual slow effect not confirmed."
+      "notes": "T26463 exact pickup x73,15. No prior appearance identification. Safe testing only after BUC/effect assessment. T26494 controlled dust engraving from D44 stair full HP/no nearby threat; exact 'The bugs on the floor slow down!' unique WAN_SLOW_MONSTER per 3.6.7 engrave.c. One charge used, remaining/Buc unknown. Do not rely without assessment. One additional zap east T27632 toward marilith; actual slow effect not confirmed. T29187 one zap at high priestess from range3; effect unconfirmed, remaining unknown."
     },
     {
       "letter": "A",
@@ -2111,7 +2112,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "Actual T28357 selective pickup from leocrotta/lich pile x10,6; reserve for emergencies, BUC unverified.; stowed T29004 to protect from fire traps and cold, retrieve at safe dry moment before dangerous combat.; T29042 exact b withdrawn ahead of Sanctum descent. T29128 exact stored before fire perimeter, recheck letters on safe dry retrieval; both protected. T29152 exact b withdrawn after retreat from fire."
+      "notes": "Actual T28357 selective pickup from leocrotta/lich pile x10,6; reserve for emergencies, BUC unverified.; stowed T29004 to protect from fire traps and cold, retrieve at safe dry moment before dangerous combat.; T29042 exact b withdrawn ahead of Sanctum descent. T29128 exact stored before fire perimeter, recheck letters on safe dry retrieval; both protected. T29152 exact b withdrawn after retreat from fire. T29182/29186 safely stowed before and retrieved after crossing fire trap. Exact i T29191 remains."
     },
     {
       "letter": "c",
@@ -2152,6 +2153,14 @@
       "buc": "unknown",
       "wear": "destroyed by fire trap T29135",
       "notes": "Actual selective pickup T29089 from open door48,14. Source all BUC heal; prioritize survival. Distinct from previously consumed Q. T29128 exact stored before fire perimeter, recheck letters on safe dry retrieval; both protected. T29135 actual q boiled/exploded; error: retrieved before crossing predictable fire."
+    },
+    {
+      "letter": "q",
+      "identity": "Amulet of Yendor",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag, not worn",
+      "notes": "T29190 killed high priestess of Moloch, T29191 went to her actual death square20,9, pickup menu a the Amulet of Yendor, selected only that, actual q the Amulet of Yendor and i inventory confirms. Genuine source-guaranteed acquisition. Never offer false amulet or discard. Keep g unchanging until needed for portal heat; X reflection remains."
     }
   ],
   "identified_items": [
@@ -2968,7 +2977,8 @@
     "G7 Sanctum entry PASS: D49 exact new stairs down14,16, safe center, retrieved b potion healing from protected bag T29042 (unknown BUC, confirmed identity and carried), U MR/X reflection/Y FA/Z TC/g unchanging, Excal+6/O very fast/L MC3, known fire/cold/shock/poison resistances, no statuses, 3 rations. Source dat/gehennom.des Sanctum noteleport,hardfloor,nommap, NON_DIGGABLE, temple left, native up source63,15. Actual > descended, D50 x65,17 HP187/187 Pw8 AC−13 at verified stair up (colon exact), map shows B at63,18 distance2 and distant warning1 x62,11. Source coordinate offset +2,+2 verified by actual up. No Amulet yet. Do not rely on local tele/dig for escape; use up65,17 and mapped route. Plan expected route (source general layout, verify actual) from rightmost lower room north via x65,14 secret doors through east chambers toward central corridors and left temple; inspect each observed tile, search walls only on source-backed secret-door candidate. Need high priest at temple altar source18,8→actual20,10. Fire ring source x13/23 and y5/12 plus random hazards. Shield reflection and MR, avoid item damage and no eating corpses.",
     "Sanctum passage from native up65,17 opened source-aligned doors66,14,63,12,56,14; through 53,16→50,17→49,16→48,15→48,14 open door with large mob of undead/demons north. Retreat to49,16 after killing pit fiend (grab ended); safe eastern return as explored. T29098 ring conflict worn left, free action right, TC carried.",
     "Sanctum 50 progress: from49,16→48,15→48,14→48,13→47,12→46,11→45,10→44,9→43,8→42,8 open door→41,8→40,8→39,8→38,8→37,8→37,9 newly revealed/open secret door→37,10→36,10→35,10→34,10→33,10→32,10→31,9→30,9→29,9→28,9→27,9→26,9. Many monsters fought each other via conflict, HP stayed>=171 before full recovery. x35,10 fire trap confirmed; avoid via adjacent dry floor if possible. Bell N one charge used from26,9 revealed east fire traps. Both b healing and q extra healing stowed T29128 before entering fire perimeter. East wall x24 y9-12 stethoscope negative; traversed 25,9→25,10→25,11→25,12→25,13→24,14→23,14→22,14. Found secret door x21,13, opened north from x21,14 T29134. Retreat to dry x21,15 and native save. & at x21,13 open door two tiles north at last observation; high priest not seen or killed. Source temple altar x20,10. Return route known via southern fire ring to eastern approach and native upstairs65,17.",
-    "T29135 q extra healing mistakenly retrieved before crossing fire, destroyed at x21,14 (b healing remained protected). Barbed devil killed T29138, entered door21,13. T29138 stethoscope high priestess at21,12 lvl30 HP145 AC1, hostile explicitly. Camera flash T29139 blinded/fled, then priest stayed adjacent, her wand lightning plus divine lightning reflected but Blind. Horn cures T29140 and T29148; lightning can reblind. T29142 steth actual priest HP75/145 blind/scared, after more attack player HP117; retreated south to21,14 then cleared soldier ant and moved21,15→21,16→21,18→20,19 safe dry. Encounter loss min112/187. Horned devil nearby warning east, no adjacent monster at CP. b healing withdrawn, p ring regen worn left, conflict removed; Y FA right. Priest last known in temple, uncertain current HP. Need restore HP before next engagement, keep last healing out of fire."
+    "T29135 q extra healing mistakenly retrieved before crossing fire, destroyed at x21,14 (b healing remained protected). Barbed devil killed T29138, entered door21,13. T29138 stethoscope high priestess at21,12 lvl30 HP145 AC1, hostile explicitly. Camera flash T29139 blinded/fled, then priest stayed adjacent, her wand lightning plus divine lightning reflected but Blind. Horn cures T29140 and T29148; lightning can reblind. T29142 steth actual priest HP75/145 blind/scared, after more attack player HP117; retreated south to21,14 then cleared soldier ant and moved21,15→21,16→21,18→20,19 safe dry. Encounter loss min112/187. Horned devil nearby warning east, no adjacent monster at CP. b healing withdrawn, p ring regen worn left, conflict removed; Y FA right. Priest last known in temple, uncertain current HP. Need restore HP before next engagement, keep last healing out of fire.",
+    "Sanctum High Temple entered again after full HP recovery. Regenerated in x20,19 safe niche with p ring, no eating corpses, killed advancing insects/stalker/wraith/horned devil/nurse. Avoid anti-magic field x22,19 and sleeping gas trap in temple. T29182 b stowed; crossed fire21,14 T29185 without loss; dry entrance21,13 then b retrieved T29186. k slow monster fired once north at high priest x21,9, effect not confirmed. T29188 steth high priestess at20,9 HP66/145, blind. Three checked Excalibur hits (T29188–90) killed high priestess, HP162/187. T29191 selective pickup exact q - the Amulet of Yendor; inventory independently confirms q the Amulet of Yendor. All gear intact, one camera charge exact, N Bell0:1, bag 43, b potion healing open. Native up65,17; route documented. Temple door21,13, fire21,14. Preserve actual Amulet in open carry, do not eat corpses. Need traverse upward and all four planes; correct high altar lawful."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3223,7 +3233,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "Recover full HP in safe area with regen ring (guarded checks), prepare food if hungry, kill pursuing devils if required. Do not remove free action. Priest has dangerous mace/kick/clerical spells, lightning can blind despite reflection. Consider alternatives (slow wand if MR permits, extra AC ring S, avoid conflict when fighting one-on-one; analyze actual high priest retaliation and MR). Never cross fire with open last potion; stash before ring, only retrieve after reaching verified safe dry doorway. High priest HP75 prior to last strike, current unknown. Amulet not acquired.",
+  "next_action": "Begin ascension run. Heal while safe, stash b before temple fire ring, traverse opened entrance21,13→21,14 fire→dry east route around temple, back via actual source-aligned known route to native up65,17. Restore teleport control after leaving no-teleport Sanctum, use levitation on dry before D49 moat. Food ration only on Hungry (no corpses); no purposeless combat. Need precise portal and Astral plans. No ascension yet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8727,6 +8737,12 @@
       "observed_at": "2026-12-27T13:37:28.159Z",
       "turn": 29154,
       "summary": "High priestess encountered, camera blind/scared verified, suffered heavy double attacks; withdrew alive at safe x20,19 HP126. Extra healing destroyed by predictable fire; b healing preserved, now open. Regen left and FA right. No Amulet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T13:44:32.970Z",
+      "turn": 29191,
+      "summary": "High priestess killed T29190, actual named Amulet of Yendor selected and obtained T29191, independent inventory q verified. D50 x20,9 HP163/187 AC−13, no adverse status. Return run begins."
     }
   ],
   "model_metadata": {
