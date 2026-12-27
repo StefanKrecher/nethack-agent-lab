@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1917,
+  "sequence": 1918,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T05:41:40.531Z",
-  "checkpointed_at": "2026-12-27T05:41:40.531Z",
-  "base_revision": "b3a942da3aafbe6554f032f7d3f9a6070d0279ee",
+  "observed_at": "2026-12-27T05:44:53.211Z",
+  "checkpointed_at": "2026-12-27T05:44:53.211Z",
+  "base_revision": "1acae78fc07ad026af7ac40ed626de1a850dd1d6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,18 +20,18 @@
     "branch": "Gehennom D44 (maze, exact subtype not identified)",
     "dungeon_level": 44,
     "max_dungeon_level": 44,
-    "turn": 26666,
-    "x": 15,
-    "y": 5
+    "turn": 26735,
+    "x": 38,
+    "y": 18
   },
   "stats": {
     "hp": 179,
     "hp_max": 179,
-    "power": 11,
+    "power": 15,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
-    "hunger": "normal",
+    "hunger": "satiated",
     "encumbrance": "unencumbered",
     "gold": 3084,
     "wisdom": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 136023
+    "experience_points": 136713
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -111,7 +111,8 @@
     "D34 local teleport allowed: two actual successful controlled intrinsic relocations with Z worn T23019/T23063. Does not certify teleport in subsequent levels or carrying Amulet.",
     "T23765 C uncursed levitation worn left, exact float message and Lev observed through T23768. Z teleport control right, n conflict and Y free action carried OFF. GDSM MR/dual reflection/Excal+6/O very fast/PR/FR/CR/Orb half dmg unchanged as last observed. No shock/sleep/disint confirmed.",
     "T23769 C levitation LEFT and Y free action RIGHT, Z TC carried off. D36 Juiblex level source official 3.6.7 dat/gehennom.des FLAGS:noteleport,shortsighted, so no local wand/intrinsic teleport reliance. Source generic down stair placement left region x1–11 and up right x69–79, actual exact down unknown; native return route priority.",
-    "T23822 actual C removed safely on verified staircase D36 x1,19, Lev absent; Z teleport control LEFT and Y free action RIGHT. C and n carried off. All prior main kit and HP intact."
+    "T23822 actual C removed safely on verified staircase D36 x1,19, Lev absent; Z teleport control LEFT and Y free action RIGHT. C and n carried off. All prior main kit and HP intact.",
+    "MAJOR T26735 fresh blue dragon corpse eaten on D44 x38,18, exact 'Your health currently feels amplified!' Official 3.6.7 src/eat.c SHOCK_RES sets HShock_resistance |= FROMOUTSIDE. Intrinsic shock resistance now confirmed, r ring not needed for HP resistance; not protection against item destruction or blindness. Z TC and Y FA still worn, C Lev/n Conflict/s Blindfold off."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
@@ -2716,7 +2717,8 @@
     "D43 safe on down65,19 after retreat, natural recovery T26508–17 from169 to179, no adjacent foes, Deaf cleared. Native > restored D44 up67,18 T26518 full HP with n conflict/Y FA already active. Elvenking wounded by controlled blows and conflict; fire giant killed by Aleax, fire elemental kills Elvenking and ochre jelly; lich relocated invisible68,17, two Excal strikes at return stair, temporary HP162. **T26520 H stethoscope NE exact arch-lich Level28 HP40(143) AC−6 invisible**, free observation; then two more Excal strikes as lich shifts to68,18 and summons owlbear. **T26521 'You destroy the invisible arch-lich! ... body crumbles into dust'**, wand glyph dropped x68,18 (not picked). Owlbear one-hit killed T26522, Aleax three strikes killed T26525. HP min161 during fight, no debilitating status or confirmed item curse (curses pointed but no aura; recheck inventory as needed). Fire elemental and invisible stalker remain at66,17/68,17 last seen, not killed. **Sudden actual displacement T26525 to54,15** from67,18, no explicit message (likely intrinsic teleport; exact cause unconfirmed). Actual map fresh: x54,15 HP162/179 Pw32/32 AC-13 XL14/133821, n conflict and Y FA, C/Z/s off. D44 local teleport occurred, do not assume same as D43 no tele; future TC Z useful to prevent uncontrolled arrival if safe. New x54,15 has # east55,15 and south54/55,16, * at54,14, warning2 x52,16 and4 x52,18, N x59,17 remotely. No adjacent visible foes. Original native up67,18 remains known but route between current and eastern mapped area unresolved. Need regain full HP and map safe route; use conflict with group, consider Z on safe dry if intrinsic teleport is major hazard, avoid unknown threats. G no death on lich; arch lich actual destroyed.",
     "D44 T26525–26539: after spontaneous displacement x54,15, moved x55,15, HP165, no adjacent initially; removed n and wore Z TC left, Y FA right preserved. Red naga x56,15 identified and killed in two Excal strikes at x55,15, no HP harm. North corridor x55,14→55,6. **Anti-magic field x55,10** hidden triggered 'You feel sluggish' T26532, no HP/Pw change, exact farlook from55,9 verified. Need avoid field; speed not independently re-audited, O prior confirmed worn. T26534 spontaneous explicit 'Where do you want to be teleported?' with Z; cursor moved verified from55,6 to62,16 (known corridor), . actual successful controlled teleport. Thus D44 local tele works; active Z prevents blind spontaneous displacement. On arrival fire elemental east63,16 and invisible stalker south62,17; isolated strikes killed fire elemental and invisible stalker (3 actual total), full recovery HP179. Route62,16→63,16→64,16→65,16→66,17 (Elvenking gear only, no corpse; cursed broadsword left)→67,18 native up. No adjacent foe or current warning on final screen. Wand dropped at68,18 still unrecovered; arch lich was seen zapping create monster so may be that wand, verify farlook; no blind use. Exact native S/y T26539 EU Ensslin launcher r [nh367-hdf] same save, no owner pause. Current Z TC left, Y right, C/n/s OFF. Current D44 up area cleared of prior summoned crowd: arch lich, Aleax, fire giant, Elvenking, jelly, owl, fire elemental, invisible stalker destroyed; no assumption entire level clear. D44 north route x55,6 reached but connection from eastern corridor not charted; avoid55,10 trap. Begin fresh safe exploration, perhaps TC on to preserve return given uncontrolled teleport proven. D43 Orcus alive/relocated, native down exact65,19 and return route documented.",
     "D44 T26539–83: original save resumed exactly. Wand68,18 farlook confirms create monster, left. From up67,18→68,18→69,18→70,18→71,17→71,4 with side trip72,4 (east/north dead end). **Sleeping gas trap71,18**, rolling boulder traps70,5 and70,10, avoid; boulder70,4 left. Safe return71,17→70,18 to69,18→68,17→68,16→62,16 via y16, avoiding boulder67,17. T26564 normal ^T with intrinsic teleport and XL14, source teleport.c dotele(), 30Pw and100 nutrition; actual Pw32→2, controlled target known55,6, successful T26565; normal hunger. North from55,6→55,4→west along y4 to46,4. Magic whistle47,4 left. Telepathy T26569 H/i/z/:/s/T/x/d in west region, H also far west; s removed T26570. Xan at46,5 killed two hits, hell hound breath reflected, hell hound L18 HP92 max stethoscope HP2 after4 blows; final kill T26576, HP min169. Safe retreat east along y5 and full recovery. Current alternate route51,5→50,6→49,6→48,7→48,8→48,9→48,10→47,10→46,10. West warnings x43–44 around y9/10; no visible adjacent foe. West passage unresolved, no down/portal yet. Very-fast repeated turns observed, boots remained effective despite prior sluggish message.",
-    "D44 T26583–26666: x dig west from46,10 actual new stone opening45,10 T26584. Quasit, zruty, normal troll, giant spider, giant ant, hill giant, xorn killed at chokepoint, HP min169 and full recovery. T26595 confirmed fresh troll corpse x45,10 begun eating, immediately interrupted by xorn phase out of rock; xorn killed 3 hits; T26605 resumed exact partly eaten troll and finished (version source 350 nutrition, no poison, no cannibalism; prevents revival). Food q2/b1 still verified. West mapped via 45,10→44,9→43,8→43,4→38,4→38,14→26,14→26,12→34,12→35,10→35,4→30,4→30,10→22,10→22,8→28,8→27,4→14,4→15,5. Rust trap27,10 triggered, AC unchanged exact farlook; web24,4 torn by strength. Spontaneous TC T26632 selected33,12; T26647 selected26,10, both actual safe. Blindfold scan storm giant20,16 exact, currently remote, storm giant not killed. T26666 picked known A magic mapping at15,5; safely read after source review, actual complete terrain coalesced, no confusion. **Native down48,15 farlook exact staircase down; up67,18 known.** Full mapped D44 (coordinates preserve leading spaces, y4–18 only):\n4:   ########### ############### ####### ####### #(########*#### ########0##\n5:   ########### #@###00######## ####### ##$#### ############### ########^#*\n6:   ########### ############### ####### ####### #####$######### ###########\n7:       ### ### ### ###     ### ### ### ### ### ###     ### ### ###     ###\n8:   ####### ### ### ### ########### ### ### #%# ####### ### ### ####### ###\n9:   ####### ### ### ### ########### ### ### ##% ####### ### ### ####### ###\n10:   ####### ### ### ### #####^##### $## ### ##%%####### #^* ### ####### ^##\n11:   ###         ### ###             ### ###         ### ### ###     ### ###\n12:   ############### ####### ############### ####### ### ### ########### ###\n13:   ############### ####### ##########$#### ####### ### ### ########### $##\n14:   ############### ####### ############### ####### ### *## ########### ###\n15:   ###                 ###                 ### ##> ### ##%             ###\n16:   ################### ####################### ####### ####### ###########\n17:   ################### ####################### ####### ####### %#%#[0%####\n18:   ################### ####################### ####### ####### ####)</##^#\nMap shown full terrain, not proof trap/monster absence. Known trap coordinates and prior observed route preserved. Need actual route to down."
+    "D44 T26583–26666: x dig west from46,10 actual new stone opening45,10 T26584. Quasit, zruty, normal troll, giant spider, giant ant, hill giant, xorn killed at chokepoint, HP min169 and full recovery. T26595 confirmed fresh troll corpse x45,10 begun eating, immediately interrupted by xorn phase out of rock; xorn killed 3 hits; T26605 resumed exact partly eaten troll and finished (version source 350 nutrition, no poison, no cannibalism; prevents revival). Food q2/b1 still verified. West mapped via 45,10→44,9→43,8→43,4→38,4→38,14→26,14→26,12→34,12→35,10→35,4→30,4→30,10→22,10→22,8→28,8→27,4→14,4→15,5. Rust trap27,10 triggered, AC unchanged exact farlook; web24,4 torn by strength. Spontaneous TC T26632 selected33,12; T26647 selected26,10, both actual safe. Blindfold scan storm giant20,16 exact, currently remote, storm giant not killed. T26666 picked known A magic mapping at15,5; safely read after source review, actual complete terrain coalesced, no confusion. **Native down48,15 farlook exact staircase down; up67,18 known.** Full mapped D44 (coordinates preserve leading spaces, y4–18 only):\n4:   ########### ############### ####### ####### #(########*#### ########0##\n5:   ########### #@###00######## ####### ##$#### ############### ########^#*\n6:   ########### ############### ####### ####### #####$######### ###########\n7:       ### ### ### ###     ### ### ### ### ### ###     ### ### ###     ###\n8:   ####### ### ### ### ########### ### ### #%# ####### ### ### ####### ###\n9:   ####### ### ### ### ########### ### ### ##% ####### ### ### ####### ###\n10:   ####### ### ### ### #####^##### $## ### ##%%####### #^* ### ####### ^##\n11:   ###         ### ###             ### ###         ### ### ###     ### ###\n12:   ############### ####### ############### ####### ### ### ########### ###\n13:   ############### ####### ##########$#### ####### ### ### ########### $##\n14:   ############### ####### ############### ####### ### *## ########### ###\n15:   ###                 ###                 ### ##> ### ##%             ###\n16:   ################### ####################### ####### ####### ###########\n17:   ################### ####################### ####### ####### %#%#[0%####\n18:   ################### ####################### ####### ####### ####)</##^#\nMap shown full terrain, not proof trap/monster absence. Known trap coordinates and prior observed route preserved. Need actual route to down.",
+    "D44 T26666–26735: followed mapped route15,5→16,6→17,5→18,6→18,7→18,9→19,10→20,11→21,12→23,12→24,13→24,15→25,16→26,17→27,18→35,18. New boulder17,6 avoided, tool20,13 farlook key left. Storm giant remote19,17 avoided. New warning5 x39,18: telepathy identifies blue dragon; removed s, at36,18 lightning missed but flash Blind, one I unicorn horn cured. Six controlled Excal hits with stethoscope actual Lv20 HP66/132 then17/132; minimum HP157, actual blue dragon killed T26685 at38,18. On fresh corpse at T26686 normal hunger and HP162, no visible nearby enemy, source verifies blue dragon 1500 nutrition MR_ELEC convey; started fresh meal not satiated (eat.c canchoke=false when not satiated), interrupted by spontaneous TC prompt T26718. Selected SAME safe tile38,18, exact verified successful, meal continued without new meal start. T26735 exact finished, 'Your health currently feels amplified!' permanent intrinsic shock resistance as source eat.c. HP179/179 Pw15/32, Satiated. No additional food until no longer satiated. Warning1 x38,14 remote behind stone. Native down48,15 still goal."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2971,7 +2973,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "D44 full terrain now mapped, native down48,15 exact farlook; x15,5 full HP normal hunger and Pw11. Use mapped corridor BFS to down; storm giant last telepathy20,16, avoid or controlled fight only from safe terrain, no shock intrinsic. Known traps70,5/70,10 rolling boulder,71,18 sleep gas,55,10 anti-magic,27,10 rust; avoid all. Boulders19,5/20,5/70,4/67,17. Prefer direct east via y4 or y6, exact map in last summary. Z TC/Y FA maintained. Fresh A mapping consumed; x digging used 3 verified charges across prior levels, remaining unknown; F protected. Troll fully eaten safely 350 nutrition, no revive. Proceed to native down, verify both stairs and prepare future Wizard water crossing before hazardous level.",
+  "next_action": "D44 x38,18 T26735 full HP179/179 Pw15/32, now Satiated, permanent shock resistance gained; do not eat while satiated. Z TC/Y FA. Actual native down48,15, remaining route via x41,18→42,17→43,16→44,15→45,14→46,15→47,16→48,15; check map/traps and warnings each step. Warning1 x38,14 behind wall; storm giant last19,17 remote, not killed. D44 up67,18; map CP1917; record down and return route (may require alternative path around boulders or TC). Step to confirmed down only after fresh safety check. Prepare Wizard moat protection if applicable, no blind entry.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7989,6 +7991,12 @@
       "observed_at": "2026-12-27T05:41:40.531Z",
       "turn": 26666,
       "summary": "Full D44 mapping, native >48,15 exact farlook 'staircase down'. HP179/179 Pw11/32 AC-13 XL14 XP136023, no status, normal hunger."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T05:44:53.211Z",
+      "turn": 26735,
+      "summary": "Full HP, completed blue dragon meal after controlled same-tile teleport. Exact intrinsic message 'Your health currently feels amplified!', source confirms Shock resistance. Satiated, no other status, x38,18."
     }
   ],
   "model_metadata": {
