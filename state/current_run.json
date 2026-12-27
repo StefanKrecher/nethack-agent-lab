@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2031,
+  "sequence": 2032,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-27T16:57:52.419Z",
-  "checkpointed_at": "2026-12-27T16:57:52.419Z",
-  "base_revision": "d052f12f097a2f1b92259b218cd20f78de9c3389",
+  "status": "active",
+  "observed_at": "2026-12-27T17:00:08.864Z",
+  "checkpointed_at": "2026-12-27T17:00:08.864Z",
+  "base_revision": "1cee851670ee4fc720ad66c3545b949fd5441789",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -190,7 +190,7 @@
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Scheduled continuation, not a user pause: restore exact version and verify T846, HP25/26 AC0 position41,7. Evaluate nearby threats and pets, heal and reunite pets if feasible; consider food and D6 descent with clear retreat. Mines branch remains unfound D2–4.",
+  "next_action": "Correct number_pad option if necessary, check pets and retreat route at D5 native down stair; secure food and safely explore D6, backtrack for Mines where appropriate.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -294,6 +294,12 @@
       "observed_at": "2026-12-27T16:57:52.419Z",
       "turn": 846,
       "summary": "D5 native down x41,7 HP25/26 Pw2/2 AC0 XL2 gold26; both dogs visible; native save confirmed by Ensslin launcher r) Resume last save [nh367-hdf]."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T17:00:08.864Z",
+      "turn": 846,
+      "summary": "Authenticated Ensslin launcher resumed nh367-hdf; restored exact NetHack 3.6.7-1 D5 T846 HP25/26 AC0 XL2 pos41,7, matching native save."
     }
   ],
   "model_metadata": {
