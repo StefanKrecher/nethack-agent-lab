@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1981,
+  "sequence": 1982,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T12:01:49.757Z",
-  "checkpointed_at": "2026-12-27T12:01:49.757Z",
-  "base_revision": "96af38331eb10dccc4f9f7bce6897ea57f2ca284",
+  "observed_at": "2026-12-27T12:03:27.534Z",
+  "checkpointed_at": "2026-12-27T12:03:27.534Z",
+  "base_revision": "51f191718f4f9d5c026cc748d3c3837e894baa69",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gehennom",
     "dungeon_level": 49,
     "max_dungeon_level": 49,
-    "turn": 28699,
+    "turn": 28701,
     "x": 20,
     "y": 10
   },
@@ -125,7 +125,8 @@
     "T27826 exact dry kit restored, Y FA RIGHT and Z TC LEFT, O +2 speed boots very fast, L fireproof+2 protection MC3, Q/R/C carried off. GDSM MR/dual reflection/Excal+6/Orb retained. All 41 bag items and prior dry stash recovered except already shattered depleted G.",
     "T28352 exact full live inventory: Excal+6 blessed rustproof wielded, U uncursed greased GDSM, X blessed shield & o uncursed reflection amulet, L fireproof protection +2, O fireproof speed +2, Y free action RIGHT, Z TC LEFT. B gauntlets power cursed (observed change after lich magic) still worn and functioning St25; no need remove curse until critical. C/Q/R carried off. Book f uncursed, P uncursed 7 attached still unlit, N Bell0:3, y blessed Orb 0:2, e uncursed remove curse open. K consumed T28331; b gold detection and z unknown brown potion in bag, u blessed bag containing38. d and G lizards, I horn, l fire0:1, v camera0:2, A unknown zinc wand outside bag. No immediate curse to artifacts observed, reverify before ritual.",
     "T28511 actual i all: uncursed GDSM/U, L protection, O speed, Y right, Z left, X/o reflection, Excal +6 blessed rustproof. B cursed gloves functional. P uncursed 7 unlit, N0:3, Book f uncursed, Orb0:2, e uncursed remove curse, b healing, c teleport and h cancellation, A zinc outside bag, l fire0:1, d/G lizards and I horn. u blessed bag containing43 items; pickaxe, 3 rations, Q/R/T and blessed gold detection protected therein.",
-    "T28631 live i: g uncursed amulet unchanging worn, o reflection carried (X blessed shield reflection still worn); B cursed rusty gauntlets prevent swapping rings, St25. Excal+6, U GDSM MR, L fireproof protection +2, O fireproof speed +2, Y free action RIGHT, Z TC LEFT. All 3 artifacts: uncursed papyrus Book f, uncursed P7 unlit, Bell N0:3. y Orb0:0, b healing, c teleport wand used third observed self-zap T28632 (unknown charges), h cancellation and A zinc outside blessed bag u44; e remove curse and blessed gold detection protected in bag, 3 rations, pickaxe and alternate boots/cloak. I unicorn horn and d/G lizards open. Sleep gas at52,20 no lasting effects; avoid. Current HP187, Pw27, Dx17, no burden."
+    "T28631 live i: g uncursed amulet unchanging worn, o reflection carried (X blessed shield reflection still worn); B cursed rusty gauntlets prevent swapping rings, St25. Excal+6, U GDSM MR, L fireproof protection +2, O fireproof speed +2, Y free action RIGHT, Z TC LEFT. All 3 artifacts: uncursed papyrus Book f, uncursed P7 unlit, Bell N0:3. y Orb0:0, b healing, c teleport wand used third observed self-zap T28632 (unknown charges), h cancellation and A zinc outside blessed bag u44; e remove curse and blessed gold detection protected in bag, 3 rations, pickaxe and alternate boots/cloak. I unicorn horn and d/G lizards open. Sleep gas at52,20 no lasting effects; avoid. Current HP187, Pw27, Dx17, no burden.",
+    "T28700 bag extraction exact e uncursed scroll remove curse, T28701 read while clear-headed, source src/read.c SCR_REMOVE_CURSE uncursed affects worn items. Actual inventory B uncursed thoroughly rusty +0 gauntlets of power worn, St25; ring swap now possible. Remaining kit and 3 artifacts intact N0:3, P7 attached, f uncursed, y0:0, no spare known remove curse. Bag43; q gold detection protected inside."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
@@ -989,9 +990,9 @@
       "letter": "B",
       "identity": "thoroughly rusty gauntlets of power",
       "quantity": 1,
-      "buc": "cursed",
+      "buc": "uncursed",
       "wear": "worn",
-      "notes": "Bones fencing gloves, noncursed by blessed q; worn T15036 actual St25 and inventory exact gauntlets of power; protects hands and increases carrying capacity. Thorough rust negates base AC. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T17459 actual full inventory identify: thoroughly rusty gauntlets of power, uncursed, enchantment 0. Prior hypothesis superseded.; T28352 live inventory cursed, still effective St25.",
+      "notes": "Bones fencing gloves, noncursed by blessed q; worn T15036 actual St25 and inventory exact gauntlets of power; protects hands and increases carrying capacity. Thorough rust negates base AC. Prior noncursed evidence stale after current MGC_CURSE_ITEMS T15171; inventory displayed without explicit BUC. Recheck on altar before any use or gear switching. T17459 actual full inventory identify: thoroughly rusty gauntlets of power, uncursed, enchantment 0. Prior hypothesis superseded.; T28352 live inventory cursed, still effective St25.; exact uncursed B in i after remove curse T28701, worn.",
       "enchantment": 0
     },
     {
@@ -1737,12 +1738,12 @@
       "notes": "T21731 Inuvik purchased for267 and fully paid, source 3.6.7 potion.c cursed enlightenment only uneasiness; BUC check first to avoid waste. Quaff safely un/blessed for exact intrinsic and alignment/luck/prayer audit. T21823 exact uncursed then quaffed, direct enlightenment report recorded."
     },
     {
-      "letter": "e",
+      "letter": null,
       "identity": "scroll of remove curse",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried outside bag",
-      "notes": "T21836 direct written Q uncursed remove curse. T21837 explicit put into blessed BoH, h blessed still accessible. Use uncursed for worn/wielded curse removal, retrieve when safe; no assumption entire inventory. T27789 exact e uncursed RC withdrawn."
+      "wear": "consumed",
+      "notes": "T21836 direct written Q uncursed remove curse. T21837 explicit put into blessed BoH, h blessed still accessible. Use uncursed for worn/wielded curse removal, retrieve when safe; no assumption entire inventory. T27789 exact e uncursed RC withdrawn.; last known uncursed scroll consumed T28701 on worn gauntlets."
     },
     {
       "letter": "Q",
@@ -3185,7 +3186,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D49 T28699 x20,10 native save restored exact. Explore unvisited central/west/east paths, locate native up and VS. Avoid known traps/slime/sphere; use legal Bell/trap map only if safe and preserve invocation charge. No Amulet yet.",
+  "next_action": "D49 x20,10 full HP, B uncurse verified; locate VS/native up. Ring switching now possible. Preserve TC and FA until situationally required. Avoid known traps, no Amulet yet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8587,6 +8588,12 @@
       "observed_at": "2026-12-27T12:01:49.757Z",
       "turn": 28699,
       "summary": "EU Hardfought launcher Ensslin r) Resume last save [nh367-hdf] restored NetHack 3.6.7-1; dwarven Valkyrie lawful, D49 x20,10 HP187/187 Pw1/33 AC−13 XL15 XP188411 exact prior save. No prompt or status effects."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T12:03:27.534Z",
+      "turn": 28701,
+      "summary": "Actual clear-headed remove curse and full inventory: B uncursed gauntlets of power, ring Z TC+Y FA still worn, g unchanging shield X reflection, artifacts intact, last remove curse consumed, bag43. HP187 all stats unchanged."
     }
   ],
   "model_metadata": {
