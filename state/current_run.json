@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2047,
+  "sequence": 2048,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-27T18:02:40.710Z",
-  "checkpointed_at": "2026-12-27T18:02:40.710Z",
-  "base_revision": "d93af8b0e3defdbab14ed8e1fb0873033d0ec2cf",
+  "observed_at": "2026-12-27T18:13:50.246Z",
+  "checkpointed_at": "2026-12-27T18:13:50.246Z",
+  "base_revision": "e20d3b832de18649fe71703f4d12734ab0e0c3a5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 5,
     "max_dungeon_level": 7,
-    "turn": 1826,
-    "x": 29,
-    "y": 17
+    "turn": 1968,
+    "x": 36,
+    "y": 15
   },
   "stats": {
     "hp": 47,
@@ -76,7 +76,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "being worn",
-      "notes": "Actual start inventory, AC6."
+      "notes": "Actual start inventory, AC6. T1955 monkey stole, AC4; dog recovered and dropped T1965, picked c T1967 and wore T1968, AC0 restored."
     },
     {
       "letter": "e",
@@ -213,6 +213,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Sokoban 2 under B x34,9 T1701, inventory confirmed T1826."
+    },
+    {
+      "letter": "t",
+      "identity": "lembas wafer",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Sokoban 2 dog dropped at35,16, picked T1838. Known food, use on hunger only."
     }
   ],
   "identified_items": [
@@ -250,18 +258,20 @@
     "Sokoban T1494–1625: kobold shaman farlook T1498 at42,16; retreated via west chokepoint and pet. T1507 dog killed golden naga hatchling, hero lost only1 HP; pet grew from little dog into dog (T1508 ate naga corpse); recovered full HP T1512. Shaman cast heal T1517, isolated adjacent; one controlled longsword attack killed T1518 no HP loss. T1528 Hungry, one known food ration q consumed T1534 and normal status restored, 1 ration remains plus orange/tin. T1591 D filled x36,12, eight of nine pits filled. Last C remains at34,8; spare A35,8; last pit37,12. Hero39,9 T1625. Green mold x37,9 farlook T1612 (stationary passive acid, avoid melee); adult dog not visible near player, not confirmed dead, last seen earlier in lower room. No direct attack on mold; wait or use controlled ranged attack as safe alternative. Exact map matches planned solver, C plan remaining validated.",
     "Sokoban T1625–1689: green mold x37,9 source-verified passive acid LVL1 speed0. Threw backup dagger b from distance2 T1626, hit and corroded dagger only (no hero harm). Adult dog visible x43,8, created passage by stepping onto entry stair38,10, dog killed mold T1640. Recovered corroded +0 dagger b T1643. Resumed validated C path, C pushed through lower room and around west; final push into x37,12 T1689 unexpectedly destroyed an orc zombie in pit and granted XL4. All nine pits filled, sole spare A at35,8. Hero x36,12, up stairs x38,12, dog x33,12. HP47/47 Pw4/4 AC0 XL4, gold45 normal hunger. No other foes visible.",
     "Sokoban 1 T1689–1693: walked to verified up38,12; adult dog adjacent37,12 T1692. Climbed T1693 to second Sokoban level (display Dlvl5) at29,7 with dog x27,8. Actual map rows6..19: ' ----          -----------' (left origin26), '--.@--------   |.........|', '|d.........|   |.........|', '|.0-----0-.|   |.........|', '|..|...|.0.|   |....<....|', '|.0.0....0-|   |.........|', '|.0..0..|..|   |.........|', '|.----0.--.|   |.........|', '|..0...0.|.--  |.........|', '|.---0-...0.------------+|', '|...|..0-.0.^^^^^^^^^^^^.|', '|..0......----------------', '-----..|..|', '    -------'. Likely soko3-2 (old version 2B/current Wiki 2a), exact source and current visible hole positions must be matched before irreversible pushes. No movement/push on new level. HP47/47, XL4, normal hunger, no threats visible.",
-    "Sokoban 2 T1693–1826: source https://nethackwiki.com/wiki/Source:NetHack_3.6.7/dat/sokoban.des soko3-2 exact map origin26,6, all 16 initial boulders and 12 holes matched live. Old guide https://www.alt.org/nethack/mirror/steelypips.org/nethack/soko-331.html calls it Level 2 version B. Fully simulated solution via pure orthogonal BFS, all stages reachable; no blind pushes. Current source floor static rows: ' ----          -----------','-|..|-------   |.........|','|..........|   |.........|','|..-----.-.|   |.........|','|..|...|...|   |.........|','|.........-|   |.........|','|.......|..|   |.........|','|.----..--.|   |.........|','|........|.--  |.........|','|.---.-.....------------+|','|...|...-................|','|.........----------------','----|..|..|','    -------'. Current boulders A28,9 B32,11 C34,10 D28,11 E30,11 F35,10 G28,12 H31,12 I32,13 J29,14 K33,16 L31,15 N30,17 P32,16; O/M removed after holes38,16 T1745 and39,16 T1807. Remaining 10 holes40..49 y16, at47,16 ring glyph now hides previously visually verified hole—do not step there; verify source and action when filling. Remaining validated stages (name,target): N→40,16; K→41,16; P→42,16; L→43,16; I→44,16; J→45,16; H→30,12 (stage only); B→46,16; C→47,16; F→48,16; G→29,12 (stage); D→28,10 (stage); E→49,16. Player x29,17, dog x28,16. Fortune cookie u under B at34,9 T1701, ration q under B x33,11 T1782. Food glyph31,16 behind boulders; ring x47,16. Brown mold farlook29,11 T1724 stationary, avoided west corridor. Pony x47,16 and gray unicorn x50,16 farlook T1746 behind holes; gray unicorn unable to teleport in Sokoban confirmed T1772 onward. They vanished from visible row T1814, not confirmed dead; no approach to unfilled holes. Native save verified T1826 authenticated launcher Resume nh367-hdf."
+    "Sokoban 2 T1693–1826: source https://nethackwiki.com/wiki/Source:NetHack_3.6.7/dat/sokoban.des soko3-2 exact map origin26,6, all 16 initial boulders and 12 holes matched live. Old guide https://www.alt.org/nethack/mirror/steelypips.org/nethack/soko-331.html calls it Level 2 version B. Fully simulated solution via pure orthogonal BFS, all stages reachable; no blind pushes. Current source floor static rows: ' ----          -----------','-|..|-------   |.........|','|..........|   |.........|','|..-----.-.|   |.........|','|..|...|...|   |.........|','|.........-|   |.........|','|.......|..|   |.........|','|.----..--.|   |.........|','|........|.--  |.........|','|.---.-.....------------+|','|...|...-................|','|.........----------------','----|..|..|','    -------'. Current boulders A28,9 B32,11 C34,10 D28,11 E30,11 F35,10 G28,12 H31,12 I32,13 J29,14 K33,16 L31,15 N30,17 P32,16; O/M removed after holes38,16 T1745 and39,16 T1807. Remaining 10 holes40..49 y16, at47,16 ring glyph now hides previously visually verified hole—do not step there; verify source and action when filling. Remaining validated stages (name,target): N→40,16; K→41,16; P→42,16; L→43,16; I→44,16; J→45,16; H→30,12 (stage only); B→46,16; C→47,16; F→48,16; G→29,12 (stage); D→28,10 (stage); E→49,16. Player x29,17, dog x28,16. Fortune cookie u under B at34,9 T1701, ration q under B x33,11 T1782. Food glyph31,16 behind boulders; ring x47,16. Brown mold farlook29,11 T1724 stationary, avoided west corridor. Pony x47,16 and gray unicorn x50,16 farlook T1746 behind holes; gray unicorn unable to teleport in Sokoban confirmed T1772 onward. They vanished from visible row T1814, not confirmed dead; no approach to unfilled holes. Native save verified T1826 authenticated launcher Resume nh367-hdf.",
+    "Sokoban 2 T1826–1968: restore matched exact source map. T1838 picked lembas wafer t dropped by dog. Known pony and gray unicorn behind >3-hole barrier, distant only; accepted repeated verified no-teleport message, all other changes stop. Newt farlook T1849, isolated killed T1854. N filled x40,16 T1873. K staged via west, initially blocked by unseen brown pudding; farlook27,15 T1900; pet killed T1912 from safe position, no iron strikes/splitting. K now x36,16 en route to x41,16. Monkey farlook36,13 T1951. Retreat insufficient to stay out of reach, monkey stole +3 small shield T1955, AC0→4. Hero hit monkey T1956; dog recovered shield T1959, dropped T1965. Picked c T1967, wore T1968, AC0 restored, HP47/47 throughout. Monkey not visible, death unconfirmed. Dog alive. Current boulders A28,9 B32,11 C34,10 D28,11 E30,11 F35,10 G28,12 H31,12 I32,13 J29,14 K36,16 L31,15 P32,16; O,M,N removed. Remaining holes41..49 y16. Player36,15; stage idx11 K→41,16, then P→42,16, L→43,16, I→44,16, J→45,16, H→30,12 stage, B→46,16, C→47,16, F→48,16, G→29,12, D→28,10, E→49,16."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
     "D6 pit at65,14 known; use alternative route x64,14. Adjacent d may be hostile jackal, don't treat all d as pets. Low food reserve mandates secure supplies, not automatic descent.",
-    "D6 second pit x25,15 concealed under old corpse: item tiles may conceal traps. Rabid rat bite is CON poison; avoid direct melee absent poison resistance. Two separate confirmed rabid rats neutralized via pet displacement and controlled retreats T1062 and T1118; no HP lost or poison."
+    "D6 second pit x25,15 concealed under old corpse: item tiles may conceal traps. Rabid rat bite is CON poison; avoid direct melee absent poison resistance. Two separate confirmed rabid rats neutralized via pet displacement and controlled retreats T1062 and T1118; no HP lost or poison.",
+    "Monkey has item theft; retreat from adjacency is not reliable. At T1955 shield was stolen despite attempted kiting, recovered via pet. For future monkey, avoid exposure, position adult pet between, use lethal controlled ranged/isolated strike rather than allow repeated adjacent theft. Never assume shield AC after theft; recover and verify wear."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Correct number_pad option; verify `s2r` helper state against restored live map, continue validated soko3-2 stages exactly from N→40,16. Avoid holes and manage threats; 2 rations+orange+cookie+tin.",
+  "next_action": "Resume in exact safe state36,15, AC0 restored. K at36,16 ready to push right to41,16 after positioning35,16. Check pet/monkey and other threats; retain source-validated s2 stages. Do not ignore new visible monsters; remote verified pony/unicorn behind multiple holes only if safely separated. Food now 2 rations+orange+cookie+tin+lembas.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -461,6 +471,12 @@
       "observed_at": "2026-12-27T18:02:40.710Z",
       "turn": 1826,
       "summary": "Authenticated Ensslin launcher resumed nh367-hdf; restored exact NetHack 3.6.7-1 Sokoban 2 display D5 T1826, HP47/47 AC0 XL4, pos29,17 and identical boulder/hole map."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T18:13:50.246Z",
+      "turn": 1968,
+      "summary": "Three holes filled, K ready at36,16. +3 small shield recovered from monkey via pet and re-worn, AC0 restored; HP47/47 XL4 Pw4/4. Lembas t acquired."
     }
   ],
   "model_metadata": {
