@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1890,
+  "sequence": 1891,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T01:24:04.616Z",
-  "checkpointed_at": "2026-12-27T01:24:04.616Z",
-  "base_revision": "829fcb37828114838d788a866a2a963b9bf6dbfe",
+  "observed_at": "2026-12-27T01:27:29.961Z",
+  "checkpointed_at": "2026-12-27T01:27:29.961Z",
+  "base_revision": "617af5212594cbd3c1f84871f45e39b44d0f9ca3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 20,
+    "dungeon_level": 21,
     "max_dungeon_level": 42,
-    "turn": 25887,
-    "x": 26,
-    "y": 18
+    "turn": 25911,
+    "x": 16,
+    "y": 6
   },
   "stats": {
     "hp": 179,
     "hp_max": 179,
-    "power": 12,
+    "power": 15,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -1864,17 +1864,17 @@
       "letter": "R",
       "identity": "potion of sleeping",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried outside bag",
-      "notes": "T25853 exact pickup from gray unicorn loot D18 x22,12. Source potion.c potionhit POT_SLEEPING calls sleep_monst(mon,rnd12,POTION_CLASS), conditional SR/MR; throw only at identified hostile with clear line, keep free action (prevents own vapor sleep). Do not quaff for healing; unicorn horn cannot convert sleeping to water."
+      "notes": "T25853 exact pickup from gray unicorn loot D18 x22,12. Source potion.c potionhit POT_SLEEPING calls sleep_monst(mon,rnd12,POTION_CLASS), conditional SR/MR; throw only at identified hostile with clear line, keep free action (prevents own vapor sleep). Do not quaff for healing; unicorn horn cannot convert sleeping to water. T25896–97 D20 Loki chaotic altar, no flash and direct exact R uncursed. Remains open as conditional thrown sleep control; do not quaff."
     },
     {
-      "letter": "W",
+      "letter": null,
       "identity": "unicorn horn (spare)",
       "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried outside bag",
-      "notes": "T25853 exact pickup spare unicorn horn from same gray unicorn; BUC check at altar before any use, keep existing I as verified primary."
+      "buc": "uncursed",
+      "wear": "stored in bag u",
+      "notes": "T25853 exact pickup spare unicorn horn from same gray unicorn; BUC check at altar before any use, keep existing I as verified primary. T25897–98 D20 altar direct uncursed pickup, then exact put into blessed BoH as reserve. Do not rely on old W letter; primary I still available."
     }
   ],
   "identified_items": [
@@ -2599,7 +2599,8 @@
     "D16 T25779–97: movement from52,3→53,4 unexpectedly exposed flesh golem glyph apostrophe at52,5 (threat helper omitted apostrophe; manual fresh map check mandatory). HP176/179, level9 speed8 physical claws2×2d8, source monst.c no poison; two controlled Excal hits destroyed it, corpse fresh, 600 nutrition, possible FR/CR/Shock/SR/PR but no specific intrinsic gain message after eating safely from normal hunger. Full179 HP. Path 52,5 west44,5→43,4→40,7→38,7→38,8 open door (no diagonal), south38,9→35,10→30,10. Candle lit flickering low; exact farlook incubus21,10 hostile, opposite gender seduction removes armor; source mhitu.c could_seduce/doseduce. G2/G6 rejected approaching it for fountain blank scroll, no speculative fountain use. Alternative x31..35,y10→35,11..14→34,15..17→33,18→27,18→26,18→25,18→24,18→23,17→22,17 verified native down. u23,18 exact pony statue; old spent secret door wand left. No incubus contact; actual D17 Rogue x9,17, full179 HP Pw9. Adjacent known traps8,17 and10,17 avoid; old bones30,3 potentially leftover items (do not assume). No corpse hunting on Rogue per mon.c macro. Down36,18 known reverse route via perimeter, north to9,16 then5,16 etc.",
     "D17 T25824–34: avoid traps8,17 and10,17 via9,16→5,16→5,15→5,13→13,13. Candle consumed T25825. Warning4 within room, worn s briefly: exact rust monster13,11 and yellow dragon15,11; another dragon remote, naga in separate corridor. No resource corpse/scale benefits on Rogue; G2/G6 decline fighting rust and dragon or optional detour to own bones. Removed s, read W uncursed teleport scroll with Z ring, cycled '%' up then down, selected down36,18 verified and immediate native descent. D18 x5,18 native up, full HP179/179 Pw9 and no threats visible, no new status. W consumed, no other confirmed scroll teleport.",
     "D18 T25834–75 from up5,18 bypassed peaceful black naga9,17 (exact farlook) and moved through14,18→15,18→15,8→17,10→21,10→21,11. Gray unicorn warning1 identified telepathy, attacked unexpectedly from22,12; two single Excal strikes killed, HP min178. Loot exact pickup R sleeping potion and W spare horn, remaining corpse/gem left. G4 source potion.c sleeping potions potentially ranged sleep (not certain), not water via horn. Mumak21,15 exact farlook, bypassed through23,15→24,16→25,16→25,14; no hit. Floating eye32,6 bypass via31,6→32,5→33,4, no hit. D18 x44,9 T25874 spontaneous controlled local teleport to native down62,5 exact > (no potion/wand cost), avoid trapdoor47,11. Actual D19 up21,6 T25875, no adjacent foes, warning2 x16,14 distant, full HP179/179 Pw12. Known main down13,14.",
-    "D19 T25875–85 native up21,6→20,7→20,10→16,10→15,11→14,11, s telepathy showed rock troll and warning2 mindless. Sight restored. x13,12→11,12→11,13, exact ochre jelly at11,14 (speed3 acid engulf3d6 passive3d6; don't attack casually). `m` then diagonal3 actual x12,14 (no melee), east to13,14 native down; rock troll followed. Immediate D20 arrival x26,18 full HP179, rock troll x25,18. Exact farlook, two checked Excal hits killed T25887, minimum178, full179 now. Troll corpse may revive, move away from x25,18 promptly. Cloth spellbook on upstairs not read. No nearby additional visible threat. D20 lawful altar28,6 known, down18,9 historical."
+    "D19 T25875–85 native up21,6→20,7→20,10→16,10→15,11→14,11, s telepathy showed rock troll and warning2 mindless. Sight restored. x13,12→11,12→11,13, exact ochre jelly at11,14 (speed3 acid engulf3d6 passive3d6; don't attack casually). `m` then diagonal3 actual x12,14 (no melee), east to13,14 native down; rock troll followed. Immediate D20 arrival x26,18 full HP179, rock troll x25,18. Exact farlook, two checked Excal hits killed T25887, minimum178, full179 now. Troll corpse may revive, move away from x25,18 promptly. Cloth spellbook on upstairs not read. No nearby additional visible threat. D20 lawful altar28,6 known, down18,9 historical.",
+    "D20 from up26,18 through26,17→25,17→24,16→24,14→24,13→25,12→26,10→27,9→27,8→27,7→28,6 actual altar Loki CHAOTIC (prior Tyr designation incorrect). Exact peaceful white unicorn moved from altar before entering; not attacked. R sleeping uncursed and W spare horn uncursed direct altar test and retrieval; W stored bag, R open. No prayer at Loki. D20 return x27,7→27,9→26,10→25,12→24,14 (west wall, no move)→24,16→23,16→22,14. Rock troll revived but avoided by retreat, expected resurrecting corpse. Succubus drank gain level, exact farlook20,11, same gender female (source mhitu.c could_seduce false for SSEX same gender; physical attacks still occur), bypassed x19,11→19,10→19,9→18,9 (not stair, failed down no turn), x17,9 exact colon native down. Actual D21 native arrival x16,6 T25911 HP179/179 Pw15, no adjacent foes, trap16,5 adjacent north avoid. Native S/y verified Ensslin EU launcher r [nh367-hdf] same character/version. Full healing resources still zero; G0:7, two RC reserves, R sleeping, two horns, ritual candles nine (seven reserved), P/N/Orb unaltered. Orb controlled levelport last T25752, age159, no repeat too early; travel mapped D21 onward with opportunistic useful supplies."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2852,7 +2853,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "D20 from x26,18 local route north→24,16→23,16 open doorway→22,15→22,14→23,13→25,13→25,12→25,11→26,10→27,9→27,8→27,7→28,6 altar. Reverify map and threats; BUC check R sleeping and W spare horn, protect potion in bag if not immediately useful. Then down18,9 via safe map. Orb cooldown T25752 reset; no early blind retry.",
+  "next_action": "Native save between automated episodes, D21 x16,6 T25911. Verify approved main SHA/runtime/CI then exact restore. Avoid trap16,5. D21 route to down54,16 historically known; examine actual map, identify fresh hazards and selectively acquire healing/charging/lamps, no optional dangerous fights or prolonged purposeless detours. Orb cooldown age159, meaningful progress toward D42 before retry; once safely ready use controlled levelport to mapped D42 and prepare Book retrieval, preserving G0:7 for Wizard. No confirmed healing potion remains; maintain RC reserves, newly protected spare horn, R sleep outside bag. No light currently, two spare candles for ordinary use only if necessary, reserve seven for Candelabrum.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7708,6 +7709,12 @@
       "observed_at": "2026-12-27T01:24:04.616Z",
       "turn": 25887,
       "summary": "D20 native arrival and exact rock troll follower defeated with two strikes, no adverse, full HP179/179."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T01:27:29.961Z",
+      "turn": 25911,
+      "summary": "D20 R/W tested uncursed on chaotic Loki altar, W stashed. Bypassed revived troll and succubus. D21 x16,6 T25911 HP179/179 Pw15 AC-13; no immediate threat. Actual S/y native save returned logged-in Ensslin r Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
