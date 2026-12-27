@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1967,
+  "sequence": 1968,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T10:31:21.233Z",
-  "checkpointed_at": "2026-12-27T10:31:21.233Z",
-  "base_revision": "d9b083d2a2c3f235671673f975a3c4b007a5dfaf",
+  "observed_at": "2026-12-27T10:34:29.576Z",
+  "checkpointed_at": "2026-12-27T10:34:29.576Z",
+  "base_revision": "7e44221376170a3a17adc79349869a80fb25f70f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,16 +18,16 @@
   },
   "position": {
     "branch": "Gehennom",
-    "dungeon_level": 35,
+    "dungeon_level": 36,
     "max_dungeon_level": 46,
-    "turn": 28156,
-    "x": 8,
-    "y": 8
+    "turn": 28182,
+    "x": 67,
+    "y": 7
   },
   "stats": {
-    "hp": 187,
+    "hp": 166,
     "hp_max": 187,
-    "power": 3,
+    "power": 5,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 180703
+    "experience_points": 181542
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -127,9 +127,7 @@
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
   ],
-  "status_effects": [
-    "temporary clairvoyance (source-confirmed priest blessing T27857; no exact remaining duration)"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -2886,7 +2884,8 @@
     "D32 native up51,15→51,14→52,13 (owlbear killed),53,12→52,11→52,10→53,9 dust vortex destroyed→56,9→57,10→57,12 (arrow and dagger missed from invisible elf-lord, no pursuit)→58,13→58,16→59,16 native down, exact > D33 up34,10 at T28140. HP187 AC−13, no statuses; prior D33 stair-to-stair route verified UP34,10→34,6→36,6→36,4→42,4→42,5→42,6→43,6→44,6→44,5→44,4 DOWN, avoid known trapdoor34,12 and sleeping gas40,7, no crossing near them needed. Orb still cooldown, native short routes.",
     "D33 native UP34,10→34,6→36,6→36,4→42,4→42,6→43,6→44,6→44,5→44,4 DOWN exact, no traps or combat. T28155 D34 up2,16 actual HP187 Pw33 AC−13. D34 prior local controlled teleport successful, native down likely observed glyph x37,10 (verify farlook and prior history), use Ctrl+t if target and surrounding safe, not blind. Z left FA right maintained.",
     "D34 T28155–56 local Ctrl+t with Z, Pw33→3; target symbol > cycled to verified prior native down37,10, actual selection and colon 'There is a staircase down here', HP187. Native > arrived D35 up8,8 T28156, HP187 AC−13 Pw3, no immediate hostile. Target D35 native down likely observed glyph far east y8, verify prior map. No more local teleport until Pw>=30, use safe walking/regen. Orb cooldown remains.",
-    "T28156 scheduled native S/y at D35 up8,8, HP187 Pw3 AC−13 XL15 XP180703 gold84, normal hunger, no adverse status; exact EU launcher Logged in as Ensslin and r Resume last save nh367-hdf. All three invoc artifacts noncursed, P seven candles unlit. No user pause; next schedule authorized."
+    "T28156 scheduled native S/y at D35 up8,8, HP187 Pw3 AC−13 XL15 XP180703 gold84, normal hunger, no adverse status; exact EU launcher Logged in as Ensslin and r Resume last save nh367-hdf. All three invoc artifacts noncursed, P seven candles unlit. No user pause; next schedule authorized.",
+    "D35 T28173 spontaneous controlled teleport from22,16 targeted exact native down60,8; colon verified, native D36 up74,7. D36 T28179 invisible Juiblex ambushed at dry67,7 despite no visible nearby warning, engulf + disease (TermIll HP164). Source 3.6.7 monst.c Juiblex speed3 AD_DISE4d10, makemon.c fixed HP88, mhitu.c initial 20–38 turn disease with subsequent reapplication timeout /3+1. Three individually verified +6 Excal blows killed Juiblex T28181, immediately used uncursed unicorn horn I, actual 'You feel cured. What a relief!' and TermIll disappeared, HP166. No other immediate adjacent foes except storm giant warning3 east, route west66,7→64,7. Kill confirmed, no repeat optional combat."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3141,7 +3140,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D35 native route to down60,8; recover power through movement; prepare D36 water traversal. All invocation artifacts intact.",
+  "next_action": "Move away west onto safe dry64,7; recover HP while equipping Q/R/C and retain Y; D36 water transit via known y3 route. Do not recross exposed water without verified Lev and secondary water walking.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8459,6 +8458,12 @@
       "observed_at": "2026-12-27T10:31:21.233Z",
       "turn": 28156,
       "summary": "Original EU tab recovered after closed connection; ordinary login confirmed Ensslin and exact nh367-hdf resume. Version 3.6.7-1 built May 23, same dwarven lawful character D35 up8,8 T28156 HP187/187 Pw3/33 AC-13 XL15 XP180703; no turn discrepancy."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T10:34:29.576Z",
+      "turn": 28182,
+      "summary": "You kill the invisible Juiblex!; unicorn horn immediately cured terminal illness, HP166/187 AC-13 Pw5/33 XL15 XP181542, no TermIll. D36 dry67,7. G2/G4 emergency resolved."
     }
   ],
   "model_metadata": {
