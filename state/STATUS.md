@@ -1,3 +1,8 @@
+## 2026-12-27 15:04 UTC — interrupted browser availability
+- Attempt 25 remains natively saved at verified CP2008 (D45, T29506, HP183/187, genuine Amulet carried); no new turns or terminal input in this episode.
+- Approved main SHA and runtime HEAD, exact CI and checkpoint verified. Original browser returned “Browser turn ended or cleanup is in progress”; documented recovery and one REPL reset yielded no available browser. Environment remains attached; no parallel connection started.
+- Automatic continuation remains authorized and scheduled. Next wake: re-read exact control and runtime CI, re-observe original permitted EU hterm, verify account and save identity before restoration. Do not start a new character or repeat unknown actions.
+
 ## 2026-12-27 14:58 UTC — Attempt 25, CP2008
 - **Amulet intact; two more levels ascended**. D47 up7,8 discovered; D46 up28,6 reached via controlled spontaneous teleport after safe moat bypass and two controlled wall openings. Native save on D45 x55,20 T29506 HP183/187, Pw20/33 AC−13 XL15. EU launcher explicitly Ensslin and Resume last save nh367-hdf. CP2008 read-back and CI green.
 - 2 protected rations remain after one consumed on Hungry; no corpses eaten. Pickaxe z retrieved and source-proven isolated cancellation performed (BUC display still unknown, mechanically uncursed); not yet wielded. b healing open, C Lev ring carried, Y FA/Z TC worn; q genuine Amulet. Olog-hai corpse x54,20 may revive. Next native up21,20, continue ascent safely.
