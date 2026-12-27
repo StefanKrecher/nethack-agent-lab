@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1979,
+  "sequence": 1980,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T11:53:14.178Z",
-  "checkpointed_at": "2026-12-27T11:53:14.178Z",
-  "base_revision": "f07d896d8da1debd3bc7810fff7733a6e71b2049",
+  "status": "paused",
+  "observed_at": "2026-12-27T11:56:44.251Z",
+  "checkpointed_at": "2026-12-27T11:56:44.251Z",
+  "base_revision": "4ffa7d90813b021651ff4741a1825293a92ab358",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 49,
     "max_dungeon_level": 49,
-    "turn": 28659,
-    "x": 6,
-    "y": 20
+    "turn": 28699,
+    "x": 20,
+    "y": 10
   },
   "stats": {
     "hp": 187,
     "hp_max": 187,
-    "power": 27,
+    "power": 1,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 187907
+    "experience_points": 188411
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -2929,7 +2929,8 @@
     "D48 from24,12→24,17→25,18→27,18→28,17→28,16→26,15 pushed boulder26,14 north one; rust monster28,13 and disenchanter29,20 via blindfold farlook. Avoided with controlled Ctrl+t dry mapped34,14 T28420 Pw31→1. D48 SECOND fake Wizard-type moat observed x35–41 y13–15; stayed dry, no portal/travel to moat. 34,14→34,16→38,16→38,17→40,18 dead end→38,17→39,16→45,16→46,17→46,18→52,18→52,20 dead end→51,18→48,17→48,16 dead end→47,18→46,17→45,16 carnivorous ape west and confirmed disenchanter SW (105 HP AC-10). h cancellation SW zapped; no actual cancellation feedback captured before spontaneous TC, so monster cancellation NOT confirmed, did not melee. T28441 spontaneous tele to mapped dry56,14 escaped both. 56,14→56,16→55,16→54,17→54,19→55,20→58,20 killed Elvenking north, FA resisted paralysis potion, x58,19 loot pick-axe z & 2 food rations; z stowed, burden removed. Route58,19→58,18→58,16→60,16→60,14→62,14→62,12 push boulder north twice→62,11→63,10 bypass→66,10→66,12→70,12 triggered land mine T28464 & pit, HP182 and wounded leg Dx16/Burdened. Individually verified escape T28467–68 to70,13 HP187. Food q4, T jumping, R waterwalking and Q oilskin stowed individually (only these items), exact status no encumbrance T28470. Need retrieve before water/jumps; no dangerous wands in bag. Current 70,13 dry; x70,14/x71,14 observed floor. No down or VS found; D48 map extends most east and south but unexplored north-east; actual invocation still unknown, likely deeper because fakewiz special geometry.",
     "D48 continued 70,13→71,14→72,14→72,12→74,12 dead end (pit70,12 avoid). c teleport wand used self T28474 exact target mapped dry50,12, full HP. 50,12→50,10→48,10→48,13→47,14→45,14→44,13→45,12→46,12 dead end, back44,13→43,13→42,12→42,11→42,10 revealed kraken west41,10, immediate retreat north42,9→42,8, west to34,8 dry. No contact with water or drowning. Hungry T28488; at safe dry34,8 retrieved a single ration from four in bag via 1+a; temporarily Burdened, consumed q T28494, no hunger/status and unencumbered. c teleport wand second self-zap T28494 exact safe36,4. Rust monster, energy vortex, Xan and gremlin eliminated with individually verified hits; gremlin took no significant HP and no observed intrinsic loss (reverify if needed). Xan scratches boot, Dx16 unchanged. 36,4→39,4 dead end→37,4→36,5→37,6→46,6→46,8. Current x46,8 HP187 no burden, no adjacent foes, distant warning4 x42/43,10 near moat. D48 explored large lower, east, central and partial north areas but native down or actual VS still not found. D48 moat fakewiz geometry likely implies deeper actual invocation. Next explored/seen north corridor x42–52 y4, x48,6 etc accessible with bounded controlled level teleport if Orb available, or safe mapping. Last Orb levelport success T28297 (214 turns ago), no failure since. Prefer ready Orb levelport target positive high depth 52–53, source get_level caps uninvoked bottom to invocation; must verify exact teleport.c behavior before use; preserve all three artifacts.",
     "D49 actual invocation level VERIFIED by source 3.6.7 src/teleport.c level_tele(): with Inhell and !u.uevent.invoked, requested positive >= bottom clamped to bottom-1, pline Sorry...; T28511 Orb invocation accepted after214 turns since previous success, exact input53, actual 'Sorry...' and D49 at12,5 T28512 HP187/187. Therefore current run Sanctum D50; D49 is invocation level. Native up unknown, fresh maze. All three artifacts held noncursed, P7 unlit and N0:3, Orb0:2 before ritual. No VS yet. Do not descend via trapdoor or read Book outside exact ritual.",
-    "D49 T28512–28659: x12,5→13,4→14,6→20,4→28,5→23,6→20,10→24,8→26,10→28,8→33,8→35,10→36,8→38,6→36,4→42,4→42,6→40,12→43,12→45,10→50,10→52,12→54,8→56,6→56,12→54,14→50,15. Arch-lich shapechanger fled after hits; summoned owlbear/fire elemental/couatl eliminated, later xorn shapechanger killed, not confirmed same. Orb crystal-ball last two attempts failed blindness/hallucination, cured with unicorn horn; now 0:0. Fire trap32,8 and antimagic43,12, no lasting loss. Winged gargoyle, fire vortex and vampire bat/vampire defeated; green slime avoided by repositioning and unchanging amulet. Spontaneous TC T28605 safely targeted50,16. Route50,16→46,16→46,20→52,20 sleep gas (slept 17 turns, woke full HP, now marked ^)→54,20→54,18→56,18 dead end. Cursed gauntlets prevented ring removal (actual shift+r offered g only); did not risk known gas again, used c self-teleport to dry mapped12,6 T28632. West route12,6→10,5→9,4 diagonal bypass boulder10,4→2,4→2,8→4,8→4,10→2,10→2,12→6,12→6,14→2,14→2,20→6,20. Current safe full HP x6,20, next east floor7,20. Native up and VS remain unlocated. Continue central/southern/eastern maze; need actual native up for return. No Amulet, invocation not yet performed."
+    "D49 T28512–28659: x12,5→13,4→14,6→20,4→28,5→23,6→20,10→24,8→26,10→28,8→33,8→35,10→36,8→38,6→36,4→42,4→42,6→40,12→43,12→45,10→50,10→52,12→54,8→56,6→56,12→54,14→50,15. Arch-lich shapechanger fled after hits; summoned owlbear/fire elemental/couatl eliminated, later xorn shapechanger killed, not confirmed same. Orb crystal-ball last two attempts failed blindness/hallucination, cured with unicorn horn; now 0:0. Fire trap32,8 and antimagic43,12, no lasting loss. Winged gargoyle, fire vortex and vampire bat/vampire defeated; green slime avoided by repositioning and unchanging amulet. Spontaneous TC T28605 safely targeted50,16. Route50,16→46,16→46,20→52,20 sleep gas (slept 17 turns, woke full HP, now marked ^)→54,20→54,18→56,18 dead end. Cursed gauntlets prevented ring removal (actual shift+r offered g only); did not risk known gas again, used c self-teleport to dry mapped12,6 T28632. West route12,6→10,5→9,4 diagonal bypass boulder10,4→2,4→2,8→4,8→4,10→2,10→2,12→6,12→6,14→2,14→2,20→6,20. Current safe full HP x6,20, next east floor7,20. Native up and VS remain unlocated. Continue central/southern/eastern maze; need actual native up for return. No Amulet, invocation not yet performed.",
+    "D49 T28659–28699: x6,20→18,20→18,18→26,18 (green slime adjacent; avoided north)→26,16 isolated hell hound pup Lv10 HP51 AC4 killed in 3 individually checked strikes, HP187; advanced26,15→26,12 discovered fire trap25,12, avoided east→28,12 nurse invisible Lv16 HP81 AC0 blocking28,13, killed in 4 checks, lowest HP186 and recovered187 immediately; no corpses eaten. Route28,13→28,14→30,14→30,16→28,16→28,18→32,18→32,20→34,20→34,18→36,18→36,20→40,20→40,19 pushed boulder north once. Stethoscope identified shocking sphere NW39,18 Lv9 HP40 AC4. Avoided explosion/inventory risk instead of attack using intrinsic Ctrl+t (Pw31→1) to exact known dry20,10 T28699. No VS nor native up yet. West border and southern corridors substantially mapped; central-west, northeast/east and remaining connecting paths unexplored. T28699 native save verified Really save? yes → actual launcher logged Ensslin with r) Resume last save [nh367-hdf]."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3184,7 +3185,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "Explore known dry east floor7,20 from6,20 to locate VS and native up on actual D49. Avoid known sleep gas52,20. G unchanging worn; shield X reflection. Artifact inventory verified. Use source-proven ritual only on exact VS with no threat and return plan. Orb ball empty; Bell0:3 reserve >=1, preferably >=2; use blessed gold detection if actually confused and safe. No Amulet yet.",
+  "next_action": "AUTOMATIC SCHEDULE SAVE ONLY; resume existing attempt25 next wake from same authenticated r [nh367-hdf], verify D49 T28699 x20,10 full HP, then checkpoint active and CI before moves. Find actual VS and native up using unexplored center-west / east, legal exact trap map if actual confusion+gold detection or safe Bell use (reserve charge). Shocking sphere near40,19 avoid; known sleep gas52,20 and fire25,12/32,8. Before ritual verify all 3 artifacts and return plan. No Amulet yet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8574,6 +8575,12 @@
       "observed_at": "2026-12-27T11:53:14.178Z",
       "turn": 28659,
       "summary": "D49 x6,20 HP187/187 Pw27/33 AC−13 XL15 no hunger/burden or statuses; active, no prompt. VS and native up not seen. Inventory T28631 3 artifacts intact N0:3, P7 attached, f uncursed, Orb0:0, g unchanging worn, reflection shield X retained."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T11:56:44.251Z",
+      "turn": 28699,
+      "summary": "Actual T28699 D49 x20,10 HP187/187 Pw1/33 AC−13 XL15 XP188411 no status. Shift+S exact Really save? y, launcher authenticated Ensslin and r resume last save [nh367-hdf]. No turn consumed by save. Schedule continuation authorized."
     }
   ],
   "model_metadata": {
