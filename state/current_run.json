@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2039,
+  "sequence": 2040,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-27T17:28:03.952Z",
-  "checkpointed_at": "2026-12-27T17:28:03.952Z",
-  "base_revision": "d7a9d072c826591d76dd5092ba95a2010640ecf9",
+  "status": "active",
+  "observed_at": "2026-12-27T17:30:09.504Z",
+  "checkpointed_at": "2026-12-27T17:30:09.504Z",
+  "base_revision": "cd2c5a6b05bf447d6f12137dbe14a398155a4e96",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -231,7 +231,7 @@
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Authorized scheduled continuation: restore Sokoban 1 at x40,16 T1327, HP39/39 AC0 XL3; exact source map verified. Resume next puzzle move only after calculating path with exact live eight pits and nine boulders, account for 5.0 Wiki solution discrepancy (J must fill x38,16; subsequent same-direction length adjust). Keep two rations/orange until hunger, preserve dog, eventually acquire two earth scrolls at x34,17 and35,17. No owner pause.",
+  "next_action": "Correct number_pad option; compare exact 3.6.7 soko4-1 source and the compatible old solution (https://www.alt.org/nethack/mirror/steelypips.org/nethack/soko-331.html calls same map Level 1 version A). Finish boulders J,E,G,H,F,B,D,C in order, first J push from x42,16 left to remaining pit x38,16, four pushes; validate every subsequent route exactly.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -383,6 +383,12 @@
       "observed_at": "2026-12-27T17:28:03.952Z",
       "turn": 1327,
       "summary": "Sokoban first puzzle partial: first pit filled, T1327 HP39/39 Pw3/3 AC0 XL3, gold45, orange and two rations, ring and light wand. Native save confirmed by authenticated Ensslin launcher r) Resume last save [nh367-hdf]."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T17:30:09.504Z",
+      "turn": 1327,
+      "summary": "Authenticated Ensslin launcher resumed nh367-hdf; restored exact NetHack 3.6.7-1 Sokoban display D6 T1327 HP39/39 AC0 XL3 position40,16 and identical boulder/pit map, matching saved state."
     }
   ],
   "model_metadata": {
