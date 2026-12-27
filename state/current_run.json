@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1951,
+  "sequence": 1952,
   "run_id": "attempt-25",
-  "status": "paused",
-  "observed_at": "2026-12-27T08:56:39.062Z",
-  "checkpointed_at": "2026-12-27T08:56:39.062Z",
-  "base_revision": "65a1ab030e782be82bded37e735bedcbc709e08f",
+  "status": "active",
+  "observed_at": "2026-12-27T08:59:52.261Z",
+  "checkpointed_at": "2026-12-27T08:59:52.261Z",
+  "base_revision": "32554a4f54add5cfdab15bc73e0fcc9a69f74251",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -3086,7 +3086,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Acquire Book of the Dead after confirmed Wizard kill, return safely and prepare invocation.",
-  "next_action": "Resume exact Attempt25 T27786 D40 Wizard1 x34,14 HP187/187 AC-8 Lev. G4: verify weight reduction plan from 3.6.7 src/hack.c cant_squeeze_thru threshold <=600. Temporarily leaving protected bag on dry safe short-return point may suffice; first assess contents/weight, preserve N Bell/P Candelabrum and Orb, avoid dropping bag over water and hostile loot risk; alternative wrest x spare empty wand to open cardinal wall. Confirm actual squeeze and step to Wizard death square x40,11, verify Book pickup (land only on dry). Do not delay unnecessarily because Wizard resurrection. No new user pause; scheduled save.",
+  "next_action": "Perform safe inventory weight audit and reduce actual weight to <=600 for confirmed x39,12 Wizard inner diagonal gap. Maintain essential defenses, invocation artifacts and return path; stage noncritical gear only on dry safe tiles, verify recovery. Obtain Book after Wizard kill. No blind moves.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8308,6 +8308,12 @@
       "observed_at": "2026-12-27T08:56:39.062Z",
       "turn": 27786,
       "summary": "T27777–78 exact Wizard kill by G death ray through observed gap, no Book acquired; tight diagonal failed due carrying too much. Retreated dry and fully healed, x34,14 D40 HP187 Pw33 AC-8 XP173889 Lev. Native S/y verified logged in Ensslin launcher Resume last save nh367-hdf."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T08:59:52.261Z",
+      "turn": 27786,
+      "summary": "Same Hardfought EU original tab logged in Ensslin with r nh367-hdf; restored exact v3.6.7-1 and T27786 x34,14 Wizard1 D40 HP187 Pw33 AC-8 XL15 XP173889 gold3084 Lev. Matches CP1951; no game turns."
     }
   ],
   "model_metadata": {
