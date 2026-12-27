@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1993,
+  "sequence": 1994,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T13:02:24.384Z",
-  "checkpointed_at": "2026-12-27T13:02:24.384Z",
-  "base_revision": "c7cfb92ac24dae0c54d13352e63bb084a0e44303",
+  "observed_at": "2026-12-27T13:04:05.585Z",
+  "checkpointed_at": "2026-12-27T13:04:05.585Z",
+  "base_revision": "2951020a1fff93dada5a8717e80584825717d4ed",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gehennom",
-    "dungeon_level": 49,
-    "max_dungeon_level": 49,
-    "turn": 29041,
-    "x": 14,
-    "y": 16
+    "dungeon_level": 50,
+    "max_dungeon_level": 50,
+    "turn": 29042,
+    "x": 65,
+    "y": 17
   },
   "stats": {
     "hp": 187,
@@ -133,7 +133,8 @@
     "T28988 actual inventory after ochre jelly acid: new e wand digging (unknown BUC/charges), old x uncursed wand digging depleted. Excal+6 blessed rustproof unchanged, X uncursed reflection, U MR, B uncursed gauntlets, J helmet, L/O protection/speed, g unchanging, Y FA, Z TC, c wand teleport used five observed zaps, N Bell0:3, P seven unlit, Book f all unchanged and uncursed, y blessed0:0, u blessed43 distinct entries. No erosion/curse observed.",
     "T28993 actual exact one food ration consumed Hungry→normal, HP187; count 3 rations remain protected bag. e digging wand one verified horizontal charge used T28998 to open37,10, charge count otherwise unknown. Wizard absent in immediate area, last killed T28765. 3 invocation artifacts stable T28988.",
     "G0/G2/G6/G7 ritual preflight PASS at T29038: actual dry VS14,16 no adjacent warning/monster, HP187, no Blind/Conf/Stun/Hallu, all artifact BUC verified. Source NetHack3.6.7 src/apply.c use_candelabrum and use_bell, src/spell.c deadbook + objects.c zero delay Book: apply P on exact VS yields 7 candles glow strangely, apply N shrill sound marks age, immediately read f (moves-age<5). Verify each output, stop if artifact cursed or monster/status/prompt. mkinvokearea in src/mklev.c creates center downstairs, fire trap ring1, dry rings2/3 and6, water moat4/5. Native up32,10 outside altered area. After invocation do NOT enter Sanctum until verified actual layout and safe return plan, HP/BUC. Simulated from actual clean terrain and source transformation gave passable 22-step route center14,16→15,16(FIRE),16,15→17,14→18,13(moat),19,12(moat),20,11(dry)→21,10→23,10→24,9→25,8→26,9→27,10→28,9→29,8→30,8→31,8→32,8(known FIRE)→33,8→34,9→33,10→32,10 native up. Recheck actual map after ritual; boulder at28,8 avoid. For moat C lev worn while preserving Y free action, replace Z only briefly or retrieve blessed R waterwalking backup; verify ground before upstairs. Keep healing/scrolls protected for fire traps; retrieve healing when no imminent fire. Controlled local teleport Amulet has 1/3 disorientation fail (source teleport.c scrolltele), never rely solely on it. D50 Sanctum noteleport/hardfloor/nommap, non-diggable walls (dat/gehennom.des); native up right, top temple left, source secret-door route and fire perimeter, priest must be defeated and genuine Amulet picked; do not eat corpses. Before Sanctum reverify exit and kit; return through known native stairs with map checks, earlier D48/D47 gaps to map as required. Endgame: Plane Earth retrieve pickaxe (check cursed risk) and use confirmed digging wand horizontally, portal randomly outside starting lower-right region; amulet worn for periodic hot/warm signals per wizard.c, use terrain search; Air requires C lev, prioritize east portal x57–78 and avoid air elementals; Fire FR protected, safe dry/lev route, portal random outside start; Water bubble movement, verify actual positions; Astral identify correct lawful high altar via actual priest/altar, conflict if situational and keep FA, manage Riders without unnecessary fight, only offer genuine Amulet. Need source check specific next phase; no claim of guaranteed success. Three protected rations, healing b in bag, Excal, MR/reflection, FA, unchanging, lizards, unicorn horn, speed. No direct life saving. Current plan adequate to perform ritual without yet descending; all actions individually verified.",
-    "G6/G7 ritual successful verified all 3 artifacts, exact staircase. Candelabrum snuffed preserving remaining fuel. No status or damage. b healing protected in bag, retrieve before Sanctum if safe; keep protected before temperature hazards. Bell charge used once T29039 (live count to verify). New broad moat requires levitation/water walking if physical return."
+    "G6/G7 ritual successful verified all 3 artifacts, exact staircase. Candelabrum snuffed preserving remaining fuel. No status or damage. b healing protected in bag, retrieve before Sanctum if safe; keep protected before temperature hazards. Bell charge used once T29039 (live count to verify). New broad moat requires levitation/water walking if physical return.",
+    "T29042 actual accessible b potion healing again; 3 food rations protected. D50 up staircase exact x65,17. Full HP and kit at arrival. No changes to artifact BUC since T29041."
   ],
   "hypotheses": [
     "Orb actual success T22762, new random cooldown; no retries until purposeful after substantial activity. D33 potential special branch unknown, overview no name. Return native up must be observed; cannot assume coordinates from source."
@@ -2105,12 +2106,12 @@
       "notes": "T28090 found D31 hall x32,13, T28092 actual pickup z brown potion; identity/BUC unknown, do not quaff blindly. Three exhausted oil lamps left dry x32,13."
     },
     {
-      "letter": null,
+      "letter": "b",
       "identity": "potion of healing",
       "quantity": 1,
       "buc": "unknown",
-      "wear": "stored in bag u",
-      "notes": "Actual T28357 selective pickup from leocrotta/lich pile x10,6; reserve for emergencies, BUC unverified.; stowed T29004 to protect from fire traps and cold, retrieve at safe dry moment before dangerous combat."
+      "wear": "carried outside bag",
+      "notes": "Actual T28357 selective pickup from leocrotta/lich pile x10,6; reserve for emergencies, BUC unverified.; stowed T29004 to protect from fire traps and cold, retrieve at safe dry moment before dangerous combat.; T29042 exact b withdrawn ahead of Sanctum descent."
     },
     {
       "letter": "c",
@@ -2955,7 +2956,8 @@
     "CORRECTION: settled frame after colon at D49 x14,16 read T28988 (not 28989 at CP1988, off by one world turn due very-fast move); location and VS exact. #terrain a clean known map at T28988 showed no visible upstairs. Ctrl+t from VS (Pw32→2) targeted known dry38,17 T28989, became Hungry; exact bag4 rations, extracted 1 q and consumed with Hungry, normal HP187 by T28993; 3 rations remain. x38,16→37,16 gargoyle Lv9 HP41 AC−4, one hit, spontaneous TC T28995 to mapped39,10. Long worm at40,11 Lv13 HP71 first of9 segments, avoided initially; boulder38,11 blocked by monster behind. Killed worm head from39,10 in 3 checked hits, no splitting or HP lost. Boulder repeat still blocked. Known new e digging wand zapped horizontally west from38,10, actual wall37,10 became clear floor (source dig.c zap_dig: maze horizontal digs single wall, no downward dig). West to34,10, troll north wields ranseur but avoided. x33,10 revealed native staircase UP x32,10, stepped west and colon exact 'There is a staircase up here.' T29001, full HP187. Both required coordinates verified: D49 native UP 32,10 and VS 14,16. Important new shortcut x37,10 open connects center; route between VS and native up may require controlled local teleport or digging. Need native stairs D48–47 gaps during actual ascent; use known maps and source guidance for lawful route. Before ritual and Sanctum, prepare endgame plan, preserve 3 food rations, latest artifacts uncursed T28988.",
     "T29001–29038 return from native UP32,10 to exact VS14,16 on physical mapped route. c wand teleportation attempted T29002, exact 'Nothing happens' (depleted; no further regular zaps). Troll adjacent34,9 Lv10 HP43 AC4 used polearm, hit twice then teleported away, min181. Potion b healing stowed into blessed bag T29004 before fire trap; fire trap32,8 T29005 exact no injury, Book glowed dark red but remained intact. 30,8 boulder pushed west two cells then bypass28,9; x27,10→26,9→25,8→24,9→23,10→20,9→22,7→24,6 shocking sphere Lv9 HP40 AC4 killed in 2 strikes after source mhitu.c explmu verification (AT_EXPL only, no item destruction; intrinsic shock resistance). x28,5→27,4→21,4→20,5→19,6→18,7→17,8→15,8→14,9→13,8→12,9→12,13 Ice Devil Lv16 HP60/62 AC−4 killed 3 hits HP186 min, healing protected. x13,14→14,13→16,13→16,17→15,18 vrock Lv12 HP38 AC0 killed 2 strikes, min183. x14,17→14,16 exact vibration and colon, T29038 full HP187/187 and no immediate threats. All artifacts latest full inventory verified: f uncursed papyrus Book, N Bell0:3, P uncursed 7 attached unlit. No spellcasting or status. Excal+6 blessed rustproof, shield X uncursed reflection, g unchanging, U GDSM MR, L/O +2 fireproof, B uncursed, Y/Z rings uncursed, C lev and n conflict open, e digging 1 known charge used, x depleted, c depleted; y Orb0:0, u blessed44 (healing b stowed, plus 3 rations and pickaxe and R waterwalk/T jumping).",
     "INVOCATION SUCCESS confirmed T29041 D49 x14,16: a P exact 'The candelabrum's candles burn brightly! The candelabrum glows with a strange light!' then a N exact 'Bell of Opening issues an unsettling shrill sound...' T29039, immediately r f 'You begin to recite the runes... turn the pages of the Book of the Dead... The floor shakes violently under you!' followed walls bend/crumble, Elvenking drowned, exact 'You are standing at the top of a stairwell leading down!' and colon 'There is a staircase down here.' All HP187, Pw8, AC−13, no statuses. Snuffed P immediately at T29041 exact 'You snuff the candles.' Bell 1 charge consumed expected 0:2, verify live i before descent. D49 actual transformed ring fire x13–15,y15–17 except center; dry rings x12–16 and outer dry20,11; moat x9–10 and18–19, y12–14 and18–20 as source. Native up32,10 unchanged. Source-predicted physical return route verified actual geometry; use C lev or R waterwalk and fire-resistant/protected kit. NO Amulet yet; next enter Sanctum D50 only after current kit and safe exit readiness. Moloch's Sanctum source map noteleport/hardfloor/nommap, up right; navigate right-side rooms via known closed/secret doors, nondiggable walls, temple fire perimeter, high priest left. Use source map aligned to observable stairs, don't assume positions until arrival.",
-    "T29041 full live inventory AFTER invocation and snuff: f the uncursed Book of the Dead formally identified, N Bell0:2, P uncursed 7 attached unlit, all worn gear unchanged B uncursed/Y/Z/C uncursed as appropriate, g unchanging worn, X reflection, U MR, Excal+6. u blessed44 items (healing b stowed, 3 rations, pickaxe & backup equipment), l fire0:1, e digging usable one charge used, c depleted. Safe center x14,16 native save via Shift+S Really save? yes, actual EU launcher Ensslin verified r) Resume last save [nh367-hdf]. Schedule continuation authorized."
+    "T29041 full live inventory AFTER invocation and snuff: f the uncursed Book of the Dead formally identified, N Bell0:2, P uncursed 7 attached unlit, all worn gear unchanged B uncursed/Y/Z/C uncursed as appropriate, g unchanging worn, X reflection, U MR, Excal+6. u blessed44 items (healing b stowed, 3 rations, pickaxe & backup equipment), l fire0:1, e digging usable one charge used, c depleted. Safe center x14,16 native save via Shift+S Really save? yes, actual EU launcher Ensslin verified r) Resume last save [nh367-hdf]. Schedule continuation authorized.",
+    "G7 Sanctum entry PASS: D49 exact new stairs down14,16, safe center, retrieved b potion healing from protected bag T29042 (unknown BUC, confirmed identity and carried), U MR/X reflection/Y FA/Z TC/g unchanging, Excal+6/O very fast/L MC3, known fire/cold/shock/poison resistances, no statuses, 3 rations. Source dat/gehennom.des Sanctum noteleport,hardfloor,nommap, NON_DIGGABLE, temple left, native up source63,15. Actual > descended, D50 x65,17 HP187/187 Pw8 AC−13 at verified stair up (colon exact), map shows B at63,18 distance2 and distant warning1 x62,11. Source coordinate offset +2,+2 verified by actual up. No Amulet yet. Do not rely on local tele/dig for escape; use up65,17 and mapped route. Plan expected route (source general layout, verify actual) from rightmost lower room north via x65,14 secret doors through east chambers toward central corridors and left temple; inspect each observed tile, search walls only on source-backed secret-door candidate. Need high priest at temple altar source18,8→actual20,10. Fire ring source x13/23 and y5/12 plus random hazards. Shield reflection and MR, avoid item damage and no eating corpses."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3210,7 +3212,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D49 T29041 x14,16 exact post-invocation save restored. G7 Sanctum: preserve MR reflection FA g unchanging; known 3 rations, b healing inside bag (retrieve at safe center now before descending), e digging for later but D50 nondiggable/no teleport. Down > then live up verify checkpoint; no assumption of arrival. Genuine Amulet not yet obtained.",
+  "next_action": "D50 Sanctum x65,17 native up verified, HP187. First assess B southwest and warning1, identify if entering combat. Use source offset(+2,+2) and actual map. No local teleport/level teleport or wall digging in Sanctum; maintain return to x65,17. Find high priest and actual genuine Amulet, verify. Do not eat corpses. Before crossing temple fire perimeter protect healing if safe and retrieve afterward.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8684,6 +8686,12 @@
       "observed_at": "2026-12-27T13:02:24.384Z",
       "turn": 29041,
       "summary": "EU Hardfought launcher Ensslin r) Resume [nh367-hdf] restored NetHack 3.6.7-1 dwarven Valkyrie lawful, D49 x14,16 HP187/187 Pw8/33 AC−13 XL15 XP194598 actual post-invocation moat/fire ring intact. No prompt or statuses."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T13:04:05.585Z",
+      "turn": 29042,
+      "summary": "Actual D50 x65,17 HP187/187 Pw8/33 AC−13 XP194598 after >; colon exact staircase up. b healing withdrawn pre-entry. New depth max50. No Amulet yet."
     }
   ],
   "model_metadata": {
