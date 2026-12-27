@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2085,
+  "sequence": 2086,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-27T21:30:06.512Z",
-  "checkpointed_at": "2026-12-27T21:30:06.512Z",
-  "base_revision": "bbc5e03e43084a8fcadd1f631449e97f32eee3fb",
+  "status": "active",
+  "observed_at": "2026-12-27T21:32:01.814Z",
+  "checkpointed_at": "2026-12-27T21:32:01.814Z",
+  "base_revision": "0130166b0e6d12dcb8bcf3edf834f0a2a37f1f1c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -366,7 +366,7 @@
     "Uncursed f wand of teleportation identified through successful isolated floor-object zap T4555; self-zap only if emergency and level permits, exact charges remaining unknown. Keep reserve, verify level restrictions. 3.6.7 u_teleport_mon allows beam on monsters even no-teleport levels, but bhito also teleports boulders; do not shoot through Sokoban boulder absent explicit safe puzzle alternative."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Authorized scheduled continuation: restore exact Attempt26 D6 (36,9) T4599 HP58/58. G8 centipede last seen(34,9), concealed after retreat; don't move west unverified. Observe actual current frame, use controlled eastward retreat/ranged or safe detour (actual geometry) not melee; poison resistance absent. Resume route toward D6 up(13,19), then upper Mines and Sokoban, preserving resources.",
+  "next_action": "Avoid concealed centipede last seen (34,9); observe exact current frame, use safe alternate north route if no forced contact, or controlled ranged defense if visible. Return to D6 upstairs and main dungeon/Sokoban.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -836,6 +836,12 @@
       "observed_at": "2026-12-27T21:30:06.512Z",
       "turn": 4599,
       "summary": "Centipede farlook at34,9 T4598, retreated to36,9 T4599 full HP; glyph no longer visible. Native S/y verified at T4599, authenticated Ensslin launcher resume nh367-hdf."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T21:32:01.814Z",
+      "turn": 4599,
+      "summary": "Authenticated Ensslin launcher resumed exactly D6 (36,9) T4599 HP58/58; v confirms 3.6.7-1 post-release 8b4a575d7e9df6eacf187bfed899886b4b79e5f6. Centipede still not visible, location unverified."
     }
   ],
   "model_metadata": {
