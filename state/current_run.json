@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2004,
+  "sequence": 2005,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T14:12:47.923Z",
-  "checkpointed_at": "2026-12-27T14:12:47.923Z",
-  "base_revision": "a04582ddfdc64b71741bb977cf39642db1e7c0ad",
+  "status": "paused",
+  "observed_at": "2026-12-27T14:26:39.330Z",
+  "checkpointed_at": "2026-12-27T14:26:39.330Z",
+  "base_revision": "c5f63983669fd92f7ac3a02168ef4d966f57dc9d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 47,
     "max_dungeon_level": 50,
-    "turn": 29282,
-    "x": 40,
-    "y": 20
+    "turn": 29325,
+    "x": 38,
+    "y": 14
   },
   "stats": {
     "hp": 187,
     "hp_max": 187,
-    "power": 0,
+    "power": 5,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 206485
+    "experience_points": 207452
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1939,8 +1939,8 @@
       "identity": "elven dagger",
       "quantity": 1,
       "buc": "unknown",
-      "wear": "carried outside bag",
-      "notes": "T26041 x43,3 exact pickup after freeing five inventory slots, not wielded or quivered; expert dagger skill, use only if trajectory safe."
+      "wear": "quivered/at ready, carried",
+      "notes": "T26041 x43,3 exact pickup after freeing five inventory slots, not wielded or quivered; expert dagger skill, use only if trajectory safe. T29301 thrown at cockatrice from distance2, confirmed hit; recovered at33,8 T29303 exact at ready. Do not rely on unverified throw if target beyond line."
     },
     {
       "letter": "k",
@@ -2982,7 +2982,8 @@
     "D50 ascension route with Amulet: T29192 b stowed before leaving temple. 20,9→21,10→21,13→21,14 fire→22,15→25,15. Priest summoned insects; bypassed to26,14. Unseen spiked pit at27,13 T29200, escape verified by wearing Lev C T29201, priest inflicted severe attacks HP121, continued28,12→29,11→30,10→31,9 dry, removed C and wore conflict T29205. Through33,9→34,10→35,10 known fire→36,10→37,10→37,9→37,8. b retrieved T29211, then 38,8→42,8→43,8→44,9→45,9→46,10→47,11 (avoid cockatrice46,11)→48,12→48,13→48,14→48,15→49,16→50,17→52,17→53,16→54,15→56,15→56,14→56,13→63,13→63,12→63,11→66,12→66,14→66,15→65,16→65,17 native up. HP restored 187/187. T29241 conflict removed, Z TC restored left; Y FA right; C and p carried. b stowed T29242 ready for D49 fire. Actual Amulet q carried, no corpses eaten.",
     "D50 native up65,17 used successfully T29242 to D49 native down14,16 (center). T29244 equipped C lev left after removing TC, crossed fire15,16 protected b, then 16,15→17,14→18,13→19,12→20,11 dry, evaded ogre king one hit HP182, continued21,10→23,10, gargoyle blocked24,9 killed T29251 (steth Lv9 HP28 AC−4, two hits). At T29250 automatic 'You sense your surroundings (For instructions type a ?)' was browse_map/getpos per src/detect.c, Escape safely closed, no world turn. 24,9→25,8→26,9→27,10→28,9→29,8→30,8→31,8→32,8 fire escaped→33,8. Black pudding Lv15 HP48 AC6 blocked34,9: h wand cancellation SE T29258, stethoscope verified cancelled; two Excalibur hits killed T29259, no split or equipment corrosion, HP187. 34,9→33,10, removed Lev dry, TC left restored, stepped on native up32,10 and b healing withdrawn. T29264 native ascent successful to D48 x72,6 newly confirmed native down; D48 known native up9,6 on earlier run. Map east end partially unexplored; use mapping/terrain route or controlled teleport if actual teleport ability/charge verified, Amulet can cause teleport failure. Native save confirmed Ensslin EU launcher r Resume nh367-hdf.",
     "D48 native down72,6→68,6→68,4→66,4→66,8→61,8, discovered NE connections. T29275 black glow; full i audit: actual C lev cursed and w wand poly(0:0) cursed; q Amulet, a blessed Excal, U MR, X reflection, all worn gear including Z TC/Y FA remained intact and uncursed; blessed u and y. Source 3.6.7 zap.c cancel_item always unbless/uncurse and does not change ring of levitation type; bhito WAN_CANCELLATION applies to floor objects. Dropped C on isolated tile61,8, stepped east62,8, z h west T29276; long worm arrived adjacent on ring, steth Lv13 HP46 AC5, killed in two individually checked hits, HP187. T29278 picked up only exact C uncursed ring of levitation from pile, verified effect. No corpse. h remaining charges unknown; never bag. Current map x61,8 dry and no nearby threat, power29. Need reach known native up9,6. Ctrl+t requires30 Pw, current TC and intrinsic verified; Amulet 1/3 fail, no random destination if actual prompt and verified target.",
-    "D48 x61,8→60,8→60,9 Pw30 T29280; brief telepathy via s showed no intelligent enemy within close range of known native stair9,6 (storm giants south y12–14). Removed s, ^T T29281 prompted exact controlled target (no Amulet failure). Chose coordinates9,6 from60,9 using getpos, actual hero teleported to9,6; colon explicitly staircase up. Pw30→0 and no HP loss; spent100 nutrition, no hunger status yet. Native < succeeded D47 down40,20 T29282 full HP. D47 up still unlocated; known north/west path from prior trapdoor36,16→37,16→38,17→38,20→40,20. Explore actual observed maze with frontiers, avoid optional mobs, source rules. Do not rely on at-will TP until power>=30. Spontaneous tele control can target known stairs only once found."
+    "D48 x61,8→60,8→60,9 Pw30 T29280; brief telepathy via s showed no intelligent enemy within close range of known native stair9,6 (storm giants south y12–14). Removed s, ^T T29281 prompted exact controlled target (no Amulet failure). Chose coordinates9,6 from60,9 using getpos, actual hero teleported to9,6; colon explicitly staircase up. Pw30→0 and no HP loss; spent100 nutrition, no hunger status yet. Native < succeeded D47 down40,20 T29282 full HP. D47 up still unlocated; known north/west path from prior trapdoor36,16→37,16→38,17→38,20→40,20. Explore actual observed maze with frontiers, avoid optional mobs, source rules. Do not rely on at-will TP until power>=30. Spontaneous tele control can target known stairs only once found.",
+    "D47 from native down40,20→39,20→38,19→38,17→37,16 (xan blocked west, killed 2 strikes no injury, Grimtooth left at36,16)→36,16→34,16→34,18→32,18; gargoyle at32,17 Lv9 HP37 AC−4 destroyed 2 strikes T29291 full HP; north to32,14 stone golem Lv20 HP60, 3 attacks destroyed T29295 (min183), statue at32,13. 32,13→32,10→30,10→30,8→31,8. Cockatrice two tiles east, threw j elven dagger at distance2 T29301 then killed approaching c with one Excal strike. No stoning, no corpse eaten. Recovered j at33,8 T29303. East to38,8→38,4→42,4, clairvoyance expanded center-east map T29310; 42,4→42,10→40,10 discovered level teleporter at40,9, avoid. West34,10 then35,10→36,11→36,12→35,12→34,13→34,14→38,14. Clairvoyance expanded further T29325. Current 38,14 safe, native up still unknown. Candidate observed frontiers using cardinal BFS (known .# only): x47,14 via 8866662266666; 43,20 via886666222222226; 44,20; 46,20; 47,20; 47,12; 36,20 via88666622442244224422; choose safe current route and revisit full maps from actual terminal. West map edge around x28? Need systematically reach west/east frontier. Native save and launcher Ensslin/r verified."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3237,7 +3238,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D47 native down40,20 HP187. Find native up, then continue D46 (known up28,6; native down from this ascent to verify). Keep guard for Wizard interference/Amulet, no corpse eating, safe ration when Hungry.",
+  "next_action": "Resume same Attempt25 D47 x38,14 T29325, HP187, Pw5, genuine q Amulet carried, Z TC/Y FA worn, C uncursed, b healing accessible. Need locate D47 native up. D47 maze partial, safe guarded frontier exploration (actual terrain, known traps). Consider pickaxe for legitimate shortcuts if BUC checked or enough wand digging charges while preserving for Earth. Spontaneous control TP to known mapped safe frontier only, not unobserved unseen ground. Do not eat corpses; food ration if Hungry. Avoid level teleporter40,9. Next native D46 up28,6 known. No ascension yet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8777,6 +8778,12 @@
       "observed_at": "2026-12-27T14:12:47.923Z",
       "turn": 29282,
       "summary": "Controlled ^T succeeded with Amulet from D48 x60,9 to native up9,6, colon verified, native ascent to D47 x40,20. HP187 AC−13."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T14:26:39.330Z",
+      "turn": 29325,
+      "summary": "D47 successfully explored partial maze with full HP, killed xan/gargoyle/stone golem/cockatrice safely, found level teleport trap40,9, native saved on dry38,14. EU logged Ensslin, r Resume verified."
     }
   ],
   "model_metadata": {
