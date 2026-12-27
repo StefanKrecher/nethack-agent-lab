@@ -1,3 +1,6 @@
+## 2026-12-27 20:31 UTC — CP2071
+Attempt26, NetHack 3.6.7-1 Val-Dwa-Fem-Law, saved T3914 Mines D6 (11,19), full 58 HP, AC−2, XL5, Pw7/7, $71. Blindness resolved without injury, hobbit killed, Mines D6 reached and extensively mapped. No visible down stair yet; known terrain checked T3900. Remaining frontiers noted. Native save and authenticated resume launcher verified; CP2071 validation green. No ascension yet.
+
 ## 2026-12-27 20:00 UTC — CP2066
 Attempt 26 saved T3488, Gnomish Mines D5 (53,14), HP58/58 AC−2 XL5 Pw7/7 gold71 Dx13. Yellow light triggered by hostile hobbit's thrown dagger at T3470 caused blindness, no HP loss; immediate retreat 18 turns through known map, native save and authenticated resume launcher verified. Blindness remains; safely restore and execute G8 (no blind exploration), use intrinsic telepathy and controlled retreat/short safe search until sight returns. New Mines down staircase (43,16) discovered, not yet reached; whistle found, west passage reached after source-backed weight management; spiked pit (70,12) avoided after full recovery. Seven remaining rocks stashed at (53,12); D3 book/tin stashed (65,13). CP2066 commit 3792b9d, CI 52163703276 green. No ascension yet.
 
