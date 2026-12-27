@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1955,
+  "sequence": 1956,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T09:09:38.220Z",
-  "checkpointed_at": "2026-12-27T09:09:38.220Z",
-  "base_revision": "fda268fef34771c8f56ebacc16f63e3c72173c90",
+  "observed_at": "2026-12-27T09:12:46.068Z",
+  "checkpointed_at": "2026-12-27T09:12:46.068Z",
+  "base_revision": "1bf074308277c0bd49896a92053f35b85cefcb31",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Wizard's Tower top (wizard1)",
-    "dungeon_level": 40,
+    "branch": "Gehennom",
+    "dungeon_level": 30,
     "max_dungeon_level": 46,
-    "turn": 27826,
-    "x": 34,
-    "y": 14
+    "turn": 27827,
+    "x": 12,
+    "y": 4
   },
   "stats": {
     "hp": 187,
@@ -895,7 +895,7 @@
       "quantity": 1,
       "buc": "blessed",
       "wear": "carried outside bag",
-      "notes": "Actual kill Surtur Home4 T20998-99, actual Quest item pickup text and direct i y glass orb named The Orb of Fate T21001. Source 3.6.7 include/artilist.h actual carried SPFX_WARN|SPFX_HSPDAM|SPFX_HPHDAM, SPFX_LUCK, Valkyrie role, LEV_TELE invocation; keep outside bag for damage-halving and warning. Source dat/Valkyrie.des generates blessed crystal ball5, actual BUC/charges not direct. Do not invoke via ordinary apply; #invoke levelport with TC Z and exact positive relative Quest level1 per teleport.c, no zero or negative. No invocation yet. T21004 actual #invoke y yielded 'To what level do you want to teleport?', positive exact '1' entered after source review, actual Home1 arrival; Orb stays carried, invocation cooldown now unknown (source rnz(100) etc). Do not assume ready again without verification. T21008 actual i after Norn thanks: 'the blessed Orb of Fate (0:5)' direct identity/BUC/charges; previous hypotheses superseded. The 5 refers to crystal ball charges, not the invocation cooldown. Orb carried outside bag. T21204 second invoke from Rogue with exact positive29 reached Castle dry western maze, Paw14 unchanged. Invocation cooldown reset now; no repeat until meaningful elapsed. T21418 third controlled invocation exact positive30 from Main Castle, actual Valley entry message and D30, full HP/Pw. Cooldown reset again; do not retry before sufficient elapsed. T21629 single checked invoke y after elapsed211, prompt exact level15, actual D15 arrival T21630. Cooldown reset now. T24462 actual successful controlled #invoke y exact positive 39, D40 noteleport→D39 x30,4, HP153 unchanged. Cooldown reset, no repeat until meaningful elapsed. T24674 exact controlled #invoke y positive38, actual arrival D38 x4,13 west levregion T24675, HP153 unchanged. Cooldown reset.",
+      "notes": "Actual kill Surtur Home4 T20998-99, actual Quest item pickup text and direct i y glass orb named The Orb of Fate T21001. Source 3.6.7 include/artilist.h actual carried SPFX_WARN|SPFX_HSPDAM|SPFX_HPHDAM, SPFX_LUCK, Valkyrie role, LEV_TELE invocation; keep outside bag for damage-halving and warning. Source dat/Valkyrie.des generates blessed crystal ball5, actual BUC/charges not direct. Do not invoke via ordinary apply; #invoke levelport with TC Z and exact positive relative Quest level1 per teleport.c, no zero or negative. No invocation yet. T21004 actual #invoke y yielded 'To what level do you want to teleport?', positive exact '1' entered after source review, actual Home1 arrival; Orb stays carried, invocation cooldown now unknown (source rnz(100) etc). Do not assume ready again without verification. T21008 actual i after Norn thanks: 'the blessed Orb of Fate (0:5)' direct identity/BUC/charges; previous hypotheses superseded. The 5 refers to crystal ball charges, not the invocation cooldown. Orb carried outside bag. T21204 second invoke from Rogue with exact positive29 reached Castle dry western maze, Paw14 unchanged. Invocation cooldown reset now; no repeat until meaningful elapsed. T21418 third controlled invocation exact positive30 from Main Castle, actual Valley entry message and D30, full HP/Pw. Cooldown reset again; do not retry before sufficient elapsed. T21629 single checked invoke y after elapsed211, prompt exact level15, actual D15 arrival T21630. Cooldown reset now. T24462 actual successful controlled #invoke y exact positive 39, D40 noteleport→D39 x30,4, HP153 unchanged. Cooldown reset, no repeat until meaningful elapsed. T24674 exact controlled #invoke y positive38, actual arrival D38 x4,13 west levregion T24675, HP153 unchanged. Cooldown reset. T27827 exact controlled invocation positive30 from Wizard1 to D30 Valley x12,4, cooldown reset; no local TP reliance.",
       "charges": 5
     },
     {
@@ -2842,7 +2842,8 @@
     "MAJOR T27777→78 Wizard of Yendor killed by G death ray; exact observed message. Prior blindfold telepathy T27731 farlook Wizard x40,11; after crossing to x38,13 visible wizard quaffed speed and inner diagonal opening x39,12 '.' confirmed. Hell hound behind Wizard used fire breath, reflection shield reflected. Book of the Dead NOT acquired. Attempted NE diagonal x38,13→x39,12 failed 'You are carrying too much to get through.' Source 3.6.7 src/hack.c cant_squeeze_thru: inv_weight()+weight_cap()>600 prohibits squeeze between two rock blockers. Need temporarily reduce actual weight <=600 on DRY protected tile without risking invocation artifacts or bag contents; alternatively wrest remaining x digging and open orthogonal wall x39,13 from x38,13, with safe retreat. Do not drop bag over water. T27731–51 killed marilith, vampire lord (bat transformed), multiple giant eels/krakens/piranha with Q preventing wraps. Retreated dry x34,14 and regenerated to187/187; T27786 native S/y verified same EU Ensslin launcher r [nh367-hdf]. No loss beyond F destroyed and G used; G normal depleted. Retain all Q/R/C/Y water kit; return route from x34,14 via x35,14→36,14→37,14 dry bridge→38,13 water→39,12 dry diagonal gap when weight resolved. Hell hound last near x40,12, remaining aquatic threats possible. Wizard dead, may resurrect with time; prioritize Book retrieval next session.",
     "TEMPORARY STASH — x34,14 Wizard1 dry room. T27787 7 uncursed candles removed from u, T27788 all attached to P Candelabrum unlit; T27789 e uncursed remove curse retrieved. T27790 multi-drop on dry tile while Lev: bag u blessed containing 41 items explicitly intact on floor; 3084 gold, E pyramidal amulet, g unchanging, m dart, j elven dagger, T jumping boots, O speed boots, L protection cloak, q2 food rations, r shock ring, A zinc wand, w cold, W lightning, f sleep, t undead turning, K fire horn. G empty death wand shattered from drop while levitating; not retained. All exact reduced inventory: o reflection, a Excal+6, J/B/R/X/Q/U armor, b C-ration, D wolfsbane, d lizard, e RC, n/Y/C/S/p/Z rings, x digging empty/l fire0:1/k slow, P7 candles unlit N Bell0:3, s blindfold z lantern v camera0:2 V marker1:6 y Orb0:5 i key H stethoscope I unicorn horn M luckstone. Estimated actual weight ~567 from 3.6.7 objects.c, Book adds20 (<600 threshold), actual squeeze still must verify. Return promptly to x34,14 and recover all staged items on dry with Lev removed only then. Essential N/P/Orb, Q/R/C/Y, MR/dual reflection/Excal, RC and l lizard etc retained.",
     "MAJOR T27810 BOOK ACQUIRED. Reduced load succeeded T27807 x38,13→x39,12 tight diagonal, then T27808 x40,11 dry Wizard death square, farlook papyrus spellbook. Removed Lev only on dry and comma acquired f papyrus spellbook; source unique Book of the Dead. C-ration eaten only after Hungry, T27812 Lev restored on dry. Four squeaky boards around center and antimagic x40,10; avoid. Current x40,11 HP187/187 and water Q/R/C/Y active. Return southwest x39,12→38,13 water→37,14 dry bridge→36,14→35,14→34,14 STASH, do not forget. New piranha or aquatic threats possible; fourth kraken and hell hound killed. z depleted lantern also staged x34,14.",
-    "T27813–20 all artifact recovery and return succeeded: x40,11→39,12→38,13→37,14 dry bridge→36,14→35,14→34,14. Removed Lev only after reaching dry x34,14; all 18 surviving stash entries incl blessed bag u 41 items and 3084 gold recovered. Exact full inventory T27826 verifies f papyrus book, P uncursed 7 candles attached unlit, N Bell0:3, y blessed Orb0:5, e uncursed RC, q2 food rations, d lizard, Q/R/C carried OFF, O/L worn, Z/Y active, h new letter depleted sleep. No status, HP187 AC-13. No stash loss except depleted G shattered during initial Lev drop. Book BUC unknown; source uniquely identifies; do not read outside invocation."
+    "T27813–20 all artifact recovery and return succeeded: x40,11→39,12→38,13→37,14 dry bridge→36,14→35,14→34,14. Removed Lev only after reaching dry x34,14; all 18 surviving stash entries incl blessed bag u 41 items and 3084 gold recovered. Exact full inventory T27826 verifies f papyrus book, P uncursed 7 candles attached unlit, N Bell0:3, y blessed Orb0:5, e uncursed RC, q2 food rations, d lizard, Q/R/C carried OFF, O/L worn, Z/Y active, h new letter depleted sleep. No status, HP187 AC-13. No stash loss except depleted G shattered during initial Lev drop. Book BUC unknown; source uniquely identifies; do not read outside invocation.",
+    "MAJOR T27827 controlled Orb levelport out of Wizard1 verified via #invoke y exact positive30 D30 Valley arrival x12,4 HP187/187 AC-13, no nearby visible hostile; Moloch altar x5,12 near west, known spiked pit16,7. Source 3.6.7 teleport.c level_tele excludes Amulet/endgame/Sokoban but not no-local-teleport Wizard tower; source artifact.c LEV_TELE calls level_tele. Orb last success T27827, new hidden cooldown rnz(100); avoid blind retries. D30 no local tp. BUC check Book on altar with peaceful priestess, no sacrifice/prayer, then prepare endgame and use Orb D46 only when sufficient cooldown."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3097,7 +3098,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "Research source 3.6.7 level teleport restrictions in Wizard tower with Orb + Z, then plan fastest safe exit/altar BUC check and return to D46 Vibrating Square. Book f BUC unknown, P/N confirmed noncursed. Preserve all artifacts, avoid reading Book outside invocation. If levelport cannot directly leave tower, use documented ladder/portal route. No unneeded combat.",
+  "next_action": "D30 west temple: navigate x12,3→16,3→16,6; known pit16,7 can float over with C temporarily replacing Z (Y retained), then restore Z on dry16,8. Route x15,9→13,9→12,8→7,8→7,11→5,12 Moloch altar; verify peaceful priestess and no conflict, drop/pick Book f separately on dry altar for BUC. Assess exact known resources for final gates, prioritize portal navigation and reliable healing/digging if obtainable. Orb cooldown restarted, no blind retries.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8343,6 +8344,12 @@
       "observed_at": "2026-12-27T09:09:38.220Z",
       "turn": 27826,
       "summary": "All dry stash recovered T27820, gold3084, blessed bag41; exact full i T27826 all three invocation artifacts and standard kit, 187/187 HP AC−13. No Lev or temporary stash; all essential items preserved."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T09:12:46.068Z",
+      "turn": 27827,
+      "summary": "Actual Orb #invoke y → positive30, arrival D30 Valley x12,4 HP187 Pw33 AC−13 normal, no statuses. All artifacts held. Exact successful levelport out of Wizard1."
     }
   ],
   "model_metadata": {
