@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1896,
+  "sequence": 1897,
   "run_id": "attempt-25",
-  "status": "active",
-  "observed_at": "2026-12-27T02:20:17.760Z",
-  "checkpointed_at": "2026-12-27T02:20:17.760Z",
-  "base_revision": "43955323d4ac99b0f8afa0fa0079ead2312dc2f2",
+  "status": "paused",
+  "observed_at": "2026-12-27T02:24:54.545Z",
+  "checkpointed_at": "2026-12-27T02:24:54.545Z",
+  "base_revision": "52c030faee4e7a553756aa1c4a1f8247b9334c81",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom (Valley of the Dead)",
     "dungeon_level": 30,
     "max_dungeon_level": 42,
-    "turn": 25985,
-    "x": 41,
-    "y": 15
+    "turn": 26017,
+    "x": 59,
+    "y": 3
   },
   "stats": {
-    "hp": 177,
+    "hp": 179,
     "hp_max": 179,
-    "power": 22,
+    "power": 25,
     "power_max": 32,
     "ac": -13,
     "xl": 14,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 118908
+    "experience_points": 119211
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1891,6 +1891,14 @@
       "buc": "unknown",
       "wear": "carried outside bag",
       "notes": "T25976 large box44,16 two negative untrap, opened safely, only two light scrolls recovered. BUC check before reading or blanking."
+    },
+    {
+      "letter": "Q",
+      "identity": "potion of object detection",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "T26017 exact selective pickup at D30 x59,3. Known type, BUC unknown; not healing. Ring of stealth left on floor. Source-check safe use and BUC before drinking."
     }
   ],
   "identified_items": [
@@ -2620,7 +2628,8 @@
     "D21 restored exact, normal reconnect/login successful. T25911–25935 safe known route via17,5 avoiding bear trap16,5, 18,5..7→19,8→21,8→21,9→22,10..13 east38,13→39,14→47,14→48,15→49..54,16. Remote warning cluster in known NE throne room ignored after individual stop/reassessment, no contact, no damage. Actual down54,16 colon and D22 native arrival x35,4 T25936 HP179/179 Pw17. Known D22 zoo near down60,16 and historical worm; avoid needless traversal risk. Verified rendered hterm X-ROW text with blank lines preserved and map exactly 21 rows, status correctly parsed; guard stops on new threats/HP/status/prompt. G3/G7/G8: one bounded Orb attempt at elapsed184 turns on clear D22 native up is justified to bypass populated zoo and return to mapped D42, not unlimited wait. Source artifact.c arti_invoke cooldown rnz(100), failure adds d(3,10) and must not retry until meaningful progress; rnd.c formula yields variable cooldown, cannot assume success. Actual Z TC left/Y FA right, Orb blessed, full HP, death0:7, no healing; D42 previous dry native down and mapped maze available, verify arrival and identify threats immediately. If no prompt cooldown failure, take known safe route and no retry until substantial elapsed.",
     "CRITICAL D22 Orb attempt actual ready at elapsed184; exact positive42 submitted. Actual destination D30 Valley of Dead, NOT D42, because NetHack3.6.7 teleport.c level_tele when u.uz.dnum==medusa_level.dnum and desired >= main depth end calls find_hell(&newlevel), i.e. branch entrance. New Orb cooldown reset T25937. Actual message invisible Asmodeus reads scroll create monster! Hero x69,15 cursor verified, HP179/179 Pw17, no status effects, surrounding v68,15, G70,15, &69,16, q70,16, warning4 x71,16, cockatrice glyphs68/70 y14 and68/69 y13, others south, native UP69,19 (check cursor and layout before retreat). Exact monster identities beyond message unknown; do not assume G hostile or & definitely Asmodeus without farlook. Source monst.c Asmodeus LVL105 speed12 AC−7 MR90 claw4d4/cold6d6, covetous wants Amulet, demon excluded death ray, CR/half phys protect but not inventory. No local teleport Valley, A exhausted and Orb just used. G2/G5/G8 plan prioritize conflict on left after removing Z (Y right retained) while HP full, if feasible and stage all checks; consider immediate movement away if exact escape opens; do not hit cockatrices or peaceful G, preserve lizard and horn, G0:7 reserved for living threats/Wizard. Native up south is contested. No healing available, monitor HP every action and act before lethal. Need no blind input and source-validated crowd control. Correct branching rule: from main T25936 target D42 clamps to Valley; future levelport to deep target from inside Gehennom after ready.",
     "D30 T25937–49 emergency resolved: exact west v statue steam vortex, east G peaceful gnomish wizard, south invisible Asmodeus confirmed. north c chickatrices. Removed Z; Asmodeus escaped upstairs T25937, HP175/179 after baluchitherium. Equipped n conflict T25938, min168HP; chickatrices attacked each other, baluchitherium killed white dragon and one petrified by chickatrice, xorn and large dog both killed in two individually verified Excal hits, Q quantum mechanic killed by another after one hit. Avoided attacking peaceful gnome, no stoning. Xorn scroll68,16 lies over wall and diagonal movement failed no turn, leave. Moved x70,15→69,16→69,17→68,17→67,18→66,18→65,18→64,17→63,17→62,17; hostile pursuing housecat killed one strike. Full HP restored179. Correct native up68,19 (trap67,19), not69,19. Gnome remains alive observed69,19 then68,18. Distant crowd east, no adjacent threats x62,17. Removed n T25949, wore S +2 protection left, AC−15, Y right. No local teleport and no Orb until meaningful cooldown; D30 is Gehennom branch, can use controlled positive42 from here once ready, not from main. Known potion glyph x58,3 and x43,16, actual type/BUC unknown, prioritize pickup safely. Need proceed west across mapped route and find supplies and safer recoverable level transition. Avoid optional demon princes.",
-    "T25949–85 D30 re-crossing via southern corridor x62..54,17→53,18→51,18; destroyed vampire bat, risen vampire lord with 3 controlled Excal hits, no drain; 176 min HP. Candle b lit individually; reserve eight untouched. Two hits killed isolated mumak, three giant zombie, no additional damage. Potion glyph x42,16 disappeared, exact farlook floor; no potion recovered. Two negative untrap checks on box44,16, opened safely; only two scrolls of light j recovered. Telepathy showed ice devil41,11, bone devil31,12, ghosts; restored sight. Ron's ghost destroyed, n conflict left equipped with Y right. John's ghost destroyed at T25984 but another ghost with same name touched after movement; x41,15 actual grave and wand of create monster, no healing or escape gain. Avoid unnecessary fighting and wand pickup; consider known northern route after assessing ice devil. Current HP177/179 AC−13, no statuses, no local tele; Orb cooldown 48 turns. Native down3,3 via Moloch temple, route previously validated."
+    "T25949–85 D30 re-crossing via southern corridor x62..54,17→53,18→51,18; destroyed vampire bat, risen vampire lord with 3 controlled Excal hits, no drain; 176 min HP. Candle b lit individually; reserve eight untouched. Two hits killed isolated mumak, three giant zombie, no additional damage. Potion glyph x42,16 disappeared, exact farlook floor; no potion recovered. Two negative untrap checks on box44,16, opened safely; only two scrolls of light j recovered. Telepathy showed ice devil41,11, bone devil31,12, ghosts; restored sight. Ron's ghost destroyed, n conflict left equipped with Y right. John's ghost destroyed at T25984 but another ghost with same name touched after movement; x41,15 actual grave and wand of create monster, no healing or escape gain. Avoid unnecessary fighting and wand pickup; consider known northern route after assessing ice devil. Current HP177/179 AC−13, no statuses, no local tele; Orb cooldown 48 turns. Native down3,3 via Moloch temple, route previously validated.",
+    "T25985–26017: returned east from wand, destroyed Frans' ghost in 3 checked hits blocking north. Moved x43,15→43,9→44,8→45..55,8→56,7 then east→62,7→63,6→64,5→63,4→63,3. Ice devil bypassed rather than fought, min177 HP, full179 restored; n conflict left,Y right. At63,3 no adjacent enemies, removed O speed boots, wore T jumping boots. #jump cursor x60,3 dark part of room (illegal) with single candle; instead x61,3 exact floor of a room valid. Actual 'You pass right over a dart trap' x62,3; landed61,3 no damage. Removed T and restored O exact speed increase T26015 AC−13. West to x59,3 actual potion of object detection and ring of stealth; selectively acquired Q potion only. No ordinary healing acquired. T26017 native S/y exact EU lobby 'Logged in as: Ensslin', r Resume last save [nh367-hdf] confirmed. No adjacent monsters; warning2 x58,6 across walls. No owner pause; bounded scheduled episode save. Next episode login/r exact only and reconcile. From59,3 west58..56,3→56,4→55,5 then mapped west route toward Moloch temple; remove conflict before priestess. Orb cooldown age~80; branch clamp corrected, at safe time within Gehennom consider exact target D42, but first assess healing and safe transit. Reserve eight candles incl seven for invocation."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -2873,7 +2882,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Candelabrum of Invocation and Bell of Opening secured; safely recover HP and healing reserves, secure Book of the Dead, locate invocation square and establish safe native stairs for Amulet return.",
-  "next_action": "Assess nearby ghost/ice devil with actual observations; proceed toward known route north x43,14→43,9→44,8→45,8 if safely accessible; otherwise retreat and alternative. No create monster use. Seek healing; source branch clamp correction means Orb controlled levelport from Valley itself when ready. Save safely before episode cutoff.",
+  "next_action": "Resume Attempt25 via same Hardfought EU native r after verified auth and CI. Continue west via known safe route past D30 traps toward down3,3; if safe and ready, controlled Orb levelport from inside Gehennom. No local teleport and no healing. Seek healing in nonoptional route, prepare Book approach using G wand of death, MR/reflection and source-based Wizard engagement. Before invocation, ensure final survival and resource gate.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7765,6 +7774,12 @@
       "observed_at": "2026-12-27T02:20:17.760Z",
       "turn": 25985,
       "summary": "Direct DOM and AX: x41,15 grave, sees wand of create monster; T25985 HP177/179 AC−13 Pw22/32 XP118908. Two scrolls of light, exact prior box, separate candle lit; ring conflict n left, Y retained."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T02:24:54.545Z",
+      "turn": 26017,
+      "summary": "S/y confirmed native save in EU Ensslin launcher with r [nh367-hdf], last live screen D30 x59,3 T26017 HP179/179 Pw25/32 AC−13 XP119211 no statuses. Object detection Q exact pickup, ring of stealth left. Jump across x62,3 validated x61,3 after rejecting dark x60,3. O restored."
     }
   ],
   "model_metadata": {
