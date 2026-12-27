@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2082,
+  "sequence": 2083,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-27T21:22:00.155Z",
-  "checkpointed_at": "2026-12-27T21:22:00.155Z",
-  "base_revision": "a0c89f555c48a23b818693dd645c8e035f9c072e",
+  "observed_at": "2026-12-27T21:26:10.367Z",
+  "checkpointed_at": "2026-12-27T21:26:10.367Z",
+  "base_revision": "969001b5cefdba578f20c5af426b1b8fdd1e5295",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 7,
-    "turn": 4511,
-    "x": 36,
-    "y": 8
+    "turn": 4555,
+    "x": 68,
+    "y": 4
   },
   "stats": {
     "hp": 58,
@@ -46,11 +46,11 @@
     "Actual worn uncursed +3 small shield, AC6. Intrinsic cold resistance from 3.6.7 Valkyrie role initialization is source-backed; not independently enlightened.",
     "Actual +0 banded mail worn T580, AC0 (was6), confirmed inventory. Pet voluntarily stepped on isolated item without reluctance T571; BUC likely noncursed, not formally identified.",
     "Intrinsic telepathy from fresh floating eye corpse, T2158 exact 'You feel a strange mental acuity.' 3.6.7 intrinsic works when blind, not general sight. No blindfold yet.",
-    "Intrinsic permanent fire resistance acquired T2611 from fresh fire ant corpse on verified Elbereth, exact 'You feel a momentary chill.' 3.6.7 eat.c givit FIRE_RES HFire_resistance |= FROMOUTSIDE. Does not confer item-fire protection; keep inventory protected."
+    "Intrinsic permanent fire resistance acquired T2611 from fresh fire ant corpse on verified Elbereth, exact 'You feel a momentary chill.' 3.6.7 eat.c givit FIRE_RES HFire_resistance |= FROMOUTSIDE. Does not confer item-fire protection; keep inventory protected.",
+    "Verified source-backed wand f of teleportation (emergency escape on teleport-permitted levels; charges remaining unknown)."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
-    "Pine wand f may be cancellation, make invisible or teleportation based on source engrave.c and observed prior engraving vanished. No confirmed identity; don't zap hero/pet or bag until verified.",
     "Pet tests on f/g observed voluntary walking over isolated wand without reluctance; likely noncursed at test, not exact BUC identification.",
     "Steel wand i uncursed showed no notable engraving effect, possible nothing/opening/locking/probing/undead turning; no confirmed escape or attack capability.",
     "Effective strength status St:18/01 confirmed after wearing blessed +1 strength ring; schema strength integer base remains 18."
@@ -91,11 +91,11 @@
     },
     {
       "letter": "f",
-      "identity": "pine wand (unidentified)",
+      "identity": "wand of teleportation (source-backed identification)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D2 x28,6 picked T103, isolated dog stepped voluntarily with no reluctant message T113, picked back T115. Likely noncursed; BUC not formally identified. Engraving T116–117 caused old engraving to vanish, possible cancellation/make invisible/teleportation, not confirmed. One charge used. T4328 offer 75, refused/recovered, base 200 from confirmed shopkeeper 3/8 factor. Combined with engraving vanish test: cancellation or teleportation, excludes make invisible base150. Safely test single isolated floor object outside town with clear trajectory and no monsters; no self-zap."
+      "notes": "D2 x28,6 picked T103, isolated dog stepped voluntarily with no reluctant message T113, picked back T115. Likely noncursed; BUC not formally identified. Engraving T116–117 caused old engraving to vanish, possible cancellation/make invisible/teleportation, not confirmed. One charge used. T4328 offer 75, refused/recovered, base 200 from confirmed shopkeeper 3/8 factor. Combined with engraving vanish test: cancellation or teleportation, excludes make invisible base150. Safely test single isolated floor object outside town with clear trajectory and no monsters; no self-zap. T4555 isolated floor dagger disappeared after directional zap west (68,4→67,4), no monster/other objects, room safe. 3.6.7 zap.c bhito: cancellation cancel_item doesn't remove physical dagger, teleportation rloco moves object; prior vanished engraving and base200 restrict candidates, hence teleportation verified from observations. Not formally auto-ID in display; charges unknown, two known uses, latest successful. Emergency use only where allowed, no guarantees of safe destination."
     },
     {
       "letter": "g",
@@ -228,10 +228,10 @@
     {
       "letter": "h",
       "identity": "very corroded +0 dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "wear": "at the ready",
-      "notes": "Prior h lichen was consumed T3241. Original corroded dagger b recovered from (70,10) at T3583 into now free h, exact inventory T3621. T3790 thrown at acid blob, corroded further, recovered T3795 at ready."
+      "wear": "teleported from isolated floor tile, destination unknown",
+      "notes": "Prior h lichen was consumed T3241. Original corroded dagger b recovered from (70,10) at T3583 into now free h, exact inventory T3621. T3790 thrown at acid blob, corroded further, recovered T3795 at ready. T4553 dropped at D7 (67,4), T4555 f zap west from (68,4) removed object, no lingering glyph. Deliberately low-value test target; do not assume recovery."
     },
     {
       "letter": "w",
@@ -346,7 +346,8 @@
     "T4308–4336 Minetown: native restore confirmed; moved to outside shop (33,16), verified inventory and ate t lembas T4312, hunger normal. Reentered Tuktoyaktuk general store, peaceful shopkeeper identified; shop x35..37,y15..17, doorway34,16, home square35,16 not costly, sale area35,15 or36,16. Goods: leash x36,15 price27; effervescent potion x37,15 price267 (base200 or150 with 4/3 unknown markup and 4/3 CHA10); emerald ring x37,16 price533 (base300 unknown surcharge; conflict/teleport control/polymorph/polymorph control candidates); 2 tins x36,17 price14; gem37,17. Clear potion (36,16) price7 purchased and fully paid T4323, j; gold67. Sold unidentified green gem for 3 T4318; source shk.c set_cost unknown gem buy offer artificially low independent of nature, never sell unID gems for pennies unless urgent; preserve orange gems. Price tests m/f/i/o/x refused and recovered exact letters T4328/4330/4332/4334/4336. shk.c set_cost and objects.c exact 3.6.7 source: m 113 implies base300 and shop factor3/8; f75 base200 cancellation/teleport; i56 base150; o56 base150; x75 base200. No outstanding debt. Source dat/mines.des 3.6.7 'Alley Town' minetn-3 exactly matches observed parent (25,5) width31x15, fountain relative(1,6)=26,11 and shop relative(10,10)=(35,15). Static temple relative(10,2) room x35..37 y7..10, east entrance x38; look for actual visible doorway from x39 street (approach via y5 east-west street). Source also potential food shop, tool shop, candle shop; verify actual generation and map before movement. Tyr heard, alignment not yet verified by farlook. No hostile in current frame.",
     "T4336–4378: exact inventory no unpaid; p confirmed 'You do not owe Tuktoyaktuk anything' T4338; left general store T4341 through (35,16),(34,16),(33,16). Route north x33 to (33,6) then (34,5)..(38,5)→(39,6)→(39,9); two peaceful gnomish wizards individually farlooked and allowed to pass. Temple door (38,9) open, entered T4363 priest of Tyr greeting and sense of peace; imp fleeing. Lawful altar farlook (36,8), peaceful priest of Tyr and watchman verified; reached altar T4365. Exact BUC results q magic marker, x ivory ring, b elven dagger, w knife, z whistle, j clear potion all uncursed; retrieved each. Prayer gate G5: source pray.c water_prayer/ can_pray requires nonnegative luck, no anger, timeout and alignment. Conduct did not show atheism; prayer history unknown, no recent prayers documented, no direct eligibility confirmation. Deferred prayer; water secured uncursed, no fabricated holy water. Blessed o base150 price permits safe wear in temple (excludes poly/teleport/conflict/hunger; aggravate risk considered sanctuary). P/o/l T4378 exact 'o - a blessed +1 ring of gain strength (on left hand).' Full HP58, AC−2 XL5, Pw7/7 gold67, normal hunger. User given factual status at 21:12 UTC. Next food/tool shops via actual verified map, identify/escape resources, no blind ring x or prayer.",
     "T4378–4430: St18/01 verified after ring. Exited temple via (37,9)→(38,9)→(39,9); avoided imp/peaceful G in narrow side street. Northern y5 route east to (48,5), south to (48,9). Fog cloud v48,12 identified source3.6.7 monst.c speed1 AC0 engulf1d6 physical, no corpse; imp speed12 AC2 claw1d4 regeneration. Throw b from48,9 missed cloud T4400, b on floor unverified. At48,10 imp approached isolated at48,11; source G2 single actions killed T4404, minHP56, fresh corpse picked r T4406 from48,11, immediately retreated from cloud. Carried via known route (48,5) west to39,5 then south to39,9 and altar36,8 T4428, full HP58. Imp corpse age25 turns, not own race/pet/unicorn/undead; #offer r T4429 exact 'Your sacrifice is consumed in a flash of light! You glimpse a four-leaf clover at your feet.' Source pray.c dosacrifice clover ONLY if zero anger, not negative alignment (`ugod_is_angry` false), zero prayer timeout, luck raised and clamped nonnegative; no conflicting luckstone known. G5 PASS for initial holy-water prayer on coaligned Tyr altar, sanctuary with peaceful priest/watchman, no trouble, verified full HP/no hostile nearby; T4430 placed j uncursed clear potion on altar. Next: #pray with exact confirmation, verify shimmering light and blue glow, retrieve water; no further prayers until timeout known. If surprising message, stop and reassess.",
-    "T4430–4511: G5 proven by clover, #pray Tyr T4430–4433 verified shimmering light, altar potion glows light blue, Tyr well-pleased, long sword glows blue. Inventory T4434 a blessed +1 long sword and j blessed clear potion (holy water). Prayer cooldown now active; do not repeat until eligibility reliably proven by fresh sacrifice feedback/other actual evidence. Returned via x39 north and y5 east, fog cloud (47,6) blocked route; single missed diagonal melee T4449 fog engulfed, settled HP57, attacked inside once T4450 destroyed, emerged (46,5) HP57, full HP T4452. No lingering status. b recovered uncursed from (48,12) T4460. Semai delicatessen at door(50,13), room x51..53 y13..14, exact greeting T4463. Food ration x53,13 purchased T4468 for60; apple B sold T4469 for4; eucalyptus leaf A x52,14 purchased T4472 for8 (source eat.c noncursed cures all sickness/vomiting). Gold3. p confirmed no debt T4473. Remaining store egg x52,13 price12, second ration x53,14, no funds. Safe return (48,12)→(48,5)→(39,5)→(39,9)→Tyr altar(36,8) T4501. All five food items BUC tested: A eucalyptus uncursed T4503, t ration uncursed T4505, n orange uncursed T4507, u cookie uncursed T4509, v carrot uncursed T4511. Two separate deterministic disease-curing resources A uncursed eucalyptus and j holy water for lawful alignment; preserve and protect against fire/curse. Great step toward long-term disease safety but still no confirmed immediate HP heal, poison resist or escape. Current sanctuary full HP58/58, AC−2, XL5, St18/01, no threats nearby, normal hunger."
+    "T4430–4511: G5 proven by clover, #pray Tyr T4430–4433 verified shimmering light, altar potion glows light blue, Tyr well-pleased, long sword glows blue. Inventory T4434 a blessed +1 long sword and j blessed clear potion (holy water). Prayer cooldown now active; do not repeat until eligibility reliably proven by fresh sacrifice feedback/other actual evidence. Returned via x39 north and y5 east, fog cloud (47,6) blocked route; single missed diagonal melee T4449 fog engulfed, settled HP57, attacked inside once T4450 destroyed, emerged (46,5) HP57, full HP T4452. No lingering status. b recovered uncursed from (48,12) T4460. Semai delicatessen at door(50,13), room x51..53 y13..14, exact greeting T4463. Food ration x53,13 purchased T4468 for60; apple B sold T4469 for4; eucalyptus leaf A x52,14 purchased T4472 for8 (source eat.c noncursed cures all sickness/vomiting). Gold3. p confirmed no debt T4473. Remaining store egg x52,13 price12, second ration x53,14, no funds. Safe return (48,12)→(48,5)→(39,5)→(39,9)→Tyr altar(36,8) T4501. All five food items BUC tested: A eucalyptus uncursed T4503, t ration uncursed T4505, n orange uncursed T4507, u cookie uncursed T4509, v carrot uncursed T4511. Two separate deterministic disease-curing resources A uncursed eucalyptus and j holy water for lawful alignment; preserve and protect against fire/curse. Great step toward long-term disease safety but still no confirmed immediate HP heal, poison resist or escape. Current sanctuary full HP58/58, AC−2, XL5, St18/01, no threats nearby, normal hunger.",
+    "T4511–4555: left lawful sanctuary, x39 north to y5, gecko adjacent x41,5 farlooked and killed T4525 one controlled sword swing no HP damage/no corpse. Route east y5 x41..53→54,6→corridor y6 x57..64→D7 arrival room (67,4) T4552, no threats. Exact inventory h very corroded +0 dagger at ready and f uncursed pine wand. Dropped h at67,4 T4553, moved to68,4 T4554, isolated dagger glyph at67,4 and clear line west to wall65,4. z/f/h T4555 observed actual object glyph vanished, no monster, no HP/status change. Source 3.6.7 zap.c bhito cancellation changes object not removes it; teleportation rloco relocates; f prior price200 and engraving vanish restrict to those, so f source-backed teleportation. No actual auto-ID or charge count. h deliberately expendable and lost to relocation. Immediate escape capability now established; use only with teleport-permitted level and need. Source teleport.c u_teleport_mon works for monster zaps on no-teleport levels (except temple priest), but zap.c bhito teleports floor boulders too; avoid careless Sokoban puzzle beam. Need next prepare Sokoban and DoD rather than optional deeper Mines with no poison resistance/HP heal; return via native up66,3. Known food, disease cure, holy water, strength, AC−2, full HP58. Keep pending unknown i (base150 likely probing/locking/undead turning); safe test if opportunity."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -358,10 +359,11 @@
     "Adult dog died to fire ant T2569 despite Elbereth protecting hero. Now no verified pet on current level; do not rely on pet screen. Fire resistance now intrinsic, but scroll/potion destruction can still occur and physical bite remains. Avoid sleep/poison without protection. Consider safely taming pony with carrot (not unicorn)."
   ],
   "escape_options": [
-    "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available."
+    "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
+    "Uncursed f wand of teleportation identified through successful isolated floor-object zap T4555; self-zap only if emergency and level permits, exact charges remaining unknown. Keep reserve, verify level restrictions. 3.6.7 u_teleport_mon allows beam on monsters even no-teleport levels, but bhito also teleports boulders; do not shoot through Sokoban boulder absent explicit safe puzzle alternative."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Maintain A noncursed eucalyptus/holy water emergency reserves. Explore other Minetown tool/candle/shop opportunities with no gold only if useful (possible pickup of free items, avoid unpaid), test f cancellation-vs-teleport on isolated cheap floor item in safe outside-town environment, seek poison resist/heal/escape, improve armor. Consider fresh sacrifice for artifact/luck; no repeat prayer after T4433 unless eligibility proven. No deeper optional descent until readiness.",
+  "next_action": "Return via D7 verified native upstairs (66,3) to D6 Mines (71,17), controlled arrival and return route west toward native up(13,19). Prefer return to main dungeon and Sokoban reward, avoid optional deeper Mines before poison resist/HP heal. On Sokoban reconsider actual invisible blockage, do not zap f through boulder because object teleport can invalidate puzzle. Confirm current monster/map and consider safe i probing test, telepathy if temporary blindness or blindfold obtained, available ranged and pet. No self-testing i/f. Preserve f charges, holy water and eucalyptus.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -807,6 +809,18 @@
       "observed_at": "2026-12-27T21:22:00.155Z",
       "turn": 4503,
       "summary": "3.6.7_Released src/eat.c EUCALYPTUS_LEAF: if Sick and !cursed, make_sick(0, ..., SICK_ALL); cures vomiting if noncursed. Reserve A for fatal disease, not nutrition."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T21:26:10.367Z",
+      "turn": 4555,
+      "summary": "At D7 (68,4) isolated corroded dagger glyph (67,4) disappeared immediately after z f west at T4555; full HP58/58; no creatures in test room. f is source-backed teleportation, not auto-ID; unknown charges."
+    },
+    {
+      "kind": "source_code",
+      "observed_at": "2026-12-27T21:26:10.367Z",
+      "turn": 4555,
+      "summary": "NetHack 3.6.7_Released src/zap.c bhito cancellation vs teleport rloco, src/teleport.c u_teleport_mon (does not enforce general no-teleport for ordinary targeted monsters). Object teleport risk includes Sokoban boulders; avoid uncontrolled ray."
     }
   ],
   "model_metadata": {
