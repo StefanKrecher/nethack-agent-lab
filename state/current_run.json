@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 1973,
+  "sequence": 1974,
   "run_id": "attempt-25",
   "status": "active",
-  "observed_at": "2026-12-27T10:59:36.873Z",
-  "checkpointed_at": "2026-12-27T10:59:36.873Z",
-  "base_revision": "728eb455d6fddf9a8bcd378ed413025322faab21",
+  "observed_at": "2026-12-27T11:11:23.771Z",
+  "checkpointed_at": "2026-12-27T11:11:23.771Z",
+  "base_revision": "1b9cd01044512fc93f17fadad55006561da79df7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gehennom",
     "dungeon_level": 48,
     "max_dungeon_level": 48,
-    "turn": 28352,
-    "x": 9,
-    "y": 6
+    "turn": 28410,
+    "x": 24,
+    "y": 12
   },
   "stats": {
     "hp": 187,
     "hp_max": 187,
-    "power": 24,
+    "power": 31,
     "power_max": 33,
     "ac": -13,
     "xl": 15,
@@ -40,7 +40,7 @@
     "charisma": 9,
     "constitution": 19,
     "intelligence": 8,
-    "experience_points": 183114
+    "experience_points": 185341
   },
   "confirmed_protections": [
     "Valkyrie innate cold resistance per NetHack 3.6.7; not yet observed.",
@@ -1772,7 +1772,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count. T26485 actual q food ration acquired from Green-elf loot; 2 by previous count. T28035 food ration eaten only after Hungry, one remains."
+      "notes": "T22973 actual one ration retrieved from bag; reserve 2 still protected. Previous ration eaten T23601 on Hungry; replacement q1 actual retrieved T23602, one protected remains. T24832 prior q ration consumed (rotten, Conf cured with I, normal hunger), T24834 final bag ration extracted exact q, reserve 0 full food rations inside. T25296 direct q3 food rations (2 acquired at16,6 merged with prior one), normal hunger. T25416 Hungry, ate one q on safe x50,4 T25420 exact finish, normal status. Actual i T25431 q2. T26265 exact one eaten on Hungry, normal hunger restored; one remains by prior exact count. T26485 actual q food ration acquired from Green-elf loot; 2 by previous count. T28035 food ration eaten only after Hungry, one remains.; T28389 acquired additional food ration q, currently two expected; verify actual i."
     },
     {
       "letter": "w",
@@ -2093,6 +2093,30 @@
       "buc": "unknown",
       "wear": "stowed in u bag T28314",
       "notes": "T28090 found D31 hall x32,13, T28092 actual pickup z brown potion; identity/BUC unknown, do not quaff blindly. Three exhausted oil lamps left dry x32,13."
+    },
+    {
+      "letter": "b",
+      "identity": "potion of healing",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "Actual T28357 selective pickup from leocrotta/lich pile x10,6; reserve for emergencies, BUC unverified."
+    },
+    {
+      "letter": "c",
+      "identity": "wand of teleportation",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "Actual selective pickup from storm giant loot x19,12 T28404; charges/Buc unknown. Can target self on tele-enabled levels; preserve for urgent escapes, 1% cursed explosion risk if cursed."
+    },
+    {
+      "letter": "h",
+      "identity": "wand of cancellation",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag — NEVER PUT INTO BAG OF HOLDING",
+      "notes": "Actual exact pickup D48 x24,12 T28410. Only use after source-verifying target and effect; no bag interaction."
     }
   ],
   "identified_items": [
@@ -2890,7 +2914,8 @@
     "D36 new verified return route after Juiblex dead: Lev C left + Y right, R water walking, Q oilskin on dry65,7, traveled NW64,6→63,5→62,4→61,3→60,3→51,3→50,2→40,2→39,1→8,1→8,6→5,6→4,7→3,8→2,9→2,14→3,15→3,16→2,17→1,18→1,19 exact native DOWN. Killed invisible black light and baby red dragon safely, bypassed cockatrice. Restored Z/Y, L protection, O speed, Lev off on confirmed dry staircase. D37 native UP66,4 T28282 full HP187, Pw16, AC-13; no immediate adjacent foe. Clairvoyance 'You sense your surroundings (For instructions type ?)' input mode is cursor selection; Escape verified safely exits without turn or accidental gameplay.",
     "D37 UP66,4→67,5→68,6→69,7→70,8→71,9→70,10→69,11→68,12→69,13→70,14→71,15→70,16→69,17→65,17 verified native DOWN. D38 arrival UP8,5 Baalzebub adjacent, resisted poison and controlled verified +6 Excal blows. Baalzebub escaped upstairs T28296; not pursued, NOT killed. At D38 x7,4 invoked Orb after 204 purposeful turns since failed T28092, prompt accepted positive 46. Actual D46 arrival x53,4 T28297 full HP187, no status; Orb succeeded (new cooldown starts). All artifacts carried, location of invocation square unknown, prior native UP28,6; avoid Wizard portal38,12 moat. Investigate candidate squares source-vetted via observed map, no hidden info.",
     "D46 T28301 crystal ball (Orb y originally 0:5) two failures Hallu/Blind cured immediately I unicorn horn, third succeeded using ^ trap detection, two charges estimated left. Legitimate map identifies D46 trap x4,4 rust;52,4 fire;16,6 fire;6,10 arrow;66,10 bear;38,11 squeaky;37,12 squeaky;38,12 magic portal (avoid);39,12 squeaky;38,13 squeaky;38,16 rust;64,16 trapdoor;22,18 trapdoor;30,18 statue;62,18 dart. NO Vibrating Square. Source dat/dungeon.def Gehennom (20,5) D30 entry means actual invocation D48–52 (bottom minus one), so earlier D46 objective was mistaken. D46 route from Orb53,4→54,4→54,6→52,6, unknown warning5 approached south, retreated via54,4→53,4; stashed b gold detection, e remove curse, K teleport, z brown potion; known fire trap52,4 FR 'You are uninjured', Book glowed but remained intact; crossed west via51,4→50,5→50,6→49,6 bone devil killed→48,6→48,4→46,4→46,9→45,10→44,11→44,13→45,14→48,14 dead end. Retrieved e,K; b,z remain bag. K consumed T28331 for controlled local teleport to safe mapped 62,8 after telepathy check. Southeast path62,8→63,8→64,9→64,12→65,12→66,13→66,14→65,14→64,15→64,16 known trapdoor, actual D47 x36,16 T28344 HP187. Source fall_through refuses Sanctum before invocation; descent intentional because D46 maze native down still unknown and avoids mind flayer and warning5.",
-    "D47 trapdoor arrival36,16→37,16→38,17→38,20→39,20→40,20 native DOWN found and colon verified T28349. D48 native UP9,6 T28350, stethoscope east leocrotta34/34 AC4, killed one hit. Master lich teleported adjacent west, cold touch resisted, then east during combat; killed exact 'You destroy the master lich! The master lich’s body crumbles into dust' T28352, HP187 intact. Elf-lord farlook x11,6 (distance2), not attacked. Warning5 west x5,4 and south x8,11 unknown. Native UP9,6 colon exact, S/y native save verified original EU Ensslin launcher r [nh367-hdf] T28352. No actual VS found yet; D48 minimum possible invocation depth. D47 up still not mapped; D47 native down40,20 and D48 up9,6 known."
+    "D47 trapdoor arrival36,16→37,16→38,17→38,20→39,20→40,20 native DOWN found and colon verified T28349. D48 native UP9,6 T28350, stethoscope east leocrotta34/34 AC4, killed one hit. Master lich teleported adjacent west, cold touch resisted, then east during combat; killed exact 'You destroy the master lich! The master lich’s body crumbles into dust' T28352, HP187 intact. Elf-lord farlook x11,6 (distance2), not attacked. Warning5 west x5,4 and south x8,11 unknown. Native UP9,6 colon exact, S/y native save verified original EU Ensslin launcher r [nh367-hdf] T28352. No actual VS found yet; D48 minimum possible invocation depth. D47 up still not mapped; D47 native down40,20 and D48 up9,6 known.",
+    "D48 from UP9,6→10,6 potion healing b acquired after shapechanger elf-lord killed; mastodon129 HP slowed with k then killed (HP min160, recovered187). x11,6→12,5→13,4→26,4→26,6→27,6→28,7→28,9→27,10 bypass boulder28,10, spontaneous controlled tele28,4 T28376. x29,4→30,5→30,6 dead end, back31,4 defeated succubus, x32,4 dead end scroll create monster left. Giant mummy killed29,4. Back28,5→28,9→27,10→26,9→25,8→24,8 ration q actual→18,8→18,7→17,6→16,7→16,10→20,11. Blindfold scan confirmed storm giant group x12,8/x13,10/south; isolated one giant HP87 at19,12 killed, picked c teleport wand T28404. x19,12→14,12→14,11→13,10; giant group and boulder volleys west, retreated to14,12 and spontaneous TC exact mapped wand24,12 T28410: h cancellation acquired. Clairvoyance still mapping intermittently (Escape exits map browse mode). Current x24,12 dry HP187 and no adjacent foe; south x24,13→24,14→24,15→24,16 while east wall separates threats. D48 native down or Vibrating Square not yet observed."
   ],
   "known_risks": [
     "AC−1 good for early D1; known plate type, BUC unknown; do not casually remove/equip gear or use fountains. Continue BUC verification later when altar/pet evidence available. Do not copy previous-run identities.",
@@ -3145,7 +3170,7 @@
     "D39 actual controlled local intrinsic ^T at T24641 successful x30,4; costs30 Pw and100 nutrition. Z left allows controlled destination; now only2 Pw, retain A blessed tele0:1 for emergency, no second intrinsic until Pw>=30. When C replaces Z for Lev, spontaneous teleport may become uncontrolled on D39; balance trapdoor prevention vs control and reobserve any relocation."
   ],
   "objective": "Recover staged belongings, return with all three invocation artifacts, resolve Book BUC and proceed to invocation.",
-  "next_action": "D48 explore cautiously; locate actual invocation square or native down; do not assume depth. Preserve all artifacts and emergency reserves.",
+  "next_action": "Explore D48 lower east corridors from24,12, use safe path and spontaneous/local controlled teleport if needed. No confirmed invocation square, no visible down yet. Keep h cancellation and A unknown zinc OUTSIDE bag. Avoid storm giant group, mind flayers, disenchanters; current b healing and c teleport valuable new resources. Check actual inventory before use.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -8499,6 +8524,12 @@
       "observed_at": "2026-12-27T10:59:36.873Z",
       "turn": 28352,
       "summary": "Same EU Ensslin launcher nh367-hdf restored, 3.6.7-1 built May 23, exact D48 UP9,6 T28352 HP187/187 Pw24/33 AC-13 XL15 XP183114, no discrepancy."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-27T11:11:23.771Z",
+      "turn": 28410,
+      "summary": "D48 full HP187, Pw31, AC-13, XP185341. Actual b healing, c teleport wand, h cancellation wand, additional q ration acquired. Multiple controlled isolated fights, giant mob avoided via exact mapped controlled teleport. No Amulet or invocation yet."
     }
   ],
   "model_metadata": {
