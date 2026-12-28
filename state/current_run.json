@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2329,
+  "sequence": 2330,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T20:07:38.037Z",
-  "checkpointed_at": "2026-12-28T20:07:38.037Z",
-  "base_revision": "b7a7349c88b76a77d6119044b7e682d83d7e88fd",
+  "observed_at": "2026-12-28T20:08:56.937Z",
+  "checkpointed_at": "2026-12-28T20:08:56.937Z",
+  "base_revision": "e965867daa752369392e2fa6dcaf8d534a663c4c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 7,
+    "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 13567,
-    "x": 12,
-    "y": 17
+    "turn": 13596,
+    "x": 31,
+    "y": 15
   },
   "stats": {
     "hp": 94,
@@ -674,7 +674,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried, lit",
-      "notes": "T13458 split one l into i; T13463 lit after n consumed. l2/m7 unlit."
+      "notes": "T13458 split one l into i; T13463 lit after n consumed. l2/m7 unlit. T13587 short exact message, preserve l2/m7, split one when needed."
     }
   ],
   "identified_items": [
@@ -950,7 +950,8 @@
     "Sokoban D5 T13487–13541: manes destroyed at50,15 door T13492, 3 bow shots missed rear bee (Ctrl+p). Pet swapped into door T13494 and seen tame inside T13509; last known alive, currently offscreen. Two poison bees forced abandonment of east approach; temporary w removal on exact E created more predictable fleeing, then restored w before movement. Retreat west 50,16→44,16 dust E→37,16 marker E→31,8 (near down29,7), fresh dust E exact. At native save T13541, actual killer bee28,7 near stairs; no other visible hostile. Do not blindly move or attack from protected E. Need carefully re-evaluate actual bee location and safe downward transition when available; then pursue main D8 route and poison/food/escape capabilities rather than repeated blocked Sokoban approach. Need replace lizard corpse before stoning exposure.",
     "Sokoban D5 escape T13541–13547: exact fresh dust E31,8, visible lure then E30,8, moved directly to down29,7 when bee27,8 dist2 but not adjacent, native descent same turn. D6 up38,12, no bee followed shown, ring invis restored T13548. Three wall-separated warning1 x42,7;36,9;43,13. Return via reverse lower loop to down38,10; verify actual identities at approach.",
     "Sokoban D6 reverse transit T13548–13563: avoided actual jelly43,13, ooze36,9 and leprechaun shifting around upper passage. Corrected dust E42,10 once after typo, moved past when leprechaun away; no theft. Native down38,10→main D7 branch stair11,17, no monsters /M. SW room x10–24 y15–17 provides safe potential isolated test with wall south y18; confirm exact tile/line, no creatures.",
-    "D7 isolated test12,17 from12,16 south, no monsters at T13565, blessed +1 ring cancelled to uncursed +0, recovered. p source-backed wand of cancellation. No guaranteed charges, not independent escape. Safe SW room current12,17."
+    "D7 isolated test12,17 from12,16 south, no monsters at T13565, blessed +1 ring cancelled to uncursed +0, recovered. p source-backed wand of cancellation. No guaranteed charges, not independent escape. Safe SW room current12,17.",
+    "Main D7 T13567–13596 east via room24,16→27,14→39,16→46,16→46,12→47,10→53,5, no threats/damage, arrow trap47,5 avoided. Main down53,5→D8 up31,15. D8 no monsters currently shown; multiple known traps/boulders and old corpses. Need targeted exploration for viable food, PR, lizard, identification/escape; no descent solely geographically accessible."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1019,7 +1020,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Escort newly tame little dog and return to main dungeon; protect pet and new curved wand, BUC identify at known altar and test safely. Prefer fresh nonpoison PR corpses, food, Sokoban capability.",
-  "next_action": "D7 proceed east via SW room exit24,16 then known corridor toward main down53,5, avoid arrow trap47,5. Explore D8 for food/PR/stones/escape. p now source-backed cancellation, four known successful uses, remaining unknown; never self-zap or put in BoH, no assumption of innate PR or successful monster cancellation. q remain unread pending identification.",
+  "next_action": "D8 actual map and prior state, prioritize new safe resource opportunities over old repeats. Check known traps, no spiders/poison melee, no stoning contact without cure, retain escape stairs. p cancellation source-backed but remaining charges unknown; q unknown. Travel candle i short; split l2 only when needed. Last prayer T13034, monitor hunger.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2959,6 +2960,12 @@
       "observed_at": "2026-12-28T20:07:38.037Z",
       "turn": 13567,
       "summary": "D7 SW room safe /M no monsters. At12,17 exact empty floor, dropped o blessed +1 ring of gain strength, moved12,16, verified isolated ring one tile south and wall y18 beyond. Source NetHack3.6.7_Released zap.c cancel_item sets enchanted magic item spe=0 and unbless/uncurse; bhito WAN_CANCELLATION calls cancel_item, WAN_MAKE_INVISIBLE does nothing to floor objects, WAN_TELEPORTATION relocates. p uncursed curved wand direction prompt T13566, directional zap south; ring stayed, actual T13566 floor 'uncursed +0 ring of gain strength', exact pickup T13567 o uncursed +0. Conclusion p source-backed wand of cancellation, not formal game ID; four successful uses (dust erase T13270, bolt T13273, marker erase T13503, ring T13566), exact remaining charges unknown, may be empty. Never put inside bag of holding, never self-zap. Source mhitu.c AD_DRST/DX/CO poison triggered only uncancelled; monster cancellation can suppress poison attack but actual charge and resistance/target/effect must be assessed, not PR or escape guarantee. No loss of HP."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T20:08:56.937Z",
+      "turn": 13596,
+      "summary": "D7 after successful cancellation test, safely traversed southwest room east exit24,16→26,15→27,14→39,16→46,16→46,12→47,10→53,5, avoided known arrow trap47,5, no visible hostility. Candle i short exact T13587. Native down53,5→D8 up31,15 T13596 HP94/94 AC−3 normal hunger no monsters currently shown. Gold252 retained. No PR or stoning cure; p cancellation known but charges unknown."
     }
   ],
   "model_metadata": {
