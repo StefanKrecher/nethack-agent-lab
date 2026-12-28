@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2280,
+  "sequence": 2281,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T15:47:10.474Z",
-  "checkpointed_at": "2026-12-28T15:47:10.474Z",
-  "base_revision": "0ff829eafcb2851465cd0925341c2da93dfb9851",
+  "observed_at": "2026-12-28T15:48:12.836Z",
+  "checkpointed_at": "2026-12-28T15:48:12.836Z",
+  "base_revision": "73707c5bd142ff69836b4179765a5fcbc3db5cf9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 10,
-    "turn": 12054,
+    "turn": 12057,
     "x": 55,
     "y": 4
   },
@@ -31,11 +31,11 @@
     "power_max": 16,
     "ac": -3,
     "xl": 8,
-    "hunger": "weak",
+    "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 172,
     "wisdom": 12,
-    "strength": 17,
+    "strength": 18,
     "dexterity": 15,
     "charisma": 10,
     "constitution": 19,
@@ -891,10 +891,11 @@
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
     "r lizard corpse acquired T7952; keep for stoning (not an escape). D8 marked E34,12 verified T7990; usable retreat without attack.",
-    "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
+    "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource.",
+    "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Verify empty D4 room with /M and ordinary floor55,4, then one #pray to Tyr in Weak state, observe actual prompts and outcome, no repetition. If unconfirmed/failed, use one lizard reserve and reassess emergency. No movement while Weak until resolved.",
+  "next_action": "Continue safe known D4 to down75,6, D5→D6→D7→D8→D9 for controlled ranged/PR opportunities. Priority fresh nutrition; current prayer cooldown reset, never assume another prayer available. Verify actual bow wield and fire before high-threat combat.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2540,6 +2541,12 @@
       "observed_at": "2026-12-28T15:47:10.474Z",
       "turn": 12054,
       "summary": "D4 known route from23,11 to33,12→41,10→42,8→47,5→49,3→55,4, peacefully bypassed hobbit49,9. No fresh food or damage; exact Weak T12054 'Valkyrie needs food, badly!', strength17 from hunger, HP89/89 AC−3. G8 stops movement. G5 assessment for prayer: last successful T9599, elapsed 2455 game turns; no later prayer known, no confirmed anger, no observed recent luck penalty or deity offense, no demigod/crowning. Actual eligibility hidden, not guaranteed. Source NetHack3.6.7 pray.c in_trouble() Weak major TROUBLE_STARVING, can_pray requires u.ublesscnt<=200, Luck>=0, no anger, alignment>=0 and same deity; pleased sets rnz(350) and rnd.c rnz/rne(4) XL<15 cap5, with 2455 elapsed most cooldowns expired (tail ~0.16% for >2655 absent extra crowning/demigod). fix_worst_trouble resets hunger via init_uhunger. D4 55,4 ordinary floor not altar, no monsters /M immediately before Weak; reobserve now; safe brief prayer if unchanged is preferable to consuming only remaining reserve and later starvation, preserve r2. If prayer does not result in shimmering light/pleased, reassess immediately and one r lizard contingency. Do not retry failed prayer."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T15:48:12.836Z",
+      "turn": 12057,
+      "summary": "G5 conditional emergency prayer executed once off altar in clear D4 ordinary room55,4, /M no monsters, Weak T12054. #pray exact confirmation y: 'You begin praying to Tyr. You are surrounded by a shimmering light. You finish your prayer. You feel that Tyr is well-pleased.' After More exact 'Your stomach feels content.' T12057 HP89/89 AC−3 St18 restored normal hunger. No loss, r2 lizard corpses preserved, D bow/f33 arrows quivered intact. Last successful prayer now T12057; cooldown reset, no repeat prayer until evidence supports eligibility. Source pray.c TROUBLE_STARVING init_uhunger; no claim exact hidden nutrition."
     }
   ],
   "model_metadata": {
