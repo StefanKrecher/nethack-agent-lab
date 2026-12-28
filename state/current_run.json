@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2269,
+  "sequence": 2270,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T14:38:18.920Z",
-  "checkpointed_at": "2026-12-28T14:38:18.920Z",
-  "base_revision": "20b741208218ef5b5fc52b8f7322594673df0421",
+  "observed_at": "2026-12-28T14:44:22.216Z",
+  "checkpointed_at": "2026-12-28T14:44:22.216Z",
+  "base_revision": "b6ec005c95a4632d3602e4f80ad87e0f89987ff3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 8,
+    "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 11802,
-    "x": 29,
-    "y": 18
+    "turn": 11808,
+    "x": 48,
+    "y": 5
   },
   "stats": {
     "hp": 89,
@@ -815,7 +815,8 @@
     "D9 T11760 retreat: paper-golem form shapeshifter59,5, actual soldier ant55,5 and four warning1; D8 native return73,16. Full HP, projectile resources temporarily stranded D9. Need targeted new source of ranged/poison preparedness, not repeated cluster melee.",
     "D8 east corridor65,11 native save T11774; homunculus63,11, door64,11 open, stationary water nymph55,14, two bolts56,11 unresolved. E degraded, not reliable.",
     "D8 north room homunculus killed, two bolts recovered from56,11, remaining armor there; stationary nymph55,14. New kobold shaman35,11 west corridor by boulder34,11.",
-    "D8 newly verified continuous southern shortcut (42,11→41,12→40,13/14/15→39,16→32,16), 40,14 looks blank while unlit but traversed safely. Avoid shaman in north corridor and never attack floating eye. D8 29,18 e elven spear recovered, remaining faded pall and elven shield. Peaceful white unicorn and floating eye room near native up31,15. Native save 29,18 T11802."
+    "D8 newly verified continuous southern shortcut (42,11→41,12→40,13/14/15→39,16→32,16), 40,14 looks blank while unlit but traversed safely. Avoid shaman in north corridor and never attack floating eye. D8 29,18 e elven spear recovered, remaining faded pall and elven shield. Peaceful white unicorn and floating eye room near native up31,15. Native save 29,18 T11802.",
+    "D7 old arrow trap exact47,5 verified by ^ direction from48,5 (not dart). Source-backed disarm attempt planned for ammunition; no trap yet disarmed."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -878,7 +879,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Avoid peaceful unicorn and passive eye. Acquire useful food/PR/reserves via safe route or reconsider D9 south passage when all threats nonadjacent and route verified. No indefinite branch cycling.",
+  "next_action": "Perform one observed #untrap west from48,5. Reassess disarm result / HP / position before any further attempt; if successful collect verified arrows (monitor weight), preserve no other random traps.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2458,6 +2459,12 @@
       "observed_at": "2026-12-28T14:38:18.920Z",
       "turn": 11802,
       "summary": "EU Hardfought authenticated Ensslin native Resume last save nh367-hdf restored, 3.6.7-1 banner, lawful dwarf Valkyrie at D8 29,18 T11802 HP89/89 AC−3 normal hunger $172, peaceful unicorn and floating eye indicated, exact menu O number_pad changed from1 to0 without turn. Current save and checkpoint match."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T14:44:22.216Z",
+      "turn": 11808,
+      "summary": "Safely ascended D8 native up31,15 avoiding stationary eye and peaceful unicorn, shaman 37,16 remained distant. D7 arrival down53,5 HP89/89, /M no monsters. Walked west to48,5; exact ^ then h no-turn result 'That is an arrow trap.' at47,5 beneath arrow glyph. G1/G6 source 3.6.7 trap.c: disarm_shooting_trap calls try_disarm (Valkyrie baseline 1/3 success), successful conversion 50-rnl(50) arrows, only DART trap capable poison; failed attempt may step onto trap and take ordinary arrow damage. Full HP89 and AC−3, empty room, known escape, bounded attempts one at time; failure/HP/status/new warning stop and reassess. This is viable source-backed high-value ranged supply, unlike blind trap interaction."
     }
   ],
   "model_metadata": {
