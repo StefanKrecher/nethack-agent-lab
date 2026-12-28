@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2316,
+  "sequence": 2317,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T19:17:22.988Z",
-  "checkpointed_at": "2026-12-28T19:17:22.988Z",
-  "base_revision": "e9814a13a5ea144267ce7f5159de5aae6b7ae6de",
+  "observed_at": "2026-12-28T19:21:43.160Z",
+  "checkpointed_at": "2026-12-28T19:21:43.160Z",
+  "base_revision": "bd60339266378af94b8bbd770913ed413a2c0896",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
+    "dungeon_level": 4,
     "max_dungeon_level": 10,
-    "turn": 13274,
-    "x": 18,
-    "y": 17
+    "turn": 13318,
+    "x": 23,
+    "y": 11
   },
   "stats": {
     "hp": 94,
@@ -926,7 +926,8 @@
     "Mines D5 return T13156–13189: wolves at63,11 and64,12 killed in sequence; one 5HP bite, natural regeneration now90/94. Weight pinch65,14→66,13 has safe detour66,15→67,14→68,13; avoid trap70,12. D5 up73,8 arrives D4 down47,13. D4 known up53,14 via46,12→48,8→49,5→51,6→52,11→52,13 tight diagonal; avoid known trap49,4 and boulder41,13. D4 arrival no monsters shown.",
     "Mines D4 north loop safe T13189–13216, trap49,4 avoided, tight diagonal52,13→53,14 required exact gear shuttle, all items recovered. No damage, recovered to HP94 through natural regen. D4 up53,14→Dungeons of Doom D3 Mines down66,13. D3 Loki ordinary altar20,15 for BUC only; main down5,6. D3 remembered k in SE room and d southwest are not confirmed currently shown by /M; verify actual threats before approach. Known corridor from east room59,11 west through40,10→26,11→22,12→16,14; actual doors/traps and glyphs verify before movement.",
     "D3 T13216–13267 west route: static kobold statue61,15 bypassed; hobgoblin45,13 center room bypassed without combat via open doors46,10 and40,12. Boulder26,10 via26,11, new dwarf-generated boulders19,11;14,7;10,9, peaceful dwarf not attacked. Altar20,15 exact Loki chaotic, BUC both p and q uncursed. D3 up17,17 near. At altar no hostile shown; peaceful dwarf last near20,13.",
-    "D3 isolated test at18,16, dust E exact T13269 and eroded T13272; no reliable ward. At18,17 T13274 with up17,17 adjacent, full HP. Two wand uses narrowed p to cancellation/make invisible/teleport (less likely after bolt test). F2 exact retrieved. Newly revealed north room x18–30,y3–9 has actual dwarf-excavated approach near18,6 and closed door at~30,5; explore only after confirming safe observed entrance, potential loot/shop; no assumption. No blind scroll test due armor/punishment/inventory risk."
+    "D3 isolated test at18,16, dust E exact T13269 and eroded T13272; no reliable ward. At18,17 T13274 with up17,17 adjacent, full HP. Two wand uses narrowed p to cancellation/make invisible/teleport (less likely after bolt test). F2 exact retrieved. Newly revealed north room x18–30,y3–9 has actual dwarf-excavated approach near18,6 and closed door at~30,5; explore only after confirming safe observed entrance, potential loot/shop; no assumption. No blind scroll test due armor/punishment/inventory risk.",
+    "D3 attractive new dwarf-dug shortcut: altar20,15 ↔18,13→18,12→18,11→17,10→16,10→15,9→14,8→13,7→12,6→9,6 west door; avoid boulders10,9;12,7;14,7;19,11;26,10. Newly discovered ordinary north room x19–29 y4–8, yellow glass dropped25,6; hobgoblin killed at east open door30,5, corridor via31,5→33,6→34,7→34,8→34,9→33,10 connects main east-west corridor. Scimitar uncursed left at Loki altar20,15, not carried. D3 down5,6→main D4 up23,11. D4 known down75,6 via western/northern corridor, bypass boulder48,3 via48,4, open door59,5, avoid fountain57,18. /M none on arrival."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -995,7 +996,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Escort newly tame little dog and return to main dungeon; protect pet and new curved wand, BUC identify at known altar and test safely. Prefer fresh nonpoison PR corpses, food, Sokoban capability.",
-  "next_action": "Search worthwhile newly exposed D3 NE room via known safe route or clear excavated approach, verify potential shop and items. q uncursed unknown, seek identify or price ID. p candidates cancellation/make invisible/teleport low; no self tests. Prioritize forward progress, food and PR, safe route to Sokoban. Do not repeat Minetown loops merely to price ID.",
+  "next_action": "Continue main D4 to down75,6 via known safe route and D5 food/PR opportunities then D6 Oracle and Sokoban. No unnecessary gear chase or Minetown loop. q unnamed uncursed keep until reliable ID; p unidentified cancellation/invisible likely, do not rely. No blind read despite source review of destroy armor/punishment/fire.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2857,6 +2858,12 @@
       "observed_at": "2026-12-28T19:17:22.988Z",
       "turn": 13274,
       "summary": "Source NetHack 3.6.7_Released engrave.c WAND_CLASS and zap.c bhito/zapnodir verified. D3 near up17,17, full94 HP, only distant peaceful dwarf. Exact finger Elbereth T13269 at18,16, p uncursed wand engraving consumed one charge T13270 and 'The engraving on the floor vanishes!' → candidates cancellation, make invisible, teleportation. Cold excluded because prior engraving DUST not BURN. New dust E subsequently eroded. At18,17 confirmed empty, dropped one expendable uncursed crossbow bolt T13272, stood18,16 and directional zap p south, wall y18 beyond, no creature in beam, successful direction prompt. Bolt remained and exact same uncursed bolt recovered T13274, F2 retained, no damage. Cancellation/invisibility primary candidates, teleportation now less likely but not excluded (relocation may conceivably choose same location; no direct ID). Two charges used, exact remaining unknown. Do not self-zap or rely as escape."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T19:21:43.160Z",
+      "turn": 13318,
+      "summary": "D3 newly excavated north room fully explored via18,12→18,10→20,6. Found yellow gem at25,6 T13284; uncursed touchstone scratch T13285 (glass), discarded T13286. Hobgoblin opened east door30,5 T13288, blocked doorway, killed in two sword hits T13289 with no HP loss; scimitar s picked T13290. Door verified open, new corridor31,5→33,6→34,7→34,8→34,9→33,10 connects main east-west route. Returned altar20,15 via18,12 and scimitar BUC no flash T13307, left it there due no differentiating BUC and weight. New direct shortcut from altar via18,12→18,10→16,10→14,8→9,6 west door saved long west loop. No further wand/scroll tests; no damage or hunger. D3 native down5,6 T13317→DoD D4 up23,11 T13318, /M no monsters currently shown."
     }
   ],
   "model_metadata": {
