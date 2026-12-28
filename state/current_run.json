@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2282,
+  "sequence": 2283,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T15:50:48.295Z",
-  "checkpointed_at": "2026-12-28T15:50:48.295Z",
-  "base_revision": "fb99abdde793056d57b11e109a3967532f92dc12",
+  "observed_at": "2026-12-28T15:53:54.999Z",
+  "checkpointed_at": "2026-12-28T15:53:54.999Z",
+  "base_revision": "9f3baa789fad166946bf2757cda9185024ada206",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 10,
-    "turn": 12073,
-    "x": 5,
-    "y": 11
+    "turn": 12123,
+    "x": 32,
+    "y": 6
   },
   "stats": {
     "hp": 89,
@@ -895,7 +895,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Continue D5 known south loop toward D6. Verify alternate slot and quiver on restore. In future safe ranged encounter use x from a sword to D bow, f fire one checked direction; x back before melee threat, ensure actual enemy near never closes without response. No bow testing against poison swarms until controlled isolation. Fresh food/PR priority.",
+  "next_action": "Try one source-backed tame attempt with single lizard corpse from32,6 south only if exact cat32,9 still in clear line and no other threat. Preserve remaining lizard for petrification; avoid pet sacrifice and no friendly fire. Otherwise continue safe route toward D7.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2553,6 +2553,12 @@
       "observed_at": "2026-12-28T15:50:48.295Z",
       "turn": 12073,
       "summary": "D4 known east route→down75,6, native D5 arrived up6,11 T12068 full HP89 and normal hunger. /M clear. From6,11 moved h onto verified neutral Odin altar5,11 avoiding teleport trap5,10. No prayer/sacrifice: individually drop and immediate pickup f33 arrows and e spear; exact both uncursed. Source 3.6.7 wield.c dowield/doswapweapon flags.pushweapon moves old primary to alternate and x swaps. O pushweapon[false] selected J; w D exact 'D - an uncursed bow (weapon in hand).' x exact 'a - a blessed +1 long sword (weapon in hand). D - an uncursed bow (alternate weapon; not wielded).' Q f exact '33 uncursed arrows (in quiver).' Full HP89 AC−3 St18, normal hunger, $172. No item lost, both r lizard corpses retained. Fully verified ready ranged/melee kit, no shot fired from bow yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T15:53:54.999Z",
+      "turn": 12123,
+      "summary": "D5 safe route bypassed old eye corpse24,9 and traversed south loop to native down41,7. D6 up10,10 T12108, moving unknown warning east/south separated by stone; north path to32,6. At T12123 actual /M housecat32,9, sole hostile seen, distance3 along mapped corridor x32,y7–8. G2/G6 new opportunity: source NetHack3.6.7 monst.c housecat domestic, carnivore speed16 bite1d6; lizard corpse nonpoisonous nonacidic, nonrotting. dog.c dogfood returns CADAVER for carnivore and lizard exception to age, tamedog sets peaceful before checking tameability, then newedog/dog_eat if mobile; mondata.h befriend_with_obj domestic FOOD_CLASS, dothrow.c calls tamedog for thrown suitable food. One of r2 lizard corpses can tame potential pet without a melee attack; retain one stoning reserve. Verify exact housecat position, projected unobstructed south line, full HP and no new threat, throw one r (not whole stack), verify actual tame/peace outcome and remaining r. If moved, adjust only safe lined up shot or avoid; no pursuit."
     }
   ],
   "model_metadata": {
