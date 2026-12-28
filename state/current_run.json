@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2283,
+  "sequence": 2284,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T15:53:54.999Z",
-  "checkpointed_at": "2026-12-28T15:53:54.999Z",
-  "base_revision": "9f3baa789fad166946bf2757cda9185024ada206",
+  "status": "paused",
+  "observed_at": "2026-12-28T15:56:35.855Z",
+  "checkpointed_at": "2026-12-28T15:56:35.855Z",
+  "base_revision": "821c9cc32491ffd005403104c5039b2be342b4ac",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 6,
     "max_dungeon_level": 10,
-    "turn": 12123,
-    "x": 32,
+    "turn": 12134,
+    "x": 40,
     "y": 6
   },
   "stats": {
@@ -311,10 +311,10 @@
     {
       "letter": "r",
       "identity": "lizard corpse",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "T7951 killed lizard in west doorway24,19 with two successful sword attacks, one miss; pickup confirmed T7952 'r - a lizard corpse'. Exact T7990 inventory. Preserve as nonrotting emergency stoning/cure item, not routine nutrition. T9051 deliberately stashed in D8 SE room (74,17) as exact individually verified multi-drop. Retrieve immediately after boulder passage test. T9063 all 27 stash slots exactly recovered, same item labels/letters, full T9069 inventory verified. No item lost in stash; E/K indistinguishable and g/p may have exchanged individual identical-appearance items, exact individual remaining charges unknown. Second fresh lizard corpse D8 41,11, killed T11726 by three monitored hits, pickup T11727, exact i confirmed 2 lizard corpses. Both reserve stoning cure; one spare safe nutrition if needed."
+      "notes": "T7951 killed lizard in west doorway24,19 with two successful sword attacks, one miss; pickup confirmed T7952 'r - a lizard corpse'. Exact T7990 inventory. Preserve as nonrotting emergency stoning/cure item, not routine nutrition. T9051 deliberately stashed in D8 SE room (74,17) as exact individually verified multi-drop. Retrieve immediately after boulder passage test. T9063 all 27 stash slots exactly recovered, same item labels/letters, full T9069 inventory verified. No item lost in stash; E/K indistinguishable and g/p may have exchanged individual identical-appearance items, exact individual remaining charges unknown. Second fresh lizard corpse D8 41,11, killed T11726 by three monitored hits, pickup T11727, exact i confirmed 2 lizard corpses. Both reserve stoning cure; one spare safe nutrition if needed. T12124 threw one of two to domestic housecat, exact /M tame housecat, inventory r one lizard corpse retained as stoning reserve."
     },
     {
       "letter": "F",
@@ -831,7 +831,8 @@
     "D5 southern-to-northern loop cleared at24,9; floating eye killed ranged from24,11 T11899. Spear and 3 arrows recovered, corpse left (stale next episode). Native save24,8 T11901. Next west room14,6→10,6→10,11→6,11 up; avoid trap5,10.",
     "D3 21,10 T11964 Hungry, route to Mines stair66,13 known; D4 hobbit prompt safely declined no attack. Apple consumed T11941, only lizard corpses2 remain.",
     "Mines D4 stash53,15 T11992 bow recovered, remaining ten groups incl uncursed crossbow, cursed guisarme, +0 helm/high boots, blessed gain strength ring, whistle, dry marker, two gems and 2 rocks. Peaceful wizard53,14 on return stair. Current position53,15, no hostile warning.",
-    "Mines D4 bow recovery and return complete. D3 acid blob near44,11 bypassed, peaceful dwarf new dug tiles15,5 and14,5 with rock piles, do not pick burden. D3 stationary leprechaun bypassed, D4 main arrival23,11 T12035 Hungry."
+    "Mines D4 bow recovery and return complete. D3 acid blob near44,11 bypassed, peaceful dwarf new dug tiles15,5 and14,5 with rock piles, do not pick burden. D3 stationary leprechaun bypassed, D4 main arrival23,11 T12035 Hungry.",
+    "D6 T12124 tame housecat acquired via single lizard corpse; T12134 cat37,6 hero40,6 safe north corridor; no hostiles shown. Cat follows more slowly than Very Fast hero, whistle sparingly and require adjacency on stairs; no sacrifice of pet."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -895,7 +896,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Try one source-backed tame attempt with single lizard corpse from32,6 south only if exact cat32,9 still in clear line and no other threat. Preserve remaining lizard for petrification; avoid pet sacrifice and no friendly fire. Otherwise continue safe route toward D7.",
+  "next_action": "Resume and verify. Escort tame housecat along D6 north y6 toward down61,4 using observed single steps and whistle if needed; verify adjacency at stair. Do not attack pet or engage poison cluster; use bow in controlled isolated threat, preserve one lizard, find fresh food/PR. Last prayer T12057 cooldown reset.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2559,6 +2560,12 @@
       "observed_at": "2026-12-28T15:53:54.999Z",
       "turn": 12123,
       "summary": "D5 safe route bypassed old eye corpse24,9 and traversed south loop to native down41,7. D6 up10,10 T12108, moving unknown warning east/south separated by stone; north path to32,6. At T12123 actual /M housecat32,9, sole hostile seen, distance3 along mapped corridor x32,y7–8. G2/G6 new opportunity: source NetHack3.6.7 monst.c housecat domestic, carnivore speed16 bite1d6; lizard corpse nonpoisonous nonacidic, nonrotting. dog.c dogfood returns CADAVER for carnivore and lizard exception to age, tamedog sets peaceful before checking tameability, then newedog/dog_eat if mobile; mondata.h befriend_with_obj domestic FOOD_CLASS, dothrow.c calls tamedog for thrown suitable food. One of r2 lizard corpses can tame potential pet without a melee attack; retain one stoning reserve. Verify exact housecat position, projected unobstructed south line, full HP and no new threat, throw one r (not whole stack), verify actual tame/peace outcome and remaining r. If moved, adjust only safe lined up shot or avoid; no pursuit."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T15:56:35.855Z",
+      "turn": 12134,
+      "summary": "D6 from32,6 exact lone hostile housecat32,9 confirmed, used t * menu r2 lizard corpses then r/j one throw at range3. T12124 /M exact 'tame housecat'32,9, HP89 unchanged, inventory exact r one lizard corpse retained. a blessed +1 sword weapon in hand, D uncursed bow alternate, f33 uncursed arrows quivered, F2 bolts, e uncursed spear. Tin whistle used T12125/26, no sad message. Reobserved tame cat33,6 T12129 after moving32,7. Continued with independently verified tame cat following y6 to hero40,6 T12134; final /M exact tame housecat37,6 (distance3), no hostile warning. Native S/y verified authenticated Hardfought EU Ensslin Resume last save nh367-hdf. Full HP89 AC−3 normal hunger, $172. No pet death, no friendly fire, only one lizard used; do not throw remaining reserve."
     }
   ],
   "model_metadata": {
