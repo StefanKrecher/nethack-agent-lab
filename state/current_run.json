@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2148,
+  "sequence": 2149,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T02:23:30.259Z",
-  "checkpointed_at": "2026-12-28T02:23:30.259Z",
-  "base_revision": "137d79ff554c2fa4aeda7bf4ba147c35136c1345",
+  "status": "paused",
+  "observed_at": "2026-12-28T02:27:15.684Z",
+  "checkpointed_at": "2026-12-28T02:27:15.684Z",
+  "base_revision": "bb0363a474c77d09b62a4170de4f6f4860deb592",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 8,
-    "turn": 7904,
-    "x": 15,
-    "y": 11
+    "turn": 7928,
+    "x": 40,
+    "y": 3
   },
   "stats": {
     "hp": 82,
@@ -33,7 +33,7 @@
     "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 26,
+    "gold": 47,
     "wisdom": 12,
     "strength": 18,
     "dexterity": 15,
@@ -230,10 +230,10 @@
     {
       "letter": "n",
       "identity": "orcish arrows",
-      "quantity": 8,
+      "quantity": 7,
       "buc": "uncursed",
       "wear": "in quiver",
-      "notes": "D2 one at26,15 T6623, seven at28,14 T6626. Exact Q n '8 orcish arrows (in quiver)' T6626; usable as hand-thrown projectiles without bow, low damage; do not assume hit. BUC checked T6662–63 exact uncursed (no longer quivered after drop). T6897 requivered 8, one hand-thrown at homunculus T6908 landed (48,9), intentionally not recovered due threats T6921. Remaining 7 inferred from one shot; verify inventory. T7194 and7196 threw two arrows at isolated fire ant (one miss, one hit), both recovered T7202/7204; exact inventory T7332 7 quivered. T7392 arrow missed dust vortex and landed55,10; recovered T7397, 7 remain. T7441 recovered prior arrow from D6 x48,9; 8 carried inferred from verified prior inventory and pickup. T7749 hit and miss two arrows at Woodland-elf, both recovered D8 x28,18 T7753, 8 remains."
+      "notes": "D2 one at26,15 T6623, seven at28,14 T6626. Exact Q n '8 orcish arrows (in quiver)' T6626; usable as hand-thrown projectiles without bow, low damage; do not assume hit. BUC checked T6662–63 exact uncursed (no longer quivered after drop). T6897 requivered 8, one hand-thrown at homunculus T6908 landed (48,9), intentionally not recovered due threats T6921. Remaining 7 inferred from one shot; verify inventory. T7194 and7196 threw two arrows at isolated fire ant (one miss, one hit), both recovered T7202/7204; exact inventory T7332 7 quivered. T7392 arrow missed dust vortex and landed55,10; recovered T7397, 7 remain. T7441 recovered prior arrow from D6 x48,9; 8 carried inferred from verified prior inventory and pickup. T7749 hit and miss two arrows at Woodland-elf, both recovered D8 x28,18 T7753, 8 remains. T7920 one arrow hit homunculus from34,13; not recovered, 7 remain inferred."
     },
     {
       "letter": "r",
@@ -314,6 +314,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "D8 (55,13) picked T7788, exact bow. Matches 8 orcish arrows; BUC before wielding, no blind use, existing B crossbow uncursed."
+    },
+    {
+      "letter": "E",
+      "identity": "orcish helm",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D8 west doorway (37,7) picked exact E orcish helm T7926 from pile with stale poisonous goblin corpse left. BUC test before wear."
     }
   ],
   "identified_items": [
@@ -437,7 +445,8 @@
     "T7714–7759 main D7 native restore then verified route avoiding leprechaun:13,7→12,8→22,13→39,15→46,17 (2 rocks), doorway46,16 (egg left)→46,15→47,10→53,5 down, known arrow trap avoided. G3 new D8 entry T7746 up31,15, full HP82, Very Fast/invis, AC−1, known retreat stair, food tin and recovery resources; no arbitrary depth-only descent, avoid poison/sleep melee, unverified wand not guaranteed. Woodland-elf at27,19 identified, source3.6.7 monst.c level4 speed12 sees invis 2d4 weapon attack, MR_SLEEP conveyed if corpse. Isolated, two arrows T7749 one hit, exact elven spear wielded, two controlled sword swings kill T7750, no damage no corpse. Selective v elven dagger pickup, elves shield/cloak/spear left, both arrows recovered x28,18 T7753. Gold3 x30,19 T7755 $22. Light g successful room, actual boundaries x26..32 y14..20, up31,15, exits west25,19, east33,19, east/north33,16; pile armor29,18 left. Explored east via33,19→34,18→34,17→34,16, branch # north34,15 east35,16 west33,16 back to room; no monsters visible. Preserve exact route to up31,15.",
     "T7759–7830 D8: north corridor34,16→34,12; giant spider33,11 identified, immediate marker E exact T7762, fled; no injury. Retreated to34,16, east corridor to40,16, south40,17; door41,17 three negative trap checks/open T7771, empty room42..47 y14..18. East door48,18 three negative checks/open T7777, giant spider pursued behind; moved to49,18 and closed door T7780 after resistance, actual spider blocked. Explore NE corridor through50,17→50,13→52,13 east room x54–63 y11–14; D bow55,13 acquired T7788, $4 at56,14 T7789 ($26). Open east door64,11 then corridor65,11→66,13→69,13→70,16 apparent dead end; 18 bounded searches no revealed route (not proof none). Back through room, return to49,18. Dust E first misspelled then exact T7828, reopened door; giant spider47,18. G2/G8 deliberate emergency use wand f west from E T7828, actual spider removed, 'You feel like a hypocrite' alignment penalty. Resource fifth success, do not assume further charge. Passed door to47,18 T7830 HP82/82, no current observed hostile. North branch40,15 and west from initial room remain unvisited; spider location unknown, do not assume dead.",
     "T7830–7853 D8 returned west via41,17→40,17→40,15→40,11, corridor42,10 north to42,5. Door41,5 trap checks 3 negative/open T7847, small room x37–41 y2–8, gold40,3 and food glyph37,7 (identity unknown). T7849 stepping40,4 triggered flash/deafening roar, revealed trap ^40,4 (likely magic trap, type not explicitly identified), blind/deaf and adjacent telepathically detected homunculus39,3, giant spider last visible40,11. G8 immediate retreat40,5, horn h T7851 hearing restored but still blind; homunculus adjacent40,4, immediately exited via41,5→42,5, closed door T7852, horn T7853 eventually exact 'You can see again.' HP82 throughout. Room gold/food left; do not reenter without compelling plan and sleep countermeasure. Giant spider last telepathic37,11 (location only, not dead), homunculus last40,3 in closed room. Peaceful tengu30,15 when blind. No poison/sleep resistance verified.",
-    "T7853–7904 D8: left closed homunculus/trap room42,5, returned via42,10→41,12→40,16→33,16 into first room then west25,19; corridor24,17→19,17→19,16→17,16, entered empty western room x9..16 y10..17, peaceful tengu verified. Door16,11 checked three negatives and opened T7882. Boulder17,11 obstructed corridor; controlled pushes to19,11, blocked by unknown I20,11 T7884; retreated briefly, rechecked after 5 searches and successfully pushed to22,11, blocked again by I23,11 T7890. Probed i T7894 identifies giant spider 28/28 HP AC4 and homunculus 8/8 HP AC6 behind it, no inventory. f attempt 'Nothing happens' (effectively empty) T7895. Equipped B and r 4 bolts, safe ranged through boulder (3 misses,1 hit), second probe T7899 giant spider HP27/28, poor effectiveness; no HP loss. Sword and arrows restored T7900. Blockade still present, disengaged safely to western room15,11 T7904 (tengu peaceful). No confirmed pet. Boulder now22,11, do not rely on unseen monster positions."
+    "T7853–7904 D8: left closed homunculus/trap room42,5, returned via42,10→41,12→40,16→33,16 into first room then west25,19; corridor24,17→19,17→19,16→17,16, entered empty western room x9..16 y10..17, peaceful tengu verified. Door16,11 checked three negatives and opened T7882. Boulder17,11 obstructed corridor; controlled pushes to19,11, blocked by unknown I20,11 T7884; retreated briefly, rechecked after 5 searches and successfully pushed to22,11, blocked again by I23,11 T7890. Probed i T7894 identifies giant spider 28/28 HP AC4 and homunculus 8/8 HP AC6 behind it, no inventory. f attempt 'Nothing happens' (effectively empty) T7895. Equipped B and r 4 bolts, safe ranged through boulder (3 misses,1 hit), second probe T7899 giant spider HP27/28, poor effectiveness; no HP loss. Sword and arrows restored T7900. Blockade still present, disengaged safely to western room15,11 T7904 (tengu peaceful). No confirmed pet. Boulder now22,11, do not rely on unseen monster positions.",
+    "T7904–7928: disengaged western room15,11 and retraced25,19→first room→34,16→34,13. Homunculus34,11 hit by hand-thrown arrow T7920, retreated north; returned to exact marker E34,12, homunculus turned to flee T7921. Passed via35,11→36,11→35,10→36,9→36,8→36,7 west door37,7. No poison/sleep melee, no damage. West doorway pile goblin corpse (stale poisonous, left), picked E orcish helm T7926 untested BUC. Reentered now empty former trap room from west, bypassed actual trap40,4 using38,6→39,4→40,3; 21 gold picked T7928, total $47, ring mail left. Native save confirmed Hardfought launcher exact Logged in as Ensslin, Resume last save nh367-hdf."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -455,7 +464,7 @@
     "Uncursed f wand of teleportation identified through successful isolated floor-object zap T4555; self-zap only if emergency and level permits, exact charges remaining unknown. Keep reserve, verify level restrictions. 3.6.7 u_teleport_mon allows beam on monsters even no-teleport levels, but bhito also teleports boulders; do not shoot through Sokoban boulder absent explicit safe puzzle alternative."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "D8 west room15,11 HP82/82, Very Fast invis AC−1. Boulder22,11 blocks giant spider/homunculus; avoid melee and no further blind repeated shots; wand f effectively empty, i verified probing. B crossbow carried with 0 bolts, n 8 arrows, A 3 darts, bow D and elven dagger v unknown BUC. Alternative route via original room and north junction34,12 or x39,11, not yet traversed. Seek food (tin only), safe escapes, avoid magic trap40,4. Preserve safe retreat to native up31,15. If forced to clear boulder, use evidence-bound alternate ranged resources and source; no guaranteed success. Continue carefully; next episode should favor unexplored west/north junction connection rather than repeated stalled push.",
+  "next_action": "Authorized next episode restore native T7928 D8 (40,3) HP82/82 XL7 Speed Boots/invis AC−1 $47 normal hunger. Avoid known trap40,4; exit SW diagonal39,4→38,6→37,7→36,7. Room east door41,5 closed. Remaining unexplored D8 connector east x37,11 to x38,11 (gap may be secret corridor; bounded search) or west of x33,11 toward boulder22,11; both dangerous monsters last associated with corridor near23,11 and homunculus34,11 fled; no assumed clearance. Need find D9 down stairs, food tin only reserve, dagger/bow/helm BUC unknown, 7 arrows, 3 darts, no bolts crossbow; f wand EMPTY, probing i known charge uncertain, q marker 48 consumed, horn confirmed. Seek safe escape/protection upgrades and nutrition; no blind prayer at uncertain alignment. Do not camp on blocked route; explore alternative junctions and bounded searches. Preserve retreat to first room up31,15. Native save at safe corner40,3 no immediate visible monster.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1309,6 +1318,12 @@
       "observed_at": "2026-12-28T02:23:30.259Z",
       "turn": 7904,
       "summary": "Wand i verified probing of both giant spider and homunculus, f no effect (empty), 4 bolts fired through boulder safe but only 1 HP net spider loss. Restored sword and arrows, retreated to room15,11 full HP."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T02:27:15.684Z",
+      "turn": 7928,
+      "summary": "Safely bypassed homunculus, reentered former trap room via alternate path; helm E, 21 gold, $47; no injury/status. Native save confirmed."
     }
   ],
   "model_metadata": {
