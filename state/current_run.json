@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2286,
+  "sequence": 2287,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T16:04:39.042Z",
-  "checkpointed_at": "2026-12-28T16:04:39.042Z",
-  "base_revision": "096d4b3a0c865d3af15de7611783eea60f6d1129",
+  "status": "paused",
+  "observed_at": "2026-12-28T16:27:29.614Z",
+  "checkpointed_at": "2026-12-28T16:27:29.614Z",
+  "base_revision": "d704edee041322cc1cd88670d5aed017d6e9ae1e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 12150,
-    "x": 13,
-    "y": 7
+    "turn": 12237,
+    "x": 53,
+    "y": 5
   },
   "stats": {
     "hp": 89,
@@ -570,7 +570,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried, unlit",
-      "notes": "Split from n at D6 stairs T11382 and fell to D7; both recovered on D7 up66,3 T11383 after lighting n. Reserve unlit. T11813 candle getting short, T11814 exact snuffed. Preserve remaining fuel, g1 fresh and m7 ritual unlit."
+      "notes": "Split from n at D6 stairs T11382 and fell to D7; both recovered on D7 up66,3 T11383 after lighting n. Reserve unlit. T11813 candle getting short, T11814 exact snuffed. Preserve remaining fuel, g1 fresh and m7 ritual unlit. T12230 lit for bounded pet search, T12237 snuffed, very low fuel; still retained. g1 fresh and m7 ritual unlit."
     },
     {
       "letter": "g",
@@ -833,7 +833,8 @@
     "Mines D4 stash53,15 T11992 bow recovered, remaining ten groups incl uncursed crossbow, cursed guisarme, +0 helm/high boots, blessed gain strength ring, whistle, dry marker, two gems and 2 rocks. Peaceful wizard53,14 on return stair. Current position53,15, no hostile warning.",
     "Mines D4 bow recovery and return complete. D3 acid blob near44,11 bypassed, peaceful dwarf new dug tiles15,5 and14,5 with rock piles, do not pick burden. D3 stationary leprechaun bypassed, D4 main arrival23,11 T12035 Hungry.",
     "D6 T12124 tame housecat acquired via single lizard corpse; T12134 cat37,6 hero40,6 safe north corridor; no hostiles shown. Cat follows more slowly than Very Fast hero, whistle sparingly and require adjacency on stairs; no sacrifice of pet.",
-    "D6→D7 native transition T12150 verified hero13,7 and tame housecat13,5. Unknown warning19,8. Known south route via12,8/9→15,10→17,12→22,14→39,17→46,16→53,5; arrow trap47,5 disarmed."
+    "D6→D7 native transition T12150 verified hero13,7 and tame housecat13,5. Unknown warning19,8. Known south route via12,8/9→15,10→17,12→22,14→39,17→46,16→53,5; arrow trap47,5 disarmed.",
+    "D7 pet escort attempts: last confirmed alive/tame47,11 T12210, unobserved by T12237 after bounded waits/retraces. Egg46,16 now absent (cause unknown); boulder44,11 new visible with light. Native save53,5 T12237. No damage/gold loss, no confirmed death."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -897,7 +898,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "D7 move by known south loop with rechecked warnings and pet; first identify unknown if close, use bow only with clear line not through cat and safe range. Fresh food/PR priority.",
+  "next_action": "Restore and verify. One bounded final pet recall/escort if actual cat located, keep LOS and <=2 at turns; no repeated room loops. If not recovered, proceed D8 solo for bow/food/PR, pet may later be found D7. Do not treat absence as death; avoid poison melee and don't use remaining lizard for taming. Last prayer T12057.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2579,6 +2580,12 @@
       "observed_at": "2026-12-28T16:04:39.042Z",
       "turn": 12150,
       "summary": "D6 from40,6 north corridor east with independently verified tame cat following, moving southern warning57,11 then58,12 bypassed at >=4 tiles. Reached native down61,4 via55,5→56,5→57,4. One tin whistle and three individually verified searches until exact tame cat60,4 adjacent. Native > T12150 D7 arrival up13,7 HP89/89 AC−3 normal hunger $172. /M exact tame housecat13,5 and unknown warning19,8, no other observed. Pet transferred safely; retain one lizard, D bow alternate and f33 uc arrows."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T16:27:29.614Z",
+      "turn": 12237,
+      "summary": "D7 arrival warning identified as leprechaun19,8; safely bypassed via southern route, no HP/gold loss. Cat initially chased leprechaun, reobserved tame14,8 T12160 then followed through west corridor. Exact tame29,14 T12180 after whistle, then hero53,5 T12193. Two bounded waits and backtrack found exact tame housecat47,11 T12210. Returned too quickly to53,5, cat lost line of sight again; second bounded wait, backtrack along47,10→46,17 no cat visible, no sad/death message, egg at46,16 disappeared but cause not verified. Used partly used o candle T12230 through known corridors, no pet seen; snuffed T12237. New observed boulder44,11, avoid. Full89/89 AC−3 normal hunger $172; no hostile shown. Native S/y verified authenticated EU Ensslin Resume last save nh367-hdf. Pet last confirmed tame at47,11 T12210, current position uncertain, NOT confirmed dead; no assumption pet followed to D8 (not descended). `dogmove.c dog_goal` uses couldsee from player to pet, recent whistle <5 monster turns; pet can lose tracks and pursue items/foes. Avoid repeated costly loops; if cat reappears, maintain line of sight and distance<=2 at bends, move one or two steps then verify. If one bounded final escort attempt fails, prioritize Ascension and continue solo without deliberately endangering pet, preserve one lizard."
     }
   ],
   "model_metadata": {
