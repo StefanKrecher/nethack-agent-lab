@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2284,
+  "sequence": 2285,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-28T15:56:35.855Z",
-  "checkpointed_at": "2026-12-28T15:56:35.855Z",
-  "base_revision": "821c9cc32491ffd005403104c5039b2be342b4ac",
+  "status": "active",
+  "observed_at": "2026-12-28T16:01:23.495Z",
+  "checkpointed_at": "2026-12-28T16:01:23.495Z",
+  "base_revision": "addc294144e37fe312b6239188354950a2b3e310",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -896,7 +896,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Resume and verify. Escort tame housecat along D6 north y6 toward down61,4 using observed single steps and whistle if needed; verify adjacency at stair. Do not attack pet or engage poison cluster; use bow in controlled isolated threat, preserve one lizard, find fresh food/PR. Last prayer T12057 cooldown reset.",
+  "next_action": "Escort tame cat along y6 and known route to native down61,4; don't move to next level before verified actual tame adjacency. No attacks through pet; isolate range opportunities.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2566,6 +2566,12 @@
       "observed_at": "2026-12-28T15:56:35.855Z",
       "turn": 12134,
       "summary": "D6 from32,6 exact lone hostile housecat32,9 confirmed, used t * menu r2 lizard corpses then r/j one throw at range3. T12124 /M exact 'tame housecat'32,9, HP89 unchanged, inventory exact r one lizard corpse retained. a blessed +1 sword weapon in hand, D uncursed bow alternate, f33 uncursed arrows quivered, F2 bolts, e uncursed spear. Tin whistle used T12125/26, no sad message. Reobserved tame cat33,6 T12129 after moving32,7. Continued with independently verified tame cat following y6 to hero40,6 T12134; final /M exact tame housecat37,6 (distance3), no hostile warning. Native S/y verified authenticated Hardfought EU Ensslin Resume last save nh367-hdf. Full HP89 AC−3 normal hunger, $172. No pet death, no friendly fire, only one lizard used; do not throw remaining reserve."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T16:01:23.495Z",
+      "turn": 12134,
+      "summary": "EU Hardfought authenticated Ensslin native Resume nh367-hdf restored, 3.6.7-1 banner, lawful dwarf Valkyrie at D6 40,6 T12134 HP89/89 AC−3 normal hunger $172. O number_pad changed1→0 without game turn. /M exact tame housecat37,6 (distance3), no hostile. Checkpoint matches."
     }
   ],
   "model_metadata": {
