@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2267,
+  "sequence": 2268,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T14:17:04.977Z",
-  "checkpointed_at": "2026-12-28T14:17:04.977Z",
-  "base_revision": "6e9df9f36b1321a5aaa980b82e3ee2df1f291daf",
+  "status": "paused",
+  "observed_at": "2026-12-28T14:33:03.126Z",
+  "checkpointed_at": "2026-12-28T14:33:03.126Z",
+  "base_revision": "ed3da043ce39098a0e3dd0e977dfe164a0700d4c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 11784,
-    "x": 54,
-    "y": 11
+    "turn": 11802,
+    "x": 29,
+    "y": 18
   },
   "stats": {
     "hp": 89,
@@ -579,6 +579,14 @@
       "buc": "uncursed",
       "wear": "carried, unlit reserve",
       "notes": "Separated from o2 on ordinary corridor20,17 T11688; lit remaining o then recovered exact g at T11689. m7 invocation remain unlit."
+    },
+    {
+      "letter": "e",
+      "identity": "elven spear",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T11802 exact e - an elven spear from historical armor pile D8 29,18; use as thrown weapon only, do not wield unknown BUC."
     }
   ],
   "identified_items": [
@@ -806,7 +814,8 @@
     "D9 T11751–11757 native up61,5: tiger-form creature became Woodland-elf, confirmed shapeshifter. Ranged two hits one miss, all 3 l thrown near west doorway not recovered. Other warning group south/west remains unverified. E61,5 exact, native save; closed south door62,6. No injury.",
     "D9 T11760 retreat: paper-golem form shapeshifter59,5, actual soldier ant55,5 and four warning1; D8 native return73,16. Full HP, projectile resources temporarily stranded D9. Need targeted new source of ranged/poison preparedness, not repeated cluster melee.",
     "D8 east corridor65,11 native save T11774; homunculus63,11, door64,11 open, stationary water nymph55,14, two bolts56,11 unresolved. E degraded, not reliable.",
-    "D8 north room homunculus killed, two bolts recovered from56,11, remaining armor there; stationary nymph55,14. New kobold shaman35,11 west corridor by boulder34,11."
+    "D8 north room homunculus killed, two bolts recovered from56,11, remaining armor there; stationary nymph55,14. New kobold shaman35,11 west corridor by boulder34,11.",
+    "D8 newly verified continuous southern shortcut (42,11→41,12→40,13/14/15→39,16→32,16), 40,14 looks blank while unlit but traversed safely. Avoid shaman in north corridor and never attack floating eye. D8 29,18 e elven spear recovered, remaining faded pall and elven shield. Peaceful white unicorn and floating eye room near native up31,15. Native save 29,18 T11802."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -869,7 +878,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Research kobold shaman version-specific spell/tactical limits, advance west guarded to known spear (D8 29,18) and search fresh safe food; avoid nymph. Reassess upon warning or relevant change.",
+  "next_action": "Restore exact save; avoid eye and peaceful unicorn. Strategic reassessment: D8/D9 poison chokepoints repeatedly blocked; prioritize legitimate safe fresh nonpoisonous PR corpses, ranged recovery/known alternate route, urgent nutrition. Do not spend projectile reserve on harmless passive eye or unsafe shapeshifter fight, no repeated blind loops.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2437,6 +2446,12 @@
       "observed_at": "2026-12-28T14:17:04.977Z",
       "turn": 11784,
       "summary": "T11775 stepped from65,11 onto door64,11, only homunculus63,11 adjacent and stationary nymph55,14 dist9. Source-backed bounded melee three exact Expert sword hits, first counterattack missed, killed homunculus at T11776 no damage/sleep; no corpse. Safe north traversal with nymph stationary, reached56,11, exact pickup F two uncursed crossbow bolts autoquivered. Left ring mail and orc helm. Advanced to54,11 T11784, fresh farlook identified kobold shaman35,11 and stationary nymph55,14; HP89/89 AC−3 normal hunger $172. No theft. Stop before shaman assessment."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T14:33:03.126Z",
+      "turn": 11802,
+      "summary": "D8 safely passed stationary nymph at >=3 distance and skirted kobold shaman from54,11→42,11→41,12→40,13→40,14→40,15→39,16→32,16. Source 3.6.7 monst.c kobold shaman speed6 only mage spells, mcastu.c level-based spell choice; no engagement necessary. D8 eye31,17 and peaceful white unicorn individually verified, traversed via31,16→30,16→29,17→29,18 without attacking; picked only e elven spear from known pile, F2 bolts still carried. Other armor left. Eye31,17 and peaceful unicorn29,16 last position, no damage/stat/hunger change. Native Shift+S/y verified authenticated Hardfought EU Ensslin Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
