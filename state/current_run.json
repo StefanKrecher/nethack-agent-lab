@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2230,
+  "sequence": 2231,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T10:03:17.120Z",
-  "checkpointed_at": "2026-12-28T10:03:17.120Z",
-  "base_revision": "5798c14ee2ce459e11c597e35fe300a82d3b2929",
+  "observed_at": "2026-12-28T10:11:18.119Z",
+  "checkpointed_at": "2026-12-28T10:11:18.119Z",
+  "base_revision": "088b8f1a220045f07dbc7cb9fec5ba9422ccdc84",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 11147,
-    "x": 66,
-    "y": 3
+    "turn": 11189,
+    "x": 35,
+    "y": 17
   },
   "stats": {
     "hp": 82,
@@ -33,7 +33,7 @@
     "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 0,
+    "gold": 400,
     "wisdom": 12,
     "strength": 18,
     "dexterity": 15,
@@ -257,7 +257,7 @@
       "identity": "ring of invisibility",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "on right hand",
+      "wear": "carried (temporarily removed outside store)",
       "notes": "D3 large box70,13 T6765 exact w iron ring; no blind equip. Seek price ID/BUC at Minetown. Tyr altar exact T6993; Tuktoyaktuk offered 56 T7022 (known same shop factor 3/8, base150). Explicitly refused, recovered exact T7024, no debt p T7025. Candidate stat rings, poison/cold/shock resist, aggravate, invis/see invis. Safe controlled wear only outside shop, ideally Tyr sanctuary. Do not infer poison resistance without positive proof. T7080 exact auto-ID uncursed ring of invisibility after safe sanctuary test, removed T7081, re-equipped T7084; removed before Izchak shop T7105; re-equipped T7116, remains worn. Remove outside shops before entering to avoid shopkeeper refusing access. T7129 removed for general store purchase; T7176 re-equipped exact right hand, invisible. T8277 removed before potential shop, no shopkeeper/welcome; reequipped right hand T8278, actual invisible and T8389 inventory."
     },
     {
@@ -498,7 +498,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D5 (67,12) exact T10733 pickup after killed garter snake. Appearance randomized, no identity inferred from objects.c default label. Test BUC and formal identify/price where safe; never read blindly. Dropped on chaotic Loki altar T10812, no flash; recovered exact uncursed T10813."
+      "notes": "D5 (67,12) exact T10733 pickup after killed garter snake. Appearance randomized, no identity inferred from objects.c default label. Test BUC and formal identify/price where safe; never read blindly. Dropped on chaotic Loki altar T10812, no flash; recovered exact uncursed T10813. T11189 offered38, refused, no-charge pickup exact. Base100 per 3/8 merchant; teleportation/gold detection known different labels, repeated hand pickup uncursed intact excludes scare monster (3.6.7 pickup.c 1516–29). Five candidates destroy armor, confuse monster, food detection, magic mapping, fire. No blind read."
     },
     {
       "letter": "o",
@@ -519,18 +519,18 @@
     {
       "letter": "m",
       "identity": "dark brown spellbook",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D3 x65,13 exact pick T11047; old floor book recovered for planned sale at Minetown. Do not read blindly, Int7 and armor spellcasting poor."
+      "wear": "sold",
+      "notes": "D3 x65,13 exact pick T11047; old floor book recovered for planned sale at Minetown. Do not read blindly, Int7 and armor spellcasting poor. T11187–88 exact sale to Tuktoyaktuk 225 gold, funds for food/identification."
     },
     {
       "letter": "s",
       "identity": "scroll of earth",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "Recovered from D4 old stash53,15 T11049; planned trade, not combat use."
+      "wear": "sold",
+      "notes": "Recovered from D4 old stash53,15 T11049; planned trade, not combat use. T11187–88 exact sale to Tuktoyaktuk 100 gold, funds for food/identification."
     },
     {
       "letter": "p",
@@ -543,10 +543,10 @@
     {
       "letter": "o",
       "identity": "wand of probing",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "Recovered from D4 stash, previously effectively empty; no assumed charge, candidate for trade."
+      "wear": "sold",
+      "notes": "Recovered from D4 stash, previously effectively empty; no assumed charge, candidate for trade. T11187–88 exact sale to Tuktoyaktuk 75 gold, funds for food/identification."
     }
   ],
   "identified_items": [
@@ -812,7 +812,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "D7 known general merchant Tuktoyaktuk, trade book and Earth/probing as beneficial, price test n, buy ID or other capability and food; remove and restore invis outside store, verify payment/no debt; safe lawful altar preparation.",
+  "next_action": "Assess actual shop stock and prices (gem if cost effective for peaceful white unicorn luck, equipment, tins); no purchase of risky unknown ring/potion solely for curiosity. Check no debt, exit and restore invis. Buy needed Semai food and use controlled source-backed n test outside populated shop only if safe (five candidates, no armor/worn or potion fire hazards).",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2158,6 +2158,12 @@
       "observed_at": "2026-12-28T10:03:17.120Z",
       "turn": 11147,
       "summary": "EU launcher Ensslin Resume last save nh367-hdf restored, 3.6.7-1 banner, exact Minetown D7 (66,3) T11147 HP82/82 AC−3 normal hunger. Normal playmode lawful female dwarf Valkyrie. Changed number_pad 1=on to explicit 0=off with no game turn."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T10:11:18.119Z",
+      "turn": 11189,
+      "summary": "Minetown recovered, avoided friendly white unicorn, priest, watch. Outside store invis removed at33,16 T11184. Watchman moved onto intended square while frame unsettled; Really attack prompt explicitly declined, no attack or time consumed, then settled safe tile35,17. Book m sold225, Earth s100, empty probing o75, actual $400. n price38 refused, pickup menu exact no charge selected only n; recovered uncursed. HP82/82 AC−3 normal hunger."
     }
   ],
   "model_metadata": {
