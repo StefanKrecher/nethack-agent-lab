@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2133,
+  "sequence": 2134,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-28T00:57:39.494Z",
-  "checkpointed_at": "2026-12-28T00:57:39.494Z",
-  "base_revision": "d96609846a9ab781fed3d71126544f1cd4c3a8a8",
+  "status": "active",
+  "observed_at": "2026-12-28T01:00:29.684Z",
+  "checkpointed_at": "2026-12-28T01:00:29.684Z",
+  "base_revision": "2efaacd6a016d824d695a37d845664ef2797b5f5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -400,7 +400,7 @@
     "Uncursed f wand of teleportation identified through successful isolated floor-object zap T4555; self-zap only if emergency and level permits, exact charges remaining unknown. Keep reserve, verify level restrictions. 3.6.7 u_teleport_mon allows beam on monsters even no-teleport levels, but bhito also teleports boulders; do not shoot through Sokoban boulder absent explicit safe puzzle alternative."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Authorized continuation restore T7029 D7 (35,16) Tuktoyaktuk home tile, HP64/69. Verify actual Elbereth (colon) and fire ant position (last33,16 fleeing), no blind attack from E; safe healing and control. W iron ring uncursed base150 candidate poison/cold/shock, safe test outside shop if threat-free and actual identity proof; never treat unconfirmed ring as poison resistance. B base100, x base200, no blind test x (teleport/hunger). Check inventory after fire, ring tests only outside shop, no debt. Avoid unsafe D6 return (snake, werejackal, homunculus).",
+  "next_action": "Recover HP on verified E in shop; fire ant must be tracked. Test w only in safe non-shop setting, seek conclusive poison resistance identification.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1164,6 +1164,12 @@
       "observed_at": "2026-12-28T00:57:39.494Z",
       "turn": 7029,
       "summary": "Fire ant T7027 HP64/69, marker Elbereth T7029 actual fleeing and exact inscription. Native save S/y at exact prompt, authenticated launcher Resume last save [nh367-hdf] confirmed. Both ring offers refused and items recovered, no debt T7025."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T01:00:29.684Z",
+      "turn": 7029,
+      "summary": "Native r restored same identity, T7029 D7 (35,16), HP64/69, gold33, XL6 AC-2, exact Elbereth restoration message, version3.6.7-1 hardfought 8b4a575d; number_pad reset off without advancing."
     }
   ],
   "model_metadata": {
