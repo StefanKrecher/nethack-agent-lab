@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2319,
+  "sequence": 2320,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T19:25:20.174Z",
-  "checkpointed_at": "2026-12-28T19:25:20.174Z",
-  "base_revision": "88c315784d3c389427f44383e30188a2920d720c",
+  "status": "paused",
+  "observed_at": "2026-12-28T19:27:39.612Z",
+  "checkpointed_at": "2026-12-28T19:27:39.612Z",
+  "base_revision": "ec41adcc09599fda184ac48fd76beac560a7f960",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 6,
+    "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 13386,
-    "x": 10,
-    "y": 10
+    "turn": 13418,
+    "x": 13,
+    "y": 7
   },
   "stats": {
     "hp": 94,
@@ -666,7 +666,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried, lit",
-      "notes": "T13247 #adjust 1l→n exact; T13262 lit after old i consumed, inventory T13267 confirms partly used lit. Travel only, m7 remain unlit."
+      "notes": "T13247 #adjust 1l→n exact; T13262 lit after old i consumed, inventory T13267 confirms partly used lit. Travel only, m7 remain unlit. T13387 exact 'Your candle is getting short'; no consumed message as of T13418. Reserve l3 and m7; next split one l only, don't light whole stack."
     }
   ],
   "identified_items": [
@@ -929,7 +929,8 @@
     "D3 isolated test at18,16, dust E exact T13269 and eroded T13272; no reliable ward. At18,17 T13274 with up17,17 adjacent, full HP. Two wand uses narrowed p to cancellation/make invisible/teleport (less likely after bolt test). F2 exact retrieved. Newly revealed north room x18–30,y3–9 has actual dwarf-excavated approach near18,6 and closed door at~30,5; explore only after confirming safe observed entrance, potential loot/shop; no assumption. No blind scroll test due armor/punishment/inventory risk.",
     "D3 attractive new dwarf-dug shortcut: altar20,15 ↔18,13→18,12→18,11→17,10→16,10→15,9→14,8→13,7→12,6→9,6 west door; avoid boulders10,9;12,7;14,7;19,11;26,10. Newly discovered ordinary north room x19–29 y4–8, yellow glass dropped25,6; hobgoblin killed at east open door30,5, corridor via31,5→33,6→34,7→34,8→34,9→33,10 connects main east-west corridor. Scimitar uncursed left at Loki altar20,15, not carried. D3 down5,6→main D4 up23,11. D4 known down75,6 via western/northern corridor, bypass boulder48,3 via48,4, open door59,5, avoid fountain57,18. /M none on arrival.",
     "Main D4 T13318–13354 safe route23,11→34,12→41,10→46,6→48,4→49,3→59,4→59,5 door→59,6→75,6. Grid bug36,12 killed with one arrow T13325, no damage, f25 exact. D4 down75,6→DoD D5 up6,11, /M no monsters shown. D5 known Odin altar5,11 neutral, acid blob statue4,9, teleport trap5,10 avoid. Route via10,11→10,6→14,6→24,9 and southwest room17,15→26,16→29,12→33,10→41,7; actual traps/hostiles and alternative paths verify. Food/PR opportunities if safe.",
-    "Main D5 T13354–13386 fully traversed safe prior western/south loop. Native down41,7→DoD D6 Oracle up10,10. D6 known route north to15,5, east corridor y6 via54,6→55,5→61,4 down. Oracle room centaur statues known static; avoid trap65,8 on northeast room and southern hazards. Old corpses25–26,15 not guaranteed fresh. No known food acquired this phase."
+    "Main D5 T13354–13386 fully traversed safe prior western/south loop. Native down41,7→DoD D6 Oracle up10,10. D6 known route north to15,5, east corridor y6 via54,6→55,5→61,4 down. Oracle room centaur statues known static; avoid trap65,8 on northeast room and southern hazards. Old corpses25–26,15 not guaranteed fresh. No known food acquired this phase.",
+    "Main D6 T13386–13418 via north corridor15,5→26,6→54,6→61,4, avoided warning south behind rock and statues; no injury. Main D7 arrival13,7, no visible threats /M. Sokoban branch up11,17 southwest room; prior D7 return route known via13,10→17,13→22,14→24,16→west room11,17; verify boulder at20,13, open doors, other monsters. Main down53,5; arrow trap47,5 known. Handoff native same save."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -998,7 +999,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Escort newly tame little dog and return to main dungeon; protect pet and new curved wand, BUC identify at known altar and test safely. Prefer fresh nonpoison PR corpses, food, Sokoban capability.",
-  "next_action": "D6 verify /M, use known north/east route to down61,4, avoid stairs shortcut over hazardous/unexplored tiles. D7 branch search/known Sokoban route when readiness permits. Seek safe fresh food (do not eat old corpses or poisonous food), watch hunger closely, last prayer T13034. No p/q blind use.",
+  "next_action": "Resume original EU Ensslin nh367-hdf only after exact controls / green CI and verify D7 13,7 T13418. Proceed toward known Sokoban branch stair11,17 via safe verified route; consult existing actual puzzle checkpoint and source, do not restart puzzle. Watch food/hunger (last prayer T13034, no current food except reserved lizard; no PR or independent escape). Replace n travel candle only if consumed, split 1l, preserve m7. p candidates and q uncertain, do not blindly use them.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2878,6 +2879,12 @@
       "observed_at": "2026-12-28T19:25:20.174Z",
       "turn": 13386,
       "summary": "DoD D5 return up6,11→10,6→14,6→24,9→17,14→17,15→26,16→29,13→35,10→41,7. Avoided trap5,10 and statue4,9; no hostile contact, no damage, no hunger change. Native D5 down41,7→D6 Oracle up10,10 T13386, HP94/94 AC−3 normal hunger."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T19:27:39.612Z",
+      "turn": 13418,
+      "summary": "D6 Oracle up10,10 to15,5→26,6→54,6→55,5→61,4 down. Candle n short exact T13387, still no consumed message. Warning1 x25,10 south of rock at T13396; moved east away while verifying each action, warning drifted west. Source-backed static Oracle centaur statues avoided, /M did not classify as monsters. No combat or damage. D6 down61,4→D7 up13,7 T13418, full HP94/94 AC−3 normal hunger, no monster currently shown. Native S/y verified EU Ensslin Resume nh367-hdf."
     }
   ],
   "model_metadata": {
