@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2358,
+  "sequence": 2359,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T22:16:03.158Z",
-  "checkpointed_at": "2026-12-28T22:16:03.158Z",
-  "base_revision": "5135eb9b74c88f77109cf9a27fea7d133d4cb854",
+  "observed_at": "2026-12-28T22:19:42.531Z",
+  "checkpointed_at": "2026-12-28T22:19:42.531Z",
+  "base_revision": "39fcfc44f74924640fa3c25e1dc0f8064130a087",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,15 +17,15 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines",
-    "dungeon_level": 4,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 3,
     "max_dungeon_level": 10,
-    "turn": 14278,
-    "x": 40,
-    "y": 6
+    "turn": 14311,
+    "x": 66,
+    "y": 13
   },
   "stats": {
-    "hp": 92,
+    "hp": 94,
     "hp_max": 94,
     "power": 16,
     "power_max": 16,
@@ -729,8 +729,8 @@
       "identity": "candle (new travel, likely tallow)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried, lit",
-      "notes": "T14145 #adjust 1o to l, exact split, then apply l bright flame. T14168 inventory: uncursed partly used candle (lit); reserve o1 and m7 ritual unlit."
+      "wear": "carried, unlit",
+      "notes": "T14145 #adjust 1o to l, exact split, then apply l bright flame. T14168 inventory: uncursed partly used candle (lit); reserve o1 and m7 ritual unlit. T14270 short, T14311 exact snuffed after main D3 arrival, remaining fuel uncertain."
     }
   ],
   "identified_items": [
@@ -1088,7 +1088,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "D4 new explored NW loop, Satiated HP92/94, candle l currently short; preserve o backup/m7. Verify actual threats and safe route, seek new viable PR candidates, do not repeat D9/Sokoban blocked entrances absent protection. No PR yet. Next inspect route east to known upper staircase or new unexplored safe branch.",
+  "next_action": "D3 full HP Satiated, no live enemies on map. Optimize meaningful combat with trainable daggers, not restricted bow/darts if better projectiles available; source check. Seek fresh safe PR food and unexhausted resources in main dungeon; avoid repeated known poison blockages. l snuffed low fuel, o1 unlit and m7 reserve.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3202,6 +3202,12 @@
       "observed_at": "2026-12-28T22:16:03.158Z",
       "turn": 14278,
       "summary": "Explored genuinely newly visible west/northern D4 instead of repeating old minetown loops. Black naga hatchling identified /M T14266; source 3.6.7 monst.c LVL3 speed10 bite PHYS1d4, M1_ACID but not M1_POIS, MR_POISON convey; eat.c acidic corpse max15HP, no strength loss, intrinsic_possible excludes stone, PR roll 3/15. G2 isolated controlled attack T14271 one blow killed at fullHP. Corpse fresh exact, no nearby threats on floor; ate in situ T14271–78, acid message and finished, HP92/94 Satiated, no healthy message so no confirmed PR. Low boots left, l short."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T22:19:42.531Z",
+      "turn": 14311,
+      "summary": "D4 north shortcut 42,7→43,8 tight refused full kit T14280; detoured via40,8→41,11→46,10→48,8→49,5→52,13, full HP recovered T14285. Exact ten-group transfer same as CP2355 and mail only on far side, peaceful dwarf identified, no damage/loss; full gear and f21 confirmed. Native ascent D3 66,13 T14310, candle l snuffed T14311. /O confirms k,d statues, box empty, old scimitar and stones only. #enhance exact long sword Expert, dagger Basic; spear and sling Unskilled, bow/dart not listed (restricted). No viable skill advancement offered."
     }
   ],
   "model_metadata": {
