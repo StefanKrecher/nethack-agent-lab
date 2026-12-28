@@ -1,3 +1,8 @@
+## Candidate lessons — 2026-12-28 Attempt 26 CP2254–2257
+- CP2255 CI exceeded first polling window; stopped all game input, reread exact approved control SHA and runtime HEAD/blob, then verified specific run52296128384 successful and live position/turn unchanged before continuing. Slow CI is not failed write; no duplicate commit or game input until green.
+- D8 old travel candle consumed T11688. Successfully used d1o in ordinary corridor20,17, applied remaining one o and recovered g1 fresh reserve, no falling items; seven ritual candles m untouched. Verify exact letters after split/consumption, since reused letters may formerly identify unrelated items.
+- Peaceful dwarf lord blocked narrow west corridor. Short bounded waits and single checked steps permitted passage to west room without attacks, resource loss or indefinite stall. Reobserved formerly forgotten map, including west room now empty and y11 corridor. Avoided known boulder34,11 via diagonal34,12 and historic magic trap40,4 even when trap glyph not visible after prior amnesia. Old food/gold room now empty, do not repeat extensive searches there. Pursue fresh acquisition opportunities with safe route.
+ 
 ## Candidate lessons — 2026-12-28 Attempt 26 CP2250–2253
 - D5 floating eye26,7 exactly identified before approaching; passed via23,8→24,9→24,10, clearance≥2, no melee or projectile expenditure. Do not equate danger with mandatory combat.
 - D6 unknown warning south y9 moved while player traversed y5. With wall/observed ≥4 distance and fast movement, rechecked each target and warning position, passed with no damage. Do not use a fixed avoidance radius without monitoring moving warnings.
