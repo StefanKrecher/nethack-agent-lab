@@ -1,3 +1,10 @@
+## 2026-12-29 00:57 CET — Attempt 26, continued autonomously
+
+- **Alive and native saved**, Dungeons of Doom D8 central room (43,15), T15016 (+228), HP93/94, Pw16/16, AC −4, XL8, $324, normal hunger, unencumbered. Hardfought EU original Ensslin launcher r Resume nh367-hdf verified after Shift+S/y. Automatic handoff only.
+- D5 Soldier ant survived despite 8HP bite/sting (actual misengraved E), targeted cancellation source-backed, then two sword hits killed and equipment retrieved. Three Uruk-hai defeated with no further damage, $14 gained, fresh corpse resumed after random rottenfood, restored HP94. D6 violet fungus ranged-only kill, no corpse; zinc wand positively identified as **wand of opening** via hidden door66,9, shortcut safely opened and crossed. D7 safe transit to D8.
+- D8 Gremlin defeated at distance after one four-HP hit on retreat, fresh corpse eaten (source 1/3 PR chance) but no resistance message; no poison injury. All primary weapons recovered, f16 arrows inferred. No travel light left, seven invocation candles unlit. No confirmed PR or independent escape; no D9/Sokoban known poison choke until defense. Need actual capability acquisition and novel resource routes.
+- [Checkpoint 2382](https://github.com/StefanKrecher/nethack-agent-lab/commit/93f05251134f37aebb0011d35b576cfccd8573f7) CI green [52412544216](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52412544216); lessons commit 859e7fe0c9c6a3970bbd0237b9a9beef563648c9 validated. Approved main control SHA unchanged.
+
 ## 2026-12-29 00:25 CET — Attempt 26, continued autonomously
 
 - **Alive, native save and verified continuation:** Dungeons of Doom D5 up stair (6,11), T14788 (+229), HP 94/94, Pw16/16, AC −4 (improved from −3), XL8, $310, normal hunger, unencumbered. Hardfought EU Ensslin launcher r Resume nh367-hdf after Shift+S/y. Automatic handoff only, not a user pause.
