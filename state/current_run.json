@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2279,
+  "sequence": 2280,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T15:45:15.357Z",
-  "checkpointed_at": "2026-12-28T15:45:15.357Z",
-  "base_revision": "920a76e46ffa87a9a6fcdc32f9ae57cd3a35bd71",
+  "observed_at": "2026-12-28T15:47:10.474Z",
+  "checkpointed_at": "2026-12-28T15:47:10.474Z",
+  "base_revision": "0ff829eafcb2851465cd0925341c2da93dfb9851",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 10,
-    "turn": 12035,
-    "x": 23,
-    "y": 11
+    "turn": 12054,
+    "x": 55,
+    "y": 4
   },
   "stats": {
     "hp": 89,
@@ -31,11 +31,11 @@
     "power_max": 16,
     "ac": -3,
     "xl": 8,
-    "hunger": "hungry",
+    "hunger": "weak",
     "encumbrance": "unencumbered",
     "gold": 172,
     "wisdom": 12,
-    "strength": 18,
+    "strength": 17,
     "dexterity": 15,
     "charisma": 10,
     "constitution": 19,
@@ -894,7 +894,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Prioritize food; seek fresh edible foe in safe known D4 route; do not fight poison melee. Hungry since T11964; if Weak stop action, safe location /M, verify prayer eligibility source (last positive T9599) or one lizard as contingency. Keep one reserve for stoning. Proceed toward D5/6 only after nutrition stabilization.",
+  "next_action": "Verify empty D4 room with /M and ordinary floor55,4, then one #pray to Tyr in Weak state, observe actual prompts and outcome, no repetition. If unconfirmed/failed, use one lizard reserve and reassess emergency. No movement while Weak until resolved.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2534,6 +2534,12 @@
       "observed_at": "2026-12-28T15:45:15.357Z",
       "turn": 12035,
       "summary": "Mines D4 wizard at53,14 peaceful; moved54,15→54,14→53,14 after stair free, no aggression. Native < T11994 D3 66,13, clear. Known return route via58,12→47,10, acid blob44,11 confirmed and bypassed on y10 without damage/corrosion or ammunition. Boulder26,10 bypassed via26,11 with bow carried, no weight restriction. Dwarf tunneled near15,6 blocking route; stepped15,5 verified 10 rocks, no pickup, bypassed to14,6, no attack. Stationary leprechaun5,7 and peaceful dwarf avoided; no theft. Native > T12035 main D4 up23,11, HP89/89 AC−3 Hungry, $172. Bow D uncursed, f33 arrows quivered, F2 bolts, e spear maintained. Hunger has persisted from11964 (71 turns), no stable ordinary food and r2 lizard corpses. Need immediate fresh nutrition/Weak prayer fallback. No new dungeon depth."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T15:47:10.474Z",
+      "turn": 12054,
+      "summary": "D4 known route from23,11 to33,12→41,10→42,8→47,5→49,3→55,4, peacefully bypassed hobbit49,9. No fresh food or damage; exact Weak T12054 'Valkyrie needs food, badly!', strength17 from hunger, HP89/89 AC−3. G8 stops movement. G5 assessment for prayer: last successful T9599, elapsed 2455 game turns; no later prayer known, no confirmed anger, no observed recent luck penalty or deity offense, no demigod/crowning. Actual eligibility hidden, not guaranteed. Source NetHack3.6.7 pray.c in_trouble() Weak major TROUBLE_STARVING, can_pray requires u.ublesscnt<=200, Luck>=0, no anger, alignment>=0 and same deity; pleased sets rnz(350) and rnd.c rnz/rne(4) XL<15 cap5, with 2455 elapsed most cooldowns expired (tail ~0.16% for >2655 absent extra crowning/demigod). fix_worst_trouble resets hunger via init_uhunger. D4 55,4 ordinary floor not altar, no monsters /M immediately before Weak; reobserve now; safe brief prayer if unchanged is preferable to consuming only remaining reserve and later starvation, preserve r2. If prayer does not result in shimmering light/pleased, reassess immediately and one r lizard contingency. Do not retry failed prayer."
     }
   ],
   "model_metadata": {
