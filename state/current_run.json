@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2357,
+  "sequence": 2358,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T22:11:48.127Z",
-  "checkpointed_at": "2026-12-28T22:11:48.127Z",
-  "base_revision": "390861a90cb8724028693e6a45958ffb75f26f00",
+  "observed_at": "2026-12-28T22:16:03.158Z",
+  "checkpointed_at": "2026-12-28T22:16:03.158Z",
+  "base_revision": "5135eb9b74c88f77109cf9a27fea7d133d4cb854",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 4,
     "max_dungeon_level": 10,
-    "turn": 14240,
-    "x": 47,
-    "y": 13
+    "turn": 14278,
+    "x": 40,
+    "y": 6
   },
   "stats": {
-    "hp": 94,
+    "hp": 92,
     "hp_max": 94,
     "power": 16,
     "power_max": 16,
@@ -1018,7 +1018,8 @@
     "D8 D9 stair operation T13659: D9 entry61,5 immediately stung by soldier ant60,5, HP82/94, bugbear62,6 and 6 warnings. Immediate native < returned D8 73,16, no monsters /M, exact dust Elbereth. NO repeat D9 entry until actual PR or reliable pre-stair protection. Time since prior attempt/HP94 did not change threat. D8 trap75,15 avoided, gremlin and water nymph avoided. Current i short, n lit, l1 m7.",
     "D8 recovery T13659–13673 full94 via regen x, invis w restored, no visible enemy. New concrete supply plan Minetown: historic Tuktoyaktuk general store two tins at36,17 (T4336/7128; current status unverified), price14 old; $252 now. Source 3.6.7 eat.c consume_tin bypasses raw corpse poison but cprefx still petrification/slime/cannibal hazards; only eat exact safe species after tin prompt, ideally PR-conveying. BUC replacement faded pall at Tyr, secure food. No further D9 stair probe until protection.",
     "Main D8 return T13673–13701: known eastern corridor. Coyote63,11 killed T13679, no corpse; gremlin avoided despite wild miss T13681, water nymph bypassed; no further injury. D8 up31,15→D7 down53,5, no current monsters.",
-    "Main D7 T13701–13728 safe D7 south-west loop to up13,7 (avoided arrow trap47,5 and tight18,11); Hungry first T13704. Native <→Oracle D6 down61,4, no monsters /M, native safe save. Known north/west corridor to up10,10 then D5/D4/D3, Mines. No unnecessary exploration; use safe route allowing Hungry but stop at Weak/new threat."
+    "Main D7 T13701–13728 safe D7 south-west loop to up13,7 (avoided arrow trap47,5 and tight18,11); Hungry first T13704. Native <→Oracle D6 down61,4, no monsters /M, native safe save. Known north/west corridor to up10,10 then D5/D4/D3, Mines. No unnecessary exploration; use safe route allowing Hungry but stop at Weak/new threat.",
+    "Mines D4 newly mapped west/north loop T14241–14271: down47,13→42,13→40,11→29,11→27,10→23,10→21,9→20,7→21,5→26,4→31,5→35,6→39,6→40,6. Gnomes peaceful, no direct poison threats. Black naga hatchling at40,6 destroyed T14271, corpse eaten T14278, low boots left. Actual lit candle l getting short T14270. Return via known west/south loop or investigate observed north passage; preserve reserve."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1087,7 +1088,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Mines D4 47,13, warning x56,11 unknown; avoid approach while assessing route to upper main D3. Explore genuine unvisited safe opportunities for food/PR and lighter armor; known tight diagonal at52,13→53,14 requires safe logistics, don't repeat if warning approaching.",
+  "next_action": "D4 new explored NW loop, Satiated HP92/94, candle l currently short; preserve o backup/m7. Verify actual threats and safe route, seek new viable PR candidates, do not repeat D9/Sokoban blocked entrances absent protection. No PR yet. Next inspect route east to known upper staircase or new unexplored safe branch.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3195,6 +3196,12 @@
       "observed_at": "2026-12-28T22:11:48.127Z",
       "turn": 14240,
       "summary": "G1 verified D5 north/east known route through42,12→52,11→60,8→66,15→73,8, avoided 70,12 trap and tight 66,13. No damage/hostile exposures. G3 ascent Mines D4 arrival47,13 T14240 HP94/94 Satiated, warning56,11 unknown at range9, no nearby enemy."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T22:16:03.158Z",
+      "turn": 14278,
+      "summary": "Explored genuinely newly visible west/northern D4 instead of repeating old minetown loops. Black naga hatchling identified /M T14266; source 3.6.7 monst.c LVL3 speed10 bite PHYS1d4, M1_ACID but not M1_POIS, MR_POISON convey; eat.c acidic corpse max15HP, no strength loss, intrinsic_possible excludes stone, PR roll 3/15. G2 isolated controlled attack T14271 one blow killed at fullHP. Corpse fresh exact, no nearby threats on floor; ate in situ T14271–78, acid message and finished, HP92/94 Satiated, no healthy message so no confirmed PR. Low boots left, l short."
     }
   ],
   "model_metadata": {
