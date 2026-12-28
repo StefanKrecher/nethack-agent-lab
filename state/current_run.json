@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2308,
+  "sequence": 2309,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T18:32:05.057Z",
-  "checkpointed_at": "2026-12-28T18:32:05.057Z",
-  "base_revision": "77280667d59d42d347d884fe582203802391bb55",
+  "observed_at": "2026-12-28T18:35:27.841Z",
+  "checkpointed_at": "2026-12-28T18:35:27.841Z",
+  "base_revision": "b6815973a4a145a802d2424b3c0f2e6b37fabce2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 7,
+    "dungeon_level": 6,
     "max_dungeon_level": 10,
-    "turn": 13034,
-    "x": 36,
-    "y": 8
+    "turn": 13063,
+    "x": 71,
+    "y": 17
   },
   "stats": {
     "hp": 94,
@@ -623,10 +623,10 @@
     {
       "letter": "l",
       "identity": "candles (travel, likely tallow by price; not confirmed)",
-      "quantity": 5,
+      "quantity": 4,
       "buc": "uncursed",
       "wear": "carried, unlit",
-      "notes": "Izchak (51,8) purchased 5 for65 T12763, full payment exact. Tyr BUC uncursed and full inventory T12789. Split one for light only when needed; reserve m7 ritual."
+      "notes": "Izchak (51,8) purchased 5 for65 T12763, full payment exact. Tyr BUC uncursed and full inventory T12789. Split one for light only when needed; reserve m7 ritual. #adjust 1l→i T13062 exact single split, four unlit remain by conservation; verify inventory."
     },
     {
       "letter": "p",
@@ -635,6 +635,14 @@
       "buc": "uncursed",
       "wear": "consumed",
       "notes": "Semai (52,13), old stock, purchased 12 T12770, fully paid. Tyr uncursed T12789. Likely stale due age; do not eat without source review; possible pet food after species eligibility. Hungry T12958, no clean food except critical lizard reserve; G4 source eat.c stale egg grants80 nutrition with possible nausea, typed egg delayed petrification (5 turns), verified antidotes h uncursed unicorn horn and r lizard in inventory. At closed safe lawful temple T12960 ate, exact 'Ugh. Rotten egg.' hunger normal and no stone indicator. Immediate h application exact 'You feel much less nauseated now.' no health loss."
+    },
+    {
+      "letter": "i",
+      "identity": "candle (travel, likely tallow)",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried, lit",
+      "notes": "T13062 #adjust 1l→i exact Splitting: i - an uncursed candle, no game turn; applied i, flame burns brightly. Preserve m7 ritual."
     }
   ],
   "identified_items": [
@@ -887,7 +895,8 @@
     "Mines D6 fungus55,9 dead T12731, no corpse; otherwise warning1 last near63/64,9/10, bypassed safely via67,10→67,11→68,12→69,12→70,13→71,17. Trap72,16 untouched. Minetown native up66,3 T12749, visible u70,3 (verify); known Izchak candle shop50,10; Tyrian altar36,8. BUC n10,j clear potion; prioritize travel light, food, PR, independent escape.",
     "Minetown x24 west wall y5..19 and y4 north wall x24..53 bounded searched T12820–12915, no secrets revealed; random detection not proof absent. Warning1 creatures moving outside north/West wall; observed soldier ant at56,6 near eastern entry T12915. Avoid meeting group, no further perimeter re-search without alternative evidence. Tyr temple36,8, door38,9 closed at save. No food reserve other than stale candidate egg; five candles and 35 arrows acquired.",
     "Minetown side room x41..42 y7..8 entered via open west door40,8 in emergency, closed T13020. Actual hero41,8, full HP, warnings x39,6/7/8 outside. No other visible exit. Known temple38,9 and staircase route east from y5, but chokepoint39,7–9 may be contested; never repeat pushing north when two warnings at y5 and golem behind.",
-    "Minetown side-room door40,8 opened by straw golem, destroyed T13021; soldier ant at40,8 killed T13023 after unavoidable melee. Fresh corpse sacrificed on Tyr altar T13030, luck gain message. Temple door38,9 closed, native save T13034 altar36,8. Other warnings last x35–39 north; no confirmed other kills. 27 uncursed arrows quivered verified before combat, e spear carried. No independent escape or verified PR."
+    "Minetown side-room door40,8 opened by straw golem, destroyed T13021; soldier ant at40,8 killed T13023 after unavoidable melee. Fresh corpse sacrificed on Tyr altar T13030, luck gain message. Temple door38,9 closed, native save T13034 altar36,8. Other warnings last x35–39 north; no confirmed other kills. 27 uncursed arrows quivered verified before combat, e spear carried. No independent escape or verified PR.",
+    "Minetown alternative south/east transit from temple to up66,3 achieved without hostile contact on T13034–13063; 56,13 actual wall. Native Mines D6 down71,17 at return. Known north loop route through70,13→67,11→65,9 then west to16,12; tight diagonal may require safe exact shuttle, avoid trap72,16."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -956,7 +965,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Use new HP94, hunger reset, lawful luck gain and holy water to leave stale Minetown bottleneck via verified alternative route, obtain food/PR and finish Sokoban when ready. Preserve character.",
-  "next_action": "Avoid previous north corridor pincer; depart via wider southern/eastern town streets where possible, observe actual warnings and safe retreat, then existing east exterior route toward up66,3. Return to main dungeon to improve food/PR and finish Sokoban when ready; no repeated perimeter search. Preserve holy water, m7 ritual and light supply. No prayer repeat.",
+  "next_action": "Return toward main dungeon via known Mines D6 north loop, no unnecessary detours. Check each threat and do not leave pursuer blocking retreat. Seek fresh food/PR opportunities along safe route. If tight diagonal16,12↔15,13 refused, verified single heavy banded-mail shuttle with exact recovery only when no nearby threats. Preserve l4 travel/i lit, m7 ritual, j holy water.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2770,6 +2779,12 @@
       "observed_at": "2026-12-28T18:32:05.057Z",
       "turn": 13034,
       "summary": "EU Ensslin existing launcher authenticated; Resume nh367-hdf restored version3.6.7-1; Tyr altar36,8, door38,9 closed, T13034 HP94/94 AC−3 XL8 $252 hunger normal, exact checkpoint match. number_pad set to0."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T18:35:27.841Z",
+      "turn": 13063,
+      "summary": "Left Tyr temple on verified safe route via39,9→40,10→49,13→55,13→54,7→56,6→66,3, avoiding prior narrow north corridor. Friendly watch individually verified; east wall56,13 farlook wall, no speculative moves. No hostile contact or damage. Source invent.c doorganize supports ALLOW_COUNT; #adjust 1l→i exact Splitting: i - an uncursed candle at T13062 without turn, then a/i bright flame. Native ascent T13063 Mines D6 down71,17, HP94/94 AC−3 XL8 $252 hunger normal, no hostile visible; old E eroded, do not rely. Trap72,16 still avoid."
     }
   ],
   "model_metadata": {
