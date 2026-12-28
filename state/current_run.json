@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2276,
+  "sequence": 2277,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T15:34:03.033Z",
-  "checkpointed_at": "2026-12-28T15:34:03.033Z",
-  "base_revision": "5e62d0e5c343bb53d2297d10882aa72242de774f",
+  "observed_at": "2026-12-28T15:39:41.549Z",
+  "checkpointed_at": "2026-12-28T15:39:41.549Z",
+  "base_revision": "f54d937e7d85f1a5fc4dd5c7ceaa9504e1b1302f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 5,
+    "dungeon_level": 3,
     "max_dungeon_level": 10,
-    "turn": 11901,
-    "x": 24,
-    "y": 8
+    "turn": 11964,
+    "x": 21,
+    "y": 10
   },
   "stats": {
     "hp": 89,
@@ -31,7 +31,7 @@
     "power_max": 16,
     "ac": -3,
     "xl": 8,
-    "hunger": "normal",
+    "hunger": "hungry",
     "encumbrance": "unencumbered",
     "gold": 172,
     "wisdom": 12,
@@ -487,10 +487,10 @@
     {
       "letter": "B",
       "identity": "apple",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "Purchased from Semai at (53,13) for9, paid and thank-you T10438; Tyr altar T10451 exact uncursed pickup. Reserve for pony taming when isolated and safe, alternatively food."
+      "wear": "consumed",
+      "notes": "Purchased from Semai at (53,13) for9, paid and thank-you T10438; Tyr altar T10451 exact uncursed pickup. Reserve for pony taming when isolated and safe, alternatively food. T11941 ate known uncursed apple, exact rotten food message, normal hunger restored, no visible adverse effect. Hungry again T11964."
     },
     {
       "letter": "n",
@@ -828,7 +828,8 @@
     "D7 arrow trap47,5 now DISARMED T11808, 34+1 arrows collected T11809, full HP. This tile safe after observed successful disarm.",
     "D7 safe west route to18,12 T11837 native save; distant warning26,8 unknown, no near foe. Arrow trap47,5 disarmed earlier, egg46,16 left, old rocks46,17 absent. Known route up via17,12→16,11→15,10→12,9→12,8→13,7.",
     "D7/D6 native ascents completed without harm T11843–76. D6 north wall y7 separated moving warning, safe route y6. D5 arrival down41,7.",
-    "D5 southern-to-northern loop cleared at24,9; floating eye killed ranged from24,11 T11899. Spear and 3 arrows recovered, corpse left (stale next episode). Native save24,8 T11901. Next west room14,6→10,6→10,11→6,11 up; avoid trap5,10."
+    "D5 southern-to-northern loop cleared at24,9; floating eye killed ranged from24,11 T11899. Spear and 3 arrows recovered, corpse left (stale next episode). Native save24,8 T11901. Next west room14,6→10,6→10,11→6,11 up; avoid trap5,10.",
+    "D3 21,10 T11964 Hungry, route to Mines stair66,13 known; D4 hobbit prompt safely declined no attack. Apple consumed T11941, only lizard corpses2 remain."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -891,7 +892,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "D5 traverse north room to west exit14,6, known corridor to up6,11; avoid teleport trap5,10. D4→D3→Mines D4 historical uncursed bow stash53,15.",
+  "next_action": "Assess D3 food opportunities while continuing known path around boulder26,10 via26,11 to Mines D4 stash53,15 recover uncursed bow. Hunger watch per action; if Weak stop safe and evaluate prayer eligibility, one lizard as contingency (never both); no deity invocation at chaotic altar.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2513,6 +2514,12 @@
       "observed_at": "2026-12-28T15:34:03.033Z",
       "turn": 11901,
       "summary": "EU Hardfought authenticated Ensslin native Resume nh367-hdf restored, 3.6.7-1 banner, lawful dwarf Valkyrie at D5 24,8 T11901 HP89/89 AC−3 normal hunger $172, old floating eye corpse24,9 no nearby monsters. Options number_pad1→0 without game turn. Current save and CP2275 match."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T15:39:41.549Z",
+      "turn": 11964,
+      "summary": "D5 cleared known route via14,6→10,11→up6,11, avoided teleport trap5,10; D4 native down75,6 T11915. Via59,6 open door north, boulder48,3 bypass, peaceful hobbit46,6 moved into planned diagonal causing 'Really attack the hobbit?' G0 declined n, confirmed normal via i, no player attack; avoided via47,6→46,7. Continued41,10 orc helm left, Hungry T11941 at37,12 /M clear, ate B apple exact 'Blecch! Rotten food!', normal hunger and HP89 no active adverse status. Native D4 up23,11 to D3 down5,6 T11951. Stationary leprechaun5,7 and peaceful dwarf3,8 avoided without theft. D3 reached21,10 T11964 Hungry, HP89, $172. No ordinary food remains; r2 lizard corpses preserve at least one for stoning. Last confirmed successful prayer T9599 (T2365 since), recent no observed god anger, prayer eligibility not guaranteed because luck/align hidden. Source 3.6.7 pray.c: Weak is major trouble, Hungry minor; prayer checks cooldown <=200 or <=100 respectively, luck>=0, no anger, alignment>=0 and same deity. Avoid Loki altar20,15, seek fresh food and safe fallback prayer at Weak rather than early speculative prayer or consuming both lizards."
     }
   ],
   "model_metadata": {
