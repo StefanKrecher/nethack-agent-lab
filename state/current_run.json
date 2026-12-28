@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2220,
+  "sequence": 2221,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T09:04:40.586Z",
-  "checkpointed_at": "2026-12-28T09:04:40.586Z",
-  "base_revision": "6e64aaa11fb226575d6fb50bcacf9a0e69a9ad08",
+  "observed_at": "2026-12-28T09:06:09.163Z",
+  "checkpointed_at": "2026-12-28T09:06:09.163Z",
+  "base_revision": "12325bfdb630e4c31a025c36ae67e674ad6cf718",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -771,7 +771,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Avoid repeated empty route loops. Research safe controlled test for blessed m with six base100 candidates, especially destroy armor, teleportation and fire; only if G4/G6 pass. Seek safe PR corpse and new resources.",
+  "next_action": "Perform controlled blessed m test only if current frame remains clear and armor removal safe; retain gear in inventory, target remote empty room tile for fire/decline teleport; immediately restore protection. Do not test n without separate risk assessment.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2057,6 +2057,12 @@
       "observed_at": "2026-12-28T09:04:40.586Z",
       "turn": 10894,
       "summary": "EU launcher Ensslin Resume last save nh367-hdf, exact NetHack 3.6.7-1 build and identity restored D2 (24,6) T10894, HP82/82 AC−3 normal hunger. Number_pad restored to 1=on, selected explicit mode 0=off with no game turn."
+    },
+    {
+      "kind": "game_mechanic_source",
+      "observed_at": "2026-12-28T09:06:09.163Z",
+      "turn": 10894,
+      "summary": "G4/G6 planned controlled blessed m test at D2 isolated room. Merchant offer38 source-known unknown 3/8 implies base100; candidates destroy armor, confuse monster, teleportation, food detection, magic mapping, fire. Gold detection known other label; blessed scare monster excluded by hand pickup. 3.6.7 read.c 1157ff destroy armor with no worn armor produces skin itches instead; blessed fire 1597ff allows targeting valid empty tile distant >1 from hero, no monsters/valuable floor items; intrinsic fire resistance backup, scrolls and potions susceptible if self blast. teleport.c 536–541 blessed scroll asks Do you wish to teleport? decline n; if control targeting menu Escape. No status confusion, keep all gear carried, no floor stash, exact defensive Elbereth and warning/invis rings, full HP and known exits. Remove all five armor pieces one at a time; stop on threat. Read only once after exact empty armor status, resolve prompts one by one, re-equip all."
     }
   ],
   "model_metadata": {
