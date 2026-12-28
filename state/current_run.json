@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2336,
+  "sequence": 2337,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T20:26:18.727Z",
-  "checkpointed_at": "2026-12-28T20:26:18.727Z",
-  "base_revision": "eb2f58df7a3d8ea5798b97345d4b740a6370fd2a",
+  "status": "paused",
+  "observed_at": "2026-12-28T20:28:40.927Z",
+  "checkpointed_at": "2026-12-28T20:28:40.927Z",
+  "base_revision": "3f60d9fa14d7663774f709a503cfd256fe2a9a5b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 7,
+    "dungeon_level": 6,
     "max_dungeon_level": 10,
-    "turn": 13701,
-    "x": 53,
-    "y": 5
+    "turn": 13728,
+    "x": 61,
+    "y": 4
   },
   "stats": {
     "hp": 94,
@@ -31,7 +31,7 @@
     "power_max": 16,
     "ac": -3,
     "xl": 8,
-    "hunger": "normal",
+    "hunger": "hungry",
     "encumbrance": "unencumbered",
     "gold": 252,
     "wisdom": 12,
@@ -977,7 +977,8 @@
     "D7 down53,5→D8 31,15 T13626. At D8 29,18 recovered actual faded pall, elven shield left, peaceful unicorn33,16 and warning23,17 distant. No damage.",
     "D8 D9 stair operation T13659: D9 entry61,5 immediately stung by soldier ant60,5, HP82/94, bugbear62,6 and 6 warnings. Immediate native < returned D8 73,16, no monsters /M, exact dust Elbereth. NO repeat D9 entry until actual PR or reliable pre-stair protection. Time since prior attempt/HP94 did not change threat. D8 trap75,15 avoided, gremlin and water nymph avoided. Current i short, n lit, l1 m7.",
     "D8 recovery T13659–13673 full94 via regen x, invis w restored, no visible enemy. New concrete supply plan Minetown: historic Tuktoyaktuk general store two tins at36,17 (T4336/7128; current status unverified), price14 old; $252 now. Source 3.6.7 eat.c consume_tin bypasses raw corpse poison but cprefx still petrification/slime/cannibal hazards; only eat exact safe species after tin prompt, ideally PR-conveying. BUC replacement faded pall at Tyr, secure food. No further D9 stair probe until protection.",
-    "Main D8 return T13673–13701: known eastern corridor. Coyote63,11 killed T13679, no corpse; gremlin avoided despite wild miss T13681, water nymph bypassed; no further injury. D8 up31,15→D7 down53,5, no current monsters."
+    "Main D8 return T13673–13701: known eastern corridor. Coyote63,11 killed T13679, no corpse; gremlin avoided despite wild miss T13681, water nymph bypassed; no further injury. D8 up31,15→D7 down53,5, no current monsters.",
+    "Main D7 T13701–13728 safe D7 south-west loop to up13,7 (avoided arrow trap47,5 and tight18,11); Hungry first T13704. Native <→Oracle D6 down61,4, no monsters /M, native safe save. Known north/west corridor to up10,10 then D5/D4/D3, Mines. No unnecessary exploration; use safe route allowing Hungry but stop at Weak/new threat."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1046,7 +1047,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Escort newly tame little dog and return to main dungeon; protect pet and new curved wand, BUC identify at known altar and test safely. Prefer fresh nonpoison PR corpses, food, Sokoban capability.",
-  "next_action": "D7 return to main up13,7 via known south route (avoid arrow trap47,5 and boulders; alternate west pinch through16,11/17,12, not tight18,11). D6 Oracle→D5→D4→D3→Mines and Minetown general store tins specific objective, BUC d and food. No repeat D9 until PR or robust pre-entry protection. Full HP, no reserve food, last prayer T13034. Monitor hunger.",
+  "next_action": "Resume original EU Ensslin nh367-hdf only after exact controls/green CI, D6 61,4 T13728 HP94/94 Hungry, no food. Seek fresh safe food en route; prayer last13034, elapsed694, exact timeout uncertain; if Weak, evaluate safe prayer immediately (source major trouble) vs starvation, never delay to faint. Return via D6 north loop to D5, D4, D3/Mines/Minetown; buy historic tins if present, BUC d at Tyr, seek actual poison resistance. No repeats D9/Sokoban without actual readiness. p cancellation source backed, 4 uses and unknown remaining; no holy water, no cloak worn, faded pall carried.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3028,6 +3029,12 @@
       "observed_at": "2026-12-28T20:26:18.727Z",
       "turn": 13701,
       "summary": "D8 return73,16→65,11 selected north path. Gremlin62,12 and nonpoison coyote63,11 actual; coyote killed in one sword attack T13679, no corpse. Gremlin swung wildly/missed T13681, avoided west along y11, stationary water nymph55,14 bypassed. No damage, gold retained, full94. Via42,11→39,16→31,15 native up T13701 to D7 (53,5), /M none. No food found. Continue concrete Minetown tins approach."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T20:28:40.927Z",
+      "turn": 13728,
+      "summary": "D7 return53,5→47,10, Hungry first exact T13704. No reserve food; source pray.c in_trouble classifies Hungry minor and Weak major, last prayer T13034, timeout exact unknown. Continued controlled safe movement while Hungry (stop on Weak or threat), via46,12→39,16→34,14→21,13→16,12→13,7. No combat/damage. Native < T13728→Oracle DoD D6 down61,4, HP94/94 AC−3 Hungry, $252, /M no monsters. Native S/y verified EU Ensslin Resume. Minetown objective not yet reached; if Weak before arriving, check prayer conditions (elapsed~700, no proven timeout, safe cleared area); use prayer only if survival warrants, seek fresh safe food before Weak, no arbitrary poisoned corpse."
     }
   ],
   "model_metadata": {
