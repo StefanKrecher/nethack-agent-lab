@@ -1,3 +1,6 @@
+## 2026-12-28 00:28 UTC — CP2124
+Attempt 26 saved on D1 at T6585 (43,7), HP67/69, XL6, AC−2, gold33. Recovered from bear trap and hunger, found and ate food ration, pony recovered from floating-eye paralysis. D1 expanded substantially; food and poison protection remain priorities. Native save and authenticated resume verified; checkpoint CI success (52195048351), candidate lessons CI success (52195136891). No ascension yet.
+
 ## 2026-12-27 23:57 UTC — CP2117
 Attempt 26 saved on D4 at T6156 (41,11), HP69/69, XL6, AC−2; two Sokoban floors solved previously. Native save and authenticated resume entry verified. CP2117 CI success (52191379420). Seeking food and poison protection before further Sokoban. No ascension yet.
 
