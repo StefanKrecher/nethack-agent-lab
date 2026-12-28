@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2187,
+  "sequence": 2188,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T05:44:39.483Z",
-  "checkpointed_at": "2026-12-28T05:44:39.483Z",
-  "base_revision": "af9966d2643f48ae12862e34abe31a708639c2ad",
+  "observed_at": "2026-12-28T05:45:51.349Z",
+  "checkpointed_at": "2026-12-28T05:45:51.349Z",
+  "base_revision": "4911c56669be340d643192bd2fe3de8cd37ce6d0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 9595,
+    "turn": 9599,
     "x": 75,
     "y": 3
   },
@@ -31,11 +31,11 @@
     "power_max": 12,
     "ac": -1,
     "xl": 7,
-    "hunger": "weak",
+    "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 0,
     "wisdom": 12,
-    "strength": 17,
+    "strength": 18,
     "dexterity": 15,
     "charisma": 10,
     "constitution": 19,
@@ -600,7 +600,8 @@
     "Boulder now at76,13, not76,8; opened corridor but exposed flank at75,13. Ogre lord observed; 3.6.7 monst.c LVL(7,12,3,30,-5) one weapon attack, slower than Very Fast hero, potential weapon/food opportunity only if isolated and actual identity stable. Unresolved unknown shapeshifter/poison warning. Door76,7 closed.",
     "New actual hunger Hungry, no safe food reserve except lizard for emergency; corpse at75,13 aging and surrounded, do not pursue without clear window. Sleep source mhitu.c1104–15 max10 turns on uncancelled 1/5 successful bite, multiple enemies make melee unsafe. Soldier ant still confirmed; two bounded recovery strategies (mobile barrier and lighter corpse logistics) produced no reliable passage. Need nonrepetitive alternative and prayer when Weak if eligible.",
     "New door73,3 unexplored. Counter poison choke with verified new route; food and prayer plan still critical. Never blindly enter newly opened door.",
-    "G5/G8 strategic nourishment emergency at Weak. 3.6.7 pray.c in_trouble returns TROUBLE_STARVING at WEAK; major trouble allowed timeout <=200, conditional on Luck>=0, no deity anger, alignment>=0. Last actual positive prayer T4433 and >5000 turns elapsed, no intervening prayer documented; several alignment penalties from E offence but many subsequent hostile kills, exact alignment/Luck/anger unknown. No food reserve except lizard for stoning (40 nutrition), no safe available corpse. At D8 normal dungeon safe corner with closed south door and reobserved empty west corridor, a single prayer is least-risk reliable candidate compared with continued hunger/starvation. Observe shimmering light and actual completion; do not repeat if rejected."
+    "G5/G8 strategic nourishment emergency at Weak. 3.6.7 pray.c in_trouble returns TROUBLE_STARVING at WEAK; major trouble allowed timeout <=200, conditional on Luck>=0, no deity anger, alignment>=0. Last actual positive prayer T4433 and >5000 turns elapsed, no intervening prayer documented; several alignment penalties from E offence but many subsequent hostile kills, exact alignment/Luck/anger unknown. No food reserve except lizard for stoning (40 nutrition), no safe available corpse. At D8 normal dungeon safe corner with closed south door and reobserved empty west corridor, a single prayer is least-risk reliable candidate compared with continued hunger/starvation. Observe shimmering light and actual completion; do not repeat if rejected.",
+    "Verified prayer success T9599: Tyr well-pleased, full nutrition restored and strength18. Keep T9599 as last prayer. Do not rely on prayer again without cooldown and alignment reassessment."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
@@ -608,7 +609,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Execute exactly one #pray because Weak major trouble now, in clear safe region. Verify result and actual hunger/HP/attributes; if unsuccessful do not repeat and re-evaluate immediate nutrition alternatives.",
+  "next_action": "Nutrition emergency resolved; evaluate new safe southern navigation window or unexplored physical threat for loot and route to D8 up. New NW corridor proved apparent dead end; no repeated pointless searches.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1696,6 +1697,12 @@
       "observed_at": "2026-12-28T05:44:39.483Z",
       "turn": 9595,
       "summary": "Door73,3 untrap negative T9518, locked; one kick opened safely. New corridor extends west to51,3 with no verified further exit; bounded distinct searches51,3 /53,3 /56,3 /62,3 /66,3 negative. g light successful T9543, no food; returned NE room. Weak T9595, St17 HP82/82, no warning in immediate region, south door closed, new NW corridor verified clear. Safe position75,3."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T05:45:51.349Z",
+      "turn": 9599,
+      "summary": "G5 emergency prayer executed once T9596–9599, exact 'You begin praying to Tyr. You are surrounded by a shimmering light. You finish your prayer. You feel that Tyr is well-pleased.' After More exact 'Your stomach feels content.' Weak and strength penalty resolved, St18 HP82/82, normal hunger. New last prayer T9599, cooldown reset; do not immediately pray again."
     }
   ],
   "model_metadata": {
