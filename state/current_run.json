@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2290,
+  "sequence": 2291,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T16:39:59.458Z",
-  "checkpointed_at": "2026-12-28T16:39:59.458Z",
-  "base_revision": "7160cb018591e33faf60162e5518f4cdd0244c55",
+  "observed_at": "2026-12-28T16:43:42.615Z",
+  "checkpointed_at": "2026-12-28T16:43:42.615Z",
+  "base_revision": "5f8713de0c0bffbcb39e7ac83a587791be36ae87",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 12286,
+    "turn": 12297,
     "x": 73,
     "y": 16
   },
@@ -836,7 +836,8 @@
     "D6→D7 native transition T12150 verified hero13,7 and tame housecat13,5. Unknown warning19,8. Known south route via12,8/9→15,10→17,12→22,14→39,17→46,16→53,5; arrow trap47,5 disarmed.",
     "D7 pet escort attempts: last confirmed alive/tame47,11 T12210, unobserved by T12237 after bounded waits/retraces. Egg46,16 now absent (cause unknown); boulder44,11 new visible with light. Native save53,5 T12237. No damage/gold loss, no confirmed death.",
     "D7 final whistle and 4 checked waits T12238–40 no visible cat; leave D7, no evidence of death. D8 south route traversed T12241–75; kobold shaman killed in 2 sword hits after ranged test at35,16. Floating eye + peaceful white unicorn bypassed, stationary water nymph55,14 passed min3. Native down73,16 reached HP89/89 AC-3, no warning.",
-    "D9 native entry T12276: paper golem shapeshifter58,4 plus soldier ant55,5, dog54,5 and five other warnings, including62,7 behind closed door62,6. Old travel candle o lit T12277. Shapeshifter approached and turned trapper60,5 T12278; withdrew up but trapper followed to D8 (72,17) and missed. Preserved distance (74,16→75,17), turned acid blob→fire ant→gnomish wizard. One arrow missed, recovered. Sword swapped back and isolated gnomish wizard at72,16 killed in one hit T12285, no damage. D8 down73,16 T12286 HP89/89, candle still lit."
+    "D9 native entry T12276: paper golem shapeshifter58,4 plus soldier ant55,5, dog54,5 and five other warnings, including62,7 behind closed door62,6. Old travel candle o lit T12277. Shapeshifter approached and turned trapper60,5 T12278; withdrew up but trapper followed to D8 (72,17) and missed. Preserved distance (74,16→75,17), turned acid blob→fire ant→gnomish wizard. One arrow missed, recovered. Sword swapped back and isolated gnomish wizard at72,16 killed in one hit T12285, no damage. D8 down73,16 T12286 HP89/89, candle still lit.",
+    "D9 re-entry T12287 after shapeshifter kill: bugbear62,6 opened south door adjacent, soldier ant58,5. Attempted dust E; bugbear hit HP89→83, ant59,5 (range2), G8 immediate ascent T12288 without follower. D8 regen ring x equipped, invis temporarily removed, exact E on native stair T12289, HP89 restored T12294. D9 test with visible hero revealed ant adjacent60,5 and corrupted inscription 'ElNereth' T12295; immediate ascent T12296 without damage or follower. Replaced regen with invis T12297, warning left. D9 choke not reliably passable; do not make further repeated floor transitions or deliberately melee poison. D8 exact E T12296, old candle lit; consider distinct resource route via D7→Minetown food + PR safe corpse/kit before return. Known D8 hole may fall multiple levels (trap.c fall_through adds each 25% chance), uncontrolled arrival, G3 rejects until escape/adequate preparation."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -900,7 +901,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Resume D9 with shapeshifter eliminated; light to identify ant, bow only with clear line and distance>=4, retreat stair if ant approaches; inspect alternate south door when no adjacent threat.",
+  "next_action": "Avoid repeated D9 poison exposure; return via D8 south route to D7, then seek sustainable nutrition and safe poison resistance from prior/Minetown opportunities (quivering blob, cave spider etc), or reliable escape resources. Use bow on isolated suitable target and replenish food. Keep lizard.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2606,6 +2607,12 @@
       "observed_at": "2026-12-28T16:39:59.458Z",
       "turn": 12285,
       "summary": "You kill the gnomish wizard! Same observed shapeshifter chain paper golem→trapper→acid blob→fire ant→gnomish wizard; hostile follower isolated D8 and killed. No HP loss; D9 soldier ant still unresolved."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T16:43:42.615Z",
+      "turn": 12297,
+      "summary": "HP89/89 AC-3 XL8 $172; warning/invisibility restored, regen carried. D9 soldier ant now adjacent to up stair, corrupted E 'ElNereth', bugbear at open south door; no safe ordinary melee. D8 x73,16 native down, exact E."
     }
   ],
   "model_metadata": {
