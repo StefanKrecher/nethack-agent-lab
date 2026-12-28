@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2221,
+  "sequence": 2222,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T09:06:09.163Z",
-  "checkpointed_at": "2026-12-28T09:06:09.163Z",
-  "base_revision": "12325bfdb630e4c31a025c36ae67e674ad6cf718",
+  "observed_at": "2026-12-28T09:10:44.321Z",
+  "checkpointed_at": "2026-12-28T09:10:44.321Z",
+  "base_revision": "24af7b991e29c81179d9dd382877bbb8449b4f4c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 2,
     "max_dungeon_level": 10,
-    "turn": 10894,
+    "turn": 10912,
     "x": 24,
     "y": 6
   },
@@ -446,11 +446,11 @@
     },
     {
       "letter": "m",
-      "identity": "scroll labeled VAS CORP BET MANI",
-      "quantity": 1,
+      "identity": "scroll of teleportation",
+      "quantity": 0,
       "buc": "blessed",
-      "wear": "carried",
-      "notes": "Exact pickup D6 20,12 T10157 and inventory T10170. Unknown identity and BUC, do not read blindly. Price ID or identify at safe Minetown. This is a new item, not former tripe. Exact Minetown lawful Tyr altar36,8 T10300 BUC and full inventory reread: blessed; all 5 groups recovered. T10346 Tuktoyaktuk offered 38 gold; explicitly refused and recovered T10347; exact inventory T10371. Prior same merchant sale factor 3/8 suggests base100; alternative pricing and exact candidate list require 3.6.7 source verification. Not identified; do not read blindly."
+      "wear": "consumed",
+      "notes": "Exact pickup D6 20,12 T10157 and inventory T10170. Unknown identity and BUC, do not read blindly. Price ID or identify at safe Minetown. This is a new item, not former tripe. Exact Minetown lawful Tyr altar36,8 T10300 BUC and full inventory reread: blessed; all 5 groups recovered. T10346 Tuktoyaktuk offered 38 gold; explicitly refused and recovered T10347; exact inventory T10371. Prior same merchant sale factor 3/8 suggests base100; alternative pricing and exact candidate list require 3.6.7 source verification. Not identified; do not read blindly. T10903 controlled blessed test, exact prompt 'Do you wish to teleport?'; declined to avoid random arrival unarmored, consumed. Discoveries T10912 confirms scroll of teleportation (VAS CORP BET MANI)."
     },
     {
       "letter": "e",
@@ -537,6 +537,11 @@
       "appearance": "GNIK SISI VLE",
       "identity": "scroll of create monster",
       "confidence": "T9131 blessed scroll generated peaceful white unicorn, formal Discoveries list T9144 confirms exact label."
+    },
+    {
+      "appearance": "VAS CORP BET MANI",
+      "identity": "scroll of teleportation",
+      "confidence": "Direct T10903–04 blessed prompt, declined; formal Discoveries T10912 exact."
     }
   ],
   "map_summary": [
@@ -771,7 +776,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Perform controlled blessed m test only if current frame remains clear and armor removal safe; retain gear in inventory, target remote empty room tile for fire/decline teleport; immediately restore protection. Do not test n without separate risk assessment.",
+  "next_action": "Return toward known lawful altar/shops when viable, focus fresh safe corpse for sacrifice and PR candidates, obtain future scroll of teleportation VAS CORP BET MANI, formal identify or safe price-test n. D2 unexplored central/east corridor can be checked once for loot if on route. No purposeless loops.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2063,6 +2068,12 @@
       "observed_at": "2026-12-28T09:06:09.163Z",
       "turn": 10894,
       "summary": "G4/G6 planned controlled blessed m test at D2 isolated room. Merchant offer38 source-known unknown 3/8 implies base100; candidates destroy armor, confuse monster, teleportation, food detection, magic mapping, fire. Gold detection known other label; blessed scare monster excluded by hand pickup. 3.6.7 read.c 1157ff destroy armor with no worn armor produces skin itches instead; blessed fire 1597ff allows targeting valid empty tile distant >1 from hero, no monsters/valuable floor items; intrinsic fire resistance backup, scrolls and potions susceptible if self blast. teleport.c 536–541 blessed scroll asks Do you wish to teleport? decline n; if control targeting menu Escape. No status confusion, keep all gear carried, no floor stash, exact defensive Elbereth and warning/invis rings, full HP and known exits. Remove all five armor pieces one at a time; stop on threat. Read only once after exact empty armor status, resolve prompts one by one, re-equip all."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T09:10:44.321Z",
+      "turn": 10912,
+      "summary": "G4/G6 controlled test: all five armor pieces removed in safe D2 room, dust Elbereth exact, AC10. Read blessed m T10903; direct Do you wish to teleport? declined T10904; Discoveries confirms m teleportation. All gear worn again, exact inventory, HP82/82 AC−3 speed boots/warning/invis retained, no loss beyond tested scroll."
     }
   ],
   "model_metadata": {
