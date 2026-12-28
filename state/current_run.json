@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2248,
+  "sequence": 2249,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T11:53:45.192Z",
-  "checkpointed_at": "2026-12-28T11:53:45.192Z",
-  "base_revision": "fcc6d425999a5b6ce14ba4318ab765c385584ba3",
+  "status": "paused",
+  "observed_at": "2026-12-28T12:03:06.281Z",
+  "checkpointed_at": "2026-12-28T12:03:06.281Z",
+  "base_revision": "e632fc88437c310fca6c5cecd7a4965b7a0547df",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 11535,
-    "x": 23,
+    "turn": 11577,
+    "x": 6,
     "y": 11
   },
   "stats": {
@@ -561,7 +561,7 @@
       "identity": "candle (likely tallow by price; not confirmed)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried, lit, partly used",
+      "wear": "carried, partly used, extinguished",
       "notes": "Izchak tile50,7 price13 each, paid39 T11343; intended portable light, split and test BUC at Tyr. Tyr altar exact pickup T11361. Split two off T11382, lit this single candle T11383, bright flame."
     },
     {
@@ -786,7 +786,8 @@
     "Mines D5 T11433–11463 avoided hill orc group and trap70,12 via known north/east corridors, no injury. D4 native down47,13 initial warnings45,5 and45,6; verify current monster and safe route.",
     "Mines D4 route from47,13 via48,13→48,10→48,9→48,7→48,6; two human zombies destroyed, no injury T11469/T11475. Exact E48,6 T11477. Avoid trap49,4; next north room y5 east to51,5, south corridor to52,13 and tight diagonal53,14.",
     "Mines D4 T11477–11495 trap49,4 avoided; exact five+eight groups retrieved across52,13↔53,14, off-stair second stash54,15. No core loss, no hostile combat. Native up53,14→DoD D3 (66,13).",
-    "DoD D3 T11495–11535 traversed safe route across boulder bypass and stationary leprechaun, no loss; k61,15 exact statue. Native down5,6→DoD D4 up23,11. n travel candle warned short T11507."
+    "DoD D3 T11495–11535 traversed safe route across boulder bypass and stationary leprechaun, no loss; k61,15 exact statue. Native down5,6→DoD D4 up23,11. n travel candle warned short T11507.",
+    "DoD D4 T11535–11577 one goblin killed and consumed (100 nutrition), safe known shortcut north via41,10→48,4→50,3→59,4→59,5→59,6→75,6; candle n extinguished T11561, no damage. Native down to DoD D5 up6,11, neutral altar5,11 and teleport trap5,10 avoid."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -849,7 +850,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "D4 continue toward main down75,6 known route, inspect actual glyphs. Consider conserving n in lit room; do not touch known fountain without adequate poison protection. Pursue sustainable nutrition and safe progression.",
+  "next_action": "Resume Attempt 26 exact D5 save, restore number_pad0 before vi moves. Continue main dungeon D5→D6 Oracle→D7 via known paths; avoid teleport trap5,10 and floating eye, no altar prayer on neutral Odin. Seek food/corpses and safe poison resistance/planned gear, reassess Sokoban branch readiness and actual progression.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2303,6 +2304,12 @@
       "observed_at": "2026-12-28T11:53:45.192Z",
       "turn": 11535,
       "summary": "D3 (61,15) k is exact farlook statue of large kobold, not monster. Safe corridor west from66,13 via58,12→47,10→46,10 door→27,10→26,11→25,10 (boulder bypass without push)→9,6. Candle n 'getting short' T11507; still lit, reserve o2. Leprechaun5,7 and peaceful dwarf4,9 identified. Source 3.6.7 monmove.c stealth limits waking and invisibility affects approach; leprechaun remained stationary across observed moves. Proceeded only toward stairs, not attacking, accepting bounded thief-only risk; 9,6→8,6→7,6→6,6→5,6, no attack or gold loss. Native down to DoD D4 up23,11 T11535, HP89/89 AC−3 normal hunger $172, no threatening glyph apparent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T12:03:06.281Z",
+      "turn": 11577,
+      "summary": "DoD D4 safe route23,11→40,12. Exact isolated goblin41,10, speed6 level0 1d4 weapon (3.6.7 monst.c), single sword kill T11548 no damage. Fresh corpse exact, source nonpoisonous 100 nutrition, consumed T11555 with no adverse effect. Left redundant orc helm. North via41,10→48,4 boulder bypass→50,3; intentionally snuffed short single n candle T11561 to preserve remaining burn time, m7/o2 unlit intact. Via59,4→59,5 cardinal door→59,6, east y7, stale old corpse disappeared when approached, no consumption; actual guard patrol sound no visible guard. D4 native down75,6→DoD D5 up6,11 T11577, no monsters /M; known neutral altar5,11, teleport trap5,10, b statue4,9 (historical verify if needed). HP89/89 AC−3 normal hunger $172. Native S/y verified authenticated Ensslin EU Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
