@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2287,
+  "sequence": 2288,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-28T16:27:29.614Z",
-  "checkpointed_at": "2026-12-28T16:27:29.614Z",
-  "base_revision": "d704edee041322cc1cd88670d5aed017d6e9ae1e",
+  "status": "active",
+  "observed_at": "2026-12-28T16:33:39.628Z",
+  "checkpointed_at": "2026-12-28T16:33:39.628Z",
+  "base_revision": "2af681e8e37138d495474c76e1a54e759f528bcb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -898,7 +898,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Restore and verify. One bounded final pet recall/escort if actual cat located, keep LOS and <=2 at turns; no repeated room loops. If not recovered, proceed D8 solo for bow/food/PR, pet may later be found D7. Do not treat absence as death; avoid poison melee and don't use remaining lizard for taming. Last prayer T12057.",
+  "next_action": "Verify inventory; one bounded whistle recall, then D8 south route solo if cat unseen.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2586,6 +2586,12 @@
       "observed_at": "2026-12-28T16:27:29.614Z",
       "turn": 12237,
       "summary": "D7 arrival warning identified as leprechaun19,8; safely bypassed via southern route, no HP/gold loss. Cat initially chased leprechaun, reobserved tame14,8 T12160 then followed through west corridor. Exact tame29,14 T12180 after whistle, then hero53,5 T12193. Two bounded waits and backtrack found exact tame housecat47,11 T12210. Returned too quickly to53,5, cat lost line of sight again; second bounded wait, backtrack along47,10→46,17 no cat visible, no sad/death message, egg at46,16 disappeared but cause not verified. Used partly used o candle T12230 through known corridors, no pet seen; snuffed T12237. New observed boulder44,11, avoid. Full89/89 AC−3 normal hunger $172; no hostile shown. Native S/y verified authenticated EU Ensslin Resume last save nh367-hdf. Pet last confirmed tame at47,11 T12210, current position uncertain, NOT confirmed dead; no assumption pet followed to D8 (not descended). `dogmove.c dog_goal` uses couldsee from player to pet, recent whistle <5 monster turns; pet can lose tracks and pursue items/foes. Avoid repeated costly loops; if cat reappears, maintain line of sight and distance<=2 at bends, move one or two steps then verify. If one bounded final escort attempt fails, prioritize Ascension and continue solo without deliberately endangering pet, preserve one lizard."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T16:33:39.628Z",
+      "turn": 12237,
+      "summary": "Native Resume nh367-hdf under Ensslin; 3.6.7-1 banner, D7 (53,5) T12237, HP89/89 AC-3 XL8 $172 match checkpoint; number_pad reset 0, pushweapon remains true."
     }
   ],
   "model_metadata": {
