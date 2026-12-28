@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2141,
+  "sequence": 2142,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T01:46:47.687Z",
-  "checkpointed_at": "2026-12-28T01:46:47.687Z",
-  "base_revision": "c80eefbcba176a49221f228d94fd433efa1917a1",
+  "observed_at": "2026-12-28T01:50:58.080Z",
+  "checkpointed_at": "2026-12-28T01:50:58.080Z",
+  "base_revision": "f53ae47b050538e80ca5c9aeab91b4bcce73fc77",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 3,
     "max_dungeon_level": 7,
-    "turn": 7526,
-    "x": 66,
-    "y": 13
+    "turn": 7602,
+    "x": 20,
+    "y": 15
   },
   "stats": {
     "hp": 82,
     "hp_max": 82,
     "power": 12,
     "power_max": 12,
-    "ac": -2,
+    "ac": -1,
     "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -48,7 +48,8 @@
     "Intrinsic telepathy from fresh floating eye corpse, T2158 exact 'You feel a strange mental acuity.' 3.6.7 intrinsic works when blind, not general sight. No blindfold yet.",
     "Intrinsic permanent fire resistance acquired T2611 from fresh fire ant corpse on verified Elbereth, exact 'You feel a momentary chill.' 3.6.7 eat.c givit FIRE_RES HFire_resistance |= FROMOUTSIDE. Does not confer item-fire protection; keep inventory protected.",
     "Verified source-backed wand f of teleportation (emergency escape on teleport-permitted levels; charges remaining unknown).",
-    "Intrinsic Fast gained at Valkyrie XL7, T7395 exact 'Welcome to experience level 7. You feel quick!' confirmed by 3.6.7 attrib.c val_abil[] HFast at XL7. Movement can be 0 elapsed game turns when extra speed action, must verify actual cursor and outcome before repeating."
+    "Intrinsic Fast gained at Valkyrie XL7, T7395 exact 'Welcome to experience level 7. You feel quick!' confirmed by 3.6.7 attrib.c val_abil[] HFast at XL7. Movement can be 0 elapsed game turns when extra speed action, must verify actual cursor and outcome before repeating.",
+    "Extrinsic very fast speed: actual C uncursed +0 speed boots worn T7602, confirmed inventory and speed-up message. Source 3.6.7 objects.c FAST property. Intrinsic HFast XL7 retained; footwear grants stronger effective speed."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -127,8 +128,8 @@
       "identity": "+0 pair of high boots",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "being worn",
-      "notes": "D6 x25,15 pit floor T1103 selected only high boots; jackal corpse left. BUC unknown, test by altar or pet. T2878 exact altar BUC uncursed; worn T2881–82, verified inventory."
+      "wear": "carried",
+      "notes": "D6 x25,15 pit floor T1103 selected only high boots; jackal corpse left. BUC unknown, test by altar or pet. T2878 exact altar BUC uncursed; worn T2881–82, verified inventory. Safely removed T7600 for test of C Speed Boots; retain backup for now."
     },
     {
       "letter": "o",
@@ -253,10 +254,10 @@
     {
       "letter": "v",
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D3 large box70,13 T6765 exact v - a food ration. Tyr altar exact T6993."
+      "wear": "consumed",
+      "notes": "D3 large box70,13 T6765 exact v - a food ration. Tyr altar exact T6993. T7533 Hungry at58,12 D3, no visible hostile; consumed ration T7538 and hunger normal."
     },
     {
       "letter": "w",
@@ -286,9 +287,17 @@
       "letter": "A",
       "identity": "darts",
       "quantity": 3,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "D4 x50,4 identified and picked T7519; avoid known trap49,4. BUC test when safe before use."
+      "notes": "D4 x50,4 identified and picked T7519; avoid known trap49,4. BUC test when safe before use. BUC Loki altar exact uncursed T7598, inventory confirmed T7602."
+    },
+    {
+      "letter": "C",
+      "identity": "pair of speed boots +0",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "being worn",
+      "notes": "D3 large kobold at26,11 isolated physical attack speed6; killed T7562, exact pair combat boots found T7563 and collected; Loki altar uncursed T7597; safe wear T7602 exact 'You feel yourself speed up a bit more.' Inventory exact uncursed +0 pair of speed boots being worn. AC -1 compared to high boots -2; strategic mobility advantage. Preserve."
     }
   ],
   "identified_items": [
@@ -406,7 +415,8 @@
     "T7193–7332 Minetown: at32,5 (not E), killed garter snake on retreat tile T7195, used two arrows on fire ant, one hit; missed melee T7197 incurred only 2 HP loss (confirmed intrinsic fire resistance T2611), killed T7198, no additional harm; both arrows recovered. 2 more garter snakes killed T7205/T7208; stale corpse37,5 left. Cave spiders identified by /M and source monst.c nonpoisonous physical1d2, convey poison resistance probabilistically. Four killed T7227/7232/7234/7236, all HP69. Two fresh corpses consumed T7240/7245, no resistance message; poison res remains unverified. Southern corridor y19 connects east/west Minetown; explored door39,18 after 3 negative trap checks, empty 2x2 chamber, no shop/loot; no down stairs observed. Returned via33,19→33,12→33,6 exact E still intact T7307→north street across known stale corpse37,5→39,9→Tyr temple; door closed T7325; altar36,8. BUC tested u and m, exact confirmed uncursed and ordinary whistle. Inventory verified T7332. Native save confirmed by Hardfought launcher exact Logged in as: Ensslin and Resume last save [nh367-hdf].",
     "T7332–7397 Minetown: temple to east door56,10; 3 negative door-trap checks, opened T7366; exterior corridor y10 57→58, y11 59→62, dead end apparent after 13 bounded searches T7374–7386 (not proof no secret). At return dust vortex identified, speed20 AT_ENGL AD_BLND from source; arrow at distance2 T7392 missed, engulfed blinded; single controlled sword strike hit and expelled T7393; horn h T7394 'You can see again' with 2HP lost to vortex hit; next isolated sword strike T7395 destroyed vortex, XL7 and intrinsic Fast. Arrow recovered at55,10 T7397. No poison res gained; no down stairs observed. Source layout matches minetn-3 Alley Town; random rooms separately generate up/down and other rooms, do not assume hidden actual layout.",
     "T7408–7475 exited Minetown via native up66,3 to D6 down71,17 T7409. G3 existing recovery stairs, full 82, Fast/invis, food/horn, no guarantee teleport charge. Snake adjacent missed; marker E exact T7409 and snake fled, no HP loss. Passed fleeing snake via70,15→70,14; golden naga hatchling T7413 safely killed with pony (tame pony actually verified alive69,12 T7412). Fresh corpse70,12, dust E exact T7414, ate T7423 protected against homunculus (fled on inscription), no poison resistance message. Passed fleeing homunculus via69,12→68,12→67,11→66,10, avoided werejackal and sleep foe by confirmed westward retreat y9, speed/invis, no damage. Recovered arrow48,9 T7441. E47,9 still exact; called pony T7442, bounded 8 searches without success, no risky rescue. Pony last seen near58,9 T7457, distant fighting; T7471 'You have a sad feeling for a moment, then it passes' strongly suggests pet death, exact culprit unknown (do not claim confirmed actual corpse). Continued via33,8→29,8→17,12→16,12→15,13 tight diagonal→13,19 up. Gecko bypassed, peaceful G individually ID'd. T7475 native < to Mines D5 down43,16, HP82 full and no damage. Two manes confirmed47,17 and48,18, G peaceful. No pet visible. Source monst.c speed3 manes, no poison, avoid optional fight; next route north to x42,12 then along winding y9 corridor east toward native up73,8.",
-    "T7475–7526 safely traversed Mines D5 (two manes behind, bypassed; north y9 east circuit→57,13→63,6→67,14→70,11 avoid trap70,12→73,8). G3 native up T7509 to D4 down47,13. D4 known route north46,5→50,5, avoided trap49,4; collected 3 darts A at50,4 T7519. Via51,5→51,10→52,11→52,13 tight diagonal to stair53,14; recovered exact uncursed crossbow B stash53,15 T7525, unencumbered. G3 native upT7526 to D3 main Mines branch stair66,13, HP82/82, no damage in D5/D4/D3, normal hunger."
+    "T7475–7526 safely traversed Mines D5 (two manes behind, bypassed; north y9 east circuit→57,13→63,6→67,14→70,11 avoid trap70,12→73,8). G3 native up T7509 to D4 down47,13. D4 known route north46,5→50,5, avoided trap49,4; collected 3 darts A at50,4 T7519. Via51,5→51,10→52,11→52,13 tight diagonal to stair53,14; recovered exact uncursed crossbow B stash53,15 T7525, unencumbered. G3 native upT7526 to D3 main Mines branch stair66,13, HP82/82, no damage in D5/D4/D3, normal hunger.",
+    "T7526–7602 main D3 return from Mines stair66,13. Via58,12, Hungry T7533; ate uncursed food ration v to completion T7538; only known tin food reserve. West corridor47,10→46,10→41,12→40,12→39,12→west to27,10. Large kobold26,11 blocked boulder bypass; source speed6, 1d6 physical weapon, no poison attack, poisonous corpse; one sword kill T7562, no injury, dropped combat boots C. Recovered and safely bypassed boulder via26,11→25,10, crossed tight diagonal with crossbow still unencumbered. D3 Loki altar20,15 reached via17,10→9,6→7,10→17,13; peaceful dwarf observed, confirmed chaotic Loki altar, no prayer. BUC C uncursed T7597, A darts uncursed T7598. Safe test removed +0 high boots l T7600, wore +0 speed boots C T7602, exact speed-up message and inventory verified. HP82/82, AC−1, no burden, normal hunger."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -423,7 +433,7 @@
     "Uncursed f wand of teleportation identified through successful isolated floor-object zap T4555; self-zap only if emergency and level permits, exact charges remaining unknown. Keep reserve, verify level restrictions. 3.6.7 u_teleport_mon allows beam on monsters even no-teleport levels, but bhito also teleports boulders; do not shoot through Sokoban boulder absent explicit safe puzzle alternative."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "D3 main x66,13, HP82/82 XL7 Fast/invis. Aim D3 down main stair5,6 via observed corridor x58,12→58,11→west y11→46,10→central y10→25,10 (boulder26,10 via26,11 if load permits)→17,10→8,6. Optional BUC darts A at Loki altar20,15 if safe with modest extra travel; not prayer there. Confirm actual staircase and planned route, then advance toward D7 main and G3 D8 with readiness. Crossbow B and 4 bolts, 8 arrows, 3 darts; safe tactics, no confirmed poison/sleep resistance and pet likely dead.",
+  "next_action": "Major capability gained: speed boots! At chaotic Loki altar20,15, HP82/82 XL7 Very Fast, AC−1, invis, horn, cold/fire, 8 arrows, 3 darts, crossbow+4 bolts. Food reserve uncursed spotted jelly tin only; hunger normal. Continue via verified route17,13→7,10→5,6 D3 native down. Seek safe food and nonpoisonous poison-resistance sources opportunistically; no blind fountain dip; G3 main path toward D7→D8, safe progression with very fast speed. No prayer at Loki. Do not rely on turn count increment each action (speed); verify intended observed state. Keep high boots backup unless carrying weight risk.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1235,6 +1245,12 @@
       "observed_at": "2026-12-28T01:46:47.687Z",
       "turn": 7526,
       "summary": "Two more native ascent transitions from Mines D5→D4→main D3 verified; B uncursed crossbow reclaimed, A 3 darts, HP82/82 no burden, D3 x66,13."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T01:50:58.080Z",
+      "turn": 7602,
+      "summary": "Large kobold dropped combat boots, BUC uncursed at Loki altar, wearing confirmed 'You feel yourself speed up a bit more'; actual inventory C uncursed +0 pair of speed boots being worn. HP82/82 AC−1, 8 arrows, 3 uncursed darts, crossbow, tin, no burden."
     }
   ],
   "model_metadata": {
