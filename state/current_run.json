@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2157,
+  "sequence": 2158,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T03:14:56.122Z",
-  "checkpointed_at": "2026-12-28T03:14:56.122Z",
-  "base_revision": "1b680bb6c097e896ec450df5047662a8dfa1e424",
+  "observed_at": "2026-12-28T03:18:26.975Z",
+  "checkpointed_at": "2026-12-28T03:18:26.975Z",
+  "base_revision": "ea9d836d8ea52dc5598f307722106ac20708b723",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 10,
+    "dungeon_level": 9,
     "max_dungeon_level": 10,
-    "turn": 8489,
-    "x": 72,
-    "y": 8
+    "turn": 8635,
+    "x": 60,
+    "y": 15
   },
   "stats": {
     "hp": 82,
@@ -47,9 +47,9 @@
     "Actual +0 banded mail worn T580, AC0 (was6), confirmed inventory. Pet voluntarily stepped on isolated item without reluctance T571; BUC likely noncursed, not formally identified.",
     "Intrinsic telepathy from fresh floating eye corpse, T2158 exact 'You feel a strange mental acuity.' 3.6.7 intrinsic works when blind, not general sight. No blindfold yet.",
     "Intrinsic permanent fire resistance acquired T2611 from fresh fire ant corpse on verified Elbereth, exact 'You feel a momentary chill.' 3.6.7 eat.c givit FIRE_RES HFire_resistance |= FROMOUTSIDE. Does not confer item-fire protection; keep inventory protected.",
-    "Verified source-backed wand f of teleportation (emergency escape on teleport-permitted levels; charges remaining unknown).",
     "Intrinsic Fast gained at Valkyrie XL7, T7395 exact 'Welcome to experience level 7. You feel quick!' confirmed by 3.6.7 attrib.c val_abil[] HFast at XL7. Movement can be 0 elapsed game turns when extra speed action, must verify actual cursor and outcome before repeating.",
-    "Extrinsic very fast speed: actual C uncursed +0 speed boots worn T7602, confirmed inventory and speed-up message. Source 3.6.7 objects.c FAST property. Intrinsic HFast XL7 retained; footwear grants stronger effective speed."
+    "Extrinsic very fast speed: actual C uncursed +0 speed boots worn T7602, confirmed inventory and speed-up message. Source 3.6.7 objects.c FAST property. Intrinsic HFast XL7 retained; footwear grants stronger effective speed.",
+    "Wand f teleportation source-backed but effectively EMPTY T7895 exact Nothing happens; not a current escape option."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -484,7 +484,8 @@
     "D9 T8080–8193: native up61,5 exact. Room x56..62 y4–5, west open55,5, south door62,6 closed untouched. West path54,5→52,5→52,7 branching west and south/east. West y7 to46,7, pushed boulder from45 to43,7 then blocked; legal diagonal from44,7→43,6 bypass verified both directions. Room x32–42 y5–7, statue of gelatinous cube at37,5 farlook exact, not live monster. Isolated horse source 3.6.7 monst.c LV5 speed20 AC5, physical kick1d8 bite1d3; 3 controlled thrown arrows (1 hit 2 misses), horse closed adjacent, three sword strikes (2 hits, one miss), killed T8098 HP80/82, no other threats, fresh corpse40,6. Ate from ground T8100, random rotten food transient blindness then sight restored and interruption. Confirmed partly eaten fresh corpse, resumed and finished T8102, HP81/82 then fully recovered. All 3 arrows recovered. West exit31,5→30,5→30,7→29,8→28,8/9. Isolated Mordor orc, 3 arrows (one hit, two misses), two sword hits killed T8117 full HP. Picked 2 arrows and unknown G scroll GNIK SISI VLE T8118, left helm and shield (already better shield and one helm). West corridor27,10→26,10→26,12 branches. Two Mordor orcs visible west room x17,12 and20,12, courtly conversation heard T8145; avoided group rather than voluntarily clearing potential throne room. East y12 to37,12 apparent dead end; two bounded searches at37,12 and36,12 no result. Returned to horse room (via orc loot, no harm), south exit40,8→40,9→41,10→41,12→42,12 locked door42,13, negative untrap T8161, left intact. Back via room and boulder diagonal to49,7→50,8→50,9→50,11→49,11→49,14, bounded search found hidden door48,14 T8182. Negative untrap T8182, T8183 opened, actual room x35–47 y14–18, connected locked north door42,13, no observed monster. 28 gold37,14 acquired T8190, total75. Safe corner35,18 T8193, full HP82, AC-1, XL7, normal hunger, Very Fast/invisible, inventory exact; native Shift+S/y confirmed authenticated EU Ensslin launcher Resume last save nh367-hdf.",
     "D9 T8193–8249: bounded 10s searches from35,18 and35,15 no hidden door. Acid blob oozed under locked north door42,13 T8212; confirmed acid blob, avoided passive melee entirely. East via48,14→49,14→49,11→50,9→52,7, east newly mapped53,7→56,7→56,8→62,8 (north62,7 likely connects initial room south door62,6). South 62,9–12, west60,12; isolated ogre identified at60,14. Source 3.6.7 monst.c LV5 speed10 AC5, weapon physical 2d5, small groups possible; actual wielded club. One thrown arrow hit T8230, one sword strike killed T8231 at doorway60,13 without loss. Fresh corpse consumed in empty room T8247, source nutrition500, no adverse status; club left, arrow not seen. Native down60,15 exact ':' T8248, room x57..60 y14–16, east door near61,14 closed. G3 full HP82, Very Fast/invisible, AC−1 sword +1, nutrition replenished, horn/holy water/lizard reserve, no poison/sleep resistance and empty teleport hence cautious. Descended T8249, D10 arrival x45,14, native stair glyph <, room x44..57 y13–15; apparent north opening near53,12. No immediate visible hostile; exact live HP82/82 PW12/12 XL7 AC−1 $75 normal hunger.",
     "D10 T8249–8389: native up45,14 exact. Unseen land mine50,14 triggered T8252, exact 'KAABLAMM!!! You triggered a land mine! You escape a pit.', HP82→72, AC unchanged, Dex temporarily14. Escaped north50,13 and avoided resulting visible pit50,14 thereafter. Short safe searches and movement restored full82 T8300, 'Your leg feels better' T8308; T8389 Dx15 full. Main room x44–56 y13–15, north open53,12→53,11→54,11→54,7→57,7→57,6→57,5 open, north room x55–64 y3–4. East exit65,3→66,3→73,3→73,4→73,5; removed invis before suspected shop, actually ordinary room no welcome or shopkeeper, reequipped w T8278. Obtained H scroll STRC PRST SKRZ KRK x74,6 T8280 and I scroll ASHPD SODALG x74,8 T8281. Large box72,8 T8283 #untrap negative and loot locked; left intact. West exit71,8→68,8→68,7→67,7→67,6→66,6→66,4 connects back to north room east corridor. Dust inscription59,3 'a| ?e?ar?ur' unidentified (possible ad aerarium, not confirmed), avoided thereafter. Bounded searches58,3,55,3/4; falling rock trap56,4 discovered T8303, avoid. Returned north room south exit57,5; unseen light explosion T8317 hallucination, no damage, immediately applied confirmed uncursed horn: exact 'Everything looks SO boring now.', Hallu removed. Return through57,7→54,7→54,11→53,13. Main room bounded searches at44,13,44,15,47,15,47,13,50,15,53,15,56,15,56,13 and previous50,13 all no secret door. No known down yet; only three rooms mapped in east half. At56,13 T8389 full HP82, all stats exact, normal hunger, Very Fast/invisible, $75. Need targeted search at corridor bends between room and north room, especially west-facing x54,9/11,54,7, or unsearched north room wall sections, no indefinite repeat of already tested positions.",
-    "D10 T8389–8489: west-facing corridor bounded searches54,11,54,8,55,7 no result. North room searches57,3 and60,4 negative; T8437 search from60,3 revealed hidden door59,2; negative untrap, opened T8438. T8441 search at59,2 revealed hidden corridor59,1. Stepped north T8442 and immediately teleported into vault x66,19 (no damage). This is a VAULT TELEPORT TRAP, not a path to unseen west dungeon; avoid59,1 and the vault spur altogether. Vault x65..66 y18–19, floor gold not taken. Guard appeared T8471 after 29 turns, source 3.6.7 vault.c verified procedures, answered exact 'Ensslin' to avoid alignment penalty, received request to drop gold and follow, dropped existing $75 T8472 (gold$0). No theft or combat. Followed guard one verified step at a time through temporary corridor, guard disappeared T8484 at71,11; stepped72,11 then72,10 T8486 and actual corridor disappeared behind. T8487 bounded search from72,10 discovered hidden door72,9; negative untrap and opened T8488, took two verified steps back to known locked box at72,8 T8489. Gold0, HP82 full and all status normal, no hostile. This is safe exit from vault and no permanent route west. Box remains locked, no key. Source lock.c doforce disallows launcher crossbow (skill outside P_DAGGER..P_LANCE); do not sacrifice primary blessed +1 sword or unknown BUC dagger merely to force random box."
+    "D10 T8389–8489: west-facing corridor bounded searches54,11,54,8,55,7 no result. North room searches57,3 and60,4 negative; T8437 search from60,3 revealed hidden door59,2; negative untrap, opened T8438. T8441 search at59,2 revealed hidden corridor59,1. Stepped north T8442 and immediately teleported into vault x66,19 (no damage). This is a VAULT TELEPORT TRAP, not a path to unseen west dungeon; avoid59,1 and the vault spur altogether. Vault x65..66 y18–19, floor gold not taken. Guard appeared T8471 after 29 turns, source 3.6.7 vault.c verified procedures, answered exact 'Ensslin' to avoid alignment penalty, received request to drop gold and follow, dropped existing $75 T8472 (gold$0). No theft or combat. Followed guard one verified step at a time through temporary corridor, guard disappeared T8484 at71,11; stepped72,11 then72,10 T8486 and actual corridor disappeared behind. T8487 bounded search from72,10 discovered hidden door72,9; negative untrap and opened T8488, took two verified steps back to known locked box at72,8 T8489. Gold0, HP82 full and all status normal, no hostile. This is safe exit from vault and no permanent route west. Box remains locked, no key. Source lock.c doforce disallows launcher crossbow (skill outside P_DAGGER..P_LANCE); do not sacrifice primary blessed +1 sword or unknown BUC dagger merely to force random box.",
+    "D10 T8489–8635: systematically tested fresh box room wall positions72,7/72,5/74,5/74,8 with 15-search bounds each, no new passage. North room63,3/63,4 also negative, revisited55,3 with 20 attempts because prior interrupted by trap, no new door. Main room44,14 20 searches negative, #terrain known-map without monsters/objects/traps shows only up45,14, no covered down or visible western passage. Additional distinct search53,13 and53,11 15 each negative. All positions full HP, no further hostile, gold0. Source detect.c dosearch0 searches all adjacent tiles, success rnl(7-fund), source rnd.c negative Luck can sharply reduce chance; Luck unverified, don't claim absence. Rather than consume indefinite turns on D10, G3 decided one-level tactical retreat to acquire a tool/food/identification from still-unexplored D9 areas, not abandon current run. T8634 native up45,14 verified, climbed T8635 to D9 arrival down60,15, full82 HP, same equipment speed invis, $0, normal hunger. Max D10 retained. D9 east door61,14 untouched, initial room closed south door62,6 not needed, west court danger not clear. Need explore nearby east door and acquire tools to assist D10 hidden access. Exact D10 trap/vault info maintained."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -508,7 +509,7 @@
     "r lizard corpse acquired T7952; keep for stoning (not an escape). D8 marked E34,12 verified T7990; usable retreat without attack."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "D10 x72,8 T8489 HP82/82 AC−1 XL7 Very Fast/invisible, gold0 due guard required drop, food normal. Safe back in known NE box room; box remains locked (no key, don't risk sword). Need find D11 stair. Avoid vault teleport spur59,1, falling rock56,4 and pit50,14. Three east rooms mapped; likely hidden passage/door to west, search fresh perimeter sections of box room (east wall and west wall near y5/6), north room x63,3/4, also revisit statistically undersearched west wall positions of north/initial room with bounded 15–20 searches only if no progress. Actual source detect.c dosearch0 adjacent 8 tiles, hidden door/corridor chance rnl(7-fund), non-discovery not proof. Consider alternate tool capability only if legitimately acquired. Current 5 arrows and 2 bolts, scroll G,H,I untested, tin/lizard/horn/holy water. Do not blindly read unknown scrolls.",
+  "next_action": "D9 x60,y15 T8635 full82 HP AC−1 XL7 Very Fast/invis $0, normal hunger. Native arrival from D10 up45,14. Verify native down on current tile, pursue nearby previously untested east closed door61,14 from safe position, seek gold, unlocking/digging/detection/mapping/identify equipment. D10 still has no known down after extensive searches: only three eastern rooms known plus vault. Return D10 via this stair when meaningful tool/strategy acquired or fresh unexplored corridor coverage justified. No poison/sleep resistance or verified teleport charge; G/H/I scroll identities unknown, not blind-read. Known tin m, lizard r anti-stoning, horn, holy water, 5 arrows and 2 bolts. D9 court northwest two Mordor orcs, avoid group melee. Do not lose character seeking perfect equipment; maintain actual progress.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1416,6 +1417,12 @@
       "observed_at": "2026-12-28T03:14:56.122Z",
       "turn": 8489,
       "summary": "T8437–8442 hidden door59,2 and hidden passage59,1 led by teleport trap into D10 vault66,19. Guard T8471 exact name Ensslin; requested gold drop, $75 dropped and status0 at T8472. Guard led through temporary corridor, disappeared T8484; corridor disappeared T8486 after 72,10 reached. Hidden door72,9 found T8487, opened T8488; T8489 return to box72,8 HP82/82, no damage or other hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T03:18:26.975Z",
+      "turn": 8635,
+      "summary": "Completed additional bounded D10 searches across box and north room walls, west-facing main room, corridor; no additional route. Native #terrain showed up only. T8634 exact staircase up at45,14, T8635 'You climb up the stairs' D9 x60,15 HP82/82 AC−1 XL7 $0; planned tactical backtrack to unexplored D9 east-room door for resource search, max depth remains10."
     }
   ],
   "model_metadata": {
