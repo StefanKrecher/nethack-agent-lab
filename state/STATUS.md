@@ -1,3 +1,6 @@
+## 2026-12-28 00:58 UTC — CP2133
+Attempt 26 saved in Minetown D7, T7029 (35,16), HP64/69, XL6 AC−2 gold33. Eight arrows acquired (one used), new iron ring and ration recovered; price-ID narrows b to base100 and w to base150 without confirming identity. Escaped dangerous snake/homunculus/lycanthrope convergence in D6 and reached Minetown; pony last known alive D6 but not recovered. Fire ant at shop exit repelled by exact marker Elbereth, safe native save verified. Checkpoint CI success 52198684057, candidate lessons CI success 52198777922. No ascension yet.
+
 ## 2026-12-28 00:28 UTC — CP2124
 Attempt 26 saved on D1 at T6585 (43,7), HP67/69, XL6, AC−2, gold33. Recovered from bear trap and hunger, found and ate food ration, pony recovered from floating-eye paralysis. D1 expanded substantially; food and poison protection remain priorities. Native save and authenticated resume verified; checkpoint CI success (52195048351), candidate lessons CI success (52195136891). No ascension yet.
 
