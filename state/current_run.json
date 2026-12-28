@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2302,
+  "sequence": 2303,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-28T17:57:05.999Z",
-  "checkpointed_at": "2026-12-28T17:57:05.999Z",
-  "base_revision": "ba1f95f5d8766754f5ca3ca19fae3c8c53a808de",
+  "status": "active",
+  "observed_at": "2026-12-28T18:04:21.681Z",
+  "checkpointed_at": "2026-12-28T18:04:21.681Z",
+  "base_revision": "338a3202d002d9ae16aad8a7d618dc8e1f028ada",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -951,7 +951,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break strategic stall: use safe new evidence to obtain food/poison resistance and passage. Verify options for controlled ranged soldier-ant isolation when line, range and retreat permit; do not fight group or enter melee without PR.",
-  "next_action": "Resume temple36,8 T12927 closed door38,9, HP89/89, $252. Reassess strategy using 3.6.7 ant/ranged speed and corpse mechanics, don't repeat perimeter grid. Source-backed lichen pet food consumed, egg stale candidate not for hero; 35 uncursed arrows + bow and travel candles. No poison/sleep resistance or independent escape. Consider controlled combat only if ant isolated with actual range and escape, otherwise safe alternative supply/route, fresh nonpoison PR corpse or legally obtained item. Prayer last T12057, cooldown unknown (rnz heavy tail) and no current major trouble, defer mere holy water prayer. Preserve surviving run.",
+  "next_action": "Change strategy, no repeated perimeter search. Stage bow and explore existing north street from west with long sightline, only fire at confirmed isolated ant with full path clear of peaceful and ≥5 separation; retreat well before adjacency. If opportunity fails, withdraw toward safe temple, choose other food/PR opportunity. No independent escape, no PR, possible hunger approaching; source-based prayer for actual major trouble only.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2729,6 +2729,12 @@
       "observed_at": "2026-12-28T17:57:05.999Z",
       "turn": 12927,
       "summary": "Minetown west outer wall and north wall bounded source-informed search after T12789: west x25 y19/16/13/10/7/5 (10,10,6,10,6,10 searches respectively), north x28/31/34/37/40/43/46/49/52 y5 (8 each except x52 interrupted after two); no hidden door detected. Multiple warning1 glyphs moved along outside x23 and y3 behind intact town walls, no damage. At T12915 /M confirmed soldier ant at56,6 east entrance (not presumed identity of remaining warnings). Immediate safe retreat west y5 to39,9 and Tyr temple; door38,9 closed T12927. Native S/y verified EU Ensslin launcher Resume nh367-hdf, HP89/89 AC−3 XL8 $252, hunger normal."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T18:04:21.681Z",
+      "turn": 12927,
+      "summary": "Authenticated existing EU launcher Ensslin Resume nh367-hdf, no re-login required. Native restore banner 3.6.7-1, temple36,8, door38,9 closed, exact HP89/89 AC−3 XL8 $252, T12927 and number_pad0 restored. All match CP2302."
     }
   ],
   "model_metadata": {
