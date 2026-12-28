@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2264,
+  "sequence": 2265,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T13:46:38.140Z",
-  "checkpointed_at": "2026-12-28T13:46:38.140Z",
-  "base_revision": "364cad8135f53b444bbadcea8e3e169f56948ce2",
+  "status": "paused",
+  "observed_at": "2026-12-28T13:59:55.141Z",
+  "checkpointed_at": "2026-12-28T13:59:55.141Z",
+  "base_revision": "6832ded9802b83495d49f53e5f8154f45832eb33",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 11766,
-    "x": 69,
-    "y": 14
+    "turn": 11774,
+    "x": 65,
+    "y": 11
   },
   "stats": {
     "hp": 89,
@@ -804,7 +804,8 @@
     "D8 north corridor42,8→42,10→41,11: unknown warning resolved as lizard, safely killed and collected second stoning reserve. East corridor y11 accessible, light lit.",
     "D8 T11727–11751 east corridor safely cleared; hobgoblin56,11 ranged kill, both daggers recovered, nymph55,14 avoided. D9 native up61,5 arrived from down73,16. Avoid old room groups and reobserve actual current threats.",
     "D9 T11751–11757 native up61,5: tiger-form creature became Woodland-elf, confirmed shapeshifter. Ranged two hits one miss, all 3 l thrown near west doorway not recovered. Other warning group south/west remains unverified. E61,5 exact, native save; closed south door62,6. No injury.",
-    "D9 T11760 retreat: paper-golem form shapeshifter59,5, actual soldier ant55,5 and four warning1; D8 native return73,16. Full HP, projectile resources temporarily stranded D9. Need targeted new source of ranged/poison preparedness, not repeated cluster melee."
+    "D9 T11760 retreat: paper-golem form shapeshifter59,5, actual soldier ant55,5 and four warning1; D8 native return73,16. Full HP, projectile resources temporarily stranded D9. Need targeted new source of ranged/poison preparedness, not repeated cluster melee.",
+    "D8 east corridor65,11 native save T11774; homunculus63,11, door64,11 open, stationary water nymph55,14, two bolts56,11 unresolved. E degraded, not reliable."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -867,7 +868,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Continue guarded D8 return to east room north edge for verified 2 uncursed bolts and possibly other useful gear, avoid stationary water nymph. Search fresh safe food; no corpse age guesses.",
+  "next_action": "Restore and verify. Do not repeat approach/retreat loop; investigate source-backed sleep mechanics and isolated single-monster action or close door and reroute. Prioritize ranged resources and nutrition; avoid D9 soldier ant group without poison mitigation.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2417,6 +2418,12 @@
       "observed_at": "2026-12-28T13:46:38.140Z",
       "turn": 11766,
       "summary": "D8 safely returned from73,16 via72,16→71,16→70,16→69,14 to recover alternate projectile resources. Hungry message T11764 stopped movement. /M no monsters, exact carried lichen r/t menu; ate t lichen T11766, finished with normal hunger and HP89/89 AC−3. Remaining conventional food apple B plus 2 lizard corpses r, preserve one for stoning. Need fresh food and more ranged assets; none of D9 projectiles recovered yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T13:59:55.141Z",
+      "turn": 11774,
+      "summary": "D8 T11767–74 from69,14 to65,11. Exact homunculus and stationary water nymph55,14. Exact dust E at65,11; two bounded west approaches were aborted when homunculus moved adjacent; retreated each time to65,11 without damage/sleep or theft. Latest homunculus63,11, open door64,11, E degraded to El|e?eth. Target two crossbow bolts56,11 not yet recovered; no ranged assets carried. Native S/Really save y confirmed Hardfought Europe authenticated Ensslin Resume last save nh367-hdf. HP89/89 AC−3 normal hunger, $172. Scheduled handoff only; production remains authorized."
     }
   ],
   "model_metadata": {
