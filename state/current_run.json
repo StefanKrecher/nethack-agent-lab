@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2200,
+  "sequence": 2201,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T06:44:11.626Z",
-  "checkpointed_at": "2026-12-28T06:44:11.626Z",
-  "base_revision": "b4233d9b3ef065a6dd3f86eadcc1303766f1051b",
+  "observed_at": "2026-12-28T06:45:06.478Z",
+  "checkpointed_at": "2026-12-28T06:45:06.478Z",
+  "base_revision": "451dca19d70fd1e03cf5749eb47cdc9182307d35",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 10099,
-    "x": 52,
-    "y": 13
+    "turn": 10110,
+    "x": 73,
+    "y": 8
   },
   "stats": {
     "hp": 82,
@@ -615,7 +615,8 @@
     "D3 altar20,15 CORRECTION: Loki chaotic, not lawful (prior observations T6256 and other BUC tests). No altar interaction this wake. D3 native up17,17 to D2 down8,7 T9847. D2 SW boulder14,18 pushed diagonally via13,18→14,19 T9860. Corridor y19 x14–33→33,18→33,17→35,17 hidden; hobgoblin40,17 killed T9880, tripe T9882. Corridor43,18→52,18 hidden T9891→63,18→door64,18 untrapped/open T9901. SE room x65–73/y16–18 boulder67,17, potion healing73,17 T9907. North door68,15 opened T9911→68,14→70,14→70,13 (old dust eroded to gibberish T9916), lichen70,12 killed T9917 with sword, corpse taken T9918. Passage70,11→74,11→open doorway74,10 enters NE room x68–76,y5–9. Two gold at70,6 T9927, no other visible exits, monsters or loot. Native save at70,6.",
     "D2 T9927–10023: number_pad reset on native restore, actual O menu 1=on→0 off. No gameplay turns lost. Bounded searches68,6 negative then68,8 found west door67,8 T9936; untrap no trap, open; west corridor to60,8 then diagonal59,9 blocked by >600 carried aum (3.6.7 hack.c cant_squeeze_thru). No attempt to force through unprepared. Returned exact southeast/south route to33,18; peaceful gnome32,19 moved after one wait, bypassed safely; x14,19→13,18 confirmed pass with all gear; boulder14,18 still there. CORRECTION prior route was diagonal bypass, not boulder push. West room→north via4,10→8,8→16,12→16,14→17,14→D2 central room. Flail26,14 left; actual old door18,13→18,12, arrow19,12 picked as j. Native down8,7→D3 up17,17 T10023.",
     "D3 T10023–10097: Loki altar20,15 exact, BUC j and n; both safe, n merged N2. West room d5,16 farlook statue of jackal T10036, not pet; no interaction. Rothe18,15 killed T10043 and fresh corpse finished T10050, no HP loss; peaceful dwarf avoided. Route17,13→17,12→7,11→7,10→7,6→8,6 open door→17,6→25,10→26,11 boulder bypass→39,12→40,12 open door→45,10→46,10 open door→58,12→66,13 native down. Avoid statue61,15 and stale corpse64,12. Mines D4 arrival53,14 T10097, exact HP82 AC−3. Known west tight diagonal52,13; source actual >600 constraint. East explored cul-de-sac. Down47,13 via52,10→51,9→51,6→50,5→46,5→45,6..11→46,12, avoid rust trap49,4 and boulder41,13.",
-    "Mines D4 stash53,15 T10098 thirteen verified groups: D bow, B crossbow, f cursed guisarme, K +0 helm, l high boots, s earth, i empty probing, u tin whistle duplicate, M touchstone, e 2 rocks, p light wand, o blessed gain strength, q dry marker. Unprotected floor, recover later if possible. Native stair53,14→52,13 tight diagonal verified successful T10099, weight <=600. All core protections, 2 healing, horn, food and one arrow retained."
+    "Mines D4 stash53,15 T10098 thirteen verified groups: D bow, B crossbow, f cursed guisarme, K +0 helm, l high boots, s earth, i empty probing, u tin whistle duplicate, M touchstone, e 2 rocks, p light wand, o blessed gain strength, q dry marker. Unprotected floor, recover later if possible. Native stair53,14→52,13 tight diagonal verified successful T10099, weight <=600. All core protections, 2 healing, horn, food and one arrow retained.",
+    "Mines D4 T10099–10110: full-safe route52,13→51,6→46,5→47,13, avoided rust trap49,4 and boulder41,13; down→Mines D5 up73,8. Current old engraving gibberish, not E. D5 known spiked pit70,12, planned route west 72,9→70,11→69,12→67,14→64,13→63,6→62,5→61,7→60,8→57,13→54,14→53,12→52,11→42,9→43,16."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -669,7 +670,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Continue verified Mines D4 route 52,13→52,10→51,9→51,6→50,5→46,5→45,6..11→46,12→down47,13. Avoid rust trap49,4 and boulder41,13. Reassess known threats and return on every new level. Target lawful Minetown, not deeper optional progression.",
+  "next_action": "Navigate known D5 safe path, stop at new warnings/hostiles, avoid spiked pit70,12; full HP and critical resources, no PR. Confirm D6 arrival and assess old poison/sleep threats before any further progression.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1835,6 +1836,12 @@
       "observed_at": "2026-12-28T06:44:11.626Z",
       "turn": 10099,
       "summary": "G6 weight plan: 3.6.7 hack.c cant_squeeze_thru limit600 aum, objects.c exact weight estimates: before 867, drop267, remaining ~600. No armor removed. At safe Mines D4 53,15 T10098 multi-drop D bow, B crossbow, f cursed guisarme, K +0 helm, l high boots, s earth, i empty probing, u duplicate whistle, M touchstone, e 2 rocks, p spare light, o gain strength, q dry marker. All 13 groups exact confirmation; inventory readback confirmed retained j arrow, a sword, E/C/c/d/k all worn, m tripe,t lichen,r lizard,N2 uncursed healing,b warning,x regeneration,w invisibility,g light,z whistle,h horn, 31 gold. No threat or damage. Returned 53,14 then actual diagonal NW to52,13 T10099 successful, confirms <=600 carried; HP82 AC−3 normal hunger. Stash on floor not guaranteed safe, no critical gear left."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T06:45:06.478Z",
+      "turn": 10110,
+      "summary": "Mines D4 known route52,13→51,6→46,5→47,13; rust trap49,4 and boulder41,13 avoided. Distant G glyphs behind walls not engaged. Exact colon down stair47,13, native descent to Mines D5 up73,8 T10110. HP82/82 AC−3 normal hunger, no encumbrance, no nearby visible hostile at arrival. Old dust inscription '_  ?r?' eroded, not protective. G3 known return, priority food/healing/armor retained."
     }
   ],
   "model_metadata": {
