@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2285,
+  "sequence": 2286,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T16:01:23.495Z",
-  "checkpointed_at": "2026-12-28T16:01:23.495Z",
-  "base_revision": "addc294144e37fe312b6239188354950a2b3e310",
+  "observed_at": "2026-12-28T16:04:39.042Z",
+  "checkpointed_at": "2026-12-28T16:04:39.042Z",
+  "base_revision": "096d4b3a0c865d3af15de7611783eea60f6d1129",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 6,
+    "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 12134,
-    "x": 40,
-    "y": 6
+    "turn": 12150,
+    "x": 13,
+    "y": 7
   },
   "stats": {
     "hp": 89,
@@ -832,7 +832,8 @@
     "D3 21,10 T11964 Hungry, route to Mines stair66,13 known; D4 hobbit prompt safely declined no attack. Apple consumed T11941, only lizard corpses2 remain.",
     "Mines D4 stash53,15 T11992 bow recovered, remaining ten groups incl uncursed crossbow, cursed guisarme, +0 helm/high boots, blessed gain strength ring, whistle, dry marker, two gems and 2 rocks. Peaceful wizard53,14 on return stair. Current position53,15, no hostile warning.",
     "Mines D4 bow recovery and return complete. D3 acid blob near44,11 bypassed, peaceful dwarf new dug tiles15,5 and14,5 with rock piles, do not pick burden. D3 stationary leprechaun bypassed, D4 main arrival23,11 T12035 Hungry.",
-    "D6 T12124 tame housecat acquired via single lizard corpse; T12134 cat37,6 hero40,6 safe north corridor; no hostiles shown. Cat follows more slowly than Very Fast hero, whistle sparingly and require adjacency on stairs; no sacrifice of pet."
+    "D6 T12124 tame housecat acquired via single lizard corpse; T12134 cat37,6 hero40,6 safe north corridor; no hostiles shown. Cat follows more slowly than Very Fast hero, whistle sparingly and require adjacency on stairs; no sacrifice of pet.",
+    "D6→D7 native transition T12150 verified hero13,7 and tame housecat13,5. Unknown warning19,8. Known south route via12,8/9→15,10→17,12→22,14→39,17→46,16→53,5; arrow trap47,5 disarmed."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -896,7 +897,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Escort tame cat along y6 and known route to native down61,4; don't move to next level before verified actual tame adjacency. No attacks through pet; isolate range opportunities.",
+  "next_action": "D7 move by known south loop with rechecked warnings and pet; first identify unknown if close, use bow only with clear line not through cat and safe range. Fresh food/PR priority.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2572,6 +2573,12 @@
       "observed_at": "2026-12-28T16:01:23.495Z",
       "turn": 12134,
       "summary": "EU Hardfought authenticated Ensslin native Resume nh367-hdf restored, 3.6.7-1 banner, lawful dwarf Valkyrie at D6 40,6 T12134 HP89/89 AC−3 normal hunger $172. O number_pad changed1→0 without game turn. /M exact tame housecat37,6 (distance3), no hostile. Checkpoint matches."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T16:04:39.042Z",
+      "turn": 12150,
+      "summary": "D6 from40,6 north corridor east with independently verified tame cat following, moving southern warning57,11 then58,12 bypassed at >=4 tiles. Reached native down61,4 via55,5→56,5→57,4. One tin whistle and three individually verified searches until exact tame cat60,4 adjacent. Native > T12150 D7 arrival up13,7 HP89/89 AC−3 normal hunger $172. /M exact tame housecat13,5 and unknown warning19,8, no other observed. Pet transferred safely; retain one lizard, D bow alternate and f33 uc arrows."
     }
   ],
   "model_metadata": {
