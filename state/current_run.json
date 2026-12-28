@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2303,
+  "sequence": 2304,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T18:04:21.681Z",
-  "checkpointed_at": "2026-12-28T18:04:21.681Z",
-  "base_revision": "338a3202d002d9ae16aad8a7d618dc8e1f028ada",
+  "observed_at": "2026-12-28T18:07:07.745Z",
+  "checkpointed_at": "2026-12-28T18:07:07.745Z",
+  "base_revision": "fee051adbcef3e37b4d913544dfa43c249b1a231",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 12927,
-    "x": 36,
-    "y": 8
+    "turn": 12933,
+    "x": 37,
+    "y": 9
   },
   "stats": {
     "hp": 89,
@@ -65,7 +65,7 @@
       "identity": "long sword +1",
       "quantity": 1,
       "buc": "blessed",
-      "wear": "weapon in hand",
+      "wear": "alternate weapon, not wielded",
       "notes": "Actual start inventory. T4433 Tyr prayer blessed a, exact fresh inventory blessed +1 long sword T4434."
     },
     {
@@ -297,7 +297,7 @@
       "identity": "bow",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "alternate weapon, not wielded",
+      "wear": "weapon in hand",
       "notes": "D8 (55,13) picked T7788, exact bow. Matches 8 orcish arrows; BUC before wielding, no blind use, existing B crossbow uncursed. T9051 deliberately stashed in D8 SE room (74,17) as exact individually verified multi-drop. Retrieve immediately after boulder passage test. T9063 all 27 stash slots exactly recovered, same item labels/letters, full T9069 inventory verified. No item lost in stash; E/K indistinguishable and g/p may have exchanged individual identical-appearance items, exact individual remaining charges unknown. T9788 exact neutral altar BUC test and pickup confirmed uncursed. T10098 exact verified drop at Mines D4 (53,15), known unsecured floor stash, not currently carried; recover when safe and weight capacity permits. T11992 exact verified recovered D uncursed bow from historical Mines D4 stash53,15. Main blessed sword remains in hand; wield bow only on safe planned ranged engagement and verify swap back. T12072 O pushweapon toggled on, w D exact wield, x exact swapped back blessed sword with D alternate T12073. Confirm slots on future restore; x swaps in one action, reserve time to switch before threat closeness."
     },
     {
@@ -951,7 +951,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break strategic stall: use safe new evidence to obtain food/poison resistance and passage. Verify options for controlled ranged soldier-ant isolation when line, range and retreat permit; do not fight group or enter melee without PR.",
-  "next_action": "Change strategy, no repeated perimeter search. Stage bow and explore existing north street from west with long sightline, only fire at confirmed isolated ant with full path clear of peaceful and ≥5 separation; retreat well before adjacency. If opportunity fails, withdraw toward safe temple, choose other food/PR opportunity. No independent escape, no PR, possible hunger approaching; source-based prayer for actual major trouble only.",
+  "next_action": "Use sanctuary strategically: non-minion/rider hostile ant cannot enter actual lawful temple while hero inside, priest peaceful, shrine intact and alignment sufficient. Do not rely on sanctuary at adjacent threshold (attack not prevented). Closed door now separates ant; only open with verified separation and fallback, while visible on exact Elbereth if possible, step into rear room to keep >1 distance, only shoot through clear lane with no priest/peaceful anywhere in full range; stop if ant inside or priest threatened. Otherwise preserve character and reassess food/prayer.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2735,6 +2735,12 @@
       "observed_at": "2026-12-28T18:04:21.681Z",
       "turn": 12927,
       "summary": "Authenticated existing EU launcher Ensslin Resume nh367-hdf, no re-login required. Native restore banner 3.6.7-1, temple36,8, door38,9 closed, exact HP89/89 AC−3 XL8 $252, T12927 and number_pad0 restored. All match CP2302."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T18:07:07.745Z",
+      "turn": 12933,
+      "summary": "Bow swapped in safe shrine T12928. Opened temple38,9, exited to39,9 T12931; /M soldier ant39,6 distance3, G2 blocked shooting at unsafe range. Immediate west retreat, exact 'You experience a sense of peace.' on entry T12932, back37,9 and closed door38,9 T12933; ant warning1 outside39,9, no HP loss. Priest peaceful. Source 3.6.7 priest.c in_your_sanctuary / sense-of-peace implies coaligned shrine and alignment > ALGN_SINNED, mon.c mfndpos ALLOW_SANCT prevents movement of nonexempt hostiles into temple, NOT attacks from adjacent. Soldier ant not exempt per monmove.c flags."
     }
   ],
   "model_metadata": {
