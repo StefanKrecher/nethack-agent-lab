@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2238,
+  "sequence": 2239,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T10:48:26.464Z",
-  "checkpointed_at": "2026-12-28T10:48:26.464Z",
-  "base_revision": "00aab06cd20754b205c4ff7746168f538fe78932",
+  "observed_at": "2026-12-28T10:51:25.196Z",
+  "checkpointed_at": "2026-12-28T10:51:25.196Z",
+  "base_revision": "6437a0a725f5a379f933ae76431715778cce3850",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 11345,
-    "x": 50,
+    "turn": 11361,
+    "x": 36,
     "y": 8
   },
   "stats": {
@@ -257,7 +257,7 @@
       "identity": "ring of invisibility",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried (removed outside shop)",
+      "wear": "right hand",
       "notes": "D3 large box70,13 T6765 exact w iron ring; no blind equip. Seek price ID/BUC at Minetown. Tyr altar exact T6993; Tuktoyaktuk offered 56 T7022 (known same shop factor 3/8, base150). Explicitly refused, recovered exact T7024, no debt p T7025. Candidate stat rings, poison/cold/shock resist, aggravate, invis/see invis. Safe controlled wear only outside shop, ideally Tyr sanctuary. Do not infer poison resistance without positive proof. T7080 exact auto-ID uncursed ring of invisibility after safe sanctuary test, removed T7081, re-equipped T7084; removed before Izchak shop T7105; re-equipped T7116, remains worn. Remove outside shops before entering to avoid shopkeeper refusing access. T7129 removed for general store purchase; T7176 re-equipped exact right hand, invisible. T8277 removed before potential shop, no shopkeeper/welcome; reequipped right hand T8278, actual invisible and T8389 inventory."
     },
     {
@@ -552,17 +552,17 @@
       "letter": "m",
       "identity": "7 candles (likely wax by price; not confirmed)",
       "quantity": 7,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "Izchak tile50,8 price27 each, paid189 T11340; reserve for invocation, do not light."
+      "notes": "Izchak tile50,8 price27 each, paid189 T11340; reserve for invocation, do not light. Tyr altar exact pickup T11360."
     },
     {
       "letter": "n",
       "identity": "3 candles (likely tallow by price; not confirmed)",
       "quantity": 3,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "Izchak tile50,7 price13 each, paid39 T11343; intended portable light, split and test BUC at Tyr."
+      "notes": "Izchak tile50,7 price13 each, paid39 T11343; intended portable light, split and test BUC at Tyr. Tyr altar exact pickup T11361."
     }
   ],
   "identified_items": [
@@ -835,7 +835,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Exit along known west aisle when Izchak moves, or verified nonattacking alternative. Restore invisibility, BUC at Tyr, then up route out of Mines; keep 7 candles protected.",
+  "next_action": "Exit Minetown via known return route to D6, light one travel n candle only when needed; avoid unknown threat and do not descend without gates. Seek safe food, poison resistance, reliable escape.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2229,6 +2229,12 @@
       "observed_at": "2026-12-28T10:48:26.464Z",
       "turn": 11345,
       "summary": "Second re-entry via west aisle T11336–37 exposed exact garter snake hiding under seven candles at50,8; single sword kill T11338, no damage. Picked only m 7 candles, paid189 T11340; n 3 candles from50,7 paid39 T11343. Both paid in full, gold172, HP89/89. Ring w removed outside T11336. West aisle avoids remembered I52,8 by ≥2 tiles. Currently50,8, Izchak temporarily blocks50,9; no debt, wait for safe opening, no attack or unverified contact."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T10:51:25.196Z",
+      "turn": 11361,
+      "summary": "Waited boundedly until peaceful Izchak moved from50,9, exited west aisle with no debt T11347 and restored ring w right hand T11348. Followed safe town route to Tyr altar36,8, priest peaceful; dropped and retrieved m 7 uncursed candles T11360 and n 3 uncursed candles T11361. Gold172, HP89/89 AC−3 normal hunger. No loss or damage, all 10 reserved. Keep m unlit for ritual, use n separate for travel after split."
     }
   ],
   "model_metadata": {
