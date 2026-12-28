@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2342,
+  "sequence": 2343,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T21:11:20.295Z",
-  "checkpointed_at": "2026-12-28T21:11:20.295Z",
-  "base_revision": "624508d092c00c4819e2483c552471d183e74a9d",
+  "observed_at": "2026-12-28T21:13:15.136Z",
+  "checkpointed_at": "2026-12-28T21:13:15.136Z",
+  "base_revision": "901e59962ca7675d81024d8bb7bb4be52520e416",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
+    "branch": "Gnomish Mines",
+    "dungeon_level": 4,
     "max_dungeon_level": 10,
-    "turn": 13848,
-    "x": 5,
-    "y": 6
+    "turn": 13889,
+    "x": 53,
+    "y": 14
   },
   "stats": {
     "hp": 94,
@@ -625,8 +625,8 @@
       "identity": "candles (travel, likely tallow by price; not confirmed)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried, unlit",
-      "notes": "Izchak (51,8) purchased 5 for65 T12763, full payment exact. Tyr BUC uncursed and full inventory T12789. Split one for light only when needed; reserve m7 ritual. #adjust 1l→i T13062 exact single split, four unlit remain by conservation; verify inventory. T13247 split one into n; exact i T13267 l3. T13458 split one to i, two remaining by conservation. T13651 split one l into n, one left."
+      "wear": "carried, lit",
+      "notes": "Izchak (51,8) purchased 5 for65 T12763, full payment exact. Tyr BUC uncursed and full inventory T12789. Split one for light only when needed; reserve m7 ritual. #adjust 1l→i T13062 exact single split, four unlit remain by conservation; verify inventory. T13247 split one into n; exact i T13267 l3. T13458 split one to i, two remaining by conservation. T13651 split one l into n, one left. T13888 last single travel candle successfully lit before Mines entry; preserve m7."
     },
     {
       "letter": "p",
@@ -687,10 +687,10 @@
     {
       "letter": "n",
       "identity": "candle (travel, likely tallow)",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried, lit",
-      "notes": "T13651 split one l into n, lit T13658 proactively before D9 attempt. Old i near spent, not yet observed consumed; l1, m7 remain unlit."
+      "wear": "consumed",
+      "notes": "T13651 split one l into n, lit T13658 proactively before D9 attempt. Old i near spent, not yet observed consumed; l1, m7 remain unlit. T13857 exact consumed."
     },
     {
       "letter": "i",
@@ -1055,7 +1055,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Escort newly tame little dog and return to main dungeon; protect pet and new curved wand, BUC identify at known altar and test safely. Prefer fresh nonpoison PR corpses, food, Sokoban capability.",
-  "next_action": "D3 dwarf-dug shortcut and eastern Mines entry66,13. n expires around13857; relight only l single travel candle if needed in darkness, preserve m7 ritual. BUC faded pall and dagger; seek Minetown tins/food/lamp.",
+  "next_action": "Mines D4 known diagonal52,13 and route to down47,13; if squeeze refuses reversible mail shuttle only clear. D5 then D6 then Minetown. Avoid trap49,4 and boulder41,13.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3073,6 +3073,12 @@
       "observed_at": "2026-12-28T21:11:20.295Z",
       "turn": 13848,
       "summary": "D4 traversed with tame cat, did not attack or displace; used known open north door59,5, bypassed boulder48,3 via 49,3→48,4. Picked elven dagger i. Candle n low flame exact T13842. Up23,11 to D3 down5,6. D3 /M no monsters, d and k tiles static."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T21:13:15.136Z",
+      "turn": 13889,
+      "summary": "D3 shorter route north room via open door30,5, peacefully avoided dwarf; n consumed T13857. l single lit T13888, m7 remain unlit. D3 Mines down66,13→Mines D4 up53,14; full HP94, hunger normal, no hostile display."
     }
   ],
   "model_metadata": {
