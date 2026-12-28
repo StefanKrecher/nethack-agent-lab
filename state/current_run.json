@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2256,
+  "sequence": 2257,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-28T12:44:10.810Z",
-  "checkpointed_at": "2026-12-28T12:44:10.810Z",
-  "base_revision": "c26c1f83a46931d05b0d792a6d89059c3e754155",
+  "status": "paused",
+  "observed_at": "2026-12-28T12:59:31.630Z",
+  "checkpointed_at": "2026-12-28T12:59:31.630Z",
+  "base_revision": "9d57a23268185770a18a02494c12d56712aac366",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 11689,
-    "x": 20,
-    "y": 17
+    "turn": 11722,
+    "x": 42,
+    "y": 8
   },
   "stats": {
     "hp": 89,
@@ -799,7 +799,8 @@
     "DoD D5 T11577–11607 safe from up6,11 via north room and south loop to down41,7. Floating eye26,7 bypassed without combat. Oracle D6 native up10,10 warning1 at19,9, verify actual location.",
     "Oracle D6 T11607–11647 north route with >=4 separation from moving warning south y9; ghoul blocked east approach, exact E52,7 repelled, ranged only from51,7 at distance3 and all 3 blessed daggers recovered54,7. Other warnings remained distant. Native down61,4→DoD D7 up13,7.",
     "DoD D7 T11647–11677 passed leprechaun12,5 by leaving south, known loop toward native down53,5. No HP/gold loss. Native save on down53,5.",
-    "D8 new western route: up31,15 room→26,19→24,19→24,17→20,17; peacefully avoided dwarf lord. Fresh single o lit, g reserve unlit, m7 ritual unlit. Further route curves NW to x18,y16."
+    "D8 new western route: up31,15 room→26,19→24,19→24,17→20,17; peacefully avoided dwarf lord. Fresh single o lit, g reserve unlit, m7 ritual unlit. Further route curves NW to x18,y16.",
+    "D8 T11689–11722 illuminated west loop without combat:20,17→19,16→16,16 west room (empty)→15,11→16,11→33,11→34,12 boulder bypass→36,8→37,7 old north food/gold room now empty. Avoided old trap40,4; east door41,5→42,8. Unknown warning41,12, exact E42,8. No new items found."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -862,7 +863,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Follow actual lit west corridor, identify new room and safe resources. Maintain known route back and avoid hostile poison, do not pursue inaccessible gold markers.",
+  "next_action": "Resume Attempt 26 exact D8 native save; set number_pad0. Verify warning41,12, avoid blind contact, use source-backed ranged/control if necessary. After safe east-route recovery proceed toward known D9 entry and fresh capability acquisition; don't repeat searched NW rooms or boulder chokepoints.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2364,6 +2365,12 @@
       "observed_at": "2026-12-28T12:44:10.810Z",
       "turn": 11689,
       "summary": "CP2255 CI initially delayed, stopped all input; exact controls/main/runtime/blob checked and CI52296128384 later green, live unchanged T11678 before continuing. D8 western room to26,19, lit n, west25,19→24,19→24,17, peaceful dwarf lord identified21,17. Avoided contact and gave passage, west corridor to20,17. n consumed T11688 as expected. Ordinary corridor d1o, lit remaining single o T11689, recovered g one uncursed candle. No loss except consumed candle, HP89/89 AC−3 normal hunger $172. Peaceful dwarf lord last18,16, known return up31,15. New west route identified, continue only actual illuminated tiles."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T12:59:31.630Z",
+      "turn": 11722,
+      "summary": "D8 west corridor20,17→19,16→17,16, peaceful dwarf lord temporarily obstructed, bounded waits then followed without attack. West room10..15 y11–16 reobserved from15,16, peaceful white unicorn/dwarf lord, no item or resources. North door16,11 open, traversed illuminated y11 from17,11→33,11, bypassed existing boulder34,11 via34,12 exact old graffiti E. North36,8→36,7→37,7, old resource room reobserved empty food/gold; explicitly avoided historical magic trap40,4 using38,6→38,5→39,4 exact old E→40,5 (old E)→41,5 open door→42,5→42,8. Unknown warning at41,12 stationary during recent observations, not identified, distance4. Exact dust E at42,8 T11722. HP89/89 AC−3 normal hunger $172, current o lit, m7 and g1 unlit. Native S/y verified authenticated EU Ensslin Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
