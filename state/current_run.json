@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2289,
+  "sequence": 2290,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T16:37:33.196Z",
-  "checkpointed_at": "2026-12-28T16:37:33.196Z",
-  "base_revision": "2f392d3fccbe0e9e07776f29a65e3ff0d50f2ecb",
+  "observed_at": "2026-12-28T16:39:59.458Z",
+  "checkpointed_at": "2026-12-28T16:39:59.458Z",
+  "base_revision": "7160cb018591e33faf60162e5518f4cdd0244c55",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 12275,
+    "turn": 12286,
     "x": 73,
     "y": 16
   },
@@ -835,7 +835,8 @@
     "D6 T12124 tame housecat acquired via single lizard corpse; T12134 cat37,6 hero40,6 safe north corridor; no hostiles shown. Cat follows more slowly than Very Fast hero, whistle sparingly and require adjacency on stairs; no sacrifice of pet.",
     "D6→D7 native transition T12150 verified hero13,7 and tame housecat13,5. Unknown warning19,8. Known south route via12,8/9→15,10→17,12→22,14→39,17→46,16→53,5; arrow trap47,5 disarmed.",
     "D7 pet escort attempts: last confirmed alive/tame47,11 T12210, unobserved by T12237 after bounded waits/retraces. Egg46,16 now absent (cause unknown); boulder44,11 new visible with light. Native save53,5 T12237. No damage/gold loss, no confirmed death.",
-    "D7 final whistle and 4 checked waits T12238–40 no visible cat; leave D7, no evidence of death. D8 south route traversed T12241–75; kobold shaman killed in 2 sword hits after ranged test at35,16. Floating eye + peaceful white unicorn bypassed, stationary water nymph55,14 passed min3. Native down73,16 reached HP89/89 AC-3, no warning."
+    "D7 final whistle and 4 checked waits T12238–40 no visible cat; leave D7, no evidence of death. D8 south route traversed T12241–75; kobold shaman killed in 2 sword hits after ranged test at35,16. Floating eye + peaceful white unicorn bypassed, stationary water nymph55,14 passed min3. Native down73,16 reached HP89/89 AC-3, no warning.",
+    "D9 native entry T12276: paper golem shapeshifter58,4 plus soldier ant55,5, dog54,5 and five other warnings, including62,7 behind closed door62,6. Old travel candle o lit T12277. Shapeshifter approached and turned trapper60,5 T12278; withdrew up but trapper followed to D8 (72,17) and missed. Preserved distance (74,16→75,17), turned acid blob→fire ant→gnomish wizard. One arrow missed, recovered. Sword swapped back and isolated gnomish wizard at72,16 killed in one hit T12285, no damage. D8 down73,16 T12286 HP89/89, candle still lit."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -899,7 +900,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Acquire verified food and poison resistance, maintain loaded bow (D uncursed, f33 quivered) and strong sword, return safely toward D9/10; use controlled ranged combat with recovery route before facing poison threats.",
-  "next_action": "Descend native D8→D9, verify immediate threats; avoid soldier ant melee absent PR, use bow at safe range and native stair escape or south bypass if clear.",
+  "next_action": "Resume D9 with shapeshifter eliminated; light to identify ant, bow only with clear line and distance>=4, retreat stair if ant approaches; inspect alternate south door when no adjacent threat.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2599,6 +2600,12 @@
       "observed_at": "2026-12-28T16:37:33.196Z",
       "turn": 12275,
       "summary": "D8 (73,16) HP89/89 $172, AC-3 XL8 normal hunger. Inventory exact sword equipped, bow alternate, 32 arrows quivered. Native down, D9 previous ant threat check on arrival."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T16:39:59.458Z",
+      "turn": 12285,
+      "summary": "You kill the gnomish wizard! Same observed shapeshifter chain paper golem→trapper→acid blob→fire ant→gnomish wizard; hostile follower isolated D8 and killed. No HP loss; D9 soldier ant still unresolved."
     }
   ],
   "model_metadata": {
