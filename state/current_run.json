@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2266,
+  "sequence": 2267,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T14:07:36.440Z",
-  "checkpointed_at": "2026-12-28T14:07:36.440Z",
-  "base_revision": "a1644e4e762b93b86663073986799b1a6f447019",
+  "observed_at": "2026-12-28T14:17:04.977Z",
+  "checkpointed_at": "2026-12-28T14:17:04.977Z",
+  "base_revision": "6e9df9f36b1321a5aaa980b82e3ee2df1f291daf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 11774,
-    "x": 65,
+    "turn": 11784,
+    "x": 54,
     "y": 11
   },
   "stats": {
@@ -319,10 +319,10 @@
     {
       "letter": "F",
       "identity": "crossbow bolts",
-      "quantity": 0,
+      "quantity": 2,
       "buc": "uncursed",
-      "wear": "not carried",
-      "notes": "All four recovered from D8 corridor25,11 and26,11 T7983–84 after moving boulder, confirmed T7990. T8009–10 fired two bolts from38,3 D8 along south line, one miss and one unconfirmed, bolts left on room floor. Two remain inferred until readback. T8193 inventory exact 2 uncursed bolts. T9035–38 both darts hit dingo behind boulder, one crossbow bolt hit/one missed, scimitar missed, on far side of boulder near67,18; recover only if safe. Exact absent T9051. T9075 exact recovered one uncursed crossbow bolt autoquivered from D8 (67,18)."
+      "wear": "in quiver pouch",
+      "notes": "All four recovered from D8 corridor25,11 and26,11 T7983–84 after moving boulder, confirmed T7990. T8009–10 fired two bolts from38,3 D8 along south line, one miss and one unconfirmed, bolts left on room floor. Two remain inferred until readback. T8193 inventory exact 2 uncursed bolts. T9035–38 both darts hit dingo behind boulder, one crossbow bolt hit/one missed, scimitar missed, on far side of boulder near67,18; recover only if safe. Exact absent T9051. T9075 exact recovered one uncursed crossbow bolt autoquivered from D8 (67,18). T11782 verified pickup F two uncursed crossbow bolts from D8 (56,11) after hobgoblin drop."
     },
     {
       "letter": "G",
@@ -805,7 +805,8 @@
     "D8 T11727–11751 east corridor safely cleared; hobgoblin56,11 ranged kill, both daggers recovered, nymph55,14 avoided. D9 native up61,5 arrived from down73,16. Avoid old room groups and reobserve actual current threats.",
     "D9 T11751–11757 native up61,5: tiger-form creature became Woodland-elf, confirmed shapeshifter. Ranged two hits one miss, all 3 l thrown near west doorway not recovered. Other warning group south/west remains unverified. E61,5 exact, native save; closed south door62,6. No injury.",
     "D9 T11760 retreat: paper-golem form shapeshifter59,5, actual soldier ant55,5 and four warning1; D8 native return73,16. Full HP, projectile resources temporarily stranded D9. Need targeted new source of ranged/poison preparedness, not repeated cluster melee.",
-    "D8 east corridor65,11 native save T11774; homunculus63,11, door64,11 open, stationary water nymph55,14, two bolts56,11 unresolved. E degraded, not reliable."
+    "D8 east corridor65,11 native save T11774; homunculus63,11, door64,11 open, stationary water nymph55,14, two bolts56,11 unresolved. E degraded, not reliable.",
+    "D8 north room homunculus killed, two bolts recovered from56,11, remaining armor there; stationary nymph55,14. New kobold shaman35,11 west corridor by boulder34,11."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -868,7 +869,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Lure homunculus away from nymph toward clear corridor, verify no new threats, engage once only if isolated and HP margin permits; no repetitive indecisive approach. Keep native retreat route.",
+  "next_action": "Research kobold shaman version-specific spell/tactical limits, advance west guarded to known spear (D8 29,18) and search fresh safe food; avoid nymph. Reassess upon warning or relevant change.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2430,6 +2431,12 @@
       "observed_at": "2026-12-28T14:07:36.440Z",
       "turn": 11774,
       "summary": "EU Hardfought authenticated Ensslin native Resume nh367-hdf restored, 3.6.7-1 banner, lawful dwarf Valkyrie D8 65,11 T11774 HP89/89 AC−3 normal hunger $172. Dust E now degraded '?l|e e h'. Homunculus63,11 and stationary nymph55,14. O number_pad changed 1→0, no turn. Source NetHack3.6.7 mhitu.c AD_SLEE successful bite uncancelled and multi>=0 1/5, fall_asleep(-rnd(10),TRUE), cannot restart sleep while multi<0; monst.c level2 speed12 only 1d3 bite, poisonous corpse not eat. Isolate in narrow east corridor before deliberate controlled melee, if any new danger retreat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T14:17:04.977Z",
+      "turn": 11784,
+      "summary": "T11775 stepped from65,11 onto door64,11, only homunculus63,11 adjacent and stationary nymph55,14 dist9. Source-backed bounded melee three exact Expert sword hits, first counterattack missed, killed homunculus at T11776 no damage/sleep; no corpse. Safe north traversal with nymph stationary, reached56,11, exact pickup F two uncursed crossbow bolts autoquivered. Left ring mail and orc helm. Advanced to54,11 T11784, fresh farlook identified kobold shaman35,11 and stationary nymph55,14; HP89/89 AC−3 normal hunger $172. No theft. Stop before shaman assessment."
     }
   ],
   "model_metadata": {
