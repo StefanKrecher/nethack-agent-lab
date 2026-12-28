@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2364,
+  "sequence": 2365,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T22:37:28.848Z",
-  "checkpointed_at": "2026-12-28T22:37:28.848Z",
-  "base_revision": "65338c738f8fad503f1c26c0f99cea314fda7064",
+  "observed_at": "2026-12-28T22:39:17.386Z",
+  "checkpointed_at": "2026-12-28T22:39:17.386Z",
+  "base_revision": "bfa846806b82416433da756fea23c15aa6a5e46a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 14425,
-    "x": 23,
-    "y": 16
+    "turn": 14451,
+    "x": 5,
+    "y": 11
   },
   "stats": {
     "hp": 94,
@@ -679,10 +679,10 @@
     {
       "letter": "d",
       "identity": "faded pall (likely elven cloak by fixed appearance, verify source)",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "cursed",
-      "wear": "carried, not worn",
-      "notes": "D8 (29,18) old known floor exact menu and d pickup T13629; no BUC, do not wear until certified. Shield left. Tyr altar exact T14107–08, recovered same letter."
+      "wear": "left on D5 neutral Odin altar 5,11",
+      "notes": "D8 (29,18) old known floor exact menu and d pickup T13629; no BUC, do not wear until certified. Shield left. Tyr altar exact T14107–08, recovered same letter. T14451 exact black flash drop after g worn. Old cursed mantle redundant; not held."
     },
     {
       "letter": "n",
@@ -736,25 +736,25 @@
       "letter": "g",
       "identity": "orcish cloak",
       "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried",
-      "notes": "T14425 direct pickup from slain Uruk-hai, do not wear until BUC checked at D5 Odin altar."
+      "buc": "uncursed",
+      "wear": "worn",
+      "notes": "T14425 direct pickup from slain Uruk-hai, do not wear until BUC checked at D5 Odin altar. T14450 Odin neutral altar no flash, exact uncursed pickup; T14451 worn, AC remains −3."
     },
     {
       "letter": "n",
       "identity": "tripe ration",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "T14425 exact pickup; useful taming food for dog/cat or emergency hero food after mechanics check."
+      "notes": "T14425 exact pickup; useful taming food for dog/cat or emergency hero food after mechanics check. T14450 Odin altar no flash, exact uncursed pickup."
     },
     {
       "letter": "q",
       "identity": "wand of magic missile",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "cursed",
       "wear": "carried",
-      "notes": "Long appearance observed on Uruk-hai at D5; two successful hostile zaps T14419/T14421, auto-ID wand of magic missile. T14425 direct pickup. Exact remaining charges unknown; may be empty, no assume escape. BUC test first; use verified clear trajectory."
+      "notes": "Long appearance observed on Uruk-hai at D5; two successful hostile zaps T14419/T14421, auto-ID wand of magic missile. T14425 direct pickup. Exact remaining charges unknown; may be empty, no assume escape. BUC test first; use verified clear trajectory. T14450 black flash and exact cursed pickup; hold for uncurse, do not zap routinely. Remaining charges unverified."
     }
   ],
   "identified_items": [
@@ -1113,7 +1113,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "D5 main 23,16 full HP, normal hunger. Neutral altar5,11 for BUC g/n/q; avoid trap5,10, no prayer. If g noncursed wear (MC benefit, AC may be unchanged); old d cursed redundant. q magic missile potentially material ranged support, charge unverified. n tripe reserve for pet. Search new opportunities; no automatic D9 poison reentry.",
+  "next_action": "D5 neutral altar5,11 full HP normal hunger, g uncursed cloak worn, q cursed MM future uncurse, n tripe uncursed for new pet. Need actual PR or control/gear, avoid futile loops. Return via known safe D5 route to down41,7 or explore new closed room on D5 if safe.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3263,6 +3263,12 @@
       "observed_at": "2026-12-28T22:37:28.848Z",
       "turn": 14425,
       "summary": "Uruk-hai identified LVL3 speed7 one weapon1d8 but unexpected held long wand. Actual magic missile missed T14419, second bounced T14421; source muse.c lined_up and wand MM buzz 2 dice. Off-line approach 18,16→19,17→20,17→21,17→22,17, three individually verified sword hits killed T14423, no HP loss. Exact T14425 loot g/n/q. No PR."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T22:39:17.386Z",
+      "turn": 14451,
+      "summary": "Returned D5 neutral Odin altar5,11 without damage, avoided teleport trap5,10. g orcish cloak/n tripe uncursed exact; q magic missile cursed exact, no zap performed. Wore g, AC−3 unchanged. Deliberately dropped old cursed faded pall d at altar, never wear. No prayer."
     }
   ],
   "model_metadata": {
