@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2349,
+  "sequence": 2350,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T21:33:55.389Z",
-  "checkpointed_at": "2026-12-28T21:33:55.389Z",
-  "base_revision": "5557c4f26e98061d5da1fa069e8150888089b30c",
+  "observed_at": "2026-12-28T21:39:39.109Z",
+  "checkpointed_at": "2026-12-28T21:39:39.109Z",
+  "base_revision": "ca55aabe0cffd8351150bb7fcead0a73c23360eb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 14034,
-    "x": 33,
-    "y": 16
+    "turn": 14071,
+    "x": 51,
+    "y": 9
   },
   "stats": {
     "hp": 94,
@@ -31,16 +31,16 @@
     "power_max": 16,
     "ac": -3,
     "xl": 8,
-    "hunger": "hungry",
+    "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 327,
+    "gold": 296,
     "wisdom": 13,
     "strength": 18,
     "dexterity": 15,
     "charisma": 10,
     "constitution": 19,
     "intelligence": 7,
-    "experience_points": null
+    "experience_points": 1780
   },
   "confirmed_protections": [
     "Actual worn uncursed +3 small shield, AC6. Intrinsic cold resistance from 3.6.7 Valkyrie role initialization is source-backed; not independently enlightened.",
@@ -707,6 +707,22 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Mines D6 x38,9 pickup T13976, verify BUC before use."
+    },
+    {
+      "letter": "n",
+      "identity": "candle (new travel, likely tallow)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried, unlit",
+      "notes": "Izchak tile51,7 paid18 T14057; separate from g/l and m7."
+    },
+    {
+      "letter": "o",
+      "identity": "candle (new travel, likely tallow)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried, unlit",
+      "notes": "Izchak tile52,7 paid13 T14057; separate from g/l and m7."
     }
   ],
   "identified_items": [
@@ -1063,7 +1079,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Escort newly tame little dog and return to main dungeon; protect pet and new curved wand, BUC identify at known altar and test safely. Prefer fresh nonpoison PR corpses, food, Sokoban capability.",
-  "next_action": "South alley x33→y19 east toward Semai deli50,13 (old egg at52,13, stock uncertain, no visible food). Avoid soldier ant north. Buy safe food only actually observed, replenish candles when feasible. If Weak assess safe prayer immediately on safe clear tile, no blind prayer in temple while unidentified warning. BUC d/i/j once lawful temple clear.",
+  "next_action": "Nutrition reset T14071. Izchak shop safe behind closed door50,10, w on right, exact dust Elbereth51,9 T14064 but verify before reliance. No food in both shops. Seek practical PR/food: BUC d/i/j/n/o at Tyr only if safe; consider deeper unexplored Mines areas or other shallow targeted resources, not repeated D9 or poisonous Sokoban. Need preserve m7 & BUC new candles. Soldier ant north/south outside and warning inside temple earlier; first safe exit when clear.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3123,6 +3139,12 @@
       "observed_at": "2026-12-28T21:33:55.389Z",
       "turn": 14034,
       "summary": "Sold ineffective cancelled +0 gain-strength ring for75, no debt p verified. Left shop and restored uncursed ring of invisibility on right exactly. No HP change. Soldier ant at33,10 north, temple unknown warning36,9. Do not head north; south alley clear. Source shk.c character charisma10 and 533 emerald ring imply base300 with unknown surcharge, not PR ring base150; do not buy. Prayer source can_pray minor trouble <=100 timeout vs major trouble <=200; rnz350 max3498 at XL8 so elapsed1000 not guaranteed. Weak major trouble guaranteed fix if prayer safe and nonnegative luck/no anger/alignment, continue productive actions with stopping at Weak."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T21:39:39.109Z",
+      "turn": 14071,
+      "summary": "Minetown south alley x33→y19→x49→Semai; historical egg52,13 absent exact ':' and all shelves empty. No food bought. Izchak two single candles n18/o13, exact paid31 and p no debt. $296. Soldier ant near shop exit, restored w at threshold, retreated inside and closed door50,10; exact fresh dust Elbereth51,9 T14064. At T14068 Weak St17, no food, safe closed shop and exact E, 1034 turns since successful last prayer. Source can_pray major trouble <=200 and pleased nonnegative Luck guaranteed fix. #pray Tyr T14068–71 shimmering light, well-pleased, stomach content, St18 and normal hunger. New prayer timeout unknown; do not rely on repeat. Attributes XL8 XP1780."
     }
   ],
   "model_metadata": {
