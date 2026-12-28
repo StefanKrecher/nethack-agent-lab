@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2138,
+  "sequence": 2139,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T01:31:29.698Z",
-  "checkpointed_at": "2026-12-28T01:31:29.698Z",
-  "base_revision": "022626f3386d574b67c10cffc317feb1ea067084",
+  "observed_at": "2026-12-28T01:35:52.416Z",
+  "checkpointed_at": "2026-12-28T01:35:52.416Z",
+  "base_revision": "91659578cac2477912dc3f81345da8b0e5e090ae",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,17 +20,17 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 7,
-    "turn": 7332,
-    "x": 36,
-    "y": 8
+    "turn": 7397,
+    "x": 55,
+    "y": 10
   },
   "stats": {
-    "hp": 69,
-    "hp_max": 69,
-    "power": 8,
-    "power_max": 8,
+    "hp": 81,
+    "hp_max": 82,
+    "power": 12,
+    "power_max": 12,
     "ac": -2,
-    "xl": 6,
+    "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 19,
@@ -47,7 +47,8 @@
     "Actual +0 banded mail worn T580, AC0 (was6), confirmed inventory. Pet voluntarily stepped on isolated item without reluctance T571; BUC likely noncursed, not formally identified.",
     "Intrinsic telepathy from fresh floating eye corpse, T2158 exact 'You feel a strange mental acuity.' 3.6.7 intrinsic works when blind, not general sight. No blindfold yet.",
     "Intrinsic permanent fire resistance acquired T2611 from fresh fire ant corpse on verified Elbereth, exact 'You feel a momentary chill.' 3.6.7 eat.c givit FIRE_RES HFire_resistance |= FROMOUTSIDE. Does not confer item-fire protection; keep inventory protected.",
-    "Verified source-backed wand f of teleportation (emergency escape on teleport-permitted levels; charges remaining unknown)."
+    "Verified source-backed wand f of teleportation (emergency escape on teleport-permitted levels; charges remaining unknown).",
+    "Intrinsic Fast gained at Valkyrie XL7, T7395 exact 'Welcome to experience level 7. You feel quick!' confirmed by 3.6.7 attrib.c val_abil[] HFast at XL7. Movement can be 0 elapsed game turns when extra speed action, must verify actual cursor and outcome before repeating."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -231,7 +232,7 @@
       "quantity": 7,
       "buc": "uncursed",
       "wear": "in quiver",
-      "notes": "D2 one at26,15 T6623, seven at28,14 T6626. Exact Q n '8 orcish arrows (in quiver)' T6626; usable as hand-thrown projectiles without bow, low damage; do not assume hit. BUC checked T6662–63 exact uncursed (no longer quivered after drop). T6897 requivered 8, one hand-thrown at homunculus T6908 landed (48,9), intentionally not recovered due threats T6921. Remaining 7 inferred from one shot; verify inventory. T7194 and7196 threw two arrows at isolated fire ant (one miss, one hit), both recovered T7202/7204; exact inventory T7332 7 quivered."
+      "notes": "D2 one at26,15 T6623, seven at28,14 T6626. Exact Q n '8 orcish arrows (in quiver)' T6626; usable as hand-thrown projectiles without bow, low damage; do not assume hit. BUC checked T6662–63 exact uncursed (no longer quivered after drop). T6897 requivered 8, one hand-thrown at homunculus T6908 landed (48,9), intentionally not recovered due threats T6921. Remaining 7 inferred from one shot; verify inventory. T7194 and7196 threw two arrows at isolated fire ant (one miss, one hit), both recovered T7202/7204; exact inventory T7332 7 quivered. T7392 arrow missed dust vortex and landed55,10; recovered T7397, 7 remain."
     },
     {
       "letter": "r",
@@ -394,7 +395,8 @@
     "Minetown T6954–7029: native up66,3, verified no visible threats; route west via65,6→53,5, gnome zombie T6962 destroyed no harm, old corpse left. Then y5 west39,5→39,9→temple doorway38,9, actual greeting, peaceful Tyr priest/watchman. Altar36,8 exact lawful Tyr T6991, BUC-tested v food ration and w iron ring, both uncursed T6993. No prayer as no fresh eligible sacrifice. Left temple via38,9→39,5→33,5→33,16, entered Tuktoyaktuk shop34,16 T7018. Price ID from costly (35,17): b black onyx offer38 (base100), w iron offer56 (base150), both rejected and exact pickup T7022/24; p T7025 no debt. Source 3.6.7 objects.c confirms candidate lists, w base150 includes poison resistance (not confirmed), b does not. No test yet. While exiting shop T7027 at34,16 unexpected fire ant x33,15 bit for 5HP; G2/G8 immediately retreated into shop home35,16 T7028, ant at34,16 adjacent. Marker Elbereth T7029 fire ant turns to flee to33,16; colon exact graffiti 'Elbereth'; native S/y non-turn confirmed authenticated launcher r resume. HP64/69, XL6 AC-2 gold33 normal hunger. No detected inventory loss in messages; verify actual inventory after fire exposure. Shopkeeper/watchman peaceful last known, no debt T7025. Do not leave E or attack from E until ant position understood; it is speed18, two attacks physical/fire and inventory damage. Safe healing on exact E after recheck, then seek route to sanctuary/controlled iron ring test. No confirmed pet in Minetown; pony last known alive D6.",
     "Minetown T7029–7128: inventory verification after fire ant showed all carried equipment, 7 arrows n, 4 bolts r, ration v, both earth scrolls, holy water j, cyan m, three rings and horn intact. Rested on exact graffiti E35,16, checked repeatedly, ant fled again T7041; HP69/69 T7056. Left shop safely T7057–58 then north and east to Tyr temple T7079. Safe base150 ring w test exact invisibility T7080, removed T7081; base100 b wear T7082 no ID/status change, removed T7083. w reequipped T7084. Explored Izchak candle shop50,10; removed w T7105 before entrance, actual stock only six candle stacks via visible object list, no lamps observed, no purchase. Southern room (43,14) empty, no tool shop. Reequipped w T7116 and returned temple. Fire ant observed42,12 T7124, postponed m test; closed temple open door38,9 T7126, retreated to altar36,8, only peaceful priest/watchman visible. Source objects.c base300 potion m candidates gain ability/gain level/paralysis; uncursed; closed peaceful sanctuary reduced transient paralysis risk. Quaffed m T7128 exact 'You feel agile!', Dx14→15, confirms gain ability (not carried now). HP69/69 normal hunger, gold33, invisible w on right. Candidate next food source: two tins in Tuktoyaktuk (previous price14 total), can buy within $33 then open in secure sanctuary, inspect actual contents and reject dangerous tins. Source 3.6.7 monst.c golden/red/guardian naga hatchlings all convey MR_POISON, nonpoisonous; prioritize fresh safe specimens. Avoid poison corpse alone and unverified x ring teleportation. No pawn/sale or debt incurred after Izchak.",
     "T7174 at 33,6 Minetown, garter snake and fire ant appeared in north corridor; snake bite HP68, exact marker Elbereth T7175, invis T7176; T7178 exact E still intact after brief move to33,5 then return. Protected tin opening at T7187–7192 repeatedly repelled garter snake and fire ant, HP69; no poison resistance acquired.",
-    "T7193–7332 Minetown: at32,5 (not E), killed garter snake on retreat tile T7195, used two arrows on fire ant, one hit; missed melee T7197 incurred only 2 HP loss (confirmed intrinsic fire resistance T2611), killed T7198, no additional harm; both arrows recovered. 2 more garter snakes killed T7205/T7208; stale corpse37,5 left. Cave spiders identified by /M and source monst.c nonpoisonous physical1d2, convey poison resistance probabilistically. Four killed T7227/7232/7234/7236, all HP69. Two fresh corpses consumed T7240/7245, no resistance message; poison res remains unverified. Southern corridor y19 connects east/west Minetown; explored door39,18 after 3 negative trap checks, empty 2x2 chamber, no shop/loot; no down stairs observed. Returned via33,19→33,12→33,6 exact E still intact T7307→north street across known stale corpse37,5→39,9→Tyr temple; door closed T7325; altar36,8. BUC tested u and m, exact confirmed uncursed and ordinary whistle. Inventory verified T7332. Native save confirmed by Hardfought launcher exact Logged in as: Ensslin and Resume last save [nh367-hdf]."
+    "T7193–7332 Minetown: at32,5 (not E), killed garter snake on retreat tile T7195, used two arrows on fire ant, one hit; missed melee T7197 incurred only 2 HP loss (confirmed intrinsic fire resistance T2611), killed T7198, no additional harm; both arrows recovered. 2 more garter snakes killed T7205/T7208; stale corpse37,5 left. Cave spiders identified by /M and source monst.c nonpoisonous physical1d2, convey poison resistance probabilistically. Four killed T7227/7232/7234/7236, all HP69. Two fresh corpses consumed T7240/7245, no resistance message; poison res remains unverified. Southern corridor y19 connects east/west Minetown; explored door39,18 after 3 negative trap checks, empty 2x2 chamber, no shop/loot; no down stairs observed. Returned via33,19→33,12→33,6 exact E still intact T7307→north street across known stale corpse37,5→39,9→Tyr temple; door closed T7325; altar36,8. BUC tested u and m, exact confirmed uncursed and ordinary whistle. Inventory verified T7332. Native save confirmed by Hardfought launcher exact Logged in as: Ensslin and Resume last save [nh367-hdf].",
+    "T7332–7397 Minetown: temple to east door56,10; 3 negative door-trap checks, opened T7366; exterior corridor y10 57→58, y11 59→62, dead end apparent after 13 bounded searches T7374–7386 (not proof no secret). At return dust vortex identified, speed20 AT_ENGL AD_BLND from source; arrow at distance2 T7392 missed, engulfed blinded; single controlled sword strike hit and expelled T7393; horn h T7394 'You can see again' with 2HP lost to vortex hit; next isolated sword strike T7395 destroyed vortex, XL7 and intrinsic Fast. Arrow recovered at55,10 T7397. No poison res gained; no down stairs observed. Source layout matches minetn-3 Alley Town; random rooms separately generate up/down and other rooms, do not assume hidden actual layout."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -411,7 +413,7 @@
     "Uncursed f wand of teleportation identified through successful isolated floor-object zap T4555; self-zap only if emergency and level permits, exact charges remaining unknown. Keep reserve, verify level restrictions. 3.6.7 u_teleport_mon allows beam on monsters even no-teleport levels, but bhito also teleports boulders; do not shoot through Sokoban boulder absent explicit safe puzzle alternative."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Restored exact Turn7332, Minetown Tyr temple. Pursue bounded meaningful progress: qualify G3 for leaving Minetown or exploring remaining known-level opportunities, no unnecessary shallow loops. Poison resistance not confirmed, use safe nonpoisonous sources or equipment, G2 avoid AD_DRST exposure. Keep verified sword, E retreat and recovery options ready. No known pet on current level.",
+  "next_action": "At (55,10) Minetown, HP81/82 XL7 intrinsic Fast, no blindness. Meaningful progression: return toward known native up66,3 via east corridor y6, verify G3 and transition to D6. Source-backed avoid dangerous poison/sleep melee, use invisibility, known paths, horn, actual E and possible wand charge; acquire safe poison res from cave spider/quivering blob/naga hatchlings if encounter. Do not camp shallow Minetown indefinitely; earlier Sokoban solved and normal D7 main branch available. Verify action outcomes even with no increment of T due Fast.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1205,6 +1207,12 @@
       "observed_at": "2026-12-28T01:31:29.698Z",
       "turn": 7332,
       "summary": "Hardfought EU launcher Ensslin with Resume last save nh367-hdf. Restored exact 3.6.7-1 D7 x36,y8 Turn7332 HP69/69 XL6 AC−2 $19; adjusted number_pad back to 0 off without turn."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T01:35:52.416Z",
+      "turn": 7397,
+      "summary": "Dust vortex destroyed T7395, XL7 with quick intrinsic; no residual blindness, 81/82 HP, Pw12/12, AC-2, $19, recovered projectile at55,10."
     }
   ],
   "model_metadata": {
