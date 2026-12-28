@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2232,
+  "sequence": 2233,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T10:17:17.846Z",
-  "checkpointed_at": "2026-12-28T10:17:17.846Z",
-  "base_revision": "34c7d11a63989cd16d26b37048dd9561289327ff",
+  "observed_at": "2026-12-28T10:23:14.907Z",
+  "checkpointed_at": "2026-12-28T10:23:14.907Z",
+  "base_revision": "f166e83b6c4e3da5abd26278403514176d864457",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 10,
-    "turn": 11232,
+    "turn": 11258,
     "x": 66,
     "y": 3
   },
@@ -494,11 +494,11 @@
     },
     {
       "letter": "n",
-      "identity": "scroll labeled ANDOVA BEGARIN",
-      "quantity": 1,
+      "identity": "scroll of food detection",
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D5 (67,12) exact T10733 pickup after killed garter snake. Appearance randomized, no identity inferred from objects.c default label. Test BUC and formal identify/price where safe; never read blindly. Dropped on chaotic Loki altar T10812, no flash; recovered exact uncursed T10813. T11189 offered38, refused, no-charge pickup exact. Base100 per 3/8 merchant; teleportation/gold detection known different labels, repeated hand pickup uncursed intact excludes scare monster (3.6.7 pickup.c 1516–29). Five candidates destroy armor, confuse monster, food detection, magic mapping, fire. No blind read."
+      "wear": "consumed",
+      "notes": "D5 (67,12) exact T10733 pickup after killed garter snake. Appearance randomized, no identity inferred from objects.c default label. Test BUC and formal identify/price where safe; never read blindly. Dropped on chaotic Loki altar T10812, no flash; recovered exact uncursed T10813. T11189 offered38, refused, no-charge pickup exact. Base100 per 3/8 merchant; teleportation/gold detection known different labels, repeated hand pickup uncursed intact excludes scare monster (3.6.7 pickup.c 1516–29). Five candidates destroy armor, confuse monster, food detection, magic mapping, fire. No blind read. T11246 actual 'Your nose tingles and you smell food' and Discoveries T11258 exact food detection. Uncursed does not grant edibility sense (detect.c 552–558), only egg at52,13 appeared in detection."
     },
     {
       "letter": "o",
@@ -574,6 +574,11 @@
       "appearance": "VAS CORP BET MANI",
       "identity": "scroll of teleportation",
       "confidence": "Direct T10903–04 blessed prompt, declined; formal Discoveries T10912 exact."
+    },
+    {
+      "appearance": "ANDOVA BEGARIN",
+      "identity": "scroll of food detection",
+      "confidence": "Direct T11246 food detection map, formal Discoveries T11258."
     }
   ],
   "map_summary": [
@@ -812,7 +817,7 @@
     "No teleport wand remaining (destroyed after successful wrest and self-teleport T8958). Very Fast/invisibility/warning, actual safe known stair routes, N healing potion (BUC unknown), marker Elbereth when exact and verified, lizard corpse for stoning; prayer eligibility conditional. Prioritize a verified new escape resource."
   ],
   "objective": "Stabilize standardized Valkyrie, identify and preserve food/emergency resources, map known routes. Later acquire disease-cure redundancies, Demonbane/alternative anti-gating, and viable no-teleport prince escape strategies before deep progression.",
-  "next_action": "Assess unicorn location. G4/G6 controlled n test only in clear isolated NE room with potions stashed >2 tiles away and all armor removed/retained; no collateral. If unavailable, postpone. Seek fresh safe PR corpse/food and meaningful route, avoid endless backtracking.",
+  "next_action": "Minetown food-only egg confirmed, avoid risky stale corpse. Target genuinely untested outer east wall of up-room and other external room coordinates only within bounded effort; no repeat searched town walls. If no path, refocus returning to main dungeon/Sokoban when gates permit, safe corpse acquisition and gold reserve retained.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2170,6 +2175,12 @@
       "observed_at": "2026-12-28T10:17:17.846Z",
       "turn": 11232,
       "summary": "General store no debt exact, left and restored invisibility T11192. No worthwhile affordable capability among actual stock (unknown potion267, ring533, green gem3333, redundant helm); Semai only egg remains. Gold400 retained. Returned Minetown NE up-room, peaceful white unicorn currently69,3, no visible hostile. G4 planned n test not begun: base100 five candidates, fire unblessed self blast. Source read.c 1157ff destroy armor harmless no worn armor, fire resistance confirmed but potions vulnerable; drop both healing on safe E tile66,3, move >2 tiles away on empty open floor, remove armor only in clear surroundings, do not read if any peaceful or hostile creature within radius2 or new warning, restore armor promptly and retrieve both potions. If unicorn appears nearby defer or use separate non-town isolated safe room. No blind read."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T10:23:14.907Z",
+      "turn": 11258,
+      "summary": "G4/G6 n test safely executed: both N potions temporarily at66,3, removed 5 armor at isolated NE room, exact dust Elbereth at69,6, white unicorn72,4 distance3, no other threats, AC10. Read n T11246 exact food detection (only Semai egg detected); no edibility sense from uncursed. All 5 armor restored T11255 AC−3, 2 healing recovered intact T11258, HP82/82, $400. Discoveries exact ANDOVA BEGARIN food detection. No injury/collateral."
     }
   ],
   "model_metadata": {
