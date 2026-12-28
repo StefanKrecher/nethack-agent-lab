@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2330,
+  "sequence": 2331,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-28T20:08:56.937Z",
-  "checkpointed_at": "2026-12-28T20:08:56.937Z",
-  "base_revision": "e965867daa752369392e2fa6dcaf8d534a663c4c",
+  "observed_at": "2026-12-28T20:11:25.197Z",
+  "checkpointed_at": "2026-12-28T20:11:25.197Z",
+  "base_revision": "6b950b2b5138fa176c87d12c79fdc4e19ab74c11",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 13596,
+    "turn": 13597,
     "x": 31,
     "y": 15
   },
@@ -607,10 +607,10 @@
     {
       "letter": "j",
       "identity": "holy water (blessed clear potion, fixed appearance)",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "blessed",
-      "wear": "carried",
-      "notes": "D3 acid blob kill T12579, picked clear potion T12581. Do not drink unidentified; BUC/identity verification in Minetown. T12788–89 Tyr altar exact uncursed, source 3.6.7 clear potion = water; holy water requires safe prayer, cooldown remains unknown. T13031 uncursed clear potion dropped on lawful Tyr altar, T13034 successful prayer after fresh kill sacrifice and exact blessed clear potion picked up."
+      "wear": "consumed",
+      "notes": "D3 acid blob kill T12579, picked clear potion T12581. Do not drink unidentified; BUC/identity verification in Minetown. T12788–89 Tyr altar exact uncursed, source 3.6.7 clear potion = water; holy water requires safe prayer, cooldown remains unknown. T13031 uncursed clear potion dropped on lawful Tyr altar, T13034 successful prayer after fresh kill sacrifice and exact blessed clear potion picked up. Used to bless q T13597; no holy water remains."
     },
     {
       "letter": "n",
@@ -656,9 +656,9 @@
       "letter": "q",
       "identity": "scroll labeled MAPIRO MAHAMA DIROMAT",
       "quantity": 1,
-      "buc": "uncursed",
+      "buc": "blessed",
       "wear": "carried",
-      "notes": "Mines D6 52,9 exact pickup T13111, full i T13117 and exact shuttle recovery T13144. No appearance match in current discoveries; BUC before use; no blind reading. Loki altar no flash T13266, exact uncursed pickup T13267 and full i confirmed."
+      "notes": "Mines D6 52,9 exact pickup T13111, full i T13117 and exact shuttle recovery T13144. No appearance match in current discoveries; BUC before use; no blind reading. Loki altar no flash T13266, exact uncursed pickup T13267 and full i confirmed. T13597 dipped in j holy water; exact light blue aura and inventory blessed. Planned controlled read only after removing valuable armor, safe room and contingencies; never in combat."
     },
     {
       "letter": "n",
@@ -1020,7 +1020,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Escort newly tame little dog and return to main dungeon; protect pet and new curved wand, BUC identify at known altar and test safely. Prefer fresh nonpoison PR corpses, food, Sokoban capability.",
-  "next_action": "D8 actual map and prior state, prioritize new safe resource opportunities over old repeats. Check known traps, no spiders/poison melee, no stoning contact without cure, retain escape stairs. p cancellation source-backed but remaining charges unknown; q unknown. Travel candle i short; split l2 only when needed. Last prayer T13034, monitor hunger.",
+  "next_action": "D8 controlled blessed q read justified by prolonged resource blockade. At up31,15 safe no monsters. Move to open room floor near stair (28,16 approximately actual floor, verify). Remove cloak, valuable mail, shield, boots, helm individually safely, rewear expendable cloak only; carry all gear, no stash of healing. Verify full HP and absence of threats, source-read specific prompt contingency, then read q once. If destroy armor only cloak at risk, blessed fire choose distant visible empty spot, genocide a, identify p, cloud cancel, charging source check. Restore gear promptly.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2966,6 +2966,12 @@
       "observed_at": "2026-12-28T20:08:56.937Z",
       "turn": 13596,
       "summary": "D7 after successful cancellation test, safely traversed southwest room east exit24,16→26,15→27,14→39,16→46,16→46,12→47,10→53,5, avoided known arrow trap47,5, no visible hostility. Candle i short exact T13587. Native down53,5→D8 up31,15 T13596 HP94/94 AC−3 normal hunger no monsters currently shown. Gold252 retained. No PR or stoning cure; p cancellation known but charges unknown."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-28T20:11:25.197Z",
+      "turn": 13597,
+      "summary": "D8 up31,15 /M no monsters. After long repeated blockade and no price-ID shop nearby, deliberate source-backed planned controlled blessed scroll test: 3.6.7 potion.c H2Opotion_dip blesses noncursed item with holy water; read.c blessed effects mitigate punishment, Earth, fire target, identify/genocide/changing, but destroy armor still risk. Dipped q MAPIRO MAHAMA DIROMAT in j blessed clear potion, exact light blue aura, naming prompt canceled, full i T13597 q blessed and j gone. HP94, all armor still worn. Before reading, move to sufficiently open safe floor, remove valuable armor and retain only expendable cloak (or none), verify no monsters after each; retain sword/resistances, warning, invis, healing, horn. If blessed fire target far open visible floor away from self/loot; if genocide class 'a' not own, if identify select p for exact charges, if charging assess source and exact wand; if cloud cancel. Do not read if any threat appears or recovery uncertain."
     }
   ],
   "model_metadata": {
