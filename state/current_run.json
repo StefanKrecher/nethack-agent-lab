@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2480,
+  "sequence": 2481,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T08:01:53.667Z",
-  "checkpointed_at": "2026-12-29T08:01:53.667Z",
-  "base_revision": "807f20d3cb42808615ec84a6ae8f2b1b8e45ef1a",
+  "observed_at": "2026-12-29T08:04:30.587Z",
+  "checkpointed_at": "2026-12-29T08:04:30.587Z",
+  "base_revision": "3ccbec73a1c7d8cb40bd412dbc4034e4d3064f00",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 20,
-    "turn": 18531,
-    "x": 61,
+    "turn": 18542,
+    "x": 51,
     "y": 5
   },
   "stats": {
-    "hp": 119,
+    "hp": 116,
     "hp_max": 119,
     "power": 18,
     "power_max": 18,
@@ -1004,11 +1004,11 @@
     },
     {
       "letter": "K",
-      "identity": "candle (new unlit reserve)",
+      "identity": "candle (lit)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried, unlit",
-      "notes": "D19 T17659 #adjust 1f→K exact split, lit T17660, snuffed D18 T17685; remaining burn duration unknown. T17746 relit in D18 dark south room, no burn warning, currently lit. T18045 warns candle is getting short; not yet observed consumed at T18093. Two f reserves, split single before lighting to avoid wasting both. Previous K consumed at T18120. New K from split f picked up T18121 distinct unlit reserve, no mixing."
+      "notes": "D19 T17659 #adjust 1f→K exact split, lit T17660, snuffed D18 T17685; remaining burn duration unknown. T17746 relit in D18 dark south room, no burn warning, currently lit. T18045 warns candle is getting short; not yet observed consumed at T18093. Two f reserves, split single before lighting to avoid wasting both. Previous K consumed at T18120. New K from split f picked up T18121 distinct unlit reserve, no mixing. T18534 applied, flame burns brightly."
     },
     {
       "letter": "L",
@@ -1518,7 +1518,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "D15 return west using safe route, solve or bypass two known high threats. Confirm actual enemy locations and recover projectiles only when safe; keep H emergency.",
+  "next_action": "Recover or bypass projectiles, isolate ogre king (last x40,5) using actual state. U dead, no known barrier except O, continue D15 reverse route. Do not eat U corpse.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4364,6 +4364,12 @@
       "observed_at": "2026-12-29T08:01:53.667Z",
       "turn": 18531,
       "summary": "Native EU resume same Ensslin 3.6.7-1 D15 x61,5 T18531 HP119/119. Number_pad changed from1 to0 via exact options; no game turns."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T08:04:30.587Z",
+      "turn": 18542,
+      "summary": "D15 U moved into northern corridor x50,5 while O (ogre king) remained x42,5 or farther. G2 isolated U with ready horn, known east retreat and H. Three Excalibur hits followed by U confusion and HP116 (3 damage). Two single horn uses cleared confusion T18541 ('You feel less confused now.'); fourth strike T18542 'You kill the umber hulk!' No lasting status. O last x40,5 distance11."
     }
   ],
   "model_metadata": {
