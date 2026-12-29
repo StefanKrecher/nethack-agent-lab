@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2415,
+  "sequence": 2416,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T02:11:08.885Z",
-  "checkpointed_at": "2026-12-29T02:11:08.885Z",
-  "base_revision": "1db391574077e61a1de5a2540a49489d2bc33ef9",
+  "observed_at": "2026-12-29T02:12:18.046Z",
+  "checkpointed_at": "2026-12-29T02:12:18.046Z",
+  "base_revision": "84bb51619f96b36a508f2016b9168af9c00e6c78",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -25,7 +25,7 @@
     "y": 16
   },
   "stats": {
-    "hp": 90,
+    "hp": 104,
     "hp_max": 105,
     "power": 17,
     "power_max": 17,
@@ -385,10 +385,10 @@
     {
       "letter": "N",
       "identity": "potion of healing",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Exact identity acquired T8804 from killed Mordor orc near26,11; BUC unknown. Retain emergency healing. T9119 stashed at76,3 for fire-safe scroll test, all five verified retrieved T9134 intact. T9788 exact neutral altar BUC test and pickup confirmed uncursed. Loki altar T10028 verified n uncursed and merged into N stack, exact inventory 2 uncursed potions of healing."
+      "notes": "Exact identity acquired T8804 from killed Mordor orc near26,11; BUC unknown. Retain emergency healing. T9119 stashed at76,3 for fire-safe scroll test, all five verified retrieved T9134 intact. T9788 exact neutral altar BUC test and pickup confirmed uncursed. Loki altar T10028 verified n uncursed and merged into N stack, exact inventory 2 uncursed potions of healing. T16051 actual quaff one at safe D8 stair, 'You feel better' HP90→104/105, one remains."
     },
     {
       "letter": "O",
@@ -1260,7 +1260,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Quick safe healing with known N potion or conditional regen, preserve hunger and time for fresh 250-nutrition bugbear corpse. Verify safe surroundings and prayer prospects. Reenter D9 only after near-full HP; at stair, one action per threat, retreat at accumulating risk. Do not spend final healing on avoidable speculative advance.",
+  "next_action": "Reenter D9 at HP104, assess live immediate threats; ant swarm now reduced and bugbear corpses fresh. Keep last healing for emergencies and withdraw on multiple simultaneous attack danger. Seek nutritious corpse if room can be stabilized, not prolonged fighting for score.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3716,6 +3716,12 @@
       "observed_at": "2026-12-29T02:11:08.885Z",
       "turn": 16051,
       "summary": "D9 entry T16044–45: 105→101 HP. From actual up61,5 killed soldier ant60,5 T16046, bugbear62,6 T16047 and second bugbear same doorway T16049, HP100. Two fresh bugbear corpses stacked at doorway x62,6 (glyph %), source 250 nutrition each. West dart/knife attempts missed; actual south ant sting poisoned, direct message TWICE 'The poison doesn't seem to affect you.' T16050, PR empirically verified; physical damage HP100→90. At 90 and three ants (58,4;62,6;62,7), dog west/other warnings, G8 chose native < immediately. Arrived D8 73,16 HP90/105 Hungry, no follower visible, no gear harm. D8 dust inscription typo 'Elbeueth' NOT protective, two previous attempts only. Opportunity: heal quickly in safe D8, return only with strong HP and verified route; clear ants before eating fresh bugbear corpse. No reckless pincer."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T02:12:18.046Z",
+      "turn": 16051,
+      "summary": "G4 known N2 healing, quaff N at empty D8 stair in safe frame to recover quickly before fresh bugbear bodies age; HP90→104/105 'You feel better', no new warning, no status change beyond Hungry. N1 remaining. E on D8 not protective. Source exact PR proven in D9, actual reversible stair. Reentry bounded as distinct operation after 3 enemies cleared; no unbounded floor bounce."
     }
   ],
   "model_metadata": {
