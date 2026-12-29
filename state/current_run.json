@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2469,
+  "sequence": 2470,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T07:16:29.958Z",
-  "checkpointed_at": "2026-12-29T07:16:29.958Z",
-  "base_revision": "d153f026965227c8b87cb3d6ee439637f9be0f89",
+  "status": "paused",
+  "observed_at": "2026-12-29T07:25:54.038Z",
+  "checkpointed_at": "2026-12-29T07:25:54.038Z",
+  "base_revision": "2cf8774e6f54665594d576618c3495031c1d138d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 20,
     "max_dungeon_level": 20,
-    "turn": 18164,
-    "x": 35,
-    "y": 5
+    "turn": 18306,
+    "x": 17,
+    "y": 8
   },
   "stats": {
     "hp": 119,
@@ -55,7 +55,8 @@
     "T15501 intrinsic permanent POISON RESISTANCE acquired from fresh killer bee corpse, exact 'You feel healthy.' NetHack 3.6.7_Released src/eat.c givit POISON_RES sets HPoison_resistance |= FROMOUTSIDE. Actual corpse effects HP94→88 and St18→14, recover with known uncursed unicorn horn according to 3.6.7 mechanics. PR dramatically changes later threat assessment, not immunity to ordinary damage.",
     "Excalibur wielded: drain resistance and extrinsic automatic searching, +rnd(5) to-hit and +rnd(10) damage, source NetHack-3.6.7_Released include/artilist.h/src/artifact.c and detect.c, direct T16419 inventory.",
     "Emergency delayed-petrification countermeasure now carried v lizard corpse, exact T17425. 3.6.7_Released src/eat.c nonrotting_corpse and PM_LIZARD case fix_petrification. No instant stone resistance; do not fight c or Medusa casually.",
-    "T17965+ exact uncursed +0 cloak of protection m worn, AC −3→−5, 3.6.7_Released src/objects.c PROTECTION, base AC3 and MC3; magic cancellation does NOT grant magic resistance or reflection. Ring invisibility restored right hand, C very fast restored T17973. All key gear confirmed."
+    "T17965+ exact uncursed +0 cloak of protection m worn, AC −3→−5, 3.6.7_Released src/objects.c PROTECTION, base AC3 and MC3; magic cancellation does NOT grant magic resistance or reflection. Ring invisibility restored right hand, C very fast restored T17973. All key gear confirmed.",
+    "F water walking boots available carried, identified T18179, uncursed +0. Not worn during routine movement; switch only safely on dry land; no gaze protection, can still be drowned/curse or lose boots. No MR/reflection."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -63,7 +64,9 @@
     "Steel wand i uncursed showed no notable engraving effect, possible nothing/opening/locking/probing/undead turning; no confirmed escape or attack capability.",
     "Effective strength status St:18/01 confirmed after wearing blessed +1 strength ring; schema strength integer base remains 18."
   ],
-  "status_effects": [],
+  "status_effects": [
+    "Punished (heavy iron ball and chain attached; exact T18186 scroll effect; remains attached at save)"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -102,7 +105,7 @@
       "identity": "elven daggers",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried",
+      "wear": "at the ready",
       "notes": "Both recovered T17150, now not quivered; l ready. T17542 both thrown at Earth elemental, both hit, recovered exact i 2 uncursed elven daggers at T17552, at the ready. Fired one at rock troll D19 T17665; hit but troll picked up dagger. Exact i1 at ready T17680. Do not recover at disproportionate risk."
     },
     {
@@ -134,7 +137,7 @@
       "identity": "daggers",
       "quantity": 2,
       "buc": "blessed",
-      "wear": "at the ready",
+      "wear": "carried",
       "notes": "Rust monster ate one blessed dagger at T17091; exactly two recovered T17148 and now quivered. Two uncursed elven daggers recovered T17150. T17387 fired one at Xan (miss), recovered T17390 exact l dagger at ready; both retained by conservation. T17540 both thrown west while elemental displaced; returned exact l 2 blessed daggers T17553; quiver currently i."
     },
     {
@@ -799,7 +802,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D12 T17065 successful door unlock, T17115 Nothing happens, no normal charge. Do not rely on it."
+      "notes": "D12 T17065 successful door unlock, T17115 Nothing happens, no normal charge. Do not rely on it. T18194–18306 ~161 individually prompt/outcome-verified empty zaps, no wrest yet. 3.6.7_Released zap.c zappable zero-charge 1/121 per zap; if charged, zap self '.' on dry clear floor (source zapyourself WAN_OPENING unpunish); do not waste charge by canceling. No evidence wand canceled; don't assume guaranteed success. Bound next attempts, stop immediately warning/status/HP/prompt; look for remove curse/charge if not successful."
     },
     {
       "letter": "l",
@@ -963,11 +966,11 @@
     },
     {
       "letter": "F",
-      "identity": "+0 pair of jungle boots (unidentified)",
+      "identity": "+0 pair of water walking boots",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D16 x7,16 T17438 exact pickup; randomized magical boot appearance; identify and BUC before replacing speed boots, potential mobility only hypothesis. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed. Safe dry temple wear T17969 AC−5, no levitation/speed message; #jump 'You can't jump very far.' Not jumping or levitation boots, do not infer water walking. Removed T17971, C exact very fast restored T17973."
+      "notes": "D16 x7,16 T17438 exact pickup; randomized magical boot appearance; identify and BUC before replacing speed boots, potential mobility only hypothesis. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed. Safe dry temple wear T17969 AC−5, no levitation/speed message; #jump 'You can't jump very far.' Not jumping or levitation boots, do not infer water walking. Removed T17971, C exact very fast restored T17973. T18179 exact identify scroll result uncursed +0 water walking boots. Dry-land swap only and never remove over water. No reflection/Medusa gaze protection."
     },
     {
       "letter": "G",
@@ -987,11 +990,11 @@
     },
     {
       "letter": "I",
-      "identity": "scroll labeled ELBIB YLOH",
-      "quantity": 1,
+      "identity": "scroll of punishment (ELBIB YLOH)",
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D18 x61,13 T17653 exact pickup. Unknown, identify before reading. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed."
+      "wear": "consumed",
+      "notes": "D18 x61,13 T17653 exact pickup. Unknown, identify before reading. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed. T18179/T18186 exact consumed."
     },
     {
       "letter": "J",
@@ -1019,11 +1022,11 @@
     },
     {
       "letter": "M",
-      "identity": "scroll labeled ZLORFIK (unidentified)",
-      "quantity": 1,
+      "identity": "scroll of identify (ZLORFIK)",
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D20 NW room x6,7 found/picked T18131, exact Loki altar BUC and same-letter retrieval T18164."
+      "wear": "consumed",
+      "notes": "D20 NW room x6,7 found/picked T18131, exact Loki altar BUC and same-letter retrieval T18164. T18179/T18186 exact consumed."
     }
   ],
   "identified_items": [
@@ -1076,6 +1079,21 @@
       "appearance": "zinc wand",
       "identity": "wand of opening",
       "confidence": "T14955 direct zap north revealed secret door at D6 66,9, auto-ID i exact wand of opening."
+    },
+    {
+      "appearance": "ZLORFIK",
+      "identity": "scroll of identify",
+      "confidence": "Direct T18178–79 'This is an identify scroll'."
+    },
+    {
+      "appearance": "ELBIB YLOH",
+      "identity": "scroll of punishment",
+      "confidence": "Direct T18186 'You are being punished for your misbehavior!'; ball/chain visible."
+    },
+    {
+      "appearance": "jungle boots",
+      "identity": "water walking boots",
+      "confidence": "Exact T18179 identify F uncursed +0 pair of water walking boots."
     }
   ],
   "map_summary": [
@@ -1471,7 +1489,8 @@
     "D16 xan threatens wounded legs even if poison resistant, avoid melee if practical. No stone cure/reflection/MR yet.",
     "D16 unknown strong warning3 in NE corridor (x60,6..11, later x59,11). D16 court audible at44,14; avoid bulk warning groups. Xan leg attack src/mhitu.c boot scratches generally benign but 1/5 pricks through ordinary high boots, wounds up to rnd(60-Dex) turns; PR not a countermeasure. Xan now killed, no wound. Lizard corpse cures delayed stoning only, never rely on it for instant Medusa gaze.",
     "D17 Rogue level display differs (gold *, all monster glyphs may differ; stairs %). Do not apply ordinary glyph movement assumptions or parser without verified status. B unverified species, do not fight blind.",
-    "D19 rock troll carries lightning wand, 2 observed zaps, remaining charges unknown; high/critical risk at any HP without shock resistance/reflection, avoid alignment/rays and direct melee. Wand can blind, destroy rings/wands; actual blindness cured h and no inventory destruction verified. No reliable assumption that wielding dagger means wand exhausted. Prefer safe alternate route / improved defenses, not repeat lure in open room. D19 distant group of a glyphs via telepathy; avoid crowded zone."
+    "D19 rock troll carries lightning wand, 2 observed zaps, remaining charges unknown; high/critical risk at any HP without shock resistance/reflection, avoid alignment/rays and direct melee. Wand can blind, destroy rings/wands; actual blindness cured h and no inventory destruction verified. No reliable assumption that wielding dagger means wand exhausted. Prefer safe alternate route / improved defenses, not repeat lure in open room. D19 distant group of a glyphs via telepathy; avoid crowded zone.",
+    "New D20 punishment ball-and-chain T18186; makes dragging movement at least 2 turns, falling down stairs/pit can damage and drop items. G3/G7 no descent until freed. 3.6.7 zap.c zappable zero charges 1/121 wrest and zapyourself WAN_OPENING unpunish; old known u opening uncursed, ~161 checked failures with no charge; not proof negative. Source read.c any BUC remove curse while not confused unpunishes; lawful prayer minor trouble not guaranteed off altar and luck uncertain. Do not pray to Loki or use dangerous untested cursed scrolls merely to remove chain. If unsuccessful after bounded further 100–150 attempts, seek reliable remove curse/charging or verified lawful altar route. Avoid combat until threats isolated."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
@@ -1481,7 +1500,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "D20 safer identification needed: perform controlled uncursed scroll read test in ordinary isolated dry room, avoid temple and protect valuable fragile scrolls/potions from possible fire, retain known gear/escape or accessible stash, recover all immediately. Consider price ID if accessible but no shop D20. No D21 until Medusa gate.",
+  "next_action": "Resume exact native save D20 x17,8 T18306. Verify number_pad option on every restore (1=on had reset; switch 0 and verify safe step). Priority remove punishment before descent: u known uncursed opening, bounded 100–150 further individually verified wrest attempts with source-backed 1/121 chance if spe=0; on exact direction prompt zap self '.' on clear dry tile, confirm chain disappears. If no success, find known/price-identified remove curse or charging or safe lawful altar (minor prayer not guaranteed off altar); consider bury-ball pit+boulder only after exact source and actual safe geometry. No blind cursed scroll reads. Preserve water walking boots, MC3, H/n/lizard and speed. No Medusa without gaze and independent retreat protection.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4261,6 +4280,12 @@
       "observed_at": "2026-12-29T07:16:29.958Z",
       "turn": 18164,
       "summary": "D20 full west alternative route. Iron piercer x30,17 identified and bypassed unharmed. Old K candle consumed T18120; split f2 dropping one, lit f T18121, exact re-pickup K reserve. Native down located x7,6 accessible via hidden doors x8,8 and16,10; three kicks locked door failed then pickaxe broke, full HP, Excalibur exact restored. M ZLORFIK exact pickup T18131. Returned Loki altar35,5, six slots BUC checked and all retrieved exact same letters: G4 uncursed, y wolfsbane uncursed, v lizard uncursed, M ZLORFIK uncursed, D food detection blessed, B light uncursed. Formal discoveries via backslash confirm scrolls create monster GNIK SISI VLE, amnesia STRC PRST SKRZ KRK, gold detection ASHPD SODALG, light PRIRUTSENIE, earth READ ME, teleport VAS CORP BET MANI, food detection ANDOVA BEGARIN, destroy armor MAPIRO MAHAMA DIROMAT; wands probing steel, teleportation pine, magic missile long, opening zinc, lightning runed, light copper. A balsa likely nothing or undead turning (do not zap self/lizard). All normal at full HP119 AC−5 XL10 $1880. No confirmed reflection/MR/water crossing; G7 blocks next special level."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T07:25:54.038Z",
+      "turn": 18306,
+      "summary": "At D20 up room x17,8 stashed exactly 11 fragile potions/scrolls T18176 for controlled fire-risk read test five squares away. M uncursed ZLORFIK exact identify scroll T18178, F confirmed uncursed +0 water walking boots T18179. Picked I only and read T18186; unexpectedly scroll of punishment, ball/chain visibly attached, no HP loss. G6 failure: though fire precautions valid and punishment anticipated, no immediately usable confirmed unpunish; do not repeat unID-read without verified reliable removal or price ID. All remaining ten slots recovered exact same letters T18193, no stash left, H/n accessible again. Source 3.6.7 zap.c zero charge 1/121 chance, WAN_OPENING self zap unpunishes; u known empty and uncursed, ~161 separately verified 'Nothing happens' attempts, no charge. When threats appeared stopped; 2+1 dagger hits on jaguar, exact E at native up (first bad glyph repaired), one Excalibur kill orc shaman, two attacks giant bat, one hit killed jaguar, no HP loss; all three daggers recovered T18250, i now at ready. Continued only in clear room; no new threats. Full HP119 AC−5 XL10 $1880 and normal hunger, no encumbrance, punished remains. Native save exact EU Ensslin launcher r) Resume last save nh367-hdf. Automatic handoff only."
     }
   ],
   "model_metadata": {
