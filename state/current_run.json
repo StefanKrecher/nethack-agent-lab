@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2613,
+  "sequence": 2614,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T16:23:59.014Z",
-  "checkpointed_at": "2026-12-29T16:23:59.014Z",
-  "base_revision": "f1544ea062859bb542ac9e4e18464a6a293b313d",
+  "status": "paused",
+  "observed_at": "2026-12-29T16:26:25.956Z",
+  "checkpointed_at": "2026-12-29T16:26:25.956Z",
+  "base_revision": "5532d48396289dc14df1ab8bb6889c68b03833b6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 9,
+    "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 22566,
-    "x": 61,
-    "y": 5
+    "turn": 22579,
+    "x": 45,
+    "y": 14
   },
   "stats": {
     "hp": 128,
@@ -1226,7 +1226,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried, uncursed, contains 10 safe item entries, including 10-lump royal jelly stack",
-      "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses. T21373 removed and consumed D blessed food detection, remaining 8 safe items by conservation. T22424 exact uncursed Trollsbane and nine uncursed lumps of royal jelly reinserted after one consumed; bag10 by conservation. No wands in bag. T22431 recovered bag intact containing 8 items, uncursed pickaxe reinserted, current exact 9 items; unknown HAPAX scroll removed as D. T22448 all seven staged slots recovered intact from D5 ordinary corridor8,11 (bag8), F pickaxe restashed T22449, bag9. No gear lost."
+      "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses. T21373 removed and consumed D blessed food detection, remaining 8 safe items by conservation. T22424 exact uncursed Trollsbane and nine uncursed lumps of royal jelly reinserted after one consumed; bag10 by conservation. No wands in bag. T22431 recovered bag intact containing 8 items, uncursed pickaxe reinserted, current exact 9 items; unknown HAPAX scroll removed as D. T22448 all seven staged slots recovered intact from D5 ordinary corridor8,11 (bag8), F pickaxe restashed T22449, bag9. No gear lost. T22570 exact nine uncursed jelly in bag, two withdrawn, seven remain inside, one eaten and one carried outside. Bag contains9 item entries by conservation."
     },
     {
       "letter": "B",
@@ -1371,6 +1371,14 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "T22438 pickup near fresh owlbear corpse, T22439 neutral altar no flash exact uncursed pickup. Do not equate to lost healing."
+    },
+    {
+      "letter": "s",
+      "identity": "lump of royal jelly",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "T22570 removed exactly 2 uncursed from bag9 jelly stack via quantity; T22571 ate one after Hungry, exact rotten food message plus strong, St18/04, HP128, no adverse status; 1 outside reserve, 7 remaining bag."
     }
   ],
   "identified_items": [
@@ -1862,7 +1870,8 @@
     "D5 T22439–77: source-backed G4 HAPAX test, dry ordinary corridor x8,11 staged one H and I, q,J,t,g,U, held other H/Excal/helmet/horn/lizard/pickaxe. Tested at4,10 (distance4), exact 'Nothing interesting happens' followed by call prompt, canceled, no HP/status effect or formal identity. Stash pickup exact seven groups, all returned intact; pickaxe reinserted. North corridor x10,7 Mordor orc one sword kill; monkey x30,5 1 spear miss, 3 rocks (two hits) then one Excal kill, no theft or injury; all projectiles recovered R+o3. Native D6 Oracle arrival10,10 T22477 HP128/128 AC−7, normal, H2/I restored. No healing potions confirmed. No new MR/reflection/gaze control.",
     "D6 T22477–22508 known northern corridor main D6 up10,10 to down61,4; warning1 behind rock y9 at distance4+ safely bypassed, no damage. D7 native entry x13,7. /O confirms only faded pall (elven cloak), elven leather helm, rock and boulders; no gaze-control item here.",
     "D7 T22508–538 known route13,7→16,10→23,13→36,14→45,17→46,12→53,5, peaceful tengu in SE room avoided. D8 arrival up31,15 full HP. /O exact gold embedded in stone or old vault, elven shield and orc helm, boulders; no useful new gaze defense identified. No vault detour now.",
-    "D8 T22538–66 from31,15 via39,16→40,13→43,11→64,11→70,16→73,16. Peaceful white unicorn allowed to move ahead without bump, water nymph55,14 bypassed y11, lynx/cat glyph far behind x47,11 left, no theft or injury. Exact /O no useful new item. D9 native up61,5 full HP."
+    "D8 T22538–66 from31,15 via39,16→40,13→43,11→64,11→70,16→73,16. Peaceful white unicorn allowed to move ahead without bump, water nymph55,14 bypassed y11, lynx/cat glyph far behind x47,11 left, no theft or injury. Exact /O no useful new item. D9 native up61,5 full HP.",
+    "D9 T22566–79: abandoned west BFS when warning2 at52,7, returned via east door62,6 and y7–11 then61,12→60,13→60,15 native down, no contact or injury. Hungry T22570, removed exactly two uncursed royal jellies from bag: consumed one, normal hunger restored, St18/04 and no adverse status despite rotten food message; 1 carried +7 in bag. D10 native up45,14 T22579, full HP128/128 AC−7 Pw19/19 XL11 $183. /M no real monsters, /O confirms spider statue and empty unlocked large box, gold vault. Native S/y verified Ensslin EU launcher r Resume [nh367-hdf] after save."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1949,7 +1958,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Acquire reflection or reliable controlled blindness and independent escape, improve XP toward XL14 and nutrition/armor while preserving Attempt 26; do not enter potential Medusa D21 until gate satisfied. Current D20→D19 retreat for concrete resource opportunities.",
-  "next_action": "D9 evaluate actual objects; proceed via known down60,15 to D10 if clear. Avoid speculative throne risk, continue targeted unexplored areas for gaze defense and heal.",
+  "next_action": "Resume exact D10 x45,14 T22579, number_pad0. Maintain H2/I outside and one jelly outside, 7 in bag. No confirmed healing (lost by stair impact), prioritize safe acquisition or identify potions. Continue targeted remaining unexplored D11–20/shops, no Medusa without G7. D10 vault optional, do not pursue hazards for gold without strategic need.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5593,6 +5602,12 @@
       "observed_at": "2026-12-29T16:23:59.014Z",
       "turn": 22566,
       "summary": "D9 native arrival61,5 HP128/128 AC−7 XL11 full normal. No damage D8."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T16:26:25.956Z",
+      "turn": 22579,
+      "summary": "D10 x45,14 T22579, HP128/128 AC−7 XL11, St18/04, normal hunger, no encumbrance. Native save confirmed same account/variant and resume entry."
     }
   ],
   "model_metadata": {
