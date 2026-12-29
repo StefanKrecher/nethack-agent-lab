@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2670,
+  "sequence": 2671,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T18:56:12.856Z",
-  "checkpointed_at": "2026-12-29T18:56:12.856Z",
-  "base_revision": "b989ad23937448932c80130a9163643c1ad91611",
+  "status": "paused",
+  "observed_at": "2026-12-29T18:57:45.281Z",
+  "checkpointed_at": "2026-12-29T18:57:45.281Z",
+  "base_revision": "f5f01f38b1c320ae14c4fe5959a1cb2095d7d13a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 18,
+    "dungeon_level": 19,
     "max_dungeon_level": 20,
-    "turn": 24145,
-    "x": 30,
-    "y": 6
+    "turn": 24172,
+    "x": 64,
+    "y": 3
   },
   "stats": {
     "hp": 128,
@@ -2182,7 +2182,8 @@
     "D15 T23986–24026: direct verified bypass from7,7→21,14→25,16→26,16 trapped large box not opened→34,18→37,6→61,5 native down. Peaceful dwarf exact /M bypassed, no hive/cockatrice/umber hulk contact. D16 up56,12; known trap54,12 excluded, a x54,16 distant, full HP128/128.",
     "D16 T24026–71: /M no actual monsters, stale ant glyph54,16 ignored narrowly. Trap54,12 excluded via55,12→54,13; 50,9→50,8→51,7→50,6→42,5→22,6..12 via prior dug northern shortcut, 3,9 native down. No damage/status. Rogue D17 up45,11, gold shown *233, down5,16 known % verify.",
     "D17 T24071–24101 south approach via39,11→20,13→9,14. Warning2 exact quantum mechanic at7,15; lamp q on, retreated to range2 or3, R spear miss, o dagger/d knife/j club hit, then two individually verified Excal hits due limited range resources. Quantum mechanic hit teleported hero x57,5, min127/128 HP; no other damage/status, /M no monsters in new north corridor. Q alive (not confirmed killed), wounded at x10,14, projectiles on west corridor. G2 lesson: teleport risk actual even invisibility; do not assume worn enemy kill before touch. Reconstruct alternative route and retrieve projectiles only when safely possible. q oil lamp currently lit.",
-    "D17 recovery T24101–145: actual teleport x57,5, north loop via51,2→50,2→45,4→45,5→45,6→46,7→46,8→46,9→40,11→39,11→24,12. HP restored128; last carried jelly eaten T24122, St18/11; 1 in bag. Warning2 in north west corridor x22,8 moved away; south route to x11,14 clear. Recovered j club9,14, d knife8,14, o dagger and R spear7,14 exact. Quantum mechanic not killed (no longer nearby); all ranged assets restored, no repeat teleports. Native down5,16 D18 up30,6 HP128/128 AC−3 normal. q lamp lit."
+    "D17 recovery T24101–145: actual teleport x57,5, north loop via51,2→50,2→45,4→45,5→45,6→46,7→46,8→46,9→40,11→39,11→24,12. HP restored128; last carried jelly eaten T24122, St18/11; 1 in bag. Warning2 in north west corridor x22,8 moved away; south route to x11,14 clear. Recovered j club9,14, d knife8,14, o dagger and R spear7,14 exact. Quantum mechanic not killed (no longer nearby); all ranged assets restored, no repeat teleports. Native down5,16 D18 up30,6 HP128/128 AC−3 normal. q lamp lit.",
+    "D18 T24145–171: now VERIFIED much shorter east approach from up30,6→41,6→42..49,5→50,6..9→51,10→52,11→53,12→54,13→57,14→58,14 doorway→67,14→71,10 native down. Avoided west/south threats entirely. Hidden door auto found x67,14 nearby, not used. D19 up64,3 T24171, warning1 x69,7 distant. q lamp off T24172; native S/y confirmed same Ensslin EU launcher r Resume last save [nh367-hdf]. No explicit owner pause, scheduled window handoff."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2270,7 +2271,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "D18 actual known east short route across north corridor42,5→49,6→south toward down71,10, if safe; otherwise prior long western/southern route. Avoid warning2 cluster x34,15 and web16,4. Need nutrition (last jelly bag) and shield BUC at D20.",
+  "next_action": "Resume original EU nh367-hdf, verify T24172 and version, O number_pad0. D19 known route to west down18,3; read map_summary historical D19 routes. G4 shield c BUC test D20 Loki altar35,5 (safe drop immediate pickup); then wear if uncursed/blessed and update AC. Last jelly in bag; procure fresh safe nutrition, prepare Medusa using blessed blindness and water-walking with G7 version/layout verified. No routine milestone notification until shield worn.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6226,6 +6227,12 @@
       "observed_at": "2026-12-29T18:53:31.202Z",
       "turn": 24101,
       "summary": "'The quantum mechanic hits! Your position suddenly seems very uncertain!' Teleported within D17 x57,5. HP127/128, no current monsters /M. Exact recovery state, not dead."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T18:57:45.281Z",
+      "turn": 24172,
+      "summary": "D19 native save T24172 HP128/128 AC−3 normal unencumbered, St18/11, exact Ensslin resume entry. All thrown weapons recovered, last jelly in BoH, elven shield c still unknown BUC."
     }
   ],
   "model_metadata": {
