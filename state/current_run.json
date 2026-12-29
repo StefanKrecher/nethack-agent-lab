@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2452,
+  "sequence": 2453,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T05:47:49.477Z",
-  "checkpointed_at": "2026-12-29T05:47:49.477Z",
-  "base_revision": "78398fa99081b266b51cd7ce5eec47391367186a",
+  "observed_at": "2026-12-29T05:50:22.729Z",
+  "checkpointed_at": "2026-12-29T05:50:22.729Z",
+  "base_revision": "8fb126c542964c7d0dd4c84bf7bc99133499d5a3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,20 +18,20 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 16,
-    "max_dungeon_level": 16,
-    "turn": 17425,
-    "x": 23,
-    "y": 13
+    "dungeon_level": 17,
+    "max_dungeon_level": 17,
+    "turn": 17449,
+    "x": 45,
+    "y": 11
   },
   "stats": {
-    "hp": 115,
+    "hp": 119,
     "hp_max": 119,
     "power": 18,
     "power_max": 18,
     "ac": -3,
     "xl": 10,
-    "hunger": "satiated",
+    "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 1181,
     "wisdom": 13,
@@ -53,7 +53,8 @@
     "T9069 all temporarily stashed equipment retrieved, +0 banded mail and +0 dwarvish cloak re-worn, AC−1 restored; warning/invis/speed boots/shield/sword intact. Horn and lizard reserve back in pack; no marker/teleport reserve.",
     "T14777 uncursed elven cloak t replaced +0 orcish cloak g, AC improved −3→−4, intrinsic stealth already; source objects.c 3.6.7 cloak base AC1 MC1. No PR yet.",
     "T15501 intrinsic permanent POISON RESISTANCE acquired from fresh killer bee corpse, exact 'You feel healthy.' NetHack 3.6.7_Released src/eat.c givit POISON_RES sets HPoison_resistance |= FROMOUTSIDE. Actual corpse effects HP94→88 and St18→14, recover with known uncursed unicorn horn according to 3.6.7 mechanics. PR dramatically changes later threat assessment, not immunity to ordinary damage.",
-    "Excalibur wielded: drain resistance and extrinsic automatic searching, +rnd(5) to-hit and +rnd(10) damage, source NetHack-3.6.7_Released include/artilist.h/src/artifact.c and detect.c, direct T16419 inventory."
+    "Excalibur wielded: drain resistance and extrinsic automatic searching, +rnd(5) to-hit and +rnd(10) damage, source NetHack-3.6.7_Released include/artilist.h/src/artifact.c and detect.c, direct T16419 inventory.",
+    "Emergency delayed-petrification countermeasure now carried v lizard corpse, exact T17425. 3.6.7_Released src/eat.c nonrotting_corpse and PM_LIZARD case fix_petrification. No instant stone resistance; do not fight c or Medusa casually."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -917,7 +918,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "D15 x7,8 picked T17226; direct zap lit field, one known charge used, remaining unknown."
+      "notes": "D15 x7,8 picked T17226; direct zap lit field, one known charge used, remaining unknown. Two additional successful illuminations at D16 T17436 and T17446; no confirmed charge count."
     },
     {
       "letter": "e",
@@ -950,6 +951,22 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "D16 x23,13 T17425 exact pickup after kill T17424. 3.6.7 src/eat.c nonrotting_corpse includes PM_LIZARD; pre-effect fix_petrification on Stoned, also limits confusion/stun post-effect. Keep in main inventory, not routine food; e v immediately if hissing/stoning starts; no protection against instant petrification, still avoid bare contact/Medusa."
+    },
+    {
+      "letter": "D",
+      "identity": "scroll of food detection",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 x16,15 T17430 exact pickup and known ID; use when food scarce, BUC check if convenient."
+    },
+    {
+      "letter": "F",
+      "identity": "pair of jungle boots",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 x7,16 T17438 exact pickup; randomized magical boot appearance; identify and BUC before replacing speed boots, potential mobility only hypothesis."
     }
   ],
   "identified_items": [
@@ -1312,7 +1329,8 @@
     "D15 T17225–17267: native up7,7 room x4..10 y5..9, B wand light from7,8, zap lit field. South door8,9 closed, warning2 x7,15; ant-like swarm glyphs x2..10 y14–15 fluctuate with sight and corpses, avoid. East route 7,7→8,8→9..11,8→12..14,9→15..18,10→18,11..14→19..21,14→21,13→22..28,13. U umber hulk confirmed /M T17243 around30,12, boulder31,13; it tunnels and confuses at long distance (gaze from29,13 while hero23,13, then from26,13 while hero18,14). h Horn had multiple Nothing seems to happen but actual clear T17251 and T17259; no HP loss, never melee. Alternative room entrance21,15 shows gold23,15 and h23,16 unknown, not explored because U nearby. Reversed known path to lit starter room up7,7 T17267. g candle consumed T17266, three f spare. U location uncertain last around26,13 / further west, warning2 at7,15 may be separate (do not assume identity), live reobserve. No immediate danger in up room, native S/y and authenticated launcher Ensslin Resume last save [nh367-hdf] confirmed.",
     "D15 route from up7,7→9,8→10,8→11,8→12..14,9→15..18,10→18,11..14→19..21,14→21,15→22..24,15→25,16→26,16 trapped box (do not open)→27,16 excavated wall→28,16 excavated corridor→29,17→30,17→31,18→32..34,18→34,17..13 excavated north bypass→34,12→35,11→34,10..9→35,8→36,7→37,6→38..52,5→52,6..7→53,8→54,8→55,7→56,6→57..61,5 native down. South door8,9 CLOSED; beehive x2..12,y14..16 many killer bees remain; queen killed. U last observed x8,11 and warnings x7,12, not killed. Cockatrice remained east of closed door38,17, no melee. Peaceful dwarf x22..24 y15–16. Rabid rat x54,7 last seen, bypassed with PR.",
     "D16 native up56,12. Starter room x52..57,y12..16; west opening y12, east opening y15. Xan x54,13; a x54,16 unverified; scroll57,13, gold56,16.",
-    "D16 route from up56,12→57,13 scroll e→57,14..15→58,15→59,15..12→60,11..6; warning3 at door61,5, later opened and followed south; do not approach. Xan slain near59,12. Alternate west: up56,12→52,12→51,12 giant zombie destroyed, corpse left→50,12..9→49,8→48,8→47,9→46,10..11→45,12..13 doorway→44,14 helmet g→45,15 scroll j→44..38,16→37,16 opened door→36..34,16→33..28,15→27,15 kicked open→26,15→25,14→24,14→23,13 lizard slain and corpse secured. Room x16..26,y12..15, scroll x16,15, west exit x15,14."
+    "D16 route from up56,12→57,13 scroll e→57,14..15→58,15→59,15..12→60,11..6; warning3 at door61,5, later opened and followed south; do not approach. Xan slain near59,12. Alternate west: up56,12→52,12→51,12 giant zombie destroyed, corpse left→50,12..9→49,8→48,8→47,9→46,10..11→45,12..13 doorway→44,14 helmet g→45,15 scroll j→44..38,16→37,16 opened door→36..34,16→33..28,15→27,15 kicked open→26,15→25,14→24,14→23,13 lizard slain and corpse secured. Room x16..26,y12..15, scroll x16,15, west exit x15,14.",
+    "D16 continued from lizard23,13→22,14→21..16,15 food detection D→16,14→15,14 doorway→14..11,14→10,15..17→9,17→8,17→7,16 boots F→6..4,16→4,15→5,14→6,13..7→5,7→4,8→3,9 native down. D17 Rogue room up45,11 (display %); doors x46,8 x39,11 x44,12 boundaries, B x43,10 and * x40,11 (verify identity). Change parser for gold '*'; farlook both stairs before descent."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1382,7 +1400,8 @@
     "D15 umber hulk (historical death monster) confirmed x30,12 then tunnels toward hero, long-range confusion gaze despite invisibility, no voluntary melee. Horn h uncursed often needs several tries, confirmed two successful cures. If next encounter avoid long line of sight; use known retreat, horn when distance >=3 and no adjacent active threats, no random movement while Conf. D15 closed south door8,9 nearby warning2 x7,15, unknown; ant swarm room distant. D15 B wand of light has one observed use, g candle consumed, three spares. A unknown non-distinctive engraving effect, u no normal charge. No teleport/MR/reflection/stoning cure. Current native save full HP, normal hunger but no food except wolfsbane.",
     "D15 giant beehive, queen killed but remaining swarm. Do not voluntarily re-enter; queen stings despite invis; normal hunger replaced with Satiated after ape corpse. D15 c confirmed east of door38,17: isolated by closed door, avoid. D15 U alive, capable of tunneling and gaze; avoid south route and never infer doors guarantee containment. Box26,16 confirmed trapped, not disarmed.",
     "D16 xan threatens wounded legs even if poison resistant, avoid melee if practical. No stone cure/reflection/MR yet.",
-    "D16 unknown strong warning3 in NE corridor (x60,6..11, later x59,11). D16 court audible at44,14; avoid bulk warning groups. Xan leg attack src/mhitu.c boot scratches generally benign but 1/5 pricks through ordinary high boots, wounds up to rnd(60-Dex) turns; PR not a countermeasure. Xan now killed, no wound. Lizard corpse cures delayed stoning only, never rely on it for instant Medusa gaze."
+    "D16 unknown strong warning3 in NE corridor (x60,6..11, later x59,11). D16 court audible at44,14; avoid bulk warning groups. Xan leg attack src/mhitu.c boot scratches generally benign but 1/5 pricks through ordinary high boots, wounds up to rnd(60-Dex) turns; PR not a countermeasure. Xan now killed, no wound. Lizard corpse cures delayed stoning only, never rely on it for instant Medusa gaze.",
+    "D17 Rogue level display differs (gold *, all monster glyphs may differ; stairs %). Do not apply ordinary glyph movement assumptions or parser without verified status. B unverified species, do not fight blind."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
@@ -1391,7 +1410,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Preserve lizard v permanently as emergency cure. Explore safe west room scroll x16,15 and west exit; seek BUC/ID equipment/scrolls, safe escape and defensive upgrades, XP14. Avoid NE warning3/court.",
+  "next_action": "Correct status parser for Rogue '*' gold format; /M identify B, farlook up stair and special symbols. Assess safe retreat and continue exploration; never mistake '%' corpse/stair, do not blindly attack uppercase glyph. Current stats full HP, stone cure v, PR; still missing MR/reflection and escape.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4069,6 +4088,12 @@
       "observed_at": "2026-12-29T05:47:49.477Z",
       "turn": 17425,
       "summary": "D16 full health until giant zombie, minimum106, now115/119; Satiated, $1181, AC-3 XL10. Xan killed T17390, boots scratched but no damage or leg wound, thrown dagger recovered. High warning3 north of east corridor door opened, bypassed (not identified). Giant zombie destroyed with three Excalibur hits at x51,12; giant corpse avoided. New e LOREM IPSUM, g helmet, j GHOTI, v lizard corpse all exact. Lizard corpse strategic stoning cure per 3.6.7 source eat.c. No other inventory changes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T05:50:22.729Z",
+      "turn": 17449,
+      "summary": "D16 down3,9 confirmed T17448, native descent to D17 Rogue level arrival45,11 T17449, exact 'You enter what seems to be an older, more primitive world.' HP119/119, Pw18/18, AC-3 XL10, *1181 gold, normal hunger. Rogue display uses alternative symbols; parser $ must accept '*'. Starter room x40..46,y9..11 and B x43,10 (unidentified), * x40,11 (unidentified), stair % x45,11, warning1 x48,17. D and F acquired, B successful light twice. No other inventory changes."
     }
   ],
   "model_metadata": {
