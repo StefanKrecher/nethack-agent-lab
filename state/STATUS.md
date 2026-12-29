@@ -1,3 +1,9 @@
+# Current verified snapshot — 2026-12-29 05:27 UTC
+
+Attempt 26, NetHack 3.6.7-1 Val-Dwa-Fem-Law. Native save D15 up7,7, T17267, 119/119 HP, Pw18/18, XL10, AC−3, $1011, normal hunger, no encumbrance/status. CP2448 commit 4e5747c70d202c50e3e3b980eeb01d2ad898a32e, CI 52456510723 success. D12 solved by lateral bypass, wraith corpse gained XL10, D13 quest call, D14+15 reached. D15 U gaze twice cured via horn, avoided melee, no HP loss, retreated to native stair. Excalibur +1 blessed rustproof wielded, p pickaxe, speed/invis/warning, PR/fire/cold. Four daggers recovered, darts lost, helm very rusty. A balsa unknown, B light one charge used, u opening effectively empty, f3 candles, g spent, m unknown tattered cape, new potions r/s/d/q, y wolfsbane, n known healing. No stone cure/MR/reflection/teleport escape; hunger normal but limited food. Next: safe D15 alternative route (avoid prior east gaze corridor, assess south warning), locate food and gear/ID, XP14 before quest. Scheduled native handoff, automatic continuation authorized.
+
+---
+
 # Current verified snapshot — 2026-12-29 04:56 UTC
 
 Attempt 26, NetHack 3.6.7-1 Val-Dwa-Fem-Law. Native save D12 up61,16, T16900, HP105/105, Pw17/17, XL9, AC−4, $558, normal hunger, no encumbrance/status. CP2442 commit 672cf2d47af94548a26fb07de76bad1b57002a53 CI 52452493891 success. D10 west excavation solved navigation stall; actual D10 down42,4 and D11 down63,7, D12 reached. Excalibur +1 blessed rustproof wielded, uncursed pickaxe, speed boots, warning/invisibility, fire/cold/poison resistance. f3 candles, g1 lit, new m unknown tattered cape, r magenta potion, n healing, h horn. All daggers recovered after ranged fights. No confirmed MR/reflection/stoning cure/teleport escape; hunger currently normal, no food reserve. Next: restore exact D12, find food and gear/escape, identify m/r safely, continue normal progress. Native save is scheduled handoff, automatic continuation authorized.
