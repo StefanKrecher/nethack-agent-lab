@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2652,
+  "sequence": 2653,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T18:17:43.408Z",
-  "checkpointed_at": "2026-12-29T18:17:43.408Z",
-  "base_revision": "d9617741fce98a30f7f506776cec60d31fda1d16",
+  "observed_at": "2026-12-29T18:19:35.669Z",
+  "checkpointed_at": "2026-12-29T18:19:35.669Z",
+  "base_revision": "a9bb7166cc37455d2310e6c6535d0506cf43937b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,11 +17,11 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Gnomish Mines",
-    "dungeon_level": 4,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 3,
     "max_dungeon_level": 20,
-    "turn": 23638,
-    "x": 47,
+    "turn": 23650,
+    "x": 66,
     "y": 13
   },
   "stats": {
@@ -1516,6 +1516,22 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "T23377 light D11 room x42,11 actual two yellow gems; stone identity unknown, potential sale."
+    },
+    {
+      "letter": "f",
+      "identity": "magic marker (historical depleted candidate)",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "T23649 exact uncursed magic marker recovered from D4 depot53,15. Historical marker was depleted; verify former exact charge/recharge evidence; no use assumed. Potential later charging/scroll writing."
+    },
+    {
+      "letter": "u",
+      "identity": "gray stone (historical touchstone, source-backed)",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "T23649 exact uncursed gray stone recovered from known D4 depot53,15 where previous touchstone was deposited T15428–57. Unencumbered; don't treat as formally identified until safe test. Potential gem classification."
     }
   ],
   "identified_items": [
@@ -2141,7 +2157,8 @@
     "T23494–23518: f blessed blindness restashed in bag; exited Tyr sanctuary, route39,9→39,5→33,6→33,16, peaceful watchman/gnome avoided. w removed outside shop, entered peaceful Tuktoyaktuk, q offered4 and sale declined, no charge pickup q. Confirms oil lamp (base10 vs magic50), no wish. Stock actual two orcish helms $13 each, scimitar20, uncursed light wand133, no shield observed. No debt/purchases, gold233 unchanged. Left store33,16 and exact w invis restored right hand.",
     "Minetown exit T23518–69: watchmen/gnome caused detours through west street; verified peaceful and no incidental attack. North road33,5→55,5→55,6→56,6→66,3, native D6 down71,17. Full HP128 AC−3, normal, no issue.",
     "D6 return T23569–609 via69,13 permanent bypass and y9, verified peaceful G/h, trap72,16 excluded. West via21,8→18,11→17,12→16,13→13,19. Native D5 down43,16, full128 AC−3 normal. Warning1 x45,8 and peaceful/unknown figures west city area; identify upon approach.",
-    "Mines D5 return T23609–38: identified 3 hostile soldiers west x36–40 y13-15, deliberately avoided, one thrown knife missed; moved north via43,13→42,12→42,10. Large dog x45,9 blocked progress, killed in two observed Excal hits, HP125 min→128 naturally. Continued east through known route, trap70,12 excluded, native up73,8. D4 native down47,13. No equipment loss."
+    "Mines D5 return T23609–38: identified 3 hostile soldiers west x36–40 y13-15, deliberately avoided, one thrown knife missed; moved north via43,13→42,12→42,10. Large dog x45,9 blocked progress, killed in two observed Excal hits, HP125 min→128 naturally. Continued east through known route, trap70,12 excluded, native up73,8. D4 native down47,13. No equipment loss.",
+    "Mines D4 return T23638–50 from47,13 via north loop avoiding rust trap49,4, permanent widened52,14 route. Depot52,13 old empty cancellation/cursed missile left. Exact f uncursed magic marker and u uncursed gray stone recovered selectively from known depot53,15 (past touchstone); other armor/boots/weapons left. Native up53,14→DoD D3 branch down66,13, HP128/128 AC−3 normal. Adjacent f at66,12 identity pending, likely prior kitten; verify /M before any move."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2229,7 +2246,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "D4 Mines up53,14, use prior known corridor and diagonal; no gear stash on stairs. If blocked by squeeze choose alternate mapped route, verify status. Then DoD D3 and main D8 shield candidate.",
+  "next_action": "Verify adjacent f identity, then travel main D3 to ordinary down5,6 via mapped north corridor and boulder bypass; D4–D8 main elven shield candidate. Consider safe gem testing at lawful altar D3 (if along route, no unnecessary detour).",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6107,6 +6124,12 @@
       "observed_at": "2026-12-29T18:17:43.408Z",
       "turn": 23638,
       "summary": "D4 Mines x47,13 HP128/128 AC−3 normal, St18/08, safe ascent; dog 3 HP injury recovered, soldiers avoided."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T18:19:35.669Z",
+      "turn": 23650,
+      "summary": "DoD D3 x66,13 native branch stair, HP128/128 AC−3 Pw19/19 normal; f marker and u gray stone recovered, no harm. Adjacent f unidentified."
     }
   ],
   "model_metadata": {
