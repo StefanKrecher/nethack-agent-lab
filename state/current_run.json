@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2585,
+  "sequence": 2586,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T14:52:07.655Z",
-  "checkpointed_at": "2026-12-29T14:52:07.655Z",
-  "base_revision": "1a4b719f507e9f1ffda3cc7fa6eab68d22864ed3",
+  "status": "paused",
+  "observed_at": "2026-12-29T14:57:46.527Z",
+  "checkpointed_at": "2026-12-29T14:57:46.527Z",
+  "base_revision": "95d34b390db7e63e7c0d6c8302d3a04fbb77b5dd",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 19,
     "max_dungeon_level": 20,
-    "turn": 21769,
-    "x": 19,
-    "y": 3
+    "turn": 21840,
+    "x": 58,
+    "y": 15
   },
   "stats": {
     "hp": 127,
@@ -1298,7 +1298,7 @@
       "quantity": 5,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "D16 x38,16 57-rock pile, source 3.6.7 pickup.c count parameter, exact key 5 then comma yielded o - 5 rocks T21516, unencumbered. Ranged backup for passive/unknown opponents; original HAPAX o remains in bag under separate tracked identity. T21553 two rock hits vs unseen ape; one rock exact recovered at35,12 T21556, net4 outside (actual inventory check next). D18 T21605 count 5 pickup from 59, inventory verified o9 unencumbered T21630. D19 4 throws, 1 reclaimed; i exact o6 T21721. D20 two throws vs small mimic (one hit one miss), one recovered T21735; net5 pending next i."
+      "notes": "D16 x38,16 57-rock pile, source 3.6.7 pickup.c count parameter, exact key 5 then comma yielded o - 5 rocks T21516, unencumbered. Ranged backup for passive/unknown opponents; original HAPAX o remains in bag under separate tracked identity. T21553 two rock hits vs unseen ape; one rock exact recovered at35,12 T21556, net4 outside (actual inventory check next). D18 T21605 count 5 pickup from 59, inventory verified o9 unencumbered T21630. D19 4 throws, 1 reclaimed; i exact o6 T21721. D20 two throws vs small mimic (one hit one miss), one recovered T21735; net5 pending next i. T21840 i exact five rocks."
     },
     {
       "letter": "e",
@@ -1307,6 +1307,14 @@
       "buc": "uncursed",
       "wear": "consumed",
       "notes": "D19 x7,5 exact pickup e T21713; left indigo spellbook. Verify BUC at Loki altar, use to locate food when safe. D20 T21739 Loki altar precise no flash/recovered uncursed; read at35,5, 'Your nose twitches', no food locations discovered."
+    },
+    {
+      "letter": "g",
+      "identity": "Hawaiian shirt",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "D19 x35,6 exact pickup T21791, unenchanted status unknown; verify BUC before wearing, potential additional armor enchantment slot. i exact T21840."
     }
   ],
   "identified_items": [
@@ -1773,7 +1781,8 @@
     "Native save at D18 up30,6 T21577, exact EU launcher Ensslin and r Resume last save [nh367-hdf] after S/y. Amulet glyph x16,4 is on known web (previous D18 map), not yet actual item ID. Next use known NW route, inspect actual terrain/amulet from17,4/17,3; if accessible consider safe trap disarm or retrieval with no nearby threat. Never wear unknown/cursed amulet; BUC/identify before reliance. No user pause.",
     "Main D18 T21577–21630: D18 x16,4 double quote glyph exact / then / cursor farlook resolves WEB (not amulet); /O lists only rocks, hypothesis ruled out without touching trap. Peaceful golden naga /M verified; avoided contact by safe route around it; did not step on web. Known return route traversed to native down71,10, count 5 rocks acquired on x34,15 and i verified o9. D19 native up64,3 T21630 HP127/127 AC−7 XL11 unencumbered, normal hunger, warning1 around70,7. No MR/reflection; prior D19 dangerous rock troll with lightning wand incident, avoid optional melee and verify threat before approaching.",
     "D19 T21630–21721: warning1 pair blocked southern loop at x63..66,13/15; backtracked instead of entering unseen melee. Hive approach warning2+1; retreated east. Exact soldier ant x55,8 isolated; 2 misses from rocks, 2 Excalibur blows killed T21655 HP127 with confirmed poison resistance, no additional contact. Exact rock troll at48,7 /M confirmed; withdrew east through bends, no melee or lightning exposure. Southern warning1 x62..63,13 isolated, two rock throws (1 hit), spear miss; exact orc mummy /M, 3.6.7 monst.c LV5 speed10 AC5 one 1d6 physical claw; two Excalibur blows destroyed T21665 HP127, spear and one rock recovered. Southern bypass x66,13→66,14→65..56,15→55,16→54,16→53,15→40,15→39..21,16→21,11→17,8→11,7→10,6→7,5. Food detection e acquired (indigo spellbook not taken); spiked pit discovery at8,4, exact trap tile unknown under other glyph, avoid optional detour. Gold101 at15,3 acquired, native down19,3. D20 up17,9 full127 HP AC−7, gold126, normal hunger, no encumbrance. Earth elemental E x22,7 (historic exact), scroll glyph at22,10 inspect, unknown temple south frontier. Dust on stairs reads '| |c ??r', not Elbereth. i verified e food detection, o6, R spear. No MR/reflection; D21 gate not yet met.",
-    "D20 T21721–769: x20,10 unlabeled scroll (blank paper) left. Earth elemental exact /M, one miss while moving away, source LV8 speed6 one 4d6 physical wallwalk. Avoided by very fast mobility and new corridor exit. Warning2 x31,5 appeared boulder, no push; 2 controlled rock throws (one hit), spear miss; exact /M small mimic LV7 spd3, nonsticky claw3d4; three Excalibur blows killed T21734 at full HP, spear and one rock recovered. Entered Loki temple through western door32,4; peaceful priestess, no prayer/sacrifice. e via altar drop/no flash/recovery exact uncursed T21739, read at35,5 'Your nose twitches', no food detected. New safe loop from altar35,5→35,7→36,8 open south exit→36,9..11→35,12..14→34,14 dead-end; 5 bounded searches, then confirmed uncursed pickaxe from t dug actual secret door34,15 T21751, Excalibur restored and bag p again. Traversed34,15→34,16→31,16; warning1 stationary x30,17 revealed exact iron piercer (source LV5 speed1 bite3d6, nonpoisonous 300 nutrition if corpse). Three Excalibur attacks killed T21758, no corpse; HP127. New temple shortcut to southern room and main corridor confirmed. Return31,16→28,16→28,13→27,11→25,10→24,9→17,9 native up, peaceful gnome king x26,7 left; earth elemental still warning2 near temple. No reflection/MR/controlled blindness. Never rely on invisibility against Medusa: 3.6.7 src/mhitu.c gazemu AD_STON directly stones when canseemon && couldsee && !Stone_resistance; invisibility no protection. D21 could be Medusa (dungeon.def Main25,5, medusa (-5,4)); G7 fails pending protection and layout. Choose resource development in known shallower levels rather than descend."
+    "D20 T21721–769: x20,10 unlabeled scroll (blank paper) left. Earth elemental exact /M, one miss while moving away, source LV8 speed6 one 4d6 physical wallwalk. Avoided by very fast mobility and new corridor exit. Warning2 x31,5 appeared boulder, no push; 2 controlled rock throws (one hit), spear miss; exact /M small mimic LV7 spd3, nonsticky claw3d4; three Excalibur blows killed T21734 at full HP, spear and one rock recovered. Entered Loki temple through western door32,4; peaceful priestess, no prayer/sacrifice. e via altar drop/no flash/recovery exact uncursed T21739, read at35,5 'Your nose twitches', no food detected. New safe loop from altar35,5→35,7→36,8 open south exit→36,9..11→35,12..14→34,14 dead-end; 5 bounded searches, then confirmed uncursed pickaxe from t dug actual secret door34,15 T21751, Excalibur restored and bag p again. Traversed34,15→34,16→31,16; warning1 stationary x30,17 revealed exact iron piercer (source LV5 speed1 bite3d6, nonpoisonous 300 nutrition if corpse). Three Excalibur attacks killed T21758, no corpse; HP127. New temple shortcut to southern room and main corridor confirmed. Return31,16→28,16→28,13→27,11→25,10→24,9→17,9 native up, peaceful gnome king x26,7 left; earth elemental still warning2 near temple. No reflection/MR/controlled blindness. Never rely on invisibility against Medusa: 3.6.7 src/mhitu.c gazemu AD_STON directly stones when canseemon && couldsee && !Stone_resistance; invisibility no protection. D21 could be Medusa (dungeon.def Main25,5, medusa (-5,4)); G7 fails pending protection and layout. Choose resource development in known shallower levels rather than descend.",
+    "D19 return T21769–21840: peaceful dwarf blocked east passage, moved around in room rather than attack; reached hive west32,5; /O actual 4 royal jellies and potion, several old bee corpses (avoid). Four isolated killer bees killed one Excalibur each, no damage with confirmed poison resistance. New Hawaiian shirt g recovered35,6. Rock mole, snake and rock troll with historical lightning wand observed approaching hive; abandoned optional food pickup at x37,7 instead of moving toward troll or fighting it. Left via west door, bypassed peaceful dwarf king and water trap53,16, reached x58,15. Warning2 x59,11 across solid terrain to north, identity unknown (possible historical rock troll, not confirmed); no nearby opponent on same passage. No hunger/encumbrance. i exact g Hawaiian shirt, t bag8, o5, R spear, L1, gold126. Native S/y verified same EU Ensslin launcher r resume nh367-hdf."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1856,7 +1865,7 @@
     "H confirmed uncursed scroll of teleportation by Loki altar T17961–63, carried; ordinary teleport-permitted level only and not confused. Separately I confirmed cursed level-teleport scroll T20653, not equivalent to H. Very Fast, known native stairs, uncursed horn h, healing n, lizard v for delayed stoning, ring x regeneration; no confirmed teleport wand. No assuming prayer safe."
   ],
   "objective": "Acquire reflection or reliable controlled blindness and independent escape, improve XP toward XL14 and nutrition/armor while preserving Attempt 26; do not enter potential Medusa D21 until gate satisfied. Current D20→D19 retreat for concrete resource opportunities.",
-  "next_action": "Assess D19 hive from NW closed door for recoverable known food only if rock troll absent and retreat verified; otherwise southern bypass towards D18 and further preparations.",
+  "next_action": "Resume exact Main D19 x58,15 T21840; restore number_pad0 and checkpoint. Warning2 x59,11 can block return via x59,13/12; never enter blind melee, determine actual identity, preserve line-of-fire cover against historical rock troll. Known route x59..65,15→66,14→66..60,13→59,12..7→61,7→64,3 native up after warning verified. Consider safe alternate route, no unnecessary lightning exposure. Need reliable blindness/reflection, XP and food; g shirt BUC before wear. D21/Medusa G7 still fails.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5332,6 +5341,12 @@
       "observed_at": "2026-12-29T14:52:07.655Z",
       "turn": 21769,
       "summary": "Native climb D20 up17,9 -> D19 down19,3 at full127 HP, normal hunger, no immediate hostile; peaceful dwarf previously at east corridor."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T14:57:46.527Z",
+      "turn": 21840,
+      "summary": "Saved securely at D19 x58,15 T21840, HP127/127, AC−7 XL11, full observed inventory and no status change; verified authenticated launcher and same native Resume entry. No user pause; next scheduled continuation authorized."
     }
   ],
   "model_metadata": {
