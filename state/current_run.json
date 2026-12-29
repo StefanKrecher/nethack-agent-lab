@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2406,
+  "sequence": 2407,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T01:47:18.041Z",
-  "checkpointed_at": "2026-12-29T01:47:18.041Z",
-  "base_revision": "9d52d2a669c9b555e58ae9a92dd1ba5504b875d4",
+  "observed_at": "2026-12-29T01:50:40.787Z",
+  "checkpointed_at": "2026-12-29T01:50:40.787Z",
+  "base_revision": "217133e2693b31476af92fac3ac778b8ecddb349",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
+    "dungeon_level": 4,
     "max_dungeon_level": 10,
-    "turn": 15847,
-    "x": 66,
-    "y": 13
+    "turn": 15892,
+    "x": 23,
+    "y": 11
   },
   "stats": {
     "hp": 105,
@@ -705,10 +705,10 @@
     {
       "letter": "j",
       "identity": "darts",
-      "quantity": 4,
+      "quantity": 2,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Mines D6 x38,9 pickup T13976, verify BUC before use. Tyr altar exact T14107–08, recovered same letter. T15846 exact 8 dropped at Mines D4 (52,13); four retained."
+      "notes": "Mines D6 x38,9 pickup T13976, verify BUC before use. Tyr altar exact T14107–08, recovered same letter. T15846 exact 8 dropped at Mines D4 (52,13); four retained. T15857 two darts thrown at gas spore, no surviving darts at observed pile, two remain expected after use (verify i)."
     },
     {
       "letter": "n",
@@ -1183,7 +1183,8 @@
     "T15733 D7 west→south→east city traversal safe with exact watchman denial, projectile recovery, and controlled soldier ant kill; D7 native up66,3→D6 down71,17 actual. Dog not visible at up despite one tin whistle T15722; not assumed dead, no unbounded pursuit.",
     "Mines D6 T15733–99 returned west from down71,17 via71,14→66,10→65,9→y9 west→20,8. Quivering blob at18,8 killed at range, five weapon groups recovered, 100 nutrition fresh corpse eaten. 16,12→15,13 tight passage shuttled f j i s e r x p q u g z d, k stashed west, t removed, all recovered, k/t worn and f18 re-quivered. Left known empty light wand. No damage. Native D5 arrival43,16. Candle m lit, g5 unlit.",
     "Mines D5 T15799–828: 43,16→42,10→49,9→54,14→59,8→62,5→63,11→64,14→65,15→66,15→69,12→70,11→73,8 up clear. Native D4 down47,13 T15828; no damage/status changes.",
-    "Mines D4 T15828–47: route to52,13 via48,7→49,5→50,5→51,10→52,11–13. Explicit G6 aborted full shuttle for yellow light approaching east via54,13; no injury. Weight reduction source ≤600 permitted final diagonal53,14 without dearmor. Cache at52,13 includes 18 arrows, 8 darts, two orcish daggers, elven spear, empty cancellation wand, cursed magic missile wand, leash; not assumed safe from monsters. Native up53,14→DoD D3 branch down66,13. Retain armor/PR, pursue main route D4–D9 rather than repeating Mines loop."
+    "Mines D4 T15828–47: route to52,13 via48,7→49,5→50,5→51,10→52,11–13. Explicit G6 aborted full shuttle for yellow light approaching east via54,13; no injury. Weight reduction source ≤600 permitted final diagonal53,14 without dearmor. Cache at52,13 includes 18 arrows, 8 darts, two orcish daggers, elven spear, empty cancellation wand, cursed magic missile wand, leash; not assumed safe from monsters. Native up53,14→DoD D3 branch down66,13. Retain armor/PR, pursue main route D4–D9 rather than repeating Mines loop.",
+    "Main D3 T15847–92: via66,13→59,12→58,11; giant ant hit, pet alive, gas spore eliminated safely ranged. Recovered i; central room through door46,10 and north through door30,5→18,6→9,6→door8,6→5,6 native down. D4 up23,11 actual full105/105, normal, AC−4. D3 cat last seen47,10; no cat on D4 observation."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1254,7 +1255,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Identify current D3 k and d. Continue west via known main down5,6 toward D4; avoid unverified objects/side loops. Retrieve selected light ranged equipment from D4 known old stash only if safe and useful; no Mines backtracking for low-value cache.",
+  "next_action": "D4 continue known safe transit to main down at east room75,6; confirm exact route and current pet/hostile glyphs. Stock improvement only if safe on route; continue D5–D9 PR-enabled. Keep two daggers and horn/heal available.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3656,6 +3657,12 @@
       "observed_at": "2026-12-29T01:47:18.041Z",
       "turn": 15847,
       "summary": "G6 explicitly stopped D4 planned dearmor shuttle after verified yellow light x57,13 (speed15, blinding explosion, amorphous) with traversable diagonal to stair; all 13 temporary groups recovered, AC−4 throughout. Source NetHack 3.6.7_Released src/hack.c cant_squeeze_thru permits total inv_weight+weight_cap <=600; src/objects.c exact core weights estimated599 after selective stash. Cached f18 arrows, e/r orcish daggers, s elven spear, depleted p, cursed q, unknown BUC d leash and 8 j darts at52,13 T15845–46. Kept two elven daggers, 4 darts, all core armor/weapon, 2 healing, horn, opening, regen ring, six candles, whistle and $413. Actual diagonal to53,14 succeeded fully armored; native up→main D3 branch down66,13 T15847 full105/105 normal unencumbered. D3 visible k and d not yet identified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T01:50:40.787Z",
+      "turn": 15892,
+      "summary": "D3 giant ant at50,11 hit by ranged dagger T15855 then disappeared without confirmed kill. /M T15855 exact tame housecat48,10 and gas spore50,11; disengaged to52,11, killed gas spore from dist2 with 2 individually verified j darts, HP105 unchanged and housecat alive at49,11 afterward. Recovered i dagger and swapped with tame cat. Routed via east corridor/central room/north bypass, confirmed peaceful dwarves, no HP loss; D3 native down5,6→DoD D4 up23,11 actual T15892. Cat not seen on arrival; no claim of death."
     }
   ],
   "model_metadata": {
