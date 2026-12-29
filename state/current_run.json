@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2417,
+  "sequence": 2418,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T02:18:36.194Z",
-  "checkpointed_at": "2026-12-29T02:18:36.194Z",
-  "base_revision": "1a19d73942d17ed1e0403767fdc9f2fbe1871f80",
+  "observed_at": "2026-12-29T02:22:17.748Z",
+  "checkpointed_at": "2026-12-29T02:22:17.748Z",
+  "base_revision": "2af73923ece7f3a4ecf6bcf44809f1f0f82346cc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 9,
+    "dungeon_level": 10,
     "max_dungeon_level": 10,
-    "turn": 16102,
-    "x": 62,
-    "y": 6
+    "turn": 16115,
+    "x": 45,
+    "y": 14
   },
   "stats": {
-    "hp": 98,
+    "hp": 93,
     "hp_max": 105,
     "power": 17,
     "power_max": 17,
@@ -1190,7 +1190,8 @@
     "Main D6 T15957–987 transit north corridor to61,4 down, no damage or hostile; first Hungry T15987, no food in pack. D6 native saved. D7 next: known up13,7, prioritize fresh safe food while continuing toward D9/Sokoban, avoid prolonged hunger & weak; prayer last confirmed T14068, conditional only after verified safe applicability.",
     "D7 T15988–16017 safe transit to main down53,5 without HP damage. D8 up31,15 no live hostile visible. Hunger remains Hungry, no food.",
     "D9 T16044–51: soldier ant60,5 and two bugbears at62,6 killed from stair61,5, two fresh bugbear corpses at62,6; three remaining ants plus dog/warnings. Explicit intrinsic PR verified on sting twice, min90/105. Native return D8 73,16 successful, no follower observed. i1/j1 carried after missed throws to west, recovery uncertain. Prior poison barrier now partly cleared, no independent escape aside from actual stairs.",
-    "D9 T16052–16102: after reentry 2 more soldier ants killed, actual Elbereth at61,5 turned swarm, reached62,6 open south doorway and ate both fresh bugbear corpses under verified E. First rotten random unconscious recovered; Weak resolved, second fully consumed. HP98/105, normal hunger, AC−4. Current warning groups east and south; north room remains hostile ant/pony/spider, exact positions change. Native up61,5 still known via62,5; south corridor begins62,7, actual path to down61,15 to verify. E on door last confirmed T16093, may erode."
+    "D9 T16052–16102: after reentry 2 more soldier ants killed, actual Elbereth at61,5 turned swarm, reached62,6 open south doorway and ate both fresh bugbear corpses under verified E. First rotten random unconscious recovered; Weak resolved, second fully consumed. HP98/105, normal hunger, AC−4. Current warning groups east and south; north room remains hostile ant/pony/spider, exact positions change. Native up61,5 still known via62,5; south corridor begins62,7, actual path to down61,15 to verify. E on door last confirmed T16093, may erode.",
+    "D9 T16102–115: escaped hostile cluster via62,7..11, killed another soldier ant T16106, PR verified, protective E at62,11 opened path; native down60,15→D10 up45,14 verified. D10 known pit50,14 (old landmine), rock trap56,4, vault tele trap59,1 avoid. Prior D10 search dead end, need novel detection/digging/route assessment; do not loop same searches."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1261,7 +1262,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "D9 exit choke to south via known corridor with immediate reobservation; seek safe acquisition and progression toward down61,15. No chasing swarm, avoid new warning within dangerous range. Keep last healing for emergency, horn ready. Check old item/weapon pile only if safe and strategically valuable; do not loop for missed projectiles.",
+  "next_action": "D10 safe recovery and novel plan to find valid progression: exact previously mapped three eastern rooms, pit50,14/vault59,1/rock56,4 avoid. Source-backed investigation of unsearched routes/secret doors or appropriate digging tool, no repeated arbitrary wall searches. Need improve equipment, acquire usable food/escape as opportunities arise. Retain last healing.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3729,6 +3730,12 @@
       "observed_at": "2026-12-29T02:18:36.194Z",
       "turn": 16102,
       "summary": "D9 re-entry T16052 started HP97, killed western soldier ant T16054 and southern soldier ant T16055; min86. G8 defensive E on up61,5 exact read T16056 and ants/bee fled; no attacks from E. /M identified pony, remaining ants, killer bee and giant spider. Safe verified 61,5→62,5→62,6 with no adjacent target, two fresh bugbear bodies exact; T16063 E exact on open doorway. First meal T16063 random 'Blecch! Rotten food! The world spins and goes dark' despite recent kill, unconscious until T16073; E repelled enemies, HP increased, Weak St17. Resumed partly eaten exact corpse protected, finish T16087 normal hunger St18. Second corpse begun age~38 (3.6.7 eat.c rotted=(moves-age)/(10+rn2(20))+2 if cursed, taint >5; worst5 at age38); interrupted T16092, E eroded 'Elb?ret?', no further eating until corrected exact T16093. Finished second corpse T16102 HP98/105, normal, no sickness. Both corpses consumed; 250 nutrition each nominal, first reduced by rotten event; no food in pack. D9 choke finally passed to doorway while preserving armor, PR, and one healing. No new gear changes aside from one previously used potion and i1/j1."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T02:22:17.748Z",
+      "turn": 16115,
+      "summary": "D9 escape from crowded entry: left doorway62,6→62,8, identified soldier ants, pony, kobold lord. Isolated wounded ant killed T16106; moved south and took physical8 HP sting, explicit 'poison doesn't seem to affect you' again. At62,11 G8 E typo then exact T16108; kobold lord/ant fled without further attack. Open south passage at T16110, route62,12→61,12→60,12→60,13→60,14→60,15 down, avoided pursuit and further damage. Native D10 up45,14 actual T16115, HP93/105, normal, AC−4; no unexpected hostile display. This is demonstrated successful crossing of previously thwarted D9 poison choke, no ascension or new max depth yet."
     }
   ],
   "model_metadata": {
