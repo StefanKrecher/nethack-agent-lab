@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2416,
+  "sequence": 2417,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T02:12:18.046Z",
-  "checkpointed_at": "2026-12-29T02:12:18.046Z",
-  "base_revision": "84bb51619f96b36a508f2016b9168af9c00e6c78",
+  "observed_at": "2026-12-29T02:18:36.194Z",
+  "checkpointed_at": "2026-12-29T02:18:36.194Z",
+  "base_revision": "1a19d73942d17ed1e0403767fdc9f2fbe1871f80",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,20 +18,20 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 8,
+    "dungeon_level": 9,
     "max_dungeon_level": 10,
-    "turn": 16051,
-    "x": 73,
-    "y": 16
+    "turn": 16102,
+    "x": 62,
+    "y": 6
   },
   "stats": {
-    "hp": 104,
+    "hp": 98,
     "hp_max": 105,
     "power": 17,
     "power_max": 17,
     "ac": -4,
     "xl": 9,
-    "hunger": "hungry",
+    "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 413,
     "wisdom": 13,
@@ -1189,7 +1189,8 @@
     "Main D5 T15925–57: route6,11→10,6→14,6→24,9→17,15→23,16→26,16→35,10→41,7. No injury; warning38,13 avoided behind wall. DoD D6 up10,10 actual T15957.",
     "Main D6 T15957–987 transit north corridor to61,4 down, no damage or hostile; first Hungry T15987, no food in pack. D6 native saved. D7 next: known up13,7, prioritize fresh safe food while continuing toward D9/Sokoban, avoid prolonged hunger & weak; prayer last confirmed T14068, conditional only after verified safe applicability.",
     "D7 T15988–16017 safe transit to main down53,5 without HP damage. D8 up31,15 no live hostile visible. Hunger remains Hungry, no food.",
-    "D9 T16044–51: soldier ant60,5 and two bugbears at62,6 killed from stair61,5, two fresh bugbear corpses at62,6; three remaining ants plus dog/warnings. Explicit intrinsic PR verified on sting twice, min90/105. Native return D8 73,16 successful, no follower observed. i1/j1 carried after missed throws to west, recovery uncertain. Prior poison barrier now partly cleared, no independent escape aside from actual stairs."
+    "D9 T16044–51: soldier ant60,5 and two bugbears at62,6 killed from stair61,5, two fresh bugbear corpses at62,6; three remaining ants plus dog/warnings. Explicit intrinsic PR verified on sting twice, min90/105. Native return D8 73,16 successful, no follower observed. i1/j1 carried after missed throws to west, recovery uncertain. Prior poison barrier now partly cleared, no independent escape aside from actual stairs.",
+    "D9 T16052–16102: after reentry 2 more soldier ants killed, actual Elbereth at61,5 turned swarm, reached62,6 open south doorway and ate both fresh bugbear corpses under verified E. First rotten random unconscious recovered; Weak resolved, second fully consumed. HP98/105, normal hunger, AC−4. Current warning groups east and south; north room remains hostile ant/pony/spider, exact positions change. Native up61,5 still known via62,5; south corridor begins62,7, actual path to down61,15 to verify. E on door last confirmed T16093, may erode."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1260,7 +1261,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Reenter D9 at HP104, assess live immediate threats; ant swarm now reduced and bugbear corpses fresh. Keep last healing for emergencies and withdraw on multiple simultaneous attack danger. Seek nutritious corpse if room can be stabilized, not prolonged fighting for score.",
+  "next_action": "D9 exit choke to south via known corridor with immediate reobservation; seek safe acquisition and progression toward down61,15. No chasing swarm, avoid new warning within dangerous range. Keep last healing for emergency, horn ready. Check old item/weapon pile only if safe and strategically valuable; do not loop for missed projectiles.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3722,6 +3723,12 @@
       "observed_at": "2026-12-29T02:12:18.046Z",
       "turn": 16051,
       "summary": "G4 known N2 healing, quaff N at empty D8 stair in safe frame to recover quickly before fresh bugbear bodies age; HP90→104/105 'You feel better', no new warning, no status change beyond Hungry. N1 remaining. E on D8 not protective. Source exact PR proven in D9, actual reversible stair. Reentry bounded as distinct operation after 3 enemies cleared; no unbounded floor bounce."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T02:18:36.194Z",
+      "turn": 16102,
+      "summary": "D9 re-entry T16052 started HP97, killed western soldier ant T16054 and southern soldier ant T16055; min86. G8 defensive E on up61,5 exact read T16056 and ants/bee fled; no attacks from E. /M identified pony, remaining ants, killer bee and giant spider. Safe verified 61,5→62,5→62,6 with no adjacent target, two fresh bugbear bodies exact; T16063 E exact on open doorway. First meal T16063 random 'Blecch! Rotten food! The world spins and goes dark' despite recent kill, unconscious until T16073; E repelled enemies, HP increased, Weak St17. Resumed partly eaten exact corpse protected, finish T16087 normal hunger St18. Second corpse begun age~38 (3.6.7 eat.c rotted=(moves-age)/(10+rn2(20))+2 if cursed, taint >5; worst5 at age38); interrupted T16092, E eroded 'Elb?ret?', no further eating until corrected exact T16093. Finished second corpse T16102 HP98/105, normal, no sickness. Both corpses consumed; 250 nutrition each nominal, first reduced by rotten event; no food in pack. D9 choke finally passed to doorway while preserving armor, PR, and one healing. No new gear changes aside from one previously used potion and i1/j1."
     }
   ],
   "model_metadata": {
