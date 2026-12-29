@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2453,
+  "sequence": 2454,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T05:50:22.729Z",
-  "checkpointed_at": "2026-12-29T05:50:22.729Z",
-  "base_revision": "8fb126c542964c7d0dd4c84bf7bc99133499d5a3",
+  "status": "paused",
+  "observed_at": "2026-12-29T05:55:12.216Z",
+  "checkpointed_at": "2026-12-29T05:55:12.216Z",
+  "base_revision": "c70310e05705f1769d2bab36cff52729cbf2576f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 17,
     "max_dungeon_level": 17,
-    "turn": 17449,
+    "turn": 17528,
     "x": 45,
     "y": 11
   },
@@ -33,7 +33,7 @@
     "xl": 10,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 1181,
+    "gold": 1403,
     "wisdom": 13,
     "strength": 18,
     "dexterity": 15,
@@ -918,7 +918,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "D15 x7,8 picked T17226; direct zap lit field, one known charge used, remaining unknown. Two additional successful illuminations at D16 T17436 and T17446; no confirmed charge count."
+      "notes": "D15 x7,8 picked T17226; direct zap lit field, one known charge used, remaining unknown. Two additional successful illuminations at D16 T17436 and T17446; no confirmed charge count. Four more successful illuminations on Rogue level T17480, T17502, T17511, T17522; charge count remains unknown."
     },
     {
       "letter": "e",
@@ -967,6 +967,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "D16 x7,16 T17438 exact pickup; randomized magical boot appearance; identify and BUC before replacing speed boots, potential mobility only hypothesis."
+    },
+    {
+      "letter": "G",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D17 x47,17 T17524 exact pickup; reserve for hunger, not stoning cure."
     }
   ],
   "identified_items": [
@@ -1330,7 +1338,8 @@
     "D15 route from up7,7→9,8→10,8→11,8→12..14,9→15..18,10→18,11..14→19..21,14→21,15→22..24,15→25,16→26,16 trapped box (do not open)→27,16 excavated wall→28,16 excavated corridor→29,17→30,17→31,18→32..34,18→34,17..13 excavated north bypass→34,12→35,11→34,10..9→35,8→36,7→37,6→38..52,5→52,6..7→53,8→54,8→55,7→56,6→57..61,5 native down. South door8,9 CLOSED; beehive x2..12,y14..16 many killer bees remain; queen killed. U last observed x8,11 and warnings x7,12, not killed. Cockatrice remained east of closed door38,17, no melee. Peaceful dwarf x22..24 y15–16. Rabid rat x54,7 last seen, bypassed with PR.",
     "D16 native up56,12. Starter room x52..57,y12..16; west opening y12, east opening y15. Xan x54,13; a x54,16 unverified; scroll57,13, gold56,16.",
     "D16 route from up56,12→57,13 scroll e→57,14..15→58,15→59,15..12→60,11..6; warning3 at door61,5, later opened and followed south; do not approach. Xan slain near59,12. Alternate west: up56,12→52,12→51,12 giant zombie destroyed, corpse left→50,12..9→49,8→48,8→47,9→46,10..11→45,12..13 doorway→44,14 helmet g→45,15 scroll j→44..38,16→37,16 opened door→36..34,16→33..28,15→27,15 kicked open→26,15→25,14→24,14→23,13 lizard slain and corpse secured. Room x16..26,y12..15, scroll x16,15, west exit x15,14.",
-    "D16 continued from lizard23,13→22,14→21..16,15 food detection D→16,14→15,14 doorway→14..11,14→10,15..17→9,17→8,17→7,16 boots F→6..4,16→4,15→5,14→6,13..7→5,7→4,8→3,9 native down. D17 Rogue room up45,11 (display %); doors x46,8 x39,11 x44,12 boundaries, B x43,10 and * x40,11 (verify identity). Change parser for gold '*'; farlook both stairs before descent."
+    "D16 continued from lizard23,13→22,14→21..16,15 food detection D→16,14→15,14 doorway→14..11,14→10,15..17→9,17→8,17→7,16 boots F→6..4,16→4,15→5,14→6,13..7→5,7→4,8→3,9 native down. D17 Rogue room up45,11 (display %); doors x46,8 x39,11 x44,12 boundaries, B x43,10 and * x40,11 (verify identity). Change parser for gold '*'; farlook both stairs before descent.",
+    "D17 Rogue (gold '*' in status, '%' stairs, '+' open door even though normal glyph differs, ':' food ration, monsters uppercase). Native up45,11; no down yet. West route from up45,11→44..39,11→38,11→37..26,12 dead end, warning2 x23..24,11..12; possible secret corridor, no result after ~5 searches at26,12. N/E/S loop: up45,11→44,10→45,9→46,9..7→45,6..4→46,3→47..52,2→52,3..4→53..66,5→66,6..7→67..74,7→74,8..9→73,10→72..66,11→66,12..17→65..63,17→62..59,17→58..51,16→50,16→49,16→48,16→47,17 ration→46,16→45,16→45,15 door→45,14 (no diagonal from door)→44,13→44,12→44,11→45,11 up. All rooms on this loop lit. Yellow mold70,18 and violet fungus43,16 stationary; avoid. Down not present in mapped eastern rooms. Westward exploration is next objective; try bounded secret search west endpoint or lateral excavation (verify rogue dig permissions and warning, not blindly), alternatively inspect north room west wall and choose shorter safe route."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1410,7 +1419,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Correct status parser for Rogue '*' gold format; /M identify B, farlook up stair and special symbols. Assess safe retreat and continue exploration; never mistake '%' corpse/stair, do not blindly attack uppercase glyph. Current stats full HP, stone cure v, PR; still missing MR/reflection and escape.",
+  "next_action": "Resume exact D17 Rogue up45,11 T17528, remap number_pad off. Update status parser to accept both $ and * (existing helper closures may preserve old parser; use readR/untilR/goR/stepR on Rogue). West corridor endpoint26,12 likely concealed passage, warning2 near x23 last seen; seek alternate safe west approach, source-check Rogue generation/diggability, avoid prolonged searching. Need down staircase, defensive gear/MR/reflection/escape, XL14+.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4094,6 +4103,12 @@
       "observed_at": "2026-12-29T05:50:22.729Z",
       "turn": 17449,
       "summary": "D16 down3,9 confirmed T17448, native descent to D17 Rogue level arrival45,11 T17449, exact 'You enter what seems to be an older, more primitive world.' HP119/119, Pw18/18, AC-3 XL10, *1181 gold, normal hunger. Rogue display uses alternative symbols; parser $ must accept '*'. Starter room x40..46,y9..11 and B x43,10 (unidentified), * x40,11 (unidentified), stair % x45,11, warning1 x48,17. D and F acquired, B successful light twice. No other inventory changes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T05:55:12.216Z",
+      "turn": 17528,
+      "summary": "D17 Rogue level native up45,11, T17528, HP119/119, Pw18/18 AC-3 XL10 *1403 gold normal hunger. Giant bat killed single attack T17450. Picked 222 gold T17453 and G food ration T17524. East/N/S circuit mapped and illuminated, no HP loss; yellow mold and violet fungus avoided. West corridor dead end26,12, five bounded searches did not expose doorway, warning2 x23,11 tracking, no melee. Native Shift+S then y, verified Hardfought EU original logged in as Ensslin and r Resume last save [nh367-hdf] at launcher; no game turn after T17528. Automatic handoff due execution window."
     }
   ],
   "model_metadata": {
