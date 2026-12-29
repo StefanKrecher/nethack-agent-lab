@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2439,
+  "sequence": 2440,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T04:40:49.155Z",
-  "checkpointed_at": "2026-12-29T04:40:49.155Z",
-  "base_revision": "c07aa2b2ac7b8ca5b2095f1dc2348d4e96088dcd",
+  "observed_at": "2026-12-29T04:42:20.146Z",
+  "checkpointed_at": "2026-12-29T04:42:20.146Z",
+  "base_revision": "540bd6cdc76abdcd117b006f515c3eddebb1f8c7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 10,
-    "turn": 16751,
-    "x": 45,
+    "turn": 16774,
+    "x": 38,
     "y": 14
   },
   "stats": {
-    "hp": 100,
+    "hp": 105,
     "hp_max": 105,
     "power": 17,
     "power_max": 17,
@@ -1285,7 +1285,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Dig lateral west from x44,14 toward wall43,14, not shop/known trap. 3.6.7 dig.c: apply pickaxe auto-wields then select directional prompt, dwarf doubles digging effort, >100 opens wall or corr, occupation may take several turns; inspect each result, re-wield Excalibur before proceeding into unknown terrain. No warning near west wall.",
+  "next_action": "Explore newly connected actual D10 west room via 37,14→37,15→36,15 door; assess threats and path, find downstream stairs not via blind searching. Preserve dug connection to D10 up45,14.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3885,6 +3885,12 @@
       "observed_at": "2026-12-29T04:40:49.155Z",
       "turn": 16751,
       "summary": "D9 killer bee and giant spider defeated with Excalibur, fresh spider corpse 100 nominal nutrition had random rotten-food confusion, cured immediately using uncursed horn. One soldier ant caused 5 damage; killed single hit. Peaceful tengu bypassed. D10 up45,14 exact HP100/105; warning48,9."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T04:42:20.146Z",
+      "turn": 16774,
+      "summary": "G3 navigation breakthrough: lateral pickaxe from D10 west wall x43,y14, then x42..38,y14 opened tunnel connecting real previously unseen corridor x37,y13–15 and room extending x28..36,y15–17. Each excavation verified and Excalibur rewielded before stepping into cell. Full HP and normal hunger, no present warning."
     }
   ],
   "model_metadata": {
