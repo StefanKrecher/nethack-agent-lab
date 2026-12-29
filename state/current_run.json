@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2617,
+  "sequence": 2618,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T16:37:01.856Z",
-  "checkpointed_at": "2026-12-29T16:37:01.856Z",
-  "base_revision": "cc03e7dbaa7762368f1cf236a9af8e4b50cdc3e1",
+  "observed_at": "2026-12-29T16:39:15.160Z",
+  "checkpointed_at": "2026-12-29T16:39:15.160Z",
+  "base_revision": "b76c9f92639b53a3f9327844ee83a6fdd6751e6a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 8,
+    "dungeon_level": 7,
     "max_dungeon_level": 20,
-    "turn": 22597,
-    "x": 73,
-    "y": 16
+    "turn": 22630,
+    "x": 53,
+    "y": 5
   },
   "stats": {
     "hp": 128,
@@ -1896,7 +1896,8 @@
     "D7 T22508–538 known route13,7→16,10→23,13→36,14→45,17→46,12→53,5, peaceful tengu in SE room avoided. D8 arrival up31,15 full HP. /O exact gold embedded in stone or old vault, elven shield and orc helm, boulders; no useful new gaze defense identified. No vault detour now.",
     "D8 T22538–66 from31,15 via39,16→40,13→43,11→64,11→70,16→73,16. Peaceful white unicorn allowed to move ahead without bump, water nymph55,14 bypassed y11, lynx/cat glyph far behind x47,11 left, no theft or injury. Exact /O no useful new item. D9 native up61,5 full HP.",
     "D9 T22566–79: abandoned west BFS when warning2 at52,7, returned via east door62,6 and y7–11 then61,12→60,13→60,15 native down, no contact or injury. Hungry T22570, removed exactly two uncursed royal jellies from bag: consumed one, normal hunger restored, St18/04 and no adverse status despite rotten food message; 1 carried +7 in bag. D10 native up45,14 T22579, full HP128/128 AC−7 Pw19/19 XL11 $183. /M no real monsters, /O confirms spider statue and empty unlocked large box, gold vault. Native S/y verified Ensslin EU launcher r Resume [nh367-hdf] after save.",
-    "D9 T22580–97: reverse from60,15 toward62,9, warning2 became sergeant61,8. Source 3.6.7 monst.c LV8 spd10 base weapon2d6, no see invis. Three Excal hits killed; enemy zapped create monster after second hit, two coyotes spawned, next action killed sergeant, each coyote one strike, minHP127 and fully recovered. G1 defect: loop accepted extra zap message via overly broad prefix, subsequent action happened before explicit reassessment; corrected follow-up loop to exact hit/miss only. Second sergeant59,8 got one rock hit+one Excal then read teleport, retreated; third not engaged. First loot picked d knife/e helmet/f C-ration, no burden; spear recovered, three rocks left. No untested armor/wand use. Native D8 down73,16 full HP."
+    "D9 T22580–97: reverse from60,15 toward62,9, warning2 became sergeant61,8. Source 3.6.7 monst.c LV8 spd10 base weapon2d6, no see invis. Three Excal hits killed; enemy zapped create monster after second hit, two coyotes spawned, next action killed sergeant, each coyote one strike, minHP127 and fully recovered. G1 defect: loop accepted extra zap message via overly broad prefix, subsequent action happened before explicit reassessment; corrected follow-up loop to exact hit/miss only. Second sergeant59,8 got one rock hit+one Excal then read teleport, retreated; third not engaged. First loot picked d knife/e helmet/f C-ration, no burden; spear recovered, three rocks left. No untested armor/wand use. Native D8 down73,16 full HP.",
+    "D8 T22597–22630 reverse route from73,16→65,11. Warning1 identified lynx at63,11. Spear+knife hits, recovered both at63,11, one Excal strike killed pursuing lynx at63,12 without damage, avoided nymph and peaceful unicorn. West route y11→40,13→39,16→31,15, native up D7. Full HP128/128."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1983,7 +1984,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Acquire missing reliable Medusa gaze defense and stronger midgame gear, plus verified healing. Target previously unvisited lower Gnomish Mines/Mines' End after Minetown, instead of repeating explored DoD routes. Source 3.6.7 dat/mines.des minend-1/-2 two random tools+three random objects and gems/luckstone; minend-3 four random scrolls/spellbooks and luckstone. Favorable lawful dwarf, full HP128/AC−7/PR/FR/very-fast/invisibility, bag+food+tele; avoid uncontrolled dark hazards and preserve retreat. Price-ID unknown potions/ring at known Minetown general store if useful; do not assume there is current blindfold stock.",
-  "next_action": "D8 reverse east to west known route, avoid water nymph/unicorn and unknown warnings; ascend to D7→D3→Mines. BUC helmet/ration in safe altar and Minetown price-screen potions.",
+  "next_action": "D7→D6→D5 altar BUC new helmet/ration if safe, then D3 Mines branch, Minetown lower Mines.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5651,6 +5652,12 @@
       "observed_at": "2026-12-29T16:37:01.856Z",
       "turn": 22597,
       "summary": "D8 x73,16 HP128/128 AC−7 XL11, St18/04, gold183, normal hunger. New knife helmet C-ration; spear retained, rocks exhausted. D9 sergeant group left; no status effects."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T16:39:15.160Z",
+      "turn": 22630,
+      "summary": "D7 down53,5 HP128/128 AC−7 Pw19/19 XL11 normal hunger, no theft or injury D8; R and d recovered precisely."
     }
   ],
   "model_metadata": {
