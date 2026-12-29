@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2634,
+  "sequence": 2635,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T17:22:27.425Z",
-  "checkpointed_at": "2026-12-29T17:22:27.425Z",
-  "base_revision": "b6f2e1aa164f94f54a155e21630987b833c2d304",
+  "status": "paused",
+  "observed_at": "2026-12-29T17:27:49.703Z",
+  "checkpointed_at": "2026-12-29T17:27:49.703Z",
+  "base_revision": "7faea510d87e517b814207b745380ca2c9c438a4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 9,
+    "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 23096,
-    "x": 53,
-    "y": 5
+    "turn": 23193,
+    "x": 47,
+    "y": 13
   },
   "stats": {
     "hp": 128,
@@ -2084,7 +2084,8 @@
     "Minetown #terrain known-map-only T22995 shows only up66,3, no visible down; source 3.6.7 dat/mines.des minetn-3 generates one random ordinary down room and two other ordinary rooms outside fixed town. Prior west/north perimeter repeated searches T10452–10657 and T12820–12915 negative, known east exterior room73..76 y12–14 and corridor dead ends. Do not repeat blind perimeter loop. Current outside fixed town x57,4, full128 HP and confirmed invis/very fast/PR/FR/escape. Plan G6 legitimate horizontal pickaxe tunnel in exterior rock y3 north of town, no destruction of town walls/doors/shop, no attacks on watch/peaceful, stop if non-diggable/watch warning/new monster. Seek previously unseen ordinary rooms and actual stairs, not infer hidden state.",
     "Minetown T23009–42: planned exterior dig CANCELLED because actual direction prompt excluded north and revealed already existing # north at57,3. No digging performed; Excal/bow restored and pickaxe bagged. Followed previously unseen dark north corridor y3 x57→16, normal verified adjacent tiles, newly visible NW lit room x7..16 y3–5 with actual native down15,4. No need random digging or re-search. G3 full128 HP, H2/I teleport, food, PR/FR/invis/speed, verified stairs. Native first arrival lower Mines D8 up11,17, adjacent trap10,17 avoid. /O confirms stethoscope x8,13 (coordinate displayed <9,12>), useful but not yet picked. Unknown full map.",
     "Mines D8 first survey T23042–60: native up11,17, trap10,17 avoided; K stethoscope x8,13 picked. Route8,13→19,12→23,8→28,9→30,7→32,5 new native down. C-ration consumed safely on Hungry T23051, normal. Peaceful G/h exact verified and avoided, no damage. Native D9 up20,18 first observed. D8 partial unexplored other regions; return route known.",
-    "Mines D9 route T23060–96 up20,18 via33,19 diagonal to34,20 →42,20→42,16 diagonal41,15→40,10→42,6→42,4 anti-magic trap (Pw19→8, no HP damage; avoid where possible, unavoidable narrow passage)→44,3 spare speed boots left→49,4→54,8→53,5. L five candles picked, no current monsters; lower E branch south x54 and east x66 unexplored; preserve route."
+    "Mines D9 route T23060–96 up20,18 via33,19 diagonal to34,20 →42,20→42,16 diagonal41,15→40,10→42,6→42,4 anti-magic trap (Pw19→8, no HP damage; avoid where possible, unavoidable narrow passage)→44,3 spare speed boots left→49,4→54,8→53,5. L five candles picked, no current monsters; lower E branch south x54 and east x66 unexplored; preserve route.",
+    "D9 T23096–23193: east branch via65,5→66,4→73,7→73,10 terminates in SE with teleport trap74,9 avoided; south fork x53 goes to southeast room, no down. Returned to 42,3; known anti-magic trap42,4 unavoidable on narrow return caused Pw15→8, no HP harm. At x41,8 warning1 identified hostile dog, controlled combat at41,12 killed in two observed Excal hits, no damage. West via42,20→34,20→33,20 skirted violet fungus without attacking, no damage; 23,13→18,11→21,10→24,7 avoided falling rock trap20,9; actual native down24,5. Verified G and h peacefully avoided; Y at27,10 identity unknown (not currently visible), withdrew north away without combat. D10 native up47,13 confirmed after descent, only visible peaceful gnome49,13; dark locally 1-square visibility. Saved exact native Shift+s confirmation and returned to logged-in Ensslin menu r Resume last save nh367-hdf."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2171,7 +2172,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "Explore east corridor and south branch, look for native down, relevant tools. Avoid unnecessary fights.",
+  "next_action": "Resume only existing nh367-hdf save; reverify account, version, D10 position and status. Dark Mines: one step into observed floor, stethoscope can reveal legitimate adjacent terrain/monsters; no lamp. Locate Mines End; maintain G3 survival and avoid unknown traps, gaze threat, passive melee; keep 5 candles.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5941,6 +5942,12 @@
       "observed_at": "2026-12-29T17:22:27.425Z",
       "turn": 23096,
       "summary": "L 5 candles acquired. HP128/128 AC−7 Pw10/19; antimagical drain at42,4, no HP damage. Current53,5."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T17:27:49.703Z",
+      "turn": 23193,
+      "summary": "D10 first arrival up47,13, HP128/128 AC−7 Pw10/19 XL11 normal, St18/06. Peaceful gnome49,13. Native save confirmed by Hardfought EU menu logged in Ensslin, r Resume last save nh367-hdf."
     }
   ],
   "model_metadata": {
