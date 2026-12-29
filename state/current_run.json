@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2507,
+  "sequence": 2508,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T09:38:44.135Z",
-  "checkpointed_at": "2026-12-29T09:38:44.135Z",
-  "base_revision": "01508ed16d7465a9cda733408186084d8cda9689",
+  "observed_at": "2026-12-29T09:43:04.414Z",
+  "checkpointed_at": "2026-12-29T09:43:04.414Z",
+  "base_revision": "fd289e1cad860b9524319cc7c8139771fe109cc4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Sokoban",
-    "dungeon_level": 6,
+    "branch": "Dungeons of Doom",
+    "dungeon_level": 7,
     "max_dungeon_level": 20,
-    "turn": 19322,
-    "x": 38,
-    "y": 12
+    "turn": 19343,
+    "x": 11,
+    "y": 17
   },
   "stats": {
     "hp": 127,
@@ -33,7 +33,7 @@
     "xl": 11,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 1880,
+    "gold": 2102,
     "wisdom": 13,
     "strength": 18,
     "dexterity": 15,
@@ -1077,7 +1077,7 @@
     {
       "letter": "g",
       "identity": "shuriken",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "quivered",
       "notes": "D5 actual retrieval T19294–19312, verified individual pickups; two arrow items may be distinct enchantment stacks, inventory recheck before use."
@@ -1085,9 +1085,9 @@
     {
       "letter": "i",
       "identity": "arrows",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried",
+      "wear": "quivered",
       "notes": "Actual inventory T19312 exact 2 uncursed arrows, one stack."
     },
     {
@@ -1096,7 +1096,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D5 actual retrieval T19294–19312, verified individual pickups; two arrow items may be distinct enchantment stacks, inventory recheck before use."
+      "notes": "T19341 exact recovered l uncursed knife after ranged gray ooze fight. One arrow i quivered, shuriken and second arrow not recovered."
     }
   ],
   "identified_items": [
@@ -1504,7 +1504,8 @@
     "Sokoban D3 final level layout likely 4b based on visible 18 holes across northern corridor; x32,y19 down. Warning2 in puzzle room near right edge x37? y13, inspect current map and identify; not safe to assume boulder shown or threat identity. Need source and verified solver, avoid zoo until prepared.",
     "Sokoban 4b map source https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/dat/sokoban.des soko1-2; actual map matches https://nethackwiki.com/wiki/Sokoban_Level_4b. 18 holes x31..48,y5. 14/973 simulated plan actions completed, first T and R repositioned; O first up push, player x38,13. Second warning2 x35,5 over hole (possibly mimic); never step into hole or push toward it while threat unknown. Current remaining plan lowercase walk uppercase push l/r/u/d: UlULLLdllLLDuUdrUlllUluurDrrUUUluRddddDDrddlUUUUUUUluRRlddddddllURdrUUUUUluRRRllddddldlluRRdrUUUUluRRRRlllddddddrdrrrurrrdrddldldddllluuulllUUUUUUUUUluRRRRRllllddddddddddlluRdrUUUUUUUUUluRRRRRRllllldddddddddlluRdrUUUUUUUUluRRRRRRRllllllddddddddlUUUluRdrUUUUluRRRRRRRRlllllllddddlddddlUUUluRRdrUUUUluRRRRRRRRRllllllllddddddrdrrruulDrdLLLdlUUUUUUUluRRRRRRRRRRlllllllllddddddrdrrrurrrdDlUruLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRllllllllllddddddddddrrrdddrrruuuUUUruLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRlllllllllllddddddrdrrrurrrdrddLdlUUUruLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRRllllllllllllddddddrdrrrurruuRDDDrdLdlUUruLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRRRlllllllllllllddddddrdrrrurrruuurrddLLulDrdLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRRRRllllllllllllllddddddrdrrrurrruuurDrdLLulDrdLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRRRRRlllllllllllllllddddrDDlddddrrrdddrrruuuuuuullldlLdlUUUUUUUluRRRRRRRRRRRRRRRRRllllllllllllllllddddddddddrUUddrrdddrrruuuuuuullldlLdlUUUUUUUluRRRRRRRRRRRRRRRRRR. Evaluate real observed board before every push; no actions near unknown glyph without gate.",
     "Sokoban D3 4b 169/973 plan actions complete; all holes x31–34 filled, x35–48 remain. Boulder N x34,5; player x33,5. Mimic x35,5 remaining first hole confirmed; need kill via ranged through boulder, never step into unfilled hole. Five quarterstaves x33,12 observed; use as replacement ranged ammo, consider temporary pickaxe stash to avoid burden then recover. More food at x31,5/30,6 and other tiles, ring at x36,9, wand x50,5. Tame housecat in puzzle, verify identity before swapping, never push onto or attack it. After blocked push use whistle and visible safer position, no blind repetition. Remaining verified base solution: RllllddddddddddlluRdrUUUUUUUUUluRRRRRRllllldddddddddlluRdrUUUUUUUUluRRRRRRRllllllddddddddlUUUluRdrUUUUluRRRRRRRRlllllllddddlddddlUUUluRRdrUUUUluRRRRRRRRRllllllllddddddrdrrruulDrdLLLdlUUUUUUUluRRRRRRRRRRlllllllllddddddrdrrrurrrdDlUruLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRllllllllllddddddddddrrrdddrrruuuUUUruLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRlllllllllllddddddrdrrrurrrdrddLdlUUUruLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRRllllllllllllddddddrdrrrurruuRDDDrdLdlUUruLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRRRlllllllllllllddddddrdrrrurrruuurrddLLulDrdLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRRRRllllllllllllllddddddrdrrrurrruuurDrdLLulDrdLLLulDrdLLLdlUUUUUUUluRRRRRRRRRRRRRRRRlllllllllllllllddddrDDlddddrrrdddrrruuuuuuullldlLdlUUUUUUUluRRRRRRRRRRRRRRRRRllllllllllllllllddddddddddrUUddrrdddrrruuuuuuullldlLdlUUUUUUUluRRRRRRRRRRRRRRRRRR.",
-    "D3 4b still 169/973 planned inputs, four filled holes, N boulder x34,5; second giant mimic x35,5 still warning2 after ranged hits; current x33,12 natively saved. All five staves used, spare helmet thrown and miss. Pickaxe restored. No confirmed ammo, don't throw critical kit. Source hack.c moverock: corporeal monster on hole blocks pushes and filling hole buries objects. Next seek sufficient inexpensive ranged stock from known D5 arrows or earlier cached arrows/bow in Mines D4, or verified alternative control (wand teleport on monster if found). Before leaving level verify cat adjacency/follow and safe route. Ring x36,9 and wand x50,5 unacquired. No ascension/death."
+    "D3 4b still 169/973 planned inputs, four filled holes, N boulder x34,5; second giant mimic x35,5 still warning2 after ranged hits; current x33,12 natively saved. All five staves used, spare helmet thrown and miss. Pickaxe restored. No confirmed ammo, don't throw critical kit. Source hack.c moverock: corporeal monster on hole blocks pushes and filling hole buries objects. Next seek sufficient inexpensive ranged stock from known D5 arrows or earlier cached arrows/bow in Mines D4, or verified alternative control (wand teleport on monster if found). Before leaving level verify cat adjacency/follow and safe route. Ring x36,9 and wand x50,5 unacquired. No ascension/death.",
+    "D3 final Sokoban puzzle held at index169, D3→D4→D5→D6→DoD D7 return traversed T19264–19343, no unresolved immediate threats; D5 jaguar killed, D6 leprechaun and gray ooze killed, stationary spotted jelly x43,13 left. No pet verified; whistle at D3 no visible response. Projectile reserve now knife + one arrow."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1587,7 +1588,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "D6 solved puzzle lower loop to down38,10, inspect actual warnings and identities; then main D7 route toward known Mines stash.",
+  "next_action": "Return to D6 main via D7 verified corridor from south room to up13,7. Seek substantial previous cache / new ranged resource; no repeat of thin projectiles on giant mimic.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4595,6 +4596,12 @@
       "observed_at": "2026-12-29T09:38:44.135Z",
       "turn": 19322,
       "summary": "D5 inventory T19312 confirms 2 uncursed arrows (i), one quivered shuriken (g), knife l; native down29,7→D6 up38,12. Full HP, three warning1 behind surrounding walls, no immediate hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T09:43:04.414Z",
+      "turn": 19343,
+      "summary": "D6 lower loop: leprechaun blocked x38,16, hit and stole1469 gold then no-local-teleport prevented escape; two subsequent blows killed, recovered1691 gold, net +222, min126HP. Spotted jelly bypassed without attack. Gray ooze x39,9 source speed1 rust bite 2d8, four ranged hits and one Excal strike killed, no damage/AC change; recovered knife and one arrow, other arrow & shuriken not recovered. Native down38,10→DoD D7 Sokoban up11,17, full HP, no visible threat."
     }
   ],
   "model_metadata": {
