@@ -1,0 +1,13 @@
+# Attempt 26 candidate lessons T24387–25072 (NetHack 3.6.7-1)
+
+Evidence: checkpoints 2682–2703, native save and verified CI. Prior status D23 T24387. Highest actual D24. No Ascension, death or Medusa sighting. D24 level teleport at 67,4 sent hero to D9; survived and recovered D24 T25010. All three thrown weapons R/o/d recovered T25030–31; fully healthy end T25072.
+
+## Candidate controls (not authorized changes to main)
+- G1/G3: Explicit coordinate masks for all previously triggered traps even when no ^ is displayed (D24 level teleport 67,4 and arrow 69,7, D22 rust 62,15 / 61,14). Never infer absence from object glyph. Store coordinate conventions and verify after screen width/pagination changes. In unknown rooms, bound searching and consider safer known route; no blind kiting onto unexplored squares.
+- G2/G5: D18 hill giant blocking single passage killed in three individually checked Excalibur blows (4 HP loss). Giant corpse consumption took many turns; interruption by fire bolt caused wooden shield burn despite full fire resistance. Avoid long corpse meals in exposed corridors even if no visible monster; use portable rations or wait for confirmed refuge. AC−5→−4, no HP damage. D19 warning1 became light explosion; Hallu cured immediately by horn. Do not equate warning1 with harmlessness.
+- G2: D22 owlbear (source 3.6.7 monst.c: speed12, 1d6+1d6+2d8 hug) necessary single-passage combat at full HP, two sword hits, 1 HP loss, no grab. D23 gargoyle bypass via northern corridor cost 7 HP, no further strikes or status, full restoration after retreat. Use speed advantage for avoidance, not a guarantee of immunity.
+- G4: D20 altar checked W/O/P uncursed; W +0 dented pot replaced very rusty +1 orc helm at unchanged AC−4, old helm dropped. Unknown ring retained without blind wear. Oil lamp off until entering dark south room, then on and off verified.
+- G3: BFS treats open-door glyphs |/- conservatively; may produce a long loop instead of direct route. Compare expected path length and explicit known doorway crossings (D20 x8,8, D22 x61,13); step through observed door separately. D23 shortcut 49,6→43,5→43,4→42,3→29,3 shortens long eastern loop. D24 new secret door68,8 leads to south fountain room and loops through x56,18→49,17 to up room. No down in that explored area. Next focus western unexplored half from north room; bounded search, then justified controlled dig with sword available and warning avoidance.
+- G0/G8: Every checkpoint exact previous blob/predecessor, read-back and successful CI. Native save confirmed on same account nh367-hdf. No tool-driven unverified actions. All 11 checkpoints 2693–2703 validated; no parallel owner.
+
+Permanent candidate only; main control revision unchanged. Current_run.json authoritative.
