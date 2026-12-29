@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2391,
+  "sequence": 2392,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T00:35:22.197Z",
-  "checkpointed_at": "2026-12-29T00:35:22.197Z",
-  "base_revision": "e5e5e8576d5495ac1494921a011c0a6c3e086479",
+  "observed_at": "2026-12-29T00:39:39.053Z",
+  "checkpointed_at": "2026-12-29T00:39:39.053Z",
+  "base_revision": "8eab85121ca6122530751ba52eb6d0412770f8f9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -17,12 +17,12 @@
     "gender": "female"
   },
   "position": {
-    "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
+    "branch": "Gnomish Mines",
+    "dungeon_level": 4,
     "max_dungeon_level": 10,
-    "turn": 15355,
-    "x": 5,
-    "y": 6
+    "turn": 15428,
+    "x": 53,
+    "y": 14
   },
   "stats": {
     "hp": 94,
@@ -1130,7 +1130,8 @@
     "D6 T15187–15220 native east stair61,4→31,6→15,5→10,10 up, no damage/threat. D5 native down41,7 at T15220, HP94/94 $440 AC−4, stationary acid blob statue4,9 and distant warning42,12 behind wall. Known west south-loop route to up6,11.",
     "D5 T15220–69: east room to35,11; new travel l lit T15225; /M newt33,11 and ghoul33,12 confirmed, other distant warning. Newt killed ranged, ghoul avoided adjacency immediately on ID and killed entirely ranged using i/r and 4 arrows, no damage/paralysis, all weapons reclaimed, one arrow recovered. One grid bug killed, no reward; newt corpse left, no PR. Safe southwest loop via33,13→25,16→24,9→14,6→6,11 avoiding trap5,10. Native D4 down75,6 T15269 exact full HP. Heard counting money D5 but no new verified location, not a basis for risk.",
     "D4 T15269–80: tamed housecat by throwing last tripe; confirmed exact /M tame, swapped safely at 61,7 and proceeded 59,6→59,5→59,4. Whistle z attracted cat to 59,5 adjacent. Native saved T15280 full HP, no status/damage, $440. Next escort west via 49,3→48,4 avoiding boulder→46,6→41,11→23,11 up. Verify cat adjacency before and after stairs, bounded recall, do not claim death if unseen.",
-    "D4 T15280–15355: pet escorted west. Boulder48,3 pushed once west to47,3 T15292 to open pet path via48,3→48,4→46,6; cat followed. Old helm at41,10 picked to clear possible pet avoidance. Cat drifted off after fast corridor travel; one bounded retrace recovered tame x37,12 T15333. Source 3.6.7 dogmove.c dog_goal: pet follows true u.ux/u.uy even if invisible, prefers food/objects, recent whistle encourages approach; apply.c tin whistle wakes nearby. Improved escort kept <=1 tile before moving, single safe searches while distance>=2, stopped if unseen. T15354 exact /M tame housecat23,12 while on D4 up23,11; < native D3 down5,6 T15355, exact /M tame housecat6,7 verified. No injuries or hunger changes."
+    "D4 T15280–15355: pet escorted west. Boulder48,3 pushed once west to47,3 T15292 to open pet path via48,3→48,4→46,6; cat followed. Old helm at41,10 picked to clear possible pet avoidance. Cat drifted off after fast corridor travel; one bounded retrace recovered tame x37,12 T15333. Source 3.6.7 dogmove.c dog_goal: pet follows true u.ux/u.uy even if invisible, prefers food/objects, recent whistle encourages approach; apply.c tin whistle wakes nearby. Improved escort kept <=1 tile before moving, single safe searches while distance>=2, stopped if unseen. T15354 exact /M tame housecat23,12 while on D4 up23,11; < native D3 down5,6 T15355, exact /M tame housecat6,7 verified. No injuries or hunger changes.",
+    "D3 T15355–15428: confirmed tame cat followed from D4. Escort to north corridor using 7,6→8,6 open→13,6→novel safer east north room route18,6→29,5→30,5 open→34,9→45,10→46,10 open→58,11→59,12→66,13. Three actual /M peaceful dwarves, no hero attacks. Cat repeatedly chose to attack peaceful dwarves despite whistle, dwarf retaliated with pick-axe, no confirmed pet death. Last seen tame at22,5 T15403. Bounded whistles and retreat did not end combat, pet did not visibly follow to Mines. Do not retrace without new control (leash/magic whistle), pet last D3 north room, death unknown. Arrival Mines D4 native up53,14 HP94/94 AC−4, $440 normal hunger, no monster glyph shown."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1199,7 +1200,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Escort pet on D3 known north shortcut via9,6→12,6→15,9→17,10→33,10→east central route→Mines down66,13; check exact actual map and threats. BUC helm only if conveniently safe.",
+  "next_action": "Navigate known Mines D4 to down47,13 via52,13 tight diagonal; use controlled weight shuttle if necessary, skip repeat dead-end routes. Continue Minetown supply, prioritizing food, lights, legitimate mobility, real PR and pet-control equipment. Cat last confirmed D3, no confirmed death.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3511,6 +3512,12 @@
       "observed_at": "2026-12-29T00:35:22.197Z",
       "turn": 15355,
       "summary": "D3 arrival full HP94, AC−4, $440, XL8, cat followed verified /M tame <7,6>. After restore number_pad reset to 1; help menu (no game turn) stopped, O→number_pad 0 explicitly verified before movement."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T00:39:39.053Z",
+      "turn": 15428,
+      "summary": "D3 down66,13 verified, final whistle no cat visible, <pet preservation exception: cat independently fighting peaceful dwarves, not direct intervention>, Mines D4 native up53,14 actual T15428 full HP and no immediate threat."
     }
   ],
   "model_metadata": {
