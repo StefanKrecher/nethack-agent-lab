@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2556,
+  "sequence": 2557,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T12:55:58.838Z",
-  "checkpointed_at": "2026-12-29T12:55:58.838Z",
-  "base_revision": "38faa327021067dbf5d89b6c6ac50f2593674e64",
+  "status": "paused",
+  "observed_at": "2026-12-29T12:57:31.917Z",
+  "checkpointed_at": "2026-12-29T12:57:31.917Z",
+  "base_revision": "4b0898bd854ded09feb4ccd6c98c8e3fce7bf903",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 7,
     "max_dungeon_level": 20,
-    "turn": 20931,
+    "turn": 20932,
     "x": 37,
     "y": 9
   },
@@ -29,11 +29,11 @@
     "hp_max": 127,
     "power": 19,
     "power_max": 19,
-    "ac": -5,
+    "ac": -7,
     "xl": 11,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 4404,
+    "gold": 4,
     "wisdom": 13,
     "strength": 18,
     "dexterity": 15,
@@ -56,7 +56,8 @@
     "Excalibur wielded: drain resistance and extrinsic automatic searching, +rnd(5) to-hit and +rnd(10) damage, source NetHack-3.6.7_Released include/artilist.h/src/artifact.c and detect.c, direct T16419 inventory.",
     "Emergency delayed-petrification countermeasure now carried v lizard corpse, exact T17425. 3.6.7_Released src/eat.c nonrotting_corpse and PM_LIZARD case fix_petrification. No instant stone resistance; do not fight c or Medusa casually.",
     "T17965+ exact uncursed +0 cloak of protection m worn, AC −3→−5, 3.6.7_Released src/objects.c PROTECTION, base AC3 and MC3; magic cancellation does NOT grant magic resistance or reflection. Ring invisibility restored right hand, C very fast restored T17973. All key gear confirmed.",
-    "F water walking boots available carried, identified T18179, uncursed +0. Not worn during routine movement; switch only safely on dry land; no gaze protection, can still be drowned/curse or lose boots. No MR/reflection."
+    "F water walking boots available carried, identified T18179, uncursed +0. Not worn during routine movement; switch only safely on dry land; no gaze protection, can still be drowned/curse or lose boots. No MR/reflection.",
+    "T20932 first verified intrinsic divine protection from lawful Tyr priest, +2 (AC−5 to −7) with equipment unchanged. Exact donation4400 and 'Thou hast been rewarded for thy devotion.' Source NetHack-3.6.7_Released src/priest.c: range XL*400<=offer<XL*600, initial magnitude rn1(3,2) (2–4); actual +2. Does not confer MR or reflection."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -1690,7 +1691,8 @@
     "Mines D5 T20765–98: traversed exact known east-west loop avoiding 70,12 trap and65,14 constriction. Three peaceful G confirmed (two gnomes and lord), no attacks. Native D6 arrival13,19 full HP127, no visible threat. Gold4210 normal hunger, AC−5.",
     "Mines D6 T20798–851: tight diagonal15,13→16,12 rejected weight at T20803. G6 chose permanent horizontal dig16,13 using uncursed p removed from t; exact opening at T20807, Excalibur re-equipped T20808, crossed16,13→16,12 without armor drop or injury. Bow restored alternate and p returned to t. Known corridor east, exact peaceful hobbits and gnome avoided, short in-game waits only for blocked passage. K candle consumed T20829, no other verified external light. Stationary warning1 x68,9 avoided by distance ≥2 via66,10→67,11→68,12. Avoided trap72,16. Native Minetown D7 arrival x66,3; warning1 x64,4 behind wall and stale I52,8. HP127/127, AC−5, gold4210 normal hunger. No damage.",
     "Minetown D7 T20851–891: warning became soldier ant66,5; retreated to upstairs. Spear and arrow hit, another arrow missed, then two individually verified Excalibur blows killed ant T20856, minimum HP124 and fully recovered; exact spear+both arrows recovered; fresh corpse consumed T20861, explicit immunity to poison. j GARVEN DEH acquired. At east town entrance hostile dog and giant bat identified via /M; isolated dog with R throw+1 swing then giant bat 2 swings, no damage, spear recovered. Evaded large cat via north route 55,6→54,5→39,5→39,9→38,9 open door→37,9→37,8→36,8 Tyr sanctuary. Priest greeted and peaceful. Swirly potion BUC blessed and j uncursed exact drops and pickups. Gold4210, no donation yet. Verified official 3.6.7 priest.c donation range 400*XL<=offer<600*XL for intrinsic protection; first grant 2–4 magnitude absent existing intrinsic; for XL11 at least4400. Need +190 gold and evaluate current intrinsic before donating.",
-    "T20891–931 Minetown: legitimate general-store trade at36,15, ring w removed only before entering, restored outside T20915. f duplicate balsa sold56, O empty cancellation0:0 sold100, j unidentified GARVEN DEH sold38, exact cash4210→4404; all critical gear retained, no debt. Source 3.6.7 shk.c set_cost and objects.c verify discount on unidentified goods; 38 corresponds base100, balsa56 base150. Killed identified hostile large cat at33,15 with spear +2 Excalibur blows, no damage, spear recovered. Returned lawful Tyr temple x37,9 HP127/127. Priest position observed adjacent36,8 on entry; recheck exact identity before chat. No donation yet."
+    "T20891–931 Minetown: legitimate general-store trade at36,15, ring w removed only before entering, restored outside T20915. f duplicate balsa sold56, O empty cancellation0:0 sold100, j unidentified GARVEN DEH sold38, exact cash4210→4404; all critical gear retained, no debt. Source 3.6.7 shk.c set_cost and objects.c verify discount on unidentified goods; 38 corresponds base100, balsa56 base150. Killed identified hostile large cat at33,15 with spear +2 Excalibur blows, no damage, spear recovered. Returned lawful Tyr temple x37,9 HP127/127. Priest position observed adjacent36,8 on entry; recheck exact identity before chat. No donation yet.",
+    "T20932 at Minetown Tyr temple x37,9: /M exact peaceful priest of Tyr x36,8, #chat y, exact typed 4400 and confirmed reward line. AC−5→−7, gold4404→4, HP127/127. Native saved via S, exact confirmation y, EU launcher logged Ensslin and r) Resume last save [nh367-hdf] verified at handoff. No new run or user pause."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1773,7 +1775,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Verify exact priest direction and co-alignment; #chat then exact donation prompt, 4400 gold gives first intrinsic protection at XL11 if not previously granted. Verify reward line and resulting AC/cash.",
+  "next_action": "Resume exact Minetown D7 x37,9 T20932 HP127/127 AC−7, gold4; restore number_pad=0 before directional actions. Next seek safe food/light and priority item identification, replenish gold naturally. No MR/reflection; do not enter Medusa/Castle without validated defenses and route. D6 widening x16,13 and D4 x52,14 support no-shuttle return.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5075,6 +5077,12 @@
       "observed_at": "2026-12-29T12:55:58.838Z",
       "turn": 20931,
       "summary": "At Minetown lawful sanctuary x37,9 T20931, HP127/127 AC−5 XL11 gold4404 normal hunger, invis ring restored, no debts, no current active threats in room."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T12:57:31.917Z",
+      "turn": 20932,
+      "summary": "You give the priest of Tyr 4400 zorkmids. 'Thou hast been rewarded for thy devotion.' Same armor, status AC−7 (was−5), gold4, HP127/127 XL11. Native save and same account/variant resume verified."
     }
   ],
   "model_metadata": {
