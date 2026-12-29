@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2573,
+  "sequence": 2574,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T13:40:36.034Z",
-  "checkpointed_at": "2026-12-29T13:40:36.034Z",
-  "base_revision": "713b1e2b2518a9674ea37f5499258312f5c3d472",
+  "observed_at": "2026-12-29T13:44:01.363Z",
+  "checkpointed_at": "2026-12-29T13:44:01.363Z",
+  "base_revision": "3267130675bb344359cd7cedab7eb161f18f9300",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 12,
+    "dungeon_level": 13,
     "max_dungeon_level": 20,
-    "turn": 21372,
-    "x": 61,
+    "turn": 21426,
+    "x": 8,
     "y": 16
   },
   "stats": {
@@ -57,7 +57,8 @@
     "Emergency delayed-petrification countermeasure now carried v lizard corpse, exact T17425. 3.6.7_Released src/eat.c nonrotting_corpse and PM_LIZARD case fix_petrification. No instant stone resistance; do not fight c or Medusa casually.",
     "T17965+ exact uncursed +0 cloak of protection m worn, AC −3→−5, 3.6.7_Released src/objects.c PROTECTION, base AC3 and MC3; magic cancellation does NOT grant magic resistance or reflection. Ring invisibility restored right hand, C very fast restored T17973. All key gear confirmed.",
     "F water walking boots available carried, identified T18179, uncursed +0. Not worn during routine movement; switch only safely on dry land; no gaze protection, can still be drowned/curse or lose boots. No MR/reflection.",
-    "T20932 first verified intrinsic divine protection from lawful Tyr priest, +2 (AC−5 to −7) with equipment unchanged. Exact donation4400 and 'Thou hast been rewarded for thy devotion.' Source NetHack-3.6.7_Released src/priest.c: range XL*400<=offer<XL*600, initial magnitude rn1(3,2) (2–4); actual +2. Does not confer MR or reflection."
+    "T20932 first verified intrinsic divine protection from lawful Tyr priest, +2 (AC−5 to −7) with equipment unchanged. Exact donation4400 and 'Thou hast been rewarded for thy devotion.' Source NetHack-3.6.7_Released src/priest.c: range XL*400<=offer<XL*600, initial magnitude rn1(3,2) (2–4); actual +2. Does not confer MR or reflection.",
+    "T21373 blessed food detection gave exact 'Your nose starts to tingle and you smell food'; source detect.c u.uedibility=1 one-use warning of dangerous food, not resistance or guarantee of safety. No risky food consumed since."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -960,8 +961,8 @@
       "identity": "scroll of food detection",
       "quantity": 0,
       "buc": "blessed",
-      "wear": "inside carried uncursed bag of holding t",
-      "notes": "D16 x16,15 T17430 exact pickup and known ID; use when food scarce, BUC check if convenient. Exact altar BUC and same-letter retrieval T18164: blessed. T20654 exact insertion into carried t uncursed bag, verified in later inventory t contains9; retained inside bag, not lost; former external letter D may be reassigned."
+      "wear": "consumed",
+      "notes": "D16 x16,15 T17430 exact pickup and known ID; use when food scarce, BUC check if convenient. Exact altar BUC and same-letter retrieval T18164: blessed. T20654 exact insertion into carried t uncursed bag, verified in later inventory t contains9; retained inside bag, not lost; former external letter D may be reassigned. T21373 withdrew exact D blessed food detection from bag and read. Detection map food x26,16 old corpse & x2,17 ration; exact 'Your nose starts to tingle and you smell food' gives one-use edibility warning, source 3.6.7 detect.c food_detect sets u.uedibility=1. Bag now 8 safe items."
     },
     {
       "letter": "F",
@@ -1224,8 +1225,8 @@
       "identity": "bag of holding (Sokoban prize; displayed as a bag)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried, uncursed, contains 9 safe items",
-      "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses."
+      "wear": "carried, uncursed, contains 8 safe items",
+      "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses. T21373 removed and consumed D blessed food detection, remaining 8 safe items by conservation."
     },
     {
       "letter": "B",
@@ -1266,6 +1267,14 @@
       "buc": "unknown",
       "wear": "carried outside bag",
       "notes": "Actual D8 x45,11 pickup T21290, same appearance as known duplicate A, 3.6.7 pricing source prior base150 and engraving no special effect. Charges and BUC unknown. Never insert into t."
+    },
+    {
+      "letter": "g",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D12 x2,17 food detection pinpointed, actual pickup T21422; safe noncorpse nutrition. Web trap on tile escaped intact T21422–23."
     }
   ],
   "identified_items": [
@@ -1722,7 +1731,8 @@
     "Main D8 T21302–19: warning2 x66,13 became apparent boulder '0' as moved into view; G2 avoided pushing or blind melee. From66,11 safe distance2, elven spear at glyph revealed exact small mimic, 6 bow-fired arrows all hit. Source 3.6.7 monst.c small mimic base7 speed3 claw AD_PHYS3d4, no sticky attack (large/giant distinct). Switched Excalibur, one isolated hit killed wounded mimic T21313, HP127. One surviving arrow + spear recovered, five arrows unrecovered/broken, G1. Nymph avoided, D8 hole76,15 excluded. Native D9 up61,5, normal hunger gold4 AC−7; distant b37,5 unknown.",
     "Main D9 T21319–34: safe known route61,5→52,6→57,8→62,9–11→60,13–15. Distant b37,5 not approached, no damage/threat. Native D10 up45,14, warning1 x41,7 and s44,4 distant. Known down42,4 and trap50,14, other trap56,4. Gold vault mapped south(x64–66,y18–19); prior access not assumed, no risk for optional loot.",
     "Main D10 T21334–55: existing dug route45,14→37,13→36,8→36,6, Hungry T21344 consumed one uncursed royal jelly (L1 remaining), exact St18/01. Warning1 x40–41,6 stayed behind rock, no damage. Farlook earlier cave spider statue44,4 not attacked, /M did not show it. Safely sidestepped to45,4 and picked 21 gold, $4→25, returned42,4 native down. D11 up47,18 HP127 AC−7, gold25, St18/01 normal hunger. C69,8 distant unknown actual.",
-    "Main D11 T21355–72: native up47,18→45,11→45,10 open door→45,9 main dark room; peaceful dwarf exact /M, bypassed north/east, no danger. Down63,7 (fountain64,7 unused), C69,8 not approached. Native D12 up61,16, HP127/127 AC−7 St18/01 gold25 normal hunger, no visible threat."
+    "Main D11 T21355–72: native up47,18→45,11→45,10 open door→45,9 main dark room; peaceful dwarf exact /M, bypassed north/east, no danger. Down63,7 (fountain64,7 unused), C69,8 not approached. Native D12 up61,16, HP127/127 AC−7 St18/01 gold25 normal hunger, no visible threat.",
+    "Main D12 T21372–426: blessed D food detection retrieved from t and consumed; two points x26,16 old corpse, x2,17 actual ration. Edibility sense acquired. Route through prior digs53,12→49,9→47,6→36,4→32,11→31,14→30,14 and west, avoided court cluster warning1/2 and nymph x56,5. Apparent gold52,12 in rock inaccessible by direct step, left; no risk. Old cockatrice corpse25,14 and other corpse26,16 avoided. Food at2,17 reached from4,17, entered previously unknown web trap, exact g ration pickup; one attempted move disentangled, then left web. HP127 throughout, no ongoing trapped status. Native D13 up8,16 T21426, Norn pleading. No visible hostiles; quest access minimum XL14, current XL11."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1805,7 +1815,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "D12 follow known route to down6,17, avoid old cockatrice exposure and any rust traps; obtain safe gold/food as available. Consider blessed food detection for durable edibility and food map.",
+  "next_action": "D13 known north up corridor from10,15 to down9,6; verify actual portal and bypass quest until XL14. Preserve food and prioritize genuine MR/reflection; no dangerous optional combat.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5209,6 +5219,12 @@
       "observed_at": "2026-12-29T13:40:36.034Z",
       "turn": 21372,
       "summary": "DoD D12 x61,16 full HP127 AC−7 gold25 St18/01 normal hunger."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T13:44:01.363Z",
+      "turn": 21426,
+      "summary": "DoD D13 x8,16 T21426 HP127/127 AC−7 gold25 normal hunger St18/01; food ration g and L1 available, bag t eight items. Edibility acquired; web x2,17 escaped."
     }
   ],
   "model_metadata": {
