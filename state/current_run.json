@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2432,
+  "sequence": 2433,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T03:53:38.831Z",
-  "checkpointed_at": "2026-12-29T03:53:38.831Z",
-  "base_revision": "ea56958428f8ed0137391366b4177fc581087fa7",
+  "observed_at": "2026-12-29T03:55:06.175Z",
+  "checkpointed_at": "2026-12-29T03:55:06.175Z",
+  "base_revision": "a23d3c38ed352830d864a9fff9436b882aa1c9df",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 16562,
-    "x": 23,
+    "turn": 16598,
+    "x": 6,
     "y": 11
   },
   "stats": {
@@ -1212,7 +1212,8 @@
     "D5 T16442–84: safe west route, tight diagonal32,8→33,7 rejected weight with no turn, did not dearmor; south loop via35,10→33,12→29,13→26,16→17,15→23,11. T16467 Excalibur automatic search revealed NEW hidden passage22,10 without manual search, directly validates capability. Continued via24,9→14,6→10,11→6,11→5,11 neutral Odin altar. No prayer/sacrifice. Multi-drop f,o,d,n and recovered exactly with verified pickup menu: all four uncursed, no other pickups; D5 cursed faded pall left. Native up6,11→D4 down75,6 T16484 full105/105, normal, no hostile display. m candle last confirmed lit T16483. D3 earlier dwarf/cat site check next.",
     "D4 T16484–16522 known east corridor→59,6→55,5→49,3→48,4→46,6→41,11→32,13→23,11 up. Human wererat64,7 exact /M, killed with one blessed dagger from68,7 T16490, recovered at64,7; corpse left, no bite/lycanthropy/damage. D3 native down5,6 T16522 full105/105. /O confirms dwarvish cloak at actual21,6 (may cover pile, not yet inspected), numerous rocks/boulders and empty large box70,13; no visible pickaxe on top. Check former cat/dwarf site and contents safely, do not attack peaceful. No new damage or gear loss.",
     "D3 T16522–31: north room reached along y6 and north side to21,6. Actual /M confirmed tame housecat still alive, peaceful dwarf(s) fighting cat autonomously, yellow light in southern room. No hero attack on peaceful or cat. At21,6 old dwarvish cloak pile contained iron shoes and PICK-AXE; selected only pick-axe, exact pickup 'p - a pick-axe.' T16531. No burden/status/damage. Yellow light currently16,6, dwarves18,6/17,7, tame cat19,6, all dynamic. Brief environment detach; reattached, exact controls/current checkpoint/CI verified and same terminal state T16531 reconciled. This is the concrete capability sought for D10. BUC unknown; test at altar prior to using. Return via D3 down5,6 to D4/D5; D5 neutral altar known5,11, avoid trap5,10. Do not aggress peaceful or use unknown BUC digging tool.",
-    "D3 T16531–62: took confirmed pick-axe to known chaotic Loki altar20,15 via north-room east/south route24,9→23,10→23,11→22,12→19,12→19,13. Brown mold avoided, no peaceful/pet attack. Direct 'A pick-axe lands on the altar', pickup menu b 'an uncursed pick-axe', exact p recovered T16540. No prayer/sacrifice. Yellow light blocked west route; rejected digging toward nearby unknown warning (T16546), returned via17,13→17,12, identified yellow light aligned west. Ranged blessed daggers first1+second2 hit/kill T16551, no blindness, all 3 retrieved at14,12 and13,12. Safe native down5,6→D4 up23,11 T16562 full105/105, normal, no hostile display. This is now a confirmed usable uncursed digging tool plus Excalibur. No actual dig yet."
+    "D3 T16531–62: took confirmed pick-axe to known chaotic Loki altar20,15 via north-room east/south route24,9→23,10→23,11→22,12→19,12→19,13. Brown mold avoided, no peaceful/pet attack. Direct 'A pick-axe lands on the altar', pickup menu b 'an uncursed pick-axe', exact p recovered T16540. No prayer/sacrifice. Yellow light blocked west route; rejected digging toward nearby unknown warning (T16546), returned via17,13→17,12, identified yellow light aligned west. Ranged blessed daggers first1+second2 hit/kill T16551, no blindness, all 3 retrieved at14,12 and13,12. Safe native down5,6→D4 up23,11 T16562 full105/105, normal, no hostile display. This is now a confirmed usable uncursed digging tool plus Excalibur. No actual dig yet.",
+    "D4 T16562–98 reverse known route up23,11→32,13→41,11→48,4→55,6→61,6→64,7 (old wererat corpse left)→75,6 native down. No HP/status damage, D5 arrival up6,11 full105/105, normal, no hostile warning. Pick-axe uncursed carried."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1283,7 +1284,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Return main D4→D5→D6→D7→D8→D9→D10, avoiding unnecessary fights. D10 select a safe western wall toward nearby warning-observed region, use source-verified apply pick-axe direction, monitor each dig occupation and rewind weapon to Excalibur after opening. Prefer lateral safe connection to western area and stairs over falling uncontrolled. If needed, research digging mechanics at exact version 3.6.7 and do not tunnel toward live warning.",
+  "next_action": "D5 known south loop up6,11→down41,7 then D6 Oracle and onward to D10. Prioritize lateral legitimate digging rather than more repeated search. Source 3.6.7 dig.c for application and occupation safety before first dig.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3841,6 +3842,12 @@
       "observed_at": "2026-12-29T03:53:38.831Z",
       "turn": 16562,
       "summary": "D3 chaotic altar direct pickup p uncursed pick-axe T16540. Native D4 up23,11 T16562, HP105/105 normal hunger unencumbered; Excalibur still wielded, l3 recovered; no damage."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T03:55:06.175Z",
+      "turn": 16598,
+      "summary": "D5 native up6,11, T16598, HP105/105, normal, AC−4, $521, no nearby hostile. Both major capabilities intact."
     }
   ],
   "model_metadata": {
