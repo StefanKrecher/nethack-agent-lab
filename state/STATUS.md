@@ -1,3 +1,11 @@
+# Current snapshot (2026-12-29 09:28 UTC)
+
+- Attempt 26 alive, native auto-handoff saved Sokoban D3 x33,12 T19264, HP114/127, Pw19/19, **XL11**, AC−5, gold1880, no hunger or encumbrance/status. Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
+- Fourth and final Sokoban puzzle 4b reached. First giant mimic defeated, second confirmed at x35,5 atop unfilled hole. Four of 18 holes filled; validated 973 action plan at index169. Actual progress currently blocked by second mimic, not by unsolvable layout. Four dagger hits and three quarterstaff hits not enough; two quarterstaff misses and spare helmet miss. No carried projectile stock, expected thrown ammo potentially buried on plugging hole.
+- New ally: tame housecat, exact farlook and safe swaps confirmed. Wand O cancellation (0:4) identified, do not put in bag of holding. Pickaxe recovered after temporary stash. Ochre jelly eliminated with rustproof Excalibur, XL11, acid damage recovering. No MR/reflection yet.
+- Next: replenish expendable ranged weapons via known D5 arrows or earlier cached Mines D4 bow/arrows, or investigate verified control alternatives; avoid further sacrifice of critical equipment. Preserve tame cat, check actual path before moving. Return to x33,5 with adequate ammo and finish puzzle only after mimic clear.
+- CP2502 [commit](https://github.com/StefanKrecher/nethack-agent-lab/commit/3f0ae8d2f6d07b7f81172e5b3255cb6f926bd38e) CI 52491197990 green; lessons updated and green CI. No death/ascension. Next automatic wake resumes existing save.
+
 # Current snapshot (2026-12-29 08:57 UTC)
 
 - Attempt 26 alive, native auto-handoff saved Sokoban D4 x42,15 T19092, HP119/119, Pw18/18, XL10 AC−5, gold1880, no hunger or encumbrance/status. Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
