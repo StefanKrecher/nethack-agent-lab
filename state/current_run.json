@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2641,
+  "sequence": 2642,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T17:54:20.148Z",
-  "checkpointed_at": "2026-12-29T17:54:20.148Z",
-  "base_revision": "05ecd986e1ca47d2dd45ff6bc6b68d375118a654",
+  "status": "paused",
+  "observed_at": "2026-12-29T17:56:59.000Z",
+  "checkpointed_at": "2026-12-29T17:56:59.000Z",
+  "base_revision": "629aa0468c77f7e677e6ca953e2ac9dd124f1c43",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 11,
     "max_dungeon_level": 20,
-    "turn": 23398,
-    "x": 60,
-    "y": 13
+    "turn": 23412,
+    "x": 44,
+    "y": 12
   },
   "stats": {
     "hp": 128,
@@ -1503,11 +1503,11 @@
     },
     {
       "letter": "q",
-      "identity": "lamp (lit; oil vs magic unknown)",
+      "identity": "lamp (unlit; oil vs magic unknown)",
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "T23375 exact lamp pickup D11 x45,13, apply T23382 exact Your lamp is now on. Actual functional light. Do not rub or assume magic until safe BUC/price ID; potential wish source only hypothesis."
+      "notes": "T23375 exact lamp pickup D11 x45,13, apply T23382 exact Your lamp is now on. Actual functional light. Do not rub or assume magic until safe BUC/price ID; potential wish source only hypothesis. T23409 actual Your lamp is now off, after returning to lit room."
     },
     {
       "letter": "r",
@@ -2131,7 +2131,8 @@
     "D10 T23194–23301: single Q candle active. Native up47,13; north via48,8→48,4→57,5→65,4→75,2→75,13→76,18 dead end. Warning1 actual succubus69,9; female same-sex no seduction with SYSOPT_SEDUCE enabled (src/mhitu.c could_seduce), avoid regardless server option. Hostile horse also avoided, no damage. Return57,7 dead, to up area then west via43,13→35,12→33,12→30,12 scroll amnesia left→31,4 dwarf dug small deadend→26,10→17,10→9,9→8,3 dead end; violet gem e x7,7. SW route via11,11→10,13→9,15→5,17. Actual floor pile rock/crossbow/14 poisoned bolts/potion of blindness. Falling rock trap triggered at5,17; hard metal helm reduced damage, HP128 unchanged; selected potion f only. Lower x4,19 still visible frontier. Prior no down found; need continue.",
     "D10 T23301–74: SW tunnel ends15,19; squeaky board7,19 known, safely traversed. Falling rock trap5,17 obscured by pile; BFS wrongly stepped onto it on return, exact nothing falls out, HP unchanged; require coordinate exclude in addition to glyph. Ate s jelly T23321 Hungry→normal, St18/07, two extracted bag T23322. Leather golem at22,10 killed with 3 verified hit actions, HP127 min→128, leather armor left. Orc mummy at44,14 killed in 2 hit actions, HP125 min→128 no adverse effects. South chambers x33 and x44 dead ends. Arrow trap at51,12 under weapon, deliberately bypassed via51,13. Route from up47,13 via49,12→51,13→55,15→57,17→58,19→59,18→61,17→64,17→native down66,18. D11 up44,12 native first arrival T23374, lit rectangular room x39–49 y9–15, door43,10? actual map '+' at43,10; floating eye41,12 avoid passive; tool x45,13, gems x42,11 and x41,14. Warning1 x37,12 and x48,20 separated by walls. Q extinguished on lit floor.",
     "D11/actual Mines End confirmed overview 'The Gnomish Mines: levels 4 to 11', player at Level11. Exact source NetHack-3.6.7_Released dat/mines.des minend-3 Catacombs; starting room geometry source up42,8 translated +2,+4 to live44,12, west/east secret doors x39/49,12. Catacombs source shuffled luckstone/flint/empty niches (1,15),(68,6),(1,13) translated candidate (3,19),(70,10),(3,17); first two nonempty have level teleport trap on same square. Do not step on trap or blind pickup. Adjacent #untrap or find safe way to move/lure object, possibly wand of teleportation not currently available, consider reach pickup through trap only if justified at full safe state with return plan; source check before action. Actual q lamp x45,13 picked and lit; yellow gems r2 at42,11, cyan spellbook left x43,10. Floating eye avoided. K stethoscope east x49,12 exact hollow sound revealed secret door T23382 at zero elapsed turns; opened normal o+l T23383. Current x48,12. One or more warning1 beyond walls, actual identities unknown.",
-    "Catacombs east route from x49,12→54,12→54,11 (orc zombie one-hit kill, no damage)→55,10→56,10 arrow trap under arrow, misses; x56,11→56,12→59,12. Winter wolf cub x60,13, stashed f blindness into bag before combat, then 3 hits killed with HP127 min. At corpse tile60,13 magic trap caused blind/deaf and spawned monsters. First h horn attempt failed, nymph stole shield c and teleported to observed x40,4 by telepathy. AC−3. Second h horn cured both, full128. Current60,13, avoid reentering magic trap and all adjacent unknown threats. Last observed Z x59,14 and peaceful dwarf lord x59,12; multiple warning symbols beyond walls. Retreat via60,12 east corridor to safe start room; reassess safe replacement/recovery of shield, do not pursue nymph through unknown areas without plan."
+    "Catacombs east route from x49,12→54,12→54,11 (orc zombie one-hit kill, no damage)→55,10→56,10 arrow trap under arrow, misses; x56,11→56,12→59,12. Winter wolf cub x60,13, stashed f blindness into bag before combat, then 3 hits killed with HP127 min. At corpse tile60,13 magic trap caused blind/deaf and spawned monsters. First h horn attempt failed, nymph stole shield c and teleported to observed x40,4 by telepathy. AC−3. Second h horn cured both, full128. Current60,13, avoid reentering magic trap and all adjacent unknown threats. Last observed Z x59,14 and peaceful dwarf lord x59,12; multiple warning symbols beyond walls. Retreat via60,12 east corridor to safe start room; reassess safe replacement/recovery of shield, do not pursue nymph through unknown areas without plan.",
+    "T23398–23412 emergency withdrawal completed: moved north away from magic trap at60,13, visible ghoul x60,14 identified, no contact/paralysis. Retreated west along maze, kobold mummy55,10 killed with two verified hits at56,11 HP128; diagonal bypass of arrow trap56,10 successful. Via54,11→50,12→open door49,12→48,12. Closed east door49,12 T23409, turned q lamp off, moved to native up44,12 inside lit starting room. Floating eye avoided; no other threat in room. Native save confirmed same logged-in Ensslin launcher r [nh367-hdf]."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2219,7 +2220,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "G1/2 emergency after material shield loss: leave magic trap immediately toward observed60,12, confirm threats and safe lane, return lit room (x44,12 native up). Evaluate replacement/return to Minetown versus safe ranged nymph recovery only if accessible and unambiguous. No descent; preserve blindness potion and bag. Avoid all known trap coordinates.",
+  "next_action": "Resume existing save, verify live state and number_pad0. G3 strategic reassessment: shield loss AC−3. Seek prior known safe backup shield and/or safe nymph recovery (not pursuit through unverified dangerous maze; ranged with actual identified target only), consider leaving Mines End via up and return Minetown for BUC/price ID lamp and blindness, new protection. Catacombs luckstone optional, source map fixed with shuffled niches and trap; do not risk character for luckstone. Protect potions in bag, re-evaluate magic trap risk and emergency equipment.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6031,6 +6032,12 @@
       "observed_at": "2026-12-29T17:54:20.148Z",
       "turn": 23398,
       "summary": "HP128/128 AC−3, status normal after second h horn removed Blind Deaf. Actual nymph stole +3 small shield on failed first horn effort, exact name. f blindness stored safely in bag T23394. Current x60,13 magic trap. Retreat with verified safe route."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T17:56:59.000Z",
+      "turn": 23412,
+      "summary": "Native saved after retreat D11 Catacombs up44,12, HP128/128, AC−3, Pw19/19, St18/07, XL11, normal. Closed east door, lamp off, f blindness inside bag. EU launcher same Ensslin r Resume last save nh367-hdf verified."
     }
   ],
   "model_metadata": {
