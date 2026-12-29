@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2424,
+  "sequence": 2425,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-29T03:27:08.231Z",
-  "checkpointed_at": "2026-12-29T03:27:08.231Z",
-  "base_revision": "46f5010b8b7c797ac7b35f4eb90f79e8bfbf076c",
+  "status": "active",
+  "observed_at": "2026-12-29T03:30:53.032Z",
+  "checkpointed_at": "2026-12-29T03:30:53.032Z",
+  "base_revision": "ee0256981429b80fadaa24163ea80752b3d6d1bc",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -697,18 +697,18 @@
     {
       "letter": "i",
       "identity": "elven dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D4 known floor item46,6 picked T13833; lightweight ranged option; BUC before wielding. Tyr altar exact T14107–08, recovered same letter. T14470 Basic skill thrown elven dagger hit Uruk-hai from distance7, recovered T14478; second T14480 hit from distance3, recovered T14499. No gear lost. T14510 third successful dagger strike (distance2) at Uruk-hai, recovered T14512 exact. T14624 thrown from43,19 at bee dist3, missed; recovered exact T14627. T14643 and T14649 two more hits on Woodland-elves, recovered both times, last exact i T14652. Thrown ranged hit on chickatrice D6 T14706–10, all recovered exact T14713–14; i also killed gecko T14723 and recovered T14726. T14776 exact BUC-confirmed new e merged, 2 uncursed elven daggers inventory verified. T14798/14801 killed 2 grid bugs ranged; both recovered. T14820 one miss/one hit soldier ant, exact i2 recovered T14834. Thrown at isolated Uruk-hai in D5 SE room, recovered exact T14856. Thrown ranged at D6 violet fungus, all recovered exact T14912. Thrown at D8 Gremlin from dist2, all recovered exact T15014/16. T15129 both hits on Leprechaun from21,11; exact i2 reclaimed T15134 after spear kill. D5 Newt i kill T15227, Ghoul ranged kill T15235; all thrown weapons recovered exact T15236–37. T15520 and15527 both thrown hit homunculus; exact T15534 and15536 recovered each, i2 actual T15540. T15609–10 thrown on orc shaman from55,13 north, actual two elven dagger misses, r hit, s miss. Unrecovered piles near55,8/9. T15640 inventory confirms not carried; recover when tactically safe, not blindly pursue. T15720–21 exact observed pickup from D7 eastern street piles (55,9)/(55,8). T16047 one elven dagger thrown west from D9 up61,5, missed ant, location uncertain in western approach; not recovered."
+      "notes": "Superseded by exact live inventory T16356; duplicate historical letter not a second carried item."
     },
     {
       "letter": "j",
       "identity": "darts",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Mines D6 x38,9 pickup T13976, verify BUC before use. Tyr altar exact T14107–08, recovered same letter. T15846 exact 8 dropped at Mines D4 (52,13); four retained. T15857 two darts thrown at gas spore, no surviving darts at observed pile, two remain expected after use (verify i). T16049 one dart thrown west, missed ant; not recovered."
+      "notes": "Superseded by exact live inventory T16356; duplicate historical letter not a second carried item."
     },
     {
       "letter": "n",
@@ -849,10 +849,10 @@
     {
       "letter": "g",
       "identity": "candles (unlit)",
-      "quantity": 5,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Exact pickup five at D6 71,17 T15735; all recovered after D6 shuttle T15789."
+      "notes": "Superseded by exact live inventory T16356; duplicate historical letter not a second carried item."
     },
     {
       "letter": "d",
@@ -1275,7 +1275,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Restore exact T16356. D7 known route to native up13,7 via y13, D6 Oracle fountain near39,12. Verify safety and fountain mechanics (fountain.c dipfountain/monster generation: XL≥5 lawful ordinary single long sword 1/6 Excalibur, cursed/rust, water demon/nymph/snakes/gush risks; PR now confirmed, full HP, very fast, invis, healing, ranged). Consider controlled bounded dipping only on safe non-town fountain with retreat. Known d golden potion/o HAPAX scroll BUC and identity unknown; n healing BUC unknown. Retain food and new missile capability, prioritize legitimate detection/digging to resolve D10. Reverify m candle duration on restore.",
+  "next_action": "D7 known route to native up13,7. D6 Oracle fountains: source-backed assessment of bounded Excalibur dipping outside town after PR; seek digging/detection tool.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3785,6 +3785,12 @@
       "observed_at": "2026-12-29T03:27:08.231Z",
       "turn": 16356,
       "summary": "D7 native down53,5 T16356 HP105/105 Pw17/17 XL9 AC−4, $521, normal hunger, no encumbrance. Exact native save confirmed by original EU Ensslin launcher Resume last save nh367-hdf. No changes to inventory after readback T16314 except candle use; m last lit, actual remaining burn time unknown."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T03:30:53.032Z",
+      "turn": 16356,
+      "summary": "Native Resume exact 3.6.7-1 D7 (53,5) T16356 HP105/105, attributes and $521 exact. Exact inventory reread: a,b,c,d,e,f,g4,h,i2,j2,k,l3,m1 lit,n,o,t,u,w,x,z,C,E, no N. CP2424 duplicate historical rows for g/i/j were erroneously marked positive by first-match update; corrected from direct inventory; no missing live items and no turn consumed. number_pad=0 verified."
     }
   ],
   "model_metadata": {
