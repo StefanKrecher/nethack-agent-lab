@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2676,
+  "sequence": 2677,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T19:13:09.784Z",
-  "checkpointed_at": "2026-12-29T19:13:09.784Z",
-  "base_revision": "c139b03b6357a8bf9db2aadbfac11f37eab2d1cb",
+  "observed_at": "2026-12-29T19:14:34.554Z",
+  "checkpointed_at": "2026-12-29T19:14:34.554Z",
+  "base_revision": "900fcce374c12a47b3bc285b5bdb0af135d0a90d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 22,
     "max_dungeon_level": 22,
-    "turn": 24282,
-    "x": 61,
+    "turn": 24284,
+    "x": 62,
     "y": 16
   },
   "stats": {
@@ -1572,6 +1572,14 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "T24241 exact last jelly removed from bag, reserve until hunger or essential healing."
+    },
+    {
+      "letter": "G",
+      "identity": "can of grease",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D22 x62,16 exact pickup T24284. Source apply.c use_grease: cursed can 50% slip/drop/charge loss else applies and makes fingers slippery10–15; safe controlled test only on dry isolated room, pre-remove rings and unwield sword to avoid slipping, monitor and restore after glib ends. Source mhitu.c u_slip_free: uncursed greased outer cloak prevents wrap/grab (50% grease wears off on prevented grab); not guarantee against later wraps. Useful additional Medusa protection. G4 no blind application in live danger."
     }
   ],
   "identified_items": [
@@ -2220,7 +2228,8 @@
     "D20 T24226–24241: earth elemental warning2 exact /M, bypassed north via25,8→25,7→29,7→30,6 diagonal around peaceful gnome king→31,4→32,4 temple. Priestess Loki peaceful. Altar35,5: recovered c exact uncursed, W c +0 elven shield AC−3→−5. BUC j club and n3 rocks both uncursed and exact pickup. No prayer or sacrifice; full128, normal. q lamp lit.",
     "D20 T24241–268: t exact menu, extracted F uncursed+0 water walking boots, s uncursed last jelly, D blessed blindness potion; bag now Trollsbane, pickaxe, blank paper. Safe south alternative route35,5→35,7→36,8..11→35,12/13→34,14→34,15→31,16→9,14→8,9→8,8→7,6 native down. No contact, HP128/128 AC−5. G3/G7 controlled reversible D21 SCOUT only: source dat/dungeon.def medusa RNDLEVEL @(-5,4), 4 variants with safe initial up locations far apart from Medusa (medusa1 up5,14 vs36,10 closed inner room; medusa2 up4,9 vs68,10 across map, titan2,5 possible, immediate up if hostile; medusa3 up32..39,1..7 vs shuffled8,6/66,5/46,15 in walled rooms, shortsighted; medusa4 up67..74 vs shuffled4..10,4..12 left palace). No bones for special medusa boneid none per src/bones.c no_bones_level. Retain speed/invis/warning, full HP, inspect arrival before any action; if actual special variant, identify layout and retreat before unsafe crossing. Source mhitu.c gazemu AD_STON instant if canseemon&&couldsee&& !Stone_resistance, invisibility does not prevent. Blessed blindness 125–324 turns, use on dry safe preposition immediately before exposed approach. Source AD_WRAP drowns if already grabbed and attacker in pool && !Swimming&&!Amphibious, waterwalking NOT protection; avoid adjacent eel/kraken and nymph that may steal boots. Use source-monster stats and actual visible/warning glyphs, never step on unobserved water or into adjacency and never rely on teleport. Physical retreat plan required for crossing. Titan spell death touch values20–24, base16 in source; avoid if hostile, no MR. No commitment beyond reversible stair arrival until G7 evidence.",
     "D21 first native arrival up30,4 T24269. Actual ordinary room geometry | walls and dry floor around hero, no water/Medusa visible; /M no monsters. 128/128 HP AC−5. q lit. Not Medusa by observed map vs all four source layouts; exact rest of level unknown. G3 reversible transition PASS and scout; proceed careful exploration, avoid dangerous branches before protection.",
-    "D21 T24269–82 ordinary dark room x30..36,y3..6; up30,4, door32,7 #untrap no traps, opened, straight32,8→33,8→34,9..12→34,13 gold14, down34,14. East unopened door36,15; rest of D21 unexplored, no present threat, 128HP. Native D22 first arrival up61,16, ordinary room x61..63 y14..16, fountain61,15, tool glyph62,16, warning2 x70,15 beyond east wall. Actual map not Medusa. $247, HP128/128 AC−5. No blind opening/unknown item use."
+    "D21 T24269–82 ordinary dark room x30..36,y3..6; up30,4, door32,7 #untrap no traps, opened, straight32,8→33,8→34,9..12→34,13 gold14, down34,14. East unopened door36,15; rest of D21 unexplored, no present threat, 128HP. Native D22 first arrival up61,16, ordinary room x61..63 y14..16, fountain61,15, tool glyph62,16, warning2 x70,15 beyond east wall. Actual map not Medusa. $247, HP128/128 AC−5. No blind opening/unknown item use.",
+    "D22 early tool G can of grease found62,16. Significant capability: source mhitu.c u_slip_free verified greased noncursed outer armor prevents each attempted wrap while grease remains; 50% wear-off per slip. Source apply.c can cursed failure/drop or slippery hands10–15; safe controlled application possible in isolated D21 up room with warning verified no threats, close sole door, unwield Excal/remove rings before application, restore once safe. No BUC claim until actual test. G4 favor brief retreat D21 for controlled test rather than uncertain use near D22 warning2 or long D20 altar detour."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2308,7 +2317,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "D22 inspect tool at62,16 (possible preparation opportunity), verify exact ID and BUC if appropriate. Assess warning2 and map, no fountain interaction. Find direct staircase with safe return.",
+  "next_action": "Return one level via61,16 then D21 up room30,4; close single door32,7, verify safety, pre-remove rings and unwield Excal, apply G grease to uncursed cloak m, verify result, if slippery wait only while safe until resolved, recover/restock and restore sword/rings, verify inventory. If not feasible leave grease untested; no use in threat. Then D22 resume.",
   "pending_prompt": null,
   "evidence": [
     {
