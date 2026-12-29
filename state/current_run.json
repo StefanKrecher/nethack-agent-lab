@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2420,
+  "sequence": 2421,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-29T02:26:48.216Z",
-  "checkpointed_at": "2026-12-29T02:26:48.216Z",
-  "base_revision": "a9bfb299bcf329cede894fd9856c728dd3e22d17",
+  "status": "active",
+  "observed_at": "2026-12-29T03:01:54.882Z",
+  "checkpointed_at": "2026-12-29T03:01:54.882Z",
+  "base_revision": "97cfc801264d8800d15b23607c5c1ffbcdbda9ff",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1272,7 +1272,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Restore exact T16150 D10 north room57,3. Normal hunger, HP102/105, PR confirmed. D10 old dead end persists: box empty, u west-wall two probes negative. Prior vault tele59,1, falling rock56,4, pit50,14 avoid. Need next distinct strategy: inspect #terrain and source room/corridor generation, check other actual untested corridor junctions via bounded targeted search, perhaps recover legitimate digging/pickaxe/wand/detection resource from D9 accessible areas rather than repeat same walls. Golden potion d unknown; no blind use. g5 unlit, split one when dark if needed. No independent escape except stairs. Do not go back to Mines merely for routine food.",
+  "next_action": "Investigate D10 alternate navigation from safe north room; exact game state restored.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3758,6 +3758,12 @@
       "observed_at": "2026-12-29T02:26:48.216Z",
       "turn": 16150,
       "summary": "D10 novel tests: after opening old large box, west wall x54,3 and x54,4 each targeted by u wand opening from adjacent actual floor55,3/4; direction prompts and settled frames, no visible door opening. Do not repeat same probes. Avoided rock trap56,4 and vault tele59,1. Warning1 x46,3 separated by rock during probe; none shown on final north room57,3. HP102/105, normal, AC−4, $521. Native Shift+S/y confirmed Hardfought EU original Ensslin launcher r Resume [nh367-hdf]. Automated handoff only."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T03:01:54.882Z",
+      "turn": 16150,
+      "summary": "Original Hardfought EU browser had disconnected; ordinary reconnect and authorized login succeeded. Native Resume restored exact 3.6.7-1 T16150 D10 (57,3) HP102/105, AC-4, $521, XL9, identical attributes, no turn change. number_pad set to 0."
     }
   ],
   "model_metadata": {
