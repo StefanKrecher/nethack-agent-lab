@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2390,
+  "sequence": 2391,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T00:30:34.641Z",
-  "checkpointed_at": "2026-12-29T00:30:34.641Z",
-  "base_revision": "93363e06cdfe4801796f896ad5a73a26285d601e",
+  "observed_at": "2026-12-29T00:35:22.197Z",
+  "checkpointed_at": "2026-12-29T00:35:22.197Z",
+  "base_revision": "e5e5e8576d5495ac1494921a011c0a6c3e086479",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 3,
     "max_dungeon_level": 10,
-    "turn": 15280,
-    "x": 59,
-    "y": 4
+    "turn": 15355,
+    "x": 5,
+    "y": 6
   },
   "stats": {
     "hp": 94,
@@ -804,6 +804,14 @@
       "buc": "uncursed",
       "wear": "carried, lit",
       "notes": "T15140 exact #adjust split 1m→l, no lighting yet, six m remain. Use only as needed for safe exploration and replenish reserve at Izchak. T15225 lit fresh for D5 dark corridor; currently burning."
+    },
+    {
+      "letter": "d",
+      "identity": "orcish helm",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D4 x41,10 picked T15304 to clear possible cursed-object pet blockade; exact d helm, not worn, no encumbrance. Altar BUC or safely drop outside critical corridor if not useful."
     }
   ],
   "identified_items": [
@@ -1121,7 +1129,8 @@
     "D7 T15152–87 known north return route53,5→47,10→46,16→35,13→17,12→13,7 up; no damage or threats. Native D6 down61,4 verified, full HP94, AC−4, $440 normal hunger.",
     "D6 T15187–15220 native east stair61,4→31,6→15,5→10,10 up, no damage/threat. D5 native down41,7 at T15220, HP94/94 $440 AC−4, stationary acid blob statue4,9 and distant warning42,12 behind wall. Known west south-loop route to up6,11.",
     "D5 T15220–69: east room to35,11; new travel l lit T15225; /M newt33,11 and ghoul33,12 confirmed, other distant warning. Newt killed ranged, ghoul avoided adjacency immediately on ID and killed entirely ranged using i/r and 4 arrows, no damage/paralysis, all weapons reclaimed, one arrow recovered. One grid bug killed, no reward; newt corpse left, no PR. Safe southwest loop via33,13→25,16→24,9→14,6→6,11 avoiding trap5,10. Native D4 down75,6 T15269 exact full HP. Heard counting money D5 but no new verified location, not a basis for risk.",
-    "D4 T15269–80: tamed housecat by throwing last tripe; confirmed exact /M tame, swapped safely at 61,7 and proceeded 59,6→59,5→59,4. Whistle z attracted cat to 59,5 adjacent. Native saved T15280 full HP, no status/damage, $440. Next escort west via 49,3→48,4 avoiding boulder→46,6→41,11→23,11 up. Verify cat adjacency before and after stairs, bounded recall, do not claim death if unseen."
+    "D4 T15269–80: tamed housecat by throwing last tripe; confirmed exact /M tame, swapped safely at 61,7 and proceeded 59,6→59,5→59,4. Whistle z attracted cat to 59,5 adjacent. Native saved T15280 full HP, no status/damage, $440. Next escort west via 49,3→48,4 avoiding boulder→46,6→41,11→23,11 up. Verify cat adjacency before and after stairs, bounded recall, do not claim death if unseen.",
+    "D4 T15280–15355: pet escorted west. Boulder48,3 pushed once west to47,3 T15292 to open pet path via48,3→48,4→46,6; cat followed. Old helm at41,10 picked to clear possible pet avoidance. Cat drifted off after fast corridor travel; one bounded retrace recovered tame x37,12 T15333. Source 3.6.7 dogmove.c dog_goal: pet follows true u.ux/u.uy even if invisible, prefers food/objects, recent whistle encourages approach; apply.c tin whistle wakes nearby. Improved escort kept <=1 tile before moving, single safe searches while distance>=2, stopped if unseen. T15354 exact /M tame housecat23,12 while on D4 up23,11; < native D3 down5,6 T15355, exact /M tame housecat6,7 verified. No injuries or hunger changes."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1190,7 +1199,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "Escort confirmed pet west to D4 up23,11 and D3 Mines down66,13, verify actual positions and pet following each transition; obtain lights and PR/escape if possible.",
+  "next_action": "Escort pet on D3 known north shortcut via9,6→12,6→15,9→17,10→33,10→east central route→Mines down66,13; check exact actual map and threats. BUC helm only if conveniently safe.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3496,6 +3505,12 @@
       "observed_at": "2026-12-29T00:30:34.641Z",
       "turn": 15280,
       "summary": "Original authenticated EU launcher Resume nh367-hdf loaded; exact NetHack 3.6.7-1 version banner, dwarven Valkyrie Ensslin, D4 (59,4) T15280 HP94/94 AC−4 XL8 $440, cat adjacent glyph at59,5. Matches checkpoint, no competing owner."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T00:35:22.197Z",
+      "turn": 15355,
+      "summary": "D3 arrival full HP94, AC−4, $440, XL8, cat followed verified /M tame <7,6>. After restore number_pad reset to 1; help menu (no game turn) stopped, O→number_pad 0 explicitly verified before movement."
     }
   ],
   "model_metadata": {
