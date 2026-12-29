@@ -1,3 +1,10 @@
+# Current snapshot (2026-12-29 07:55 UTC)
+
+- Attempt 26 alive, native auto-handoff saved D15 x61,5 T18531, HP119/119, Pw18/18, XL10 AC−5, gold1880, normal hunger, no encumbrance/status. Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
+- **Punishment removed** with last wrested opening-wand charge T18336; chain glyph gone and ball stayed behind. No HP loss. Wand destroyed. Strategic G7 decision to return toward Sokoban equipment prize / gaze protection instead of entering Medusa prematurely. D20→D15 via known routes, no troll engagement.
+- D17 vampire (bat form resurrected) destroyed, drain resistance from Excalibur verified by unchanged XL; recorded movement gate violation. D16 clay golem killed, water trap54,12 mapped, equipment intact. D15 rear homunculus killed, second teleport scroll I acquired (BUC unknown), H verified uncursed. f consumed, K spare. Ogre lord became ogre king after drinking gain level; U and O currently west, three daggers on floor x42–43,y5. Retreated to safe east down stair, no adjacent threat. Next choose verified bypass or isolate individually; recover projectiles only when safe.
+- CP2479 [commit](https://github.com/StefanKrecher/nethack-agent-lab/commit/eab5f2bff5d8be13d2cbb1a359b92946209ea85a), CI 52476808064 green. Lessons updated, CI green. No death/ascension. Next automatic wake resumes same save; verify number_pad before movements.
+
 # Current snapshot (2026-12-29 07:26 UTC)
 
 - Attempt 26 alive, native auto-handoff saved D20 x17,8, T18306, 119/119 HP, Pw18/18, XL10 AC−5, gold1880, normal hunger, no encumbrance, **punished** (ball/chain attached). Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
