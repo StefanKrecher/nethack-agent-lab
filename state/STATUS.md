@@ -1,3 +1,10 @@
+# Current snapshot (2026-12-29 07:26 UTC)
+
+- Attempt 26 alive, native auto-handoff saved D20 x17,8, T18306, 119/119 HP, Pw18/18, XL10 AC−5, gold1880, normal hunger, no encumbrance, **punished** (ball/chain attached). Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
+- D20 explored east, west and south routes; native down7,6 and short return route to up17,9 verified. Titanothere, orc shaman, giant bat and jaguar killed; all retained projectiles recovered. Old candle consumed, f single lit, K spare unlit.
+- Major milestone: M ZLORFIK identify used, F confirmed uncursed +0 water walking boots. No MR/reflection yet. I ELBIB YLOH controlled uncursed read inflicted punishment; failed G6 prevention, no injury, all temporarily stashed items immediately retrieved. Known u opening empty, about 161 fully verified unsuccessful wrest attempts; next run bounded attempt then alternative safe removal plan. No descent or Medusa until ball/chain removed and remaining defenses ready. 
+- CP2470 `0ff23efee0b85425dcd542dd477104e46416ce4b` read-back and CI 52472706666 green. No death/ascension. Next automatic wake resumes same save. Verify `number_pad` after restore.
+
 # Current snapshot (2026-12-29 06:55 UTC)
 
 - Attempt 26 alive, native auto-handoff saved at D20 peaceful Loki altar35,5, T17973, 119/119 HP, Pw18/18, XL10 AC−5, gold1759, normal hunger, no encumbrance/status. Exact Ensslin EU launcher shows `r) Resume last save [nh367-hdf]`.
