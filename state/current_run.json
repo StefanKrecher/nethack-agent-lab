@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2640,
+  "sequence": 2641,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T17:51:07.189Z",
-  "checkpointed_at": "2026-12-29T17:51:07.189Z",
-  "base_revision": "f5259d021b9b65bb2f72a944f8e4311328506965",
+  "observed_at": "2026-12-29T17:54:20.148Z",
+  "checkpointed_at": "2026-12-29T17:54:20.148Z",
+  "base_revision": "05ecd986e1ca47d2dd45ff6bc6b68d375118a654",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 11,
     "max_dungeon_level": 20,
-    "turn": 23383,
-    "x": 48,
-    "y": 12
+    "turn": 23398,
+    "x": 60,
+    "y": 13
   },
   "stats": {
     "hp": 128,
     "hp_max": 128,
     "power": 19,
     "power_max": 19,
-    "ac": -7,
+    "ac": -3,
     "xl": 11,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -58,7 +58,8 @@
     "T17965+ exact uncursed +0 cloak of protection m worn, AC −3→−5, 3.6.7_Released src/objects.c PROTECTION, base AC3 and MC3; magic cancellation does NOT grant magic resistance or reflection. Ring invisibility restored right hand, C very fast restored T17973. All key gear confirmed.",
     "F water walking boots available carried, identified T18179, uncursed +0. Not worn during routine movement; switch only safely on dry land; no gaze protection, can still be drowned/curse or lose boots. No MR/reflection.",
     "T20932 first verified intrinsic divine protection from lawful Tyr priest, +2 (AC−5 to −7) with equipment unchanged. Exact donation4400 and 'Thou hast been rewarded for thy devotion.' Source NetHack-3.6.7_Released src/priest.c: range XL*400<=offer<XL*600, initial magnitude rn1(3,2) (2–4); actual +2. Does not confer MR or reflection.",
-    "T21373 blessed food detection gave exact 'Your nose starts to tingle and you smell food'; source detect.c u.uedibility=1 one-use warning of dangerous food, not resistance or guarantee of safety. No risky food consumed since."
+    "T21373 blessed food detection gave exact 'Your nose starts to tingle and you smell food'; source detect.c u.uedibility=1 one-use warning of dangerous food, not resistance or guarantee of safety. No risky food consumed since.",
+    "T23397 loss of actual small shield: AC now −3. Shield protection no longer applies; prior historical +3 shield record superseded. Blindness and deafness cured by second unicorn horn T23398; HP128/128."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -79,10 +80,10 @@
     {
       "letter": "c",
       "identity": "small shield +3",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "being worn",
-      "notes": "Actual start inventory, AC6. T1955 monkey stole, AC4; dog recovered and dropped T1965, picked c T1967 and wore T1968, AC0 restored. T9120–26 removed for controlled blessed-scroll test; all verified re-worn T9138–44 AC−1/very fast restored."
+      "wear": "stolen by wood nymph",
+      "notes": "Actual start inventory, AC6. T1955 monkey stole, AC4; dog recovered and dropped T1965, picked c T1967 and wore T1968, AC0 restored. T9120–26 removed for controlled blessed-scroll test; all verified re-worn T9138–44 AC−1/very fast restored. T23397 magic trap x60,13 spawned/caused blindness/deafness; first uncursed horn attempt nothing, wood nymph charmed and stole actual +3 small shield, AC−7→−3. Nymph teleported, telepathic observed <41,3> (x40,y4), whereabouts may change. Recover if safe, else replace; do not assume."
     },
     {
       "letter": "f",
@@ -1225,8 +1226,8 @@
       "identity": "bag of holding (Sokoban prize; displayed as a bag)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried, uncursed, contains 5 safe item entries, including 3-lump royal jelly stack",
-      "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses. T21373 removed and consumed D blessed food detection, remaining 8 safe items by conservation. T22424 exact uncursed Trollsbane and nine uncursed lumps of royal jelly reinserted after one consumed; bag10 by conservation. No wands in bag. T22431 recovered bag intact containing 8 items, uncursed pickaxe reinserted, current exact 9 items; unknown HAPAX scroll removed as D. T22448 all seven staged slots recovered intact from D5 ordinary corridor8,11 (bag8), F pickaxe restashed T22449, bag9. No gear lost. T22570 exact nine uncursed jelly in bag, two withdrawn, seven remain inside, one eaten and one carried outside. Bag contains9 item entries by conservation. T22923 four potions removed (black e,dark u,golden D,magenta F), bag5 item entries remaining by conservation, contains 5 jelly and other nonpotion gear. T23322 2 jelly extracted from 5, 3 jelly remain plus 4 other actual safe entries, bag5 entries."
+      "wear": "carried, uncursed, contains 6 safe item entries, including blindness potion and 3 royal jelly",
+      "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses. T21373 removed and consumed D blessed food detection, remaining 8 safe items by conservation. T22424 exact uncursed Trollsbane and nine uncursed lumps of royal jelly reinserted after one consumed; bag10 by conservation. No wands in bag. T22431 recovered bag intact containing 8 items, uncursed pickaxe reinserted, current exact 9 items; unknown HAPAX scroll removed as D. T22448 all seven staged slots recovered intact from D5 ordinary corridor8,11 (bag8), F pickaxe restashed T22449, bag9. No gear lost. T22570 exact nine uncursed jelly in bag, two withdrawn, seven remain inside, one eaten and one carried outside. Bag contains9 item entries by conservation. T22923 four potions removed (black e,dark u,golden D,magenta F), bag5 item entries remaining by conservation, contains 5 jelly and other nonpotion gear. T23322 2 jelly extracted from 5, 3 jelly remain plus 4 other actual safe entries, bag5 entries. T23394 known blindness potion f placed safely into uncursed bag; 6 entries (3-jelly, pickaxe, water walking boots, Trollsbane, paper, blindness potion)."
     },
     {
       "letter": "B",
@@ -1495,10 +1496,10 @@
     {
       "letter": "f",
       "identity": "potion of blindness (BUBBLY)",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "wear": "carried",
-      "notes": "T23301 exact ground item and selective pickup f on D10 x5,17. Confirm BUC at lawful altar. Deliberate temporary blindness 3.6.7 potion.c (uncursed 250–449 turns, BUC dependent), intrinsic telepathy already verified; candidate Medusa gate tool not yet sufficient without actual layout, duration and return/escape plan. Do not quaff now."
+      "wear": "stored in bag t",
+      "notes": "T23301 exact ground item and selective pickup f on D10 x5,17. Confirm BUC at lawful altar. Deliberate temporary blindness 3.6.7 potion.c (uncursed 250–449 turns, BUC dependent), intrinsic telepathy already verified; candidate Medusa gate tool not yet sufficient without actual layout, duration and return/escape plan. Do not quaff now. T23394 exact put a potion of blindness into bag to protect from winter wolf cub cold breath. Verified. Retrieve before Medusa."
     },
     {
       "letter": "q",
@@ -2129,7 +2130,8 @@
     "D10 T23193–94: restore default number_pad=1 caused k (kick) direction prompt; escaped at zero elapsed turns, O page2 number_pad 0 off verified movement. Current47,12, peaceful gnome, limited ambient light. Single lit Q candle split from L four reserve; actual inventory. Source NetHack-3.6.7_Released dat/tower.des guaranteed 4d2 wax and 4d2 tallow candles, thus not sacrificing unique invocation resource.",
     "D10 T23194–23301: single Q candle active. Native up47,13; north via48,8→48,4→57,5→65,4→75,2→75,13→76,18 dead end. Warning1 actual succubus69,9; female same-sex no seduction with SYSOPT_SEDUCE enabled (src/mhitu.c could_seduce), avoid regardless server option. Hostile horse also avoided, no damage. Return57,7 dead, to up area then west via43,13→35,12→33,12→30,12 scroll amnesia left→31,4 dwarf dug small deadend→26,10→17,10→9,9→8,3 dead end; violet gem e x7,7. SW route via11,11→10,13→9,15→5,17. Actual floor pile rock/crossbow/14 poisoned bolts/potion of blindness. Falling rock trap triggered at5,17; hard metal helm reduced damage, HP128 unchanged; selected potion f only. Lower x4,19 still visible frontier. Prior no down found; need continue.",
     "D10 T23301–74: SW tunnel ends15,19; squeaky board7,19 known, safely traversed. Falling rock trap5,17 obscured by pile; BFS wrongly stepped onto it on return, exact nothing falls out, HP unchanged; require coordinate exclude in addition to glyph. Ate s jelly T23321 Hungry→normal, St18/07, two extracted bag T23322. Leather golem at22,10 killed with 3 verified hit actions, HP127 min→128, leather armor left. Orc mummy at44,14 killed in 2 hit actions, HP125 min→128 no adverse effects. South chambers x33 and x44 dead ends. Arrow trap at51,12 under weapon, deliberately bypassed via51,13. Route from up47,13 via49,12→51,13→55,15→57,17→58,19→59,18→61,17→64,17→native down66,18. D11 up44,12 native first arrival T23374, lit rectangular room x39–49 y9–15, door43,10? actual map '+' at43,10; floating eye41,12 avoid passive; tool x45,13, gems x42,11 and x41,14. Warning1 x37,12 and x48,20 separated by walls. Q extinguished on lit floor.",
-    "D11/actual Mines End confirmed overview 'The Gnomish Mines: levels 4 to 11', player at Level11. Exact source NetHack-3.6.7_Released dat/mines.des minend-3 Catacombs; starting room geometry source up42,8 translated +2,+4 to live44,12, west/east secret doors x39/49,12. Catacombs source shuffled luckstone/flint/empty niches (1,15),(68,6),(1,13) translated candidate (3,19),(70,10),(3,17); first two nonempty have level teleport trap on same square. Do not step on trap or blind pickup. Adjacent #untrap or find safe way to move/lure object, possibly wand of teleportation not currently available, consider reach pickup through trap only if justified at full safe state with return plan; source check before action. Actual q lamp x45,13 picked and lit; yellow gems r2 at42,11, cyan spellbook left x43,10. Floating eye avoided. K stethoscope east x49,12 exact hollow sound revealed secret door T23382 at zero elapsed turns; opened normal o+l T23383. Current x48,12. One or more warning1 beyond walls, actual identities unknown."
+    "D11/actual Mines End confirmed overview 'The Gnomish Mines: levels 4 to 11', player at Level11. Exact source NetHack-3.6.7_Released dat/mines.des minend-3 Catacombs; starting room geometry source up42,8 translated +2,+4 to live44,12, west/east secret doors x39/49,12. Catacombs source shuffled luckstone/flint/empty niches (1,15),(68,6),(1,13) translated candidate (3,19),(70,10),(3,17); first two nonempty have level teleport trap on same square. Do not step on trap or blind pickup. Adjacent #untrap or find safe way to move/lure object, possibly wand of teleportation not currently available, consider reach pickup through trap only if justified at full safe state with return plan; source check before action. Actual q lamp x45,13 picked and lit; yellow gems r2 at42,11, cyan spellbook left x43,10. Floating eye avoided. K stethoscope east x49,12 exact hollow sound revealed secret door T23382 at zero elapsed turns; opened normal o+l T23383. Current x48,12. One or more warning1 beyond walls, actual identities unknown.",
+    "Catacombs east route from x49,12→54,12→54,11 (orc zombie one-hit kill, no damage)→55,10→56,10 arrow trap under arrow, misses; x56,11→56,12→59,12. Winter wolf cub x60,13, stashed f blindness into bag before combat, then 3 hits killed with HP127 min. At corpse tile60,13 magic trap caused blind/deaf and spawned monsters. First h horn attempt failed, nymph stole shield c and teleported to observed x40,4 by telepathy. AC−3. Second h horn cured both, full128. Current60,13, avoid reentering magic trap and all adjacent unknown threats. Last observed Z x59,14 and peaceful dwarf lord x59,12; multiple warning symbols beyond walls. Retreat via60,12 east corridor to safe start room; reassess safe replacement/recovery of shield, do not pursue nymph through unknown areas without plan."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2204,7 +2206,8 @@
     "D19 rock troll carries lightning wand, 2 observed zaps, remaining charges unknown; high/critical risk at any HP without shock resistance/reflection, avoid alignment/rays and direct melee. Wand can blind, destroy rings/wands; actual blindness cured h and no inventory destruction verified. No reliable assumption that wielding dagger means wand exhausted. Prefer safe alternate route / improved defenses, not repeat lure in open room. D19 distant group of a glyphs via telepathy; avoid crowded zone.",
     "Historical D20 punishment ball-and-chain T18186 (resolved; loose iron ball on D20 x19,8, no attached chain; current unencumbered). Prior zero-charge opening-wand wrest attempts were unresolved at that time; see recorded recovery evidence, not an active restriction.",
     "D5 west altar/up staircase close to 4 Mordor orcs and owlbear after create monster wand, no observed follow to D4. Avoid blind descent.",
-    "Down stairs may ship dropped objects and impact other objects, potions break; NO temporary stash on stairs. Source 3.6.7 dokick.c obj_delivery scatter near up stair. D5 owlbear grab + orc group; no confirmed teleport now. G3 recovery justified only after exact full HP, very fast, invis, direct stairs and threat assessment; inspect arrival before any action."
+    "Down stairs may ship dropped objects and impact other objects, potions break; NO temporary stash on stairs. Source 3.6.7 dokick.c obj_delivery scatter near up stair. D5 owlbear grab + orc group; no confirmed teleport now. G3 recovery justified only after exact full HP, very fast, invis, direct stairs and threat assessment; inspect arrival before any action.",
+    "Catacombs magic trap x60,13 obscured by corpse %, spawned enemy/instant blindness and theft. Do not reenter. Coordinate-level exclusions mandatory; hidden initial trap not foreseeable but early disarm/search with Excal/stethoscope may reduce risk. Shield stolen; G1/3 reassess defense; avoid nymph melee and protect valuable inventory."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
@@ -2216,7 +2219,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "Explore east Catacombs via actual opened door; source-aware map and warning classification. Seek luckstone/valuable gems; trap colocated with stone in shuffled niche from source, verify actual positions and safe retrieval. Keep q lit until return, no rub until BUC/price verified.",
+  "next_action": "G1/2 emergency after material shield loss: leave magic trap immediately toward observed60,12, confirm threats and safe lane, return lit room (x44,12 native up). Evaluate replacement/return to Minetown versus safe ranged nymph recovery only if accessible and unambiguous. No descent; preserve blindness potion and bag. Avoid all known trap coordinates.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6022,6 +6025,12 @@
       "observed_at": "2026-12-29T17:51:07.189Z",
       "turn": 23383,
       "summary": "Overview confirms Mines end D11 Catacombs, actual q lamp lit, r 2 yellow gems. Stethoscope revealed exact secret door and opened at x49,12, HP128/128 normal, AC−7 Pw19/19. Floating eye no melee."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T17:54:20.148Z",
+      "turn": 23398,
+      "summary": "HP128/128 AC−3, status normal after second h horn removed Blind Deaf. Actual nymph stole +3 small shield on failed first horn effort, exact name. f blindness stored safely in bag T23394. Current x60,13 magic trap. Retreat with verified safe route."
     }
   ],
   "model_metadata": {
