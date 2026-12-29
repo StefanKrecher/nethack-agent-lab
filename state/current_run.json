@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2541,
+  "sequence": 2542,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T12:11:26.229Z",
-  "checkpointed_at": "2026-12-29T12:11:26.229Z",
-  "base_revision": "52d60ee535cd0208e9a9618653d996b61760b6f2",
+  "observed_at": "2026-12-29T12:12:24.732Z",
+  "checkpointed_at": "2026-12-29T12:12:24.732Z",
+  "base_revision": "64b261ea83d7d02e80337f775f6e5b556b6efcd5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,9 +18,9 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 20,
-    "turn": 20493,
+    "turn": 20506,
     "x": 46,
     "y": 10
   },
@@ -1647,7 +1647,8 @@
     "Sokoban D3 final zoo threshold x49,16 open; observed peaceful gnome king, gelatinous cube, fog cloud, blue jelly, red mold, hostile housecat/coyote; gecko killed. Strong candidate prize tile visible ? x42–43,14 near western doors; verify actual reward via look. Do not pick up cursed scare monster scroll blindly. Hero saved x50,10; last cube warning2 x48,15 inside zoo, other warnings. North corridor clear at save; second lynx previously sighted not confirmed killed. No prize yet. Source exact dat/sokoban.des soko1-2: random bag of holding/amulet of reflection, same tile cursed scare monster and burned Elbereth. Rear lynx previously sighted not confirmed killed.",
     "Sokoban final 4b SOLVED and prize bag acquired at x42,14 T20446; scroll ELAM EBOW left (source cursed scare monster). Stash x42,14 five items: lizard corpse, cursed GHOTI and LOREM IPSUM scrolls, sky blue potion, cursed moonstone ring. Faded pall x50,14. Gold 2738 on cube loot x46,14 (observed T20443, recheck), daggers/potion/gem there. Remaining avoidable zoo threats blue jelly/cold, red mold/fire, two warning1 lower room (likely piercers but exact ID required), peaceful gnome king. Left side warning1 across wall. Exit east x49,16 then north x50,5 and west to stairs x32,19 via solved board. Quest/Medusa gates not ready, no reflection/MR.",
     "Cube loot x46,14 gold collected T20449, total4210. Remaining loot low priority: 2 daggers, milky potion, white gem, corpse; no need to risk carrying burden. Prize alcove and skip remaining monsters. Current x46,14.",
-    "Sokoban D3 fully solved and left; rear lynx dead, rock mole avoided. D4 return x46,10 T20493. All holes filled, old map down36,16; current F x45,7. Route through east room x48,14 open then corridor y15 west, down36,16; verify new threats. G7 arrows by conservation (T20446 8, two shots, one recovered). R spear back on person."
+    "Sokoban D3 fully solved and left; rear lynx dead, rock mole avoided. D4 return x46,10 T20493. All holes filled, old map down36,16; current F x45,7. Route through east room x48,14 open then corridor y15 west, down36,16; verify new threats. G7 arrows by conservation (T20446 8, two shots, one recovered). R spear back on person.",
+    "Sokoban D5 return x46,10, actual map solved, down29,7. Exit path east room x50,15→y16 corridor west, traverse west room avoiding spare boulders. Confirm route from live map."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1730,7 +1731,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Exit solved D4 via 48,14→corridor y15→down36,16, then D5/D6 and DoD D7. Verify each arrival. Nearest established altar neutral Odin D5 x5,11 for BUC safe drop/pickup; lawful Tyr Minetown for protection if 400*XL gold. Seek safe food.",
+  "next_action": "Exit solved Sokoban D5 through down29,7, verify D6 arrival. Continue to nearest known neutral altar DoD D5 x5,11 for safe BUC.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4942,6 +4943,12 @@
       "observed_at": "2026-12-29T12:11:26.229Z",
       "turn": 20493,
       "summary": "Exited zoo with gold and bag, left remaining nonessential monsters. Second rear lynx confirmed and killed on west approach T20482; spear missed, one of two arrows hit, two Excal strikes ended; HP dropped to123 then natural recovery127. One arrow and spear recovered exactly. Rock mole observed behind and avoided. BFS corrected: generic '-' is wall except verified open door; first step into wall did not advance turn; no blind retry. Actual D3 down32,19 to D4 up46,10 T20493, HP127, normal, no burden. Arrival D4 warning F x45,7 (identity not yet confirmed), otherwise clear. Original cat not confirmed following."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T12:12:24.732Z",
+      "turn": 20506,
+      "summary": "Sokoban D4 solved corridor verified each move from x46,10 via x48,14/y15 to down36,16; no combat or HP loss. Descended to D5, arrival x46,10 T20506 full HP, normal status and no visible monsters. Actual D5 down29,7. No pet following observed."
     }
   ],
   "model_metadata": {
