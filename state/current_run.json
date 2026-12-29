@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2531,
+  "sequence": 2532,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T11:14:12.501Z",
-  "checkpointed_at": "2026-12-29T11:14:12.501Z",
-  "base_revision": "33a9097181eb82f60a1c1292306fc6ad2b19ec56",
+  "observed_at": "2026-12-29T11:18:38.944Z",
+  "checkpointed_at": "2026-12-29T11:18:38.944Z",
+  "base_revision": "42f0a3b1f9d4d1001ff7f8e0b9ca521f7c98ba85",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Sokoban",
     "dungeon_level": 3,
     "max_dungeon_level": 20,
-    "turn": 20088,
+    "turn": 20213,
     "x": 30,
-    "y": 7
+    "y": 6
   },
   "stats": {
     "hp": 127,
@@ -1567,7 +1567,8 @@
     "Sokoban 4b index264/973 x28,9 T19828, seven holes filled x31..37, eleven remain. New large mimic disguised as boulder at32,5 defeated and true board restored. Ranged weapons recovered Q/R/S/l, P3 darts. Food slime mold g acquired. d at x42,5 last, no identity yet.",
     "Sokoban 4b index479/973 native saved x34,12 T19961. Eleven holes filled x31..41, x42 remaining hole shown ) from fox dart, 6 more holes x43..48. New warning1 x36,14 (boulder overlay), identify; zoo warning1 x43,14 and2 x43,16. Actual visible map rows5–20 last: |.............)^^^^^^./| / |..-------------------.| / ----.|    -----        |.| / |..|.--  --...|        |.| / |.....|--|=0..|        |.| / |....0|..|%00.|        |.| / --....|.....0--        |.| / |.....0.|...|   ------|.| / |....|..|...| --|.....|.| / |...0---|10.| |.1.....|.| / |.......|..-- |-|.....|.| / ----.0..|.--  |.2.....+.| / ---.--.|   |-|.....|-- / |..%..|   |.+.....| / |>.|..|   --|.....|. Reconstruct actual board from s4steps/index; memory not live truth. Verify original plan before resuming; no blind pushes near new warning. Fox killed, no known hostile on x42 at final observation; push to plug only after G6 confirmation; item ) overlays hole.",
     "Sokoban D3 index519/973, T19993 x30,8; 12 holes filled, x43..48 remain. Rust monster previously warning1 moving successfully cancelled and killed without armor/HP damage; O0:3. Board exact: 31,10;31,14;32,16;37,10;37,14;37,9;38,10;38,11. Preserve remaining resources and continue.",
-    "Final Sokoban 4b plan next index 670/973, 14/18 holes filled, x45–48 remain; hero x30,7. No health loss. G ration consumed, slime mold/2 royal jelly/lizard/wolfsbane remain on person. Zoo not yet entered."
+    "Final Sokoban 4b plan next index 670/973, 14/18 holes filled, x45–48 remain; hero x30,7. No health loss. G ration consumed, slime mold/2 royal jelly/lizard/wolfsbane remain on person. Zoo not yet entered.",
+    "Final Sokoban 4b plan next index 873/973. 16/18 holes filled x31–46, final x47–48. Hero x30,6 T20213. Zoo still unentered."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1650,7 +1651,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Continue exact verified final Sokoban 4b plan from index 670; monitor hunger/hostiles, solve remaining holes then reassess zoo entrance without charging.",
+  "next_action": "Execute remaining exact 100 verified Sokoban actions from index873, with single-action reassessment near last holes and before opening zoo route. Do not rush zoo.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4802,6 +4803,12 @@
       "observed_at": "2026-12-29T11:14:12.501Z",
       "turn": 20088,
       "summary": "At 127/127 HP, normal hunger after consuming the last carried ration G. Solver indices 519–669 verified against exact board; 14/18 holes filled x31–44, remaining x45–48. Tame housecat twice blocked boulder destination; exact /M showed unseen memory, whistle brought cat into view elsewhere, single verified push succeeded. Fenced zoo warnings remain separated. Lizard identified east of holes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T11:18:38.944Z",
+      "turn": 20213,
+      "summary": "Solved holes 15 and 16 at x45 and x46; full HP throughout. Verified board indices 670–872. Last two holes x47 and x48. East side /M lizard and warning levels 1–2; zoo remains walled away. Pet occasionally carried dropped black onyx ring. Repeated whistle intervention resolved remembered I blocks without attacking."
     }
   ],
   "model_metadata": {
