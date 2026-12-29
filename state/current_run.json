@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2673,
+  "sequence": 2674,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T19:06:30.179Z",
-  "checkpointed_at": "2026-12-29T19:06:30.179Z",
-  "base_revision": "db2c8a29f983750e84b11910f58e6a24674b0ca7",
+  "observed_at": "2026-12-29T19:10:19.341Z",
+  "checkpointed_at": "2026-12-29T19:10:19.341Z",
+  "base_revision": "1ef448072885f22a588507745defd135dbd43d0f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 20,
     "max_dungeon_level": 20,
-    "turn": 24241,
-    "x": 35,
-    "y": 5
+    "turn": 24268,
+    "x": 7,
+    "y": 6
   },
   "stats": {
     "hp": 128,
@@ -1226,7 +1226,7 @@
       "identity": "bag of holding (Sokoban prize; displayed as a bag)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried, uncursed, 6 safe entries including 1 jelly and blessed blindness",
+      "wear": "carried, 3 entries: Trollsbane, pickaxe, blank paper",
       "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses. T21373 removed and consumed D blessed food detection, remaining 8 safe items by conservation. T22424 exact uncursed Trollsbane and nine uncursed lumps of royal jelly reinserted after one consumed; bag10 by conservation. No wands in bag. T22431 recovered bag intact containing 8 items, uncursed pickaxe reinserted, current exact 9 items; unknown HAPAX scroll removed as D. T22448 all seven staged slots recovered intact from D5 ordinary corridor8,11 (bag8), F pickaxe restashed T22449, bag9. No gear lost. T22570 exact nine uncursed jelly in bag, two withdrawn, seven remain inside, one eaten and one carried outside. Bag contains9 item entries by conservation. T22923 four potions removed (black e,dark u,golden D,magenta F), bag5 item entries remaining by conservation, contains 5 jelly and other nonpotion gear. T23322 2 jelly extracted from 5, 3 jelly remain plus 4 other actual safe entries, bag5 entries. T23394 known blindness potion f placed safely into uncursed bag; 6 entries (3-jelly, pickaxe, water walking boots, Trollsbane, paper, blindness potion). T23489 blindness potion removed for altar test. Bag five entries, 3 royal jelly. T23494 blessed blindness stored; 6 items exact T23513 inventory. T23673 withdrew 2 jelly, one remains in bag with other 5 entries including blessed blindness."
     },
     {
@@ -1503,11 +1503,11 @@
     },
     {
       "letter": "q",
-      "identity": "oil lamp (source-backed price ID; unlit)",
+      "identity": "oil lamp (source-backed price ID; lit)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "T23375 exact lamp pickup D11 x45,13, apply T23382 exact Your lamp is now on. Actual functional light. Do not rub or assume magic until safe BUC/price ID; potential wish source only hypothesis. T23409 actual Your lamp is now off, after returning to lit room. T23413 relit after climbing to dark D10; exact lamp now on. T23427 switched off on lit D9. T23490–93 lawful altar BUC and exact pickup menu uncursed. T23512 Tuktoyaktuk offered 4 gold actual, refusal and no-charge pickup q; base10 oil lamp vs magic lamp50 (3/8 discount gives 4 vs19); NetHack 3.6.7_Released objects.c/shk.c set_cost. Not a wish source. Keep for light. T23770 switched lamp on in D6 dark corridor before black light exploded, intact. T23786 turned off at safe D7 native up before save."
+      "notes": "T23375 exact lamp pickup D11 x45,13, apply T23382 exact Your lamp is now on. Actual functional light. Do not rub or assume magic until safe BUC/price ID; potential wish source only hypothesis. T23409 actual Your lamp is now off, after returning to lit room. T23413 relit after climbing to dark D10; exact lamp now on. T23427 switched off on lit D9. T23490–93 lawful altar BUC and exact pickup menu uncursed. T23512 Tuktoyaktuk offered 4 gold actual, refusal and no-charge pickup q; base10 oil lamp vs magic lamp50 (3/8 discount gives 4 vs19); NetHack 3.6.7_Released objects.c/shk.c set_cost. Not a wish source. Keep for light. T23770 switched lamp on in D6 dark corridor before black light exploded, intact. T23786 turned off at safe D7 native up before save. Lit T24177, still lit T24268."
     },
     {
       "letter": "r",
@@ -1548,6 +1548,30 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "D19 x37,15 exactly 3 via count pickup 3, T24201; no burden."
+    },
+    {
+      "letter": "F",
+      "identity": "pair of water walking boots +0",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "T24241 exact extracted from t, preserve C speed boots on dry land; only switch on safe dry position before water; sighted warning route and no adjacent aquatic threat."
+    },
+    {
+      "letter": "D",
+      "identity": "potion of blindness",
+      "quantity": 1,
+      "buc": "blessed",
+      "wear": "carried",
+      "notes": "T24241 exact extracted from t. 3.6.7 potion.c POT_BLINDNESS rn1(200,250-125*bcsign)=125–324 turns; use only after dry preposition and verify Blind, within 80 turns kill/abort, never cure with horn until Medusa death confirmed or opaque safe refuge. Telepathy available. Not stoning cure."
+    },
+    {
+      "letter": "s",
+      "identity": "lump of royal jelly",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "T24241 exact last jelly removed from bag, reserve until hunger or essential healing."
     }
   ],
   "identified_items": [
@@ -2193,7 +2217,8 @@
     "D17 recovery T24101–145: actual teleport x57,5, north loop via51,2→50,2→45,4→45,5→45,6→46,7→46,8→46,9→40,11→39,11→24,12. HP restored128; last carried jelly eaten T24122, St18/11; 1 in bag. Warning2 in north west corridor x22,8 moved away; south route to x11,14 clear. Recovered j club9,14, d knife8,14, o dagger and R spear7,14 exact. Quantum mechanic not killed (no longer nearby); all ranged assets restored, no repeat teleports. Native down5,16 D18 up30,6 HP128/128 AC−3 normal. q lamp lit.",
     "D18 T24145–171: now VERIFIED much shorter east approach from up30,6→41,6→42..49,5→50,6..9→51,10→52,11→53,12→54,13→57,14→58,14 doorway→67,14→71,10 native down. Avoided west/south threats entirely. Hidden door auto found x67,14 nearby, not used. D19 up64,3 T24171, warning1 x69,7 distant. q lamp off T24172; native S/y confirmed same Ensslin EU launcher r Resume last save [nh367-hdf]. No explicit owner pause, scheduled window handoff.",
     "D19 T24172–24226: direct south bypass started, warning2 at61,12 exact umber hulk revealed on moving to60,13; bite 7HP, no Conf, immediate via61,14→60,15→west before further attacks, min121. Spear thrown and recovered56,15. Snake x53,15 one bite, 2 Excal blows killed; fresh corpse ate poison unaffected, safe. Avoided rust/water trap53,16. Full recovery, peaceful dwarf king and rock mole bypassed, 3 rocks picked37,15. West→21,16→11,7→10,6→19,3 native down. D20 up17,9 full128, q lamp lit. No known adjacent threat.",
-    "D20 T24226–24241: earth elemental warning2 exact /M, bypassed north via25,8→25,7→29,7→30,6 diagonal around peaceful gnome king→31,4→32,4 temple. Priestess Loki peaceful. Altar35,5: recovered c exact uncursed, W c +0 elven shield AC−3→−5. BUC j club and n3 rocks both uncursed and exact pickup. No prayer or sacrifice; full128, normal. q lamp lit."
+    "D20 T24226–24241: earth elemental warning2 exact /M, bypassed north via25,8→25,7→29,7→30,6 diagonal around peaceful gnome king→31,4→32,4 temple. Priestess Loki peaceful. Altar35,5: recovered c exact uncursed, W c +0 elven shield AC−3→−5. BUC j club and n3 rocks both uncursed and exact pickup. No prayer or sacrifice; full128, normal. q lamp lit.",
+    "D20 T24241–268: t exact menu, extracted F uncursed+0 water walking boots, s uncursed last jelly, D blessed blindness potion; bag now Trollsbane, pickaxe, blank paper. Safe south alternative route35,5→35,7→36,8..11→35,12/13→34,14→34,15→31,16→9,14→8,9→8,8→7,6 native down. No contact, HP128/128 AC−5. G3/G7 controlled reversible D21 SCOUT only: source dat/dungeon.def medusa RNDLEVEL @(-5,4), 4 variants with safe initial up locations far apart from Medusa (medusa1 up5,14 vs36,10 closed inner room; medusa2 up4,9 vs68,10 across map, titan2,5 possible, immediate up if hostile; medusa3 up32..39,1..7 vs shuffled8,6/66,5/46,15 in walled rooms, shortsighted; medusa4 up67..74 vs shuffled4..10,4..12 left palace). No bones for special medusa boneid none per src/bones.c no_bones_level. Retain speed/invis/warning, full HP, inspect arrival before any action; if actual special variant, identify layout and retreat before unsafe crossing. Source mhitu.c gazemu AD_STON instant if canseemon&&couldsee&& !Stone_resistance, invisibility does not prevent. Blessed blindness 125–324 turns, use on dry safe preposition immediately before exposed approach. Source AD_WRAP drowns if already grabbed and attacker in pool && !Swimming&&!Amphibious, waterwalking NOT protection; avoid adjacent eel/kraken and nymph that may steal boots. Use source-monster stats and actual visible/warning glyphs, never step on unobserved water or into adjacency and never rely on teleport. Physical retreat plan required for crossing. Titan spell death touch values20–24, base16 in source; avoid if hostile, no MR. No commitment beyond reversible stair arrival until G7 evidence."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2281,7 +2306,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "Research precise Medusa 3.6.7 layouts and plane transition using authorized public source; extract bag last jelly and blessed blindness + waterwalking only when safe. Assess D21 actual arrival safety and return route; no optional descent if gate fails.",
+  "next_action": "D21 single reversible native descent at7,6 with speed boots/invis/warning, sighted, D blessed blindness and F water walking available. Verify actual level layout, up stair and threats immediately. Only scout safe dry starting area; no water crossing/Medusa LOS until G7 assessment actual variant. If hostile titan, gaze exposure, unsafe unknown, return up immediately.",
   "pending_prompt": null,
   "evidence": [
     {
