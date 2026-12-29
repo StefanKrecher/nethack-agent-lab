@@ -1,3 +1,10 @@
+# Current snapshot (2026-12-29 06:55 UTC)
+
+- Attempt 26 alive, native auto-handoff saved at D20 peaceful Loki altar35,5, T17973, 119/119 HP, Pw18/18, XL10 AC−5, gold1759, normal hunger, no encumbrance/status. Exact Ensslin EU launcher shows `r) Resume last save [nh367-hdf]`.
+- D19 beehive tackled, queen killed and remaining bees abandoned to avoid armed rock troll. Western exit and complete southern bypass between native stairs mapped. Black unicorn, dingo, raven and D20 jaguar killed; all three retained daggers recovered. D19 water trap53,16 mapped and bypassed on return. D20 peaceful temple located. 
+- New defensive milestone: uncursed +0 cloak of protection m verified, MC3, AC −5; not MR. Uncursed H teleportation scroll and two uncursed royal jelly, BUC on helmet, jungle boots, three potions, scrolls and ring established. F not jumping/levitation; no verified water crossing or reflection/MR. Invisibility, warning and speed restored; healing n, horn h, lizard v, Excalibur remain. 
+- CP2466 commit `d061eae55761607fb06bac6e93b8031d6dfa57cc`, read-back and CI 52468276923 green. CP2462 schema failure corrected by CP2463 without gameplay during failure. No death or ascension; automatic resumption authorized. Next: safe identification at temple and defensiveness before Medusa.
+
 # Current snapshot (2026-12-29 05:56 UTC)
 
 - Attempt 26 alive; native auto-handoff saved D17 Rogue up45,11, T17528, HP119/119, Pw18/18, XL10 AC−3, gold1403, normal hunger, no encumbrance. Exact Hardfought EU Ensslin launcher shows `r) Resume last save [nh367-hdf]`.
