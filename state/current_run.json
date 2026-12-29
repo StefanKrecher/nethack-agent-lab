@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2413,
+  "sequence": 2414,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T02:04:10.639Z",
-  "checkpointed_at": "2026-12-29T02:04:10.639Z",
-  "base_revision": "c43e83f980908755ca3310913d2ec3d5383c75ef",
+  "observed_at": "2026-12-29T02:08:01.576Z",
+  "checkpointed_at": "2026-12-29T02:08:01.576Z",
+  "base_revision": "16f78fee16965acfd5a8c4c589a4fa4a18bd0a96",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 16017,
-    "x": 31,
-    "y": 15
+    "turn": 16043,
+    "x": 73,
+    "y": 16
   },
   "stats": {
     "hp": 105,
@@ -1259,7 +1259,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "D8 central route34,16→40,17→41,17→48,18→49,18→52,13→64,11→73,16. Avoid water nymph if present, traps and boulders; investigate ripe safe fresh nutrition. Assess D9 transfer with PR and actual return route, risk of soldier ant and bugbear. No descent if Weak.",
+  "next_action": "Refresh defensive E on D8 stair if feasible, then descend D9 only once with new PR, full HP and verified return. Inspect immediately; isolate threats with actual safe retreat, prioritize fresh safe corpse or food, retreat if crowd/sleep risk or HP deteriorates. Avoid irreversible advance while Hungry and no proven food.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3703,6 +3703,12 @@
       "observed_at": "2026-12-29T02:04:10.639Z",
       "turn": 16017,
       "summary": "D7 safely transited via17,12→35,13→46,16→47,10→53,5, no food or hostile visible. Native down53,5→D8 up31,15 T16017, full HP105, AC−4, Hungry unchanged. D8 known route and prior poison gate now materially improved by actual intrinsic PR."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T02:08:01.576Z",
+      "turn": 16043,
+      "summary": "G3/D9 controlled operation: prior T13659 ant sting HP82/94 and six warnings; current T16043 D8 native down73,16 HP105/105 AC−4, permanent PR, very fast, i2/j2 ranged, h horn, N2 healing, lit m, normal movement but Hungry since15987 (no food, seek fresh on route); verified reverse D8 corridor, native stair retreat previously succeeded. Soldier ant 3.6.7 speed18/bite2d4/sting3d4 poison, PR now removes poison consequence not physical; bugbear speed9 weapon2d4 plus weapon damage. Immediate observation after descent, retreat on pincer/disable/large damage; no assumptions about stale opponents. D8 route bypassed confirmed floating eye and stationary nymph; one grouped door step after new eye glyph appeared (T16022) violated strict stop-on-change; immediately identified and safely avoided, no damage. Future helper may only continue when prior reason=reached and no new threat/quota change."
     }
   ],
   "model_metadata": {
