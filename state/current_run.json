@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2592,
+  "sequence": 2593,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T15:22:32.721Z",
-  "checkpointed_at": "2026-12-29T15:22:32.721Z",
-  "base_revision": "725d95623c5a1649c50254ff3d5a55b8b46d407f",
+  "status": "paused",
+  "observed_at": "2026-12-29T15:27:34.174Z",
+  "checkpointed_at": "2026-12-29T15:27:34.174Z",
+  "base_revision": "8c15217d1903fd07819f06e32c0a616ecc7b21a3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 20,
-    "turn": 22054,
-    "x": 61,
-    "y": 5
+    "turn": 22120,
+    "x": 7,
+    "y": 7
   },
   "stats": {
     "hp": 127,
@@ -154,7 +154,7 @@
       "quantity": 0,
       "buc": "uncursed",
       "wear": "inside carried uncursed bag of holding t",
-      "notes": "Actual T16531 recovered from dwarf gear pile21,6; no hero attack on peaceful. T19229 placed x33,12 temporarily, exact recovered T19264. Weapon remains Excalibur. T20654 exact insertion into carried t uncursed bag, verified in later inventory t contains9; retained inside bag, not lost; former external letter p may be reassigned. T20804 temporarily removed, widened D6 wall16,13, Excalibur and alternate bow restored; T20811 exact reinserted into bag. T21202 removed from bag, T21205 dug D5 stone34,7, T21212 returned exact p after restoring sword and bow. No damage. T21749 removed; D20 x34,14 dug south through secret door34,15 T21751; Excalibur+bow exact restored, pickaxe reinserted T21753; bag8 unchanged. D16 temporary removal T21986; dug new west→south corridor and connected known room22,12, restored Excal+M and returned pickaxe T22025. Former letter p reused by new hexagonal wand not in bag."
+      "notes": "Actual T16531 recovered from dwarf gear pile21,6; no hero attack on peaceful. T19229 placed x33,12 temporarily, exact recovered T19264. Weapon remains Excalibur. T20654 exact insertion into carried t uncursed bag, verified in later inventory t contains9; retained inside bag, not lost; former external letter p may be reassigned. T20804 temporarily removed, widened D6 wall16,13, Excalibur and alternate bow restored; T20811 exact reinserted into bag. T21202 removed from bag, T21205 dug D5 stone34,7, T21212 returned exact p after restoring sword and bow. No damage. T21749 removed; D20 x34,14 dug south through secret door34,15 T21751; Excalibur+bow exact restored, pickaxe reinserted T21753; bag8 unchanged. D16 temporary removal T21986; dug new west→south corridor and connected known room22,12, restored Excal+M and returned pickaxe T22025. Former letter p reused by new hexagonal wand not in bag. D15 T22073 temporarily removed as q (p hexagonal wand carried); opened wall41,4 T22075, exact Excal and alternate bow restored, q returned to bag T22079; unencumbered. Bag9 exact."
     },
     {
       "letter": "q",
@@ -1298,7 +1298,7 @@
       "quantity": 5,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "D16 x38,16 57-rock pile, source 3.6.7 pickup.c count parameter, exact key 5 then comma yielded o - 5 rocks T21516, unencumbered. Ranged backup for passive/unknown opponents; original HAPAX o remains in bag under separate tracked identity. T21553 two rock hits vs unseen ape; one rock exact recovered at35,12 T21556, net4 outside (actual inventory check next). D18 T21605 count 5 pickup from 59, inventory verified o9 unencumbered T21630. D19 4 throws, 1 reclaimed; i exact o6 T21721. D20 two throws vs small mimic (one hit one miss), one recovered T21735; net5 pending next i. T21840 i exact five rocks. D16 picked 5 at38,16 T21944, dropped 5 at44,5 T21960 after acquiring Trollsbane, o5 net. D16 water elemental 3 thrown 2 recovered (i exact4 T22025), one thrown green mold not recovered, 2 picked at38,16 T22037 => net5 pending next i."
+      "notes": "D16 x38,16 57-rock pile, source 3.6.7 pickup.c count parameter, exact key 5 then comma yielded o - 5 rocks T21516, unencumbered. Ranged backup for passive/unknown opponents; original HAPAX o remains in bag under separate tracked identity. T21553 two rock hits vs unseen ape; one rock exact recovered at35,12 T21556, net4 outside (actual inventory check next). D18 T21605 count 5 pickup from 59, inventory verified o9 unencumbered T21630. D19 4 throws, 1 reclaimed; i exact o6 T21721. D20 two throws vs small mimic (one hit one miss), one recovered T21735; net5 pending next i. T21840 i exact five rocks. D16 picked 5 at38,16 T21944, dropped 5 at44,5 T21960 after acquiring Trollsbane, o5 net. D16 water elemental 3 thrown 2 recovered (i exact4 T22025), one thrown green mold not recovered, 2 picked at38,16 T22037 => net5 pending next i. T22120 i exact o5."
     },
     {
       "letter": "e",
@@ -1331,6 +1331,14 @@
       "buc": "unknown",
       "wear": "carried outside bag",
       "notes": "D16 x30,15 exact new pickup T22031; unknown BUC, no use. Potential high value identification candidate. Never place unknown wand into bag. Source 3.6.7 engrave.c cursed backfire possible; safe BUC before controlled engraving test."
+    },
+    {
+      "letter": "r",
+      "identity": "scroll of teleportation",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "D15 x40,3 behind known iron bars40,4, reached via actual opening made in wall41,4 and verified diagonal from41,4. Exact r pickup T22081. Distinct from H uncursed same-level emergency and I cursed levelport; BUC before use."
     }
   ],
   "identified_items": [
@@ -1803,7 +1811,8 @@
     "D18 T21858–886: short direct return from down71,10 via67,11→61,13→58,14→54,13→52,11→50,6→49,5→36,5→36,6→30,6 native up. Full HP restored T21861; door crash audible T21878, /M no monsters displayed, no other threats. D17 Rogue down5,16 T21886, gold display *, stairs %, doors +, full127. No current warning glyph in visible map.",
     "D17 T21886–21915: Rogue display uses gold *, parser now supports [*$]. Early chained helper invoked after path stopped on warning1, extra zero-action wall attempt and one already-safe move occurred; no damage, resynchronized and strengthened act5 to require exact adjacent expected dx/dy before key. Warning1 exact yeti at20,13 door; src monst.c LV5 speed15 two claws1d6/bite1d4, no disabling effect. Two controlled Excalibur blows killed T21897, 1HP max loss recovered, no corpse at door. Safe route via20,13→24,12→38,12→38,11 (diagonal door blocked, used orthogonal)→39,11→45,11 native up. D16 down3,9 T21915 full HP127, gold126, normal hunger, no immediate hostile; a glyph distant x54,16. Need seek concrete preparation.",
     "D16 T21915–960: known west→center room→45,13 north corridor→49,8→50,8→51,7→51,6→50..46,6 in newly explored dark room. Gold57 x45,5 and morning star named Trollsbane at44,5. Verified pickup into e (Burdened), immediately stored in bag t (now9), dropped five rocks to restore normal mobility, HP127. Warning2 in darkness west x36–38,5 and warning1 south behind wall x46–47,8; no voluntary contact yet. Source version verified: Trollsbane suppresses troll corpse revival while wielded (zap.c) and bonus vs trolls (artilist.h), no MR/reflection. BUC unknown, do not equip before verified safe. Artifact is strategically relevant to past water troll death; exact name observed, not yet full formal ID.",
-    "D16 T21960–22054: new northern room west x42,5→41,5, one search revealed hidden passage40,5 T21962. Warning2 in dark at37,5; 3 rock throws (1 hit), spear hit, exact /M water elemental at37,5, source LV8 speed6 one 5d6 physical (dry corridor); three controlled sword blows killed T21967 at HP127, spear+2 rocks recovered. West corridor to28,5 dead end after 17 bounded searches, heard sceptre judgment confirming court somewhere but no location/clear safe path. Used confirmed uncursed pickaxe to create west tunnel28,5→22,5 then south22,6..11 into previously known room22,12; no monsters or injury. Optional green gem21,5 left. Weapon/alternate restored and pickaxe returned bag, i exact bag9 and o4 T22025. In return corridor x30,15 stationary green mold exact /M, avoided acid passive melee, one rock killed at range, new hexagonal wand p picked. Straw golem at38,16 exact, two sword hits killed, minimum125 then full127, 2 rocks replenished. Hidden door48,7 auto discovered, leads same already-mapped north room; no need open. Native up56,12 via53,13→54,13→55,12 bypass trap54,12, D15 down61,5 T22054, full HP. D15 north central potential ? x40,3; inspect from safe point, see actual map. No MR/reflection, continue return to resource/BUC opportunities (D5 known altitude; seek food, controlled blindness)."
+    "D16 T21960–22054: new northern room west x42,5→41,5, one search revealed hidden passage40,5 T21962. Warning2 in dark at37,5; 3 rock throws (1 hit), spear hit, exact /M water elemental at37,5, source LV8 speed6 one 5d6 physical (dry corridor); three controlled sword blows killed T21967 at HP127, spear+2 rocks recovered. West corridor to28,5 dead end after 17 bounded searches, heard sceptre judgment confirming court somewhere but no location/clear safe path. Used confirmed uncursed pickaxe to create west tunnel28,5→22,5 then south22,6..11 into previously known room22,12; no monsters or injury. Optional green gem21,5 left. Weapon/alternate restored and pickaxe returned bag, i exact bag9 and o4 T22025. In return corridor x30,15 stationary green mold exact /M, avoided acid passive melee, one rock killed at range, new hexagonal wand p picked. Straw golem at38,16 exact, two sword hits killed, minimum125 then full127, 2 rocks replenished. Hidden door48,7 auto discovered, leads same already-mapped north room; no need open. Native up56,12 via53,13→54,13→55,12 bypass trap54,12, D15 down61,5 T22054, full HP. D15 north central potential ? x40,3; inspect from safe point, see actual map. No MR/reflection, continue return to resource/BUC opportunities (D5 known altitude; seek food, controlled blindness).",
+    "D15 T22054–22120: /O exact many royal jellies in hive x2..10 y14–16 plus northern scroll x40,3. Known north route from down61,5 via55,6→53,8→52,5→40,5. Farlook40,4 iron bars (not corridor), dug adjacent wall41,4 with q pickaxe, restored Excal+bow and q bag, normal mobility; verified path41,4→40,3 exact r teleportation scroll BUC unknown, returned. Safe long reverse route via34,18→27,16→26,16 trapped large box not opened→21,15→18,10→8,8. Peaceful dwarf avoided. Untrap south door8,9 no traps detected; opened T22110. Approach via8,9→8,10→7,11 bypass boulder8,11→6,12→6,13 known hive doorway. /M exact **19 killer bees** visible in hive, poison resistance confirmed but do not enter open swarm. Multiple lumps of royal jelly exist, no troll observed. Retreated without attacks to8,8, door closed second attempt T22119, native up7,7 safe. i exact r teleport unknown, H uncursed, I cursed, p hexagonal wand unknown, t bag9, o5, g shirt, L1, gold183. Native S/y verified Ensslin EU launcher r resume nh367-hdf. Next controlled bee clearance from protected single-file chokepoint (start6,12/13; retreat if multiple exposure, poison resistance not immunity to ordinary damage), then food pickup on live cleared tiles. No blind swarm entry."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1886,7 +1895,7 @@
     "H confirmed uncursed scroll of teleportation by Loki altar T17961–63, carried; ordinary teleport-permitted level only and not confused. Separately I confirmed cursed level-teleport scroll T20653, not equivalent to H. Very Fast, known native stairs, uncursed horn h, healing n, lizard v for delayed stoning, ring x regeneration; no confirmed teleport wand. No assuming prayer safe."
   ],
   "objective": "Acquire reflection or reliable controlled blindness and independent escape, improve XP toward XL14 and nutrition/armor while preserving Attempt 26; do not enter potential Medusa D21 until gate satisfied. Current D20→D19 retreat for concrete resource opportunities.",
-  "next_action": "D15 inspect north central ? x40,3 from known route, not unknown read; then existing path to D14 and toward D5 altar or other concrete equipment/food. Check exact inventory p/o and avoid stale traps/hostiles.",
+  "next_action": "Resume D15 x7,7 T22120, number_pad0. Food priority: D15 hive x2..10 y14–16 many royal jellies, actual 19 killer bees (confirmed PR, AC−7), do NOT enter open swarm. Reopen checked door x8,9; maintain single-file choke6,12/13, one-action observation, lure and kill isolated bees, abort if surrounded or HP/status adverse. Gather jelly only once safe. Then return to D14 and D5 altar for BUC of Trollsbane, shirt, hexagonal wand p and teleport r. No Medusa entry unprotected.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5404,6 +5413,12 @@
       "observed_at": "2026-12-29T15:22:32.721Z",
       "turn": 22054,
       "summary": "D16 new north route + shortcut, water elemental and acid mold handled, p hexagonal wand acquired, D15 native arrival full127."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T15:27:34.174Z",
+      "turn": 22120,
+      "summary": "D15 additional teleport scroll and actual hive food locations with nineteen bees. Safe retreat to closed door/north stair, native save and launcher verified. Full HP127 and normal hunger."
     }
   ],
   "model_metadata": {
