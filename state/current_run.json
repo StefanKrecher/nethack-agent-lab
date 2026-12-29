@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2720,
+  "sequence": 2721,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T21:43:44.294Z",
-  "checkpointed_at": "2026-12-29T21:43:44.294Z",
-  "base_revision": "a966a88aab2b77c7addb8a56a9715f6f4d31a243",
+  "observed_at": "2026-12-29T21:48:34.253Z",
+  "checkpointed_at": "2026-12-29T21:48:34.253Z",
+  "base_revision": "fc1c00f80e448ec7d9f443f38c75c88e8e2bb2c8",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 29,
+    "dungeon_level": 12,
     "max_dungeon_level": 29,
-    "turn": 25323,
-    "x": 7,
-    "y": 14
+    "turn": 25341,
+    "x": 41,
+    "y": 4
   },
   "stats": {
-    "hp": 119,
+    "hp": 66,
     "hp_max": 119,
     "power": 19,
     "power_max": 19,
@@ -290,7 +290,7 @@
       "identity": "pair of speed boots +0",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "worn",
+      "wear": "carried",
       "notes": "D3 large kobold at26,11 isolated physical attack speed6; killed T7562, exact pair combat boots found T7563 and collected; Loki altar uncursed T7597; safe wear T7602 exact 'You feel yourself speed up a bit more.' Inventory exact uncursed +0 pair of speed boots being worn. AC -1 compared to high boots -2; strategic mobility advantage. Preserve. T9120–26 removed for controlled blessed-scroll test; all verified re-worn T9138–44 AC−1/very fast restored. T25201 removed on dry shore solely for F crossing. T25266 re-equipped on D28 ordinary dry land."
     },
     {
@@ -1040,10 +1040,10 @@
     {
       "letter": "I",
       "identity": "scroll of teleportation",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "cursed",
       "wear": "carried",
-      "notes": "D15 fresh homunculus loot at50,5 exact pickup T18518. Separate from verified uncursed H; BUC unknown, do not assume immediate same-level escape (cursed causes levelport). Verify at altar. T20653 exact black flash and pickup; cursed level teleport, not same-level emergency, not Sokoban. T22430 attempted safe test stash on D4 DOWN stair75,6; items fell or were impacted down to D5. Not currently carried; recovery not verified. Potions muffled crash suggest broken, not confirmed individual outcomes. T22433 exact native D5 up stair6,11 pickup after migration; BUC and quantity unchanged, recovered."
+      "notes": "D15 fresh homunculus loot at50,5 exact pickup T18518. Separate from verified uncursed H; BUC unknown, do not assume immediate same-level escape (cursed causes levelport). Verify at altar. T20653 exact black flash and pickup; cursed level teleport, not same-level emergency, not Sokoban. T22430 attempted safe test stash on D4 DOWN stair75,6; items fell or were impacted down to D5. Not currently carried; recovery not verified. Potions muffled crash suggest broken, not confirmed individual outcomes. T22433 exact native D5 up stair6,11 pickup after migration; BUC and quantity unchanged, recovered. T25340 emergency read from dry D29 x6,20, exact disappears; T25341 D12 x41,4 HP66/119. Source teleport.c level_tele bypasses level noteleport; random_teleport_level bounds to dungeon, 1/5 stay risk. Actual successful retreat."
     },
     {
       "letter": "M",
@@ -1554,7 +1554,7 @@
       "identity": "pair of water walking boots +0",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried",
+      "wear": "worn",
       "notes": "T24241 exact extracted from t, preserve C speed boots on dry land; only switch on safe dry position before water; sighted warning route and no adjacent aquatic threat. T25203 switched on dry Medusa west shore, exact inventory water walking boots worn; AC−4. Never remove over water. T25264 removed dry D28 after Medusa; retain for Castle crossing if necessary."
     },
     {
@@ -1675,7 +1675,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "T25290 recovered from killed minotaur x3,4 D29; additional distinct wand, charge unknown, never bag. T25306,307,308,311 four verified south digging zaps opened7,15..18 dry, remaining charges unknown."
+      "notes": "T25290 recovered from killed minotaur x3,4 D29; additional distinct wand, charge unknown, never bag. T25306,307,308,311 four verified south digging zaps opened7,15..18 dry, remaining charges unknown. T25329 fifth charged horizontal use opened7,20 dry staging. Remaining unknown."
     },
     {
       "letter": "o",
@@ -1691,7 +1691,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "Ebony wand picked exact T25314 on dry D29 x6,20. T25323 safe dust engraving appended, exact 'The bugs on the floor slow down!' NetHack 3.6.7_Released engrave.c WAN_SLOW_MONSTER unique. One known charge used, BUC/remaining charges unknown; combat utility, not guarantee against grab, never bag."
+      "notes": "Ebony wand picked exact T25314 on dry D29 x6,20. T25323 safe dust engraving appended, exact 'The bugs on the floor slow down!' NetHack 3.6.7_Released engrave.c WAN_SLOW_MONSTER unique. One known charge used, BUC/remaining charges unknown; combat utility, not guarantee against grab, never bag. T25324 south slowed frost giant successfully, steth confirmed slow. T25340 NW directed at xorn in wall, no slowing confirmation, xorn attacked; 3 known charge attempts total incl engraving. Do not rely on line of effect to wall-walking monster occupying rock."
     }
   ],
   "identified_items": [
@@ -2388,7 +2388,8 @@
     "D29 dig east from6,4 opened wall at7,4. Moat water east9,4 and8,6; adjacent giant eel8,4 and shark8,5 revealed by warning when stepping to7,4 T25295. Retreated west to5,4, full HP; native save verified launcher Logged in as Ensslin, r resume nh367-hdf.",
     "D29 T25297 two charged cold rays east from dry5,4, ice bridge and two shark hits; giant eel missed, moved east10,4 then warning. Northeastern moat not safe. Via4,5→5,6→6,7→6,8 d fourth known charge opened southern wall6,9, proceeded6,9→6,10. Hidden polymorph trap6,10 triggered, exact new dwarf, XL11→10, HP max128→119, St18/13 Dx13 Co20 In7 Wi13 Ch8. #attributes verified same lawful dwarven Valkyrie Woman-at-arms, wielded longsword expert, HP119/119, XP5661, not burdened. Warning3 last5,8, other warnings2 x3,10 and lower south. Avoid exposure, verify trap/dungeon map before further steps.",
     "CASTLE confirmed D29: source dat/castle.des exact +8,+4 alignment. Drawbridge x13,12 east, raised; portcullis x14,12 #. West dry courtyard x8..12,y10..14, moat x13,y10..11,13..14, northern water y9 and southern y15. Dig wall7,12 from6,12 (d fifth verified use) allowed dry entry x8,12 T25303. Current live warnings3 x5,10 (pursuer), 2 x8,9, 1 x13,13 possible eel, 2 x8,17; numerous court warnings east behind walls. No immediate adjacency, no damage.",
-    "Castle south route: from dry8,12→9,12→8,13→7,14→7,15..18 via D four charges. D29 shark at8,18 steth exact XL10 HP42 AC2, neutral aligned, only 5d6 bite, two Excal strikes from dry7,17 killed T25310 HP119 unchanged. Tight diagonal7,17→6,18 rejected, permanent opening7,18. Via7,18→6,19→6,20 dry dead-end east wall7,20, ebony wand recovered. Giant spider at6,18 killed T25317 from6,19, corpse sampled T25318 confirmed poison unaffected, stopped eating due xorn9,18. Retreat7,17..14, full HP. E ebony controlled dust test exact slow monster T25323. Warning3 giant formerly3,20, recent6,18; xorn14,15, eel warning1 x13,13 and warning1 x15,14. South moat route x7,20 dry staging (wall still not dug) → x8..16 y20 water → x17..61 y20 dry. Need inspect exact route, avoid any aquatic warning within 2 and safe boots swap only away from combat. Castle drawbridge source only opening/knock/tonal instrument/Bell; no known available. Do not rely on un-ID no-effect wands A/i."
+    "Castle south route: from dry8,12→9,12→8,13→7,14→7,15..18 via D four charges. D29 shark at8,18 steth exact XL10 HP42 AC2, neutral aligned, only 5d6 bite, two Excal strikes from dry7,17 killed T25310 HP119 unchanged. Tight diagonal7,17→6,18 rejected, permanent opening7,18. Via7,18→6,19→6,20 dry dead-end east wall7,20, ebony wand recovered. Giant spider at6,18 killed T25317 from6,19, corpse sampled T25318 confirmed poison unaffected, stopped eating due xorn9,18. Retreat7,17..14, full HP. E ebony controlled dust test exact slow monster T25323. Warning3 giant formerly3,20, recent6,18; xorn14,15, eel warning1 x13,13 and warning1 x15,14. South moat route x7,20 dry staging (wall still not dug) → x8..16 y20 water → x17..61 y20 dry. Need inspect exact route, avoid any aquatic warning within 2 and safe boots swap only away from combat. Castle drawbridge source only opening/knock/tonal instrument/Bell; no known available. Do not rely on un-ID no-effect wands A/i.",
+    "Castle tactical setback T25323–25341. Frost giant potion blindness HP118; telepathy showed 2 L glyphs (one near front entrance x14–15,12, another throne), multiple D and soldiers; no MR/reflection means direct entry unacceptable. Horn cured. E slow succeeded, steth HP68/68 slow; killed with four controlled Excal hits HP108 at T25326. Multiple boulders, pushed one into moat, others remained7/8,16; bypass6,16→7,17. D opened7,20 from6,20; swapped F on dry x6,20 T25333 verified. Crossed8,9,10 y20 water with no damage. Warning2 moved from13→12,y20 distance2, G7 aborted back to shore. Xorn wallwalk ambushed from6,19: HP112→100 at7,20, unsuccessful slow ray NW then HP83, retreat6,20 HP65. Second xorn11,19. G8 selected cursed I teleport scroll because source NetHack 3.6.7 read.c SCR_TELEPORTATION calls level_tele for cursed; teleport.c noteleport not a level-tele barrier; random_teleport_level 1/5 stay, at botlevel other destinations upward bounded. Successful D12 relocation x41,4 T25341 HP66/119. No death, no Ascension, character intact. Current D12 old north-central room, warnings1 x41/43,y13 distant. Need heal, restore C, replenish emergency escape, find tonal instrument/wand opening or additional protection before return."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2476,7 +2477,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "Assess southern route to x7,20 dry shore, retrieve safe route, use F only once dry staging clear. Prefer bottom moat x8..16,y20 then dry17..61, actual verify no eel within 2, retreat at risk. Slow E can reduce monster speed from distance; not drowning protection. Avoid xorn/giant if possible. No usable instrument/opening, no MR/reflection; back route may expose rear trapdoors, avoid until safe solution.",
+  "next_action": "D12 x41,4 room and no immediate hostiles, restore C from safe dry ground and regen using x verified uncursed ring in safe room while retaining warning. Restore w promptly once HP recovered. Seek reliable Castle-access tool and MR/reflection, preferably lawful temple/shop and instrument before returning. Do not repeat water route under xorn pressure. Medusa remains dead, Castle D29 reached, known route from D12 onwards.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6630,6 +6631,12 @@
       "observed_at": "2026-12-29T21:43:44.294Z",
       "turn": 25323,
       "summary": "D29 south shark killed from dry at T25310, giant spider T25317; PR reconfirmed T25318. D29 E slow monster source-backed. Full119/119 HP, AC−4, current7,14. South return path formed but water crossing not attempted."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T21:48:34.253Z",
+      "turn": 25341,
+      "summary": "Emergency level teleport succeeded: D29 x6,20 T25340 HP65/119 after two xorn contacts and failed slow; read known cursed I; D12 x41,4 T25341 HP66/119 AC−4 XL10, lawful dwarf. F worn, C carried, no status effects."
     }
   ],
   "model_metadata": {
