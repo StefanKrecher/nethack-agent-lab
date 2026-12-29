@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2451,
+  "sequence": 2452,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T05:41:47.522Z",
-  "checkpointed_at": "2026-12-29T05:41:47.522Z",
-  "base_revision": "ab779eea7dc12d8c3d1de6e964fdd41ac77e2842",
+  "observed_at": "2026-12-29T05:47:49.477Z",
+  "checkpointed_at": "2026-12-29T05:47:49.477Z",
+  "base_revision": "78398fa99081b266b51cd7ce5eec47391367186a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 16,
-    "turn": 17377,
-    "x": 56,
-    "y": 12
+    "turn": 17425,
+    "x": 23,
+    "y": 13
   },
   "stats": {
-    "hp": 119,
+    "hp": 115,
     "hp_max": 119,
     "power": 18,
     "power_max": 18,
@@ -33,7 +33,7 @@
     "xl": 10,
     "hunger": "satiated",
     "encumbrance": "unencumbered",
-    "gold": 1011,
+    "gold": 1181,
     "wisdom": 13,
     "strength": 18,
     "dexterity": 15,
@@ -133,7 +133,7 @@
       "quantity": 2,
       "buc": "blessed",
       "wear": "carried",
-      "notes": "Rust monster ate one blessed dagger at T17091; exactly two recovered T17148 and now quivered. Two uncursed elven daggers recovered T17150."
+      "notes": "Rust monster ate one blessed dagger at T17091; exactly two recovered T17148 and now quivered. Two uncursed elven daggers recovered T17150. T17387 fired one at Xan (miss), recovered T17390 exact l dagger at ready; both retained by conservation."
     },
     {
       "letter": "o",
@@ -918,6 +918,38 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "D15 x7,8 picked T17226; direct zap lit field, one known charge used, remaining unknown."
+    },
+    {
+      "letter": "e",
+      "identity": "scroll labeled LOREM IPSUM",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 x57,13 T17378 picked; unknown ID/BUC, don't read blindly."
+    },
+    {
+      "letter": "g",
+      "identity": "helmet",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 x44,14 T17407 exact pickup; BUC/ench unknown; alternative to rusty orc helm after check."
+    },
+    {
+      "letter": "j",
+      "identity": "scroll labeled GHOTI",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 x45,15 T17408; unknown ID/BUC."
+    },
+    {
+      "letter": "v",
+      "identity": "lizard corpse",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 x23,13 T17425 exact pickup after kill T17424. 3.6.7 src/eat.c nonrotting_corpse includes PM_LIZARD; pre-effect fix_petrification on Stoned, also limits confusion/stun post-effect. Keep in main inventory, not routine food; e v immediately if hissing/stoning starts; no protection against instant petrification, still avoid bare contact/Medusa."
     }
   ],
   "identified_items": [
@@ -1279,7 +1311,8 @@
     "D13 native up8,16→10,16→10,15 open→10,14..12→9,11..9→8,8→8,7→8,6; peaceful fire giant /M verified, never attacked, waited indirectly by backtracking to locked door11,19 then giant moved. Small room down9,6 verified ':', fountain none observed, $144 at9,5. D13 quest call but portal not yet located; return once XL14/readiness. D14 arrival up52,16, hostile housecat killed no harm; gold136 x52,14, A balsa wand50,12 collected, engraving ambiguous. D14 west exit45,14→44,14→43..41,15→41,16..17→40,18→39..36,18→35,17→34,17 down confirmed. Warning2 in region x31–33,y17–19 avoided; no combat/no corpse consulted. D15 arrival exact native up7,7, room x5..10 y5..9 partly visible, new wand7,8, closed south door8,9, warning2 x7,15 distant.",
     "D15 T17225–17267: native up7,7 room x4..10 y5..9, B wand light from7,8, zap lit field. South door8,9 closed, warning2 x7,15; ant-like swarm glyphs x2..10 y14–15 fluctuate with sight and corpses, avoid. East route 7,7→8,8→9..11,8→12..14,9→15..18,10→18,11..14→19..21,14→21,13→22..28,13. U umber hulk confirmed /M T17243 around30,12, boulder31,13; it tunnels and confuses at long distance (gaze from29,13 while hero23,13, then from26,13 while hero18,14). h Horn had multiple Nothing seems to happen but actual clear T17251 and T17259; no HP loss, never melee. Alternative room entrance21,15 shows gold23,15 and h23,16 unknown, not explored because U nearby. Reversed known path to lit starter room up7,7 T17267. g candle consumed T17266, three f spare. U location uncertain last around26,13 / further west, warning2 at7,15 may be separate (do not assume identity), live reobserve. No immediate danger in up room, native S/y and authenticated launcher Ensslin Resume last save [nh367-hdf] confirmed.",
     "D15 route from up7,7→9,8→10,8→11,8→12..14,9→15..18,10→18,11..14→19..21,14→21,15→22..24,15→25,16→26,16 trapped box (do not open)→27,16 excavated wall→28,16 excavated corridor→29,17→30,17→31,18→32..34,18→34,17..13 excavated north bypass→34,12→35,11→34,10..9→35,8→36,7→37,6→38..52,5→52,6..7→53,8→54,8→55,7→56,6→57..61,5 native down. South door8,9 CLOSED; beehive x2..12,y14..16 many killer bees remain; queen killed. U last observed x8,11 and warnings x7,12, not killed. Cockatrice remained east of closed door38,17, no melee. Peaceful dwarf x22..24 y15–16. Rabid rat x54,7 last seen, bypassed with PR.",
-    "D16 native up56,12. Starter room x52..57,y12..16; west opening y12, east opening y15. Xan x54,13; a x54,16 unverified; scroll57,13, gold56,16."
+    "D16 native up56,12. Starter room x52..57,y12..16; west opening y12, east opening y15. Xan x54,13; a x54,16 unverified; scroll57,13, gold56,16.",
+    "D16 route from up56,12→57,13 scroll e→57,14..15→58,15→59,15..12→60,11..6; warning3 at door61,5, later opened and followed south; do not approach. Xan slain near59,12. Alternate west: up56,12→52,12→51,12 giant zombie destroyed, corpse left→50,12..9→49,8→48,8→47,9→46,10..11→45,12..13 doorway→44,14 helmet g→45,15 scroll j→44..38,16→37,16 opened door→36..34,16→33..28,15→27,15 kicked open→26,15→25,14→24,14→23,13 lizard slain and corpse secured. Room x16..26,y12..15, scroll x16,15, west exit x15,14."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1348,7 +1381,8 @@
     "D12 cockatrice still alive, last warning near40–41,8–10; no lizard corpse or stone resistance, never melee/handling corpse without gloves or cure. Rust monster ate ammunition and damaged helmet before killed, AC−3. All 4 daggers recovered. D12 court audible confirmed, huge warning cluster x40–45,y13–16 avoid. D13 quest portal expected; do not enter quest prematurely at XL10. Last prayer T14068, normal food T17019+spider17143, no food reserve except wolfsbane, preserve for lycanthropy. u effectively empty at T17115.",
     "D15 umber hulk (historical death monster) confirmed x30,12 then tunnels toward hero, long-range confusion gaze despite invisibility, no voluntary melee. Horn h uncursed often needs several tries, confirmed two successful cures. If next encounter avoid long line of sight; use known retreat, horn when distance >=3 and no adjacent active threats, no random movement while Conf. D15 closed south door8,9 nearby warning2 x7,15, unknown; ant swarm room distant. D15 B wand of light has one observed use, g candle consumed, three spares. A unknown non-distinctive engraving effect, u no normal charge. No teleport/MR/reflection/stoning cure. Current native save full HP, normal hunger but no food except wolfsbane.",
     "D15 giant beehive, queen killed but remaining swarm. Do not voluntarily re-enter; queen stings despite invis; normal hunger replaced with Satiated after ape corpse. D15 c confirmed east of door38,17: isolated by closed door, avoid. D15 U alive, capable of tunneling and gaze; avoid south route and never infer doors guarantee containment. Box26,16 confirmed trapped, not disarmed.",
-    "D16 xan threatens wounded legs even if poison resistant, avoid melee if practical. No stone cure/reflection/MR yet."
+    "D16 xan threatens wounded legs even if poison resistant, avoid melee if practical. No stone cure/reflection/MR yet.",
+    "D16 unknown strong warning3 in NE corridor (x60,6..11, later x59,11). D16 court audible at44,14; avoid bulk warning groups. Xan leg attack src/mhitu.c boot scratches generally benign but 1/5 pricks through ordinary high boots, wounds up to rnd(60-Dex) turns; PR not a countermeasure. Xan now killed, no wound. Lizard corpse cures delayed stoning only, never rely on it for instant Medusa gaze."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
@@ -1357,7 +1391,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Assess Xan and a from actual terminal; prioritize scroll pickup and safe route, ranged if xan advances, never blindly attack a glyph. Seek stronger armor/reflection/MR/escape and XL14+.",
+  "next_action": "Preserve lizard v permanently as emergency cure. Explore safe west room scroll x16,15 and west exit; seek BUC/ID equipment/scrolls, safe escape and defensive upgrades, XP14. Avoid NE warning3/court.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4029,6 +4063,12 @@
       "observed_at": "2026-12-29T05:41:47.522Z",
       "turn": 17377,
       "summary": "Native descent from D15 down61,5 to D16 up56,12; HP119/119, Pw18/18, AC-3 XL10 $1011 Satiated. starter lit x52..57,y12..16. Xan x54,13 /M confirmed. a glyph x54,16 either hidden or unidentified; scroll x57,13 and gold x56,16 visible. Return stair under hero."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T05:47:49.477Z",
+      "turn": 17425,
+      "summary": "D16 full health until giant zombie, minimum106, now115/119; Satiated, $1181, AC-3 XL10. Xan killed T17390, boots scratched but no damage or leg wound, thrown dagger recovered. High warning3 north of east corridor door opened, bypassed (not identified). Giant zombie destroyed with three Excalibur hits at x51,12; giant corpse avoided. New e LOREM IPSUM, g helmet, j GHOTI, v lizard corpse all exact. Lizard corpse strategic stoning cure per 3.6.7 source eat.c. No other inventory changes."
     }
   ],
   "model_metadata": {
