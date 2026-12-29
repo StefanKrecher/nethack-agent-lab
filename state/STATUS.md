@@ -1,3 +1,10 @@
+# Current snapshot (2026-12-29 08:27 UTC)
+
+- Attempt 26 alive, native auto-handoff saved D8 x51,11 T18727, HP119/119, Pw18/18, XL10 AC−5, gold1880, normal hunger, no encumbrance/status. Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
+- D15 isolated umber hulk killed after horn confusion cure; ogre king killed, all projectiles recovered. D14–D9 cleared on known return routes. D12 cockatrice killed exclusively ranged; corpse safely excluded from pickup. D10 tiger killed ranged. D9 identify M collected (BUC unknown), one food ration consumed (3 remain).
+- D8 two soldier ants killed, all three daggers recovered, nymph avoided. Last threats warning1 x44,11, ant x61,11, warning1 x55,14; no immediate adjacent threat. Goal to return Sokoban for gear/reflection before Medusa. K partly used lit, H uncursed teleport and I unknown BUC, lizard retained. 
+- CP2489 [commit](https://github.com/StefanKrecher/nethack-agent-lab/commit/585c6d2267577e1d07a15f012e72ea127b979f72) CI 52481662940 green, lessons updated CI green. No death/ascension. Next automatic wake restores same save, check number_pad; use west route to D7/Sokoban.
+
 # Current snapshot (2026-12-29 07:55 UTC)
 
 - Attempt 26 alive, native auto-handoff saved D15 x61,5 T18531, HP119/119, Pw18/18, XL10 AC−5, gold1880, normal hunger, no encumbrance/status. Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
