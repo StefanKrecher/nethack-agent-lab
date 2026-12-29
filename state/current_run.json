@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2458,
+  "sequence": 2459,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T06:11:47.198Z",
-  "checkpointed_at": "2026-12-29T06:11:47.198Z",
-  "base_revision": "77cd40406da71b60c3396e23135c9f0a88b7ad10",
+  "observed_at": "2026-12-29T06:16:25.087Z",
+  "checkpointed_at": "2026-12-29T06:16:25.087Z",
+  "base_revision": "52d3e4f8ea2e050dcdda13673222f9c14d177369",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 19,
+    "dungeon_level": 18,
     "max_dungeon_level": 19,
-    "turn": 17659,
-    "x": 64,
-    "y": 3
+    "turn": 17685,
+    "x": 71,
+    "y": 10
   },
   "stats": {
-    "hp": 113,
+    "hp": 104,
     "hp_max": 119,
     "power": 18,
     "power_max": 18,
@@ -99,10 +99,10 @@
     {
       "letter": "i",
       "identity": "elven daggers",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "uncursed",
       "wear": "quivered",
-      "notes": "Both recovered T17150, now not quivered; l ready. T17542 both thrown at Earth elemental, both hit, recovered exact i 2 uncursed elven daggers at T17552, at the ready."
+      "notes": "Both recovered T17150, now not quivered; l ready. T17542 both thrown at Earth elemental, both hit, recovered exact i 2 uncursed elven daggers at T17552, at the ready. Fired one at rock troll D19 T17665; hit but troll picked up dagger. Exact i1 at ready T17680. Do not recover at disproportionate risk."
     },
     {
       "letter": "j",
@@ -867,7 +867,7 @@
     {
       "letter": "f",
       "identity": "candles (unlit)",
-      "quantity": 3,
+      "quantity": 2,
       "buc": "uncursed",
       "wear": "carried",
       "notes": "Three reserve candles retrieved exact T16868."
@@ -918,7 +918,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "D15 x7,8 picked T17226; direct zap lit field, one known charge used, remaining unknown. Two additional successful illuminations at D16 T17436 and T17446; no confirmed charge count. Four more successful illuminations on Rogue level T17480, T17502, T17511, T17522; charge count remains unknown. Three more successful Rogue zaps T17535, T17568, T17583; remaining unknown. One more successful D17 illumination T17621, charge count remains unknown. Another verified illumination D18 T17627; likely limited charges; do not rely on exact count."
+      "notes": "D15 x7,8 picked T17226; direct zap lit field, one known charge used, remaining unknown. Two additional successful illuminations at D16 T17436 and T17446; no confirmed charge count. Four more successful illuminations on Rogue level T17480, T17502, T17511, T17522; charge count remains unknown. Three more successful Rogue zaps T17535, T17568, T17583; remaining unknown. One more successful D17 illumination T17621, charge count remains unknown. Another verified illumination D18 T17627; likely limited charges; do not rely on exact count. T17659 exact 'Nothing happens' on zap; effectively empty, do not repeat."
     },
     {
       "letter": "e",
@@ -999,6 +999,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "D18 x67,11 T17656 exact pickup. Appearance randomized, ID/BUC before wearing."
+    },
+    {
+      "letter": "K",
+      "identity": "partly used candle",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried, unlit",
+      "notes": "D19 T17659 #adjust 1f→K exact split, lit T17660, snuffed D18 T17685; remaining burn duration unknown."
     }
   ],
   "identified_items": [
@@ -1366,7 +1374,8 @@
     "D17 Rogue (gold '*' in status, '%' stairs, '+' open door even though normal glyph differs, ':' food ration, monsters uppercase). Native up45,11; no down yet. West route from up45,11→44..39,11→38,11→37..26,12 dead end, warning2 x23..24,11..12; possible secret corridor, no result after ~5 searches at26,12. N/E/S loop: up45,11→44,10→45,9→46,9..7→45,6..4→46,3→47..52,2→52,3..4→53..66,5→66,6..7→67..74,7→74,8..9→73,10→72..66,11→66,12..17→65..63,17→62..59,17→58..51,16→50,16→49,16→48,16→47,17 ration→46,16→45,16→45,15 door→45,14 (no diagonal from door)→44,13→44,12→44,11→45,11 up. All rooms on this loop lit. Yellow mold70,18 and violet fungus43,16 stationary; avoid. Down not present in mapped eastern rooms. Westward exploration is next objective; try bounded secret search west endpoint or lateral excavation (verify rogue dig permissions and warning, not blindly), alternatively inspect north room west wall and choose shorter safe route.",
     "D17 west connection up45,11→44..39,11→38,11→37..26,12→25,12 secret corridor revealed T17566→24,12 doorway→23,12→23,11..8→22..8,8→7,7→7,6 doorway→7,5→7,4→7,3 H teleport. West middle room x18..23 y11..12, south door20,13 UNEXPLORED; NW room x3..16 y2..5, ghost at3,2, no visible stair. Remaining SW room likely down; verify. Living ghost and R17 violet fungus/yellow mold avoided.",
     "D17 final SW from west-middle door20,13→20,14→19..7,14→7,15 doorway→7,16→6,16→5,16 down (display %). D17 northwestern ghost stash3,2 has ring mail, bow, arrows, two-handed sword, cheap fake Amulet left; all ghosts destroyed. Safe D17 direct return from down via SW path to middle, then secret corridor25,12 east to up45,11; no need traverse northwest ghost branch. D18 native up30,6; dark room immediate x29..31,y5..7, no threats visible.",
-    "D18 direct return route up30,6→31..36,6→36,5 (gold)→37..49,5→50,6..9→51,10→52,11→53,12→54,13→55..57,14→58,14 open door→59,14 soldier ant killed x59,13→60,14→61,13 scroll I→62,13→63..66,12→67,11 ring J→68..71,10 down. D19 native up64,3; dark, immediate room x63..65 y3..4; warning1 x69,7, no threat visible."
+    "D18 direct return route up30,6→31..36,6→36,5 (gold)→37..49,5→50,6..9→51,10→52,11→53,12→54,13→55..57,14→58,14 open door→59,14 soldier ant killed x59,13→60,14→61,13 scroll I→62,13→63..66,12→67,11 ring J→68..71,10 down. D19 native up64,3; dark, immediate room x63..65 y3..4; warning1 x69,7, no threat visible.",
+    "D19 native up64,3 room x62..72,y3..7; west doorway61,7 and corridor60,7. Rock troll last seen x63,5 equipped runed wand of lightning observed two zaps and uncursed elven dagger. Blue jelly x69,7 stationary avoid. Gold66,6 not recovered. Temporary blindness plus telepathy revealed live group a x34..43,y5..7 (identity unknown, likely swarm), T x71,15 (unknown), u x20,3, h x41,19. Do not infer permanent positions. Crashing rock sound after first lightning; potential tunneler unverified."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1437,7 +1446,8 @@
     "D15 giant beehive, queen killed but remaining swarm. Do not voluntarily re-enter; queen stings despite invis; normal hunger replaced with Satiated after ape corpse. D15 c confirmed east of door38,17: isolated by closed door, avoid. D15 U alive, capable of tunneling and gaze; avoid south route and never infer doors guarantee containment. Box26,16 confirmed trapped, not disarmed.",
     "D16 xan threatens wounded legs even if poison resistant, avoid melee if practical. No stone cure/reflection/MR yet.",
     "D16 unknown strong warning3 in NE corridor (x60,6..11, later x59,11). D16 court audible at44,14; avoid bulk warning groups. Xan leg attack src/mhitu.c boot scratches generally benign but 1/5 pricks through ordinary high boots, wounds up to rnd(60-Dex) turns; PR not a countermeasure. Xan now killed, no wound. Lizard corpse cures delayed stoning only, never rely on it for instant Medusa gaze.",
-    "D17 Rogue level display differs (gold *, all monster glyphs may differ; stairs %). Do not apply ordinary glyph movement assumptions or parser without verified status. B unverified species, do not fight blind."
+    "D17 Rogue level display differs (gold *, all monster glyphs may differ; stairs %). Do not apply ordinary glyph movement assumptions or parser without verified status. B unverified species, do not fight blind.",
+    "D19 rock troll carries lightning wand, 2 observed zaps, remaining charges unknown; high/critical risk at any HP without shock resistance/reflection, avoid alignment/rays and direct melee. Wand can blind, destroy rings/wands; actual blindness cured h and no inventory destruction verified. No reliable assumption that wielding dagger means wand exhausted. Prefer safe alternate route / improved defenses, not repeat lure in open room. D19 distant group of a glyphs via telepathy; avoid crowded zone."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
@@ -1447,7 +1457,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "D19 safe stair64,3: illuminate using B if charge remains, then consider splitting single candle f for travel if empty. Prioritize defensive acquisition and BUC/ID; avoid Medusa until proper protection/water route. H teleport and v lizard emergency, G3 food.",
+  "next_action": "D18 down71,10 safe after retreat, recover HP while exploring unexplored western/central D18 for altar/shop, equipment and ID. B empty, K snuffed. Need safe alternative D19 entry strategy, avoid open ray line and troll, not repeat lure. Preserve H teleport, v lizard; seek shock resistance/reflection and reliable defense.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4161,6 +4171,12 @@
       "observed_at": "2026-12-29T06:11:47.198Z",
       "turn": 17659,
       "summary": "D18 route completed, isolated soldier ant killed T17651, HP min110; PR preserved. Picked $131 at36,5 (gold1759), I ELBIB YLOH T17653, J moonstone ring T17656. Native down71,10 verified and descended to D19 up64,3 T17659 HP113/119 Pw18/18 AC-3 XL10 $1759. Starter dark, warning1 x69,7, no contact. No other inventory changes."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T06:16:25.087Z",
+      "turn": 17685,
+      "summary": "D19 wand B empty, split/lit K candle. Rock troll T x60,7 verified via /M; source 3.6.7 speed12, 3d6 weapon +2d8 claw +2d6 bite, regen, collects/wields items. One elven dagger hit then taken T17665. Tried luring to clear exit; unexpected lightning wand zap T17676, actual Blind HP102 T17679; h unicorn horn cured first attempt T17680. Exact complete inventory check T17680, all items intact besides dagger earlier; warning/invis/speed boots and H/v retained. Second lightning T17683 bounced and hit troll itself, hero unhurt (HP103). Gated retreat from native up64,3 back D18 down71,10, T17684 HP103, no troll followed. K candle snuffed T17685 HP104, normal hunger, no harmful statuses. No death."
     }
   ],
   "model_metadata": {
