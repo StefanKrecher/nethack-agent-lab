@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2620,
+  "sequence": 2621,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T16:42:31.690Z",
-  "checkpointed_at": "2026-12-29T16:42:31.690Z",
-  "base_revision": "178c5dc61d4d7dd3f7a92ff153c5699c5964f768",
+  "observed_at": "2026-12-29T16:44:16.946Z",
+  "checkpointed_at": "2026-12-29T16:44:16.946Z",
+  "base_revision": "3b115736bdecb2e07d68bab3b066b134d3ce164b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 5,
+    "dungeon_level": 4,
     "max_dungeon_level": 20,
-    "turn": 22693,
-    "x": 41,
-    "y": 7
+    "turn": 22715,
+    "x": 75,
+    "y": 6
   },
   "stats": {
     "hp": 128,
@@ -1907,7 +1907,8 @@
     "D9 T22580–97: reverse from60,15 toward62,9, warning2 became sergeant61,8. Source 3.6.7 monst.c LV8 spd10 base weapon2d6, no see invis. Three Excal hits killed; enemy zapped create monster after second hit, two coyotes spawned, next action killed sergeant, each coyote one strike, minHP127 and fully recovered. G1 defect: loop accepted extra zap message via overly broad prefix, subsequent action happened before explicit reassessment; corrected follow-up loop to exact hit/miss only. Second sergeant59,8 got one rock hit+one Excal then read teleport, retreated; third not engaged. First loot picked d knife/e helmet/f C-ration, no burden; spear recovered, three rocks left. No untested armor/wand use. Native D8 down73,16 full HP.",
     "D8 T22597–22630 reverse route from73,16→65,11. Warning1 identified lynx at63,11. Spear+knife hits, recovered both at63,11, one Excal strike killed pursuing lynx at63,12 without damage, avoided nymph and peaceful unicorn. West route y11→40,13→39,16→31,15, native up D7. Full HP128/128.",
     "D7 T22630–62: peaceful tengu <48,5> and later <28,10> avoided, new n rock picked, giant bat confirmed at35,15, one rock miss then two individually verified Excal hits killed; min HP126 and recovered128. Rock recovered. Ate carried s uncursed jelly T22651, normal hunger St18/05, seven remain inside bag; C-ration f external. Native D6 down61,4 no injury on arrival.",
-    "D6 T22662–93 direct north Oracle corridor, warning1 two below separating wall y7 avoided, no contact, D5 down41,7 native arrival full HP."
+    "D6 T22662–93 direct north Oracle corridor, warning1 two below separating wall y7 avoided, no contact, D5 down41,7 native arrival full HP.",
+    "D5 T22693–22715 north shortcut via34,7→28,5→y5 west. Warning1 turned exact Mordor orc27,8, kept distance≥3, no melee; earlier corpse pile bypassed. Native up6,11 D4 down75,6. No extra BUC detour (safe Minetown altar ahead). No gear dropped on stairs."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1994,7 +1995,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Acquire missing reliable Medusa gaze defense and stronger midgame gear, plus verified healing. Target previously unvisited lower Gnomish Mines/Mines' End after Minetown, instead of repeating explored DoD routes. Source 3.6.7 dat/mines.des minend-1/-2 two random tools+three random objects and gems/luckstone; minend-3 four random scrolls/spellbooks and luckstone. Favorable lawful dwarf, full HP128/AC−7/PR/FR/very-fast/invisibility, bag+food+tele; avoid uncontrolled dark hazards and preserve retreat. Price-ID unknown potions/ring at known Minetown general store if useful; do not assume there is current blindfold stock.",
-  "next_action": "D5 north shortcut34,7 then west stair6,11; if neutral altar area clear BUC new helmet/ration, else proceed to Minetown.",
+  "next_action": "D4 main west up23,11 to D3, then Mines branch down66,13. Preserve single session and verified known shortcuts.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5680,6 +5681,12 @@
       "observed_at": "2026-12-29T16:42:31.690Z",
       "turn": 22693,
       "summary": "D5 x41,7 T22693 HP128/128 AC−7 Pw19/19 XL11 normal. No damage D6."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T16:44:16.946Z",
+      "turn": 22715,
+      "summary": "D4 down75,6 T22715 full128 HP AC−7, normal hunger, no damage."
     }
   ],
   "model_metadata": {
