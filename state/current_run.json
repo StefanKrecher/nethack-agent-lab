@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2409,
+  "sequence": 2410,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T01:54:21.350Z",
-  "checkpointed_at": "2026-12-29T01:54:21.350Z",
-  "base_revision": "f3b6209d9aeed2049d8d24ec8eac2824e7f9a337",
+  "status": "paused",
+  "observed_at": "2026-12-29T01:55:50.291Z",
+  "checkpointed_at": "2026-12-29T01:55:50.291Z",
+  "base_revision": "5edec4585788f3983cd259f75beb05386b4556d7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 6,
     "max_dungeon_level": 10,
-    "turn": 15957,
-    "x": 10,
-    "y": 10
+    "turn": 15987,
+    "x": 61,
+    "y": 4
   },
   "stats": {
     "hp": 105,
@@ -31,7 +31,7 @@
     "power_max": 17,
     "ac": -4,
     "xl": 9,
-    "hunger": "normal",
+    "hunger": "hungry",
     "encumbrance": "unencumbered",
     "gold": 413,
     "wisdom": 13,
@@ -1186,7 +1186,8 @@
     "Mines D4 T15828–47: route to52,13 via48,7→49,5→50,5→51,10→52,11–13. Explicit G6 aborted full shuttle for yellow light approaching east via54,13; no injury. Weight reduction source ≤600 permitted final diagonal53,14 without dearmor. Cache at52,13 includes 18 arrows, 8 darts, two orcish daggers, elven spear, empty cancellation wand, cursed magic missile wand, leash; not assumed safe from monsters. Native up53,14→DoD D3 branch down66,13. Retain armor/PR, pursue main route D4–D9 rather than repeating Mines loop.",
     "Main D3 T15847–92: via66,13→59,12→58,11; giant ant hit, pet alive, gas spore eliminated safely ranged. Recovered i; central room through door46,10 and north through door30,5→18,6→9,6→door8,6→5,6 native down. D4 up23,11 actual full105/105, normal, AC−4. D3 cat last seen47,10; no cat on D4 observation.",
     "Main D4 T15892–925: known north route passed, avoided live wererat with distance and stair escape, no infection/HP damage observed. DoD D5 up6,11, neutral altar5,11, teleport trap5,10. Avoid west trap. Current goal down41,7 then D6 Oracle and D7.",
-    "Main D5 T15925–57: route6,11→10,6→14,6→24,9→17,15→23,16→26,16→35,10→41,7. No injury; warning38,13 avoided behind wall. DoD D6 up10,10 actual T15957."
+    "Main D5 T15925–57: route6,11→10,6→14,6→24,9→17,15→23,16→26,16→35,10→41,7. No injury; warning38,13 avoided behind wall. DoD D6 up10,10 actual T15957.",
+    "Main D6 T15957–987 transit north corridor to61,4 down, no damage or hostile; first Hungry T15987, no food in pack. D6 native saved. D7 next: known up13,7, prioritize fresh safe food while continuing toward D9/Sokoban, avoid prolonged hunger & weak; prayer last confirmed T14068, conditional only after verified safe applicability."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1257,7 +1258,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "D6 known north corridor10,10→15,5→54,6→61,4 down, avoid trap65,8. D7 branch and D9 readiness reassessment with PR. Watch hunger, m candle duration, need safe food; no known independent escape.",
+  "next_action": "Restore exact T15987 on D6 down61,4; validate CI. Hungry, no food. D7 known up13,7 and documented safe routes; seek safe fresh nutrition opportunistically, no old corpses. Before Weak use reliable prayer eligibility and safe conditions instead of blind starvation. Then D9/Sokoban PR-enabled gate assessment. No Mines loop. Keep i2 and j2 ranged, h horn, N2 healing, x regen, full core armor.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3677,6 +3678,12 @@
       "observed_at": "2026-12-29T01:54:21.350Z",
       "turn": 15957,
       "summary": "DoD D5 fully traversed known west/south loop, avoided stationary warning38,13 separated by wall; no HP loss, no old corpse consumed. Native down41,7→Oracle D6 up10,10 exact T15957 full105/105 AC−4, normal, no hostile display. Oracle centaur statues known static."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T01:55:50.291Z",
+      "turn": 15987,
+      "summary": "Oracle D6 north route from10,10 to61,4 down completed with HP105/105, AC−4; first Hungry exact T15987. Actual i inventory: a blessed +1 LS, c+3 shield, k+0 banded, t+0 faded pall, E+1 orc helm, C+0 speed boots, b warning/w invis worn, x regen, h horn, N2 healing, u opening, i2 elven daggers, j2 darts, g5 unlit candles and m1 partly used lit, z whistle, $413. No food or confirmed escape. Shift+S explicit Really save? y, actual EU launcher Logged in as Ensslin and r Resume last save [nh367-hdf] verified. Automatic handoff only, not owner pause."
     }
   ],
   "model_metadata": {
