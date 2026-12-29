@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2637,
+  "sequence": 2638,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T17:35:21.664Z",
-  "checkpointed_at": "2026-12-29T17:35:21.664Z",
-  "base_revision": "e4907affc36453f6c5ddef176cc703e4b6f495de",
+  "observed_at": "2026-12-29T17:42:11.594Z",
+  "checkpointed_at": "2026-12-29T17:42:11.594Z",
+  "base_revision": "c9d6b31f2ebdb76ca3cc6af78501b832572d2979",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,14 +20,14 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 23194,
-    "x": 47,
-    "y": 12
+    "turn": 23301,
+    "x": 5,
+    "y": 17
   },
   "stats": {
     "hp": 128,
     "hp_max": 128,
-    "power": 10,
+    "power": 19,
     "power_max": 19,
     "ac": -7,
     "xl": 11,
@@ -1483,6 +1483,22 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "T23194 #adjust split one from 5, use/applied Q and verified burns brightly; visible light radius 2. Extinguish when sufficient ambient light, do not waste reserve. Source src/invent.c doorganize and src/apply.c use_candle/use_lamp; dat/tower.des tower1 explicitly guarantees 4d2 each wax and tallow candles, so preserving 4 currently is adequate."
+    },
+    {
+      "letter": "e",
+      "identity": "violet gem",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T23291 Mines D10 x7,7, actual violet gem, not gray stone. Potential sale/protection gold."
+    },
+    {
+      "letter": "f",
+      "identity": "potion of blindness (BUBBLY)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T23301 exact ground item and selective pickup f on D10 x5,17. Confirm BUC at lawful altar. Deliberate temporary blindness 3.6.7 potion.c (uncursed 250–449 turns, BUC dependent), intrinsic telepathy already verified; candidate Medusa gate tool not yet sufficient without actual layout, duration and return/escape plan. Do not quaff now."
     }
   ],
   "identified_items": [
@@ -2094,7 +2110,8 @@
     "Mines D8 first survey T23042–60: native up11,17, trap10,17 avoided; K stethoscope x8,13 picked. Route8,13→19,12→23,8→28,9→30,7→32,5 new native down. C-ration consumed safely on Hungry T23051, normal. Peaceful G/h exact verified and avoided, no damage. Native D9 up20,18 first observed. D8 partial unexplored other regions; return route known.",
     "Mines D9 route T23060–96 up20,18 via33,19 diagonal to34,20 →42,20→42,16 diagonal41,15→40,10→42,6→42,4 anti-magic trap (Pw19→8, no HP damage; avoid where possible, unavoidable narrow passage)→44,3 spare speed boots left→49,4→54,8→53,5. L five candles picked, no current monsters; lower E branch south x54 and east x66 unexplored; preserve route.",
     "D9 T23096–23193: east branch via65,5→66,4→73,7→73,10 terminates in SE with teleport trap74,9 avoided; south fork x53 goes to southeast room, no down. Returned to 42,3; known anti-magic trap42,4 unavoidable on narrow return caused Pw15→8, no HP harm. At x41,8 warning1 identified hostile dog, controlled combat at41,12 killed in two observed Excal hits, no damage. West via42,20→34,20→33,20 skirted violet fungus without attacking, no damage; 23,13→18,11→21,10→24,7 avoided falling rock trap20,9; actual native down24,5. Verified G and h peacefully avoided; Y at27,10 identity unknown (not currently visible), withdrew north away without combat. D10 native up47,13 confirmed after descent, only visible peaceful gnome49,13; dark locally 1-square visibility. Saved exact native Shift+s confirmation and returned to logged-in Ensslin menu r Resume last save nh367-hdf.",
-    "D10 T23193–94: restore default number_pad=1 caused k (kick) direction prompt; escaped at zero elapsed turns, O page2 number_pad 0 off verified movement. Current47,12, peaceful gnome, limited ambient light. Single lit Q candle split from L four reserve; actual inventory. Source NetHack-3.6.7_Released dat/tower.des guaranteed 4d2 wax and 4d2 tallow candles, thus not sacrificing unique invocation resource."
+    "D10 T23193–94: restore default number_pad=1 caused k (kick) direction prompt; escaped at zero elapsed turns, O page2 number_pad 0 off verified movement. Current47,12, peaceful gnome, limited ambient light. Single lit Q candle split from L four reserve; actual inventory. Source NetHack-3.6.7_Released dat/tower.des guaranteed 4d2 wax and 4d2 tallow candles, thus not sacrificing unique invocation resource.",
+    "D10 T23194–23301: single Q candle active. Native up47,13; north via48,8→48,4→57,5→65,4→75,2→75,13→76,18 dead end. Warning1 actual succubus69,9; female same-sex no seduction with SYSOPT_SEDUCE enabled (src/mhitu.c could_seduce), avoid regardless server option. Hostile horse also avoided, no damage. Return57,7 dead, to up area then west via43,13→35,12→33,12→30,12 scroll amnesia left→31,4 dwarf dug small deadend→26,10→17,10→9,9→8,3 dead end; violet gem e x7,7. SW route via11,11→10,13→9,15→5,17. Actual floor pile rock/crossbow/14 poisoned bolts/potion of blindness. Falling rock trap triggered at5,17; hard metal helm reduced damage, HP128 unchanged; selected potion f only. Lower x4,19 still visible frontier. Prior no down found; need continue."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2181,7 +2198,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "Explore dark D10 with single lit Q candle radius 2, snuff in lit zone or when exploration complete. Use observed local map only, seek Mines End and equipment.",
+  "next_action": "Preserve f blindness potion (unverified BUC) for potential Medusa controlled blind plan, identify at Minetown altar. Explore D10 SW x4,19; find native down/Mines End and alternative permanent gaze defense/other equipment. Avoid falling rock trap5,17 on return. Q candle lit; extinguish on lit floor.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5969,6 +5986,12 @@
       "observed_at": "2026-12-29T17:35:21.664Z",
       "turn": 23194,
       "summary": "At47,12 HP128/128 AC−7 Pw10/19 XL11 normal; #adjust split Q, lit and actual Q partly used candle (lit), L 4 candles. D10 adjacent map illuminated."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T17:42:11.594Z",
+      "turn": 23301,
+      "summary": "At D10 x5,17 T23301 HP128/128 AC−7 Pw19/19 XL11 normal; actual f potion of blindness after selective pickup; e violet gem acquired T23291. Falling rock trap at5,17, metal helmet protected with zero net HP damage. All foes avoided."
     }
   ],
   "model_metadata": {
