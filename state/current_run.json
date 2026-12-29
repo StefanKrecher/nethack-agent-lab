@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2454,
+  "sequence": 2455,
   "run_id": "attempt-26",
-  "status": "paused",
-  "observed_at": "2026-12-29T05:55:12.216Z",
-  "checkpointed_at": "2026-12-29T05:55:12.216Z",
-  "base_revision": "c70310e05705f1769d2bab36cff52729cbf2576f",
+  "status": "active",
+  "observed_at": "2026-12-29T06:00:23.746Z",
+  "checkpointed_at": "2026-12-29T06:00:23.746Z",
+  "base_revision": "4947449c82d1bbc7a54c93c0d1a26846b5146a5d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1419,7 +1419,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Resume exact D17 Rogue up45,11 T17528, remap number_pad off. Update status parser to accept both $ and * (existing helper closures may preserve old parser; use readR/untilR/goR/stepR on Rogue). West corridor endpoint26,12 likely concealed passage, warning2 near x23 last seen; seek alternate safe west approach, source-check Rogue generation/diggability, avoid prolonged searching. Need down staircase, defensive gear/MR/reflection/escape, XL14+.",
+  "next_action": "Rogue route west via alternative excavation or verified secret corridor. Source-check Rogue generation and digging.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4109,6 +4109,12 @@
       "observed_at": "2026-12-29T05:55:12.216Z",
       "turn": 17528,
       "summary": "D17 Rogue level native up45,11, T17528, HP119/119, Pw18/18 AC-3 XL10 *1403 gold normal hunger. Giant bat killed single attack T17450. Picked 222 gold T17453 and G food ration T17524. East/N/S circuit mapped and illuminated, no HP loss; yellow mold and violet fungus avoided. West corridor dead end26,12, five bounded searches did not expose doorway, warning2 x23,11 tracking, no melee. Native Shift+S then y, verified Hardfought EU original logged in as Ensslin and r Resume last save [nh367-hdf] at launcher; no game turn after T17528. Automatic handoff due execution window."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T06:00:23.746Z",
+      "turn": 17528,
+      "summary": "Native verified EU logged in Ensslin nh367-hdf 3.6.7-1 restore, exact D17 Rogue up45,11 T17528 HP119/119 AC-3 XL10 *1403, normal hunger. Restored number_pad off."
     }
   ],
   "model_metadata": {
