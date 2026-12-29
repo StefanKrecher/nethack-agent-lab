@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2656,
+  "sequence": 2657,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T18:25:51.280Z",
-  "checkpointed_at": "2026-12-29T18:25:51.280Z",
-  "base_revision": "4880b3f9efd3e6ce6c307374148cb32319956a27",
+  "observed_at": "2026-12-29T18:27:46.757Z",
+  "checkpointed_at": "2026-12-29T18:27:46.757Z",
+  "base_revision": "a0505b78d962305d9626013e2e2a416da0f3a06d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 6,
+    "dungeon_level": 7,
     "max_dungeon_level": 20,
-    "turn": 23753,
-    "x": 10,
-    "y": 10
+    "turn": 23785,
+    "x": 13,
+    "y": 7
   },
   "stats": {
     "hp": 128,
@@ -1503,11 +1503,11 @@
     },
     {
       "letter": "q",
-      "identity": "oil lamp (source-backed price identification; unlit)",
+      "identity": "oil lamp (source-backed price ID; lit)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "T23375 exact lamp pickup D11 x45,13, apply T23382 exact Your lamp is now on. Actual functional light. Do not rub or assume magic until safe BUC/price ID; potential wish source only hypothesis. T23409 actual Your lamp is now off, after returning to lit room. T23413 relit after climbing to dark D10; exact lamp now on. T23427 switched off on lit D9. T23490–93 lawful altar BUC and exact pickup menu uncursed. T23512 Tuktoyaktuk offered 4 gold actual, refusal and no-charge pickup q; base10 oil lamp vs magic lamp50 (3/8 discount gives 4 vs19); NetHack 3.6.7_Released objects.c/shk.c set_cost. Not a wish source. Keep for light."
+      "notes": "T23375 exact lamp pickup D11 x45,13, apply T23382 exact Your lamp is now on. Actual functional light. Do not rub or assume magic until safe BUC/price ID; potential wish source only hypothesis. T23409 actual Your lamp is now off, after returning to lit room. T23413 relit after climbing to dark D10; exact lamp now on. T23427 switched off on lit D9. T23490–93 lawful altar BUC and exact pickup menu uncursed. T23512 Tuktoyaktuk offered 4 gold actual, refusal and no-charge pickup q; base10 oil lamp vs magic lamp50 (3/8 discount gives 4 vs19); NetHack 3.6.7_Released objects.c/shk.c set_cost. Not a wish source. Keep for light. T23770 switched lamp on in D6 dark corridor before black light exploded, intact."
     },
     {
       "letter": "r",
@@ -2161,7 +2161,8 @@
     "Mines D4 return T23638–50 from47,13 via north loop avoiding rust trap49,4, permanent widened52,14 route. Depot52,13 old empty cancellation/cursed missile left. Exact f uncursed magic marker and u uncursed gray stone recovered selectively from known depot53,15 (past touchstone); other armor/boots/weapons left. Native up53,14→DoD D3 branch down66,13, HP128/128 AC−3 normal. Adjacent f at66,12 identity pending, likely prior kitten; verify /M before any move.",
     "Main D3 return T23650–97: tame kitten verified, east room66,13→47,10→46,10 open door→45,10→31,5, ate jelly then 2 extracted. North room guardian naga hatchling one hit kill HP128, fresh corpse eaten safely; dwarf peaceful bypassed via18,5, known boulder corridor to9,6→8,6 open door→5,6 ordinary down. Native main D4 up23,11, full128. No other injury.",
     "Main D4 T23697–728 route from up23,11 via31,13 doorway to 75,6 native down; boulder excluded, no hostiles, no harm. Main D5 up6,11; b acid blob glyph x4,9 historical, verify current and avoid. Trap5,10 known.",
-    "Main D5 T23728–53 from up6,11 through known north shortcut11,6→27,6→34,7→38,9→41,7 true native down (not40,7), known teleport trap5,10 excluded. Warnings left behind walls, no damage. D6 up10,10 actual, full128."
+    "Main D5 T23728–53 from up6,11 through known north shortcut11,6→27,6→34,7→38,9→41,7 true native down (not40,7), known teleport trap5,10 excluded. Warnings left behind walls, no damage. D6 up10,10 actual, full128.",
+    "Main D6 T23753–85 from up10,10 through north corridor; warning1 behind walls bypassed. At38,6 lit q to identify nearby warning1; actual black-light explosion caused hallucination, no HP harm. h horn immediately cured T23771, exact Everything looks SO boring now. Continued known corridor to61,4 native down, D7 up13,7 HP128/128 normal."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2249,7 +2250,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "D6 ordinary down61,4 (confirm actual map), avoid Oracle/statues/traps. Then D7→D8 shield candidate.",
+  "next_action": "D7 known route toward main down53,5 (avoid Sokoban up11,17, boulder20,13 and other hazards). D8 up31,15, shield candidate29,18. Inspect actual gear and BUC before wearing; no blind equip. Need save at safe spot before next scheduled wake.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6151,6 +6152,12 @@
       "observed_at": "2026-12-29T18:25:51.280Z",
       "turn": 23753,
       "summary": "DoD D6 up10,10 HP128/128 AC−3 normal, St18/09. No harm."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T18:27:46.757Z",
+      "turn": 23785,
+      "summary": "DoD D7 up13,7 HP128/128 AC−3 normal, St18/09. Black light hallucination cured with horn; lamp lit, no other adverse effect."
     }
   ],
   "model_metadata": {
