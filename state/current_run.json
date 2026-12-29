@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2542,
+  "sequence": 2543,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T12:12:24.732Z",
-  "checkpointed_at": "2026-12-29T12:12:24.732Z",
-  "base_revision": "64b261ea83d7d02e80337f775f6e5b556b6efcd5",
+  "observed_at": "2026-12-29T12:13:26.031Z",
+  "checkpointed_at": "2026-12-29T12:13:26.031Z",
+  "base_revision": "2bce6f1d99934ade0b3efc39343ecbf1f9a594fe",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 5,
+    "dungeon_level": 6,
     "max_dungeon_level": 20,
-    "turn": 20506,
-    "x": 46,
-    "y": 10
+    "turn": 20531,
+    "x": 38,
+    "y": 12
   },
   "stats": {
     "hp": 127,
@@ -1648,7 +1648,8 @@
     "Sokoban final 4b SOLVED and prize bag acquired at x42,14 T20446; scroll ELAM EBOW left (source cursed scare monster). Stash x42,14 five items: lizard corpse, cursed GHOTI and LOREM IPSUM scrolls, sky blue potion, cursed moonstone ring. Faded pall x50,14. Gold 2738 on cube loot x46,14 (observed T20443, recheck), daggers/potion/gem there. Remaining avoidable zoo threats blue jelly/cold, red mold/fire, two warning1 lower room (likely piercers but exact ID required), peaceful gnome king. Left side warning1 across wall. Exit east x49,16 then north x50,5 and west to stairs x32,19 via solved board. Quest/Medusa gates not ready, no reflection/MR.",
     "Cube loot x46,14 gold collected T20449, total4210. Remaining loot low priority: 2 daggers, milky potion, white gem, corpse; no need to risk carrying burden. Prize alcove and skip remaining monsters. Current x46,14.",
     "Sokoban D3 fully solved and left; rear lynx dead, rock mole avoided. D4 return x46,10 T20493. All holes filled, old map down36,16; current F x45,7. Route through east room x48,14 open then corridor y15 west, down36,16; verify new threats. G7 arrows by conservation (T20446 8, two shots, one recovered). R spear back on person.",
-    "Sokoban D5 return x46,10, actual map solved, down29,7. Exit path east room x50,15→y16 corridor west, traverse west room avoiding spare boulders. Confirm route from live map."
+    "Sokoban D5 return x46,10, actual map solved, down29,7. Exit path east room x50,15→y16 corridor west, traverse west room avoiding spare boulders. Confirm route from live map.",
+    "Sokoban D6 return x38,12; exit branch x39,10 (>) via west chamber south loop and eastern room. Warning1 x43,13; prior spotted jelly, no contact, confirm current identity."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1731,7 +1732,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Exit solved Sokoban D5 through down29,7, verify D6 arrival. Continue to nearest known neutral altar DoD D5 x5,11 for safe BUC.",
+  "next_action": "Exit bottom Sokoban D6 safely to DoD D7, verify warning in route. Return to DoD D5 neutral Odin altar for BUC check, then Tyr Minetown for protection if feasible.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4949,6 +4950,12 @@
       "observed_at": "2026-12-29T12:12:24.732Z",
       "turn": 20506,
       "summary": "Sokoban D4 solved corridor verified each move from x46,10 via x48,14/y15 to down36,16; no combat or HP loss. Descended to D5, arrival x46,10 T20506 full HP, normal status and no visible monsters. Actual D5 down29,7. No pet following observed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T12:13:26.031Z",
+      "turn": 20531,
+      "summary": "D5 solved route traversed 40 individually verified orthogonal movements, conservative strict floor BFS; down29,7, no hostile display or damage. D6 reached x38,12 T20531, full127 HP, normal status, warning1 at43,13 previously stationary spotted jelly but reidentify before encountering. Main branch exit x39,10 visible >."
     }
   ],
   "model_metadata": {
