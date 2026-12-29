@@ -1,3 +1,10 @@
+# Current snapshot (2026-12-29 10:28 UTC)
+
+- Attempt 26 alive, native auto-handoff saved **Sokoban D3 x34,12 T19961, HP127/127, Pw19/19, XL11, AC−5, gold1472, no hunger or encumbrance/status.** Same EU launcher Ensslin `r) Resume last save [nh367-hdf]` verified. Episode T19511→19961 +450 turns. No death/ascension.
+- **Blocker eliminated, eleven of eighteen Sokoban holes filled.** Backtracked with full ammo, killed giant mimic on x35,5 with final arrow T19753; fifth hole plugged. Subsequently spotted jelly and third large mimic cleared with reusable ranged weapons, fox killed with one dart. Plan index479/973 now actual. Seven holes remain (x42..48), x42 ) dart overlay after fox death; do not assume plug. New warning1 x36,14 overlaying actual boulder, must identify before continued push. No new damage. Original tame housecat confirmed alive; briefly appeared as dog after mimic corpse, exact /M showed tame housecat, safe swap confirmed. Distant zoo warnings remain behind barriers; reassess once route opens.
+- Equipment Excal a wielded, M bow alternate, zero arrows, P2 darts, Q spear quivered, R/S daggers (S corroded), l knife; G1 ration, g slime mold, L2 royal jelly, lizard v, heal n, unicorn h and cancellation O0:4. No MR/reflection yet. Do not lose critical kit on holes. Next: restore and verify, identify x36,14 warning, resume validated puzzle index479, verify every push and interruptions.
+- CP2528 [commit](https://github.com/StefanKrecher/nethack-agent-lab/commit/04e7564b37cbb725c3fe93c27d000777350c63fe) [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52501078599) green; lessons CI [green](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52501189927). Main untouched. Native save is session handoff, autonomous operation authorized.
+
 # Current snapshot (2026-12-29 09:57 UTC)
 
 - Attempt 26 alive, native auto-handoff saved **Gnomish Mines D4 x52,13 T19511, HP127/127, Pw19/19, XL11, AC−5, gold1472, no hunger or encumbrance/status.** Same EU launcher Ensslin `r) Resume last save [nh367-hdf]` verified. Episode T19264→19511 +247 turns. No death/ascension.
