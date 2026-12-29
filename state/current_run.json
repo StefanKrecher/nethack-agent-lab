@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2493,
+  "sequence": 2494,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T08:40:35.853Z",
-  "checkpointed_at": "2026-12-29T08:40:35.853Z",
-  "base_revision": "c7f7b5fe6c11d59676373109473c4fa1d3f5d609",
+  "observed_at": "2026-12-29T08:45:37.857Z",
+  "checkpointed_at": "2026-12-29T08:45:37.857Z",
+  "base_revision": "01f09825a7b05d491027e7f884ba71f5467d778c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Sokoban",
-    "dungeon_level": 5,
+    "dungeon_level": 4,
     "max_dungeon_level": 20,
-    "turn": 18792,
-    "x": 29,
-    "y": 7
+    "turn": 18823,
+    "x": 36,
+    "y": 16
   },
   "stats": {
     "hp": 119,
@@ -101,7 +101,7 @@
     {
       "letter": "i",
       "identity": "elven daggers",
-      "quantity": 1,
+      "quantity": 2,
       "buc": "uncursed",
       "wear": "carried",
       "notes": "Both recovered T17150, now not quivered; l ready. T17542 both thrown at Earth elemental, both hit, recovered exact i 2 uncursed elven daggers at T17552, at the ready. Fired one at rock troll D19 T17665; hit but troll picked up dagger. Exact i1 at ready T17680. Do not recover at disproportionate risk. T18519–20 three ranged hits on ogre lord from49,5; projectile piles visually x42,5 and43,5 last, potential monster pickup. Left due two high threats; none carried at T18531 exact inventory. Recover only if safe. T18550 exact recovered after ogre king threw and missed at x42,5."
@@ -1049,6 +1049,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "D9 x62,8 exact identified scroll observed and picked T18705; determine BUC on altar and use for high strategic value. Do not spend blindly."
+    },
+    {
+      "letter": "f",
+      "identity": "balsa wand (unidentified)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D5 x49,9 exact pickup T18820 and reread T18823. Same appearance as A; possible nothing/undead turning, no verified escape function."
     }
   ],
   "identified_items": [
@@ -1448,7 +1456,8 @@
     "D12 cockatrice killed T18624; corpse25,14 left, never pick/eat/touch. All projectiles recovered. Hidden passage found near31,11 T18633 (not required). North bypass remains usable, avoid court south and nymph x56,5. D11 down63,7 east room; C-shaped prior statue not assumed live; verify before approach.",
     "D10 tiger killed36,9, corpse left; both daggers recovered. D9 down60,15 and up61,5, direct connector via south room east door61,14→62,14→63,13→62,12/11..7→62,6→62,5→61,5 up. Inspect current route and exact glyphs; avoid NE court and old traps.",
     "D8 east Y11 route verified, curve x66,13→66,12→66,11→65,11→64,11 door. Two soldier ants killed at60,12 and52,11, corpse left; third remaining x61,11 last. Water nymph x55,14 bypassed min distance3, no theft. White unicorn peaceful verified, last x41,11, warning1 x44,11 actual identity unknown. Native save x51,11 in corridor, west route toward x42,12→41,12→40,13→39,16→31,15 up, check monsters, retain invis/PR, avoid nymph.",
-    "Sokoban D6 good route to up x38,y12; gray ooze and eye removed; D5 arrived x29,y7."
+    "Sokoban D6 good route to up x38,y12; gray ooze and eye removed; D5 arrived x29,y7.",
+    "Sokoban D4 third level actual map rows6-17 x30–49: -------------------- / |........|...|.....| / |.00..-00|.-.|.....| / |..|.0.0.|00.|.....| / |-.|..-..|.-.|..<..| / |...--.......|.....| / |...|.0.-...-|.....| / |.0.|0.|...--|.....| / |-0.|..-----------+| / |..0....%^^^^^^^^^.| / |...|.>------------- / --------. Native down36,16, up46,10, door48,14; 9 holes x39..47,y15. Match official version layout before pushing."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1531,7 +1540,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Avoid or controlled defeat of ants; traverse solved D5 to x46,y10 up stair, acquire useful wand/armor only when safe.",
+  "next_action": "Identify third puzzle exact map in 3.6.7 and validate deterministic solutions, push only one verified action per step. No optional fights, no teleport.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4455,6 +4464,12 @@
       "observed_at": "2026-12-29T08:40:35.853Z",
       "turn": 18792,
       "summary": "D6 gray ooze killed after two daggers and Excalibur, floating eye killed solely by ranged daggers; recovered all three verified in inventory. Climbed native stair to solved D5, full HP119 AC-5, no statuses. Two ant glyphs west, route east."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T08:45:37.857Z",
+      "turn": 18823,
+      "summary": "D5 killer bees x28,7 and50,15, giant ant, giant beetle after two daggers, horse, hostile kitten killed; all HP restored 119, AC-5. Jaguar avoided. Collected second uncursed elven dagger and new balsa wand. Climbed D5 native up46,10 to Sokoban D4 x36,16; layout visible, 9 holes, no visible monsters. Full inventory readback."
     }
   ],
   "model_metadata": {
