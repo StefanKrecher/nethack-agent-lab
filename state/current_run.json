@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2615,
+  "sequence": 2616,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T16:32:43.472Z",
-  "checkpointed_at": "2026-12-29T16:32:43.472Z",
-  "base_revision": "98908c614bb0fc84d785a4a4573bb0eb175e687a",
+  "observed_at": "2026-12-29T16:33:55.884Z",
+  "checkpointed_at": "2026-12-29T16:33:55.884Z",
+  "base_revision": "2a7b16abf250bee60274671fc2f4c24d7297bf7a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1335,10 +1335,10 @@
     {
       "letter": "r",
       "identity": "scroll of teleportation",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "wear": "carried outside bag",
-      "notes": "D15 x40,3 behind known iron bars40,4, reached via actual opening made in wall41,4 and verified diagonal from41,4. Exact r pickup T22081. Distinct from H uncursed same-level emergency and I cursed levelport; BUC before use."
+      "wear": "merged into H",
+      "notes": "D15 x40,3 behind known iron bars40,4, reached via actual opening made in wall41,4 and verified diagonal from41,4. Exact r pickup T22081. Distinct from H uncursed same-level emergency and I cursed levelport; BUC before use. T22422 merged into H2; T22579 restore inventory confirms H2/I1 only, no separate r."
     },
     {
       "letter": "e",
@@ -1957,8 +1957,8 @@
     "After T22430 no carried confirmed teleport or healing potion; use verified very fast mobility, stairs, unicorn horn and invisibility, prioritize recovering migrated teleport scrolls from D5 up stair region. Do not rely on stale H/I/n entries.",
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
-  "objective": "Acquire reflection or reliable controlled blindness and independent escape, improve XP toward XL14 and nutrition/armor while preserving Attempt 26; do not enter potential Medusa D21 until gate satisfied. Current D20→D19 retreat for concrete resource opportunities.",
-  "next_action": "Resume exact D10 x45,14 T22579, number_pad0. Maintain H2/I outside and one jelly outside, 7 in bag. No confirmed healing (lost by stair impact), prioritize safe acquisition or identify potions. Continue targeted remaining unexplored D11–20/shops, no Medusa without G7. D10 vault optional, do not pursue hazards for gold without strategic need.",
+  "objective": "Acquire missing reliable Medusa gaze defense and stronger midgame gear, plus verified healing. Target previously unvisited lower Gnomish Mines/Mines' End after Minetown, instead of repeating explored DoD routes. Source 3.6.7 dat/mines.des minend-1/-2 two random tools+three random objects and gems/luckstone; minend-3 four random scrolls/spellbooks and luckstone. Favorable lawful dwarf, full HP128/AC−7/PR/FR/very-fast/invisibility, bag+food+tele; avoid uncontrolled dark hazards and preserve retreat. Price-ID unknown potions/ring at known Minetown general store if useful; do not assume there is current blindfold stock.",
+  "next_action": "G3 strategic route: reverse known safe DoD D10→D3, use established Mines branch to Minetown, verify light/food and protection before lower Mines. G7 special level Mines' End source layout; inspect actual arrival and prepare traps/monster avoidance; only collect verified stones (no unidentified loadstone). No Medusa without gaze protection.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5614,6 +5614,12 @@
       "observed_at": "2026-12-29T16:32:43.472Z",
       "turn": 22579,
       "summary": "EU Hardfought launcher Ensslin [nh367-hdf] native restore 3.6.7-1 D10 x45,14 T22579 HP128/128 AC−7 Pw19/19 XL11. Exact state and number_pad0 restored; no gameplay turns."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T16:33:55.884Z",
+      "turn": 22579,
+      "summary": "Postrestore inventory exact H two uncursed teleport scrolls, I one cursed, s1 uncursed jelly, t9 entries, no independent r. Source dat/mines.des verifies still-unvisited Mines End guaranteed luckstone and potential random tools/scrolls."
     }
   ],
   "model_metadata": {
