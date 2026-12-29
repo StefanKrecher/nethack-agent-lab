@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2465,
+  "sequence": 2466,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T06:52:25.997Z",
-  "checkpointed_at": "2026-12-29T06:52:25.997Z",
-  "base_revision": "bb7080a7eb8c25eb0ebecc565d7920de5f8be928",
+  "status": "paused",
+  "observed_at": "2026-12-29T06:54:49.106Z",
+  "checkpointed_at": "2026-12-29T06:54:49.106Z",
+  "base_revision": "528697a3051c2aacc26ed7d62155d677821dc80f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 20,
     "max_dungeon_level": 20,
-    "turn": 17963,
+    "turn": 17973,
     "x": 35,
     "y": 5
   },
@@ -29,7 +29,7 @@
     "hp_max": 119,
     "power": 18,
     "power_max": 18,
-    "ac": -3,
+    "ac": -5,
     "xl": 10,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -54,7 +54,8 @@
     "T14777 uncursed elven cloak t replaced +0 orcish cloak g, AC improved −3→−4, intrinsic stealth already; source objects.c 3.6.7 cloak base AC1 MC1. No PR yet.",
     "T15501 intrinsic permanent POISON RESISTANCE acquired from fresh killer bee corpse, exact 'You feel healthy.' NetHack 3.6.7_Released src/eat.c givit POISON_RES sets HPoison_resistance |= FROMOUTSIDE. Actual corpse effects HP94→88 and St18→14, recover with known uncursed unicorn horn according to 3.6.7 mechanics. PR dramatically changes later threat assessment, not immunity to ordinary damage.",
     "Excalibur wielded: drain resistance and extrinsic automatic searching, +rnd(5) to-hit and +rnd(10) damage, source NetHack-3.6.7_Released include/artilist.h/src/artifact.c and detect.c, direct T16419 inventory.",
-    "Emergency delayed-petrification countermeasure now carried v lizard corpse, exact T17425. 3.6.7_Released src/eat.c nonrotting_corpse and PM_LIZARD case fix_petrification. No instant stone resistance; do not fight c or Medusa casually."
+    "Emergency delayed-petrification countermeasure now carried v lizard corpse, exact T17425. 3.6.7_Released src/eat.c nonrotting_corpse and PM_LIZARD case fix_petrification. No instant stone resistance; do not fight c or Medusa casually.",
+    "T17965+ exact uncursed +0 cloak of protection m worn, AC −3→−5, 3.6.7_Released src/objects.c PROTECTION, base AC3 and MC3; magic cancellation does NOT grant magic resistance or reflection. Ring invisibility restored right hand, C very fast restored T17973. All key gear confirmed."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -789,7 +790,7 @@
       "identity": "+0 elven cloak (faded pall, source-backed)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "worn",
+      "wear": "carried",
       "notes": "D7 second Woodland-elf69,6 exact pickup T14651; BUC before wear, current g orcish cloak. T14776 uncursed, worn T14777 exact AC−4, base AC1 and stealth from 3.6.7 objects.c; enchant 0 inferred from exact AC delta. Old g removed."
     },
     {
@@ -874,11 +875,11 @@
     },
     {
       "letter": "m",
-      "identity": "tattered cape (unidentified magic cloak appearance)",
+      "identity": "+0 cloak of protection",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D11 x44,5 picked T16870, do not wear without BUC and source-backed identification. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed."
+      "wear": "being worn",
+      "notes": "D11 x44,5 picked T16870, do not wear without BUC and source-backed identification. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed. T17965 exact wear 'You are now wearing a cloak of protection.' T17973 inventory exact uncursed +0. NetHack 3.6.7_Released src/objects.c base AC3, MC3; not magic resistance or reflection."
     },
     {
       "letter": "r",
@@ -962,11 +963,11 @@
     },
     {
       "letter": "F",
-      "identity": "pair of jungle boots",
+      "identity": "+0 pair of jungle boots (unidentified)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D16 x7,16 T17438 exact pickup; randomized magical boot appearance; identify and BUC before replacing speed boots, potential mobility only hypothesis. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed."
+      "notes": "D16 x7,16 T17438 exact pickup; randomized magical boot appearance; identify and BUC before replacing speed boots, potential mobility only hypothesis. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed. Safe dry temple wear T17969 AC−5, no levitation/speed message; #jump 'You can't jump very far.' Not jumping or levitation boots, do not infer water walking. Removed T17971, C exact very fast restored T17973."
     },
     {
       "letter": "G",
@@ -1470,7 +1471,7 @@
     "H scroll of teleportation identified T17588, BUC unknown; available in emergency on teleport-permitted level, may level teleport if cursed/confused."
   ],
   "objective": "Advance toward midgame and ascension: explore D11 safely, increase food/escape/resistance capabilities, retain Excalibur + speed/invisibility/warning/PR; avoid excessive repeated searches.",
-  "next_action": "Loki altar secure BUC site, use safe identification and equipment testing, verify version-specific mechanics. Keep H uncursed teleport and uncursed healing n available. Avoid unidentified helmet, cursed J/j/e. Tattered cape m may be a useful magical cloak but do not assume MR. Preserve character at temple for safe handoff.",
+  "next_action": "Next automatic wake resume exact native save in D20 Loki temple altar35,5, CP2466 T17973 full HP AC−5. Verify live version/state. Use safe version-specific ID tests (uncursed A balsa, I ELBIB and potions q/s/r/d) without endangering temple; preserve MC3 cloak, warning/invis/very fast, H uncursed teleport, n healing, L2 royal jelly, v lizard. Need MR/reflection and verified water crossing before Medusa; consider D20 resources and safe XP rather than premature descent.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4226,6 +4227,12 @@
       "observed_at": "2026-12-29T06:52:25.997Z",
       "turn": 17963,
       "summary": "D20 jaguar identified and isolated; all three daggers hit; melee cost 5HP, kill T17949, all three exact recovered T17951. Encountered peaceful priestess of Loki and temple T17958; altar x35,5. G4 controlled BUC only, no prayer/sacrifice. At T17960–61 selectively dropped 11 slots, exact retrieval same letters: g helmet uncursed, F jungle boots uncursed, m tattered cape uncursed, L two royal jelly uncursed, I ELBIB YLOH uncursed, j GHOTI cursed, e LOREM IPSUM cursed, q black potion uncursed, s dark potion uncursed, r magenta potion uncursed, J moonstone ring cursed. H dropped alone and recovered T17962 exactly uncursed scroll of teleportation; A dropped/recovered T17963 exactly uncursed balsa wand. No item lost, no encumbrance, full HP119. Preserve confirmed emergency H; no assumption teleport on restricted levels. Helmet may be opposite alignment despite uncursed; do not wear before identity."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T06:54:49.106Z",
+      "turn": 17973,
+      "summary": "G4/G6 controlled equipment test at safe peaceful Loki altar. Removed uncursed invis ring w (body unfade) and elven cloak t; m wear autoidentified exact cloak of protection T17965, AC−5. Rewore ring w on right hand with invisibility message. Tested uncursed F jungle boots in dry temple per 3.6.7 src/do_wear.c; no levitation, #jump exact 'You can't jump very far', no known water crossing. Removed F T17971, C re-worn T17973 'You feel yourself speed up a bit more.' Exact inventory first page confirms all armor, m uncursed +0 cloak of protection, F uncursed +0, 4 G, 2 uncursed L, three daggers. Full HP119, AC−5, no harmful statuses, x35,5 peaceful priestess only. Native save confirmed by Hardfought Europe launcher Logged in as Ensslin, 'r) Resume last save [nh367-hdf]'. Auto-handoff for execution window, not user pause. No death/ascension."
     }
   ],
   "model_metadata": {
