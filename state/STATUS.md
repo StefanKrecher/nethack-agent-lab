@@ -1,3 +1,9 @@
+# Current verified snapshot — 2026-12-29 04:56 UTC
+
+Attempt 26, NetHack 3.6.7-1 Val-Dwa-Fem-Law. Native save D12 up61,16, T16900, HP105/105, Pw17/17, XL9, AC−4, $558, normal hunger, no encumbrance/status. CP2442 commit 672cf2d47af94548a26fb07de76bad1b57002a53 CI 52452493891 success. D10 west excavation solved navigation stall; actual D10 down42,4 and D11 down63,7, D12 reached. Excalibur +1 blessed rustproof wielded, uncursed pickaxe, speed boots, warning/invisibility, fire/cold/poison resistance. f3 candles, g1 lit, new m unknown tattered cape, r magenta potion, n healing, h horn. All daggers recovered after ranged fights. No confirmed MR/reflection/stoning cure/teleport escape; hunger currently normal, no food reserve. Next: restore exact D12, find food and gear/escape, identify m/r safely, continue normal progress. Native save is scheduled handoff, automatic continuation authorized.
+
+---
+
 ## 2026-12-29 05:00 CET — Attempt 26: Excalibur + uncursed pick-axe secured
 
 - **Native saved alive**, D6 up10,10 T16643 (+287), HP105/105 Pw17/17 XL9 AC−4, St18 Dx15 Co19 In7 Wi13 Ch10, $521, normal hunger, unencumbered. Hardfought EU original Ensslin launcher Resume nh367-hdf verified. Max D10 unchanged; recovery and four strategic improvements documented.
