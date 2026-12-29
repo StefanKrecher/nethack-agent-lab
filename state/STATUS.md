@@ -1,3 +1,11 @@
+# Current snapshot (2026-12-29 08:57 UTC)
+
+- Attempt 26 alive, native auto-handoff saved Sokoban D4 x42,15 T19092, HP119/119, Pw18/18, XL10 AC−5, gold1880, no hunger or encumbrance/status. Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
+- **Three of four Sokoban puzzles solved.** D6 and D5 safely traversed, gray ooze and eye removed, bee/ant/beetle/horse/hostile kitten defeated in controlled combat. D4 3b all ten holes filled using 429 verified individual cardinal actions from source-validated puzzle solution; green mold and mummy eliminated, all projectiles recovered. No lasting HP loss.
+- Last candle snuffed while short in lit Sokoban; N tiger eye ring and O curved wand collected (BUC/ID unknown), empty wand B discarded to remain unencumbered. Extra elven dagger and duplicate balsa wand also acquired.
+- Door48,14 remains locked; warning1 x45,13 behind it. Next use safe method to open, assess danger, reach native up46,10 and solve fourth puzzle to acquire reflection or bag of holding. No MR/reflection yet.
+- CP2497 [commit](https://github.com/StefanKrecher/nethack-agent-lab/commit/a75ea23616302f33fb250f6eb11181b479b7f702), CI 52486120997 green. Candidate lessons updated and green CI. No death/ascension. Next automatic wake resumes existing save after verifying exact checkpoint and number_pad.
+
 # Current snapshot (2026-12-29 08:27 UTC)
 
 - Attempt 26 alive, native auto-handoff saved D8 x51,11 T18727, HP119/119, Pw18/18, XL10 AC−5, gold1880, normal hunger, no encumbrance/status. Exact Ensslin EU launcher `r) Resume last save [nh367-hdf]`.
