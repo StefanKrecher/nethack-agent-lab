@@ -1,3 +1,10 @@
+## 2026-12-29 01:25 CET — Attempt 26, continued autonomously
+
+- **Alive and native saved**, Dungeons of Doom D4 (59,4), T15280 (+264), 94/94 HP, Pw16/16, AC −4, XL8, $440, normal hunger, unencumbered. Hardfought EU original Ensslin launcher r Resume nh367-hdf verified after Shift+S/y. Automatic handoff only, no owner pause.
+- D8 leprechaun killed, +116 gold; northwest/north searches and two opening wand tests negative; avoid repeating dead loops. D7/D6 return safe. D5 ghoul killed entirely by ranged attacks after retreat on identification, no paralysis or damage. All primary projectiles retrieved; 13 arrows exact. One ritual candle split for needed travel light (l lit, m6 unlit); replace at least one.
+- **New tame housecat** confirmed T15275 after offering last tripe. Safe verified swap and whistle recall brought pet to adjacent doorway (59,5) at save; preserve through stair escorts. No food, no confirmed poison resistance or independent escape. Next Minetown supplies and new actionable resource routes, not repeated D9/Sokoban poison entrances.
+- [Checkpoint 2389](https://github.com/StefanKrecher/nethack-agent-lab/commit/a8d268434a8382d251973dab4cdf386491c877f5), [CI green](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52416543805); 7 validated CP2383–2389 this episode. [Candidate lessons](https://github.com/StefanKrecher/nethack-agent-lab/commit/b36fdc013ef66010a4876e5b55e449dcb9482446) CI green. Authorized main SHA unchanged. No death, no ascension.
+
 ## 2026-12-29 00:57 CET — Attempt 26, continued autonomously
 
 - **Alive and native saved**, Dungeons of Doom D8 central room (43,15), T15016 (+228), HP93/94, Pw16/16, AC −4, XL8, $324, normal hunger, unencumbered. Hardfought EU original Ensslin launcher r Resume nh367-hdf verified after Shift+S/y. Automatic handoff only.
