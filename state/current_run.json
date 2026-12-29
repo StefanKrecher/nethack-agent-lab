@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2719,
+  "sequence": 2720,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T21:37:30.052Z",
-  "checkpointed_at": "2026-12-29T21:37:30.052Z",
-  "base_revision": "9ce422b6025d25c94b5914a7da17a589b2a5f3c3",
+  "observed_at": "2026-12-29T21:43:44.294Z",
+  "checkpointed_at": "2026-12-29T21:43:44.294Z",
+  "base_revision": "a966a88aab2b77c7addb8a56a9715f6f4d31a243",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 29,
     "max_dungeon_level": 29,
-    "turn": 25303,
-    "x": 8,
-    "y": 12
+    "turn": 25323,
+    "x": 7,
+    "y": 14
   },
   "stats": {
     "hp": 119,
@@ -1659,7 +1659,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "T25230 uranium wand picked on dry30,11 unencumbered; T25231–32 engraving formally ID Digging, one charge expended, remaining charges unknown. Emergency dry-floor dig-down candidate if safe; never bag unknown wand. Source dig.c zap_dig: closed/secret door razed, floor dighole, no hardfloor in medusa-1; avoid water-adjacent hole filling. T25240 zapped diagonal NE from39,14 at inner Medusa gate40,13; opening verified by step through at25241. One more charge consumed; remaining unknown. T25294 east and T25300 south D29 two additional verified digging rays; four known uses total, remaining unknown. T25302 fifth known charge used to open dry wall7,12 giving direct western courtyard access."
+      "notes": "T25230 uranium wand picked on dry30,11 unencumbered; T25231–32 engraving formally ID Digging, one charge expended, remaining charges unknown. Emergency dry-floor dig-down candidate if safe; never bag unknown wand. Source dig.c zap_dig: closed/secret door razed, floor dighole, no hardfloor in medusa-1; avoid water-adjacent hole filling. T25240 zapped diagonal NE from39,14 at inner Medusa gate40,13; opening verified by step through at25241. One more charge consumed; remaining unknown. T25294 east and T25300 south D29 two additional verified digging rays; four known uses total, remaining unknown. T25302 fifth known charge used to open dry wall7,12 giving direct western courtyard access. T25305 exact Nothing happens, ordinary charges depleted, do not rely."
     },
     {
       "letter": "j",
@@ -1675,7 +1675,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried outside bag",
-      "notes": "T25290 recovered from killed minotaur x3,4 D29; additional distinct wand, charge unknown, never bag."
+      "notes": "T25290 recovered from killed minotaur x3,4 D29; additional distinct wand, charge unknown, never bag. T25306,307,308,311 four verified south digging zaps opened7,15..18 dry, remaining charges unknown."
     },
     {
       "letter": "o",
@@ -1684,6 +1684,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "T25288 pickup x6,4 D29, duplicate of w, no blind wear."
+    },
+    {
+      "letter": "E",
+      "identity": "wand of slow monster (source-backed)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried outside bag",
+      "notes": "Ebony wand picked exact T25314 on dry D29 x6,20. T25323 safe dust engraving appended, exact 'The bugs on the floor slow down!' NetHack 3.6.7_Released engrave.c WAN_SLOW_MONSTER unique. One known charge used, BUC/remaining charges unknown; combat utility, not guarantee against grab, never bag."
     }
   ],
   "identified_items": [
@@ -1856,6 +1864,11 @@
       "appearance": "tattered cape",
       "identity": "cloak of protection",
       "confidence": "Actual Discoveries list T22993; golden and brown explicitly called by source-backed exact effect."
+    },
+    {
+      "appearance": "ebony wand",
+      "identity": "wand of slow monster",
+      "confidence": "T25323 exact 'The bugs on the floor slow down!' 3.6.7 engrave.c"
     }
   ],
   "map_summary": [
@@ -2374,7 +2387,8 @@
     "D28 short route from up21,4 to down18,19. D29 west maze native up2,8 observed; dungeon.def Dungeons of Doom base25+0..4, castle final level; #overview Dungeons levels1–29, strong candidate D29 Castle, actual moat/core yet not seen. D29 path up2,8→6,7→6,6→5,6→4,5→5,4→6,4→3,4→2,4. Minotaur source speed15, lethal melee, eliminated without HP loss by five individual cold rays T25282–87; exact kill and second digging wand D acquired T25290. Other warnings3 near west approach to up stair, warnings2 east. North branch east wall7,4 steth no secret; south branch2,5→2,6 boulder/dead-end. Need investigate eastward transition to Castle moat, may use controlled digging in diggable western maze (castle core NON_DIGGABLE), or alternative known corridor south from up2,8 if threats safely avoided.",
     "D29 dig east from6,4 opened wall at7,4. Moat water east9,4 and8,6; adjacent giant eel8,4 and shark8,5 revealed by warning when stepping to7,4 T25295. Retreated west to5,4, full HP; native save verified launcher Logged in as Ensslin, r resume nh367-hdf.",
     "D29 T25297 two charged cold rays east from dry5,4, ice bridge and two shark hits; giant eel missed, moved east10,4 then warning. Northeastern moat not safe. Via4,5→5,6→6,7→6,8 d fourth known charge opened southern wall6,9, proceeded6,9→6,10. Hidden polymorph trap6,10 triggered, exact new dwarf, XL11→10, HP max128→119, St18/13 Dx13 Co20 In7 Wi13 Ch8. #attributes verified same lawful dwarven Valkyrie Woman-at-arms, wielded longsword expert, HP119/119, XP5661, not burdened. Warning3 last5,8, other warnings2 x3,10 and lower south. Avoid exposure, verify trap/dungeon map before further steps.",
-    "CASTLE confirmed D29: source dat/castle.des exact +8,+4 alignment. Drawbridge x13,12 east, raised; portcullis x14,12 #. West dry courtyard x8..12,y10..14, moat x13,y10..11,13..14, northern water y9 and southern y15. Dig wall7,12 from6,12 (d fifth verified use) allowed dry entry x8,12 T25303. Current live warnings3 x5,10 (pursuer), 2 x8,9, 1 x13,13 possible eel, 2 x8,17; numerous court warnings east behind walls. No immediate adjacency, no damage."
+    "CASTLE confirmed D29: source dat/castle.des exact +8,+4 alignment. Drawbridge x13,12 east, raised; portcullis x14,12 #. West dry courtyard x8..12,y10..14, moat x13,y10..11,13..14, northern water y9 and southern y15. Dig wall7,12 from6,12 (d fifth verified use) allowed dry entry x8,12 T25303. Current live warnings3 x5,10 (pursuer), 2 x8,9, 1 x13,13 possible eel, 2 x8,17; numerous court warnings east behind walls. No immediate adjacency, no damage.",
+    "Castle south route: from dry8,12→9,12→8,13→7,14→7,15..18 via D four charges. D29 shark at8,18 steth exact XL10 HP42 AC2, neutral aligned, only 5d6 bite, two Excal strikes from dry7,17 killed T25310 HP119 unchanged. Tight diagonal7,17→6,18 rejected, permanent opening7,18. Via7,18→6,19→6,20 dry dead-end east wall7,20, ebony wand recovered. Giant spider at6,18 killed T25317 from6,19, corpse sampled T25318 confirmed poison unaffected, stopped eating due xorn9,18. Retreat7,17..14, full HP. E ebony controlled dust test exact slow monster T25323. Warning3 giant formerly3,20, recent6,18; xorn14,15, eel warning1 x13,13 and warning1 x15,14. South moat route x7,20 dry staging (wall still not dug) → x8..16 y20 water → x17..61 y20 dry. Need inspect exact route, avoid any aquatic warning within 2 and safe boots swap only away from combat. Castle drawbridge source only opening/knock/tonal instrument/Bell; no known available. Do not rely on un-ID no-effect wands A/i."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2462,7 +2476,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "D29 Castle west courtyard x8,12. Raised drawbridge x13,12. No verified opening/tonal instrument; previous opening wand exhausted. Assess alternatives including verified non-dig route, source-valid tune instrument or safely crossing moat with F and warning/escape. Need no exposure to eel wrap; no MR/reflection, avoid throne room/soldiers beyond bridge until safe route. Exact native up2,8 via maze; pursuer warning3 west.",
+  "next_action": "Assess southern route to x7,20 dry shore, retrieve safe route, use F only once dry staging clear. Prefer bottom moat x8..16,y20 then dry17..61, actual verify no eel within 2, retreat at risk. Slow E can reduce monster speed from distance; not drowning protection. Avoid xorn/giant if possible. No usable instrument/opening, no MR/reflection; back route may expose rear trapdoors, avoid until safe solution.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6610,6 +6624,12 @@
       "observed_at": "2026-12-29T21:37:30.052Z",
       "turn": 25303,
       "summary": "Castle actual confirmed by exact +8,+4 source layout and visible raised drawbridge, west moat and dry courtyard. Character at8,12 HP119/119 XL10 AC−4; d opened dry wall7,12 without water. G7 no approach to live adjacent aquatic enemy; still no MR/reflection."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T21:43:44.294Z",
+      "turn": 25323,
+      "summary": "D29 south shark killed from dry at T25310, giant spider T25317; PR reconfirmed T25318. D29 E slow monster source-backed. Full119/119 HP, AC−4, current7,14. South return path formed but water crossing not attempted."
     }
   ],
   "model_metadata": {
