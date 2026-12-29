@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2394,
+  "sequence": 2395,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-29T00:45:23.448Z",
-  "checkpointed_at": "2026-12-29T00:45:23.448Z",
-  "base_revision": "6024cf28894807d38f5d5b3a5ff3658cca721f3c",
+  "observed_at": "2026-12-29T00:49:36.440Z",
+  "checkpointed_at": "2026-12-29T00:49:36.440Z",
+  "base_revision": "0acd51872f0ccd9b254e9fcb12e95051c5f911a7",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 6,
     "max_dungeon_level": 10,
-    "turn": 15487,
+    "turn": 15501,
     "x": 13,
-    "y": 19
+    "y": 15
   },
   "stats": {
-    "hp": 94,
+    "hp": 88,
     "hp_max": 94,
     "power": 16,
     "power_max": 16,
@@ -35,7 +35,7 @@
     "encumbrance": "unencumbered",
     "gold": 440,
     "wisdom": 13,
-    "strength": 18,
+    "strength": 14,
     "dexterity": 15,
     "charisma": 10,
     "constitution": 19,
@@ -51,7 +51,8 @@
     "Extrinsic very fast speed: actual C uncursed +0 speed boots worn T7602, confirmed inventory and speed-up message. Source 3.6.7 objects.c FAST property. Intrinsic HFast XL7 retained; footwear grants stronger effective speed.",
     "Extrinsic invisibility via w uncursed ring of invisibility on right hand; warning via b uncursed black onyx ring, source-backed by actual warning digits on wear T8920, left hand. Keep both; warning glyphs 1–5 are hostile information, not passable terrain. No poison/sleep resistance verified.",
     "T9069 all temporarily stashed equipment retrieved, +0 banded mail and +0 dwarvish cloak re-worn, AC−1 restored; warning/invis/speed boots/shield/sword intact. Horn and lizard reserve back in pack; no marker/teleport reserve.",
-    "T14777 uncursed elven cloak t replaced +0 orcish cloak g, AC improved −3→−4, intrinsic stealth already; source objects.c 3.6.7 cloak base AC1 MC1. No PR yet."
+    "T14777 uncursed elven cloak t replaced +0 orcish cloak g, AC improved −3→−4, intrinsic stealth already; source objects.c 3.6.7 cloak base AC1 MC1. No PR yet.",
+    "T15501 intrinsic permanent POISON RESISTANCE acquired from fresh killer bee corpse, exact 'You feel healthy.' NetHack 3.6.7_Released src/eat.c givit POISON_RES sets HPoison_resistance |= FROMOUTSIDE. Actual corpse effects HP94→88 and St18→14, recover with known uncursed unicorn horn according to 3.6.7 mechanics. PR dramatically changes later threat assessment, not immunity to ordinary damage."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -651,7 +652,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Mines D6 (55,8) pile after rothe kill T13087, picked exact at T13088 along with fresh corpse. Appearance not previously identified this run in checkpoint; no zaps, identity/charges/BUC unknown. Seek altar BUC, safe source-based engraving test after threat assessment; cursed wands can backfire and NODIR create monster may summon. Exact i T13117 and shuttle recovery T13144; untested. Loki altar no flash T13265, exact uncursed pickup and full i T13267; charges/identity still unknown. T13269–70 dust engraving vanished (3.6.7 engrave.c: cancellation/make invisible/teleportation); T13273 single clean directional zap onto isolated uncursed bolt did not change its visible position and actual bolt recovered T13274 (zap.c bhito cancellation cancel_item, make invisible no object effect, teleport rloco). Teleportation less likely but not ruled out; no formal ID. Two successful directional/engrave charges used. Avoid self-zap, no independent escape assumption, conserve remaining. Seek price ID or disposable cursed/enhanced item for source-backed differentiation. Third known use T13503 erased eroded marker on50,16 and fresh dust E repelled bee, emergency only. Remaining charges unknown. No formal identity or independent escape. T13566 isolated floor ring test from12,16 south: o blessed +1 gain-strength ring→uncursed +0 recovered T13567. Combined with vanish dust/marker, source 3.6.7 zap.c cancel_item/bhito proves cancellation, not formal game auto-ID. Four successful charges spent; remaining unknown, possibly empty. NEVER put in bag of holding, no self-zap. Source mhitu.c poison special triggered only if uncancelled; a confirmed successful cancellation can suppress poison attack, but cannot rely on unverified charge/action or lack of resistance. Do not count as PR or reliable escape. Fifth successful charge T14782 on isolated floor cursed pyramidal amulet, exact uncursed pickup T14783. Remaining unknown possibly empty. No self-zap. Sixth charge T14831 targeted soldier ant from26,6 due west at distance2. Prompt directed and no 'Nothing happens' in message history; source zap.c cancel_monst and monst.c MR0 imply cancellation applied; not formally displayed. Two subsequent LS hits killed without further damage. Remaining unknown possibly empty."
+      "notes": "Mines D6 (55,8) pile after rothe kill T13087, picked exact at T13088 along with fresh corpse. Appearance not previously identified this run in checkpoint; no zaps, identity/charges/BUC unknown. Seek altar BUC, safe source-based engraving test after threat assessment; cursed wands can backfire and NODIR create monster may summon. Exact i T13117 and shuttle recovery T13144; untested. Loki altar no flash T13265, exact uncursed pickup and full i T13267; charges/identity still unknown. T13269–70 dust engraving vanished (3.6.7 engrave.c: cancellation/make invisible/teleportation); T13273 single clean directional zap onto isolated uncursed bolt did not change its visible position and actual bolt recovered T13274 (zap.c bhito cancellation cancel_item, make invisible no object effect, teleport rloco). Teleportation less likely but not ruled out; no formal ID. Two successful directional/engrave charges used. Avoid self-zap, no independent escape assumption, conserve remaining. Seek price ID or disposable cursed/enhanced item for source-backed differentiation. Third known use T13503 erased eroded marker on50,16 and fresh dust E repelled bee, emergency only. Remaining charges unknown. No formal identity or independent escape. T13566 isolated floor ring test from12,16 south: o blessed +1 gain-strength ring→uncursed +0 recovered T13567. Combined with vanish dust/marker, source 3.6.7 zap.c cancel_item/bhito proves cancellation, not formal game auto-ID. Four successful charges spent; remaining unknown, possibly empty. NEVER put in bag of holding, no self-zap. Source mhitu.c poison special triggered only if uncancelled; a confirmed successful cancellation can suppress poison attack, but cannot rely on unverified charge/action or lack of resistance. Do not count as PR or reliable escape. Fifth successful charge T14782 on isolated floor cursed pyramidal amulet, exact uncursed pickup T14783. Remaining unknown possibly empty. No self-zap. Sixth charge T14831 targeted soldier ant from26,6 due west at distance2. Prompt directed and no 'Nothing happens' in message history; source zap.c cancel_monst and monst.c MR0 imply cancellation applied; not formally displayed. Two subsequent LS hits killed without further damage. Remaining unknown possibly empty. T15495 direct zap p returned Nothing happens without direction, depleted; no reliable normal charges remaining. Do not count as control/escape, no repeat in combat."
     },
     {
       "letter": "q",
@@ -820,6 +821,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Mines D5 42,13 exact pickup T15485, BUC check Tyr before use; independent ranged resource."
+    },
+    {
+      "letter": "g",
+      "identity": "killer bee corpse",
+      "quantity": 0,
+      "buc": "unknown",
+      "wear": "consumed",
+      "notes": "Fresh kill T15496, exact g pickup T15497→safe retreat13,15, eaten T15501. Source 3.6.7 eat.c givit POISON_RES bee special 1/4 + 3/4*1/15 =30%; corpse poison bounded 1–15 HP and 1–4 Str loss. Actual -6 HP, St18→14, exact 'You feel healthy.' PR acquired."
     }
   ],
   "identified_items": [
@@ -1141,7 +1150,8 @@
     "D4 T15280–15355: pet escorted west. Boulder48,3 pushed once west to47,3 T15292 to open pet path via48,3→48,4→46,6; cat followed. Old helm at41,10 picked to clear possible pet avoidance. Cat drifted off after fast corridor travel; one bounded retrace recovered tame x37,12 T15333. Source 3.6.7 dogmove.c dog_goal: pet follows true u.ux/u.uy even if invisible, prefers food/objects, recent whistle encourages approach; apply.c tin whistle wakes nearby. Improved escort kept <=1 tile before moving, single safe searches while distance>=2, stopped if unseen. T15354 exact /M tame housecat23,12 while on D4 up23,11; < native D3 down5,6 T15355, exact /M tame housecat6,7 verified. No injuries or hunger changes.",
     "D3 T15355–15428: confirmed tame cat followed from D4. Escort to north corridor using 7,6→8,6 open→13,6→novel safer east north room route18,6→29,5→30,5 open→34,9→45,10→46,10 open→58,11→59,12→66,13. Three actual /M peaceful dwarves, no hero attacks. Cat repeatedly chose to attack peaceful dwarves despite whistle, dwarf retaliated with pick-axe, no confirmed pet death. Last seen tame at22,5 T15403. Bounded whistles and retreat did not end combat, pet did not visibly follow to Mines. Do not retrace without new control (leash/magic whistle), pet last D3 north room, death unknown. Arrival Mines D4 native up53,14 HP94/94 AC−4, $440 normal hunger, no monster glyph shown.",
     "Mines D4 T15428–57: D4 x53,15 deliberate depot d unknown helm, D bow, F2 bolts, M touchstone; x53,14 attempted diagonal rejected full weight. No enemy; peaceful dwarf h far east confirmed. 11 exact groups temporarily dropped at53,14 and crossed52,13, removed t/k and stashed k on target side, crossed back, exact all 11 pickup, crossed again, recovered k and re-worn k/t restoring AC−4; f13 quivered. No losses beyond deliberate depot, no injury. Known north route52,13→51,9→51,6→50,5→49,5→48,6..12→47,13 avoids rust49,4. Eroded dust inscriptions not trusted. Native D5 up73,8 T15457 no threat. Next D5 west route south via66,15 avoiding trap70,12, then down43,16.",
-    "Mines D5 T15457–87 known safe east-to-west path 73,8→71,9→68,12→67,14→66,15→65,15→64,14→63,8→62,5→54,14→42,10→42,13→43,16. Avoid trap70,12, tight shortcut65,14. Three /M peaceful G, no attacks, e extra orcish dagger acquired at42,13. D6 up13,19 T15487, adjacent G13,18 verified peaceful gnomish wizard. No damage, gold/normal hunger unchanged."
+    "Mines D5 T15457–87 known safe east-to-west path 73,8→71,9→68,12→67,14→66,15→65,15→64,14→63,8→62,5→54,14→42,10→42,13→43,16. Avoid trap70,12, tight shortcut65,14. Three /M peaceful G, no attacks, e extra orcish dagger acquired at42,13. D6 up13,19 T15487, adjacent G13,18 verified peaceful gnomish wizard. No damage, gold/normal hunger unchanged.",
+    "Mines D6 T15487–15501: tame dog rediscovered near16,12, peaceful G, warning1 at7,10 behind walls. First shuttle 12 groups all recovered when killer bee at18,12 appeared behind dog; did not remove mail. Bee followed until adjacent15,13, defensive E typo and p depleted, single exceptional melee killed T15496 at full HP. Second bee observed dog fighting, not confirmed dead. Fresh g corpse picked / retreated to13,15, exact consumed T15501 granted poison resistance. No food remaining."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -1201,7 +1211,8 @@
     "Repeated Minetown perimeter investigation has not located native down; significant strategic stall. Current ant at56,6 T12915 and multiple outside warning1s, identities other than known ant unverified. Retreat successful. No poison/sleep resistance or independent escape; G2 no voluntary soldier-ant melee; no more repeated searches merely due elapsed time. Hunger normal but no verified safe extra food; prioritize fresh opportunity, use only source-backed emergency prayer when eligible.",
     "Food exhausted except r lizard stoning reserve. T12960 stale egg cured with known horn. Hunger now normal but verify on every turn; if Weak and no safer alternatives, evaluate prayer at closed Tyr altar with source-backed major threshold and clear potion water, prior success T12057, no confirmed cooldown. Do not spend final lizard except emergency.",
     "Preventable pincer from moving north toward warning while pursued, despite protected route. Need identify all threat paths and prove route back rather than rely on stealth and nominal speed. Avoid stepping into single-tile corridor when closing enemy on opposite end. Escape via door40,8 was actual viable emergency; sanctuary tactic safe against adjacent movement only but costly/misses. No kills confirmed. Current ordinary room closed, no safe food; major hunger prayer only if genuinely required, previous prayer T12057, pious confirmed earlier temple message, luck/cooldown unknown.",
-    "Side room was not secure against door-opening humanoid straw golem; blocked retreat caused unavoidable soldier-ant melee, 23 damage, no poison but fatal risk. Eliminate slow pursuer safely before entering narrow corridor with opposing unknown warning; do not assume closed door stops all enemies. Source sanctuary safe for ranged from actual sacred space, not adjacent attack; no reason to repeat pincer. Fresh ant corpse sacrificed, not eaten. Prayer T13034 succeeded, eligibility reset; don't pray again without evidence. Current HP94 full, hunger reset, holy water for emergencies."
+    "Side room was not secure against door-opening humanoid straw golem; blocked retreat caused unavoidable soldier-ant melee, 23 damage, no poison but fatal risk. Eliminate slow pursuer safely before entering narrow corridor with opposing unknown warning; do not assume closed door stops all enemies. Source sanctuary safe for ranged from actual sacred space, not adjacent attack; no reason to repeat pincer. Fresh ant corpse sacrificed, not eaten. Prayer T13034 succeeded, eligibility reset; don't pray again without evidence. Current HP94 full, hunger reset, holy water for emergencies.",
+    "Mines D6 tight diagonal aborted because second bee appeared behind tame dog while gear was temporarily deposited. All 12 groups retrieved exactly without taking armor off. Retreat did not increase bee distance; finger Elbereth misspelled El8ereth (never trust), cancellation p empty. One G8 immediate sword attack killed first bee T15496 without damage, second bee fought by pet and not yet confirmed dead. Food tested only after pickup/retreat with no visible hostile and exact version source. Need fully recover HP/strength and ensure both sides of D6 shuttle clear before removing armor."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
@@ -1210,7 +1221,7 @@
     "One successful major-trouble prayer T12057 restored hunger. Not a current escape/healing resource: cooldown just reset, future availability conditional on actual luck/alignment/timeout."
   ],
   "objective": "Break food/poison resistance stall via actual fresh safe sources and tame dog support; rebuild independent escape and equipment before D9/Sokoban.",
-  "next_action": "D6 known west-to-east loop via16,12 tight diagonal; use exact safe shuttle, then east toward71,17 down avoiding trap72,16. Actual peaceful gnomish wizard confirmed on arrival. Minetown procurement.",
+  "next_action": "PR achieved. Safely recover St14→18 via verified uncursed unicorn horn, HP to94 if no near threats (regen ring only if safe). Inspect dog and second bee. Do not remove armor until clear. Then complete D6 shuttle and Minetown light/escape procurement.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3540,6 +3551,12 @@
       "observed_at": "2026-12-29T00:45:23.448Z",
       "turn": 15487,
       "summary": "Mines D5 traversal no damage, picked e orcish dagger BUC unknown, native down43,16→Mines D6 13,19. Actual /M peaceful gnomish wizard <14,17> adjacent. HP94/94 AC−4 XL8 $440."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T00:49:36.440Z",
+      "turn": 15501,
+      "summary": "Critical milestone: fresh killer bee corpse safely consumed at13,15; exact 'Ecch - that must have been poisonous! ... You finish eating the killer bee corpse. You feel healthy.' 3.6.7 source sets permanent intrinsic PR. Full gear restored after aborted shuttle, no combat injury, corpse 6HP/4Str cost. Dog last visible15,13, second bee unseen (not confirmed killed); warning7,10 distant behind walls."
     }
   ],
   "model_metadata": {
