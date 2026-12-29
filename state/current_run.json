@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2657,
+  "sequence": 2658,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-29T18:27:46.757Z",
-  "checkpointed_at": "2026-12-29T18:27:46.757Z",
-  "base_revision": "a0505b78d962305d9626013e2e2a416da0f3a06d",
+  "status": "paused",
+  "observed_at": "2026-12-29T18:29:03.695Z",
+  "checkpointed_at": "2026-12-29T18:29:03.695Z",
+  "base_revision": "4cd95de9a50f8532e62c4f1ce2b1f8a36fb9c79b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 20,
-    "turn": 23785,
+    "turn": 23786,
     "x": 13,
     "y": 7
   },
@@ -1503,11 +1503,11 @@
     },
     {
       "letter": "q",
-      "identity": "oil lamp (source-backed price ID; lit)",
+      "identity": "oil lamp (source-backed price ID; unlit)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "T23375 exact lamp pickup D11 x45,13, apply T23382 exact Your lamp is now on. Actual functional light. Do not rub or assume magic until safe BUC/price ID; potential wish source only hypothesis. T23409 actual Your lamp is now off, after returning to lit room. T23413 relit after climbing to dark D10; exact lamp now on. T23427 switched off on lit D9. T23490–93 lawful altar BUC and exact pickup menu uncursed. T23512 Tuktoyaktuk offered 4 gold actual, refusal and no-charge pickup q; base10 oil lamp vs magic lamp50 (3/8 discount gives 4 vs19); NetHack 3.6.7_Released objects.c/shk.c set_cost. Not a wish source. Keep for light. T23770 switched lamp on in D6 dark corridor before black light exploded, intact."
+      "notes": "T23375 exact lamp pickup D11 x45,13, apply T23382 exact Your lamp is now on. Actual functional light. Do not rub or assume magic until safe BUC/price ID; potential wish source only hypothesis. T23409 actual Your lamp is now off, after returning to lit room. T23413 relit after climbing to dark D10; exact lamp now on. T23427 switched off on lit D9. T23490–93 lawful altar BUC and exact pickup menu uncursed. T23512 Tuktoyaktuk offered 4 gold actual, refusal and no-charge pickup q; base10 oil lamp vs magic lamp50 (3/8 discount gives 4 vs19); NetHack 3.6.7_Released objects.c/shk.c set_cost. Not a wish source. Keep for light. T23770 switched lamp on in D6 dark corridor before black light exploded, intact. T23786 turned off at safe D7 native up before save."
     },
     {
       "letter": "r",
@@ -2250,7 +2250,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Explore previously unvisited lower Gnomish Mines, acquire useful tools/gems and reach Mines' End with verified retreat. Continue seeking gaze protection, healing and MR/reflection.",
-  "next_action": "D7 known route toward main down53,5 (avoid Sokoban up11,17, boulder20,13 and other hazards). D8 up31,15, shield candidate29,18. Inspect actual gear and BUC before wearing; no blind equip. Need save at safe spot before next scheduled wake.",
+  "next_action": "Resume native save, verify account and exact version, O number_pad0 before movement. D7 main down53,5 route via13,7→12,8→22,13→39,15→46,17→46,16 doorway→46,15→47,10→53,5, actual map verify. D8 main up31,15, elven shield candidate29,18 historical T13626. Recover safe shield and verify BUC (or alternative); Medusa conditional plan blessed blindness 125–324 turns and water-walking, require actual layout and controls. User notified last episode, don't report routine transfers.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -6158,6 +6158,12 @@
       "observed_at": "2026-12-29T18:27:46.757Z",
       "turn": 23785,
       "summary": "DoD D7 up13,7 HP128/128 AC−3 normal, St18/09. Black light hallucination cured with horn; lamp lit, no other adverse effect."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-29T18:29:03.695Z",
+      "turn": 23786,
+      "summary": "DoD D7 up13,7 HP128/128 AC−3 normal St18/09, lamp off; exact native S/y safe save and EU logged in Ensslin launcher r [nh367-hdf] confirmed."
     }
   ],
   "model_metadata": {
