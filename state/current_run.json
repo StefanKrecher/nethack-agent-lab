@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2862,
+  "sequence": 2863,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T07:38:25.140Z",
-  "checkpointed_at": "2026-12-30T07:38:25.140Z",
-  "base_revision": "decf5ffec7663cb2fbea6431068dc83296d56d78",
+  "observed_at": "2026-12-30T07:46:04.972Z",
+  "checkpointed_at": "2026-12-30T07:46:04.972Z",
+  "base_revision": "ed5970fe899a64a5e49df14b813f93062424739d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 6,
     "max_dungeon_level": 7,
-    "turn": 4480,
-    "x": 15,
-    "y": 19
+    "turn": 4576,
+    "x": 51,
+    "y": 14
   },
   "stats": {
-    "hp": 46,
+    "hp": 37,
     "hp_max": 46,
     "power": 9,
     "power_max": 9,
@@ -33,7 +33,7 @@
     "xl": 5,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 107,
+    "gold": 141,
     "strength": 18,
     "strength_display": "18/03",
     "dexterity": 12,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 8,
     "charisma": 11,
-    "experience_points": 175
+    "experience_points": 177
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
@@ -218,10 +218,19 @@
       "buc": "noncursed",
       "wear": "worn",
       "notes": "Prior stash at ordinary D5 x26,8 T2659. Retrieved T4339; isolated drop T4345; pony moved from26,9 to25,7 T4346 without displayed reluctance but exact intermediate tile unobserved, subsequent waits did not produce confirmed pickup. Noncursed hypothesis only; do not wear without stronger safe test or altar. Retrieved again T4353; no encumbrance. New orthogonal bypass25,8 created with pickaxe T4343. Exact isolated test T4354 drop, T4355 visible tame pony directly stepped onto ring mail26,8 no reluctance, no food pile; T4356 left and item visible again. Source 3.6.7 dogmove.c L1018–1033/L1137–1147 prints reluctance on visible cursed item with no food exception, strong noncursed evidence; blessed vs uncursed not formally identified. Retrieved T4359. UC cloak removed T4360, ring mail worn T4365 AC3→0, cloak reworn T4366, exact i +0 ring mail (being worn)."
+    },
+    {
+      "letter": "g",
+      "identity": "javelin",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D6 x12,19 farlook throwing spear T4480, exact javelin picked T4484; no blind wield, ranged supplementary."
     }
   ],
   "identified_items": [
-    "ETAOIN SHRDLU is enchant weapon inferred directly from black weapon glow and +1→+0 (cursed scroll); no formal automatic name known, call prompt canceled. Price80 can be base60 plus 4/3 or base80; this run actual scroll base60 surcharge. Do not buy again without BUC."
+    "ETAOIN SHRDLU is enchant weapon inferred directly from black weapon glow and +1→+0 (cursed scroll); no formal automatic name known, call prompt canceled. Price80 can be base60 plus 4/3 or base80; this run actual scroll base60 surcharge. Do not buy again without BUC.",
+    "Bubbly potion appearance called 'burns' T4574 after thrown flask hit head/evaporation and 'This burns!' HP41→37, likely acid, formal identity unverified; don't quaff."
   ],
   "map_summary": [
     "D1 start room x65..69,y4..9; hero x67,5. Tame little dog x68,4 and kobold zombie x65,7 exact /M. Gold x69,5, west opening x64,4, closed doors x64,9 and x66,10. No stairs yet observed. Actual coordinates must reverify. All previous run-specific items/maps reset.",
@@ -272,7 +281,8 @@
     "T3918 #enhance no advancement (long sword/dagger Basic), D1 down verified adjacent pony T3921, D2 T3922. Returned known D2 route with no injury, skipped fountains due G2/G6; dexterity 11→12 at T3939. D2 down42,16 T3961 adjacent pony, D3 T3962. D3 known route to24,6 T3989 pony adjacent, D4 down T3990 x3,10. D4 known route3,10→15,10→29,10 (farlook x30,11 six arrows, left)→31,12→34,13→43,19→47,17→47,16→52,11→54,11. Old wards at52,11 and54,11 corrupted, no protection. T4048 newt bite at open door54,10 HP46→45; exact /M newt53,9 and hostile hobbit52,9, pony54,11. T4049 dart missed newt; T4050 missed melee and bite HP45→43; T4051 killed newt XP164, hostile hobbit picked dart. T4052 missed melee then hobbit thrust elven dagger for10 HP, HP33/46; immediately swapped south with tame pony T4053, HP34, battle noises, hobbit no longer visible (not confirmed dead), exact /M pony. Stepped west53,11 T4054, controlled rest T4064 HP35/46, pony adjacent54,11, no visible hostile. Do not enter room until recovery and hobbit state verified.",
     "D4 x53,11 T4065 dust Elbereth engraved, ':' exact; controlled rest and ward degraded by T4124 ('Elbercth'), not reliable. Hungry T4124, consumed last UC ration f T4130 at safe corridor, normal hunger; remaining UC molds2/pancake/tripe2. Full46HP T4137. T4139 at door54,10 farlook verified hobbit corpse x53,9; pet killed it previously, no hero XP. T4141 pile corpse/elven dagger/dart exact; picked dagger f and recovered UC dart m T4142, corpse left. D4 T4093/T4192 'cursing shoplifters'/'chime of cash register': confirmed ordinary tended shop on D4 using 3.6.7 sounds.c dosounds, unresolved location. Targeted west corridor x41,7 via44,7 door; search12 T4166 no new path. Verified adjacent stone farlook, applied UC pickaxe horizontally three rock blocks x40,7,39,7,38,7 T4170/4176/4181, all successful stone, no shop damage, re-wielded a T4183. No new connections; stop digging due diminishing returns. Goblin approached east, pony killed independently T4190 noises and orcish helm/mace loot T4193; no damage, leave redundant gear. Exact i T4193: m7 UC, f1 elven dagger BUC unknown, a +0 long sword wield, c/t/v/j same armor, normal food e2 k1 o2 (no ration), h3 l1, n A b u, s1 q2 r2 d4, gold107 no encumbrance. T4206 adjacent exact tame pony at52,5; descended ordinary D5 T4207 x54,6, pony52,6, old hobbit corpse53,6 dropped by pony; no visible hostile, HP46/46 Dx12 AC3 XL5/164 $107.",
     "Ordinary D5 T4207–4246 safe from up54,6 via51,7→52,14→44,14. Exact newt x41,14 T4227, two darts missed, elven dagger killed T4230 XP165, no damage, exact retrieval T4233/4235 (all projectiles). x41,14→40,14→40,13→41,12→42,11→42,4. G2/G6 verified known door41,4 previously trap checked and locked by hero: dust Elbereth T4247 exact ':', UC key unlocked T4248, open T4249; TWO exact giant ants, one fled; peaceful gnome, pony safe. Swapped south T4255 to put pony on open choke, one ant killed T4275 confirmed. Rested/observed one remaining ant, at T4316 no visible ant but ward gone, moved cautiously at full HP, T4317 pony bite and ant counter, T4318 second ant killed confirmed. Hero no damage; pony alive, direct west room now cleared. D5 shop sound T4300 again confirms real tended shop somewhere on level. Bypassed peaceful gnome, route x40,4→38,3→35,4→28,4→27,3→25,3→25,7; old ward25,4 degraded. T4338 x26,8 ring mail stash located, picked T4339. Verified adjacent stone west25,8, dug orthogonal bypass T4343 (successful rock), re-wielded sword T4344, exact tame pony next26,9. Isolated drop w x26,8 T4345, moved25,8 T4346; pony appeared25,7 from south without reluctance but intermediate movement not directly observed so BUC uncertain. Waited5 no pickup/reluctance, recovered w T4353. Native S/y verified EU launcher same Ensslin r Resume last save nh367-hdf.",
-    "D5 T4366 exact human werejackal at26,11, ranged elven dagger f killed T4367 XP175, no injury/disease (source monst.c human speed12 weapon2d4, animal bite AD_WERE, regen). T4370 pile dagger/gray stone; retrieved f T4371, isolated stone left, pony steps reluctantly over gray stone T4376 (confirmed cursed, avoid). Safe route26,12→27,13→28,14→27,15→24,15→16,16→15,15→15,8→14,8. T4402 cave spider hidden under old gray ooze glob10,9 attacked at11,8, confirmed 3.6.7 1d2 physical/no poison; repeated melee misses and HP46→41, disengaged x12,8 with pony, pony killed T4412; only original gray ooze glob remained (no fresh spider corpse/PR). No blind eating. Full recovery T4438 near6,13. Pony rejoined T4439–42, fresh exact dust Elbereth T4443, UC key unlocked door6,14 T4444 and opened T4445, new SW room x3..7 y15..17, down3,16 confirmed and east open13? actual x8,17 door. New safe shortcut8,17→9,17→13,17→13,16 connects central room west corridor; do not loop all the way north again. Overview D5 ordinary, D3 general store, Mines separately. T4479 exact adjacent tame pony x4,16 before down3,16; descended T4480 **ordinary D6 x15,19**, tame pony x14,18, HP46/46 AC0. New room x12..15 y17..19, closed north door14,16, east closed16,18, unidentified weapon x12,19. Native up at current arrival, verify before leave. No seen hostile, no new status."
+    "D5 T4366 exact human werejackal at26,11, ranged elven dagger f killed T4367 XP175, no injury/disease (source monst.c human speed12 weapon2d4, animal bite AD_WERE, regen). T4370 pile dagger/gray stone; retrieved f T4371, isolated stone left, pony steps reluctantly over gray stone T4376 (confirmed cursed, avoid). Safe route26,12→27,13→28,14→27,15→24,15→16,16→15,15→15,8→14,8. T4402 cave spider hidden under old gray ooze glob10,9 attacked at11,8, confirmed 3.6.7 1d2 physical/no poison; repeated melee misses and HP46→41, disengaged x12,8 with pony, pony killed T4412; only original gray ooze glob remained (no fresh spider corpse/PR). No blind eating. Full recovery T4438 near6,13. Pony rejoined T4439–42, fresh exact dust Elbereth T4443, UC key unlocked door6,14 T4444 and opened T4445, new SW room x3..7 y15..17, down3,16 confirmed and east open13? actual x8,17 door. New safe shortcut8,17→9,17→13,17→13,16 connects central room west corridor; do not loop all the way north again. Overview D5 ordinary, D3 general store, Mines separately. T4479 exact adjacent tame pony x4,16 before down3,16; descended T4480 **ordinary D6 x15,19**, tame pony x14,18, HP46/46 AC0. New room x12..15 y17..19, closed north door14,16, east closed16,18, unidentified weapon x12,19. Native up at current arrival, verify before leave. No seen hostile, no new status.",
+    "D6 T4480 first room x12..15,y17..19, up15,19, north door14,16 checked/unlocked/open T4492; javelin g at12,19 picked T4484. East door16,18 unexplored (potential shortcut). North path14,16→14,14→16,14→16,12→17,11→17,9 to room x8..19 y6..9; gold13 at12,6 T4508 $120. East opening20,6→21..24,6, exact boulder25,6 T4520, pushed 4 times to29,6 blocked, bypass via28,7→29,7→30,7→31,7 to new room32..37 y5..8. Gold21 at34,8 T4532 $141. South opening35,9→35,14→36,15→38,15. Bounded search10 total discovered hidden door38,16 T4552, untrap/open T4553/4554. Southern room x35..48 y17..19, west/north38,16 exit, closed north45,16, open east49,17. Route49,17→50,17→50,16→51,15→51,13. Gnome zombie surprise T4572 hit HP46→41, exact /M zombie50,12, destroyed T4573 XP177. Immediate next advance north T4574 exposed to two orcs ranged; thrown flask bubbly evaporation 'This burns' HP41→37; labeled 'burns', subsequent hill orc dagger miss. Swapped south behind tame pony T4575 then stepped51,14 T4576, no further damage. Dagger50,12 and corpse position, orcs unconfirmed dead (pony noises, both not visible), pony visible51,11. Known escape south51,15→50,16→49,17→38,17→38,16 to earlier rooms; do not enter before HP/actual threat assessment."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -298,14 +308,15 @@
     "New D4 hobbit T4052 dealt 10HP with elven dagger despite AC3, confirming weapon-bearing low-level glyph can be unexpectedly dangerous; after one melee miss retreat immediately (T4053 swap with pony). Do not assume disappearance is kill; wait for HP recovery/verify actual monster status and safe chokepoint before entry. Dagger j? No carried dagger after prior bookshop and leprechaun losses; use known 6 darts/4 rocks and exact inventory. Do not count unrelated floor items.",
     "New D4 confirmed shop ambient T4093/T4192; sounds.c 3.6.7 level.flags.has_shop + tended_shop, global not directional. Bounded stone dig at x41,7 west three tiles: verified stone and successful rock, no damage but no connection; stop unproductive excavation, no digging through shop walls. T4142 recovered UC dart and new elven dagger f (BUC unknown; ration now consumed T4130); exact i T4193. G5 recover until full HP and use Elbereth only actual exact text (degraded after 59 turns even without combat). Pony can fetch corpses on route; do not eat stale corpse, trust no corpse resistance without source/age. Hobbits weapon threat proven; use pet barrier rather than repeated melee.",
     "Both previously threatening giant ants confirmed killed by tame pony T4275/T4318. Door unlock/open from freshly verified Elbereth and controlled pet position succeeded with hero zero damage; second ant remained alive despite temporary disappearance T4316, do not assume offscreen kill. Ward wore away during waiting, reread before relying. Giant ants speed18 physical only; do NOT apply tactic blindly to poisonous soldier ants. T4353 ring mail retrieved but BUC unknown (pet transit inference not decisive), do not equip until actual evidence. New orthogonal bypass25,8 avoids load-sensitive diagonal; preserve retreat. D5 shop confirmed global sound, find legitimate entrance rather than damage walls.",
-    "New D5 cursed gray stone x26,11 (pony reluctance on isolated tile T4376), not carried; prior probable loadstone x26,16 and old acidic gray ooze glob x10,9 remain. Cave spider behind item hidden until adjacent; source bite1d2 nonpoison safe but repeated melee misses cost HP5, pet kill no corpse, no PR. Prefer short melee attempt then ranged/pet; don't eat old glob. Fresh werejackal ranged kill no infection. D6 first-arrival room doors unknown traps/contents; inspect one carefully at a time, retain exact up and retreat, do not enter optional dangerous special level without G7. Food limited. AC0 significant but not protection against instant-death poison or special attacks."
+    "New D5 cursed gray stone x26,11 (pony reluctance on isolated tile T4376), not carried; prior probable loadstone x26,16 and old acidic gray ooze glob x10,9 remain. Cave spider behind item hidden until adjacent; source bite1d2 nonpoison safe but repeated melee misses cost HP5, pet kill no corpse, no PR. Prefer short melee attempt then ranged/pet; don't eat old glob. Fresh werejackal ranged kill no infection. D6 first-arrival room doors unknown traps/contents; inspect one carefully at a time, retain exact up and retreat, do not enter optional dangerous special level without G7. Food limited. AC0 significant but not protection against instant-death poison or special attacks.",
+    "New D6 T4572/4574 doorway/corner hazard: gnome zombie hit5 HP, subsequent blind-looking one step exposed two orcs with acid-like thrown potion (4HP) and miss dagger; AC0 still does not prevent weapon/acid hits. After first surprise, prefer full recover or pet ahead before exposing new corridor, never step into unobserved LOS without retreat. Exact 'burns' label is hypothesis acid; no quaff. Pony killed? not verified, two orcs no longer visible after battle noises; avoid assuming death. Retreat T4575/6 safe."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
     "Dust Elbereth is conditional; exact ground readback and flee observed T2646, no durable ward. Two ants west; corridor exit27,15 east, known D5 route to up54,6. South door6,14 locked. No known healing or teleport consumables."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "Ordinary D6 x15,19 T4480 full46 HP Pw9 AC0 XL5/175, pony x14,18, $107 normal/unencumbered. New room closed north14,16/east16,18; up native x15,19, unidentified ) x12,19. G0 verify map/monster status, inspect weapon remotely, explore via careful #untrap/open each door with clear retreat and pet. Seek food (only e2/k1/o2), PR via fresh safe corpses, identified escape/heal, useful shop/gear, Oracle/Sokoban when prepared. No fountain dip without poison/escape gate, no blind item wear or dangerous descent. Establish D6 route rather than delay in exhausted D5. D5 down3,16 safe shortcut via13,17→13,16; west ants dead.",
+  "next_action": "D6 x51,14 T4576 HP37/46 AC0 XP5/177 $141. G2/G8: immediate recovery outside east/west orc projectile line, pony seen51,11, battle noises; two hill orcs may still alive, no confirmed kills. Bubbly potion burn likely acid, called 'burns' exact; no use. Fresh exact ward in corridor if needed; bounded rest per-turn to ≥90%/full, then verify monster identities and corpses, avoid deliberate advance until safe. If threatened again retreat south through known route, not north into ranged line. Loot recoverable orcish dagger/possible weapons and fresh safe food only after enemies controlled; old zombie corpse no. Seek remaining branches/food/escape and not deeper until ready.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -643,6 +654,12 @@
       "observed_at": "2026-12-30T07:38:25.140Z",
       "turn": 4480,
       "summary": "T4367 killed werejackal ranged, no injury/infection, XP175; recovered dagger. Cave spider killed independently by pony T4412, no fresh corpse, recovered full HP T4438. D5 new room unlocked T4444/open T4445, down3,16 and new east shortcut observed. T4479 exact adjacent tame pony, T4480 ordinary D6 x15,19 room, pony14,18, HP46/46 Pw9 AC0 XP5/175 Dx12 $107, no visible hostile. Live active."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T07:46:04.972Z",
+      "turn": 4576,
+      "summary": "D6 javelin acquired T4484, +34 gold to141; new corridor/hidden door mapped. T4572 gnome zombie hit5, destroyed T4573 XP177. T4574 thrown bubbly flask head/vapor burn HP37, two orcs and hill orc dagger miss; named burns not formal ID. T4575 pony swap, T4576 x51,14 HP37/46 AC0 Pw9 XP5/177 gold141, no visible hostile, pony51,11, battle noises. Live active."
     }
   ],
   "model_metadata": {
