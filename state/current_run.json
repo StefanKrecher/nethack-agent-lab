@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2839,
+  "sequence": 2840,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T05:10:08.113Z",
-  "checkpointed_at": "2026-12-30T05:10:08.113Z",
-  "base_revision": "ada919ccc1c7791d967312fea63a9fb30b18a9c0",
+  "observed_at": "2026-12-30T05:17:07.573Z",
+  "checkpointed_at": "2026-12-30T05:17:07.573Z",
+  "base_revision": "06f3a9f847eeb6e8583b55bcde82850fe39002ce",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 3,
     "max_dungeon_level": 6,
-    "turn": 2146,
-    "x": 20,
-    "y": 13
+    "turn": 2250,
+    "x": 7,
+    "y": 10
   },
   "stats": {
     "hp": 36,
@@ -33,10 +33,10 @@
     "xl": 4,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 63,
+    "gold": 2,
     "strength": 18,
     "strength_display": "18/03",
-    "dexterity": 10,
+    "dexterity": 11,
     "constitution": 17,
     "intelligence": 7,
     "wisdom": 8,
@@ -51,11 +51,11 @@
   "inventory": [
     {
       "letter": "a",
-      "identity": "+1 long sword",
+      "identity": "+0 long sword",
       "buc": "unknown",
       "quantity": 1,
       "wear": "wielded",
-      "notes": "Exact starting inventory T1; source u_init.c starter weapon; seek lawful Excalibur at XL5 only once requirements safe."
+      "notes": "Exact starting inventory T1; source u_init.c starter weapon; seek lawful Excalibur at XL5 only once requirements safe. Purchased 80z ETAOIN SHRDLU T2231, controlled read T2250 produced black glow and exact +0 sword (cursed enchant weapon), not formal BUC of sword. Do not retreat from Excalibur plan, +0 eligible."
     },
     {
       "letter": "c",
@@ -91,11 +91,11 @@
     },
     {
       "letter": "h",
-      "identity": "clear potion (water appearance)",
+      "identity": "water",
       "quantity": 3,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "Two clear potions exact i T742; second was picked up by tame dog T658, dropped T660, acquired T662 merging h, strong noncursed evidence from dogmove.c; exact B/U unknown, do not drink blindly. At T900/T904 dog stepped reluctantly over a pile whose top was clear potions; source dogmove.c labels top of pile even if different item cursed. No isolated curse conclusion; do not assume h cursed or noncursed solely from that. Third clear potion from D6 x29,7 T2098, exact i 3."
+      "notes": "Two clear potions exact i T742; second was picked up by tame dog T658, dropped T660, acquired T662 merging h, strong noncursed evidence from dogmove.c; exact B/U unknown, do not drink blindly. At T900/T904 dog stepped reluctantly over a pile whose top was clear potions; source dogmove.c labels top of pile even if different item cursed. No isolated curse conclusion; do not assume h cursed or noncursed solely from that. Third clear potion from D6 x29,7 T2098, exact i 3. Source 3.6.7 objects.c fixed clear water appearance; shk.c getprice ordinary uncursed water zero. In actual costly shop spot x5,15 all three merged clear potions offered no price ('Annootok seems uninterested') T2218, picked all 3 T2219, confirmed uncursed water by price evidence (not formal inventory BUC label)."
     },
     {
       "letter": "i",
@@ -127,7 +127,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "D3 central room x36,6 acquired T1027, unknown identity/B-U-C, do not drink blindly."
+      "notes": "D3 central room x36,6 acquired T1027, unknown identity/B-U-C, do not drink blindly. T2220 Annootok offers 38g for one; same merchant confirmed 3/8 discount on unknown potions. Base100 candidates restore ability, confusion, hallucination, healing, extra healing, sleeping; unknown BUC. Do not blind drink."
     },
     {
       "letter": "n",
@@ -148,10 +148,10 @@
     {
       "letter": "p",
       "identity": "yellow potion",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "D3 x24,8 T1274 new floor potion, possibly pet-dropped; no observed pickup by dog so BUC unknown. No blind use. Second yellow potion at Mines D5 x4,17 T1862, exact i T1899 two. BUC unknown."
+      "notes": "D3 x24,8 T1274 new floor potion, possibly pet-dropped; no observed pickup by dog so BUC unknown. No blind use. Second yellow potion at Mines D5 x4,17 T1862, exact i T1899 two. BUC unknown. T2222 offers38g for two, T2228 one sold19g; base50 confirmed (see invisible, booze, sickness, fruit juice), retain one for later ID. No blind use especially sickness."
     },
     {
       "letter": "b",
@@ -183,7 +183,7 @@
       "buc": "unknown",
       "quantity": 2,
       "wear": "carried",
-      "notes": "Rock mole drop x20,10 T1899, exact i. Material and value unknown; safe price identification later."
+      "notes": "Rock mole drop x20,10 T1899, exact i. Material and value unknown; safe price identification later. At actual costly shop tile T2216 offer7g for two red; declined, both recovered. Source shk.c set_cost uses type/modulus for unidentified gems independent of real value; do not sell rare unidentified gems. Find touchstone or formal ID first."
     },
     {
       "letter": "r",
@@ -207,7 +207,7 @@
       "buc": "unknown",
       "quantity": 1,
       "wear": "carried",
-      "notes": "Mines D6 x25,10 T2075, exact i T2098. Body part footwear, possible AC2, BUC/enchantment unknown; verify at altar before wearing."
+      "notes": "Mines D6 x25,10 T2075, exact i T2098. Body part footwear, possible AC2, BUC/enchantment unknown; verify at altar before wearing. T2224 offered8g (base16 half), no positive enchantment evidenced, negative possible. BUC unknown."
     },
     {
       "letter": "u",
@@ -215,7 +215,7 @@
       "buc": "unknown",
       "quantity": 1,
       "wear": "carried",
-      "notes": "Mines D6 x25,10 T2075 exact i. Potential legitimate digging capability; verify BUC/curse/wield risks before applying or wielding."
+      "notes": "Mines D6 x25,10 T2075 exact i. Potential legitimate digging capability; verify BUC/curse/wield risks before applying or wielding. Shop politely asked leave outside, staged on confirmed empty corridor9,15 T2208, recovered exact T2244. No debt."
     },
     {
       "letter": "v",
@@ -223,10 +223,12 @@
       "buc": "unknown",
       "quantity": 1,
       "wear": "carried",
-      "notes": "Mines D6 x28,6 T2096, exact i. BUC/enchantment unknown; verify before wearing."
+      "notes": "Mines D6 x28,6 T2096, exact i. BUC/enchantment unknown; verify before wearing. T2226 offered25g (base50 half), no positive enchantment evidenced, negative possible, BUC unknown."
     }
   ],
-  "identified_items": [],
+  "identified_items": [
+    "ETAOIN SHRDLU is enchant weapon inferred directly from black weapon glow and +1→+0 (cursed scroll); no formal automatic name known, call prompt canceled. Price80 can be base60 plus 4/3 or base80; this run actual scroll base60 surcharge. Do not buy again without BUC."
+  ],
   "map_summary": [
     "D1 start room x65..69,y4..9; hero x67,5. Tame little dog x68,4 and kobold zombie x65,7 exact /M. Gold x69,5, west opening x64,4, closed doors x64,9 and x66,10. No stairs yet observed. Actual coordinates must reverify. All previous run-specific items/maps reset.",
     "D1 T2–12: picked 7 gold x69,5; killed kobold zombie T6 protecting dog; west opening x64,4 reached via row4; /M jackal distinguished from tame dog and killed T12. Native up x67,5 (do not ascend D1), pet x67,4 alive, jackal corpse x63,5. West corridor x63,4 visible, no other threats, native save x64,4 and exact account resume verified.",
@@ -255,7 +257,8 @@
     "Mines D6 T1919–2056: from arrival x75,4 explored east room and y8..18 south passage. Known down76,2, no descent. Southern room x69..77 y13..19, two-handed sword69,13 left (shield incompatible), 8 rocks69,12 left. Route x69,12→68,11→67,11→66,10→65,9→64,8→long corridor y8 x39..64. Central peaceful gnomish wizard and gnomes verified /M, bypassed. From43,7→42,6→41,5→40,6→39,7→36,7→35,8..11→34,11→33,12→32,13→31,14→30,15→29,16→26,16→25,17→24,17→23,18 then north23,17..14. At23,13 hidden rust trap T1995, no damage exact inventory, avoid via adjacent24,12/24,13 when terrain permits. Peaceful gnome lord + dwarves /M, dwarf bear-trapped at25,10, avoid; gnome corpse and 2 darts21,9, selected darts only T2000. Unexplored potion29,7. West route21,9→19,9→18,8→17,7→15,7→14,6→13,6→12,5→11,4→9,4→7,5→6,6→5,7→4,8→3,9 lock pick redundant left, white gems2 x4,9. Southwest pocket3,12 then east x4..8,y11; hidden teleport trap9,11 T2030 displaced to54–55,6, no harm. Old visible map revealed **native up x12,14** in west-south chamber x12..17,y13..19; not yet stepped there. Avoid teleport trap9,11; inspect possible approach from east at17..18,y12–14 or diagonal alternative, do not blindly use trap. Orange gem54,6 acquired. T2036 direct 'You have a sad feeling for a moment, then it passes.' Source NetHack-3.6.7_Released src/mon.c monkilled() explicitly confirms unseen tame pet killed by other monster. Only pet was little dog; killer/location unknown. Last visible dog at x63,8 T1966, several offscreen combat noises. Do NOT assume pet alive; tame replacement with tripe when suitable, avoid optional combat until armor/heal resources. At x40,7 T2048 'The air crackles around the gnomish wizard', previously verified peaceful; departed immediately toward x35,11, no injury. Current x35,11 T2056 full36HP Pw8/8 AC5 XL4 gold48 normal hunger, no visible monsters. Exact inventory i confirms m3 darts, r2 white, s1 orange, remaining items same. Native save verified EU Ensslin [nh367-hdf] resume.",
     "Mines D6 T2057–2098: restored exact previous save; followed known route to23,14, bypassed rust23,13 via24,13. New armor at25,10 and28,6. G4/G6 mistake: attempted #untrap on known bear trap25,10 from26,11, got 'Whoops' and involuntarily stumbled onto trap (−4 HP, Dx11→10). No hostile nearby. Picked iron shoes t, pick-axe u, 15g from same tile T2075. Cardinal escape attempts ineffective; source NetHack-3.6.7_Released hack.c trapmove() TT_BEARTRAP proves diagonal always reduces timer, cardinal only 1/5 chance. Switched to diagonal toward free24,11, T2089 finally wriggled free, T2090 moved off trap, no further injury. Dwarf retrapped on25,10 T2092; avoid. From24,11→24,10→25,9→26,8→27,7→28,6 collected dwarvish cloak v T2096. D6 x29,7 actual little dog corpse confirms death (killer unknown), clear potion h acquired T2098 (now3). Current x29,7 HP35/36 Pw8/8 AC5 XL4 $63 Dx10. Exact i confirms t,u,v new, unencumbered; no pet, no other adjacent threats. Don't use unknown-BUC armor/pickaxe blindly. Return west along y7 to17,7 then to west up chamber; from x8,11 likely diagonal x9,12 bypasses known teleport trap9,11 (verify terrain). If blocked, pickaxe alternative only after BUC/wield risk reviewed.",
     "Mines D6 T2099–2134: full recovery T2104+; safely west via y7 x29→17 then known x15,7→14,6→13,6→12,5→11,4→7,5→6,6→5,7→4,8→4,9→4,10→5,11→8,11. Peaceful gnome/hobbit/dwarf verified and bypassed. Teleport trap9,11 bypassed by confirmed diagonal x8,11→9,12 T2130, then10,12→11,13→12,14 native up ':' verified T2133. Ascended T2134 to **Mines D5 x32,12** on native down ':' verified. HP36/36 Pw8/8 AC5 XL4 $63, no pet; /M three peaceful gnomes far, no hostile. This is safe normal connection D5 x32,12 <-> D6 x12,14. D5 known entrance up26,16; previously explored east passage y16 to37 then trapdoor38,16/17. From current x32,12 nearby small room x31..33 y11..13; explore connection to known up via safe geometry, make progress toward armor/altar/XL5. No need force trapdoor or new descent.",
-    "Mines D5 T2135–2146: normal down32,12 local passage→33,13→34,14→34,15→33,16→27,16→26,16. Full HP, no hostile encounters, bypassed concealed trapdoor38,16/17 without risk. Native up26,16 confirmed and ascended to D4 x20,13 T2146. **Safe continuous route D4 x20,13→M5 x26,16→33,16→34,15→34,14→33,13→32,12→M6 x12,14 verified.** D6 down76,2 unused; Minetown not yet reached. D4 full36HP XL4 $63 gear unchanged, no pet. Consider selling gems and price-identifying potions at D3 Annootok (known general store) to obtain capital and possible early amulet/identify. Do not spend gold or sell if poor value without assessment. Then controlled ordinary D5/D6 for XL5 and Excalibur, back to Minetown altar."
+    "Mines D5 T2135–2146: normal down32,12 local passage→33,13→34,14→34,15→33,16→27,16→26,16. Full HP, no hostile encounters, bypassed concealed trapdoor38,16/17 without risk. Native up26,16 confirmed and ascended to D4 x20,13 T2146. **Safe continuous route D4 x20,13→M5 x26,16→33,16→34,15→34,14→33,13→32,12→M6 x12,14 verified.** D6 down76,2 unused; Minetown not yet reached. D4 full36HP XL4 $63 gear unchanged, no pet. Consider selling gems and price-identifying potions at D3 Annootok (known general store) to obtain capital and possible early amulet/identify. Do not spend gold or sell if poor value without assessment. Then controlled ordinary D5/D6 for XL5 and Excalibur, back to Minetown altar.",
+    "D3 T2147–2250: D4 x20,13→13,10 hidden route→3,10 up; D3 arrival x24,6 T2165. Known western route to Annootok shop via15,9→14,6→10,6→9,5→7,5→9,16; peaceful hobbit carefully bypassed. Staged pickaxe outside x9,15 confirmed empty ordinary corridor per shopkeeper request, recovered exactly afterward. Actual shop costly tile5,15: q red gems offer7 for2, refused; source shk.c unknown gem price intentionally low regardless real value. h three clear potions no price, confirms ordinary UC water. l dark green offer38 for1 base100; p yellow offer38 for2 and 19 for1 base50 based unknown item 3/8 price modifier, refuse blind use. t shoes offer8, v cloak25, no positive ench evidence. Sold one redundant p for19, gold82, bought ETAOIN SHRDLU 80, no debt exact p. Shopkeeper blocking x7,16: source shk.c shk_move() peaceful at home moves when hero online and no debt; position5,16 aligned, searched2, moved away, exit unobstructed. Recovered pickaxe9,15 T2244. At safe corridor7,10 full36HP, controlled reading w T2250: 80z, CHA11, verified base60(+4/3) or80 candidates enchant weapon/blank/remove curse/enchant armor, source read.c effects bounded (shield+3/helm0/weapon+1, no confusion; worst −1). Actual cursed enchant weapon black glow +1→+0, no injury, scroll consumed, gold2. Unlucky but bounded adverse result; avoid speculative purchases before BUC/known item when alternatives. #enhance Basic long sword and dagger, no advancement selectable. exact i T2250 confirms all gear recovered, h3 water, p1, t/u/v carried, q/r/s gems, no pet. Current D3 x7,10 full36HP XP4. D3 shop remaining yellow potion50, octagonal amulet and other stock; insufficient gold. Next main D5 for routine safe experience/loot XL5 then verified Excalibur, Minetown altar. No repeat shop loop."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -264,13 +267,14 @@
     "Giant bat T1578 dealt 9 HP in two bites despite no visible enemy immediately before doorway entry. Actual enemy not dead merely because out of sight. At low XL, speed22 may take two actions; preserve >=12 damage buffer plus reserve, exploit corridor and pet, do not repeat entry until known control. T1618 HP23/31, cautious heal.",
     "Hidden Mines D5 trap door at eastern passage T1918: one-level involuntary drop with dog and no damage, exact trigger on move from37,16 toward38,16, old display hero at38,17; treat those two suspected tiles unsafe. D6 up route unknown; locate before further deliberate descent. Stop after unexplained level transitions.",
     "T2036 confirmed unseen little dog death via exact source mon.c monkilled() message. Do not retain earlier confidence in pet, and do not infer killer. Pet can independently engage peaceful dwellers and die when far behind. Keep visual contact especially around groups/spellcasters; use food to keep suitable pet, seek safe replacement. 'Air crackles' T2048 near peaceful wizard: retreat out of line, no damage. D6 rust trap23,13, bear trap25,10, teleport trap9,11; no blind re-entry.",
-    "Known trap disarm can backfire: T2074 failed #untrap 'Whoops' moved hero onto bear trap25,10, -4HP and Dx10. Avoid optional trap interaction; if trapped, source hack.c TT_BEARTRAP diagonal attempted movement decreases trapped counter every action vs cardinal 1/5. T2089 wriggled free, T2090 moved out. Avoid25,10 and23,13. Do not retry disarm even for dwarf/loot unless clear necessity and safe alternatives exhausted."
+    "Known trap disarm can backfire: T2074 failed #untrap 'Whoops' moved hero onto bear trap25,10, -4HP and Dx10. Avoid optional trap interaction; if trapped, source hack.c TT_BEARTRAP diagonal attempted movement decreases trapped counter every action vs cardinal 1/5. T2089 wriggled free, T2090 moved out. Avoid25,10 and23,13. Do not retry disarm even for dwarf/loot unless clear necessity and safe alternatives exhausted.",
+    "Shopkeeper blocks home tile when not lined up/no danger: source shk.c onlineu and peaceful no debt; align with home square, wait short verified, then exit; don't attack. Unknown gem sale is not value evidence; avoid. Controlled 80z scroll use T2250 resulted cursed enchant weapon, minus1; do not repeat speculative purchase with scarce gold. Current +0 long sword, Basic, no pet; avoid risky encounters."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D4 x20,13 T2146 full36HP XL4 $63. Safe Mines route proved. Return to verified D3 general store via D4 up3,10 and D3 x24,6→21,9→15,9→11,9→11,8→10,5→7,5→9,16; price-ID gems/potions, sell worthwhile gems legitimately, assess amulet/scroll/armor. No debt/unknown gear use. Then ordinary D5 exploration for XL5 and Excalibur, new pet/armor, Minetown altar. Avoid long unproductive loops.",
+  "next_action": "D3 x7,10 T2250 HP36/36 XL4, gold2, +0 long sword, no pet, newly identified ordinary UC water3, cheap unknown yellow1, dark green base100 (possible healing but unverified). Return via x7,5→14,6→15,7→16,8→20,8→21,9→24,6 down, D4 route13,10→20,13 room east→53,5 ordinary D5. Explore D5 for safe XP5/food/body armor/new pet/altar, then verified lawful Excalibur at fountain with adequate retreat. No further speculative shopping. D4/Mines route verified.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -470,6 +474,12 @@
       "observed_at": "2026-12-30T05:10:08.113Z",
       "turn": 2146,
       "summary": "Mines D5 native down32,12 reached via return from D6 then safe local33,13→34,14→34,15→33,16 west to26,16 up. Ascended to DoD D4 x20,13 T2146 HP36/36 Pw8/8 AC5 XL4 $63, no injury, inventory unchanged. Safe Mines route fully verified."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T05:17:07.573Z",
+      "turn": 2250,
+      "summary": "D3 shop transactions exact: q unknown gems 7g offer rejected; h3 water price0 and recovered, l base100 p base50 (3/8 price), sold one p19g, bought ETAOIN80g, no debt; pickaxe staged safely and recovered. Controlled safe read T2250 black sword glow, +1→+0 exact i; no HP loss. Gold2, D3 x7,10 HP36/36 Pw8/8 AC5 XL4, no pet. #enhance Basic longsword, no selectable upgrade."
     }
   ],
   "model_metadata": {
