@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2962,
+  "sequence": 2963,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T16:06:15.186Z",
-  "checkpointed_at": "2026-12-30T16:06:15.186Z",
-  "base_revision": "8870d236321cda7c2972340139ef44e5e9e2f3a4",
+  "observed_at": "2026-12-30T16:09:06.956Z",
+  "checkpointed_at": "2026-12-30T16:09:06.956Z",
+  "base_revision": "c2037f149c0b10bc8b205beb720414c6fdd0d180",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 8518,
-    "x": 3,
-    "y": 16
+    "turn": 8581,
+    "x": 52,
+    "y": 11
   },
   "stats": {
     "hp": 69,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 9,
     "charisma": 11,
-    "experience_points": 837
+    "experience_points": 862
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
@@ -535,7 +535,8 @@
     "D8 T8437 hero x48,5, visible i at49,5 (suspected prior homunculus, identity recheck), o at41,6 exact previously orc shaman. Known trap42,5; east room and up33,7 known. No safe bypass of adjacent i assumed.",
     "D8 T8438–8447 retreat west from homunculus and via x43,6→42,7 to native up33,7. No sleep attack, missed poison trap line, shaman PSI spell T8442 10 HP, HP60 on stairs. Native up exact ':' T8447. D7 arrival41,19 no visible monster, HP60.",
     "D7 ordinary native down41,19→41,18→42,16→43,15→44,13→44,11→45,10→46,10→NE room58,9 verified native up T8464 uninjured and HP63. D6 ordinary arrival72,4 T8465 no visible enemy HP64; native up15,19.",
-    "D6 T8465–8517 from72,4 via69,5→68,6→69,9..15→68,16→64,16 exact burned Elbereth T8479→61,15→open door60,15→59,15. D6 manes51,13 surprise T8486 HP68→67, killed T8487, bat killed T8489, second bat killed T8502, last bat33,7 T8505 avoided. No other visible enemies. West via35,10→31,10→30,9→24,13→19,16→16,18→15,19 up. Full HP69. D5 arrival3,16 T8518 no visible foe."
+    "D6 T8465–8517 from72,4 via69,5→68,6→69,9..15→68,16→64,16 exact burned Elbereth T8479→61,15→open door60,15→59,15. D6 manes51,13 surprise T8486 HP68→67, killed T8487, bat killed T8489, second bat killed T8502, last bat33,7 T8505 avoided. No other visible enemies. West via35,10→31,10→30,9→24,13→19,16→16,18→15,19 up. Full HP69. D5 arrival3,16 T8518 no visible foe.",
+    "D5 T8518–8581 known west→north via x26,11 suspected cursed gray stone passed using m/k no pickup. x41,4 open door then SE room. Blue jelly x46,15 speed0 passive cold only killed T8570, fresh corpse eaten T8574 no HP harm, no PR gain message. No new protection confirmed. Mountain nymph x51,8 exact /M T8581 blocking known north up route, hero52,11 full HP."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -589,7 +590,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D5 ordinary native down3,16, full HP, normal hunger. Travel known prior route to native up54,6 via x8,17→13,17→central room then north corridor, avoid cursed gray stones17,15 and26,11 and any new threats. Seek earlier shop and safe ways to identify amulet e, healing/escape and improve weapon. Need food reserve L not spend unless Hungry; no optional descent.",
+  "next_action": "G2 HIGH mountain nymph speed12 two theft/seduction claws (source 3.6.7 monst.c), equipment catastrophe despite 0 HP damage; do not approach in melee. Hero fast, full HP, open south retreat to room x41..54,y14..17. Prepare exact Elbereth at52,11 if nymph distance≥3, monitor each turn; then ranged from known line (2 UC arrows, bow switch only at safe range; magic missile o behavior-confirmed but unknown charges, avoid wall rebound and preserve fallback). If nymph closes, ward and retreat rather than approach. No unidentified amulet wear. Continue D5 ascent only after safe control.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1533,6 +1534,12 @@
       "observed_at": "2026-12-30T16:06:15.186Z",
       "turn": 8518,
       "summary": "D6 one manes and two bats killed, XP823→837. Manes surprise physical 1 HP; bat hit 1 HP; full recovery. No consumption. Exact D6 up15,19 T8517, arrived ordinary D5 x3,16 T8518 HP69/69 no enemies."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T16:09:06.956Z",
+      "turn": 8581,
+      "summary": "D5 full69HP at52,11 and mountain nymph51,8 exact /M. T8570 blue jelly killed with cold immunity, fresh corpse eaten T8574 no PR message. G2 risk is theft/seduction, not physical damage; avoid adjacency, prepare ward and ranged control."
     }
   ],
   "model_metadata": {
