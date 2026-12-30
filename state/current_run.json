@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2774,
+  "sequence": 2775,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-30T00:40:53.505Z",
-  "checkpointed_at": "2026-12-30T00:40:53.505Z",
-  "base_revision": "265b6f382a740465c4a8be0420f9d1c6eac7d3da",
+  "observed_at": "2026-12-30T00:46:07.498Z",
+  "checkpointed_at": "2026-12-30T00:46:07.498Z",
+  "base_revision": "5dfdd12d40d2fd26659bef9e271f1214c3f6dc1d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 28,
+    "dungeon_level": 29,
     "max_dungeon_level": 29,
-    "turn": 26704,
-    "x": 18,
-    "y": 19
+    "turn": 26734,
+    "x": 7,
+    "y": 12
   },
   "stats": {
-    "hp": 123,
+    "hp": 121,
     "hp_max": 124,
     "power": 19,
     "power_max": 19,
@@ -2540,7 +2540,8 @@
     "D29 west route x2,8→5,8→6,9→5,10→6,11. Ochre jelly x6,10 (polymorph trap tile) engulfed at x6,11 despite avoiding tile. Acid reduced HP118→111→96 after one Excal strike. Two V fire zaps from inside killed jelly without further HP loss. Free at x6,11 T26644, no new status. Avoid walking adjacent to ochre jelly (stationary does NOT mean safe), use ranged fire or avoidance. Warning3 south x5,16 and x6,17; danger of xorns remains.",
     "D29 Castle gate OPEN confirmed T26647: 'The portcullis of the drawbridge falls into the moat!' from dry x10,12. First U at x9,12 hit monster, second from x10,12 (distance 3 from bridge, 4 from portcullis) succeeded. Dry x12,12, water x13,12, open entry x14,12. Revealed rock troll wielding cursed ranseur, soldiers with thrown blindness, O ogres, possible N naga, R and Z; possible wishing chest x44,12 (not verified as wishing chest). Numerous threats inside; no blind water crossing. Two xorns south x8–9,16; several warning3 left x4–5,y12–13. Potion blindness hit on withdrawal HP97→95, immediately cleared and healed. Safe verified retreat x9→8→7,12→6,11→5,10→6,9→5,8→4,8→3,8→2,8. Native save verified logged in Ensslin EU and r Resume last save nh367-hdf.",
     "D28 umber hulk approached while healing at x18,19. Gaze confusion T26658 cured with h T26659. U depleted. J hit, two V fire rays hit, two rocks (one hit), steth adjacent hulk level12 HP14/62 AC2 T26662; single Excal strike killed T26663 without melee damage. Healed full T26681, recovered J x18,15 and one rock. x18,15–19 known traversed. x regen removed and w invis restored; warning1 east x23,18 stationary.",
-    "D29 x6,9 blocked by three warning3 south; retreat to x5,8→4,8→3,8. Two xorns confirmed x2,9/x3,9 on retreat, 3 HP lost, x2,8 native upstairs reached. Climbed D28 without visible followers. Source 3.6.7 monmove.c set_apparxy uses money_cnt(invent), any loose gold makes Xorn treat invisible hero as seen. Source invent.c wallet comment confirms count excludes containers. Put loose gold inside known safe bag t while isolated D28 (no wands), then confirm $0 and bag count. This only improves target confusion, does not make xorns harmless."
+    "D29 x6,9 blocked by three warning3 south; retreat to x5,8→4,8→3,8. Two xorns confirmed x2,9/x3,9 on retreat, 3 HP lost, x2,8 native upstairs reached. Climbed D28 without visible followers. Source 3.6.7 monmove.c set_apparxy uses money_cnt(invent), any loose gold makes Xorn treat invisible hero as seen. Source invent.c wallet comment confirms count excludes containers. Put loose gold inside known safe bag t while isolated D28 (no wands), then confirm $0 and bag count. This only improves target confusion, does not make xorns harmless.",
+    "D29 arrival T26704 at x2,8 still attacked by xorn (123→111); two X adjacent. Finger E - Elbereth verified exactly with : T26705, three X turned to flee. Wait only when exact ward verified each turn and observed surroundings; after T26713 east route clear, advanced x3,8→4,8→5,8. Two dust miswrites at x5,8 caught by ':' ('E[bereth','El1ereth'), third succeeded. Elbereth verified at x5,8,x6,9,x5,10,x6,11,x7,12; each position only advance when next target and adjacent ring clear. No further damage, natural HP recovered to121; actual three X moved around. Current x7,12 ward exact, X x9,14 and warning3 x8,12, more west; soldiers and M/H/Z visible in interior. No direct combat. No loose gold. Threats can still track last known position; gold stashing not enough without ward/tempo."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2629,7 +2630,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Acquire missing MR/reflection, healing, reliable Castle bridge opener and improved defenses through targeted exploration of known midgame floors; preserve safe retreat and avoid deep commitment.",
-  "next_action": "Re-enter D29 only with safe retreat immediately available, assess two xorns near stair before movement. If needed create verified Elbereth on dry stair (not guaranteed vs ranged/humans; source onscary), then separate xorns and avoid multiple melee. Use C to move; switch F on dry only after corridor secured.",
+  "next_action": "Continue source-validated stepping-stone Elbereth crowd avoidance; if current x8,12 warning clears, move to x8,12 then safe dry staging. Need F equipped only when ward proven and soldiers not in ranged line; use dry offset not y12. Wait only with exact ward and monitor human/ranged threat. Do not enter moat if unseen aquatic warning adjacent; Castle source confirms towers for wish not throne chest.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7107,6 +7108,12 @@
       "observed_at": "2026-12-30T00:40:53.505Z",
       "turn": 26704,
       "summary": "D28 native downstairs x18,19 HP123/124 AC−3, $0 (730 inside t), bag 9 items, invis/warning worn, C speed boots worn, F carried. 3.6.7 monmove.c xorn smell direct gold; removal should restore ordinary invis uncertainty, not immunity."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T00:46:07.498Z",
+      "turn": 26734,
+      "summary": "D29 x7,12 HP121/124 AC−3, $0, very fast, exact dust Elbereth at current tile. Ward protection validated through explicit fleeing, three xorns. Important G8 lesson: read exact inscription after every write. No attack from ward. C worn, F carried."
     }
   ],
   "model_metadata": {
