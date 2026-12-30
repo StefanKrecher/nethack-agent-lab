@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3000,
+  "sequence": 3001,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T19:10:09.218Z",
-  "checkpointed_at": "2026-12-30T19:10:09.218Z",
-  "base_revision": "cfffdc110e2e1cb86cd5780b8b28e0e9c129b93c",
+  "observed_at": "2026-12-30T19:13:25.677Z",
+  "checkpointed_at": "2026-12-30T19:13:25.677Z",
+  "base_revision": "7a2d8e2728b075991b314f427e850d28a54b3bb1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 9443,
+    "turn": 9475,
     "x": 40,
-    "y": 2
+    "y": 3
   },
   "stats": {
-    "hp": 49,
+    "hp": 56,
     "hp_max": 69,
     "power": 11,
     "power_max": 11,
@@ -33,7 +33,7 @@
     "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 220,
+    "gold": 246,
     "strength": 18,
     "strength_display": "18/03",
     "dexterity": 12,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 9,
     "charisma": 11,
-    "experience_points": 1099
+    "experience_points": 1144
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
@@ -490,6 +490,24 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "T8906 exact pickup of nine orcish arrows from former kobold shaman site41,14, no burden. Need bow/clear line, BUC unknown; possible misfire, not poison-marked."
+    },
+    {
+      "letter": "v",
+      "identity": "wand of striking",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T9443 wand hit20 HP, T9454 and T9455 wand misses, source confirmed striking; dropped by killed hill orc, exact T9458 picked v wand of striking. At least 3 displayed charges expended before pickup, initial/remaining charges unknown; BUC unverified. Useful offensive/control and door opening; cannot assume independent escape. No blind use until safe G4.",
+      "appearance": "ebony wand"
+    },
+    {
+      "letter": "x",
+      "identity": "unknown",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T9460 picked exact pearl ring x from hill orc pile40,3. Unknown identity/BUC/enchantment, seek shop price and exact BUC/ID before wearing.",
+      "appearance": "pearl ring"
     }
   ],
   "identified_items": [
@@ -711,7 +729,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "T9443 HP49/69, sword wielded, in new tunnel x40,2, west wall/east41,2→42,2 deadend, south40,3 room. G8 wand ranged threat: Hill orc ebony wand zapped and hit20 HP despite prior dust ward; likely striking (source zap.c 2d12, MR but no MR). Do not stay in straight/diagonal line, no additional digging until group controlled. Move east41,2 to break LOS, isolate via corner; actual single orc entering tunnel only, reassess after each step, retreat via open room when safe. No assumption which orc carries wand. Wererat remains behind locked41,4. If ward used does not block wand. Need preserve HP and actual retreat.",
+  "next_action": "D5 x40,3 T9475 HP56/69 $246 XL7/1144, sword wielded, no visible hostile. Three hill orcs killed T9448/50/56 without more hero harm after prior 20 wand hit; third identified wand of striking by actual zaps, picked v T9458. Pearl ring x and 26 gold T9460; one fresh nonpoison hill orc corpse eaten safely T9461–75. New D5 dig bypass x40,2 through42,2, x43,2 prior interruption solid; resume cautious lateral dig after rechecking /M, completion each tile, stop on threat. Goal reach NE up beyond Wererat behind locked41,4. A ring may offer capability; no blind equip. Heal and purchase/identify if feasible.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1883,6 +1901,12 @@
       "observed_at": "2026-12-30T19:10:09.218Z",
       "turn": 9443,
       "summary": "Legit lateral pickaxe bypass started, opened40,2/41,2, dug42,2. x43,2 interrupted on visible orc. Restored sword. Three orcs seen T9442, one used ebony wand and hit20 HP T9443 even with exact dust Elbereth. Moved north to40,2, HP49, no extra damage; visible orcs37,4 &39,5. No kill/identity assumption."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T19:13:25.677Z",
+      "turn": 9475,
+      "summary": "At41,2 corner, isolated two hill orcs killed T9448/T9450, HP51. Third x39,3 wielded scimitar then zapped identified striking T9454/55 missed; two sword attacks killed T9456. Recovered exact v wand of striking T9458; $26 and x pearl ring T9460, gold246. One fresh corpse eaten safe T9475, HP56 and normal hunger. No visible hostiles."
     }
   ],
   "model_metadata": {
