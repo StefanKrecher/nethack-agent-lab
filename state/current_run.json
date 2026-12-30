@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2805,
+  "sequence": 2806,
   "run_id": "attempt-26",
-  "status": "active",
-  "observed_at": "2026-12-30T02:45:48.724Z",
-  "checkpointed_at": "2026-12-30T02:45:48.724Z",
-  "base_revision": "99e78706b32301fcb1c1375ba995f61e524a9180",
+  "status": "dead",
+  "observed_at": "2026-12-30T02:50:57.699Z",
+  "checkpointed_at": "2026-12-30T02:50:57.699Z",
+  "base_revision": "e2794aab0eb02c71735d694f974122c05fe5bc8e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 28,
     "max_dungeon_level": 29,
-    "turn": 27228,
+    "turn": 27261,
     "x": 59,
     "y": 15
   },
   "stats": {
-    "hp": 122,
+    "hp": 0,
     "hp_max": 132,
     "power": 22,
     "power_max": 22,
@@ -40,7 +40,7 @@
     "charisma": 8,
     "constitution": 20,
     "intelligence": 7,
-    "experience_points": 5661
+    "experience_points": 13794
   },
   "confirmed_protections": [
     "Actual worn uncursed +3 small shield, AC6. Intrinsic cold resistance from 3.6.7 Valkyrie role initialization is source-backed; not independently enlightened.",
@@ -59,7 +59,8 @@
     "F water walking boots available carried, identified T18179, uncursed +0. Not worn during routine movement; switch only safely on dry land; no gaze protection, can still be drowned/curse or lose boots. No MR/reflection.",
     "T20932 first verified intrinsic divine protection from lawful Tyr priest, +2 (AC−5 to −7) with equipment unchanged. Exact donation4400 and 'Thou hast been rewarded for thy devotion.' Source NetHack-3.6.7_Released src/priest.c: range XL*400<=offer<XL*600, initial magnitude rn1(3,2) (2–4); actual +2. Does not confer MR or reflection.",
     "T21373 blessed food detection gave exact 'Your nose starts to tingle and you smell food'; source detect.c u.uedibility=1 one-use warning of dangerous food, not resistance or guarantee of safety. No risky food consumed since.",
-    "T23397 loss of actual small shield: AC now −3. Shield protection no longer applies; prior historical +3 shield record superseded. Blindness and deafness cured by second unicorn horn T23398; HP128/128."
+    "T23397 loss of actual small shield: AC now −3. Shield protection no longer applies; prior historical +3 shield record superseded. Blindness and deafness cured by second unicorn horn T23398; HP128/128.",
+    "Final death disclosure: fire/cold/poison/level-drain resist, detrimental food sense, telepathy/warning/automatic searching/infravision/invisibility/stealth, divine defense +2, protected MC cloak, very fast. NO magic resistance, reflection, shock resistance or sleep resistance. Piously aligned."
   ],
   "hypotheses": [
     "x53,4 tool glyph (identity untested); x54,5 room opening known only from visible map.",
@@ -68,7 +69,9 @@
     "Effective strength status St:18/01 confirmed after wearing blessed +1 strength ring; schema strength integer base remains 18."
   ],
   "status_effects": [
-    "wounded legs (inferred from land mine and encumbrance/Dx decline)"
+    "wounded legs",
+    "burdened",
+    "dead"
   ],
   "inventory": [
     {
@@ -913,11 +916,11 @@
     },
     {
       "letter": "A",
-      "identity": "balsa wand (unidentified)",
+      "identity": "wand of undead turning (0:3)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D14 x50,12 picked T17214. Engraving TEST with finger, then A prompted add to current engraving; q canceled after selection, no visible distinctive effect or erase. Charge consumption uncertain; preserve for BUC/ID. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed. T17977 completed existing dust engraving append with A, no distinctive post-engrave message or erase; src/engrave.c narrows to nothing, undead turning, opening, locking, probing; opening already known u. T17994 zapped horizontally at open ordinary door35,17, no visible effect, door remained open, locking unlikely. Do not zap self (possible undead turning resurrects retained lizard); no known emergency function. Charges unknown, two previous engraving attempts and one zap consumed possible charges. T21448–50 directed charged zap south at isolated unknown warning2 at41,17, no observed effect/identity; no probing confirmation, charges unknown, never rely on as escape."
+      "notes": "D14 x50,12 picked T17214. Engraving TEST with finger, then A prompted add to current engraving; q canceled after selection, no visible distinctive effect or erase. Charge consumption uncertain; preserve for BUC/ID. D20 Loki altar exact BUC and immediate retrieval T17961–63: uncursed. T17977 completed existing dust engraving append with A, no distinctive post-engrave message or erase; src/engrave.c narrows to nothing, undead turning, opening, locking, probing; opening already known u. T17994 zapped horizontally at open ordinary door35,17, no visible effect, door remained open, locking unlikely. Do not zap self (possible undead turning resurrects retained lizard); no known emergency function. Charges unknown, two previous engraving attempts and one zap consumed possible charges. T21448–50 directed charged zap south at isolated unknown warning2 at41,17, no observed effect/identity; no probing confirmation, charges unknown, never rely on as escape. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "B",
@@ -1201,11 +1204,11 @@
     },
     {
       "letter": "i",
-      "identity": "tin wand (identity unknown)",
+      "identity": "wand of locking (0:3)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Picked x50,5 T20347. Engraving over exact dust Elbereth at x38,5 had no special message, no prior engraving removal until explicitly chose overwrite; one charge expended; hypotheses nothing/undead turning/opening/locking/probing; do not rely on it for escape. T21448–50 directed charged zap south at isolated unknown warning2 at41,17, no observed effect/identity; no probing confirmation, charges unknown, never rely on as escape."
+      "notes": "Picked x50,5 T20347. Engraving over exact dust Elbereth at x38,5 had no special message, no prior engraving removal until explicitly chose overwrite; one charge expended; hypotheses nothing/undead turning/opening/locking/probing; do not rely on it for escape. T21448–50 directed charged zap south at isolated unknown warning2 at41,17, no observed effect/identity; no probing confirmation, charges unknown, never rely on as escape. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "U",
@@ -1229,15 +1232,15 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried, 6 entries: Trollsbane, pickaxe, blank paper, club, bow, cloak of invisibility",
-      "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses. T21373 removed and consumed D blessed food detection, remaining 8 safe items by conservation. T22424 exact uncursed Trollsbane and nine uncursed lumps of royal jelly reinserted after one consumed; bag10 by conservation. No wands in bag. T22431 recovered bag intact containing 8 items, uncursed pickaxe reinserted, current exact 9 items; unknown HAPAX scroll removed as D. T22448 all seven staged slots recovered intact from D5 ordinary corridor8,11 (bag8), F pickaxe restashed T22449, bag9. No gear lost. T22570 exact nine uncursed jelly in bag, two withdrawn, seven remain inside, one eaten and one carried outside. Bag contains9 item entries by conservation. T22923 four potions removed (black e,dark u,golden D,magenta F), bag5 item entries remaining by conservation, contains 5 jelly and other nonpotion gear. T23322 2 jelly extracted from 5, 3 jelly remain plus 4 other actual safe entries, bag5 entries. T23394 known blindness potion f placed safely into uncursed bag; 6 entries (3-jelly, pickaxe, water walking boots, Trollsbane, paper, blindness potion). T23489 blindness potion removed for altar test. Bag five entries, 3 royal jelly. T23494 blessed blindness stored; 6 items exact T23513 inventory. T23673 withdrew 2 jelly, one remains in bag with other 5 entries including blessed blindness. T24296–97 applied G, exact inventory confirmed greased. Grease may wear off; recheck after grab/water effects. T25102 bag contains five items inferred from verified club/bow stashing and pickaxe returned; no dangerous items added. T26247 new bag content adds V6 black and Y3 red gems; bag now 8 entries by conservation. Pickaxe temporary extracted T26249, returned T26253. No wands in bag. T26700 put all 730 gold in bag; exact $0 and inventory 9 items; 8 prior entries + gold. No wands. T26768 exact contents read by apply/look: 730 gold, uncursed bow, club, Trollsbane morning star, uncursed +0 cloak invis, blank scroll, scroll of light, 2 UC teleport scrolls, blessed clear potion, UC candle, UC pickaxe, 6 black and3 red gems. 13 entries. NO wands. This exact list supersedes older conservation counts. T26808 exact 6 rocks stashed, unencumbered; 14 entries by conservation (contents to verify); no wands. Top-level records for bagged H/L/s/S now inactive; exact bag contents retained in t notes. T26857–58 scroll of light removed/read, T26870 4 UC rocks added (six unknown earlier), T26871 holy water extracted/consumed. T26872 inventory exact 13 items. Current contents by conservation 730 gold, bow, club, Trollsbane, cloak invis, blank scroll, 2 UC tele scrolls, candle, pickaxe, 6 black and3 red gems, 6 unknown rocks, 4 UC rocks. No wands. T26887–92 eight safe items added: uncursed exhausted lamp, UC whistle, empty can of grease, UC leash, UC Hawaiian shirt, UC magic marker, UC ring protection shape changers, spare UC invis ring. T26893 removed UC pickaxe f; 20 entries by conservation. No wands. Exact main inventory unencumbered after retrieval. T26912 exact pickaxe restashed, count21 by conservation, never put g or wands inside. T27151 one teleport withdrawn (one remains). T27185 147 gold, knife, 3 daggers, 2 C-rations inserted; gold now 877 inside bag by conservation, bag25 by conservation (original21 with partial scroll still present; four new groups). Pickaxe temporarily removed, used on boulder and rock passage, re-inserted T27228. No wands. Exact count next inventory."
+      "notes": "Actual prize tile x42,14 burned Elbereth and scroll ELAM EBOW plus bag. Source 3.6.7 dat/sokoban.des soko1-2 prize alternatives only bag of holding or amulet of reflection; bag exact T20446 pickup. Cursed scare monster scroll left alone. BUC and contents not verified; bring to altar, no cancellation wand or magical bag or other incompatible objects ever inside. T20654 exact contents after altar BUC and removal of iridium wand: water walking boots F, HAPAX LEGOMENON scroll o, blank paper u, blessed food detection D, black potion q, dark potion s, golden potion d, magenta potion r, pickaxe p. Nine genuine items; no wand/magical bag inside. Never insert O/cancellation, unknown wands or other magical bags; keep h/n/H/v outside. BUC recheck after curses. T21373 removed and consumed D blessed food detection, remaining 8 safe items by conservation. T22424 exact uncursed Trollsbane and nine uncursed lumps of royal jelly reinserted after one consumed; bag10 by conservation. No wands in bag. T22431 recovered bag intact containing 8 items, uncursed pickaxe reinserted, current exact 9 items; unknown HAPAX scroll removed as D. T22448 all seven staged slots recovered intact from D5 ordinary corridor8,11 (bag8), F pickaxe restashed T22449, bag9. No gear lost. T22570 exact nine uncursed jelly in bag, two withdrawn, seven remain inside, one eaten and one carried outside. Bag contains9 item entries by conservation. T22923 four potions removed (black e,dark u,golden D,magenta F), bag5 item entries remaining by conservation, contains 5 jelly and other nonpotion gear. T23322 2 jelly extracted from 5, 3 jelly remain plus 4 other actual safe entries, bag5 entries. T23394 known blindness potion f placed safely into uncursed bag; 6 entries (3-jelly, pickaxe, water walking boots, Trollsbane, paper, blindness potion). T23489 blindness potion removed for altar test. Bag five entries, 3 royal jelly. T23494 blessed blindness stored; 6 items exact T23513 inventory. T23673 withdrew 2 jelly, one remains in bag with other 5 entries including blessed blindness. T24296–97 applied G, exact inventory confirmed greased. Grease may wear off; recheck after grab/water effects. T25102 bag contains five items inferred from verified club/bow stashing and pickaxe returned; no dangerous items added. T26247 new bag content adds V6 black and Y3 red gems; bag now 8 entries by conservation. Pickaxe temporary extracted T26249, returned T26253. No wands in bag. T26700 put all 730 gold in bag; exact $0 and inventory 9 items; 8 prior entries + gold. No wands. T26768 exact contents read by apply/look: 730 gold, uncursed bow, club, Trollsbane morning star, uncursed +0 cloak invis, blank scroll, scroll of light, 2 UC teleport scrolls, blessed clear potion, UC candle, UC pickaxe, 6 black and3 red gems. 13 entries. NO wands. This exact list supersedes older conservation counts. T26808 exact 6 rocks stashed, unencumbered; 14 entries by conservation (contents to verify); no wands. Top-level records for bagged H/L/s/S now inactive; exact bag contents retained in t notes. T26857–58 scroll of light removed/read, T26870 4 UC rocks added (six unknown earlier), T26871 holy water extracted/consumed. T26872 inventory exact 13 items. Current contents by conservation 730 gold, bow, club, Trollsbane, cloak invis, blank scroll, 2 UC tele scrolls, candle, pickaxe, 6 black and3 red gems, 6 unknown rocks, 4 UC rocks. No wands. T26887–92 eight safe items added: uncursed exhausted lamp, UC whistle, empty can of grease, UC leash, UC Hawaiian shirt, UC magic marker, UC ring protection shape changers, spare UC invis ring. T26893 removed UC pickaxe f; 20 entries by conservation. No wands. Exact main inventory unencumbered after retrieval. T26912 exact pickaxe restashed, count21 by conservation, never put g or wands inside. T27151 one teleport withdrawn (one remains). T27185 147 gold, knife, 3 daggers, 2 C-rations inserted; gold now 877 inside bag by conservation, bag25 by conservation (original21 with partial scroll still present; four new groups). Pickaxe temporarily removed, used on boulder and rock passage, re-inserted T27228. No wands. Exact count next inventory. Final disclosure exact 25 entries: 877 gold, bow, 2 daggers, blessed +1 dagger, knife, club, Trollsbane, cloak invis, shirt, 2 C-rations, blank scroll, teleport scroll, invis ring, protection shape changers ring, tallow candle, oil lamp, tin whistle, empty grease, leash, empty marker, pickaxe, 6 black and3 red worthless glass, 4 and6 UC rocks. No wands."
     },
     {
       "letter": "B",
-      "identity": "iridium wand (high-confidence make invisible hypothesis; not formally identified)",
+      "identity": "wand of make invisible (0:1)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried outside bag",
-      "notes": "Found inside original prize t, removed T20654; neutral altar BUC exact T20659. Engraving over existing dust text T20660: 'The engraving on the floor vanishes!' source engraving possibilities cancellation/teleport away/make invisible; O cancellation already known other appearance, thus teleport away or make invisible hypothesis only. One charge tested. No self zap, no emergency assumption; price/identify/controlled low-risk directional test later. T21056 and T21060 two charged directional zaps at isolated dart69,12 on normal teleport-permitted D3; dart did not move either time, exact same item recovered both. Source 3.6.7 zap.c bhito: WAN_TELEPORTATION calls rloco, WAN_MAKE_INVISIBLE no object effect. teleport.c rloco can choose same square rare; repeated null strongly supports invisibility, no confirmed escape function. Never self-zap or insert into bag."
+      "notes": "Found inside original prize t, removed T20654; neutral altar BUC exact T20659. Engraving over existing dust text T20660: 'The engraving on the floor vanishes!' source engraving possibilities cancellation/teleport away/make invisible; O cancellation already known other appearance, thus teleport away or make invisible hypothesis only. One charge tested. No self zap, no emergency assumption; price/identify/controlled low-risk directional test later. T21056 and T21060 two charged directional zaps at isolated dart69,12 on normal teleport-permitted D3; dart did not move either time, exact same item recovered both. Source 3.6.7 zap.c bhito: WAN_TELEPORTATION calls rloco, WAN_MAKE_INVISIBLE no object effect. teleport.c rloco can choose same square rare; repeated null strongly supports invisibility, no confirmed escape function. Never self-zap or insert into bag. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "d",
@@ -1289,11 +1292,11 @@
     },
     {
       "letter": "l",
-      "identity": "green gem",
+      "identity": "worthless piece of green glass",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "D15 x50,5 exact pickup T21493, unknown type; price/touchstone if safe, no value assumed."
+      "notes": "D15 x50,5 exact pickup T21493, unknown type; price/touchstone if safe, no value assumed. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "o",
@@ -1489,11 +1492,11 @@
     },
     {
       "letter": "e",
-      "identity": "violet gem",
+      "identity": "amethyst stone",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "T23291 Mines D10 x7,7, actual violet gem, not gray stone. Potential sale/protection gold."
+      "notes": "T23291 Mines D10 x7,7, actual violet gem, not gray stone. Potential sale/protection gold. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "f",
@@ -1513,11 +1516,11 @@
     },
     {
       "letter": "r",
-      "identity": "yellow gems",
+      "identity": "worthless pieces of yellow glass",
       "quantity": 2,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "T23377 light D11 room x42,11 actual two yellow gems; stone identity unknown, potential sale."
+      "notes": "T23377 light D11 room x42,11 actual two yellow gems; stone identity unknown, potential sale. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "f",
@@ -1529,11 +1532,11 @@
     },
     {
       "letter": "u",
-      "identity": "gray stone (historical touchstone, source-backed)",
+      "identity": "touchstone",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "T23649 exact uncursed gray stone recovered from known D4 depot53,15 where previous touchstone was deposited T15428–57. Unencumbered; don't treat as formally identified until safe test. Potential gem classification."
+      "notes": "T23649 exact uncursed gray stone recovered from known D4 depot53,15 where previous touchstone was deposited T15428–57. Unencumbered; don't treat as formally identified until safe test. Potential gem classification. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "c",
@@ -1657,11 +1660,11 @@
     },
     {
       "letter": "d",
-      "identity": "wand of digging",
+      "identity": "wand of digging (0:0)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried outside bag",
-      "notes": "T25230 uranium wand picked on dry30,11 unencumbered; T25231–32 engraving formally ID Digging, one charge expended, remaining charges unknown. Emergency dry-floor dig-down candidate if safe; never bag unknown wand. Source dig.c zap_dig: closed/secret door razed, floor dighole, no hardfloor in medusa-1; avoid water-adjacent hole filling. T25240 zapped diagonal NE from39,14 at inner Medusa gate40,13; opening verified by step through at25241. One more charge consumed; remaining unknown. T25294 east and T25300 south D29 two additional verified digging rays; four known uses total, remaining unknown. T25302 fifth known charge used to open dry wall7,12 giving direct western courtyard access. T25305 exact Nothing happens, ordinary charges depleted, do not rely. T25536 lawful Tyr altar no flash, exact uncursed rebound pickup."
+      "notes": "T25230 uranium wand picked on dry30,11 unencumbered; T25231–32 engraving formally ID Digging, one charge expended, remaining charges unknown. Emergency dry-floor dig-down candidate if safe; never bag unknown wand. Source dig.c zap_dig: closed/secret door razed, floor dighole, no hardfloor in medusa-1; avoid water-adjacent hole filling. T25240 zapped diagonal NE from39,14 at inner Medusa gate40,13; opening verified by step through at25241. One more charge consumed; remaining unknown. T25294 east and T25300 south D29 two additional verified digging rays; four known uses total, remaining unknown. T25302 fifth known charge used to open dry wall7,12 giving direct western courtyard access. T25305 exact Nothing happens, ordinary charges depleted, do not rely. T25536 lawful Tyr altar no flash, exact uncursed rebound pickup. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "j",
@@ -1673,11 +1676,11 @@
     },
     {
       "letter": "D",
-      "identity": "wand of digging",
+      "identity": "wand of digging (0:0)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried outside bag",
-      "notes": "T25290 recovered from killed minotaur x3,4 D29; additional distinct wand, charge unknown, never bag. T25306,307,308,311 four verified south digging zaps opened7,15..18 dry, remaining charges unknown. T25329 fifth charged horizontal use opened7,20 dry staging. Remaining unknown. T25501 sixth known charge opened D13 east from34,5 to fountain room and beyond; remaining unknown. T25530 lawful Tyr altar no flash, exact uncursed rebound pickup. T25585 seventh known charge west from19,5 D13, safe passage; remaining ordinary charges uncertain. D29 T26886 exact Nothing happens on safe dry staircase aimed SE at x3,9 wall; ordinary charges depleted. Do not retry/use as escape."
+      "notes": "T25290 recovered from killed minotaur x3,4 D29; additional distinct wand, charge unknown, never bag. T25306,307,308,311 four verified south digging zaps opened7,15..18 dry, remaining charges unknown. T25329 fifth charged horizontal use opened7,20 dry staging. Remaining unknown. T25501 sixth known charge opened D13 east from34,5 to fountain room and beyond; remaining unknown. T25530 lawful Tyr altar no flash, exact uncursed rebound pickup. T25585 seventh known charge west from19,5 D13, safe passage; remaining ordinary charges uncertain. D29 T26886 exact Nothing happens on safe dry staircase aimed SE at x3,9 wall; ordinary charges depleted. Do not retry/use as escape. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "o",
@@ -1737,11 +1740,11 @@
     },
     {
       "letter": "P",
-      "identity": "blue gem",
+      "identity": "worthless piece of blue glass",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried",
-      "notes": "D14 NW room x12,9 exact pickup T25664, low weight, price/touchstone if safe."
+      "notes": "D14 NW room x12,9 exact pickup T25664, low weight, price/touchstone if safe. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "R",
@@ -1761,11 +1764,11 @@
     },
     {
       "letter": "U",
-      "identity": "wand of striking",
+      "identity": "wand of striking (0:0)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried outside bag",
-      "notes": "T26242 exact selected pickup from hill giant corpse at D18 x49,18. The same giant wielded maple wand at T25868 (miss), then explicitly identified as wand of striking at T26239 and T26241, both miss; at least three observed uses, remaining charges unknown. **Castle drawbridge destruction candidate; preserve without test or use until BUC checked and planned operation.** NetHack-3.6.7_Released src/zap.c bhit: WAN_STRIKING/SPE_FORCE_BOLT can destroy_drawbridge on portcullis; src/dbridge.c and NetHackWiki Drawbridge/Striking: never stand on either bridge or portcullis square; chain debris possible; safe dry approach and retreat path needed. No guaranteed charge or safe water crossing; F water walking boots, no MR/reflection yet. T26246 exact i held after second giant fire ray, retained. D20 Loki chaotic altar35,5 T26346–49 exact no flash and selective pickup confirmed uncursed. No prayer or sacrifice. D29 two successful zaps from dry x9,12 and x10,12 T26646–47. Second destroyed raised bridge/portcullis. Remaining charges unknown. No further test needed. D28 T26660 exact Nothing happens; ordinary charge depleted, no dependence."
+      "notes": "T26242 exact selected pickup from hill giant corpse at D18 x49,18. The same giant wielded maple wand at T25868 (miss), then explicitly identified as wand of striking at T26239 and T26241, both miss; at least three observed uses, remaining charges unknown. **Castle drawbridge destruction candidate; preserve without test or use until BUC checked and planned operation.** NetHack-3.6.7_Released src/zap.c bhit: WAN_STRIKING/SPE_FORCE_BOLT can destroy_drawbridge on portcullis; src/dbridge.c and NetHackWiki Drawbridge/Striking: never stand on either bridge or portcullis square; chain debris possible; safe dry approach and retreat path needed. No guaranteed charge or safe water crossing; F water walking boots, no MR/reflection yet. T26246 exact i held after second giant fire ray, retained. D20 Loki chaotic altar35,5 T26346–49 exact no flash and selective pickup confirmed uncursed. No prayer or sacrifice. D29 two successful zaps from dry x9,12 and x10,12 T26646–47. Second destroyed raised bridge/portcullis. Remaining charges unknown. No further test needed. D28 T26660 exact Nothing happens; ordinary charge depleted, no dependence. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "M",
@@ -1793,11 +1796,11 @@
     },
     {
       "letter": "V",
-      "identity": "wand of fire",
+      "identity": "wand of fire (0:0)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried outside bag",
-      "notes": "T26255 exact pickup after breaking boulder52,17 on second D18 hill giant corpse. One observed short wand fire use T26244–45, remaining charge unknown. Source zap.c: fire ray bounces, FR not inventory protection; can deal with trolls/cold threats, engrave durable Elbereth via burn, cure sliming by self-zap only if G8 justified. Preserve, never bag. D20 Loki chaotic altar35,5 T26346–49 exact no flash and selective pickup confirmed uncursed. No prayer or sacrifice. Two successful fire zaps while engulfed D29 T26644: first injured, second killed ochre jelly; charges remaining unknown; reserve for emergencies. Two additional verified fire zaps D28 against umber hulk T26661: two hits total; now five observed charged uses incl prior enemy activation; remaining unknown. Two additional verified fire zaps east from dry x12,12 D29 T26745–46; soldier and giant ant killed, others hit; 7 observed charged uses total incl enemy, remaining unknown and must not rely. T26746–47 attempted east against air elemental: exact Nothing happens, ordinary charges depleted. No reliance."
+      "notes": "T26255 exact pickup after breaking boulder52,17 on second D18 hill giant corpse. One observed short wand fire use T26244–45, remaining charge unknown. Source zap.c: fire ray bounces, FR not inventory protection; can deal with trolls/cold threats, engrave durable Elbereth via burn, cure sliming by self-zap only if G8 justified. Preserve, never bag. D20 Loki chaotic altar35,5 T26346–49 exact no flash and selective pickup confirmed uncursed. No prayer or sacrifice. Two successful fire zaps while engulfed D29 T26644: first injured, second killed ochre jelly; charges remaining unknown; reserve for emergencies. Two additional verified fire zaps D28 against umber hulk T26661: two hits total; now five observed charged uses incl prior enemy activation; remaining unknown. Two additional verified fire zaps east from dry x12,12 D29 T26745–46; soldier and giant ant killed, others hit; 7 observed charged uses total incl enemy, remaining unknown and must not rely. T26746–47 attempted east against air elemental: exact Nothing happens, ordinary charges depleted. No reliance. Final death disclosure T27261 exact identification; applies only to Attempt26."
     },
     {
       "letter": "s",
@@ -1881,11 +1884,11 @@
     },
     {
       "letter": "j",
-      "identity": "scroll labeled GARVEN DEH (unidentified)",
+      "identity": "scroll of magic mapping",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "uncursed",
       "wear": "carried outside bag",
-      "notes": "D28 rock mole loot x21,19 T27165 exact pickup; same randomized label previously price-tested 38 gold sale T20912 source base100, not identified. Do not blind read, BUC check and source-backed test."
+      "notes": "D28 rock mole loot x21,19 T27165 exact pickup; same randomized label previously price-tested 38 gold sale T20912 source base100, not identified. Do not blind read, BUC check and source-backed test. Final death disclosure T27261 exact identification; applies only to Attempt26."
     }
   ],
   "identified_items": [
@@ -2722,7 +2725,8 @@
     "Catacombs magic trap x60,13 obscured by corpse %, spawned enemy/instant blindness and theft. Do not reenter. Coordinate-level exclusions mandatory; hidden initial trap not foreseeable but early disarm/search with Excal/stethoscope may reduce risk. Shield stolen; G1/3 reassess defense; avoid nymph melee and protect valuable inventory.",
     "New D18 hidden level teleport trap x67,16, revealed by stepping onto freshly discovered secret passage. Avoid completely. No assumption that new secret corridor safe; after reveal, bounded pre-move search/untrap if justified, especially when recovery cost high.",
     "CRITICAL D29 storm giant carries wand of lightning. T27043 multiple reflected/bounced hits despite invis, HP125→61, destroyed both cold wands j/g, blessed create monster p, slow E; T27049 second zap HP65→47. Source 3.6.7 muse.c find_offensive needs line to believed hero location, not guarantee actual location; no ward or invis guarantee. Current no SR/reflection. Wand charges unknown despite >=3 zaps. Avoid ANY open ley lines; primary defense solid intervening rock/walls, not merely off-axis or ward. Current x4,17 behind walls, exact ward, blindness cured, C-ration consumed, HP51. Storm giant last visible/telepathic x6,13 then warning4 x6,11. R/other R glyphs behind western wall x2,15–20. Do not retrace exposed courtyard until actual threat eliminated/mitigated.",
-    "T27116 additional confirmed giant lightning, through x7,17 actual open corridor after prior map had wall; HP117→95, blind. Must account for new openings revealed by monster tunneling/door and projectile frame; do not fight optional enemy in geometry where giant can move into line. T27127 retreat via actual D29 continuous west corridor x2,12–20 to stairs x2,8 succeeded. D28 full HP, exact all 7 wands remaining (A B i d D V U), no further destruction."
+    "T27116 additional confirmed giant lightning, through x7,17 actual open corridor after prior map had wall; HP117→95, blind. Must account for new openings revealed by monster tunneling/door and projectile frame; do not fight optional enemy in geometry where giant can move into line. T27127 retreat via actual D29 continuous west corridor x2,12–20 to stairs x2,8 succeeded. D28 full HP, exact all 7 wands remaining (A B i d D V U), no further destruction.",
+    "FATAL T27261: frost giant L13 HP53 AC3 scared smashed West door58,15, then zapped platinum wand (death) while hero on verified dust Elbereth x59,15 at full HP132, burdened from wounded legs. Explicit death ray hits; HP0; terminal tombstone killed by a death ray, no remaining native save. G2/G5/G7/G8 error: stayed in direct line despite armed humanoid, known ward no ray protection, no MR/reflection and accessible teleport scroll g. Treat door-smash and giant appearance as emergency, use verified escape BEFORE offensive item roll."
   ],
   "escape_options": [
     "Native up51,3 observed, but ascending from D1 before endgame terminates run; NOT ordinary retreat. Use safe corridor and pet, inventory retreat not yet established. Prayer timeout/alignment unknown, do not assume prayer available.",
@@ -2733,8 +2737,8 @@
     "After T22430 no carried confirmed teleport or healing potion; use verified very fast mobility, stairs, unicorn horn and invisibility, prioritize recovering migrated teleport scrolls from D5 up stair region. Do not rely on stale H/I/n entries.",
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
-  "objective": "Acquire missing MR/reflection, healing, reliable Castle bridge opener and improved defenses through targeted exploration of known midgame floors; preserve safe retreat and avoid deep commitment.",
-  "next_action": "Recover wounded legs and full HP in isolated small east room before further exploration; verify Dx and burden. Then examine west door58,15 via #untrap or return safe route avoiding traps60,14/61,14. No prolonged exposure while burdened.",
+  "objective": "Attempt 26 terminated; archive verified final checkpoint and report; carry only general lessons to next attempt.",
+  "next_action": "Archive final checkpoint and postmortem, then initialize Attempt 27 under approved character strategy and risk rules. Never reuse randomized identities.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3618,6 +3622,12 @@
       "observed_at": "2026-12-30T02:45:48.724Z",
       "turn": 27228,
       "summary": "D28 x59,15 HP122/132 AC−4 XL11 Dx12 Burdened due landmine leg injury. Exact pit x60,14 and bear trap x61,14. Bagged pickaxe, sword remains weapon. g UC teleport available emergency. j unknown GARVEN DEH. Gold $0, 877 inside bag; L2 outside + X1. No nearby warning/hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T02:50:57.699Z",
+      "turn": 27261,
+      "summary": "Frost giant smashed door, scared steth confirmed, next wait from adjacent ward: 'The frost giant zaps a platinum wand! The death ray hits you!' Final HP0/132 at T27261, XL11, D28, max D29 from overview castle. End disclosures confirmed 13794 XP, 594 creatures vanquished, Medusa among them, Sokoban solved, no wishes/genocides/poly, 877 stored gold. Tombstone 'killed by a death ray'. EU launcher Ensslin Resume last save [none]. Public scoreboard not yet independently updated."
     }
   ],
   "model_metadata": {
