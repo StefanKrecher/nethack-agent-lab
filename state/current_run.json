@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3062,
+  "sequence": 3063,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-30T23:49:57.845Z",
-  "checkpointed_at": "2026-12-30T23:49:57.845Z",
-  "base_revision": "9e4e70a0dd0fe1cf363c9571715a0459329bece0",
+  "status": "paused",
+  "observed_at": "2026-12-30T23:56:33.229Z",
+  "checkpointed_at": "2026-12-30T23:56:33.229Z",
+  "base_revision": "77eb924a801e1de28a9b80fd6ff35b19610bf1ae",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 13,
-    "turn": 11140,
-    "x": 34,
-    "y": 12
+    "turn": 11210,
+    "x": 69,
+    "y": 6
   },
   "stats": {
-    "hp": 64,
+    "hp": 78,
     "hp_max": 78,
     "power": 13,
     "power_max": 13,
@@ -39,30 +39,15 @@
     "dexterity": 12,
     "constitution": 18,
     "intelligence": 7,
-    "wisdom": 9,
+    "wisdom": 10,
     "charisma": 11,
     "experience_points": 1752
   },
   "confirmed_protections": [
-    "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
-    "Tame pony (source 3.6.7 monst.c domestic herbivore, speed16, kick1d6/bite1d2), tamed T3691 with UC carrot g consumed, exact /M T3691/T3715/T3716. Adjacent x33,12 upon D5 arrival. Protect pet by tracking sight and avoiding groups/spellcasters/traps; pet can attack peaceful monsters and die. No leash/saddle.",
-    "Body armor +0 ring mail worn T4365 AC3→0, noncursed established by direct isolated visible pet step without reluctance T4355/source dogmove.c; exact enchantment +0 i T4366. UC +0 dwarvish cloak reworn.",
-    "Tame pony grew into tame horse, exact message T4646 and /M tame horse. 3.6.7 monst.c horse level5 speed20 AC5, kick1d8 bite1d3; herbivore, not poison resistant. No saddle, monitor nutrition and protect from disable/poison.",
-    "Noncursed wand of fire x, exact identification T4928/4929 from engraving; one charge used, remaining unknown. Burned exact Elbereth on D6 x64,16, verified ':' T4929. Useful emergency ranged/ward (not universal protection, ray rebounds and friendly-fire dangerous).",
-    "Noncursed +0 scale mail f worn T5148, cloak reworn T5149, AC−1, no encumbrance. Exact i T5149 validates. Ring mail dropped x7,17 T5143.",
-    "Nonrotting lizard corpse C, exact T5305, source eat.c cure for ongoing stoning (not passive resistance). Tame warhorse exact evolution T5287 and /M T5298 (speed24 AC4, kick1d10 bite1d4, herbivore) and tame housecat confirmed T5283 and T5298 (speed16 AC5 bite1d6 carnivore), protect both; horse took rope golem/boulder/rothe hits but survived and evolved.",
-    "D8 x12,14 exact burned Elbereth T5487, source monmove.c onscary works on nonblind ordinary hostile creatures on player's square, not universally. Door west11,14 closed T5489. HP27/46.",
-    "D8 burned Elbereth x12,14 verified repeatedly T5490–5622. Exact rothe fleeing T5493/T5503/T5512 and gold golem fleeing T5589; single stationary monitored actions healed HP27→46, no injury. Active door west11,14 closed. Third fire charge consumed.",
-    "Small mimic killed T5657 using ranged approach and one controlled final blow; XL6 HP56/56. Reconfirmed exact burned Elbereth D8 x12,14 T5730, safe stationary recovery HP47→56 by T5748; never attack from it. Warhorse dead, cat unknown.",
-    "T5772 exact /M tame housecat alive at D8 x22,8, regained; T5781 verified adjacent and T5782 D7 arrival visible cat41,18. Warhorse dead.",
-    "Mines D6 x11,4 exact burned Elbereth T6073, readback; killer bee and orc zombie explicitly turned to flee T6073/6074, full HP. Lantern ON T6074. Ward not universal and only while standing, do not attack from it.",
-    "Mines D6 exact burned Elbereth x8,5 T6090 and x7,11 T6108; bee fled T6091 and T6108. Native escape to Mines D5 T6114 verified, no damage.",
-    "Dust Elbereth case-insensitive verified repeatedly in alternate tunnel, current x21,13 exact T6310, sewer rat and bee flee. Dust degraded during ordinary occupation T6265 and waits T6272; no damage but only temporary, verify each and don't trust after multi-turn occupation. Fire wand depleted T6279.",
-    "UC +1 cloak of protection exact T6481, AC−5 and MC3 source objects.c. Iron shoes and old armor retained; gloves and snow boots UC but effect unresolved and removed.",
-    "Intrinsic TELEPATHY confirmed T6874: fresh floating eye corpse killed by thrown soft gems T6869, consumed exact T6871–6874; message 'You feel a strange mental acuity.' 3.6.7 eat.c givit(TELEPAT) sets HTelepat FROMOUTSIDE. Intrinsic telepathy detects minded monsters while blind, not general ESP while sighted or mindless threats.",
-    "New tame kitten at33,19 (exact /M T7016), tamed T7015 with UC tripe ration, safely followed out of room; T7017 door closed. Source monst.c kitten speed18 LVL2 AC6 bite1d6, domestic carnivore, no poison resistance. Protect pet, don't intentionally send into uncontrolled swarm; track exact tame status/location and adjacent at stairs.",
-    "T7590 exact /M tame large cat on ordinary D6 x35,10, likely previously lost housecat from D8→D6 (identity continuity not proved); alive and tame confirmed. Source large cat speed15 LVL6 AC4 bite2d4, useful support, do not endanger or assume poison resistance. Verify adjacency at stairs and avoid shooting through it.",
-    "T7644 direct 'Welcome to experience level 7. You feel quick!' Valkyrie level7 intrinsic speed (NetHack 3.6.7 attrib.c); improves movement economy, not very fast or poison immunity. HP max56→69, Pw max10→11. Exact adjacent tame large cat x59,15."
+    "Current worn +0 polished silver shield A provides reflection; source NetHack 3.6.7_Released objnam.c/objects.c. MC3 via UC +2 cloak of protection; AC−4 with +0 scale mail, helmet, riding gloves and jumping boots. Reflection does not prevent physical projectiles or poison; no MR/PR/FR confirmed.",
+    "Intrinsic cold resistance from role and freezing sphere exact 'You seem unaffected by it' T10820; intrinsic speed from Valkyrie XL7 T7644; intrinsic telepathy from fresh floating eye T6874 (minded monsters when blind, not general ESP while sighted). No other confirmed resistances.",
+    "+3 long sword in hand, Expert skill exact inventory and #attributes T11210. Two nonrotting lizard corpses C for actual stoning cure (not passive immunity). Worn snow boots identified jumping boots in prior observed use, only line/range/terrain-limited movement, not independently reliable escape.",
+    "Tame large dog with noncursed P leash exact I T11210, last70,6. Detach when approaching known trap; source dogmove.c leashed pets whimper and may enter traps, unleased pets usually avoid known traps. Cat killed T10760. No old wards assumed effective; exact dust at33,12 T11139, later dog crossed; verify before relying. No available independently guaranteed escape or known healing."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -351,9 +336,9 @@
       "letter": "B",
       "identity": "scroll labeled FOOBIE BLETCH",
       "quantity": 2,
-      "buc": "unknown",
+      "buc": "noncursed",
       "wear": "carried",
-      "notes": "T7980 pickup from D10 x64,6; not read. T8809 Angmagssalik offer50z, declined and exact no-charge recovery T8811; base100 likely, no identify. Candidate group multiple hazardous scrolls, unknown BUC, no blind read. T9936 temporarily staged D8 x55,4 exactly 1, verified floor via colon. Retrieve after isolated fire-ant threat; not consumed/lost. T9940 exact same item label/letter and all quantity recovered after fire-ant kill. No loss. T9965 temporarily staged again D8 x55,4 exactly 1, verified floor via colon. Retrieve ALL after second fire-ant threat; not consumed/lost. T9971 exact same item label/letter and quantity recovered after second fire-ant kill. No loss. D12 second FOOBIE BLETCH at59,17 initially burden prompt canceled; cat picked up T10612 and dropped T10616 at61,17; exact recovered T10620 after dropping spent v, no burden. I Scrolls T10708 exact B2. Price base100 prior, identity unresolved, no blind read."
+      "notes": "T7980 pickup from D10 x64,6; not read. T8809 Angmagssalik offer50z, declined and exact no-charge recovery T8811; base100 likely, no identify. Candidate group multiple hazardous scrolls, unknown BUC, no blind read. T9936 temporarily staged D8 x55,4 exactly 1, verified floor via colon. Retrieve after isolated fire-ant threat; not consumed/lost. T9940 exact same item label/letter and all quantity recovered after fire-ant kill. No loss. T9965 temporarily staged again D8 x55,4 exactly 1, verified floor via colon. Retrieve ALL after second fire-ant threat; not consumed/lost. T9971 exact same item label/letter and quantity recovered after second fire-ant kill. No loss. D12 second FOOBIE BLETCH at59,17 initially burden prompt canceled; cat picked up T10612 and dropped T10616 at61,17; exact recovered T10620 after dropping spent v, no burden. I Scrolls T10708 exact B2. Price base100 prior, identity unresolved, no blind read.; source dogmove.c exact pet pickup requires !obj->cursed, previous cat pickup T10612/drop and subsequent merged B2. invent.c mergable explicitly requires same cursed and blessed flags, so both noncursed (B/U uncertain). Still unknown identity, possible destroy armor, fire/teleport, do not blind read."
     },
     {
       "letter": "e",
@@ -486,10 +471,10 @@
     {
       "letter": "m",
       "identity": "orcish arrows",
-      "quantity": 7,
+      "quantity": 5,
       "buc": "unknown",
       "wear": "quivered",
-      "notes": "T8906 exact pickup of nine orcish arrows from former kobold shaman site41,14, no burden. Need bow/clear line, BUC unknown; possible misfire, not poison-marked. T9953/T9954 fired two orcish arrows east at saddled forest centaur distance9, both missed and not yet recovered; seven remaining. T9977 recovered exact 2 orcish arrows from centaur pile25,5, nine total quivered. T10428–10432 five single shots north from5,9 at acid blob, killed without acid contact or HP loss. Three recovered5,8, I Weapons exact 7 orcish arrows quivered T10448."
+      "notes": "T8906 exact pickup of nine orcish arrows from former kobold shaman site41,14, no burden. Need bow/clear line, BUC unknown; possible misfire, not poison-marked. T9953/T9954 fired two orcish arrows east at saddled forest centaur distance9, both missed and not yet recovered; seven remaining. T9977 recovered exact 2 orcish arrows from centaur pile25,5, nine total quivered. T10428–10432 five single shots north from5,9 at acid blob, killed without acid contact or HP loss. Three recovered5,8, I Weapons exact 7 orcish arrows quivered T10448.; two confirmed T11163–64 fired NW at acid blob, both missed; giant picked up two arrows T11170, no recovery. Exact full inventory T11210 m5 quivered."
     },
     {
       "letter": "v",
@@ -813,7 +798,8 @@
     "D13 T10910 tin opener at56,16 (dog swap exposed), pickup burden prompt declined. Dog eating yeti until ~10928; regained HP fully T10930. North branch54,8→54,7→54,6→east63,6 into lit NE room64–71 y4–9, closed west door63,4, no hostile. Found ETAOIN at71,5. Dropped spent M at71,6, recovered scroll with dog BUC exact pickup/drop. Dog71,6 leashed.",
     "D13 NE route from x63,4 to62,4→60,4→60,5→54,5. Door53,5 opened after actual trap check. West room small x~49–52 y5–7, other door53,7 still closed. Hidden BEAR TRAP at51,5 triggered T10999, HP78→73 Dx12→11 burdened. Diagonal SW b attempts each observed, 'You finally wriggle free' T11003, moved off to50,6 T11004 HP74, dog49,6 alive. ^ now explicit at51,5. Avoid both dog and hero stepping there, safe bypass via52,6/50,6 if verified. No hostile. Dog whined once (cause uncertain), no injury confirmed.",
     "D13 bear trap51,5, fully recovered T11017 exact leg better/unencumbered, HP78 T11020 and Dx12. Dog whines twice near trap source leashed whimper; detached T11007; dog alive. Opened door53,7; left via54,7→54,8 and leashed outside T11025. West return x54,9→46,9 dead end, via47,10→46,11→43,11→43,10→41,10. New north exit41,9→41,8 leads same connected long dark fountain room x39–52,y5–7, fountain42,6; bear trap51,5 east end. No more items. Returned via41,8→41,10→37,10→37,8→36,8→35,7→31,7. Spur30,8 is narrow diagonal, cannot fit from31,7 at present weight; no unnecessary gear drop. Swapped tame dog north to31,6, hunger T11074; ration O partly eaten rotten and lost turns T11081 conscious no injury. Exact I O2 t partly eaten; resume t T11085 finish, normal hunger.",
-    "D13 west spur from29,6→29,7→29,8→30,8→30,9→32,9→32,11→33,11→33,12 links native start corridor via32,13. No boulder pushes; avoid28,7. Leprechaun /M x31,14 T11092 and again T11138, gold theft risk (gold335). Flesh golem surprised at29,7 T11098 HP78→70; source monst.c level9 speed8 AC9 two 2d8 physical, no disable, resistances, corpse can convey random resist. Retreat to31,9, golem at30,8, three individually checked +3 sword hits from alternate diagonal corner T11100–102 killed, no further injury, XP+132; dog ate corpse, no player intrinsic gained. HP regeneration to77 T11130. Stone giant (exact attack text) surprised x30,6 T11130, one 15 damage hit to62. Source speed6 AC0 AT_WEAP2d10 plus weapon risk, rock throw/group; avoid melee and ranged line, no guaranteed escape. Retreat through29,8→30,8→30,9→31,9→32,9→32,11→33,11→33,12, giant last29,7 T11135, dog survived. Exact dust Elbereth at33,12 T11139 (not permanent), leprechaun31,14 did not reach hero. Moved x34,12 T11140 64/78 no hostile visible, dog33,11; farlook confirms south34,13 stone and known corridor34,14 beyond."
+    "D13 west spur from29,6→29,7→29,8→30,8→30,9→32,9→32,11→33,11→33,12 links native start corridor via32,13. No boulder pushes; avoid28,7. Leprechaun /M x31,14 T11092 and again T11138, gold theft risk (gold335). Flesh golem surprised at29,7 T11098 HP78→70; source monst.c level9 speed8 AC9 two 2d8 physical, no disable, resistances, corpse can convey random resist. Retreat to31,9, golem at30,8, three individually checked +3 sword hits from alternate diagonal corner T11100–102 killed, no further injury, XP+132; dog ate corpse, no player intrinsic gained. HP regeneration to77 T11130. Stone giant (exact attack text) surprised x30,6 T11130, one 15 damage hit to62. Source speed6 AC0 AT_WEAP2d10 plus weapon risk, rock throw/group; avoid melee and ranged line, no guaranteed escape. Retreat through29,8→30,8→30,9→31,9→32,9→32,11→33,11→33,12, giant last29,7 T11135, dog survived. Exact dust Elbereth at33,12 T11139 (not permanent), leprechaun31,14 did not reach hero. Moved x34,12 T11140 64/78 no hostile visible, dog33,11; farlook confirms south34,13 stone and known corridor34,14 beyond.",
+    "D13 bypass x34,13 was verified stone, dug south once from34,12 T11142, exact cut away rock; sword re-equipped +3 T11143. Route34,12→34,13→34,14→35,14→start room. Leprechaun last27,14 T11145 then 32,14 T11171, no gold lost. Acid blob exact /M T11148, approached from north door37,13 to36,14; pet bit and acid splash, we avoided melee and tried two ranged shots from39,17 (both missed), restored sword immediately. Giant reached north door37,13 and threw boulder T11168/69 exact miss; x37,15 subsequently picked up both orcish arrows; evade line, dog alive, closed and locked east door45,15 from46,14 T11175 with dog outside. Went NE through46,11→47,9→54,9→54,6→63,6→69,6. Heard door crash T11191 (location unknown, assume no reliable barrier). Wi+1 T11190 exact #attributes W10. HP restored78 T11210, no visible hostile, dog70,6 and leash attached. S/y returned verified same Ensslin EU launcher r [nh367-hdf] native save."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -860,15 +846,17 @@
     "T7265 D6 plains centaur explicitly threw a poisoned dart (miss) from x16,18 at player x12,14, despite exact Elbereth. No PR; potential instant death per vanilla 3.6.7. Hero immediately ascended T7266, no further attempts to retrieve pet, no re-entry until prepared. Pet last alive x14,14 on D6, not adjacent to hero at transition, absent on D5 arrival.",
     "D10 locked southern door50,14 behind which seven monsters visible T7948 (possible throne room; not verified), G2 fail for entering. Closed T7950 and locked T7950; no harm. Avoid optional group; alternate northern/western pathways.",
     "Raven speed20, bite1d6, blind claw1d6: T8163 left ward for south exit at distance2, raven closed/attacked immediately, blind; safe single melee only once adjacent and telepathy verified, killed T8166, sight T8167. G2 future: don't assume flight continues or ward persists after movement/projectiles; enable strong ranged while protected or bypass at greater separation. Large dog follows from x30,9, cat fought, last dog33,8 unseen now. No safe food throw through cat.",
-    "T8729 Mines D6 x12,14 actual poisoned dart on stairs, plains centaur14,17 exact and tame kitten15,14. G2 critical poison projectile risk even at full HP, do not repeat entry without new control/protection strategy. Ward not projectile protection. Q unknown BUC; source 3.6.7 read.c wand_explode(0) uses spe+2 dice, cold/lightning/fire d8; 4–8 initial charge mkobj.c, charge consumed first, maximum plausible 72 >HP69. Do not treat unknown-BUC engraving as zero risk. Prioritize tame domestic pet for isolated BUC or safer identified resources/XL8."
+    "T8729 Mines D6 x12,14 actual poisoned dart on stairs, plains centaur14,17 exact and tame kitten15,14. G2 critical poison projectile risk even at full HP, do not repeat entry without new control/protection strategy. Ward not projectile protection. Q unknown BUC; source 3.6.7 read.c wand_explode(0) uses spe+2 dice, cold/lightning/fire d8; 4–8 initial charge mkobj.c, charge consumed first, maximum plausible 72 >HP69. Do not treat unknown-BUC engraving as zero risk. Prioritize tame domestic pet for isolated BUC or safer identified resources/XL8.",
+    "D13 stone giant speed6 AC0 AT_WEAP2d10 plus wielded weapon, rockthrows/group. T11130 surprise15HP, T11168 thrown boulder missed, T11170 picked up two arrows. Avoid all direct lines and close corridors; exact east door45,15 locked T11175 but heard door crash at T11191, actual door status unknown now. Do not treat lock or Elbereth as projectile protection. Giant last37,15, likely mobile; l last32,14, acid blob last38,16, none confirmed dead. Retreated NE room. No PR/MR/known healing. Route planning with source-backed resources, no gratuitous return into giant."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
     "Dust Elbereth is conditional; exact ground readback and flee observed T2646, no durable ward. Two ants west; corridor exit27,15 east, known D5 route to up54,6. South door6,14 locked. No known healing or teleport consumables.",
-    "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
+    "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet.",
+    "D13 native up39,14 and down23,15; neither near current NE room, up route threatened by stone giant. Dog attached and ordinary speed. South/east long loop via54,9→54,13→55,16→58,17 southeast fountain room; west alternate NE door63,4→60,4→60,5 corridor and room39–52,y5–7 (bear trap51,5, avoid), north door53,5/south53,7. No independent reliable escape; use geometry, immediate observed movement, barriers only delay, conditional prayer not guaranteed. Current NE room x69,6 two exits west and no visible threat."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "G2/G6 alternative: avoid deliberate re-entry toward stone giant and leprechaun. G6 one ordinary stone square34,13 verified farlook, known #34,14 beyond, no shop known, goal safe bypass to start room and HP recovery. Full sword swap before continuing; stop if new threat/HP change/uncertain dig. If failed dig use alternate verified route or withdrawal; do not assume gold thief dead. Seek resource prep; no optional deep transition until readiness reassessed. Current HP64 > one base blow but giant weapon and ranged threats make combat poor.",
+  "next_action": "Authorized native handoff, not user pause. Resume same EU Ensslin nh367-hdf T11210 x69,6 HP78/78 Pw13/13 AC−4 MC3 XL8 XP1752 $335 Wi10, +3 sword Expert, dog70,6 leashed, no hostile. Reverify key mode. D13 largely explored, NW room south door19,7 and start room southwest door35,17 remain; giant now mobile and risky, avoid repeated corridor retreat oscillation. Choose resource-goal route from NE via west corridor/Fountain chamber (avoid trap51,5 and unattach leash near it), use bounded alternative to explore west resources or native stairs when safe. G3 ordinary D14 may be reconsidered only if resource alternatives in D13 exhausted, exact safe arrival/return plan, and poison/ray mitigation; no special level or fountain risk without prerequisite. Prioritize formal ID/altar/PR/MR/escape (known no healing). B2 noncurse via pet pickup+merge, but identity may destroy armor/fire/teleport; l blessed/p UC base100 may be sleeping/hallucination, no blind consumption. No evidence of guaranteed escape. Plan prayer only with verified timing/luck; #attributes no luck/alignment-record detail.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2412,6 +2400,12 @@
       "observed_at": "2026-12-30T23:49:57.845Z",
       "turn": 11140,
       "summary": "Flesh golem killed three checked attacks T11102, XP1752, pet ate. Giant hit15 at29,7 T11130, safely retreated; known l31,14 and avoid gold loss. Dust ward verified33,12, no enemy visible x34,12 and adjacent south verified stone. HP64, dog33,11."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T23:56:33.229Z",
+      "turn": 11210,
+      "summary": "Bypass succeeded, weapon re-equipped, two arrows missed blob and collected by giant. Giant boulder missed, withdrew with dog, lock succeeded but later heard unidentified crash. Full recovery x69,6, exact I m5 O2 +3 sword P attached; #attributes XP1752, Wi10 and expert sword. Native S/y verified launcher same account/version."
     }
   ],
   "model_metadata": {
