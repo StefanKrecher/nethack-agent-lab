@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2979,
+  "sequence": 2980,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T17:04:31.113Z",
-  "checkpointed_at": "2026-12-30T17:04:31.113Z",
-  "base_revision": "2f84b7e3697d0d345f3c0a0a27d3831ecf6b20c6",
+  "observed_at": "2026-12-30T17:07:31.206Z",
+  "checkpointed_at": "2026-12-30T17:07:31.206Z",
+  "base_revision": "2e5a38bd48a5bd903e6f549b8446afe94f3a4218",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 8876,
-    "x": 51,
-    "y": 8
+    "turn": 8906,
+    "x": 41,
+    "y": 14
   },
   "stats": {
     "hp": 69,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 9,
     "charisma": 11,
-    "experience_points": 961
+    "experience_points": 1001
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
@@ -334,10 +334,10 @@
     {
       "letter": "k",
       "identity": "arrows",
-      "quantity": 6,
+      "quantity": 4,
       "buc": "unknown",
-      "wear": "carried",
-      "notes": "T7417 farlook exact 6 arrows x30,11 D4; pickup exact k T7419, no burden. Ordinary arrows usable with elven bow, BUC unresolved; keep separate from confirmed UC elven arrows until safe verification."
+      "wear": "quivered",
+      "notes": "T7417 farlook exact 6 arrows x30,11 D4; pickup exact k T7419, no burden. Ordinary arrows usable with elven bow, BUC unresolved; keep separate from confirmed UC elven arrows until safe verification. T8877 quivered6 ordinary; two actual shots hit jaguar T8878/79, no arrows recovered, four remaining."
     },
     {
       "letter": "o",
@@ -482,6 +482,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Bought 200z T8803. Price base200 or 150 with 4/3 markup; possible teleportation/polymorph/cancellation/create monster, or base150 candidates including digging. No default appearance inference. BUC/charges/type unknown, G4 before any test, beware create monster/rebound/backfire. d previously swirly potion sold. T8811 actual sale offer100z, declined/no-charge recovery T8813. Source getprice excludes base150 4/3 hypothesis; base200 strongly supported (create monster, teleportation, cancellation, polymorph). No blind use."
+    },
+    {
+      "letter": "m",
+      "identity": "orcish arrows",
+      "quantity": 9,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T8906 exact pickup of nine orcish arrows from former kobold shaman site41,14, no burden. Need bow/clear line, BUC unknown; possible misfire, not poison-marked."
     }
   ],
   "identified_items": [
@@ -636,7 +644,8 @@
     "D5 NEW east exit55,4→59,4→59,5→62,5→62,8→64,8, discovered Angmagssalik general store x66..70 y8..11 door65,8. Actual peaceful merchant confirmed /M. Scroll68,8 PRIRUTSENIE100 (not identify; many candidates), glass wand67,8 200, iridium wand69,10 150, bronze ring68,9 100, plates/ring mail, food. Sold swirly d75, 4 UC blanks120, duplicate whistle S5; bought iridium b150 and glass d200, no debt p T8804, UC pickaxe recovered after exit T8806. Gold27, no encumbrance, full HP. Two new candidate wands, not yet identified.",
     "D5 Angmagssalik T8807–8822 price probes B FOOBIE 50 offer→base100, d glass wand100 offer→base200, E brown25 offer→base50, all declined and exact own recovery. Giant ant entered shop66,8 T8813 and bit, /M confirmed, controlled sword attacks T8813–16 killed XP928, minimumHP66, HP68 on exit. Merchant peaceful, p no debt, T pickaxe recovered exact.",
     "D5 T8822–8832 returned known east shop route to native up54,6, recovered full HP. Proposed batch toward SE rejected before any action; reread controls/runtime and verified exact T8832, subsequently single-step through known route. SE dead end56,17 three bounded searches no revealed passage; returned. Dwarf zombie isolated physical, destroyed T8852 without HP loss. T8855 jaguar41,14 exact /M, hero44,14 full HP, open east retreat to room/north stairs.",
-    "D5 jaguar x41,14 T8855; exact dust Elbereth44,14 T8856, jaguar turned to flee, new kobold shaman41,14. Retreat east47,14; T8859 one magic missile west hit jaguar and killed shaman, XP961. Second hit jaguar T8860, no kill confirmed. Exact new ward47,14 T8861 made jaguar flee, moved east and north toward native up54,6, last jaguar41,17 T8864; no HP loss. T8873 D5 native up54,6 exact : and S/y launcher Ensslin [nh367-hdf] resume verified."
+    "D5 jaguar x41,14 T8855; exact dust Elbereth44,14 T8856, jaguar turned to flee, new kobold shaman41,14. Retreat east47,14; T8859 one magic missile west hit jaguar and killed shaman, XP961. Second hit jaguar T8860, no kill confirmed. Exact new ward47,14 T8861 made jaguar flee, moved east and north toward native up54,6, last jaguar41,17 T8864; no HP loss. T8873 D5 native up54,6 exact : and S/y launcher Ensslin [nh367-hdf] resume verified.",
+    "D5 jaguar reappeared52,12 T8876; exact ward51,8 T8877, quiver k6 and bow w readied. Two arrows from clear south line distance3 then2 killed T8879, no HP harm. Sword restored T8880. Fresh jaguar corpse51,10 eaten T8882–8893 (monst.c safe non-poison non-domestic, 300 nutrition; eat.c domestic cat exceptions do not include jaguar); no adverse. Two dwarf zombies separately defeated T8901 and T8904, no damage XP1001. Shaman loot x41,14 nine orcish arrows m recovered T8906."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -691,7 +700,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D5 x51,8 HP69; exact jaguar x52,12 /M (likely same previously injured, cannot assume HP). G2 HIGH physical speed15 max16 per attack set; known north retreat51,7→52,6→54,6 up, open room. Avoid repeatedly fleeing without progress: lure into clear ranged geometry, exact protective inscription, bow/ordinary arrows k6 (unknown BUC may misfire, source no self direct damage; verify single shots) or known o if essential (four charges spent unknown remaining). Sword ready now. Don't initiate melee until safe isolation and damage budget, HP≥80% and actual retreat. No Q/b/d unidentified wand use. #enhance no advancement.",
+  "next_action": "D5 x41,14 T8906 HP69/69 XL7/1001, $27, fresh jaguar meal normal, sword ready. Known corridor40,13→42,11→42,4 open door41,4→north room26,3→25,5→26,10→cursed gray stone26,11 pass only m/no autopick→south chamber→3,16 native down D6. G1 use short verified known sequences stopping on change. Seek actual tameable pet/identified loot on surveyed ordinary levels; no blind Q/b/d use or further Mines poison approach. 4 ordinary k quivered, 9 orcish m BUC unknown.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1737,6 +1746,12 @@
       "observed_at": "2026-12-30T17:04:31.113Z",
       "turn": 8876,
       "summary": "No selectable #enhance advance, sword Skilled. Known corridor south, exact /M jaguar52,12 distance4 at hero51,8, no other enemies. G2 prepare controlled clear-line handling rather than repeated inefficient retreat."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T17:07:31.206Z",
+      "turn": 8906,
+      "summary": "Jaguar re-encounter resolved without taking damage: ward, two known ordinary arrow hits from distance, kill confirmed; fresh safe corpse consumed. Two dwarf zombies killed separately; recovered nine orcish arrows, full69 HP XP1001. Route west open."
     }
   ],
   "model_metadata": {
