@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2999,
+  "sequence": 3000,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T19:07:07.781Z",
-  "checkpointed_at": "2026-12-30T19:07:07.781Z",
-  "base_revision": "4af0ecd22bf068a98d8751f2c4f279ad5f36499a",
+  "observed_at": "2026-12-30T19:10:09.218Z",
+  "checkpointed_at": "2026-12-30T19:10:09.218Z",
+  "base_revision": "cfffdc110e2e1cb86cd5780b8b28e0e9c129b93c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 9425,
+    "turn": 9443,
     "x": 40,
-    "y": 4
+    "y": 2
   },
   "stats": {
-    "hp": 69,
+    "hp": 49,
     "hp_max": 69,
     "power": 11,
     "power_max": 11,
@@ -655,7 +655,8 @@
     "D9 T9056–9073 known north corridor19,5→39,5; sewer rat killed T9068 no damage. T9071 exact /M tame large dog40,7, previously missing likely same but identity continuity not proven. R tin whistle T9072, step40,6 T9073, dog adjacent41,6. No visible hostile; do not enter Oracle chamber. Strong BUC test opportunity.",
     "D9 T9074–76 Q isolated clean tile40,6 pet normal step and left, slash visible; T9076/77 Q missing from floor, probable dog pickup not directly observed. Wait for drop interrupted by saddled forest centaur attacks from adjacent Oracle entrance40,7, previously C not statue; HP69→66 T9080. Controlled west retreat via39,5→35,5, no more damage. T9083 exact /M saddled forest centaur37,5 distance2; tame dog41,5; fire ant28,6 distance7. No fire/poison resist confirmed. Native save S/y=Ensslin resume [nh367-hdf] same T9083. Do not ignore live C because some are statues.",
     "D9 east room x63,6 newly revealed ^ coincident with forced teleport T9112 from62,6 to up19,5; likely teleport trap, exact type not farlooked. Avoid x63,6. y5 corridor stops at46, turn via47,6. Dog alive last51,6. Existing up19,5 exact ':' verified.",
-    "D6 T9296 native down exact x72,4 (CP2995 x71 erroneous; live parser corrected), route via71,4→70,5→69,5→68,7→69,15→68,16→64,16 (burned Elbereth still exact T9309), 60,15→56,15→53,12→43,12→42,11→41,10→30,9→29,8→28,9→25,11→24,13→22,16→16,18→15,19 up. No enemies, full HP recovered T9320, ascent D5 x3,16 T9346."
+    "D6 T9296 native down exact x72,4 (CP2995 x71 erroneous; live parser corrected), route via71,4→70,5→69,5→68,7→69,15→68,16→64,16 (burned Elbereth still exact T9309), 60,15→56,15→53,12→43,12→42,11→41,10→30,9→29,8→28,9→25,11→24,13→22,16→16,18→15,19 up. No enemies, full HP recovered T9320, ascent D5 x3,16 T9346.",
+    "D5 new northern bypass: at40,3 lateral dig k successfully opened ordinary wall40,2 T9428; x41,2 wall opened T9433; x42,2 stone dug into # T9436; x43,2 dig interrupted T9440, still solid. No shop affected, exact farlook stone/wall. Rat separated behind locked41,4. Three hill orcs appeared in northern room; wand caster used ebony wand, exact 'The wand hits you!' HP69→49 T9443, confirmed striking appearance by source zap.c/muse.c (verify exact). Retreated north40,2, visible orcs37,4 and39,5, caster not determined."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -710,7 +711,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D5 x40,4 T9425 full HP69, $220, bow wielded. Wererat animal form last42,4 outside door41,4 closed/locked T9425, no damage/changing status. G2 direct route to ordinary up blocked, avoid lycanthropy (no cure). G6 evidence-backed alternative: source 3.6.7 src/dig.c pickaxe lateral digging in ordinary non-shop rock/walls is legitimate; known northern room y3–6 x27–40, NE stair room x49–54 y4–6, physically separated by rock y2–3. Consider controlled short new bypass from40,3 north to40,2 then east along y2 (separated from existing rat corridor x42,y4+ by stone), then target NE room via49,3 wall. Verify each dig target as stone/wall by live farlook, no shop walls, no down dig, only one tile occupation with safety checks, stop if monster/HP/status change, no unchecked repeated dig. Retreat available into known room. Keep sword ready when not digging; no gambling unknown wands. If map/farlook or dig contraindicated, seek alternative.",
+  "next_action": "T9443 HP49/69, sword wielded, in new tunnel x40,2, west wall/east41,2→42,2 deadend, south40,3 room. G8 wand ranged threat: Hill orc ebony wand zapped and hit20 HP despite prior dust ward; likely striking (source zap.c 2d12, MR but no MR). Do not stay in straight/diagonal line, no additional digging until group controlled. Move east41,2 to break LOS, isolate via corner; actual single orc entering tunnel only, reassess after each step, retreat via open room when safe. No assumption which orc carries wand. Wererat remains behind locked41,4. If ward used does not block wand. Need preserve HP and actual retreat.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1876,6 +1877,12 @@
       "observed_at": "2026-12-30T19:07:07.781Z",
       "turn": 9425,
       "summary": "D5 route T9356→9403 no loss; /M wererat51,14 adjacent. Withdrew until dist3, exact Elbereth at46,14, bow, first arrow missed. Kited to42,14, seventh o missile hit; rat remained. Kited north, arrow SW hit T9415, no kill. Retreated via42,4/door41,4 into room40,4; rat42,4 dist2; closed and locked T9425, full HP, no disease. Bow still wielded. Two ordinary arrows left."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T19:10:09.218Z",
+      "turn": 9443,
+      "summary": "Legit lateral pickaxe bypass started, opened40,2/41,2, dug42,2. x43,2 interrupted on visible orc. Restored sword. Three orcs seen T9442, one used ebony wand and hit20 HP T9443 even with exact dust Elbereth. Moved north to40,2, HP49, no extra damage; visible orcs37,4 &39,5. No kill/identity assumption."
     }
   ],
   "model_metadata": {
