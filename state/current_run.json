@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3038,
+  "sequence": 3039,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T21:21:57.186Z",
-  "checkpointed_at": "2026-12-30T21:21:57.186Z",
-  "base_revision": "b26966d07a6e0bd47e637b7faca7ca8a73cd207d",
+  "observed_at": "2026-12-30T21:28:19.650Z",
+  "checkpointed_at": "2026-12-30T21:28:19.650Z",
+  "base_revision": "310b95095092e37ac5b72cbfcefcd3dde961fe43",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,20 +20,20 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 11,
     "max_dungeon_level": 11,
-    "turn": 10130,
-    "x": 12,
-    "y": 15
+    "turn": 10197,
+    "x": 14,
+    "y": 8
   },
   "stats": {
     "hp": 78,
     "hp_max": 78,
     "power": 13,
     "power_max": 13,
-    "ac": -6,
+    "ac": -4,
     "xl": 8,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 39,
+    "gold": 96,
     "strength": 18,
     "strength_display": "18/03",
     "dexterity": 12,
@@ -80,7 +80,7 @@
       "identity": "+3 small shield",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "worn",
+      "wear": "carried",
       "notes": "Exact T1."
     },
     {
@@ -289,7 +289,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Reused letter after sale of bag tricks. Hyeghu x31,16 lamp for 10z T6566, T6567 explicitly no debt. Altar T6585/86 exact uncursed. T6587 on, T6588 off. Light verified; exact remaining fuel/type not verified; conserve. Lamp on again T6654 for ascent into dark Mines D6; T6587/88 function verified. Turned off again Minetown T6659. T6661 on for controlled ascent, T6668 off after native return. Lamp on again T7013 for enclosed ordinary-room inspection. Off T7018 for town travel, on T7105 for planned dark D6 ascent. T8081 'Your lamp flickers'; T8099 exact lamp off. Extremely low fuel, conserve for critical darkness; ordinary rooms lit and adjacent corridor visibility confirmed. ON T8140 briefly to reveal corridor/dog contact; currently on, low fuel; turn off in lit room. OFF T8167 verified in lit room. T8719 exact lamp now on before Mines; fuel low unknown. T8723 another flicker, low remaining fuel; still on. T8743 exact lamp off in lit D4."
+      "notes": "Reused letter after sale of bag tricks. Hyeghu x31,16 lamp for 10z T6566, T6567 explicitly no debt. Altar T6585/86 exact uncursed. T6587 on, T6588 off. Light verified; exact remaining fuel/type not verified; conserve. Lamp on again T6654 for ascent into dark Mines D6; T6587/88 function verified. Turned off again Minetown T6659. T6661 on for controlled ascent, T6668 off after native return. Lamp on again T7013 for enclosed ordinary-room inspection. Off T7018 for town travel, on T7105 for planned dark D6 ascent. T8081 'Your lamp flickers'; T8099 exact lamp off. Extremely low fuel, conserve for critical darkness; ordinary rooms lit and adjacent corridor visibility confirmed. ON T8140 briefly to reveal corridor/dog contact; currently on, low fuel; turn off in lit room. OFF T8167 verified in lit room. T8719 exact lamp now on before Mines; fuel low unknown. T8723 another flicker, low remaining fuel; still on. T8743 exact lamp off in lit D4. T10131 lamp ON in dark D11; considerable flicker T10161, OFF T10162 verified. Very little remaining fuel, conserve."
     },
     {
       "letter": "E",
@@ -382,10 +382,10 @@
     {
       "letter": "L",
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "T8420 recovered from D8 large box57,15; food reserve restored."
+      "notes": "T8420 recovered from D8 large box57,15; food reserve restored. T10191–95 consumed due hunger, exact finish, normal status. O remains."
     },
     {
       "letter": "M",
@@ -541,6 +541,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "D6 x35,11 T9841 pickup. Identity, BUC and charge/enchantment unknown; no default appearance inference and no blind wear."
+    },
+    {
+      "letter": "A",
+      "identity": "+0 shield of reflection (polished silver shield; source-confirmed)",
+      "quantity": 1,
+      "buc": "noncursed",
+      "wear": "worn",
+      "notes": "D11 dark room11,5 farlook smooth shield then exact polished silver shield on contact/pickup T10180. Source NetHack-3.6.7_Released src/objnam.c xname SHIELD_OF_REFLECTION unobserved 'smooth shield', objects.c fixed polished silver shield and REFLECTING. Exact clean isolated drop14,8 T10186, tame large cat normal visible step T10187, left with [ visible T10188, exact pickup T10190. Strong noncurse not formal B/U. Removed UC +3 small shield T10196, wore A T10197, exact I Armor +0 polished silver shield being worn, AC−4 from −6 (reflection strategic priority). Old small shield carried. Letter A reused from pyramidal amulet now last confirmed held by dog, not hero. No false claim of observed ray reflection yet."
     }
   ],
   "identified_items": [
@@ -736,7 +744,8 @@
     "D9 T10050–10057 safe route north row y5 x56..64 bypassed exact teleport trap63,6; native down64,6 readback. /M distant kobold24,5 and ghost Kontroller26,5, tame dog64,5 adjacent; no close threat. Current exact Elbereth on native down, full78.",
     "D9 T10057 controlled d engraving spawned leather golem65,5, q preserved exact ward. Exact I Wands d wand of create monster, Q wand of cold. Native descent T10058 D10 x34,4, tame large dog35,4 adjacent exact /M, golem did not follow and no other visible foe. Full78, native up underfoot.",
     "D10 T10063–10129 safe western route from up34,4 via33,6→32,4→28,4→24,4→west room11,3→8,3→8,16→7,16→6,16→3,18. x pearl ring strong noncurse after normal visible pet step and exact recovery. A pyramidal normal step then dog exact pickup, still not hero inventory; dog followed. Door noise T10113 no hostile per /M, don't infer throne safety. D10 native down3,18 verified T10129, exact /M tame large dog4,18 adjacent; dust Elberetn degraded. Full78, food normal, ordinary return route known.",
-    "NEW ordinary D11 arrival T10130 via D10 native down3,18. D11 dark room, hero12,15 exact native up, /M tame large dog14,14 and **tame large cat10,12** both alive and visible; no hostile. Full78, no status. Actual two pets despite only dog visible before descent, do not assume why."
+    "NEW ordinary D11 arrival T10130 via D10 native down3,18. D11 dark room, hero12,15 exact native up, /M tame large dog14,14 and **tame large cat10,12** both alive and visible; no hostile. Full78, no status. Actual two pets despite only dog visible before descent, do not assume why.",
+    "D11 T10130–10197 dark start room native up12,15, +57 gold x14,14 T10134. Lamp ON then flicker OFF. East route x15..25,14→25,13→26,13, impossible diagonal squeeze to27,14; verified stone26,14 and pickaxe dug single orthogonal tile T10148, restored sword and passed. Further east x30,14 boulder31,14, beyond unknown, didn't push. Returned x19,14→19,10→23,10 dead end, no repeated search; x19,12→16,12→open door15,12 loops start room, north exit14,11→14,7 opens northern dark room x3..14,y5..6. Fixed shield of reflection x11,5 exact polished silver shield acquired T10180. Returned x14,8, pets rejoined; cat normal step isolated shield test and exact recovery. Hunger T10186, ate L T10195, normal. Wore reflection A +0 T10197, old +3 small shield carried, AC−4 MC3. Both tame pets last cat14,6, dog14,10, no visible hostile. Native S/y verified Ensslin EU r [nh367-hdf] exact T10197."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -791,7 +800,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D11 dark room, exact native up12,15, dog14,14 and tame large cat10,12. Full78. G0/G3 new map; use known UC low-fuel lamp only as needed for dark room mapping, verify actual fuel and threats after one action. No blind moves, no known independent escape or PR. Seek real ID/altar/gear; pet A still held by dog last observed. No optional special.",
+  "next_action": "Native save exact T10197 ordinary D11 x14,8 corridor, full78 Pw13 AC−4 MC3 XL8 XP1392 $96, normal hunger unencumbered. KEY CAPABILITY reflection from A +0 polished silver shield worn (fixed source objnam.c/objects.c, strong noncurse cat test); old +3 small shield c carried. Same account resume verified. G0 /M on restore; both pets last cat14,6 and dog14,10. Lamp off near exhaustion. Return route native up12,15 via14,11→room. D11 east boulder31,14 no blind push; new dig26,14 safe shortcut; north room x3..14 y5..6 not fully explored, seek exits/loot/ID/PR. A pyramidal amulet still held by dog last confirmed, now shield letter A reused, check actual drop and assign new letter. Food O one plus tripe2, antistoning C. No MR/PR/FR/independent escape, do not confuse reflection with MR. Q cold three spent, M five, d create, b noncurse unknown. No optional G7 branch.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2191,6 +2200,12 @@
       "observed_at": "2026-12-30T21:21:57.186Z",
       "turn": 10130,
       "summary": "New max D11 ordinary, exact '/M' two tame pets large cat and large dog, native up under hero, no enemy. Full HP78."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T21:28:19.650Z",
+      "turn": 10197,
+      "summary": "D11 new reflection capability: smooth→polished silver shield fixed source, cat normal BUC step, recovered, wore A +0 and exact I armor verified; full78, old +3 shield carried. Native save same account r [nh367-hdf]."
     }
   ],
   "model_metadata": {
