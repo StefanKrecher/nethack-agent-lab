@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3009,
+  "sequence": 3010,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T20:11:15.349Z",
-  "checkpointed_at": "2026-12-30T20:11:15.349Z",
-  "base_revision": "ee26143b57a3d9b1fef3febe2347a23eda4e7553",
+  "observed_at": "2026-12-30T20:12:26.716Z",
+  "checkpointed_at": "2026-12-30T20:12:26.716Z",
+  "base_revision": "8197bd9d2b25da10dde3c15954f1d0516671d6f1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 2,
+    "dungeon_level": 3,
     "max_dungeon_level": 10,
-    "turn": 9688,
-    "x": 52,
-    "y": 7
+    "turn": 9704,
+    "x": 10,
+    "y": 5
   },
   "stats": {
     "hp": 69,
@@ -702,7 +702,8 @@
     "D5 verified new shortcut completed T9507: north room40,3→40,2→41,2→42–49,2 newly dug, south opening49,3 (non-shop wall)→49,4 northeast stair room→54,6 native up. Exact farlook each stone/wall and single-tile dig results; no harm, sword restored T9508. Avoid former locked41,4 and Wererat x42,4, do not assume gone. D4 arrival53,5 T9514 HP63.",
     "D3 native down x24,6 reached from D4 at T9626. D3 native up x11,5; known SW shop x3-8,y14-18; no monsters visible. D4 rock piercer x6,11, helm prevented falling damage; avoided safely.",
     "D3 T9627–9669: identified gecko avoided. Recovered known blank paper F at7,9 T9644, sold to Annootok for30 T9655 (retained G). Pickaxe staged9,14 and exactly retrieved T9659. No new useful stock or pet. D3 native up actually x10,5 verified ':', ascended D2 x42,16 T9669 full69, AC−7 (controlled UC gloves wear).",
-    "D2 T9669–9688 route down42,16→49,18→49,13→50,12→50,7→52,7, no threats. Orcish helm54,7 redundant left. D2 x52,7 tested exact UC snow boots via #jump prompt; Jumping capability verified, cancellation no turn."
+    "D2 T9669–9688 route down42,16→49,18→49,13→50,12→50,7→52,7, no threats. Orcish helm54,7 redundant left. D2 x52,7 tested exact UC snow boots via #jump prompt; Jumping capability verified, cancellation no turn.",
+    "D2 T9688–9703 reverse path52,7→50,7→50,12→49,13..18→42,16. No pet or new resource, no continued shallow loop. D3 x10,5 T9704 full69 no monsters seen. No glove fumble across 54 turns from T9650; identity unresolved."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -757,7 +758,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "Jumping boots g functional ID, worn AC−6 with UC riding gloves u, full69. Verify actual safe short jump only if meaningful, understand path/range/turn delay. This mobility changes water-crossing readiness but is NOT universal escape or poison defense. Seek actual pet/BUC, return active progression toward ordinary/Mines route after reassessment. No blind equipping amulets/ring, no fountain risk without reliable mitigation.",
+  "next_action": "Return ordinary D4/D5 along verified native stairs; new reliable Jumping from g improves mobility but cannot replace poison or independent escape. Plan actual capability acquisition and ordinary progression, no more D1–D3 barren sweeps. Consider whether D6 Mines approach can be made from cover with confirmed spare wand and pet, only if actual centaur position and no danger established. D3 gecko last x26,6.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1983,6 +1984,12 @@
       "observed_at": "2026-12-30T20:11:15.349Z",
       "turn": 9688,
       "summary": "UC snow boots g worn after taking off known iron shoes; #jump exact 'Where do you want to jump?' and canceled at no game-turn cost. Source apply.c verifies physical Jumping condition. Full 69 HP, AC−6. No fumble on gloves since T9650."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T20:12:26.716Z",
+      "turn": 9704,
+      "summary": "D2 native down42,16 and D3 arrival x10,5 verified. No fumble from gloves across54 turns, AC−6 with jumping boots. No new encounter."
     }
   ],
   "model_metadata": {
