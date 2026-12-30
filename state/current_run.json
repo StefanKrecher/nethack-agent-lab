@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2952,
+  "sequence": 2953,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T15:35:06.684Z",
-  "checkpointed_at": "2026-12-30T15:35:06.684Z",
-  "base_revision": "8118a2a4568c0a709b005b70e8dac4ec900b01e2",
+  "observed_at": "2026-12-30T15:38:13.217Z",
+  "checkpointed_at": "2026-12-30T15:38:13.217Z",
+  "base_revision": "8f23dc6b5e80dfa9a52521634e2f3302d3af404a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 10,
-    "turn": 8273,
-    "x": 28,
-    "y": 10
+    "turn": 8311,
+    "x": 34,
+    "y": 4
   },
   "stats": {
     "hp": 69,
@@ -519,7 +519,8 @@
     "West room x11–23 y3–7: north exit x14,2 leads dead-end corridor14,1; six searches no secret. West opening x10,3 and south x21,8 still explore. T8185 tame large dog20,4 and large cat22,7 both /M verified (hero15,4).",
     "D10 west room exit10,3→9,3→8,3→x8,y4..16. West door7,16 trap check negative, exact ward x8,16, opened T8213. SW room x2–6,y16–18. Native ordinary down x3,18 (not Sokoban). Chest6,16 and amulet5,17; no visible hostile. Both pets last in west room near13,4 and11,3, not death confirmed; retrieve after safe loot assessment.",
     "SW chest6,16: exactly 12 successful independent negative #untrap on own square, locked; key unlocked T8223, opened no trap, only unknown egg plus blue and 2 violet gems I/J recovered; egg left. D10 native ordinary down3,18. D10 west room south exit21,8→21,10→20,10→19,11..13; door19,14 negative trap check and exact ward19,13 opened T8259. Southern room x14..24 y15..17, **second up20,15** explicitly ':' staircase up; native up34,4 separately verified. 3.6.7 dungeon.def Sokoban branch up one level below Oracle D9, strongly verified likely Sokoban branch. Do not enter until G7. Dog19,15 adjacent; cat last visible22,7 T8253, not confirmed dead. East exit x25,17 (?) pending.",
-    "Direct shortcut from second up20,15: east room exit25,17→26,17→26,14→27,13→28,13→28,10→28,9 known west junction, connects to starting room via x32,9→32,6→34,6→native up34,4. Full HP, save at28,10. Dog last28,12; cat last22,7 T8253, both verified tame earlier, no evidence of death."
+    "Direct shortcut from second up20,15: east room exit25,17→26,17→26,14→27,13→28,13→28,10→28,9 known west junction, connects to starting room via x32,9→32,6→34,6→native up34,4. Full HP, save at28,10. Dog last28,12; cat last22,7 T8253, both verified tame earlier, no evidence of death.",
+    "D10 east door24,4 of western room: exact dust ward23,4 and negative untrap, but KABOOM trap T8292 HP69→67 stun; ward readback exact; stationary until stun cleared T8294, no further harm, HP69 by8300. Door destroyed and east corridor25–27,4; two searches discovered hidden passage28,4 T8297, directly connects to old x29–32,4→32,5→33,6→34,6→34,4 native up. Cat sought in large west room and traversed routes, not visible, no death evidence. T8311 exact /M tame large dog34,5 adjacent and native up confirmed."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -573,7 +574,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "T8273 exact restoration 3.6.7-1 and numpad0; dog28,12 visible. Locate cat before any level transition. Return to D8 safe known armor merchant (check stock, sell low-value spare armor) then Minetown/D3 shops if useful for food/ID; G7 not met, avoid deeper descent or throne room. Search for verified PR opportunities and escape; unknown amulet e not worn.",
+  "next_action": "G3 PASS ordinary ascent D10 native up34,4 to previously verified D9 down64,6; HP69, one tame large dog adjacent, cat not found despite bounded search, no death evidence; defer retrieval until return, do not squander nutrition. Aim D8/known earlier shops for safe food/ID, D8 native up/down maps and avoid centaur/snake. Confirm actual arrival and tame dog. No optional branch or deeper entry. G4 do not blind wear octagonal amulet, seek identification. Lamp is low/off.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1457,6 +1458,12 @@
       "observed_at": "2026-12-30T15:35:06.684Z",
       "turn": 8273,
       "summary": "EU Ensslin launcher r nh367-hdf loaded version 3.6.7-1, T8273 D10 x28,10 HP69/69 XL7/790 $172 normal unencumbered; dog28,12, cat not visible. Number_pad0 confirmed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T15:38:13.217Z",
+      "turn": 8311,
+      "summary": "T8292 trapped east door24,4 exploded despite negative untrap, stun and 2HP. Exact Elbereth remained; stationary cleared T8294, full HP8300. Secret passage28,4 revealed T8297. Native D10 up34,4 exact ':', /M tame dog34,5 T8311, cat not found after bounded retrieval."
     }
   ],
   "model_metadata": {
