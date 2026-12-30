@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3011,
+  "sequence": 3012,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T20:13:30.984Z",
-  "checkpointed_at": "2026-12-30T20:13:30.984Z",
-  "base_revision": "a2b1ab5d450a8ff77dbbb0e8b44df826f926afa7",
+  "observed_at": "2026-12-30T20:16:23.551Z",
+  "checkpointed_at": "2026-12-30T20:16:23.551Z",
+  "base_revision": "b0019603e7bd3c4eb5ef9bba9a8fe18c51a26b64",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 10,
-    "turn": 9717,
-    "x": 3,
-    "y": 10
+    "turn": 9769,
+    "x": 54,
+    "y": 6
   },
   "stats": {
     "hp": 69,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 9,
     "charisma": 11,
-    "experience_points": 1167
+    "experience_points": 1184
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
@@ -233,7 +233,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "worn",
-      "notes": "UC altar T6458, controlled wear T6486 after removing existing shoes, AC−3→−4, no speed/levitation message, no exact identity. Removed T6488; iron shoes restored AC−5 T6490. +0 inferred from AC and base1, confirm exact inventory before reliance. No blind use. T9688 actual wear then #jump exact 'Where do you want to jump? (For instructions type a ?)' at D2; canceled Escape no turn/movement. Source 3.6.7 apply.c jump: without Jumping and no spell only 'You can't jump very far'; with verified boots allows selection. No other change, therefore strong confirmed jumping capability; exact name not auto-ID. No actual jump yet. Jump consumes nutrition rnd25 and nomul(-1), range/landing/path restrictions; not guaranteed emergency escape."
+      "notes": "UC altar T6458, controlled wear T6486 after removing existing shoes, AC−3→−4, no speed/levitation message, no exact identity. Removed T6488; iron shoes restored AC−5 T6490. +0 inferred from AC and base1, confirm exact inventory before reliance. No blind use. T9688 actual wear then #jump exact 'Where do you want to jump? (For instructions type a ?)' at D2; canceled Escape no turn/movement. Source 3.6.7 apply.c jump: without Jumping and no spell only 'You can't jump very far'; with verified boots allows selection. No other change, therefore strong confirmed jumping capability; exact name not auto-ID. No actual jump yet. Jump consumes nutrition rnd25 and nomul(-1), range/landing/path restrictions; not guaranteed emergency escape. T9734–9735 exact 3-tile east jump D4 x18,12→21,12 unobstructed floor, full HP, normal status; actual post-jump position and T verified (first frame intermediate x20,12 stale), next east movement worked. Source apply.c is_valid_jump_pos physical extrinsic dist²≤9, visibility/obstacle/door checks; nomul(-1), rnd25 nutrition. Jump is not guaranteed escape against high speed foes, can be useful with checked destination."
     },
     {
       "letter": "i",
@@ -704,7 +704,8 @@
     "D3 T9627–9669: identified gecko avoided. Recovered known blank paper F at7,9 T9644, sold to Annootok for30 T9655 (retained G). Pickaxe staged9,14 and exactly retrieved T9659. No new useful stock or pet. D3 native up actually x10,5 verified ':', ascended D2 x42,16 T9669 full69, AC−7 (controlled UC gloves wear).",
     "D2 T9669–9688 route down42,16→49,18→49,13→50,12→50,7→52,7, no threats. Orcish helm54,7 redundant left. D2 x52,7 tested exact UC snow boots via #jump prompt; Jumping capability verified, cancellation no turn.",
     "D2 T9688–9703 reverse path52,7→50,7→50,12→49,13..18→42,16. No pet or new resource, no continued shallow loop. D3 x10,5 T9704 full69 no monsters seen. No glove fumble across 54 turns from T9650; identity unresolved.",
-    "D3 T9704–9717: encountered same isolated gecko x16,7, killed in one controlled sword hit T9709 +2XP no damage, no corpse; down24,6. D4 T9717 native up3,10, rock piercer still x6,11, no other visible foe."
+    "D3 T9704–9717: encountered same isolated gecko x16,7, killed in one controlled sword hit T9709 +2XP no damage, no corpse; down24,6. D4 T9717 native up3,10, rock piercer still x6,11, no other visible foe.",
+    "D4 T9717–9769: rock piercer6,11 killed after controlled slow sword strikes T9724 +17XP, no damage. Safe actual jump x18,12→21,12 T9735 and normal movement afterward. Ordinary D4→D5 known route via x47,15→54,11→53,5; arrival D5 x54,6 T9769 full69, no foes. No longer need shallow loop."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -759,7 +760,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D4 confirmed rock piercer x6,11 slow (speed1 bite2d6) near western room. Handle controlled or bypass, no reason pursue. Head toward ordinary D5 safe route, no further shallow loop. New jumping boots can be used after actual safe landing/path assessed; no independent teleport/PR. Verify actual threats.",
+  "next_action": "D5 native up54,6, ordinary progression via new north shortcut or southern known route toward D6. Avoid locked wererat door41,4, do not dip fountain without effective poison/summon contingency; Jumping boots verified 3 tile but no universal escape. Seek safe combat for remaining96XP to XL8, poison resistance, pet, real ID. Known 39g; no repeat D5 merchant loop unless concrete new opportunity.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1997,6 +1998,12 @@
       "observed_at": "2026-12-30T20:13:30.984Z",
       "turn": 9717,
       "summary": "Gecko killed x16,7 T9709, +2XP, no damage. D4 x3,10 arrival rock piercer x6,11. Full69 AC−6."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T20:16:23.551Z",
+      "turn": 9769,
+      "summary": "Rock piercer killed no HP loss; exact 3-tile jump in empty D4 room with verified landing and normal post-action. D5 native x54,6 arrival unhurt T9769; no visible threats."
     }
   ],
   "model_metadata": {
