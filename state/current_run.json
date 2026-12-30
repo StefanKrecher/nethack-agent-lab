@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2765,
+  "sequence": 2766,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-30T00:21:03.889Z",
-  "checkpointed_at": "2026-12-30T00:21:03.889Z",
-  "base_revision": "ac9ba9b139245abbdc19b61550236f5ecc91ffb5",
+  "observed_at": "2026-12-30T00:22:37.827Z",
+  "checkpointed_at": "2026-12-30T00:22:37.827Z",
+  "base_revision": "c08d01e7c97d9e9f1d0422228317c9b8dc76fcf1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 29,
     "max_dungeon_level": 29,
-    "turn": 26639,
-    "x": 2,
-    "y": 8
+    "turn": 26644,
+    "x": 6,
+    "y": 11
   },
   "stats": {
-    "hp": 117,
+    "hp": 96,
     "hp_max": 124,
     "power": 19,
     "power_max": 19,
@@ -1795,7 +1795,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried outside bag",
-      "notes": "T26255 exact pickup after breaking boulder52,17 on second D18 hill giant corpse. One observed short wand fire use T26244–45, remaining charge unknown. Source zap.c: fire ray bounces, FR not inventory protection; can deal with trolls/cold threats, engrave durable Elbereth via burn, cure sliming by self-zap only if G8 justified. Preserve, never bag. D20 Loki chaotic altar35,5 T26346–49 exact no flash and selective pickup confirmed uncursed. No prayer or sacrifice."
+      "notes": "T26255 exact pickup after breaking boulder52,17 on second D18 hill giant corpse. One observed short wand fire use T26244–45, remaining charge unknown. Source zap.c: fire ray bounces, FR not inventory protection; can deal with trolls/cold threats, engrave durable Elbereth via burn, cure sliming by self-zap only if G8 justified. Preserve, never bag. D20 Loki chaotic altar35,5 T26346–49 exact no flash and selective pickup confirmed uncursed. No prayer or sacrifice. Two successful fire zaps while engulfed D29 T26644: first injured, second killed ochre jelly; charges remaining unknown; reserve for emergencies."
     },
     {
       "letter": "s",
@@ -2536,7 +2536,8 @@
     "D25 T26566–83 direct y6 around web45,7, actual gargoyle x41..43,5 exact /M, bypassed south y7 with no damage/contact, native down34,16. D26 Medusa layout up7,16, Medusa confirmed dead D27 T25256 (not necessary to blind self again). Current warning1 x2,16 and x2,18 near west water, Y x5,17 unverified. Enter only known safe path after actual threat and mobility checks.",
     "D26 return crossing complete on F water walking boots, same known route. D26 dry fortress corridor y14 to x39, diagonal x40,13 bypassing trap x40,14, then x39,12→38,12 down stairs. Black pudding avoided. D27 arrived x27,13 T26620 full HP; warning glyphs and Y x26,10, no adjacency.",
     "D27 native up x27,13→26,12→25,12→24,12→23,11→down22,10; ape avoided, no combat, no damage. D28 reached native up x21,4 full HP.",
-    "D28 newly exposed spiked pit x21,5 caused 10 HP loss on stepping onto previously unmarked floor. Climbed out to x22,6 T26632; avoid x21,5 on all future crossings. Safe corridor x22 y7–11→21,12–17→20,18→19,19→18,19. Umber hulk x20,11 avoided. D29 native up x2,8, full route to dry western bridge approach not yet traversed this visit."
+    "D28 newly exposed spiked pit x21,5 caused 10 HP loss on stepping onto previously unmarked floor. Climbed out to x22,6 T26632; avoid x21,5 on all future crossings. Safe corridor x22 y7–11→21,12–17→20,18→19,19→18,19. Umber hulk x20,11 avoided. D29 native up x2,8, full route to dry western bridge approach not yet traversed this visit.",
+    "D29 west route x2,8→5,8→6,9→5,10→6,11. Ochre jelly x6,10 (polymorph trap tile) engulfed at x6,11 despite avoiding tile. Acid reduced HP118→111→96 after one Excal strike. Two V fire zaps from inside killed jelly without further HP loss. Free at x6,11 T26644, no new status. Avoid walking adjacent to ochre jelly (stationary does NOT mean safe), use ranged fire or avoidance. Warning3 south x5,16 and x6,17; danger of xorns remains."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2625,7 +2626,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Acquire missing MR/reflection, healing, reliable Castle bridge opener and improved defenses through targeted exploration of known midgame floors; preserve safe retreat and avoid deep commitment.",
-  "next_action": "Assess warning glyphs and safe corridor to west courtyard; no lich or xorn melee. Heal to full if safely possible. Strike raised drawbridge from dry distance≥3 only if exact ray line clear. Preserve character at native handoff.",
+  "next_action": "Prefer recovery before Castle penetration; clear ray from dry west courtyard could safely open bridge, then retreat. Avoid X/L, no MR or reflection. Native save safely before scheduled boundary.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7049,6 +7050,12 @@
       "observed_at": "2026-12-30T00:21:03.889Z",
       "turn": 26639,
       "summary": "Returned D29 Castle, HP117/124 AC−3, C speed boots worn, F carried, warning3 north x8,4 and south x6,17. U wand of striking carried. D28 pit x21,5 now known."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T00:22:37.827Z",
+      "turn": 26644,
+      "summary": "Confirmed ochre jelly killed by two fire zaps, expelled, HP96/124, AC−3, no visible status effect. U striking still unused."
     }
   ],
   "model_metadata": {
