@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2992,
+  "sequence": 2993,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T18:11:20.620Z",
-  "checkpointed_at": "2026-12-30T18:11:20.620Z",
-  "base_revision": "723ffcf2d6d90c3b0b68dd99955fdcf7a2d39ff0",
+  "observed_at": "2026-12-30T18:16:44.633Z",
+  "checkpointed_at": "2026-12-30T18:16:44.633Z",
+  "base_revision": "e8da3624b4d3a290a038d81b888a2088cae170f2",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 9113,
-    "x": 56,
+    "turn": 9224,
+    "x": 55,
     "y": 4
   },
   "stats": {
-    "hp": 33,
+    "hp": 49,
     "hp_max": 69,
     "power": 11,
     "power_max": 11,
@@ -33,7 +33,7 @@
     "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 27,
+    "gold": 220,
     "strength": 18,
     "strength_display": "18/03",
     "dexterity": 12,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 9,
     "charisma": 11,
-    "experience_points": 1073
+    "experience_points": 1099
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
@@ -334,10 +334,10 @@
     {
       "letter": "k",
       "identity": "arrows",
-      "quantity": 4,
+      "quantity": 3,
       "buc": "unknown",
       "wear": "quivered",
-      "notes": "T7417 farlook exact 6 arrows x30,11 D4; pickup exact k T7419, no burden. Ordinary arrows usable with elven bow, BUC unresolved; keep separate from confirmed UC elven arrows until safe verification. T8877 quivered6 ordinary; two actual shots hit jaguar T8878/79, no arrows recovered, four remaining."
+      "notes": "T7417 farlook exact 6 arrows x30,11 D4; pickup exact k T7419, no burden. Ordinary arrows usable with elven bow, BUC unresolved; keep separate from confirmed UC elven arrows until safe verification. T8877 quivered6 ordinary; two actual shots hit jaguar T8878/79, no arrows recovered, four remaining. T9215 one arrow fired west at gold golem missed; three remain, missed arrow unrecovered."
     },
     {
       "letter": "o",
@@ -709,7 +709,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D8 retreat success T9113 native down x56,4 HP33/69, exact /M only hero, no followers visible. G2 restore HP through bounded individual waits from safe known room with up route; stop immediately on new monster/status/hunger, no risky D9 entry. Dust ward in safe position if recognized and non-urgent. Prioritize recover HP, seek verified independent escape and equipment, not dog/Q chase in D9. T9112 D9 x63,6 ^ likely teleport trap; only last known dog alive, Q uncertain.",
+  "next_action": "D8 x55,4 T9224 HP49/69, $220 after gold golem destroyed, +26 XP, sword wielded. Exact known stair x56,4. G5 restore HP, renewed dust ward; no D9 re-entry until earlier fast hostiles controlled/readiness (dog and Q not priority). Use recovered gold to obtain defenses/identification from known shops after healing. Check D8 southwest armor shop existing knowledge; G4 no blind purchase activation. No visible hostiles; inspect /M again. Seek verified escape/PR through paid safe ID or charity, not risk repetition.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1833,6 +1833,12 @@
       "observed_at": "2026-12-30T18:11:20.620Z",
       "turn": 9113,
       "summary": "Ascended from D9 x19,5 to D8 x56,4 T9113 HP33. Exact /M only hero; none of centaur/ants followed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T18:16:44.633Z",
+      "turn": 9224,
+      "summary": "At D8 exact ward T9114 Elbereth, remained exact T9163/9210. Controlled rest from33 to53. Gold golem appeared52,4 T9214, source speed9 AC6 2x2d3 claws; no passive or status. One arrow from bow missed, sword restored before adjacency. Four sword hits and one miss killed T9222, HP49, +26 XP. Picked $193 T9224, total $220. Arrow eroded ward; renew safely. No other visible hostiles."
     }
   ],
   "model_metadata": {
