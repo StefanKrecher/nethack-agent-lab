@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2984,
+  "sequence": 2985,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T17:20:26.667Z",
-  "checkpointed_at": "2026-12-30T17:20:26.667Z",
-  "base_revision": "7947cb1d1255c998cf7a065ee5b1b4ab3d5207df",
+  "observed_at": "2026-12-30T17:21:24.044Z",
+  "checkpointed_at": "2026-12-30T17:21:24.044Z",
+  "base_revision": "9ef3ea6d6ce1d1273cea90f859b6cafea77fd2b1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 7,
+    "dungeon_level": 8,
     "max_dungeon_level": 10,
-    "turn": 9034,
-    "x": 40,
-    "y": 19
+    "turn": 9036,
+    "x": 33,
+    "y": 7
   },
   "stats": {
     "hp": 69,
@@ -649,7 +649,8 @@
     "D5 T8906–8952 west/north known path40,14→42,4→41,4→north room26,3→25,5→26,10→old cursed stone26,11 no pickup→southern chamber→3,16 native down. Isolated dwarf zombie T8911, goblin T8917, coyote T8928 killed without injury, XP1019. D6 ordinary arrival15,19 T8953 HP69 no visible enemies.",
     "D6 T8953–9001 mapped east route from15,19→16,18→24,13→30,9→35,10→53,12→60,15→64,16 exact burned ward→69,15→69,5→72,4. One bat killed T8965 no damage, XP1025. D7 ordinary native arrival58,9 T9002 full69 no visible enemies.",
     "D7 north room closed door47,7 checked independently 3 negatives T9010–12, opened T9013 no injury. West corridor boulder46,7 pushed single movements toward central room until parked39,7 T9018; free shortcut from47,7 to40,7 and via40,8→38,9→39,14→40,15 down41,19. No foes. D8 arrival33,7 native up, exact /M homunculus38,7 and orc shaman44,6; B11,4 known statue. Full HP69.",
-    "D8 ward attempts T9031–33 all miswrote, homunculus distance2. o magic missile hit T9033, no kill, monster adjacent34,7; immediate native up to D7 T9034 x40,19, homunculus followed and occupies native down41,19 exact /M, shaman did not follow. No other visible creature, HP69, sword ready."
+    "D8 ward attempts T9031–33 all miswrote, homunculus distance2. o magic missile hit T9033, no kill, monster adjacent34,7; immediate native up to D7 T9034 x40,19, homunculus followed and occupies native down41,19 exact /M, shaman did not follow. No other visible creature, HP69, sword ready.",
+    "D7 isolated homunculus sword hit T9035, it escaped downstairs. D7 moved to actual down41,19 and descended. D8 arrival33,7 T9036 fullHP, adjacent i34,6 (previously wounded homunculus likely), shaman40,5 distant; ward miswritten. Need verify exact /M then one controlled attack if confirmed, or immediate retreat."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -704,7 +705,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "G2 HIGH isolated homunculus41,19 adjacent east after following stairs, hero40,19 HP69 MC3 AC−5. Source monst.c speed12 bite1d3; mhitu.c AD_SLEE only uncancelled and multi>=0 and 1/5, fall_asleep ≤10 turns, cannot extend while disabled. No poison attack; corpse poisonous, don't eat. Shaman isolated on D8, no other visible foe. Prior o magic missile hit likely reduced HP, not assume exact. One controlled sword strike east is lower-risk than another empty/unverified wand or wandering in close range; reassess HP/status and new glyph, retreat north/west in room if not resolved. No blindly repeated attack, no waiting if sleep or other danger.",
+  "next_action": "D8 x33,7 T9036 full69 on native up. Confirm /M homunculus adjacent NE34,6 and distant shaman40,5. G2 prior magic missile + sword hit, fled downstairs; wounded not guaranteed kill. One controlled sword attack u from native stair if actual same homunculus and no new threat, avoids repeated loops; if any HP/status loss or nonkill, reassess and use actual up if needed. Source AD_SLEE max10; no poison attack, corpse poisonous not eaten. Shaman not adjacent, no direct line currently. No unknown wand use.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1780,6 +1781,12 @@
       "observed_at": "2026-12-30T17:20:26.667Z",
       "turn": 9034,
       "summary": "D8 triple malformed dust wards, fifth known o charge hit homunculus, no kill. Retreated via actual native up at first adjacency; homunculus followed to D7 native down41,19 adjacent hero40,19, shaman not present. Source sleep bounded10 on uncancelled hit, no other foe. G2 controlled isolated combat selected."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T17:21:24.044Z",
+      "turn": 9036,
+      "summary": "T9035 sword hit isolated homunculus on D7; explicit escapes downstairs. Followed through confirmed stair, D8 native up33,7 full69, i34,6 and o40,5. No HP loss; reverify exact identities."
     }
   ],
   "model_metadata": {
