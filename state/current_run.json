@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2829,
+  "sequence": 2830,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T04:32:11.709Z",
-  "checkpointed_at": "2026-12-30T04:32:11.709Z",
-  "base_revision": "414c741f4becb6320790a7312df811e9ace620d3",
+  "observed_at": "2026-12-30T04:36:09.815Z",
+  "checkpointed_at": "2026-12-30T04:36:09.815Z",
+  "base_revision": "0cb9f83be7bea900f5d67e95adaef997e5cc4492",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,17 +20,17 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 4,
-    "turn": 1518,
-    "x": 49,
-    "y": 15
+    "turn": 1618,
+    "x": 52,
+    "y": 11
   },
   "stats": {
     "hp": 23,
-    "hp_max": 23,
-    "power": 2,
-    "power_max": 2,
+    "hp_max": 31,
+    "power": 5,
+    "power_max": 5,
     "ac": 5,
-    "xl": 2,
+    "xl": 3,
     "hunger": "normal",
     "encumbrance": "unencumbered",
     "gold": 41,
@@ -44,7 +44,7 @@
     "experience_points": null
   },
   "confirmed_protections": [
-    "Uncursed +3 small shield worn, AC6. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). No verified MR/reflection/poison/sleep/shock resistance. No independent escape."
+    "UC +3 small shield and removable +0 helmet worn, AC5. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -58,27 +58,11 @@
       "notes": "Exact starting inventory T1; source u_init.c starter weapon; seek lawful Excalibur at XL5 only once requirements safe."
     },
     {
-      "letter": "b",
-      "identity": "+0 dagger",
-      "buc": "unknown",
-      "quantity": 1,
-      "wear": "carried",
-      "notes": "Exact T1; preserve ranged backup, no blind BUC assumptions."
-    },
-    {
       "letter": "c",
       "identity": "+3 small shield",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "worn",
-      "notes": "Exact T1."
-    },
-    {
-      "letter": "d",
-      "identity": "food rations",
-      "quantity": 1,
-      "buc": "uncursed",
-      "wear": "carried",
       "notes": "Exact T1."
     },
     {
@@ -138,14 +122,6 @@
       "notes": "D3 x27,5 T636; exact i T742."
     },
     {
-      "letter": "m",
-      "identity": "dart",
-      "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried",
-      "notes": "Dog dropped at D3 x41,14 T750, picked T752. Exact nonpoisoned appearance, enchantment/BUC not formally identified; pet pickup suggests noncursed. Use from controlled range, recover if safe."
-    },
-    {
       "letter": "l",
       "identity": "dark green potion",
       "quantity": 1,
@@ -198,18 +174,20 @@
     "D2 T1178–1255: returned from west-south dead end24,17 via west room and long corridor. Gecko surprise bites HP23→20, killed T1226; isolated lichen killed T1243, underlying object tripe ration o picked T1245. Natural recovery full23HP at step onto down42,16 T1254. Verified adjacent dog x42,17, descended D3 x10,5 T1255 full HP and tame dog x9,5 confirmed, no threats. No new D2 routes. Next shortest route D3 via east exit12,5→14,6→15,7→16,8→20,8→20,9→21,9→down24,6. D4 mostly unexplored; distinct room perimeter and corridor approach, no repeated barren loop.",
     "D3 T1256–1288: shortest x14,5→15,6→15,7→16,8→20,8→21,9→24,6. Peaceful hobbit bypassed; giant rat killed after -2HP, second giant rat killed/eaten by pet. Yellow potion p x24,8 picked; recovered full23 T1287. Pet exact adjacent24,7 before descent; D4 x3,10 T1288 full HP23, dog x4,10 verified. D4 known dead-end route and boulder unchanged; use distinct search strategy, not repeat same moves.",
     "D4 T1289–1438: fresh direct east move from open x9,6 did nothing (no turn). Perimeter distinct probes x8,6;x6,6;x4,6;x3,7;x3,9;x4,11;x6,11;x8,11 (8 searches each) none. Long corridor y8 x12 (6 searches), x15,x18,x21,x24,x26 (8 each), no revealed passages. HP23/23, dog x25,8, full gear, no threats. Remaining distinct room edge x3,11; corridor cells x10,8 and x27,8 (overlap but not exact), south local loop x12,10 and x11,10 previously searched. Need materially different plan: inspect actual visual map and dungeon overview, source exact search probability and D4 connectivity; select second focused pass at highest-probability door/secret corridor positions, or acquire pickaxe/teleport by safe identified means on prior levels. Avoid wasting turns on same boulder and x9,6. User objective preserved.",
-    "D4 T1439–1518: return to x10,8 search10 no result; revisited known secret corridor region x12,10 after source detect.c dosearch0 shows independently probabilistic 1/7 search per adjacent SCORR/SDOOR. First focused search at12,10 T1472 revealed hidden passage x13,10 (previous search stopped on different secret x11,10!). This unlocked actual dungeon: x13..15,10→16,10→large chamber x17..30,y10..13; gecko killed T1477 no damage; down x20,13 verified ':' staircase. East opening31,12→34,12→34,15→35,16→37,17→38,18→40,18→41,19→43,19, new room x44..49,y17..19; north door47,16 trap-free/open T1514, corridor47,15→49,15 and dog x49,14. Native save verified same EU Ensslin [nh367-hdf] resume. No other threats, full HP. Need find Mines entrance (possible D4 branch; only ordinary staircase20,13 observed), body armor/ranged/escape. Continue new corridor north via49,14 after verifying dog; no more repeated dead-end search. D4 blockage solved, earlier boulder was unrelated."
+    "D4 T1439–1518: return to x10,8 search10 no result; revisited known secret corridor region x12,10 after source detect.c dosearch0 shows independently probabilistic 1/7 search per adjacent SCORR/SDOOR. First focused search at12,10 T1472 revealed hidden passage x13,10 (previous search stopped on different secret x11,10!). This unlocked actual dungeon: x13..15,10→16,10→large chamber x17..30,y10..13; gecko killed T1477 no damage; down x20,13 verified ':' staircase. East opening31,12→34,12→34,15→35,16→37,17→38,18→40,18→41,19→43,19, new room x44..49,y17..19; north door47,16 trap-free/open T1514, corridor47,15→49,15 and dog x49,14. Native save verified same EU Ensslin [nh367-hdf] resume. No other threats, full HP. Need find Mines entrance (possible D4 branch; only ordinary staircase20,13 observed), body armor/ranged/escape. Continue new corridor north via49,14 after verifying dog; no more repeated dead-end search. D4 blockage solved, earlier boulder was unrelated.",
+    "D4 T1519–1618: NE route from49,15→49,14→49,13→50,12→51,11→54,11. Hungry T1523, ate last UC ration d T1529; 2 other rations remain f. 14 focused searches at54,11 revealed secret door54,10 T1545; checked traps, opened T1548. New room x45..54 y5..9, second down53,5 potentially Mines branch (must ':' verify), gold52,7, dagger at54,9 and dart at54,5 after ranged attempts. Coyote killed T1555 with1HP loss. Giant bat exact /M, speed22 bite1d6; initially temporarily unseen but remained alive. Approach onto54,10 T1578 was premature: two bites HP22→13. Immediate swap with tame dog on54,11 then corridor withdrawal, no more injuries. Pet engaged bat but not confirmed kill. Recovered via safe search x52,11; new iguana killed T1618 and XL3 HP23/31 Pw5/5, dog53,11 verified. Do not treat lost visibility as bat death; restore HP and handle from corridor, use pet or verified ward/ranged, no doorway approach until bat actually controlled. New stair likely Mines, retreat route via49,13 and47,16."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
     "D1 XL1 +1 long sword misses frequently; even jackal bites 2HP. After losses 14/18 (CAUTION), disengage and bring pet between threat and hero. Pet can miss and jackals can flank/strike hero; use space and observe every combat action. Native up at D1 never use.",
-    "Secret-corridor recovery: after a search discovers one hidden passage, it does not rule out a second neighboring hidden passage. Reassess the exact tile, search another bounded sample if geometric purpose remains. D4 T1472 at12,10 found second hidden passage13,10 after earlier T854 first passage11,10; solved whole D4. Use this evidence not unstructured search."
+    "Secret-corridor recovery: after a search discovers one hidden passage, it does not rule out a second neighboring hidden passage. Reassess the exact tile, search another bounded sample if geometric purpose remains. D4 T1472 at12,10 found second hidden passage13,10 after earlier T854 first passage11,10; solved whole D4. Use this evidence not unstructured search.",
+    "Giant bat T1578 dealt 9 HP in two bites despite no visible enemy immediately before doorway entry. Actual enemy not dead merely because out of sight. At low XL, speed22 may take two actions; preserve >=12 damage buffer plus reserve, exploit corridor and pet, do not repeat entry until known control. T1618 HP23/31, cautious heal."
   ],
   "escape_options": [
     "D4 up3,10 accessible via newly revealed x13,10→12,10→11,10→10,11→9,11→8,11→3,10. D4 ordinary down20,13 verified, D3 up10,5/down24,6, D2 down42,16/up55,18; D1 up67,5 never ascend. No independent escape. Pet/known geometry; prayer only with verified eligibility."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "Resume Attempt27 D4 T1518 x49,15, set number_pad off. Verify tame dog x49,14; follow north/east new corridor, explore for Mines branch/body armor/resources. D4 ordinary down20,13 mapped and safe return route via47,16→43,19→34,12→31,12→20,13; D4 up3,10 via13,10 hidden passage. No repeated old loops, no blind use unknown potions. Full HP23+helmet+key, dog.",
+  "next_action": "D4 x52,11 T1618 XL3 HP23/31 and dog53,11. Heal in corridor with per-action threat checks; giant bat not confirmed dead in NE room. Prepare Elbereth or lure into safe corridor/pet, do not enter blind. Retrieve dagger54,9/dart54,5 if safe, verify second stair53,5 and explore Mines if appropriate.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -349,6 +327,12 @@
       "observed_at": "2026-12-30T04:32:11.709Z",
       "turn": 1518,
       "summary": "EU Hardfought original launcher logged in Ensslin [nh367-hdf] resumed exact version 3.6.7-1, D4 x49,15 T1518 HP23/23 Pw2/2 AC5 XL2 $41. Pet d x49,14, no visible threat. Numpad reset off."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T04:36:09.815Z",
+      "turn": 1618,
+      "summary": "D4 second stair visible53,5 behind secret door54,10; trap-free/open T1548. Giant bat twice bit T1578 for9 total, retreated via confirmed dog. Coyote and iguana killed; XL3 T1618, D4 x52,11 HP23/31 Pw5/5 AC5 gold41, normal hunger, dog53,11. Last known giant bat in NE room not confirmed killed. d ration eaten, b and m thrown and visible in room."
     }
   ],
   "model_metadata": {
