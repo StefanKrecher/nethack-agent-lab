@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2772,
+  "sequence": 2773,
   "run_id": "attempt-26",
   "status": "active",
-  "observed_at": "2026-12-30T00:37:59.366Z",
-  "checkpointed_at": "2026-12-30T00:37:59.366Z",
-  "base_revision": "de85dd427770cb9cf9ecf105c0b6e9f8b02eb10e",
+  "observed_at": "2026-12-30T00:39:31.878Z",
+  "checkpointed_at": "2026-12-30T00:39:31.878Z",
+  "base_revision": "c7f9493c0c3ee2c64ad7a913d73ee46efec21cc4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 29,
+    "dungeon_level": 28,
     "max_dungeon_level": 29,
-    "turn": 26695,
-    "x": 5,
-    "y": 8
+    "turn": 26699,
+    "x": 18,
+    "y": 19
   },
   "stats": {
-    "hp": 124,
+    "hp": 121,
     "hp_max": 124,
     "power": 19,
     "power_max": 19,
@@ -2539,7 +2539,8 @@
     "D28 newly exposed spiked pit x21,5 caused 10 HP loss on stepping onto previously unmarked floor. Climbed out to x22,6 T26632; avoid x21,5 on all future crossings. Safe corridor x22 y7–11→21,12–17→20,18→19,19→18,19. Umber hulk x20,11 avoided. D29 native up x2,8, full route to dry western bridge approach not yet traversed this visit.",
     "D29 west route x2,8→5,8→6,9→5,10→6,11. Ochre jelly x6,10 (polymorph trap tile) engulfed at x6,11 despite avoiding tile. Acid reduced HP118→111→96 after one Excal strike. Two V fire zaps from inside killed jelly without further HP loss. Free at x6,11 T26644, no new status. Avoid walking adjacent to ochre jelly (stationary does NOT mean safe), use ranged fire or avoidance. Warning3 south x5,16 and x6,17; danger of xorns remains.",
     "D29 Castle gate OPEN confirmed T26647: 'The portcullis of the drawbridge falls into the moat!' from dry x10,12. First U at x9,12 hit monster, second from x10,12 (distance 3 from bridge, 4 from portcullis) succeeded. Dry x12,12, water x13,12, open entry x14,12. Revealed rock troll wielding cursed ranseur, soldiers with thrown blindness, O ogres, possible N naga, R and Z; possible wishing chest x44,12 (not verified as wishing chest). Numerous threats inside; no blind water crossing. Two xorns south x8–9,16; several warning3 left x4–5,y12–13. Potion blindness hit on withdrawal HP97→95, immediately cleared and healed. Safe verified retreat x9→8→7,12→6,11→5,10→6,9→5,8→4,8→3,8→2,8. Native save verified logged in Ensslin EU and r Resume last save nh367-hdf.",
-    "D28 umber hulk approached while healing at x18,19. Gaze confusion T26658 cured with h T26659. U depleted. J hit, two V fire rays hit, two rocks (one hit), steth adjacent hulk level12 HP14/62 AC2 T26662; single Excal strike killed T26663 without melee damage. Healed full T26681, recovered J x18,15 and one rock. x18,15–19 known traversed. x regen removed and w invis restored; warning1 east x23,18 stationary."
+    "D28 umber hulk approached while healing at x18,19. Gaze confusion T26658 cured with h T26659. U depleted. J hit, two V fire rays hit, two rocks (one hit), steth adjacent hulk level12 HP14/62 AC2 T26662; single Excal strike killed T26663 without melee damage. Healed full T26681, recovered J x18,15 and one rock. x18,15–19 known traversed. x regen removed and w invis restored; warning1 east x23,18 stationary.",
+    "D29 x6,9 blocked by three warning3 south; retreat to x5,8→4,8→3,8. Two xorns confirmed x2,9/x3,9 on retreat, 3 HP lost, x2,8 native upstairs reached. Climbed D28 without visible followers. Source 3.6.7 monmove.c set_apparxy uses money_cnt(invent), any loose gold makes Xorn treat invisible hero as seen. Source invent.c wallet comment confirms count excludes containers. Put loose gold inside known safe bag t while isolated D28 (no wands), then confirm $0 and bag count. This only improves target confusion, does not make xorns harmless."
   ],
   "known_risks": [
     "Low early-game HP/AC; avoid unknown threats and excess combat, use pet and chokepoints. No known escape/healing or disease cure yet. Confirm number_pad option after every restore. Late-game disease and demon-gating lessons from Attempt25 now planning priorities; do not enter Gehennom/Orcus unprepared.",
@@ -2628,7 +2629,7 @@
     "T22433 H2 uncursed same-level and I cursed levelport recovered exactly, outside bag; do not assume other levels permit. n healing absent."
   ],
   "objective": "Acquire missing MR/reflection, healing, reliable Castle bridge opener and improved defenses through targeted exploration of known midgame floors; preserve safe retreat and avoid deep commitment.",
-  "next_action": "Avoid three unknown south wallwalkers. Research source-backed Elbereth/crowd separation, or alternate safe dry route. Preserve current character and keep retreat stairs known.",
+  "next_action": "Store loose gold in t on safe dry D28; verify $0, bag and gear. Source-backed mitigation of Xorn scent. Use controlled reentry and avoid multiple X. If stuck, clear single xorn using source-based Elbereth and one-at-time engagement, not blind pass.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -7094,6 +7095,12 @@
       "observed_at": "2026-12-30T00:37:59.366Z",
       "turn": 26695,
       "summary": "G2/G8: three warning3 symbols at x4,11 x5,11 x4,13 (possible xorns from earlier), north warning3 x5,4 unknown; blocked planned south progress. A rejected retreat input had not advanced game. Revalidated controls, CP2771 and live x6,9 T26694; independently verified known dry retreat x5,8 increases distance from south warnings 2→3, 2→3, 4→5. Executed one verified retreat, full HP unchanged."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T00:39:31.878Z",
+      "turn": 26699,
+      "summary": "D28 native downstairs x18,19 HP121/124 AC−4, $730, no nearby X; D29 two xorns actually identified, ignored invisibility; retreat successful."
     }
   ],
   "model_metadata": {
