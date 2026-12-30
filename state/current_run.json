@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3058,
+  "sequence": 3059,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T23:35:20.276Z",
-  "checkpointed_at": "2026-12-30T23:35:20.276Z",
-  "base_revision": "e59f04eb6417ccb987146d5b2cdf09c5e9ab30a3",
+  "observed_at": "2026-12-30T23:36:23.096Z",
+  "checkpointed_at": "2026-12-30T23:36:23.096Z",
+  "base_revision": "b9f8d70fd958d26dfd5292b77dca2f5561d58113",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 13,
-    "turn": 10978,
+    "turn": 10979,
     "x": 71,
     "y": 5
   },
@@ -69,11 +69,11 @@
   "inventory": [
     {
       "letter": "a",
-      "identity": "+0 long sword",
+      "identity": "+3 long sword",
       "buc": "uncursed",
       "quantity": 1,
       "wear": "wielded",
-      "notes": "Exact starting inventory T1; source u_init.c starter weapon; seek lawful Excalibur at XL5 only once requirements safe. Purchased 80z ETAOIN SHRDLU T2231, controlled read T2250 produced black glow and exact +0 sword (cursed enchant weapon), not formal BUC of sword. Do not retreat from Excalibur plan, +0 eligible. Minetown neutral altar T3298–3350 BUC drop/pick, exact i T3351. T6687 gecko kill unlocked skill; #enhance T6688 exact 'You are now more skilled in long sword.' 3.6.7 weapon.c Skilled +2 tohit and +1 damage compared to Basic. T10790 three controlled hits killed elf zombie, confidence prompt. #enhance exact a long sword Skilled, selected T10795 'You are now most skilled in long sword' (Expert)."
+      "notes": "Exact starting inventory T1; source u_init.c starter weapon; seek lawful Excalibur at XL5 only once requirements safe. Purchased 80z ETAOIN SHRDLU T2231, controlled read T2250 produced black glow and exact +0 sword (cursed enchant weapon), not formal BUC of sword. Do not retreat from Excalibur plan, +0 eligible. Minetown neutral altar T3298–3350 BUC drop/pick, exact i T3351. T6687 gecko kill unlocked skill; #enhance T6688 exact 'You are now more skilled in long sword.' 3.6.7 weapon.c Skilled +2 tohit and +1 damage compared to Basic. T10790 three controlled hits killed elf zombie, confidence prompt. #enhance exact a long sword Skilled, selected T10795 'You are now most skilled in long sword' (Expert).; T10979 exact c read at full HP, blue glow, I +3 long sword weapon in hand (blessed scroll inferred from +3)."
     },
     {
       "letter": "c",
@@ -269,11 +269,11 @@
     },
     {
       "letter": "z",
-      "identity": "scroll labeled ETAOIN SHRDLU",
+      "identity": "cursed scroll of enchant weapon",
       "quantity": 1,
       "buc": "cursed",
       "wear": "carried",
-      "notes": "D8 x41,7 T5256, same label as D3 T2250 empirically cursed enchant weapon (black glow +1→+0), so identity strongly established but not auto-identified. Isolated BUC pet trials T5257–5265 and T5272–5277 had no directly verified step; unknown, do not read until noncursed test/altar. Recovered z T5277. Exact cursed altar T6464; do not read until uncursed. T9936 temporarily staged D8 x55,4 exactly 1, verified floor via colon. Retrieve after isolated fire-ant threat; not consumed/lost. T9940 exact same item label/letter and all quantity recovered after fire-ant kill. No loss. T9965 temporarily staged again D8 x55,4 exactly 1, verified floor via colon. Retrieve ALL after second fire-ant threat; not consumed/lost. T9971 exact same item label/letter and quantity recovered after second fire-ant kill. No loss."
+      "notes": "D8 x41,7 T5256, same label as D3 T2250 empirically cursed enchant weapon (black glow +1→+0), so identity strongly established but not auto-identified. Isolated BUC pet trials T5257–5265 and T5272–5277 had no directly verified step; unknown, do not read until noncursed test/altar. Recovered z T5277. Exact cursed altar T6464; do not read until uncursed. T9936 temporarily staged D8 x55,4 exactly 1, verified floor via colon. Retrieve after isolated fire-ant threat; not consumed/lost. T9940 exact same item label/letter and all quantity recovered after fire-ant kill. No loss. T9965 temporarily staged again D8 x55,4 exactly 1, verified floor via colon. Retrieve ALL after second fire-ant threat; not consumed/lost. T9971 exact same item label/letter and quantity recovered after second fire-ant kill. No loss.; T10979 exact i automatically identified after c read. Do not use z on current weapon."
     },
     {
       "letter": "C",
@@ -593,16 +593,17 @@
     {
       "letter": "c",
       "identity": "scroll labeled ETAOIN SHRDLU (enchant weapon, behavior-confirmed identity)",
-      "buc": "noncursed",
-      "quantity": 1,
+      "buc": "blessed",
+      "quantity": 0,
       "wear": "carried",
-      "notes": "T10954 acquired after dropping spent M; isolated drop x71,5; dog normal steps and exact T10958 picks up ETAOIN; exact T10977 drops, hero reacquired T10978. 3.6.7 dogmove.c dog_invent requires !obj->cursed before pickup, so B/U. Identity based on earlier same label cursed scroll black glow +1→+0; source read.c confirms noncursed ordinary +1, blessed +1–3 at spe0, no overenchant risk at +0."
+      "notes": "T10954 acquired after dropping spent M; isolated drop x71,5; dog normal steps and exact T10958 picks up ETAOIN; exact T10977 drops, hero reacquired T10978. 3.6.7 dogmove.c dog_invent requires !obj->cursed before pickup, so B/U. Identity based on earlier same label cursed scroll black glow +1→+0; source read.c confirms noncursed ordinary +1, blessed +1–3 at spe0, no overenchant risk at +0.; T10979 consumed, exact blue glow and +0→+3, blessed inferred source read.c."
     }
   ],
   "identified_items": [
     "ETAOIN SHRDLU is enchant weapon inferred directly from black weapon glow and +1→+0 (cursed scroll); no formal automatic name known, call prompt canceled. Price80 can be base60 plus 4/3 or base80; this run actual scroll base60 surcharge. Do not buy again without BUC.",
     "Bubbly potion appearance called 'burns' T4574 after thrown flask hit head/evaporation and 'This burns!' HP41→37, likely acid, formal identity unverified; don't quaff.",
-    "Bubbly potion called 'burns' source-confirmed ACID: exact NetHack-3.6.7_Released src/potion.c potionhit() L1323–1330 prints 'This burns!' for uncursed/unblessed acid hit (cursed a lot, blessed a little), so observed appearance identity acid confirmed by effect, no formal ID on inventory. Don't drink except verified stoning emergency."
+    "Bubbly potion called 'burns' source-confirmed ACID: exact NetHack-3.6.7_Released src/potion.c potionhit() L1323–1330 prints 'This burns!' for uncursed/unblessed acid hit (cursed a lot, blessed a little), so observed appearance identity acid confirmed by effect, no formal ID on inventory. Don't drink except verified stoning emergency.",
+    "ETAOIN SHRDLU formally identified enchant weapon after c T10979; exact i shows z cursed enchant weapon. c was blessed by +3 from spe0, sacrificed to improve +0 sword to +3."
   ],
   "map_summary": [
     "D1 start room x65..69,y4..9; hero x67,5. Tame little dog x68,4 and kobold zombie x65,7 exact /M. Gold x69,5, west opening x64,4, closed doors x64,9 and x66,10. No stairs yet observed. Actual coordinates must reverify. All previous run-specific items/maps reset.",
@@ -864,7 +865,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "G4/G6 PASS for reading c ETAOIN: source read.c SCR_ENCHANT_WEAPON noncursed gives +1 (blessed rnd3 at +0); actual same appearance earlier black glow +1→0, no confusion or other status, equipped +0 sword, dog BUC exact pickup/drop, full HP78 in empty NE room. Check wielded item and exact c in inventory, read once, verify glow and sword enchantment in I, otherwise stop. Then explore west door63,4 and remaining D13 route for capability resources; avoid fountain before PR.",
+  "next_action": "D13 T10979 x71,5 HP78/78 AC−4 MC3 XL8 XP1620 $335 +3 long sword Expert. Dog70,5 leashed, no hostile. Proceed west door63,4 under controlled observation. Need PR/MR/known healing/escape; no fountain until PR or alternative plan, no blind consumption. Spent M stashed71,6; leave.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2384,6 +2385,12 @@
       "observed_at": "2026-12-30T23:35:20.276Z",
       "turn": 10978,
       "summary": "HP restored 78; reached NE room, exact scroll ETAOIN found. M spent dropped at71,6. Dog picked up ETAOIN T10958, dropped T10977, hero c exact T10978. Noncurse proven by version-source dog_invent. G4/G6 recorded for planned +0 sword enchantment, no hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T23:36:23.096Z",
+      "turn": 10979,
+      "summary": "G4/G6 verified c exact inventory and wielded +0 sword; read c single action 'Your long sword glows blue for a while'; i exact +3 long sword weapon in hand, z cured identity cursed scroll of enchant weapon. Full HP, no status change."
     }
   ],
   "model_metadata": {
