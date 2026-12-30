@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2819,
+  "sequence": 2820,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T03:55:36.033Z",
-  "checkpointed_at": "2026-12-30T03:55:36.033Z",
-  "base_revision": "f80b546862da2f0d87ce0959ddf5994b60d195e0",
+  "observed_at": "2026-12-30T04:02:41.040Z",
+  "checkpointed_at": "2026-12-30T04:02:41.040Z",
+  "base_revision": "79f297af83d2fdd9c1a9cc3c6d319a299ef9462a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -169,7 +169,7 @@
     "D4 up x3,10 to D3 down24,6, D3 up10,5. D2 down42,16/up55,18 and D1 down49,16; D1 up67,5 never ascend. No independent escape. Pet and known routes, no exposure to severe threats; prayer only with verified eligibility."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "Resume exact Attempt27 D4 T893 x28,8; reset numpad off. Real boulder x29,8 cannot be pushed further currently; 12 searches at28,8 already failed. No blind repeat. G0/G8 stall review: consider bounded distinct search x9,6 and corridor alternatives including unexamined D3 routes, find pickaxe or alternate Mines entry; preserve food/HP and acquire body armor and XL. Native up3,10 available. Current pet x25,8; verify after restore.",
+  "next_action": "G8 alternate: source NetHack-3.6.7_Released src/hack.c moverock()/weight_cap()/inv_weight(), objects.c verify ordinary floor squeeze when not mounted and inv_weight <= -850; base cap >=925 from St18/03 Co17; long sword40 and small shield30 total70. Consider safe reversible staging of all other items including removable +0 helmet on known ordinary corridor (not stairs/traps), exact inventory/ground verification, then step onto boulder29,8 to search new adjacent terrain and return immediately/recover everything; no voluntary exposure to hostile or long travel under-equipped. If unsuitable consider x9,6 distinct search/return D3. Preserve character and pet.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -249,6 +249,12 @@
       "observed_at": "2026-12-30T03:55:36.033Z",
       "turn": 893,
       "summary": "D4 x28,8 T893 HP18/18 Pw1/1 AC5 XL1 gold37 normal hunger/unencumbered; inventory unchanged. Exact boulder via /O x28,8, single successful push T881 moved to29,8, next push in vain; 12 searches no result. South hidden corridor x11,10 loop only. Tame dog visible x25,8; no threats. Native save verified logged-in EU launcher Ensslin resume [nh367-hdf]."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T04:02:41.040Z",
+      "turn": 893,
+      "summary": "EU Hardfought original launcher Ensslin [nh367-hdf] version 3.6.7-1 restored, exact D4 x28,8 T893 HP18/18 Pw1/1 AC5 XL1 gold37; dog x25,8 and boulder29,8; numpad off. No observed threats."
     }
   ],
   "model_metadata": {
