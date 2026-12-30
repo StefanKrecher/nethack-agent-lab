@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2827,
+  "sequence": 2828,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T04:22:47.524Z",
-  "checkpointed_at": "2026-12-30T04:22:47.524Z",
-  "base_revision": "60963d8575f9dd1be25d86817ddb90ccca579c1c",
+  "observed_at": "2026-12-30T04:26:33.393Z",
+  "checkpointed_at": "2026-12-30T04:26:33.393Z",
+  "base_revision": "38a4b0e1e9986ef735f279758119cec0c99fdf93",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 4,
-    "turn": 1438,
-    "x": 26,
-    "y": 8
+    "turn": 1518,
+    "x": 49,
+    "y": 15
   },
   "stats": {
     "hp": 23,
@@ -197,18 +197,19 @@
     "D2 T1076–1177: from down42,16 via39,17→39,11→22,11→22,9→21,8→17,8→17,6→7,6 to new west room x3..6,y6..8; fountain3,7. Two sewer rats killed with one blow/no damage at x5,8 and x6,8 T1131/T1133, XL2 HP23/23 Pw2/2. Southeast doorway6,8→7,8→8,9→8,12→7,13→7,15; room x9..17 y15..17, goblin and newt killed with one blow each no damage; orcish helm8,15 left (existing helmet); key11,15 n T1149; gold4 x11,17 T1152. East room opening19,17→24,17 apparent dead end; 12 searches no result, no damage. All six D2 rooms seen; no Mines branch visible in ctrl+o overview (Dungeons of Doom L1–4, D2 fountains, D3 general store, D4 no features). Current x24,17 pet x23,17, full HP. D4 most unexplored; return to D4 with pet through D3, use distinct wall search and deliberate single step into an actually plausible doorless exit if safe. D2 has no known pickaxe/branch, no repeated dead-end search.",
     "D2 T1178–1255: returned from west-south dead end24,17 via west room and long corridor. Gecko surprise bites HP23→20, killed T1226; isolated lichen killed T1243, underlying object tripe ration o picked T1245. Natural recovery full23HP at step onto down42,16 T1254. Verified adjacent dog x42,17, descended D3 x10,5 T1255 full HP and tame dog x9,5 confirmed, no threats. No new D2 routes. Next shortest route D3 via east exit12,5→14,6→15,7→16,8→20,8→20,9→21,9→down24,6. D4 mostly unexplored; distinct room perimeter and corridor approach, no repeated barren loop.",
     "D3 T1256–1288: shortest x14,5→15,6→15,7→16,8→20,8→21,9→24,6. Peaceful hobbit bypassed; giant rat killed after -2HP, second giant rat killed/eaten by pet. Yellow potion p x24,8 picked; recovered full23 T1287. Pet exact adjacent24,7 before descent; D4 x3,10 T1288 full HP23, dog x4,10 verified. D4 known dead-end route and boulder unchanged; use distinct search strategy, not repeat same moves.",
-    "D4 T1289–1438: fresh direct east move from open x9,6 did nothing (no turn). Perimeter distinct probes x8,6;x6,6;x4,6;x3,7;x3,9;x4,11;x6,11;x8,11 (8 searches each) none. Long corridor y8 x12 (6 searches), x15,x18,x21,x24,x26 (8 each), no revealed passages. HP23/23, dog x25,8, full gear, no threats. Remaining distinct room edge x3,11; corridor cells x10,8 and x27,8 (overlap but not exact), south local loop x12,10 and x11,10 previously searched. Need materially different plan: inspect actual visual map and dungeon overview, source exact search probability and D4 connectivity; select second focused pass at highest-probability door/secret corridor positions, or acquire pickaxe/teleport by safe identified means on prior levels. Avoid wasting turns on same boulder and x9,6. User objective preserved."
+    "D4 T1289–1438: fresh direct east move from open x9,6 did nothing (no turn). Perimeter distinct probes x8,6;x6,6;x4,6;x3,7;x3,9;x4,11;x6,11;x8,11 (8 searches each) none. Long corridor y8 x12 (6 searches), x15,x18,x21,x24,x26 (8 each), no revealed passages. HP23/23, dog x25,8, full gear, no threats. Remaining distinct room edge x3,11; corridor cells x10,8 and x27,8 (overlap but not exact), south local loop x12,10 and x11,10 previously searched. Need materially different plan: inspect actual visual map and dungeon overview, source exact search probability and D4 connectivity; select second focused pass at highest-probability door/secret corridor positions, or acquire pickaxe/teleport by safe identified means on prior levels. Avoid wasting turns on same boulder and x9,6. User objective preserved.",
+    "D4 T1439–1518: return to x10,8 search10 no result; revisited known secret corridor region x12,10 after source detect.c dosearch0 shows independently probabilistic 1/7 search per adjacent SCORR/SDOOR. First focused search at12,10 T1472 revealed hidden passage x13,10 (previous search stopped on different secret x11,10!). This unlocked actual dungeon: x13..15,10→16,10→large chamber x17..30,y10..13; gecko killed T1477 no damage; down x20,13 verified ':' staircase. East opening31,12→34,12→34,15→35,16→37,17→38,18→40,18→41,19→43,19, new room x44..49,y17..19; north door47,16 trap-free/open T1514, corridor47,15→49,15 and dog x49,14. Native save verified same EU Ensslin [nh367-hdf] resume. No other threats, full HP. Need find Mines entrance (possible D4 branch; only ordinary staircase20,13 observed), body armor/ranged/escape. Continue new corridor north via49,14 after verifying dog; no more repeated dead-end search. D4 blockage solved, earlier boulder was unrelated."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
     "D1 XL1 +1 long sword misses frequently; even jackal bites 2HP. After losses 14/18 (CAUTION), disengage and bring pet between threat and hero. Pet can miss and jackals can flank/strike hero; use space and observe every combat action. Native up at D1 never use.",
-    "D4 stalled T786–893: real boulder29,8 blocked after single successful push, no further pushing in same direction until new evidence. Two low-value local loops/searches explored. Preserve nutrition, develop new tactical objective (search distinct candidate sectors or find lawful Mines/pickaxe), do not repeatedly waste turns."
+    "Secret-corridor recovery: after a search discovers one hidden passage, it does not rule out a second neighboring hidden passage. Reassess the exact tile, search another bounded sample if geometric purpose remains. D4 T1472 at12,10 found second hidden passage13,10 after earlier T854 first passage11,10; solved whole D4. Use this evidence not unstructured search."
   ],
   "escape_options": [
-    "D4 up3,10 to D3 down24,6; D3 up10,5 to D2 down42,16; D2 up55,18; D1 up67,5 never ascend. No independent escape."
+    "D4 up3,10 accessible via newly revealed x13,10→12,10→11,10→10,11→9,11→8,11→3,10. D4 ordinary down20,13 verified, D3 up10,5/down24,6, D2 down42,16/up55,18; D1 up67,5 never ascend. No independent escape. Pet/known geometry; prayer only with verified eligibility."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D4 T1438 x26,8. No repeat boulder; source-guided alternative based on search probability and map geometry. Remaining unsearched distinct tiles x3,11 and x10,8 plus x27,8. Consider alternate tool acquisition e.g. identify potions by shop or safe lawful resources, medically no random potion. If no path after bounded distinct recovery, record severe blocker/status and retry only with specific plan, not blind loops. Preserve full HP and pet.",
+  "next_action": "Resume Attempt27 D4 T1518 x49,15, set number_pad off. Verify tame dog x49,14; follow north/east new corridor, explore for Mines branch/body armor/resources. D4 ordinary down20,13 mapped and safe return route via47,16→43,19→34,12→31,12→20,13; D4 up3,10 via13,10 hidden passage. No repeated old loops, no blind use unknown potions. Full HP23+helmet+key, dog.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -336,6 +337,12 @@
       "observed_at": "2026-12-30T04:22:47.524Z",
       "turn": 1438,
       "summary": "D4 x26,8 T1438 HP23/23 Pw2/2 AC5 XL2 gold41 normal hunger; pet x25,8 exact prior ID. No item or HP loss. Distinct room perimeter 8 searches at each x8/6/4,y6; x3,y7/9; x4/6/8,y11 and corridor sector search 6–8 each from x12 to26 found no new passage. No-turn direct east from x9,6 failed. G8 stall review required before next routine actions."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T04:26:33.393Z",
+      "turn": 1518,
+      "summary": "D4 x49,15 T1518 HP23/23 Pw2/2 AC5 XL2 gold41 normal hunger/unencumbered. New hidden passage13,10 found at T1472 from12,10, after source-based targeted retry. Discovered down20,13 and southeast room; gecko killed no damage. Pet x49,14 confirmed /M. Exact same inventory, native save and EU launcher resume verified. Barrier resolved."
     }
   ],
   "model_metadata": {
