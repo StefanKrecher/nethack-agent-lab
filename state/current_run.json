@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3007,
+  "sequence": 3008,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T20:04:48.060Z",
-  "checkpointed_at": "2026-12-30T20:04:48.060Z",
-  "base_revision": "62cd8dcd6d04d4d17f61ae79af91ccb4b31a6b40",
+  "observed_at": "2026-12-30T20:09:13.519Z",
+  "checkpointed_at": "2026-12-30T20:09:13.519Z",
+  "base_revision": "9981c15a4494c112a5ec136d8b68fecc5b275c38",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,22 +18,22 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
+    "dungeon_level": 2,
     "max_dungeon_level": 10,
-    "turn": 9626,
-    "x": 24,
-    "y": 6
+    "turn": 9669,
+    "x": 42,
+    "y": 16
   },
   "stats": {
     "hp": 69,
     "hp_max": 69,
     "power": 11,
     "power_max": 11,
-    "ac": -6,
+    "ac": -7,
     "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 9,
+    "gold": 39,
     "strength": 18,
     "strength_display": "18/03",
     "dexterity": 12,
@@ -184,8 +184,8 @@
       "identity": "+0 riding gloves",
       "buc": "uncursed",
       "quantity": 1,
-      "wear": "carried",
-      "notes": "UC altar T6462, worn T6481 exact +0 appearance and AC−5→−6, no attribute change, identity unresolved (price50, possible fumbling/dexterity). Removed T6482, AC−5, do not wear for risky travel until identified."
+      "wear": "worn",
+      "notes": "UC altar T6462, worn T6481 exact +0 appearance and AC−5→−6, no attribute change, identity unresolved (price50, possible fumbling/dexterity). Removed T6482, AC−5, do not wear for risky travel until identified. T9650 worn while alone full HP on D3 AC−6→−7, no fumble or attribute change through T9669. Source do_wear.c fumbling onset rnd20; continue safe monitored movement, remove immediately on fumble; exact identity unresolved."
     },
     {
       "letter": "v",
@@ -700,7 +700,8 @@
     "D6 T9296 native down exact x72,4 (CP2995 x71 erroneous; live parser corrected), route via71,4→70,5→69,5→68,7→69,15→68,16→64,16 (burned Elbereth still exact T9309), 60,15→56,15→53,12→43,12→42,11→41,10→30,9→29,8→28,9→25,11→24,13→22,16→16,18→15,19 up. No enemies, full HP recovered T9320, ascent D5 x3,16 T9346.",
     "D5 new northern bypass: at40,3 lateral dig k successfully opened ordinary wall40,2 T9428; x41,2 wall opened T9433; x42,2 stone dug into # T9436; x43,2 dig interrupted T9440, still solid. No shop affected, exact farlook stone/wall. Rat separated behind locked41,4. Three hill orcs appeared in northern room; wand caster used ebony wand, exact 'The wand hits you!' HP69→49 T9443, confirmed striking appearance by source zap.c/muse.c (verify exact). Retreated north40,2, visible orcs37,4 and39,5, caster not determined.",
     "D5 verified new shortcut completed T9507: north room40,3→40,2→41,2→42–49,2 newly dug, south opening49,3 (non-shop wall)→49,4 northeast stair room→54,6 native up. Exact farlook each stone/wall and single-tile dig results; no harm, sword restored T9508. Avoid former locked41,4 and Wererat x42,4, do not assume gone. D4 arrival53,5 T9514 HP63.",
-    "D3 native down x24,6 reached from D4 at T9626. D3 native up x11,5; known SW shop x3-8,y14-18; no monsters visible. D4 rock piercer x6,11, helm prevented falling damage; avoided safely."
+    "D3 native down x24,6 reached from D4 at T9626. D3 native up x11,5; known SW shop x3-8,y14-18; no monsters visible. D4 rock piercer x6,11, helm prevented falling damage; avoided safely.",
+    "D3 T9627–9669: identified gecko avoided. Recovered known blank paper F at7,9 T9644, sold to Annootok for30 T9655 (retained G). Pickaxe staged9,14 and exactly retrieved T9659. No new useful stock or pet. D3 native up actually x10,5 verified ':', ascended D2 x42,16 T9669 full69, AC−7 (controlled UC gloves wear)."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -755,7 +756,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "Search D3 for pet or real BUC/ID opportunity; investigate known SW shop and remaining routes, native up x11,5. Full HP; no visible enemies. D4 rock piercer not killed, harmless to current route.",
+  "next_action": "D2 limited verified route for pet or fresh useful loot; no repeated barren loop or fountain dip without poison defense. Gloves u under reversible monitored trial, 19 turns elapsed since wear; if fumbling remove immediately. If no actual opportunity, return for ordinary progression with safe retreat; avoid known D6 poisoned dart centaur. Inventory gold39 and one blank G; two tripe N.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1969,6 +1970,12 @@
       "observed_at": "2026-12-30T20:04:48.060Z",
       "turn": 9626,
       "summary": "Number_pad option was reset after restore; deliberately set 0 then verified movement. D4 rock piercer dropped, helmet deflected, avoided west. Native ascent D3 x24,6 T9626 HP69/69 AC−6."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T20:09:13.519Z",
+      "turn": 9669,
+      "summary": "F blank paper from D3 sold for30, gold39. UC gloves u worn AC−7, no fumble yet. T pickaxe recovered exact. D2 arrival x42,16 same HP and no threat."
     }
   ],
   "model_metadata": {
