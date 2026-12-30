@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2989,
+  "sequence": 2990,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T18:03:57.502Z",
-  "checkpointed_at": "2026-12-30T18:03:57.502Z",
-  "base_revision": "edfe0ee0bad2344a2e42723f9f8bfd88d824f04e",
+  "observed_at": "2026-12-30T18:06:13.377Z",
+  "checkpointed_at": "2026-12-30T18:06:13.377Z",
+  "base_revision": "8ed7a42d88b967a912438c4e6de4e5ec3b65405f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 10,
-    "turn": 9083,
+    "turn": 9087,
     "x": 35,
     "y": 5
   },
   "stats": {
-    "hp": 66,
+    "hp": 44,
     "hp_max": 69,
     "power": 11,
     "power_max": 11,
@@ -345,7 +345,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "T7866 picked only spiked wand from snake corpse on native up D10 x34,4. Unknown type/charges/BUC. G4 controlled engraving test after safe site. Dropped T7868, large cat picked up at T7870 and again T7880, dropped T7888; recovered T7890. Strong non-cursed evidence, not altar confirmation. Type/charges unknown. T7899 engraving: exact 'The floor is riddled by bullet holes!' only WAN_MAGIC_MISSILE in 3.6.7_Released src/engrave.c. One charge demonstrably expended; remaining unknown. No BUC altar test; pet pickup evidence. Not an escape wand. T8599 zap east from46,17 killed mountain nymph at48,17 after two arrow hits, no hero injury or rebound; second recorded charge spent; remaining unknown, fire only on verified safe line in need. T8859 west beam hit jaguar and killed kobold shaman, T8860 second west beam hit jaguar, full HP unchanged no rebound; total four confirmed charges spent including engraving and nymph kill. Actual remaining unknown/possibly empty, not reliable escape. T9033 fifth charge confirmed hit homunculus, no kill; remaining unknown."
+      "notes": "T7866 picked only spiked wand from snake corpse on native up D10 x34,4. Unknown type/charges/BUC. G4 controlled engraving test after safe site. Dropped T7868, large cat picked up at T7870 and again T7880, dropped T7888; recovered T7890. Strong non-cursed evidence, not altar confirmation. Type/charges unknown. T7899 engraving: exact 'The floor is riddled by bullet holes!' only WAN_MAGIC_MISSILE in 3.6.7_Released src/engrave.c. One charge demonstrably expended; remaining unknown. No BUC altar test; pet pickup evidence. Not an escape wand. T8599 zap east from46,17 killed mountain nymph at48,17 after two arrow hits, no hero injury or rebound; second recorded charge spent; remaining unknown, fire only on verified safe line in need. T8859 west beam hit jaguar and killed kobold shaman, T8860 second west beam hit jaguar, full HP unchanged no rebound; total four confirmed charges spent including engraving and nymph kill. Actual remaining unknown/possibly empty, not reliable escape. T9033 fifth charge confirmed hit homunculus, no kill; remaining unknown. T9087 sixth confirmed charge, east magic missile hit centaur AND tame large dog beyond it. Do not zap through or toward tame/peaceful creatures, range may reach 8–13; actual dog alive43,6 after hit."
     },
     {
       "letter": "B",
@@ -708,7 +708,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "Restored exact T9083 in same account after cloud/browser blocker, same version, /M confirms both threats and dog. G2: forest centaur speed18 weapon 1d8+kick1d6 plus weapon, fire ant speed18 bites2d4+2d4 fire (no FR), both AC3 source monst.c. At HP66, dog east, centaur distance2 and ant distance7, do not retreat blindly. Attempt verified dust Elbereth for melee ward with no more than single game action; reassess positions, ranged and HP. If ward fails use verified available defensive alternatives; no uncertain wand activation under threat. If ward exact, use control to separate threats; attacks erode ward. No pursuit of Q until safe.",
+  "next_action": "T9087 HP44 down from66, adjacent forest centaur36,5 injured by magic missile; fire ant32,5 distance3 approaching. Two dust attempts malformed, two sword attacks missed, sixth o charge hit both hostile and dog (friendly fire error; dog alive43,6). G2 re-assess: no east beam with dog near, no blind unknown wands. Consider renewed dust ward because both enemies vulnerable and need defensive action; source supports 1-turn but unreliable, exact readback mandatory. If fails assess immediate tactical alternatives, HP and threat. No west movement into ant. Do not waste further repeated offensive misses.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1814,6 +1814,12 @@
       "observed_at": "2026-12-30T18:03:57.502Z",
       "turn": 9083,
       "summary": "Browser restored original tab; Ensslin login, native r nh367-hdf verified. Restore exact T9083 x35,5 HP66/69, /M forest centaur37,5, dog41,5, fire ant28,6. No move."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T18:06:13.377Z",
+      "turn": 9087,
+      "summary": "Ward attempts T9084/5 ElbeEeth/ElbRreth, centaur double hits, HP55. Two sword misses T9085/6 HP49. o east hit saddled centaur and large dog, centaur kick, HP44, fire ant32,5. Dog alive43,6. No successful ward or kill."
     }
   ],
   "model_metadata": {
