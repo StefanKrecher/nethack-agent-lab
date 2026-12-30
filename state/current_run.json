@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2922,
+  "sequence": 2923,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T12:49:20.874Z",
-  "checkpointed_at": "2026-12-30T12:49:20.874Z",
-  "base_revision": "6c1defcc7a9ae689a866759f05ac174e17021ef2",
+  "observed_at": "2026-12-30T12:50:21.304Z",
+  "checkpointed_at": "2026-12-30T12:50:21.304Z",
+  "base_revision": "fe000aec832326943cf5533dbebd0bb5f4fc7f96",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 3,
     "max_dungeon_level": 8,
-    "turn": 7279,
-    "x": 20,
-    "y": 13
+    "turn": 7297,
+    "x": 24,
+    "y": 6
   },
   "stats": {
     "hp": 56,
@@ -477,7 +477,8 @@
     "T7165 D6: remaining known killer bee killed by tame kitten (exact message), kitten x72,17, peaceful gnome x72,15, hero x69,11 HP56/56. Dagger lies x71,16. Route west now accessible. Exact dust wards x75,9; x75,10; x75,12; x73,13, susceptibility to erosion. No assumption that every future threat on level is gone.",
     "T7259 hero reached D6 up12,14 HP56/56; exact staircase dust Elbereth T7251–7258. T7231 killed sewer rat. Plains centaur identified /M, speed18, weapon1d6+kick1d6 (3.6.7 monst.c); actual rusted orcish dagger and darts. Resolved adjacent attack T7238 with no damage and verified dust ward T7239 then diagonal23,14→22,13 bypassed rust trap. Centaur followed, hit tame kitten with dart T7248. Current x16,13 centaur, tame kitten x16,15; separate untamed kitten x11,13 at T7256 last seen x10,12 T7257, not visible now. Don't confuse f glyphs.",
     "T7266 arrived D5 down stair x32,12 (verified : exact), HP full, tame kitten not on arrival. Visible G x38,16 exact peaceful gnome, I x75,5/x74,6 exact remembered unseen creatures, far east avoid. Known up x27,16. T7267 restored sword from bow.",
-    "T7268 D5 G disappeared out of sight (3.6.7 teleport.c mlevel_tele_trap message: migrated off level), avoided trap at x38,17. D5 known exact up x26,16 (not27), no enemies near, I markers distant unchanged. T7279 arrived Dungeons of Doom D4 Mines down20,13, full HP, no monsters visible. D4 known main up3,10, ordinary down53,5."
+    "T7268 D5 G disappeared out of sight (3.6.7 teleport.c mlevel_tele_trap message: migrated off level), avoided trap at x38,17. D5 known exact up x26,16 (not27), no enemies near, I markers distant unchanged. T7279 arrived Dungeons of Doom D4 Mines down20,13, full HP, no monsters visible. D4 known main up3,10, ordinary down53,5.",
+    "T7280–96 D4 verified safe known west route x20,13→16,10→13,10→10,11→3,10. T7297 D3 x24,6, full HP, no monsters visible. Annootok general store visible southwest x3–7 y14–17, known entrance x8,16 via corridor x9,15. Current shop stock must be reobserved."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -529,7 +530,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "T7279 D4 Dungeons of Doom x20,13 (Mines staircase), sword wielded, HP56/56 normal hunger no reserve food, $202. No visible hostiles. Prioritize resources through known D3 general shop (food, identification, possible amulet; don't buy unidentified blindly; price ID and BUC, inspect actual stock; stage pickaxe only if shop requires). Known route west via x16,10→13,10→11,10→10,11→9,11→3,10 up to D3. Verify current map and each encounter. Do not return to Mines D6 poison dart threat. No deeper optional than readiness allows.",
+  "next_action": "T7297 D3 ordinary branch x24,6, HP56/56, XL6/607, AC−5, gold202, normal hunger, no reserve food. Visit known Annootok store to check affordable food, identify scrolls, possible amulet; price tests only with actual current stock and no blind use, stage pickaxe x9,15 only if necessary, don't repeat risky cursed purchase. Known path x23,7→22,8→21,9→20,9→19,8→16,8→15,7→14,6→10,6→9,5→7,5→9,16; verify actual route/status. No pet on current levels. Need obtain food, PR, independent escape, MR/reflection.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1227,6 +1228,12 @@
       "observed_at": "2026-12-30T12:49:20.874Z",
       "turn": 7279,
       "summary": "T7268 D5 gnome suddenly disappears; 3.6.7 teleport.c exact text mlevel_tele_trap migrates monster away. Avoided trap region. T7278 exact up staircase x26,16; T7279 D4 arrival x20,13 on Mines branch entrance, full HP, no visible monsters. Main branch return achieved."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T12:50:21.304Z",
+      "turn": 7297,
+      "summary": "D4 known west corridor traversed in 17 safe steps with full HP and no monsters; : exact up3,10 T7296. Ascended same D3 x24,6 T7297, no seen monsters. $202, normal hunger, unencumbered."
     }
   ],
   "model_metadata": {
