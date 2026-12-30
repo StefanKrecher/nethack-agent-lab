@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3045,
+  "sequence": 3046,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-30T22:22:02.320Z",
-  "checkpointed_at": "2026-12-30T22:22:02.320Z",
-  "base_revision": "136c4ad4729245f78ca379965db563b0debb4350",
+  "status": "paused",
+  "observed_at": "2026-12-30T22:25:29.110Z",
+  "checkpointed_at": "2026-12-30T22:25:29.110Z",
+  "base_revision": "b1640025b3b9c9bbc2780b65a44ffccc54a75c76",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 12,
-    "turn": 10457,
-    "x": 15,
-    "y": 9
+    "turn": 10474,
+    "x": 3,
+    "y": 6
   },
   "stats": {
-    "hp": 78,
+    "hp": 77,
     "hp_max": 78,
     "power": 13,
     "power_max": 13,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 9,
     "charisma": 11,
-    "experience_points": 1433
+    "experience_points": 1563
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
@@ -441,7 +441,7 @@
       "quantity": 1,
       "buc": "noncursed",
       "wear": "carried",
-      "notes": "Bought233z T8654. Source objects.c base175 fire/cold/sleep/lightning; price233 with 4/3 markup, fire already identified different appearance, candidates cold/sleep/lightning. Identity/charges/BUC unverified. No blind zap; safe BUC then engraving test. T9074 dropped isolated clean D9 tile40,6. Dog normal step onto tile T9075, left T9076 with slash visible on floor; strong source dogmove.c noncursed evidence; not formal BUC. T9076/77 wand disappeared while dog adjacent, ':' no objects, likely picked up by dog but no exact pickup message. NOT currently carried by hero; dog last41,5, recover only when safe, no death or definite possession assumed. T9987 exact 'The large dog drops a marble wand.' T9988 marble at30,5, exact pickup Q T9989. Prior actual pet normal step T9074–76 and held/dropped now, strong noncurse evidence (not formal altar BUC). Class175 prior price, cold/sleep/lightning possibilities, exact type/charges unknown. T10032 controlled engraving with Q, exact 'A few ice cubes drop from the wand.' Source 3.6.7_Released engrave.c WAN_COLD unique effect, confirms identity. One confirmed hero charge spent; remaining unknown. No injury, dust Elbereth exact afterward. Strong noncurse pet evidence, not altar-confirmed. Useful offensive/control ranged, avoid pet/peaceful beam intersections and rebounding. Exact cold not lightning/sleep. T10043 and T10044 two clear west cold rays from55,6 hit and killed owlbear47,6, no pet intercept, no damage; 3 total known charges incl engraving, remaining unknown."
+      "notes": "Bought233z T8654. Source objects.c base175 fire/cold/sleep/lightning; price233 with 4/3 markup, fire already identified different appearance, candidates cold/sleep/lightning. Identity/charges/BUC unverified. No blind zap; safe BUC then engraving test. T9074 dropped isolated clean D9 tile40,6. Dog normal step onto tile T9075, left T9076 with slash visible on floor; strong source dogmove.c noncursed evidence; not formal BUC. T9076/77 wand disappeared while dog adjacent, ':' no objects, likely picked up by dog but no exact pickup message. NOT currently carried by hero; dog last41,5, recover only when safe, no death or definite possession assumed. T9987 exact 'The large dog drops a marble wand.' T9988 marble at30,5, exact pickup Q T9989. Prior actual pet normal step T9074–76 and held/dropped now, strong noncurse evidence (not formal altar BUC). Class175 prior price, cold/sleep/lightning possibilities, exact type/charges unknown. T10032 controlled engraving with Q, exact 'A few ice cubes drop from the wand.' Source 3.6.7_Released engrave.c WAN_COLD unique effect, confirms identity. One confirmed hero charge spent; remaining unknown. No injury, dust Elbereth exact afterward. Strong noncurse pet evidence, not altar-confirmed. Useful offensive/control ranged, avoid pet/peaceful beam intersections and rebounding. Exact cold not lightning/sleep. T10043 and T10044 two clear west cold rays from55,6 hit and killed owlbear47,6, no pet intercept, no damage; 3 total known charges incl engraving, remaining unknown. T10466–10467 two controlled cold bolts south from D12 x5,7 in confirmed clear x5 line, both pets off-line. First hit Grey-elf, elf-lord, Grey-elf; second killed front Grey-elf and elf-lord. Total five known charges spent; remaining unknown. No pet or self hit; HP76 after initial dagger, later 77. No Elbereth reliance versus S_HUMAN (monmove.c onscary excludes humans AND elves)."
     },
     {
       "letter": "R",
@@ -565,6 +565,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Found D12 5,16; initial pickup would burden so canceled. Dropped redundant iron shoes; acquired K T10408 unencumbered. Isolated drop T10409 no actual pet step within bounded wait, recovered exact T10414. Identity/BUC unknown; no blind use."
+    },
+    {
+      "letter": "L",
+      "identity": "elven arrows",
+      "quantity": 3,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Selected three elven arrows only from D12 Grey-elf loot5,8 T10469, left cursed elven bow and short sword. No burden."
     }
   ],
   "identified_items": [
@@ -766,7 +774,8 @@
     "D11 dig east42..47,14 reached natural corridor47,13; route47,14→47,11→46,11→46,9→45,9→45,8→44,8→44,5. Search T10298 found hidden locked door43,5, untrap no trap, key success T10301, open T10302. Lizard (speed6, single 1d6 physical) approached doorway; single sword blows kill T10307, only 1 HP lost, corpse picked up, full health T10310. Down staircase x40,9 in lit ordinary room x33..42 y5..10. West exit32,5→32,8→31,8→31,9→29,9→29,10→fountain room x25..27,y8..11. Fountain26,11 no dipping without PR/escape. 41 gold collected26,9; dug west secret door24,10 T10330, exact traversal x23,10 T10333 joins known west route. Thus much shorter return from down room via fountain to native up x12,15. D11 natural southeast passage from48,14→48,15 (cat seen49,16) unexamined.",
     "D11 southeast x48,15 revealed leprechaun hall (four verified via /M x52,17;52,18;53,18;54,18). Source leprechaun speed15 1d2 gold theft/teleport, avoid optional fight; backed off T10359. D11 room down40,9 exact ':' staircase down at T10381. Whistle + bounded waits reunited both pets exact /M cat39,9 and dog41,9. Return route through room west exit32,5→fountain shortcut24,10→19,10→up12,15. D12 may be optional random Big Room (3.6.7 dungeon.def D10–12 40%); arrival must be inspected without movement before proceeding; if high-risk/special conditions return native stair immediately when possible.",
     "D12 native arrival T10382 x9,16, ':' confirms up. Ordinary lit room x5..13 y15..17, north doorway8,14, east open-looking passage14,16. Potion5,16, wand12,17, gold13,17 visible. No hostile. /M both pets dog9,15 and cat8,16. Return D11 down40,9, shorter western route previously verified.",
-    "D12 up room gold61→198; wand F and potion K collected, shoes stash8,15. North route9,16→8,15→8,14→8,12→6,12→6,10→5,10→5,9 OPEN vertical door (farlook, not wall; no dig), lit room x3..7 y6..8. Acid blob passive acid speed3; killed five shots no melee, three recovered, sword restored. East door8,8 untrap no trap, opened; route8,8→12,8→12,9→15,9. Boulder16,9 broken with pickaxe T10447, 60 rocks; rust monster R13,9 appeared between dog12,9 and cat14,9, speed18 rust active/passive zero direct damage. Let pets engage, no own contact, rust disappeared T10451 without exact death confirmation. Ogre O18,9 appeared adjacent at17,9, source speed10 one 2d5 weapon + weapon damage; retreat west to cat, swapped safely T10454, ogre backed east to19,9 last visible T10457. Hero x15,9, cat16,9, dog14,9, all HP78, no deliberate pursuit."
+    "D12 up room gold61→198; wand F and potion K collected, shoes stash8,15. North route9,16→8,15→8,14→8,12→6,12→6,10→5,10→5,9 OPEN vertical door (farlook, not wall; no dig), lit room x3..7 y6..8. Acid blob passive acid speed3; killed five shots no melee, three recovered, sword restored. East door8,8 untrap no trap, opened; route8,8→12,8→12,9→15,9. Boulder16,9 broken with pickaxe T10447, 60 rocks; rust monster R13,9 appeared between dog12,9 and cat14,9, speed18 rust active/passive zero direct damage. Let pets engage, no own contact, rust disappeared T10451 without exact death confirmation. Ogre O18,9 appeared adjacent at17,9, source speed10 one 2d5 weapon + weapon damage; retreat west to cat, swapped safely T10454, ogre backed east to19,9 last visible T10457. Hero x15,9, cat16,9, dog14,9, all HP78, no deliberate pursuit.",
+    "D12 avoided ogre east, withdrew to x6,7 lit room. Two then three elves appeared south; Grey-elf speed12 one 2d4 weapon, elf-lord speed12 two 2d4 + weapons. At x5,7 took 2HP dagger, first cold ray hit all three aligned x5,8/9/10; both pets off-line, second killed Grey-elf and elf-lord T10467. Last two Grey-elves visible x6,12 and7,12 exact /M T10474; no line from NW room x3,6; cat5,6 dog5,9 (dog ate fresh elf-lord corpse, no SR acquired by hero). Loot x5,8 cursed bow/short sword, x5,9 elven broadsword, no blind wear. Native save T10474 x3,6 outside attack line; same launcher Ensslin r nh367-hdf."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -821,7 +830,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D12 T10457 x15,9 sword ready, full78, both pets, ogre last19,9 moving away from pets; rust gone unconfirmed. G2 avoid chasing unknown east; retreat toward known west room and examine alternative east exit from native up room. F unknown noncurse, K unknown, no PR/MR/independent escape; focus meaningful ID/food/resources. If ogre follows use pets, known retreat and ranged only safe line, no blind melee. Native up9,16 known.",
+  "next_action": "Native save exact T10474 D12 x3,6 77/78 Pw13 AC−4 MC3 XL8 XP1563 $198 normal unencumbered. Sword equipped. Native r verified. G0 /M on restore: multiple @, confirm hero3,6 explicitly; two hostile Grey-elves last x6,12 and7,12, cat5,6 dog5,9 (eating elf corpse); no direct attack line. Do not rely Elbereth versus S_HUMAN. Keep cover and use pets; don't zap through dog/cat; Q cold five spent residual unknown, no guessed kill/charge. If escaping west room via south door blocked, use cleared east corridor only after assessing old ogre x19,9. Need defeat/avoid remaining elves before returning native up or exploring alternative east passage from start. Potion K unknown, wand F strong noncurse but unknown, new L3 arrows, m7 quivered. No PR/MR/independent escape; reflection and C2 antistoning. Native up9,16 known. Restore then verify exact status and safe tactics.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2263,6 +2272,12 @@
       "observed_at": "2026-12-30T22:22:02.320Z",
       "turn": 10457,
       "summary": "F strong noncurse pet test; K acquired without encumbrance after stashing shoes; I verified m7. Acid blob killed ranged without damage, boulder broken safely, rust monster and ogre managed by pets and controlled retreat without HP loss. Ogre alive last x19,9."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T22:25:29.110Z",
+      "turn": 10474,
+      "summary": "Grey-elf group blocked west return; two controlled Q cold bolts killed Grey-elf and elf-lord while pets safe. Took only 2HP dagger, 77/78 at save. One additional Grey-elf emerged; /M confirms two living Grey-elves x6,12/7,12 and both tame pets. Safe NW room corner outside enemy line; native save confirmed same EU account with r nh367-hdf."
     }
   ],
   "model_metadata": {
