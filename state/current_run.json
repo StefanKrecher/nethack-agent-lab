@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3057,
+  "sequence": 3058,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T23:30:22.170Z",
-  "checkpointed_at": "2026-12-30T23:30:22.170Z",
-  "base_revision": "655a47238c2a6326b4e5bfd45b529683d449055c",
+  "observed_at": "2026-12-30T23:35:20.276Z",
+  "checkpointed_at": "2026-12-30T23:35:20.276Z",
+  "base_revision": "e59f04eb6417ccb987146d5b2cdf09c5e9ab30a3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 13,
-    "turn": 10908,
-    "x": 58,
-    "y": 16
+    "turn": 10978,
+    "x": 71,
+    "y": 5
   },
   "stats": {
-    "hp": 73,
+    "hp": 78,
     "hp_max": 78,
     "power": 13,
     "power_max": 13,
@@ -390,10 +390,10 @@
     {
       "letter": "M",
       "identity": "wand of magic missile (spiked; same appearance as behavior-confirmed o)",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "T8420 D8 large box. Appearance same as o, thus source-confirmed per randomized run identity, charges/BUC unknown. Seek pet/altar BUC, not independent escape. T9933 first confirmed charge on clear east line hit fire ant x23,5, no kill or HP loss. Direct zap backfire d6 (not engraving); BUC/remaining still unknown. T9955 east zap at distance9 no hit message (charge used); next at8 hit, T9956 at7 hit, at6 final kill, XL8. Five total confirmed selections with direction, one fire-ant hit + four centaur zaps (one no hit), residual unknown. No pet in line. T10581 attempted sixth direct zap at cobra returned exact Nothing happens before direction prompt; likely exhausted, do not rely/repeat."
+      "notes": "T8420 D8 large box. Appearance same as o, thus source-confirmed per randomized run identity, charges/BUC unknown. Seek pet/altar BUC, not independent escape. T9933 first confirmed charge on clear east line hit fire ant x23,5, no kill or HP loss. Direct zap backfire d6 (not engraving); BUC/remaining still unknown. T9955 east zap at distance9 no hit message (charge used); next at8 hit, T9956 at7 hit, at6 final kill, XL8. Five total confirmed selections with direction, one fire-ant hit + four centaur zaps (one no hit), residual unknown. No pet in line. T10581 attempted sixth direct zap at cobra returned exact Nothing happens before direction prompt; likely exhausted, do not rely/repeat.; T10952 exact drop at D13 x71,6 to avoid burden and acquire scroll; confirmed spent, not carried."
     },
     {
       "letter": "d",
@@ -589,6 +589,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "D12 x26,16 obtained T10524 unencumbered. Unknown; no blind use."
+    },
+    {
+      "letter": "c",
+      "identity": "scroll labeled ETAOIN SHRDLU (enchant weapon, behavior-confirmed identity)",
+      "buc": "noncursed",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "T10954 acquired after dropping spent M; isolated drop x71,5; dog normal steps and exact T10958 picks up ETAOIN; exact T10977 drops, hero reacquired T10978. 3.6.7 dogmove.c dog_invent requires !obj->cursed before pickup, so B/U. Identity based on earlier same label cursed scroll black glow +1→+0; source read.c confirms noncursed ordinary +1, blessed +1–3 at spe0, no overenchant risk at +0."
     }
   ],
   "identified_items": [
@@ -800,7 +808,8 @@
     "D13 native arrival T10762 x39,14 ordinary lit room x36..44 y14..17, closed west doors35,14 and35,17, east door45,15; ':' native up x39,14. /M only tame large dog39,15 and hero; no hostile, no health/status change. D12 mumak left behind, no death confirmed except cat. Seek resources on ordinary level; continue controlled doors and avoid unnecessary risk.",
     "D13 from native up39,14 ordinary start room west door35,14 opened after check, corridor to29,14 and west door28,14; room x23..27 y12..15, native down23,15 confirmed with leather armor (inferior, left on floor). West exit22,13 leads21,13 corridor unexplored. Dog lagged, whistle within radius, returned to room and verified leash P noncurse + actual detach/reattach. Elf zombie speed6 1d7 physical killed three single attacks no damage; long sword skill expert now. e glyph x33,14 last visible, identity not yet verified (suspected floating eye, do not melee). Dog24,15, hero24,14, no adjacent threat, full HP.",
     "D13 west loop: x17,13→17,14→12,14→room x6–11 y14–18, gold45 to $335 and dog ate two eggs. Freezing sphere identified /M, explosion on dog attacking T10820 exact 'You seem unaffected by it', cold resistance; dog alive. T10818 normal leash tug/growl, avoid deliberate tugs. Northwest room x11–25 y4–6 with peaceful gnome, south door19,7 unexamined; east via26,4→26,6→31,6→31,7→35,7→35,8→37,8→37,10→39,10→39,12→37,12→37,13→37,14 known start room. Boulder28,7 avoided; branch29,8 remains. D13 native up39,14/down23,15. East door45,15 opened T10866; east network via46,15→46,11→47,11→47,9→54,9→54,13→54,15→55,16→58,16→58,17→room x59–66,y17–19 with fountain65,18, no dip/loot; north exit61,16→61,15 dead end one search. Unexamined branches54,8,47,10 vicinity and western spurs, more eastern routes may require bounded search. Avoid boulder48,11.",
-    "T10903 Y at55,16 exact /M yeti; source 3.6.7 monst.c level5 speed15 AC6 1d6+1d6+1d4 physical only (no poison/grab). Controlled chokepoint, pet intervened then swap T10904 to protect dog, HP78→72; two checked expert sword hits + dog bite killed T10906, XP1580→1620, dog ate fresh corpse. No new threats, HP73/78, native S/y save T10908 exact launcher 'Logged in as: Ensslin' r [nh367-hdf]. Dog alive leash attached, last56,16 (eating)."
+    "T10903 Y at55,16 exact /M yeti; source 3.6.7 monst.c level5 speed15 AC6 1d6+1d6+1d4 physical only (no poison/grab). Controlled chokepoint, pet intervened then swap T10904 to protect dog, HP78→72; two checked expert sword hits + dog bite killed T10906, XP1580→1620, dog ate fresh corpse. No new threats, HP73/78, native S/y save T10908 exact launcher 'Logged in as: Ensslin' r [nh367-hdf]. Dog alive leash attached, last56,16 (eating).",
+    "D13 T10910 tin opener at56,16 (dog swap exposed), pickup burden prompt declined. Dog eating yeti until ~10928; regained HP fully T10930. North branch54,8→54,7→54,6→east63,6 into lit NE room64–71 y4–9, closed west door63,4, no hostile. Found ETAOIN at71,5. Dropped spent M at71,6, recovered scroll with dog BUC exact pickup/drop. Dog71,6 leashed."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -855,7 +864,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "T10908 restored exact. Dog56,16 attached per prior checkpoint; verify nearby/no new threat, west return when dog finished corpse. Seek unexamined routes/ID/PR/escape. Heal full before danger. No unnecessary fountain or D14 advancement.",
+  "next_action": "G4/G6 PASS for reading c ETAOIN: source read.c SCR_ENCHANT_WEAPON noncursed gives +1 (blessed rnd3 at +0); actual same appearance earlier black glow +1→0, no confusion or other status, equipped +0 sword, dog BUC exact pickup/drop, full HP78 in empty NE room. Check wielded item and exact c in inventory, read once, verify glow and sword enchantment in I, otherwise stop. Then explore west door63,4 and remaining D13 route for capability resources; avoid fountain before PR.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2369,6 +2378,12 @@
       "observed_at": "2026-12-30T23:30:22.170Z",
       "turn": 10908,
       "summary": "Same Hardfought EU account launcher r nh367-hdf; restore exact Version 3.6.7-1 and Val-Dwa-Law welcome, T10908 x58,16 HP73/78 AC−4 XL8/1620 $335; dog56,16 no hostile. number_pad reset 1=on, selected 0=off with no game turn."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T23:35:20.276Z",
+      "turn": 10978,
+      "summary": "HP restored 78; reached NE room, exact scroll ETAOIN found. M spent dropped at71,6. Dog picked up ETAOIN T10958, dropped T10977, hero c exact T10978. Noncurse proven by version-source dog_invent. G4/G6 recorded for planned +0 sword enchantment, no hostile."
     }
   ],
   "model_metadata": {
