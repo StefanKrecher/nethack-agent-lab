@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2860,
+  "sequence": 2861,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T07:26:12.604Z",
-  "checkpointed_at": "2026-12-30T07:26:12.604Z",
-  "base_revision": "e437cd1192c857ae8919f5f7e40b2c291db0ac46",
+  "observed_at": "2026-12-30T07:31:35.017Z",
+  "checkpointed_at": "2026-12-30T07:31:35.017Z",
+  "base_revision": "eeaf1558ddb73d9a876a3276c4ed5efeecefa86e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 7,
-    "turn": 4353,
+    "turn": 4366,
     "x": 26,
     "y": 8
   },
@@ -29,7 +29,7 @@
     "hp_max": 46,
     "power": 9,
     "power_max": 9,
-    "ac": 3,
+    "ac": 0,
     "xl": 5,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -45,7 +45,8 @@
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
-    "Tame pony (source 3.6.7 monst.c domestic herbivore, speed16, kick1d6/bite1d2), tamed T3691 with UC carrot g consumed, exact /M T3691/T3715/T3716. Adjacent x33,12 upon D5 arrival. Protect pet by tracking sight and avoiding groups/spellcasters/traps; pet can attack peaceful monsters and die. No leash/saddle."
+    "Tame pony (source 3.6.7 monst.c domestic herbivore, speed16, kick1d6/bite1d2), tamed T3691 with UC carrot g consumed, exact /M T3691/T3715/T3716. Adjacent x33,12 upon D5 arrival. Protect pet by tracking sight and avoiding groups/spellcasters/traps; pet can attack peaceful monsters and die. No leash/saddle.",
+    "Body armor +0 ring mail worn T4365 AC3→0, noncursed established by direct isolated visible pet step without reluctance T4355/source dogmove.c; exact enchantment +0 i T4366. UC +0 dwarvish cloak reworn."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -212,11 +213,11 @@
     },
     {
       "letter": "w",
-      "identity": "ring mail",
+      "identity": "+0 ring mail",
       "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried",
-      "notes": "Prior stash at ordinary D5 x26,8 T2659. Retrieved T4339; isolated drop T4345; pony moved from26,9 to25,7 T4346 without displayed reluctance but exact intermediate tile unobserved, subsequent waits did not produce confirmed pickup. Noncursed hypothesis only; do not wear without stronger safe test or altar. Retrieved again T4353; no encumbrance. New orthogonal bypass25,8 created with pickaxe T4343."
+      "buc": "noncursed",
+      "wear": "worn",
+      "notes": "Prior stash at ordinary D5 x26,8 T2659. Retrieved T4339; isolated drop T4345; pony moved from26,9 to25,7 T4346 without displayed reluctance but exact intermediate tile unobserved, subsequent waits did not produce confirmed pickup. Noncursed hypothesis only; do not wear without stronger safe test or altar. Retrieved again T4353; no encumbrance. New orthogonal bypass25,8 created with pickaxe T4343. Exact isolated test T4354 drop, T4355 visible tame pony directly stepped onto ring mail26,8 no reluctance, no food pile; T4356 left and item visible again. Source 3.6.7 dogmove.c L1018–1033/L1137–1147 prints reluctance on visible cursed item with no food exception, strong noncursed evidence; blessed vs uncursed not formally identified. Retrieved T4359. UC cloak removed T4360, ring mail worn T4365 AC3→0, cloak reworn T4366, exact i +0 ring mail (being worn)."
     }
   ],
   "identified_items": [
@@ -302,7 +303,7 @@
     "Dust Elbereth is conditional; exact ground readback and flee observed T2646, no durable ward. Two ants west; corridor exit27,15 east, known D5 route to up54,6. South door6,14 locked. No known healing or teleport consumables."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "Resume Attempt27 D5 ordinary x26,8 T4353 full46 HP Pw9 AC3 XP5/165 Dx12 $107, pony x25,8 adjacent. Two giant ants eliminated by pony T4275/T4318, west room route open. Ring mail w recovered, BUC unknown despite weak pet passage evidence; seek isolated actual puppy pickup/normal step or altar, no blind wear. New orthogonal shortcut25,8→25,7 bypasses heavy diagonal so retreat possible with ring mail. Continue safe known corridor south from26,8→26,13→27,13→28,14→27,15, west through room toward6,14 locked unexplored door/shop (actual D5 shop sound T4300; avoid loadstone26,16 and old glob10,9). Seek food (only molds2 pancake tripe2) and PR/armor/identified healing/escape. No fountain yet due poison gate. Threats monitor live; keep pet close and preserve safe up54,6 route. No blind digging/wear.",
+  "next_action": "D5 ordinary x26,8 T4366 HP46/46 AC0 XL5/165. Ring mail +0 now worn after source-backed isolated direct pet test, cloak reworn; normal hunger/unencumbered. Reestablish tame pony sight then use safe known south corridor to27,15, west toward unexplored locked door6,14 (D5 tended shop globally confirmed), avoid loadstone26,16 and old glob10,9. Seek food, poison resistance, healing/escape; no fountain until G2/G6 pass. New orthogonal bypass25,8 provides retreat with armor.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -628,6 +629,12 @@
       "observed_at": "2026-12-30T07:26:12.604Z",
       "turn": 4353,
       "summary": "T4230 newt killed ranged XP165, all projectiles recovered. Two exact giant ants T4249, first killed by pony T4275, second T4318 confirmed. Hero full46 all along. T4339 ring mail recovered, orthogonal bypass25,8 excavated T4343, sword re-wield T4344, isolated BUC test inconclusive; w recovered T4353. D5 x26,8 HP46/46 Pw9 AC3 XL5/165 Dx12 gold107 normal hunger/unencumbered; pony visible x25,8 adjacent. Native save S/y verified EU launcher Logged in as Ensslin and r Resume last save [nh367-hdf]."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T07:31:35.017Z",
+      "turn": 4366,
+      "summary": "Native same account/version restore T4353 verified; number_pad reset off. T4355 visible tame pony directly at isolated ring mail26,8 from26,9 without reluctance, T4356 item visible after moved. Source dogmove.c confirms relevant exact behavior. Recovered T4359; cloak removed T4360, ring mail donned T4365 AC0, cloak reworn T4366, exact i +0 ring mail worn. No injury, full46HP. Live active."
     }
   ],
   "model_metadata": {
