@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3059,
+  "sequence": 3060,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T23:36:23.096Z",
-  "checkpointed_at": "2026-12-30T23:36:23.096Z",
-  "base_revision": "b9f8d70fd958d26dfd5292b77dca2f5561d58113",
+  "observed_at": "2026-12-30T23:39:17.159Z",
+  "checkpointed_at": "2026-12-30T23:39:17.159Z",
+  "base_revision": "525586a60ea89044fe5091f0001386a482799732",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,23 +20,23 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 13,
-    "turn": 10979,
-    "x": 71,
-    "y": 5
+    "turn": 11004,
+    "x": 50,
+    "y": 6
   },
   "stats": {
-    "hp": 78,
+    "hp": 74,
     "hp_max": 78,
     "power": 13,
     "power_max": 13,
     "ac": -4,
     "xl": 8,
     "hunger": "normal",
-    "encumbrance": "unencumbered",
+    "encumbrance": "burdened",
     "gold": 335,
     "strength": 18,
     "strength_display": "18/03",
-    "dexterity": 12,
+    "dexterity": 11,
     "constitution": 18,
     "intelligence": 7,
     "wisdom": 9,
@@ -65,7 +65,9 @@
     "T7644 direct 'Welcome to experience level 7. You feel quick!' Valkyrie level7 intrinsic speed (NetHack 3.6.7 attrib.c); improves movement economy, not very fast or poison immunity. HP max56→69, Pw max10→11. Exact adjacent tame large cat x59,15."
   ],
   "hypotheses": [],
-  "status_effects": [],
+  "status_effects": [
+    "temporary wounded leg after bear trap (source trap.c duration10–19 turns, current remaining unknown)"
+  ],
   "inventory": [
     {
       "letter": "a",
@@ -810,7 +812,8 @@
     "D13 from native up39,14 ordinary start room west door35,14 opened after check, corridor to29,14 and west door28,14; room x23..27 y12..15, native down23,15 confirmed with leather armor (inferior, left on floor). West exit22,13 leads21,13 corridor unexplored. Dog lagged, whistle within radius, returned to room and verified leash P noncurse + actual detach/reattach. Elf zombie speed6 1d7 physical killed three single attacks no damage; long sword skill expert now. e glyph x33,14 last visible, identity not yet verified (suspected floating eye, do not melee). Dog24,15, hero24,14, no adjacent threat, full HP.",
     "D13 west loop: x17,13→17,14→12,14→room x6–11 y14–18, gold45 to $335 and dog ate two eggs. Freezing sphere identified /M, explosion on dog attacking T10820 exact 'You seem unaffected by it', cold resistance; dog alive. T10818 normal leash tug/growl, avoid deliberate tugs. Northwest room x11–25 y4–6 with peaceful gnome, south door19,7 unexamined; east via26,4→26,6→31,6→31,7→35,7→35,8→37,8→37,10→39,10→39,12→37,12→37,13→37,14 known start room. Boulder28,7 avoided; branch29,8 remains. D13 native up39,14/down23,15. East door45,15 opened T10866; east network via46,15→46,11→47,11→47,9→54,9→54,13→54,15→55,16→58,16→58,17→room x59–66,y17–19 with fountain65,18, no dip/loot; north exit61,16→61,15 dead end one search. Unexamined branches54,8,47,10 vicinity and western spurs, more eastern routes may require bounded search. Avoid boulder48,11.",
     "T10903 Y at55,16 exact /M yeti; source 3.6.7 monst.c level5 speed15 AC6 1d6+1d6+1d4 physical only (no poison/grab). Controlled chokepoint, pet intervened then swap T10904 to protect dog, HP78→72; two checked expert sword hits + dog bite killed T10906, XP1580→1620, dog ate fresh corpse. No new threats, HP73/78, native S/y save T10908 exact launcher 'Logged in as: Ensslin' r [nh367-hdf]. Dog alive leash attached, last56,16 (eating).",
-    "D13 T10910 tin opener at56,16 (dog swap exposed), pickup burden prompt declined. Dog eating yeti until ~10928; regained HP fully T10930. North branch54,8→54,7→54,6→east63,6 into lit NE room64–71 y4–9, closed west door63,4, no hostile. Found ETAOIN at71,5. Dropped spent M at71,6, recovered scroll with dog BUC exact pickup/drop. Dog71,6 leashed."
+    "D13 T10910 tin opener at56,16 (dog swap exposed), pickup burden prompt declined. Dog eating yeti until ~10928; regained HP fully T10930. North branch54,8→54,7→54,6→east63,6 into lit NE room64–71 y4–9, closed west door63,4, no hostile. Found ETAOIN at71,5. Dropped spent M at71,6, recovered scroll with dog BUC exact pickup/drop. Dog71,6 leashed.",
+    "D13 NE route from x63,4 to62,4→60,4→60,5→54,5. Door53,5 opened after actual trap check. West room small x~49–52 y5–7, other door53,7 still closed. Hidden BEAR TRAP at51,5 triggered T10999, HP78→73 Dx12→11 burdened. Diagonal SW b attempts each observed, 'You finally wriggle free' T11003, moved off to50,6 T11004 HP74, dog49,6 alive. ^ now explicit at51,5. Avoid both dog and hero stepping there, safe bypass via52,6/50,6 if verified. No hostile. Dog whined once (cause uncertain), no injury confirmed."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -865,7 +868,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D13 T10979 x71,5 HP78/78 AC−4 MC3 XL8 XP1620 $335 +3 long sword Expert. Dog70,5 leashed, no hostile. Proceed west door63,4 under controlled observation. Need PR/MR/known healing/escape; no fountain until PR or alternative plan, no blind consumption. Spent M stashed71,6; leave.",
+  "next_action": "T11004 x50,6 HP74/78 Dx11 temporary wounded leg burdened, no hostile, dog49,6 leashed. G5 recover on observed safe floor until leg fully heals and status unencumbered (trap.c 10–19 initial turns), verify actual map/dog each action. Never step/trap-disarm51,5. Then inspect small room and alternate door53,7 with careful approaches. No fountain/next depth until prepared.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2391,6 +2394,12 @@
       "observed_at": "2026-12-30T23:36:23.096Z",
       "turn": 10979,
       "summary": "G4/G6 verified c exact inventory and wielded +0 sword; read c single action 'Your long sword glows blue for a while'; i exact +3 long sword weapon in hand, z cured identity cursed scroll of enchant weapon. Full HP, no status change."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T23:39:17.159Z",
+      "turn": 11004,
+      "summary": "Hidden bear trap51,5 triggered T10999 exactly. Controlled diagonal SW attempts successful T11003, moved to50,6 T11004, HP74, burdened from leg wound, dog49,6, no hostile. Mark exact trap and wait safely for recovery."
     }
   ],
   "model_metadata": {
