@@ -1,4 +1,4 @@
-# Current snapshot (2026-12-30 17:27 UTC)
+# Current snapshot (2026-12-30 17:35 UTC; last live observation 17:27 UTC)
 
 - **Attempt 27 alive and exact native save verified**, ordinary Dungeons of Doom D9, NetHack 3.6.7-1 nh367-hdf, Hardfought EU, Val-Dwa-Fem-Law. **x35,5 T9083 HP66/69 Pw11/11 AC−5 MC3 XL7/1073 $27**, normal hunger/unencumbered. Intrinsic speed, cold resistance, blind telepathy. Same account Ensslin launcher r [nh367-hdf]. Autonomous recurrence active.
 - +210 turns since T8873. D5 previous jaguar killed T8879 with two ordinary arrows from clear line after exact ward. Sword restored, fresh non-poison non-domestic corpse eaten T8893, no adverse; two dwarf zombies separately killed and 9 orcish arrows m recovered. D5/D6 safe mapped routes cleared stray enemies with no HP loss.
@@ -9,3 +9,5 @@
 - No confirmed PR/MR/reflection/fire resistance or independent escape. G7 still blocks Sokoban. Priority controlled survival of two current threats, retain pet, recover Q when safe; source engraving after recovered exact and strong noncurse; don't use unverified b/d in danger.
 - **Attempt26 ended T27261 by death ray** from frost giant on D28; max depth29, Medusa slain, Castle reached, no wishes, XL11. Full HP132→0. User notified. [Archived final checkpoint](../runs/attempt-26/final_checkpoint.json), [postmortem](../runs/attempt-26/report.md).
 - [CP2988](https://github.com/StefanKrecher/nethack-agent-lab/commit/ea22309312307d7dadbd51d5b88fb7818bb1b0e6) [CI](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/52802572453) green; native save verified.
+
+- **17:30 UTC wake: temporary browser recovery blocker.** Authorized controls, runtime HEAD and exact green CI reverified. Existing terminal observation and documented rebinding returned `Browser turn ended or cleanup is in progress`; kernel reset and original-tab binding returned `Browser is not available: cdp`. No game input or new connection, last exact native save intact as last verified. Next regular wake will recheck. Source NetHack 3.6.7 monst.c: forest centaur speed18, weapon 1d8 + kick 1d6, AC3; fire ant speed18, physical bite 2d4 + fire bite 2d4, AC3, fire-resistant. Real weapon damage and potential ranged/extra effects are additional; assess live geometry, verify /M before any move. No blind chase or assumed safe retreat.
