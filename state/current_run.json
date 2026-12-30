@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3060,
+  "sequence": 3061,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T23:39:17.159Z",
-  "checkpointed_at": "2026-12-30T23:39:17.159Z",
-  "base_revision": "525586a60ea89044fe5091f0001386a482799732",
+  "observed_at": "2026-12-30T23:44:53.466Z",
+  "checkpointed_at": "2026-12-30T23:44:53.466Z",
+  "base_revision": "4e392696be9801f4c8c6a28c6b8de075f2402b8e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,23 +20,23 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 13,
     "max_dungeon_level": 13,
-    "turn": 11004,
-    "x": 50,
+    "turn": 11085,
+    "x": 31,
     "y": 6
   },
   "stats": {
-    "hp": 74,
+    "hp": 78,
     "hp_max": 78,
     "power": 13,
     "power_max": 13,
     "ac": -4,
     "xl": 8,
     "hunger": "normal",
-    "encumbrance": "burdened",
+    "encumbrance": "unencumbered",
     "gold": 335,
     "strength": 18,
     "strength_display": "18/03",
-    "dexterity": 11,
+    "dexterity": 12,
     "constitution": 18,
     "intelligence": 7,
     "wisdom": 9,
@@ -65,9 +65,7 @@
     "T7644 direct 'Welcome to experience level 7. You feel quick!' Valkyrie level7 intrinsic speed (NetHack 3.6.7 attrib.c); improves movement economy, not very fast or poison immunity. HP max56→69, Pw max10→11. Exact adjacent tame large cat x59,15."
   ],
   "hypotheses": [],
-  "status_effects": [
-    "temporary wounded leg after bear trap (source trap.c duration10–19 turns, current remaining unknown)"
-  ],
+  "status_effects": [],
   "inventory": [
     {
       "letter": "a",
@@ -416,10 +414,10 @@
     {
       "letter": "O",
       "identity": "food ration",
-      "quantity": 3,
+      "quantity": 2,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "Bought 45z T8638, three food rations including L and H. T10580 picked two extra known rations from food room62,8 after shedding spare shield, no burden. Earlier O1 remains. Melon67,6 eaten from floor T10591 (delicious), normal hunger."
+      "notes": "Bought 45z T8638, three food rations including L and H. T10580 picked two extra known rations from food room62,8 after shedding spare shield, no burden. Earlier O1 remains. Melon67,6 eaten from floor T10591 (delicious), normal hunger.; T11074 hungry, T11081 one ration partly eaten t and rotten/unconscious; no HP injury, resumed t T11085 completed normal hunger. Two remaining I exact; don't eat near danger, ration can rot after 30/50 turns in 3.6.7."
     },
     {
       "letter": "N",
@@ -435,7 +433,7 @@
       "quantity": 1,
       "buc": "noncursed",
       "wear": "carried",
-      "notes": "Bought20z T8651; BUC check before use, cursed leash can choke pet. D13 isolated drop24,14 T10786; dog visible normal step T10789, remained then left with ( visible T10790; exact recovered T10792. Attached T10793, exact successful removal T10794 (rules out cursed per apply.c), reattached T10795. In use on tame large dog. Maintain Chebyshev distance<=3; stop if leash pulls, snaps or unexpectedly can't detach. Source noncursed no choking, can detach normally; don't rely on leash alone for dangerous terrain."
+      "notes": "Bought20z T8651; BUC check before use, cursed leash can choke pet. D13 isolated drop24,14 T10786; dog visible normal step T10789, remained then left with ( visible T10790; exact recovered T10792. Attached T10793, exact successful removal T10794 (rules out cursed per apply.c), reattached T10795. In use on tame large dog. Maintain Chebyshev distance<=3; stop if leash pulls, snaps or unexpectedly can't detach. Source noncursed no choking, can detach normally; don't rely on leash alone for dangerous terrain.; T11006 dog whined adjacent known bear trap. Source dogmove.c leashed pets whimper when candidate trap tile, unleased pets usually avoid known traps (39/40). Removed exact T11007, mitigated hazard, reattached outside room T11025. Avoid leashing when trap exposure possible; detaching preserves avoidance."
     },
     {
       "letter": "Q",
@@ -813,7 +811,8 @@
     "D13 west loop: x17,13→17,14→12,14→room x6–11 y14–18, gold45 to $335 and dog ate two eggs. Freezing sphere identified /M, explosion on dog attacking T10820 exact 'You seem unaffected by it', cold resistance; dog alive. T10818 normal leash tug/growl, avoid deliberate tugs. Northwest room x11–25 y4–6 with peaceful gnome, south door19,7 unexamined; east via26,4→26,6→31,6→31,7→35,7→35,8→37,8→37,10→39,10→39,12→37,12→37,13→37,14 known start room. Boulder28,7 avoided; branch29,8 remains. D13 native up39,14/down23,15. East door45,15 opened T10866; east network via46,15→46,11→47,11→47,9→54,9→54,13→54,15→55,16→58,16→58,17→room x59–66,y17–19 with fountain65,18, no dip/loot; north exit61,16→61,15 dead end one search. Unexamined branches54,8,47,10 vicinity and western spurs, more eastern routes may require bounded search. Avoid boulder48,11.",
     "T10903 Y at55,16 exact /M yeti; source 3.6.7 monst.c level5 speed15 AC6 1d6+1d6+1d4 physical only (no poison/grab). Controlled chokepoint, pet intervened then swap T10904 to protect dog, HP78→72; two checked expert sword hits + dog bite killed T10906, XP1580→1620, dog ate fresh corpse. No new threats, HP73/78, native S/y save T10908 exact launcher 'Logged in as: Ensslin' r [nh367-hdf]. Dog alive leash attached, last56,16 (eating).",
     "D13 T10910 tin opener at56,16 (dog swap exposed), pickup burden prompt declined. Dog eating yeti until ~10928; regained HP fully T10930. North branch54,8→54,7→54,6→east63,6 into lit NE room64–71 y4–9, closed west door63,4, no hostile. Found ETAOIN at71,5. Dropped spent M at71,6, recovered scroll with dog BUC exact pickup/drop. Dog71,6 leashed.",
-    "D13 NE route from x63,4 to62,4→60,4→60,5→54,5. Door53,5 opened after actual trap check. West room small x~49–52 y5–7, other door53,7 still closed. Hidden BEAR TRAP at51,5 triggered T10999, HP78→73 Dx12→11 burdened. Diagonal SW b attempts each observed, 'You finally wriggle free' T11003, moved off to50,6 T11004 HP74, dog49,6 alive. ^ now explicit at51,5. Avoid both dog and hero stepping there, safe bypass via52,6/50,6 if verified. No hostile. Dog whined once (cause uncertain), no injury confirmed."
+    "D13 NE route from x63,4 to62,4→60,4→60,5→54,5. Door53,5 opened after actual trap check. West room small x~49–52 y5–7, other door53,7 still closed. Hidden BEAR TRAP at51,5 triggered T10999, HP78→73 Dx12→11 burdened. Diagonal SW b attempts each observed, 'You finally wriggle free' T11003, moved off to50,6 T11004 HP74, dog49,6 alive. ^ now explicit at51,5. Avoid both dog and hero stepping there, safe bypass via52,6/50,6 if verified. No hostile. Dog whined once (cause uncertain), no injury confirmed.",
+    "D13 bear trap51,5, fully recovered T11017 exact leg better/unencumbered, HP78 T11020 and Dx12. Dog whines twice near trap source leashed whimper; detached T11007; dog alive. Opened door53,7; left via54,7→54,8 and leashed outside T11025. West return x54,9→46,9 dead end, via47,10→46,11→43,11→43,10→41,10. New north exit41,9→41,8 leads same connected long dark fountain room x39–52,y5–7, fountain42,6; bear trap51,5 east end. No more items. Returned via41,8→41,10→37,10→37,8→36,8→35,7→31,7. Spur30,8 is narrow diagonal, cannot fit from31,7 at present weight; no unnecessary gear drop. Swapped tame dog north to31,6, hunger T11074; ration O partly eaten rotten and lost turns T11081 conscious no injury. Exact I O2 t partly eaten; resume t T11085 finish, normal hunger."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -868,7 +867,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "T11004 x50,6 HP74/78 Dx11 temporary wounded leg burdened, no hostile, dog49,6 leashed. G5 recover on observed safe floor until leg fully heals and status unencumbered (trap.c 10–19 initial turns), verify actual map/dog each action. Never step/trap-disarm51,5. Then inspect small room and alternate door53,7 with careful approaches. No fountain/next depth until prepared.",
+  "next_action": "T11085 x31,6 full78/78 DX12 unencumbered normal hunger, dog31,7 attached, +3 long sword Expert. Proceed west along31,6→29,6→29,7; optional short spur30,8 can be bypassed if too tight; avoid boulder28,7. NW room south door19,7 unexamined; seek ID/PR/MR/escape, exhausted wands no reliance. No fountain dip without PR, no unnecessary return to D12 mumak or special depth without prerequisites.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2400,6 +2399,12 @@
       "observed_at": "2026-12-30T23:39:17.159Z",
       "turn": 11004,
       "summary": "Hidden bear trap51,5 triggered T10999 exactly. Controlled diagonal SW attempts successful T11003, moved to50,6 T11004, HP74, burdened from leg wound, dog49,6, no hostile. Mark exact trap and wait safely for recovery."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T23:44:53.466Z",
+      "turn": 11085,
+      "summary": "Wound recovered, detached then reattached dog outside trap, no hero injury since. D13 fountain chamber / west link mapped. Rotting ration caused brief unconsciousness; exact I O2 plus t, resumed T11085 finished and cleared hunger, no damage."
     }
   ],
   "model_metadata": {
