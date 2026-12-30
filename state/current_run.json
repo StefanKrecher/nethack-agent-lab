@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3032,
+  "sequence": 3033,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T21:09:46.627Z",
-  "checkpointed_at": "2026-12-30T21:09:46.627Z",
-  "base_revision": "b5912b0f0c3e3378d9443962cc45a8a98973c0f2",
+  "observed_at": "2026-12-30T21:11:29.951Z",
+  "checkpointed_at": "2026-12-30T21:11:29.951Z",
+  "base_revision": "207900c2412504fcc355c36e6571ad5a96356d6b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 10,
-    "turn": 10050,
-    "x": 55,
+    "turn": 10057,
+    "x": 64,
     "y": 6
   },
   "stats": {
@@ -732,7 +732,8 @@
     "D9 T9989–10007: retreat east from owlbear through y5, dog followed. /M lichen43,11 distant. Unexpected THIRD fire ant40,7 T9997, snake39,8 appeared. Jump target44,5 illegal in darkness, canceled. Fire ant pursued adjacent and dog followed behind. At43,5 one sword hit ant, then miss +1HP, /M snake42,6 exact. Retreated east y5→46,5→47,6→51,6; snake bite HP77→72 T10003 no poison message, fire ant bite HP72→68 T10004. Snake last46,5 and no longer visible (not killed). Dog last46,6 alive; owlbear west distant. Actual jump51,6→54,6 T10007 (settled), ant51,6 dist3, HP69/78, no status. Native S/y verified same EU account Ensslin launcher r [nh367-hdf].",
     "D9 T10008 exact dust Elbereth at54,6, third ant fled and snake later fled. No attacks from ward. Dog fought both, T10016 exact 'The large dog bites the fire ant. The fire ant is killed!' Snake last51,6 T10018, not seen afterward, no kill confirmed. /M T10019 only hero and tame dog. Controlled ward recovery T10031 HP74/78; owl x35,6 distance19, dog55,6 adjacent. No other visible threat, exact ward read repeatedly.",
     "D9 T10032 Q marble behavior-confirmed wand of cold via exact ice cubes engraving. HP74, ward54,6 exact, owl36,6 distance18 and tame dog54,5. No other visible hostile.",
-    "D9 T10032–T10050: waited until owl46,6 then stepped off ward east55,6. Dog55,5 off-line; Q cold hit T10043 and killed T10044 +64XP, no damage. Isolated clean tile55,6 d glass drop, dog normal step then left visible item, d recovered T10050. Strong noncurse. HP78 full. Snake21,5 distant moving away, not killed; dog56,6 adjacent. Old ward54,6 degraded after stepping."
+    "D9 T10032–T10050: waited until owl46,6 then stepped off ward east55,6. Dog55,5 off-line; Q cold hit T10043 and killed T10044 +64XP, no damage. Isolated clean tile55,6 d glass drop, dog normal step then left visible item, d recovered T10050. Strong noncurse. HP78 full. Snake21,5 distant moving away, not killed; dog56,6 adjacent. Old ward54,6 degraded after stepping.",
+    "D9 T10050–10057 safe route north row y5 x56..64 bypassed exact teleport trap63,6; native down64,6 readback. /M distant kobold24,5 and ghost Kontroller26,5, tame dog64,5 adjacent; no close threat. Current exact Elbereth on native down, full78."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -787,7 +788,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D9 full78 x55,6, dog adjacent, snake21,5 far and moving away. Q cold known useful 3 charges spent, M5 spent, v exhausted. d glass base200 strong noncurse evidence; before engraving consider create monster dangerous spawn, polymorph/cancel/teleport engraving needs existing writing; safe site and actual escape. Prefer test near verified native down64,6 (avoid trap63,6 via y5), or return to safer shallow floor with pet only if actual snake route safe. No blind equipping amulets (strangulation auto-curses regardless initial BUC). Seek independent escape and BUC.",
+  "next_action": "G4 preflight d glass base200 candidates create monster/cancellation/teleportation/polymorph. Source dogmove.c on actual visible normal dog step across single nonfood item sets cursemsg for all cursed items and only suppresses when eats favorite food (none present); exact test T10046 and retrieval strong evidence d not cursed, B/U not formal. Source engrave.c/cancellation/teleportation/polymorph: use existing exact dust ward, observed effect. Source zap.c create monster usually1, 1/23 spawns2–8, no intentional attack; if summoned or ambiguous, preserve old ward if prompt, use verified native down64,6 as fallback to previously visited D10 native up34,4, verify arrival and pet. Full78, adjacent tame dog, only distant foes. Do not ignore possible spawn or blind repeat; choose actual prompt only. If effect vanishes, cancellation/teleport remain ambiguous, follow separate safe object test on disposable item only after pause/checkpoint. No further optional branch.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2151,6 +2152,12 @@
       "observed_at": "2026-12-30T21:09:46.627Z",
       "turn": 10050,
       "summary": "Owlbear killed by two cold rays; XP1392. d glass strong noncurse evidence from dog normal step on isolated tile and exact retrieval, full HP78."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T21:11:29.951Z",
+      "turn": 10057,
+      "summary": "At exact D9 native down64,6 with full78, exact ward, dog adjacent, distant kobold/ghost. Source dogmove.c substantiates d test BUC, G4 potential spawn and staircase fallback documented."
     }
   ],
   "model_metadata": {
