@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 2942,
+  "sequence": 2943,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-30T14:47:54.973Z",
-  "checkpointed_at": "2026-12-30T14:47:54.973Z",
-  "base_revision": "0a3b3fc6aef12d97cc196449f31f298a684bc410",
+  "observed_at": "2026-12-30T14:51:51.032Z",
+  "checkpointed_at": "2026-12-30T14:51:51.032Z",
+  "base_revision": "054e4ac6d0274bce92e2ad4cd018018d1e6c1d01",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 10,
-    "turn": 7950,
-    "x": 50,
-    "y": 13
+    "turn": 7985,
+    "x": 60,
+    "y": 8
   },
   "stats": {
     "hp": 69,
@@ -33,7 +33,7 @@
     "xl": 7,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 112,
+    "gold": 131,
     "strength": 18,
     "strength_display": "18/03",
     "dexterity": 12,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 9,
     "charisma": 11,
-    "experience_points": 674
+    "experience_points": 710
   },
   "confirmed_protections": [
     "UC +3 small shield, removable +0 helmet, UC +0 iron shoes (AC5→3), UC +0 dwarvish cloak worn; AC3. Intrinsic cold resistance from 3.6.7 Valkyrie initialization (source-backed). Other resistances, MR/reflection and independent escape unverified.",
@@ -276,14 +276,6 @@
       "notes": "D8 x41,7 T5256, same label as D3 T2250 empirically cursed enchant weapon (black glow +1→+0), so identity strongly established but not auto-identified. Isolated BUC pet trials T5257–5265 and T5272–5277 had no directly verified step; unknown, do not read until noncursed test/altar. Recovered z T5277. Exact cursed altar T6464; do not read until uncursed."
     },
     {
-      "letter": "B",
-      "identity": "elven leather helm",
-      "quantity": 0,
-      "buc": "cursed",
-      "wear": "carried",
-      "notes": "D7 Woodland-elf loot x39,11 picked T5001. Possible improvement/weight reduction, no wear without BUC. Cursed altar T6468; no wear. Dropped cursed spare helm at D6 x76,7 T7142."
-    },
-    {
       "letter": "C",
       "identity": "lizard corpse",
       "quantity": 1,
@@ -378,6 +370,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "T7866 picked only spiked wand from snake corpse on native up D10 x34,4. Unknown type/charges/BUC. G4 controlled engraving test after safe site. Dropped T7868, large cat picked up at T7870 and again T7880, dropped T7888; recovered T7890. Strong non-cursed evidence, not altar confirmation. Type/charges unknown. T7899 engraving: exact 'The floor is riddled by bullet holes!' only WAN_MAGIC_MISSILE in 3.6.7_Released src/engrave.c. One charge demonstrably expended; remaining unknown. No BUC altar test; pet pickup evidence. Not an escape wand."
+    },
+    {
+      "letter": "B",
+      "identity": "scroll labeled FOOBIE BLETCH",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T7980 pickup from D10 x64,6; not read."
     }
   ],
   "identified_items": [
@@ -503,7 +503,8 @@
     "T7780–89 Oracle outer ring east route, no snake contact, rejoined exact tame large cat. T7793 live forest centaur x39,6 adjacent to northern door40,7, /M confirmed; exact ward T7794 caused flee, avoided direct missile line and moved east. No injury. D9 corridor y6 x40→50 dead end; bounded 5 searches at50,6 no result. South fork46,6→46,10→long east corridor y10 to65,10→66,11→70,11. T7834 hidden door70,12 found after 2 searches. Trap check negative (not absolute), locked; UC key unlocked T7835, opened T7836 no injury. Exact /M dingo70,13, rope golem70,14, large dog71,14. G2 FAIL for entering group; closed door T7836 and key locked T7837, no injury. Potion glyph visible behind room x71,14. T7838 x69,11 safe native save, cat last x68,11 T7837 alive, not visible last frame. Down staircase still not located.",
     "D9 alternate safe route from x67,11 north to x67,6 then x66,6→66,5→65,5→64,6; down at64,6 verified via colon, cat at65,5. Southern spur x67,12 searched five times no secret. NE room x52–65 y5/6 armor glyph x53,5 and corpse64,5. Locked group door remains excluded.",
     "D10 arrival x34,5 unexpectedly displaced from occupied native up x34,4 by snake; room x34–40 y4–8, west exit33,6; east exit at41,6. Exact dust ward x34,5 T7855 verified, cat killed snake T7865; actual up34,4 confirmed. Don't eat poisonous snake corpse.",
-    "D10 west corridor x32,y4–13; southern spur x35,13 searched5 no exit; east corridor y10 from32→48→48,12→50,12→50,13 and locked door50,14. Other untested forks west x29–31,9 and north x31,4; east starting room x41–43,6 may connect. Exact Elbereth at50,13 T7947. D10 native up34,4 still known. Locked group room: hobgoblin50,15; gnome lord49,16; bugbear50,16; hobgoblin51,16; gnome king49,17; kobold50,17; hobgoblin51,17 (T7948 /M no peaceful/tame label)."
+    "D10 west corridor x32,y4–13; southern spur x35,13 searched5 no exit; east corridor y10 from32→48→48,12→50,12→50,13 and locked door50,14. Other untested forks west x29–31,9 and north x31,4; east starting room x41–43,6 may connect. Exact Elbereth at50,13 T7947. D10 native up34,4 still known. Locked group room: hobgoblin50,15; gnome lord49,16; bugbear50,16; hobgoblin51,16; gnome king49,17; kobold50,17; hobgoblin51,17 (T7948 /M no peaceful/tame label).",
+    "D10 east connecting loop via x44,10→44,9→43,9→44,8→44,7→44,6; y6 to52,6 then53/54,7→55,8→59,8 NE room59–64,y5–8, local second exit58,5. Fork x58,y9..11 and north x58,y5. Blue jelly killed x61,8 and safely eaten T7978; no PR message. Scroll B retrieved64,6 and 19 gold from60,8."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -556,7 +557,7 @@
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D10 T7950 x50,13 HP69/69 full, cat adjacent north. G2 fail for seven-monster south room, locked. Backtrack y10 to fork x43–44,9 and check whether it loops to starting room, or explore western/northern fork x29–31,9 and x31,4. Seek Sokoban branch up and resources; no new ordinary depth. o spiked wand behavior-confirmed magic missile, charge unknown, not escape. G7 special entry requires readiness and independent escape, assess before entering.",
+  "next_action": "D10 x60,8 HP69 XL7/710 $131, cat at62,7. Explore north exit via58,5 or x58 south fork toward branch up; no new ordinary depth. G2 blue jelly safely killed with intrinsic cold (mild chill observed, full HP) and fresh non-poisonous corpse eaten; no healthy message so no confirmed PR. Keep G7 independent escape requirement and only legal confirmed mitigations.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1380,6 +1381,12 @@
       "observed_at": "2026-12-30T14:47:54.973Z",
       "turn": 7950,
       "summary": "T7899 tested o by engraving safely near native up; exact floor riddled by bullet holes = magic missile per source; fresh exact Elbereth no HP change. T7948 /M seven hostile glyphs at southern door. G2 fail; close resist once then succeeds T7950, key locks exact T7950. Full HP and cat adjacent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-30T14:51:51.032Z",
+      "turn": 7985,
+      "summary": "T7969 /M blue jelly, 3.6.7 monst.c speed0 passive cold only, uhitm.c Cold_resistance bypass. T7974 killed with no HP loss; T7978 fresh corpse eaten fully with no gain message, PR unknown/not confirmed. T7980 B FOOBIE BLETCH picked, T7985 gold131. No additional threats visible."
     }
   ],
   "model_metadata": {
