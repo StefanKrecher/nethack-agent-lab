@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3102,
+  "sequence": 3103,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T01:49:25.914Z",
-  "checkpointed_at": "2026-12-31T01:49:25.914Z",
-  "base_revision": "d462cb4c4cd133781c11c94b27d6467a8cba8da1",
+  "observed_at": "2026-12-31T01:50:51.328Z",
+  "checkpointed_at": "2026-12-31T01:50:51.328Z",
+  "base_revision": "a220c736f4976900e7624350de27016880ede71d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 16,
-    "turn": 12256,
-    "x": 17,
-    "y": 11
+    "turn": 12264,
+    "x": 8,
+    "y": 6
   },
   "stats": {
     "hp": 89,
@@ -892,7 +892,8 @@
     "D15 cockatrice corpse46,4 exact farlook T12193, m l no-pickup pass T12194 while sighted/gloves/boots, no contact, actual no damage or stoning; leave corpse and C2 intact. West branch52,9 connects45,9 then known45,8/7 corridor. Returned to lawful altar via53,9→62,9→62,6→64,6→65,6→65,5 T12228. BUC c cursed water, e UC slime mold, o UC new scroll, t UC camera. Camera ceiling photo T12235 confirms nonempty at test, one charge used. D15 all seven rooms and major paths mapped; leftover swirly potion57,6 (actual but prior burden warning), no new shop/altar resources except existing lawful altar; no reliable blind test for base100 (source potion.c blessed hallucination300–499, sleeping13–22).",
     "D16 ordinary Dungeons of Doom, native up17,13, dark room x12..18 y13..16, dog16,13, no hostile at arrival. Actual telepathic Norn message 'Your help is urgently needed at the Shrine of Destiny' and 'Look for a ...ic transporter.' Indicates Quest portal on this level; exact portal not located. XL9 below quest admission requirement (3.6.7 quest.c minimum14), no voluntary portal entry. D15 native down66,5 and lawful altar65,5 available for return. No HP/status loss.",
     "D16 start room x12..18 y13..16 native up17,13, east opening19,16→20,16→20,12→21,11→22,10. New e22,8 exact shocking sphere, distance2, dog22,11 behind, line via22,9 visible corridor. Full HP89. No other monsters.",
-    "D16 shocking sphere pursued during retreat from22,10→22,11→21,12→20,13→20,16→19,16→17,14→17,13→17,12→17,11. T12256 exact dog bites, sphere explodes, dog gets zapped, e gone, dog17,12 visibly alive, hero still89/89. Dog HP unknown. No corpse (source G_NOCORPSE). Native up17,13, open north doorway17,12 now verified; current17,11 no hostile."
+    "D16 shocking sphere pursued during retreat from22,10→22,11→21,12→20,13→20,16→19,16→17,14→17,13→17,12→17,11. T12256 exact dog bites, sphere explodes, dog gets zapped, e gone, dog17,12 visibly alive, hero still89/89. Dog HP unknown. No corpse (source G_NOCORPSE). Native up17,13, open north doorway17,12 now verified; current17,11 no hostile.",
+    "D16 north route17,11→16,10→15,9→14,8→13,7→11,7→11,6→8,6. At T12264 second @ x7,4 exact farlook peaceful Maganasipi (merchant), hero x8,6 confirmed by expected move from9,6 west and second @ there; parser first @ wrong; dog9,6. Nearby shop room x4..6 y3..4, item glyphs %, weapons ), merchant at x7,4. Door access geometry not yet verified. Chugging sound T12260 elsewhere, no hostile visible. Gold476 and camera, unknown potions/scrolls/rings. Shop strategic ID/price opportunity."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -955,7 +956,7 @@
     "D14 native up74,6; route current72,19→72,18→66,18→65,18→65,17→62,17→62,16→61,16→61,13→60,13→60,10→59,10→resource room→45,8→44,8→44,5→48,5 hidden corridor→60,5→60,6→69,6→74,6. Exact native down72,19, not entered. Several alternate branches e.g.60,9 and south exits from arrival room unknown. No independent reliable escape, no PR/MR/known healing."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D16 continue via north corridor17,11; dog alive adjacent after explosion, no known injury magnitude, minimize further pet combat. Camera blinded sphere but not reliable disengagement; prefer short controlled avoidance with pet protected over repeated retreat dragging enemy behind. Source G3 route native up17,13 accessible; seek actual identification/PR/MR/healing/escape. Quest portal present but don't enter at XL9. No prayer repeat or overenchant.",
+  "next_action": "G0 multiple @: always reconcile actual player position via expected movement and farlook (merchant7,4), never use first @ blindly. D16 Maganasipi peaceful shopkeeper observed; determine exact entrance route/shop class before interaction. Safely stage pickaxe T on known nonshop corridor8,6 or adjacent clean tile before admission if required (track exact, recover afterward; pet may move). Keep non-aggressive, no theft, verify visible actual price/applicable source; seek formal identify scroll (base20), PR/MR/known healing/escape, sell no vital resources or enter with outstanding debt. Price-test unknowns only if shkp appropriate and can recover each; exact decline/cost then pickup. Dog pet conflict risk, avoid letting it fight peaceful. Quest portal not entered, no new prayer, no overenchant.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2739,6 +2740,12 @@
       "observed_at": "2026-12-31T01:49:25.914Z",
       "turn": 12256,
       "summary": "Camera t exact 'shocking sphere is blinded by the flash' T12245, no hero damage. Sphere kept following, so visibility loss not death; retreat via old route then alternate north exit. T12256 pet bite caused sphere explosion, dog zapped but visible alive17,12; hero full89/89, no XP/corpse. Camera situational control validated but pet injury lesson; stop indefinite kiting behind pet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T01:50:51.328Z",
+      "turn": 12264,
+      "summary": "Northwest corridor reached, goL halted on two @ glyphs, actual hero x8,6 per movement, farlook x7,4 exact peaceful Maganasipi, dog9,6. Potential shop and identification opportunity; no gameplay after identity ambiguity before checkpoint. HP89/89."
     }
   ],
   "model_metadata": {
