@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3078,
+  "sequence": 3079,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-31T00:52:36.065Z",
-  "checkpointed_at": "2026-12-31T00:52:36.065Z",
-  "base_revision": "bfcac7f937c39f5d17fc3678eac6b68ffb3e1414",
+  "status": "paused",
+  "observed_at": "2026-12-31T00:54:45.486Z",
+  "checkpointed_at": "2026-12-31T00:54:45.486Z",
+  "base_revision": "4e700eb7a7b70bb7cf92f812a2de1b1d2b7c924a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 14,
-    "turn": 11725,
-    "x": 10,
-    "y": 7
+    "turn": 11778,
+    "x": 35,
+    "y": 18
   },
   "stats": {
     "hp": 78,
@@ -836,7 +836,8 @@
     "D14 after both giant deaths recovered noncursed pet gem white c from63,6 T11547, full78 T11550. East return67,6→69,6→70,9; south exit70,10→70,11 dead end, 14 bounded searches no connection. On next route toward74,10, move toward72,9 T11569 involuntary teleport same Dlvl14 to31,9 full HP. Actual visible ^ at72,9 (teleport trap, avoid). New lit room x27–31 y6–10, gold31,8, tool30,10, closed east doors32,6 and32,10. No hostile. Dog last prior70,9 alive, after teleport not visible, exact I tools P still 'attached to the large dog' at T11569. Source teleport.c tele_trap next_to_u() before tele() and no post-call, apply.c check_leash may snap ordinary leash only if moving farther when already distant, dogmove.c leashed distant pet can relocate to valid nearby square but current x31,9 east wall. Waited two turns to T11571, no dog sight. Don't assume dead. Need safe door open and bounded recovery without deliberate leash tension.",
     "D14 western lit room27..31 y6..10. SE door32,10 checked no trap, unlocked and opened T11573; tool30,10 looking glass collected and gold31,8 +28. NE door32,6 closed unexplored.",
     "D14 return from western room: SE door32,10→41,10→42,9→42,8→44,8; connects known corridor44,5→58,5. Boulder59,5 safely destroyed T11604, sword restored T11605.",
-    "D14 second native down-room access: east arrival room74,9→74,10 south passage74,11..16→door74,17 (untrap no traps, opened T11629)→74,18, connects same dark down room. Native up74,6 and down72,19. Avoid known teleport trap72,9. Western lit room27..31 y6..10 both NE door32,6 and SE32,10 opened; routes converge44,6/44,8. West door26,10→25,10→25,9→24,8→23,7→16,7→16,5→13,5 to dark NW room9..12 y3..7. Gold183 at9,3 collected T11718. T11725 targeted search from10,7 discovered hidden door9,8 on south wall, not opened or tested yet. Current x10,7 dog11,6."
+    "D14 second native down-room access: east arrival room74,9→74,10 south passage74,11..16→door74,17 (untrap no traps, opened T11629)→74,18, connects same dark down room. Native up74,6 and down72,19. Avoid known teleport trap72,9. Western lit room27..31 y6..10 both NE door32,6 and SE32,10 opened; routes converge44,6/44,8. West door26,10→25,10→25,9→24,8→23,7→16,7→16,5→13,5 to dark NW room9..12 y3..7. Gold183 at9,3 collected T11718. T11725 targeted search from10,7 discovered hidden door9,8 on south wall, not opened or tested yet. Current x10,7 dog11,6.",
+    "D14 NW hidden south door9,8 checked no traps, locked→unlocked T11727→opened T11728. Route9,7→9,8→9,9→8,10→8,12→7,13→6,14→4,14→4,15→4,16 reaches dark southwest room x4..13 y16..18. No loot visible; east exit14,17→29,17→30,18→35,18 dead end. Twenty bounded individual searches T11764–11778 no secret found, do not repeat blindly. Current x35,18, dog34,18 leashed, no visible threats."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -896,7 +897,7 @@
     "D14 native up74,6; route current72,19→72,18→66,18→65,18→65,17→62,17→62,16→61,16→61,13→60,13→60,10→59,10→resource room→45,8→44,8→44,5→48,5 hidden corridor→60,5→60,6→69,6→74,6. Exact native down72,19, not entered. Several alternate branches e.g.60,9 and south exits from arrival room unknown. No independent reliable escape, no PR/MR/known healing."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D14 continue resource-first. Check hidden door9,8 diagonally from10,7 for traps, open via key if locked, verify corridor and threats one action at a time. Full HP78/78 $318, XL8, AC−4, reflection, +5 sword, tame dog leashed. Need PR, known healing, reliable escape and identity before unnecessary D15; no blind inventory tests.",
+  "next_action": "Authorized recurring handoff, NOT user-requested pause: verify exact Hardfought Europe Ensslin launcher r [nh367-hdf] and restore Attempt27, reconcile live state to D14 x35,18 T11778 HP78/78 $318 XL8/2173 +5 long sword, reflection, +2 cloak protection MC3, pet34,18 leashed. SW dead end35,18 searched20x no result, no further blind search. Backtrack safely through SW room→NW secret door9,8→west room27..31 and existing corridor links, assess any promising unexplored adjacency; identify whether D14 effectively exhausted; then reassess G3/G7 D15 ordinary/possible Rogue special with full HP, route, missing PR/MR/known healing/independent escape, and safe alternative. Do not blindly enter. Keep actual potion identities unknown; no random gear tests or overenchant.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2536,6 +2537,12 @@
       "observed_at": "2026-12-31T00:52:36.065Z",
       "turn": 11725,
       "summary": "Both D14 up-down native routes now connected; dog safely detached at trap and reattached elsewhere, northwest room found and 183 gold recovered $318. Bounded targeted search revealed hidden south door9,8. No HP loss or hostile in this section."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T00:54:45.486Z",
+      "turn": 11778,
+      "summary": "Opened discovered NW door and explored SW room and east corridor, no enemies or resources visible, 20 searches at35,18 yielded none. Native S then exact Really save? y, launcher 'Logged in as: Ensslin' Hardfought Europe and 'r) Resume last save [nh367-hdf]' verified. T11778 HP78/78 $318."
     }
   ],
   "model_metadata": {
