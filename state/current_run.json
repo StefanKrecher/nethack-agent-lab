@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3172,
+  "sequence": 3173,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T07:07:58.994Z",
-  "checkpointed_at": "2026-12-31T07:07:58.994Z",
-  "base_revision": "99ba1b33e9c345183cc309965c072ffb1968f94e",
+  "observed_at": "2026-12-31T07:13:18.493Z",
+  "checkpointed_at": "2026-12-31T07:13:18.493Z",
+  "base_revision": "6ee7091ed44cc205a2d96b035da4cbfc6424654f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,18 +18,18 @@
   },
   "position": {
     "branch": "Gnomish Mines",
-    "dungeon_level": 6,
+    "dungeon_level": 5,
     "max_dungeon_level": 20,
-    "turn": 14855,
-    "x": 24,
-    "y": 17
+    "turn": 14876,
+    "x": 32,
+    "y": 12
   },
   "stats": {
-    "hp": 87,
+    "hp": 78,
     "hp_max": 87,
     "power": 16,
     "power_max": 16,
-    "ac": -8,
+    "ac": -3,
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -41,13 +41,13 @@
     "intelligence": 7,
     "wisdom": 10,
     "charisma": 11,
-    "experience_points": 4045
+    "experience_points": 4071
   },
   "confirmed_protections": [
-    "Reflection A +0 polished silver shield, MC3 UC +2 cloak protection i, armor AC−9 actual with +2 plate mail T, helmet j, gloves u, jumping boots g. AC and reflection not protection against poison, MR failures, sleep/drain (sleep now intrinsic), or every status threat.",
-    "Intrinsic cold resistance from role and freezing sphere T10820, intrinsic speed from Valkyrie XL7 T7644, blind telepathy from fresh floating eye T6874, **intrinsic sleep resistance newly confirmed T12809 exact 'You feel wide awake' after fresh Woodland-elf corpse (source eat.c givit SLEEP_RES).** No confirmed magic/poison/fire/shock or drain resistance.",
-    "Blessed +6 Expert long sword a exact inventory, p2 blessed healing 8d4 each, blindness/sickness cure, h1 holy water, C2 lizard corpses open carried for stoning cure. Jumping boots conditional, UC camera t charged previously, no independent guaranteed escape. No old wards assumed effective.",
-    "Blessed source-confirmed Bag of Holding o, 17 safe groups stored, unencumbered; keep unknown wands and any explosive container combinations OUT; p/h/C, sword, bow, ammo and blindfold remain directly available. No current pet, dog migrated through D16 quest portal43,10. Lamp exhausted packed in bag."
+    "Reflection A +0 polished silver shield, +2 plate mail T, helmet j, gloves u, jumping boots g. AC−3 observed after cloak destruction; prior MC3 protection lost, replacement necessary. No MR/PR/FR confirmed.",
+    "Intrinsic cold resistance, speed XL7, blind telepathy, sleep resistance; no magic/poison/fire/shock or drain resistance confirmed.",
+    "Blessed +6 Expert long sword a, one blessed p healing, one UC c healing, C2 lizard corpses. Jump boots conditional; camera t UC; no independent reliable escape.",
+    "Blessed BoH o last confirmed T14855 16 items, no water remaining, e2 cursed arrows. Tame leashed kitten followed upstairs; second kitten last seen Mine6 x23,18, current whereabouts unknown."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -223,18 +223,18 @@
     {
       "letter": "i",
       "identity": "uncursed +2 cloak of protection",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "worn",
-      "notes": "T6460 exact uncursed ornamental cope altar; T6479 old cloak v removed, T6480 name auto-ID cloak of protection and AC−1→−5, exact i T6481 UC +1. Source objects.c base AC3, magic cancellation3. T9560 GNIK SISI VLE exact silver momentary glow (enchant armor); I Armor T9560 exact uncursed +2 cloak protection worn, AC -6, MC3 unchanged. No harm."
+      "notes": "T6460 exact uncursed ornamental cope altar; T6479 old cloak v removed, T6480 name auto-ID cloak of protection and AC−1→−5, exact i T6481 UC +1. Source objects.c base AC3, magic cancellation3. T9560 GNIK SISI VLE exact silver momentary glow (enchant armor); I Armor T9560 exact uncursed +2 cloak protection worn, AC -6, MC3 unchanged. No harm. T14862 invisible master lich cast destructive armor spell, exact 'Your cloak crumbles and turns to dust!' AC−8→−3. Cloak destroyed, absent."
     },
     {
       "letter": "p",
       "identity": "potions of healing",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "blessed",
       "wear": "carried",
-      "notes": "D6 hill orc pile x51,12 T4644; acquired T4645. Identity/BUC unknown, no blind quaff, formal ID/price. Second orange potion acquired D7 x31,7 T5012, merged p; exact i pending. Exact i T5107 two orange potions; no ID. Both UC altar T6478. Dirk offers 50z per UC orange T6522, declined, exact pickup recovered T6524; price class likely base100 (not exact identity). T9936 temporarily staged D8 x55,4 exactly 2, verified floor via colon. Retrieve after isolated fire-ant threat; not consumed/lost. T9940 exact same item label/letter and all quantity recovered after fire-ant kill. No loss. T9965 temporarily staged again D8 x55,4 exactly 2, verified floor via colon. Retrieve ALL after second fire-ant threat; not consumed/lost. T9971 exact same item label/letter and quantity recovered after second fire-ant kill. No loss. T12277–78 exact identify menu p selected and explicit 'p - 2 uncursed potions of healing', exact inventory T12305. Confirmed independent usable healing, source 3.6.7 potion.c UC 6d4 HP, +1 max if overflow, cures sickness, blessed also blindness. Preserve for real danger; earlier rather than late. 2 UC available. Consider blessing stack safely with one holy water when assessed (source H2Opotion_dip); not yet blessed. T12340 whole p2 stack blue glow dipping in h, exact inventory 2 blessed potions of healing. 8d4 HP each and blindness cure; keep both accessible."
+      "notes": "D6 hill orc pile x51,12 T4644; acquired T4645. Identity/BUC unknown, no blind quaff, formal ID/price. Second orange potion acquired D7 x31,7 T5012, merged p; exact i pending. Exact i T5107 two orange potions; no ID. Both UC altar T6478. Dirk offers 50z per UC orange T6522, declined, exact pickup recovered T6524; price class likely base100 (not exact identity). T9936 temporarily staged D8 x55,4 exactly 2, verified floor via colon. Retrieve after isolated fire-ant threat; not consumed/lost. T9940 exact same item label/letter and all quantity recovered after fire-ant kill. No loss. T9965 temporarily staged again D8 x55,4 exactly 2, verified floor via colon. Retrieve ALL after second fire-ant threat; not consumed/lost. T9971 exact same item label/letter and quantity recovered after second fire-ant kill. No loss. T12277–78 exact identify menu p selected and explicit 'p - 2 uncursed potions of healing', exact inventory T12305. Confirmed independent usable healing, source 3.6.7 potion.c UC 6d4 HP, +1 max if overflow, cures sickness, blessed also blindness. Preserve for real danger; earlier rather than late. 2 UC available. Consider blessing stack safely with one holy water when assessed (source H2Opotion_dip); not yet blessed. T12340 whole p2 stack blue glow dipping in h, exact inventory 2 blessed potions of healing. 8d4 HP each and blindness cure; keep both accessible. T14876 drunk once at safe Mines5 stair HP58→78, one blessed p remains."
     },
     {
       "letter": "x",
@@ -1130,7 +1130,8 @@
     "D4 Upernavik outside64,10 T14765; three visible scrolls same prior KO BATE, KIRJE, PHOL ENDE WODAN (previous price100/200/300), no new Identify label, did not enter. Old stash63,10 exact UC brass lantern, lock pick, depleted wand fire, 2 rocks. Recovered lantern h and K2 rocks T14767, UC lantern tested on/off T14768 fuel positive unknown low. F emerged from shop, avoided. Return via63,9→62,7→58,5→54,5→54,9→54,10 door→54,11→51,12→49,14→47,16 door→47,17→43,19→41,19→34,14. Gold golem adj34,14 exact attack misses (source LV5 speed9 AC6 two2d3 physical), 3 checked strikes killed T14802; gold174 recovered T14803 $269. Goblin exact farlook25,12, approached and killed one swing T14810 +6XP; no damage. D4 native branch down20,13 exact T14816, > Mine5 native up26,16 full87. Actual r39/40,16 distant, G61,16, I74,6/75,5 (memory/warning unknown), known trapdoor38,16–17 ^38,17. Route north to normal down32,12 via33,16→34,15→33,13→32,12 without crossing known trap. Need verify r species and actual corridor. Prior M6 dangerous poison centaur near up12,14, no PR; inspect arrival before step, return if threatens. Minetown on M7 neutral altar38,9.",
     "Mines5 from26,16: both r exact sewer rats farlook, each killed one controlled swing T14823–24 XP4045, no harm. Avoided trapdoor38,16–17. Native down32,12 T14828; UC lantern h on T14829. Mine6 native up12,14 exact poison dart and dart pile, dust Elbereth still exact. f kitten14,13 and C plains centaur13,16 exact. Moved north12,13 avoiding C line, threw O east T14831 cat devoured and exact FARLOOK tame kitten. C adjacent12,14, UC camera south blinded/fled and exact 'picks up a poisoned dart'; one sword strike T14832 caused actual escapes upstairs, NOT dead, no hero injury. Cat tame alive, new O food count1 withdrawn; P noncursed leash retrieved/attached T14833 exact kitten13,13. Current hero12,13 full87, only pet visible, native up12,14 adjacent; prior teleport trap9,11 remains. Next west route11,12→10,12→9,12→8,11 (avoid9,11), detach leash near trap and verify pet after. Then north via earlier route5,11→4,10→5,9 etc to eastern corridor and down76,2, actual map verification needed.",
     "M6 short safe relocation x12,13→11,12→10,12 T14834. Kitten followed, safe search T14835 and lamp off T14836 while pet approached to11,13. Applied P southeast, exact 'You remove the leash from your kitten. The kitten picks up a dart.' T14837. Pet tame alive x12,13 unattached, no hostile visible. Hero10,12 HP87/87, AC−8, normal and unencumbered; explicit teleport trap9,11, use9,12→8,11 (known previous bypass) and reverify pet separately, do not drag or assume follow. S/y native save exact EU Ensslin menu r [nh367-hdf] same T14837. No further turns.",
-    "M6 changed route based on prior safe dug tunnel x18–22,13, avoids teleport9,11 and known northern bee lane. At x12,13 kitten dropped dart picked f T14839; P attached, h lit. Second kitten fought tame one, exact separate farlooks verified, extracted N tripe from BoH and threw west T14844, actual second devoured + both exact tame. Traversed tunnel with both kittens. Peaceful G25,11 and hobbit h27,7 verified. Hero diagonal22,13→23,14 avoided rust23,13, leashed kitten stepped onto rust trap, gush water, verified still tame, other recovered. At23,16 wolf25,17 identified. Step diagonal24,17 T14853 unexpectedly master lich23,18 adjacent casts curse and touches (cold resist no harm), wolf missed. Fresh ward first malformed Elberzth T14854; second T14855 exact Elbereth, wolf fled, lich remains23,18; two pets23,16 and24,18. Exact I shows e arrows cursed, sword/boots/reflect/AC and ring levitation UC unchanged, blessed BoH16 items. No HP/status damage, T14855. Hero24,17 emergency, east25,17 and26,17 appear clear, then27,16 known route toward eastern exit; west23,17 near L and NW23,16 occupied kitten. Avoid attacking L/losing MR or giving extra cast."
+    "M6 changed route based on prior safe dug tunnel x18–22,13, avoids teleport9,11 and known northern bee lane. At x12,13 kitten dropped dart picked f T14839; P attached, h lit. Second kitten fought tame one, exact separate farlooks verified, extracted N tripe from BoH and threw west T14844, actual second devoured + both exact tame. Traversed tunnel with both kittens. Peaceful G25,11 and hobbit h27,7 verified. Hero diagonal22,13→23,14 avoided rust23,13, leashed kitten stepped onto rust trap, gush water, verified still tame, other recovered. At23,16 wolf25,17 identified. Step diagonal24,17 T14853 unexpectedly master lich23,18 adjacent casts curse and touches (cold resist no harm), wolf missed. Fresh ward first malformed Elberzth T14854; second T14855 exact Elbereth, wolf fled, lich remains23,18; two pets23,16 and24,18. Exact I shows e arrows cursed, sword/boots/reflect/AC and ring levitation UC unchanged, blessed BoH16 items. No HP/status damage, T14855. Hero24,17 emergency, east25,17 and26,17 appear clear, then27,16 known route toward eastern exit; west23,17 near L and NW23,16 occupied kitten. Avoid attacking L/losing MR or giving extra cast.",
+    "Mines5 native down32,12 arrival T14876, local clear and leashed kitten32,13. D6 north exit remains unexplored and master lich/minotaur likely persist; retreat UP to D4 via known route32,12→33,13→34,14→34,15→33,16→26,16, read live terrain. HP58 on arrival, blessed p drank, exact feel better and HP78/87, AC−3."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1218,7 +1219,8 @@
     "D9 snake remains alive last40,7 after flash; no more bites on moving west away, camera blinding not guarantee. Ghost actual attack message missed and may be blank glyph; apostrophe golem was missed by letter-only parser; improved glyph parsing includes apostrophe and warning digits, but no hidden information or guarantee of unseen monsters. Menus can overlay extra text (colon on pile), identify mode before action. D8 B11,4 prior statue, no new threat seen. Avoid known trap42,5 and boulders49,5/35,12. No food outside BoH, withdraw safe.",
     "D5 wererat alive last32,17, no melee/lycanthropy, avoided north tunnel. Shop floating eye e68,10, never attack while seeing, avoid path; peaceful merchant @66,8 no attacks, true hero69,10 even when parser selects merchant @ first. Use actual coordinate from known moves, verify exact shop debt and tile. Ring ivory base150 but BUC unknown, don't wear yet; sky blue base200 includes polymorph, no blind quaff.",
     "New tame kitten (explicit tame farlook), attached known noncurse leash P; protect pet, detach before visible teleport trap9,11 and verify arrival/follow on every branch. Plains centaur blind/flee, picked real poisoned dart then escaped upstairs to Mines5, not killed; do not assume return route past it clear. M6 current no hostile seen, native up adjacent. Lantern lit and low fuel. Do not feed own last accessible food unless replenished.",
-    "CRITICAL M6 MASTER LICH x23,18 T14853, source monst.c LV17 speed9 AC−4 MR90 cold touch3d6 + mage spell, regeneration; death touch, armor destroy, curse, summon. No player MR. Actual curse spell T14853 'You feel as if you need some help' source mcastu.c MGC_CURSE_ITEMS rndcurse. E arrows cursed; bag blessed16 after check. Fresh exact ward24,17 T14855, wolf fled, lich adjacent but no observed follow-up yet. Source monmove.c onscary permits Elbereth against lich outside Gehennom if sighted, but ward does not guarantee defense against spells. Do not attack lich, do not rely on blindfold/camera or prolonged wait. Retreat EAST along actual clear corridor25,17→26,17→27,16 then route to Minetown, break line of sight; reverify each action and do not sacrifice character for pet. Pet leash P BUC stale after curse, monitor distress. No safe independent escape known, emergency movement must take priority."
+    "CRITICAL M6 MASTER LICH x23,18 T14853, source monst.c LV17 speed9 AC−4 MR90 cold touch3d6 + mage spell, regeneration; death touch, armor destroy, curse, summon. No player MR. Actual curse spell T14853 'You feel as if you need some help' source mcastu.c MGC_CURSE_ITEMS rndcurse. E arrows cursed; bag blessed16 after check. Fresh exact ward24,17 T14855, wolf fled, lich adjacent but no observed follow-up yet. Source monmove.c onscary permits Elbereth against lich outside Gehennom if sighted, but ward does not guarantee defense against spells. Do not attack lich, do not rely on blindfold/camera or prolonged wait. Retreat EAST along actual clear corridor25,17→26,17→27,16 then route to Minetown, break line of sight; reverify each action and do not sacrifice character for pet. Pet leash P BUC stale after curse, monitor distress. No safe independent escape known, emergency movement must take priority.",
+    "CRITICAL incident T14856–76: master lich turned invisible, summoned wolf and minotaur. Wolf killed T14860, H minotaur adjacent east ignored wards, three blows 87→54 HP. Swap west with exact tame leashed kitten T14861, SW attempted T14862 blocked by invisible lich and armor destruction AC−8→−3. Actual retreat west via26,16→25,17→24,17→23,16→23,14→22,13 west tunnel→12,14 native up T14875/76. Escaped to Mines5 x32,12. Do NOT reenter Mines6 from this stair while lich/minotaur unresolved and no MR/instant escape; seek MR and armor elsewhere. Leaving one kitten necessary; verify leash and pet at next safe opportunity. Far distant I markers75,5/74,6 on M5, stale uncertain; local clear."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1235,10 +1237,11 @@
     "D19 native down58,16 visible, up68,4 exact. Return from west x29,8 via24,8 open door into x13..23,y8..11 room then24,10 open door→26,10→26,17→28,17→28,19→30,19→35,19→35,15→35,10→34,9→34,8→small fountain room→36,4→45,4→45,8→46,8→47,9→48,10→48,12→51,12→55,13→55,14→58,16. Avoid SE court, verify return. No independent reliable escape.",
     "New D19 legal horizontal dig shortcut to west room with door24,8 locked (key n carried). From32,7 retreat31,7→31,8→west along row8 to25,8; unlock/open24,8 if time safe, space in cleared x13..23,y8..11. Door24,10 earlier locked, captain now on other side near34,5. Could lure out, circle and exit 24,10 if unlock safely. No independent reliable escape.",
     "D20 southern room28,17 current retreat: north via33,14→33,13 open door→33,12→34,12→34,8→34,6→40,6 secret-door gap→41,6→43,6→44,5→47,5→49,4 native up; known route but rock troll last53,7 T13665, verify each junction and use telepathy from safe place. Alternative western nurse room via cleared small room15,14 and hidden corridor17,7, avoid closed doors toward group.",
-    "Sokoban entry stair down x38,10 leads D10 x20,15 (verified arrival); no teleport on branch. Fresh ward on appropriate floor if hostile affected, known healing, normal safe upstream route."
+    "Sokoban entry stair down x38,10 leads D10 x20,15 (verified arrival); no teleport on branch. Fresh ward on appropriate floor if hostile affected, known healing, normal safe upstream route.",
+    "Mines5 use native up26,16 via known clear route from32,12, avoid trapdoor38,16–17. Do not descend back to M6 while critical threats unmitigated. p1 blessed, c1 UC healing; no independent teleport. Leashed kitten local."
   ],
   "objective": "Utilize confirmed ring of levitation and reflection as major Medusa readiness gains; still obtain MR/PR/FR/escape, ranged gear and level-specific plan before dangerous progression. Retreat from optional Soko blockage to shops/altar/ID.",
-  "next_action": "EMERGENCY T14855 hero24,17 full87, master lich23,18, wolf fled; exact fresh dust Elbereth on hero tile. I tools and initial inventory checked, bag blessed16, sword +6 blessed, shield/armor intact, e arrows now cursed, no MR. Clear east25,17 and26,17 then known diagonal27,16 offers best distance and break LOS, west23,17 adjacent lich and NW23,16 pet. Execute one move east only after live check, immediately reassess. No attack, no blindly waiting, no random wand/potion. Source mcastu monster spell cooldown min2, death touch lethal without MR. Preserve as much distance as possible. Two tame kittens confirmed, one leashed with BUC uncertainty after spell, monitor actual and detach only if safe/needed. Previous route toward Minetown neutral altar, goal safe escape first.",
+  "next_action": "Return from Mines5 to D4 along verified local tiles; reassess gear acquisition, MR and armor. Do not reenter Mines6 without critical-threat countermeasure. Heal further only if safe or in emergency, avoid risking kitten unnecessarily.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3448,6 +3451,12 @@
       "observed_at": "2026-12-31T07:07:58.994Z",
       "turn": 14855,
       "summary": "Second kitten tamed with N tripe T14844, both exact tame (one leashed). Lower tunnel avoids teleport and north bee lane, G/h peaceful confirmed; rust gush hit leashed kitten T14851, verified still tame and both visible. Wolf25,17 farlook, after stepping24,17 master lich suddenly visible23,18, exact 'master lich touches you! ... casts a spell ... You feel as if you need some help.' Source monst.c LV17 cold/mage and mcastu.c rndcurse, full87. First dust misspelled, second exact E T14855, wolf fled. Inventory free checks show e2 cursed arrows and exact blessed BoH containing16, essential visible gear intact. No death or other status. G2/G8 critical, no spellcasting exposure by voluntary combat, select immediate retreat east."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T07:13:18.493Z",
+      "turn": 14876,
+      "summary": "Invisible master lich summoned foes, minotaur triple hit to 54/87 T14860; exact tame kitten swap T14861 succeeded. Invisible lich blocked SW and destroyed cloak T14862, AC−3. Escaped west through tunnel and native up to Mines5 T14876; one leashed kitten followed, other not verified. Bless p healed 58→78. Character alive, XL9 XP4071, reflection, +6 sword, no MR. G2/G8 retreat succeeded instead of direct combat. No fabricated kills."
     }
   ],
   "model_metadata": {
