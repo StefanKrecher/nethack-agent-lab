@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3108,
+  "sequence": 3109,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T02:38:39.887Z",
-  "checkpointed_at": "2026-12-31T02:38:39.887Z",
-  "base_revision": "ad978b0d929e4ec62d93698ec087bcdfec9d7ebb",
+  "observed_at": "2026-12-31T02:43:51.511Z",
+  "checkpointed_at": "2026-12-31T02:43:51.511Z",
+  "base_revision": "047191c82a18b4716cddb7bb0682f4f9624c2788",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 16,
-    "turn": 12462,
-    "x": 32,
-    "y": 13
+    "turn": 12511,
+    "x": 43,
+    "y": 9
   },
   "stats": {
-    "hp": 88,
+    "hp": 89,
     "hp_max": 89,
     "power": 16,
     "power_max": 16,
@@ -418,7 +418,7 @@
       "quantity": 1,
       "buc": "noncursed",
       "wear": "carried",
-      "notes": "Bought20z T8651; BUC check before use, cursed leash can choke pet. D13 isolated drop24,14 T10786; dog visible normal step T10789, remained then left with ( visible T10790; exact recovered T10792. Attached T10793, exact successful removal T10794 (rules out cursed per apply.c), reattached T10795. In use on tame large dog. Maintain Chebyshev distance<=3; stop if leash pulls, snaps or unexpectedly can't detach. Source noncursed no choking, can detach normally; don't rely on leash alone for dangerous terrain.; T11006 dog whined adjacent known bear trap. Source dogmove.c leashed pets whimper when candidate trap tile, unleased pets usually avoid known traps (39/40). Removed exact T11007, mitigated hazard, reattached outside room T11025. Avoid leashing when trap exposure possible; detaching preserves avoidance.; T11265 removed at55,5 before bear trap, dog ate bugbear, safely bypassed x51,5 along y6 and reattached T11294 at47,6 once away. T11368 exact dog hit by second giant boulder, alive and following outside locked door, no HP level known; don't expose to giant again. T11569 teleport separated pet; T11574 exact 'Its leash snaps loose!' after opening SE door failed to bring dog close; currently unattached, dog last observed70,9 before trap, condition unknown. T11604 broke boulder59,5 with pickaxe while no threats, dog appeared. Re-equipped +5 sword T11605, R high whistle, exact farlook tame large dog59,5, reattached P T11606 after reconciling threat and terrain. Pet recovered alive; no observed HP. T11618 detached before crossing known teleport trap vicinity, both avoided via72,7→73,8→74,9. Reattached T11632 in D14 down room away from trap; dog adjacent x11,6 at T11725."
+      "notes": "Bought20z T8651; BUC check before use, cursed leash can choke pet. D13 isolated drop24,14 T10786; dog visible normal step T10789, remained then left with ( visible T10790; exact recovered T10792. Attached T10793, exact successful removal T10794 (rules out cursed per apply.c), reattached T10795. In use on tame large dog. Maintain Chebyshev distance<=3; stop if leash pulls, snaps or unexpectedly can't detach. Source noncursed no choking, can detach normally; don't rely on leash alone for dangerous terrain.; T11006 dog whined adjacent known bear trap. Source dogmove.c leashed pets whimper when candidate trap tile, unleased pets usually avoid known traps (39/40). Removed exact T11007, mitigated hazard, reattached outside room T11025. Avoid leashing when trap exposure possible; detaching preserves avoidance.; T11265 removed at55,5 before bear trap, dog ate bugbear, safely bypassed x51,5 along y6 and reattached T11294 at47,6 once away. T11368 exact dog hit by second giant boulder, alive and following outside locked door, no HP level known; don't expose to giant again. T11569 teleport separated pet; T11574 exact 'Its leash snaps loose!' after opening SE door failed to bring dog close; currently unattached, dog last observed70,9 before trap, condition unknown. T11604 broke boulder59,5 with pickaxe while no threats, dog appeared. Re-equipped +5 sword T11605, R high whistle, exact farlook tame large dog59,5, reattached P T11606 after reconciling threat and terrain. Pet recovered alive; no observed HP. T11618 detached before crossing known teleport trap vicinity, both avoided via72,7→73,8→74,9. Reattached T11632 in D14 down room away from trap; dog adjacent x11,6 at T11725. T12479 removed leash safely from trapped dog, T12503 reattached after exiting pit room, exact 'You slip the leash around your large dog.' Dog alive x43,8."
     },
     {
       "letter": "Q",
@@ -655,6 +655,15 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "D16 Maganasipi general store x8,3, verified 20z quote, paid T12275 exact bought, $456. No debt. BUC before use; blind telepathy already known intrinsic, use brief controlled scan then remove in safe location, no blind travel/fighting. T12339 exact recovered uncursed from lawful altar D15 x65,5. Safe to wear briefly for controlled telepathy; remove before moving. T12342–43 and T12346–47 & T12407 proven reversible P v, R (auto-removes only accessory), blind telepathy sees distant sentient monsters. No movement while blind; scan when safe and remove immediately."
+    },
+    {
+      "letter": "o",
+      "identity": "bag (type unknown)",
+      "appearance": "bag",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 x43,9 farlook exact bag, adjacent search no hidden monster, pickup exact T12511. Do not apply unknown bag (bag of tricks may summon). Source 3.6.7 pickup.c do_loot_cont: floor #loot bag of tricks bites rnd(10), identifies, aborts; bag holding cursed contents loss possible. BUC before use; no magic bag/wand of cancellation inside any bag of holding."
     }
   ],
   "identified_items": [
@@ -904,7 +913,8 @@
     "D16 north route17,11→16,10→15,9→14,8→13,7→11,7→11,6→8,6. At T12264 second @ x7,4 exact farlook peaceful Maganasipi (merchant), hero x8,6 confirmed by expected move from9,6 west and second @ there; parser first @ wrong; dog9,6. Nearby shop room x4..6 y3..4, item glyphs %, weapons ), merchant at x7,4. Door access geometry not yet verified. Chugging sound T12260 elsewhere, no hostile visible. Gold476 and camera, unknown potions/scrolls/rings. Shop strategic ID/price opportunity.",
     "D16 Maganasipi general store x4..15 y3..4, entrance open door7,5 from corridor7,6→8,6. Shopkeeper first @, actual hero confirmed via expected position/farlook, currently hero8,3, shkp6,4, dog8,4. Search adjacent stock T12268 revealed small mimic6,3 (even real priced spear tile can overlay monster), hero83 then min75/89, three +6 sword attacks killed T12271, no shopkeeper attack or debt. Blindfold8,3 genuine bought20 T12275; scroll9,3 genuine GHOTI sale133 likely base100 not identify, not acquired. Plate mail620 not afforded, leather jacket10 inferior. Own scroll o UC price offered10, declined and recovered. Need recover pickaxe last dog-held before departing. Shopkeeper remained peaceful, dog present.",
     "D16 Maganasipi general store no debt exact T12278 after paid blindfold and price-tested own o. Read identify o actual, selected p2 and exact healing. Nonattacking m h 'Pardon me, Maganasipi' dislodged peaceful shkp then exited via7,4→7,5→7,6→9,6. Dog pickaxe dropped8,6 T12304, recovered T12305. Monitored short recovery until full89 T12324. Current native save outside store x8,6 dog7,5, no hostile. Shop stock GHOTI scroll sale133 not ID; real spear3 and ordinary armor, plate620 unaffordable, potential other goods but no urgent buys. Native up17,13 known via north route; portal not identified.",
-    "D16 T12346–12462: ordinary down26,6 in stair room x25..28 y3..6; black pudding statue25,3 farlook exact no threat, sink/#28,3 untested. From up17,13 via18,16→20,16→20,12→23,9→23,5→open door24,5. Gold71 at25,4, another25 at63,6, total552. East exit29,4→30,6→long corridor y6 x30–57; secret passage50,6 found T12382 one search at49,6. East door58,6 untrapped/open T12391, ordinary dark room x59..63 y3..8, fountain59,4, no other exit found. Back to30,7→30,11→28,11→28,15 into room x30..33 y13..15, open north door33,12 exact farlook T12462, closed east door34,13. Squeaky board31,14 and spiked pit33,13 (2 HP T12457, no poison effect observed; crawled out and moved off to32,13 T12462). Dog33,14, fed one tripe N. Avoid both ^. Blind telepathy scans at stairs and east room revealed shopkeeper and distant e around southeast y16, exact identity unknown. No blind travel, no other visible monsters. Unexplored remainder D16 southern/central, likely quest portal; no deliberate entry."
+    "D16 T12346–12462: ordinary down26,6 in stair room x25..28 y3..6; black pudding statue25,3 farlook exact no threat, sink/#28,3 untested. From up17,13 via18,16→20,16→20,12→23,9→23,5→open door24,5. Gold71 at25,4, another25 at63,6, total552. East exit29,4→30,6→long corridor y6 x30–57; secret passage50,6 found T12382 one search at49,6. East door58,6 untrapped/open T12391, ordinary dark room x59..63 y3..8, fountain59,4, no other exit found. Back to30,7→30,11→28,11→28,15 into room x30..33 y13..15, open north door33,12 exact farlook T12462, closed east door34,13. Squeaky board31,14 and spiked pit33,13 (2 HP T12457, no poison effect observed; crawled out and moved off to32,13 T12462). Dog33,14, fed one tripe N. Avoid both ^. Blind telepathy scans at stairs and east room revealed shopkeeper and distant e around southeast y16, exact identity unknown. No blind travel, no other visible monsters. Unexplored remainder D16 southern/central, likely quest portal; no deliberate entry.",
+    "D16 T12463–12511: source apply.c jump + dothrow.c hurtle_step verified straight visible <=3 range, pass pit intermediate outside Sokoban, diagonal into open door forbidden and monster collision unsafe. Successful exact jumps33,14→33,12 T12468, 32,13→34,13 T12492, no HP damage. Dog independently fell into pit repeatedly including after leash detached (T12469, T12475, T12496); #untrap successful T12470/T12485/T12500, all dog alive; two ordinary wall openings32,12 (T12482) and34,14 (T12496) bypass pit for hero/pet. Rewielded +6 sword immediately. North33,11 dead-end, no successful search. East door34,13 untrap/open from33,14 diagonally; new bypass34,14→35,13→35,12→35,11→36,11→37,10→37,9→40,9→open41,9. Reattached leash at36,11 T12503. Central room x42..46 y8..10, north open door42,7; bag o at43,9 acquired T12511 unknown type/BUC. Current hero x43,9, dog43,8 last actual. Full89/89. Avoid future unnecessary return through pit room; known shortcut via dig openings if needed."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -958,7 +968,8 @@
     "NEW quantum mechanic65,10 farlook exact T12026, speed12 LV7 AC3 MR10, AD_TLPT claw1d4, source mhitu.c uncancelled tele() may separate hero and dog; MC3 not guaranteed. No prayer while approaching hostile.",
     "CRITICAL cockatrice46,4 T12189: speed6, bite1d3 active AD_STON touch potentially delayed stoning, passive AD_STON instant if unprotected. Source uhitm.c passive AD_STON checks W_ARMG with neither gloves nor wielded weapon; actual blessed +6 long sword equipped AND uncursed gloves. mhitu.c AD_STON hiss chance can start five-turn stoning independent of ordinary HP, C2 lizard corpses checked carry; eat exact C immediately if stiff/stoned, source eat.c PM_LIZARD fix_petrification, not cockatrice corpse. Do not kick, bare-hand, touch/carry corpse, or expose pet. Dog behind blocks safe retreat without swapping adjacent to cockatrice. Camera BUC/charges unknown (apply.c cursed camera can self-flash) not reliable now.",
     "D16 shocking sphere22,8 source monst.c LV6 speed13 AC4, AT_EXPL AD_ELEC4d6, no corpse; no confirmed Shock_resistance, reflection doesn't cover blast, source mhitu.c explmu direct max24, optionally halves with Dex, no inventory-destroy routine in this branch. Avoid voluntary blast; camera uncursed t tested 1 charge, adjacent/below distance3 can blind/flee 75% if nonresistant (uhitm.c flash_hits_mon). Not guaranteed, no weapon swap; current target awake and hostile, cardinal line clear, pet behind.",
-    "D16 spiked pit33,13 in front of two doors, 2HP damage T12457 and ~5 turns immobile to edge; possible poison risk without PR, avoid re-entry. Squeaky board31,14 wakes hosts, avoid. Gate G2/G6: do not walk to pit merely to reach doors; consider source-backed jump/diagonal door interaction or safe alternative. Distant e glyph via blindfold telepathy may be dangerous eye/sphere, identify before encounter."
+    "D16 spiked pit33,13 in front of two doors, 2HP damage T12457 and ~5 turns immobile to edge; possible poison risk without PR, avoid re-entry. Squeaky board31,14 wakes hosts, avoid. Gate G2/G6: do not walk to pit merely to reach doors; consider source-backed jump/diagonal door interaction or safe alternative. Distant e glyph via blindfold telepathy may be dangerous eye/sphere, identify before encounter.",
+    "Trapped dog recurrence despite player jump safety. Avoid pit-dependent routes for pets; if trapped #untrap from adjacent safe location (source trap.c help_monster_out probabilistic, weight check), exact rescue evidence; consider terrain bypass early, not repeated crossing. Jump path source dothrow.c: diagonal open doors cause wall collision; intermediate pit passes outside Sokoban, final landing still triggers. Unidentified bag o no apply, floor loot only after G4 and BUC, preferably pet/altar."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -970,7 +981,7 @@
     "D16 p2 blessed healing 8d4, blindness/sickness cure confirmed source; h1 holy water; reversible UC blindfold for distant sentient detection, not escape. Current from x32,13 via x32,14→31,15→30,15→28,15→28,11→30,11→30,6→29,4→25,5→24,5→23,5→23,9→20,12→20,16→18,16→17,13 up; dog adjacent before stairs; avoid pits33,13/board31,14."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D16 x32,13 T12462 HP88/89, $552. Dog fed one N, at33,14, known stachelgrube33,13 and board31,14. Do not reenter spike pit; verify 3.6.7 jump/apply rules and doorway geometry, or safe alternate route. North open door33,12 and east closed34,13 beyond pit; seek safe passage, preserve PR/MR objective; no fountain until PR.",
+  "next_action": "D16 x43,9 T12511 full89, unknown bag o acquired and dog alive/reattached. Test BUC via isolated pet behavior if quick or next altar, only source-backed floor #loot; no apply blindly. Seek useful contents/escape/MR/PR, use north open doorway and other remaining safe route. No gratuitous return pit; if needed safe dig openings32,12 and34,14. G2/3 no blind actions near unknown e.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2790,6 +2801,12 @@
       "observed_at": "2026-12-31T02:38:39.887Z",
       "turn": 12462,
       "summary": "D16 recovered, new down26,6, two gold piles 71+25=552, eastern room fountain59,4, secret passage50,6. Reversible blindfold scan verified, e distant y16. Dog fed exact N, squeaky board31,14. Spiked pit33,13 2HP damage no poisoning seen, escaped T12462 x32,13 HP88; north33,12 farlook open door. No other visible hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T02:43:51.511Z",
+      "turn": 12511,
+      "summary": "Two exact jump pass-over messages and fullHP landings; dog falls pit, #untrap rescues (three exact); detached leash, created wall bypasses32,12 and34,14, re-wield exact +6 sword and reattached dog. New central room via east corridor/door41,9. Bag o exact pickup T12511. Hero full89, dog alive."
     }
   ],
   "model_metadata": {
