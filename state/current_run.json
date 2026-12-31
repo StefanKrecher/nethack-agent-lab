@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3291,
+  "sequence": 3292,
   "run_id": "attempt-27",
-  "status": "paused",
-  "observed_at": "2026-12-31T15:26:55.077Z",
-  "checkpointed_at": "2026-12-31T15:26:55.077Z",
-  "base_revision": "1e920936dd360a5c6aae4ff5f7de266d3b00614c",
+  "status": "active",
+  "observed_at": "2026-12-31T15:35:39.207Z",
+  "checkpointed_at": "2026-12-31T15:35:39.207Z",
+  "base_revision": "6e8eda64a0fd8bbd56b4ffb4567a6daaaf55a2e6",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -1728,7 +1728,8 @@
     "D18 small mimic23,15 exact via ESP, not currently adjacent. Known fire elemental on D18 may still cause inventory/gear losses even with FR, source-check before engagement; new F/R intrinsic not blanket immunity.",
     "D19 previously captain and leprechaun; no visible now; old map not proof of safe current route. Fire elemental on D18 destroyed at T18375; other monsters can spawn. D20 previously high risk U/T/z, now upgraded artifact and defenses but no MR or independent escape; G3 before descent.",
     "D19 captain T18405 fled after flash; not killed, preserve avoidance on return. D20 exact arrival full HP with dog and distant T, must identify. No MR or independent escape; potential next special level Medusa: verify version depth/layout/access/return and gate before any optional descent.",
-    "D20 rock troll not killed, last54,4 before exit. Prior U/z remain unresolved, only local SE room cleared. G7 blocks next unknown special level without sufficient readiness and verified independent escape; neither depth nor absence of a local threat establishes Medusa readiness. Reflection source-confirmed against floating eye passive gaze, but still prefer ranged; never assume other special effects reflect."
+    "D20 rock troll not killed, last54,4 before exit. Prior U/z remain unresolved, only local SE room cleared. G7 blocks next unknown special level without sufficient readiness and verified independent escape; neither depth nor absence of a local threat establishes Medusa readiness. Reflection source-confirmed against floating eye passive gaze, but still prefer ranged; never assume other special effects reflect.",
+    "Source 3.6.7 dat/dungeon.def confirms Dungeons of Doom length (25,5), Medusa at (-5,4) relative and Castle (-1,0): next D21 may be Medusa. Do not descend without special-level gate. Source trap.c chest_trap: PR/FR/shock mitigate poison and HP damage, not item loss; electric destroys rings/wands despite shock resistance, explosion up to36 HP and destroys container/floor objects, paralysis up to30 turns. Isolate room, use #untrap and key, protect valuable gear, verify after each action. No untested wand into BoH."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1751,7 +1752,7 @@
     "Current D15 lawful altar65,5; native ordinary down66,5 adjacent, open west door64,6, south known route65,9. G UC healing open (not escape). Known C lizard, camera conditional, q conditional on undead; no true instant escape."
   ],
   "objective": "Build on crown and Excalibur; obtain MR, escape, ranged ammunition, stronger AC and quest XP. Verify Medusa/Castle gates before deeper progression.",
-  "next_action": "Resume same EU account/nh367-hdf save, verify D20 hero64,15 T18447 and dog adjacent, no status. G7 before unknown next level: research version-specific Medusa range/layout and required safeguards. D20 NE box69,4 or SW box13,16 possible acquisition opportunities (now PR acquired; verify exact trap and safe route); avoid unsafe troll/umber hulk. Seek MR, independent escape, XL14, stronger AC; do not descend automatically. G UC healing open, two knives and f exact, y/B/I packed, e ruby ring unidentified. Lamp off, turn on when safe.",
+  "next_action": "Check D20 NE box69,4 via north door67,13 and known east corridor, no next-level descent until G7. Use source-backed container safeguards and acquire resources. Verify every new creature/prompt.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4675,6 +4676,12 @@
       "observed_at": "2026-12-31T15:26:55.077Z",
       "turn": 18447,
       "summary": "D20 hero64,15 next to native down63,15, dog64,16, full HP103/103, XP7634 XL10, AC−6, gold294, no status, z lamp OFF. Floating eye killed, p2 knives and f UC axe recovered. S/y returned same EU Hardfought launcher Ensslin r Resume last save [nh367-hdf]. No descent to D21."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T15:35:39.207Z",
+      "turn": 18447,
+      "summary": "EU Hardfought original launcher Ensslin r [nh367-hdf] restored vanilla 3.6.7-1; dwarven Valkyrie welcome, D20 x64,15 T18447 HP103/103, XP7634 AC−6 $294, no status; dog64,16, lamp OFF, exact checkpoint. Single owner recovered cleanly."
     }
   ],
   "model_metadata": {
