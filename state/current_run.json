@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3069,
+  "sequence": 3070,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-31T00:23:27.206Z",
-  "checkpointed_at": "2026-12-31T00:23:27.206Z",
-  "base_revision": "eb95fbbe0a24491bb3ce89df9a462405ceac11b0",
+  "status": "paused",
+  "observed_at": "2026-12-31T00:26:43.306Z",
+  "checkpointed_at": "2026-12-31T00:26:43.306Z",
+  "base_revision": "1d48f4a574a97d4a1092cf0613743a4e4b12239e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 14,
-    "turn": 11430,
-    "x": 55,
-    "y": 9
+    "turn": 11452,
+    "x": 72,
+    "y": 19
   },
   "stats": {
     "hp": 78,
@@ -33,7 +33,7 @@
     "xl": 8,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 7,
+    "gold": 107,
     "strength": 18,
     "strength_display": "18/05",
     "dexterity": 12,
@@ -46,19 +46,19 @@
   "confirmed_protections": [
     "Current worn +0 polished silver shield A provides reflection; source NetHack 3.6.7_Released objnam.c/objects.c. MC3 via UC +2 cloak of protection; AC−4 with +0 scale mail, helmet, riding gloves and jumping boots. Reflection does not prevent physical projectiles or poison; no MR/PR/FR confirmed.",
     "Intrinsic cold resistance from role and freezing sphere exact 'You seem unaffected by it' T10820; intrinsic speed from Valkyrie XL7 T7644; intrinsic telepathy from fresh floating eye T6874 (minded monsters when blind, not general ESP while sighted). No other confirmed resistances.",
-    "+3 long sword in hand, Expert skill exact inventory and #attributes T11210. Two nonrotting lizard corpses C for actual stoning cure (not passive immunity). Worn snow boots identified jumping boots in prior observed use, only line/range/terrain-limited movement, not independently reliable escape.",
-    "Tame large dog with noncursed P leash exact I T11210, last70,6. Detach when approaching known trap; source dogmove.c leashed pets whimper and may enter traps, unleased pets usually avoid known traps. Cat killed T10760. No old wards assumed effective; exact dust at33,12 T11139, later dog crossed; verify before relying. No available independently guaranteed escape or known healing."
+    "+5 long sword in hand, Expert skill #attributes T11210 and +5 exact I T11431. Two nonrotting lizard corpses C for actual stoning cure (not passive immunity). Worn snow boots identified jumping boots in prior observed use, only line/range/terrain-limited movement, not independently reliable escape.",
+    "Tame large dog with noncursed P leash exact I T11210, last72,18. Detach when approaching known trap; source dogmove.c leashed pets whimper and may enter traps, unleased pets usually avoid known traps. Cat killed T10760. No old wards assumed effective; exact dust at33,12 T11139, later dog crossed; verify before relying. No available independently guaranteed escape or known healing."
   ],
   "hypotheses": [],
   "status_effects": [],
   "inventory": [
     {
       "letter": "a",
-      "identity": "+3 long sword",
+      "identity": "+5 long sword",
       "buc": "uncursed",
       "quantity": 1,
       "wear": "wielded",
-      "notes": "Exact starting inventory T1; source u_init.c starter weapon; seek lawful Excalibur at XL5 only once requirements safe. Purchased 80z ETAOIN SHRDLU T2231, controlled read T2250 produced black glow and exact +0 sword (cursed enchant weapon), not formal BUC of sword. Do not retreat from Excalibur plan, +0 eligible. Minetown neutral altar T3298–3350 BUC drop/pick, exact i T3351. T6687 gecko kill unlocked skill; #enhance T6688 exact 'You are now more skilled in long sword.' 3.6.7 weapon.c Skilled +2 tohit and +1 damage compared to Basic. T10790 three controlled hits killed elf zombie, confidence prompt. #enhance exact a long sword Skilled, selected T10795 'You are now most skilled in long sword' (Expert).; T10979 exact c read at full HP, blue glow, I +3 long sword weapon in hand (blessed scroll inferred from +3)."
+      "notes": "Exact starting inventory T1; source u_init.c starter weapon; seek lawful Excalibur at XL5 only once requirements safe. Purchased 80z ETAOIN SHRDLU T2231, controlled read T2250 produced black glow and exact +0 sword (cursed enchant weapon), not formal BUC of sword. Do not retreat from Excalibur plan, +0 eligible. Minetown neutral altar T3298–3350 BUC drop/pick, exact i T3351. T6687 gecko kill unlocked skill; #enhance T6688 exact 'You are now more skilled in long sword.' 3.6.7 weapon.c Skilled +2 tohit and +1 damage compared to Basic. T10790 three controlled hits killed elf zombie, confidence prompt. #enhance exact a long sword Skilled, selected T10795 'You are now most skilled in long sword' (Expert).; T10979 exact c read at full HP, blue glow, I +3 long sword weapon in hand (blessed scroll inferred from +3).; second verified pet noncurse c enchant weapon T11431, exact blue glow and i +3→+5; blessed inferred. Do not read additional noncursed enchant on +5 without source-backed overenchant assessment."
     },
     {
       "letter": "c",
@@ -586,10 +586,10 @@
     {
       "letter": "c",
       "identity": "scroll of enchant weapon",
-      "buc": "noncursed",
-      "quantity": 1,
+      "buc": "blessed",
+      "quantity": 0,
       "wear": "carried",
-      "notes": "D14 T11414 exact scroll found x48,8. Dropped isolated T11415, dog picked up exact T11422, drop T11429 at55,9, retrieved exact c T11430. Noncurse source dogmove.c !obj->cursed. Not z cursed; verify inventory."
+      "notes": "D14 T11414 exact scroll found x48,8. Dropped isolated T11415, dog picked up exact T11422, drop T11429 at55,9, retrieved exact c T11430. Noncurse source dogmove.c !obj->cursed. Not z cursed; verify inventory.; consumed T11431, exact gain from +3→+5 (source read.c blessed rnd(3-spe/3)), no injury."
     }
   ],
   "identified_items": [
@@ -811,7 +811,8 @@
     "D13 stone giant finally confirmed dead T11221 at60,4. G2: approached from62,4 after full HP, let it advance one tile per observed turn to60,4, held x61,4 with retreat east and dog behind. Three controlled +3 Expert sword hits, one giant hit12 HP (78→66, above60 break threshold), no boulder/other effects. Cleared exactly three boulders on pile by confirmed single dig actions T11224/27/30, no new threat, sword re-equipped T11231. Fresh giant corpse at60,4 exact ':'; ate immediately T11231–57 while safe, source eat.c is_giant strength increase, no poison, actual 'You feel very strong!' St18/03→18/05, satiated HP73. Picked two missed arrows back m7 and blue gems+3 I4; no burden. Left 123 rocks and leather armor on60,4. Dog61,4, leashed.",
     "D13 west route after giant killed: bugbear identified x54,7 T11260, two checked expert sword hits killed T11263 XP1885, dog ate. Detached leash T11265 near trap; crossed y6 safely avoiding51,5, killed lizard T11287 XP1922, dog ate; reattached T11294 once safe at47,6. Three nearby Manes individually killed T11296/97/11300 no damage, fourth east corridor avoided. West via41,8→37,10→31,6→26,4→NW room. Peaceful gnome exact /M, no attack. Door19,7 found open by farlook, explored via19,8→21,8→21,10→25,10, targeted search found hidden locked door25,11 T11339, disarmed check/unlocked/opened T11341. New shortcut to native down room x23–27 y12–15. Leprechaun /M x23,15; attempted bow/w shot, missed T11344, two enemy actions one hit1 and gold stolen335→7; teleported, don't pursue. Sword restored and HP full. Avoid using weak bow with fast foe within 2; consider sword/pet/leave with safe geometry rather than risking gold. Original giant killed; **second stone giant** (group possibility) T11367/68 x36,14 threw boulder at dog, dog confirmed alive and recovered inside down room. Retreat x29,14→28,14→27,14→26,13, dog followed, east door28,14 closed/locked T11376. No reliance on lock. SW door35,17 already open and linked into corridor x33,17→33,14; additional Manes killed T11353/56/60 with max1 injury, no resources. D13 geographically explored incl two final doors. At23,15 down exact ':' T11380, dog24,15 attached next, no hostile visible. Gold7, food O2 N2 C2, normal/unencumbered, no known heal, HP full, +3 sword Expert/reflection MC3/intrinsic cold speed telepathy.",
     "D14 ordinary native arrival T11381 x74,6, lit room x70–76 y5–9. Up exact ':' x74,6, dog75,6 tame and leashed /M. Exact straw golem x70,9 (low physical threat, no poison, no special disable). Closed west door69,6, south open69,10? actual row10 '-.---.---' doors at70,10 and74,10 (verify). No HP/status loss. D13 return room second giant outside locked east door28,14, no guarantee safe if retreat. Goal resources/ID/PR/escape, not depth.",
-    "D14 straw golem killed two controlled hits T11383, no damage XP1951. Opened west door69,6 after trap check T11386, west corridor to60,6→60,5→49,5 dead end. Bounded search yielded hidden passage48,5 T11407. West to44,5→44,8 into lit room x46–58 y7–11, scroll48,8, gold57,10, #54,9 (possibly sink, not used). Enchant weapon scroll picked and BUC tested via dog exact pickup/drop, recovered c T11430 x55,9, dog56,9 attached, no hostile full HP."
+    "D14 straw golem killed two controlled hits T11383, no damage XP1951. Opened west door69,6 after trap check T11386, west corridor to60,6→60,5→49,5 dead end. Bounded search yielded hidden passage48,5 T11407. West to44,5→44,8 into lit room x46–58 y7–11, scroll48,8, gold57,10, #54,9 (possibly sink, not used). Enchant weapon scroll picked and BUC tested via dog exact pickup/drop, recovered c T11430 x55,9, dog56,9 attached, no hostile full HP.",
+    "D14 resource room current x46–58 y7–11, c B/U enchant used T11431 exact I +5 sword, z cursed untouched, m6 I4 exact. Gold100 at57,10 picked T11434 $107. Route east door59,10→60,10→60,13→61,13→61,16→62,16→62,17→65,17→65,18→66,18 into dark southeast room; native down72,19 confirmed ':' T11452. Dog72,18 leashed, no hostile seen, HP full78, normal status. Native S/y verified same account launcher r [nh367-hdf] after this observation. North branch60,9 and many unexplored D14 rooms, no descent now."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -865,10 +866,11 @@
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
     "Dust Elbereth is conditional; exact ground readback and flee observed T2646, no durable ward. Two ants west; corridor exit27,15 east, known D5 route to up54,6. South door6,14 locked. No known healing or teleport consumables.",
     "D8 burned exact Elbereth x12,14, T5730 readback; ward does not protect from all threats. East corridor and known up33,7. No independent reliable escape yet.",
-    "D13 native up39,14 and down23,15; neither near current NE room, up route threatened by stone giant. Dog attached and ordinary speed. South/east long loop via54,9→54,13→55,16→58,17 southeast fountain room; west alternate NE door63,4→60,4→60,5 corridor and room39–52,y5–7 (bear trap51,5, avoid), north door53,5/south53,7. No independent reliable escape; use geometry, immediate observed movement, barriers only delay, conditional prayer not guaranteed. Current NE room x69,6 two exits west and no visible threat."
+    "D13 native up39,14 and down23,15; neither near current NE room, up route threatened by stone giant. Dog attached and ordinary speed. South/east long loop via54,9→54,13→55,16→58,17 southeast fountain room; west alternate NE door63,4→60,4→60,5 corridor and room39–52,y5–7 (bear trap51,5, avoid), north door53,5/south53,7. No independent reliable escape; use geometry, immediate observed movement, barriers only delay, conditional prayer not guaranteed. Current NE room x69,6 two exits west and no visible threat.",
+    "D14 native up74,6; route current72,19→72,18→66,18→65,18→65,17→62,17→62,16→61,16→61,13→60,13→60,10→59,10→resource room→45,8→44,8→44,5→48,5 hidden corridor→60,5→60,6→69,6→74,6. Exact native down72,19, not entered. Several alternate branches e.g.60,9 and south exits from arrival room unknown. No independent reliable escape, no PR/MR/known healing."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "G4/G6 PASS for c enchant weapon: exact identity, noncurse via dog pickup/drop, source 3.6.7 read.c at +3 gives +1 (UC) or +1/+2 (blessed) and chwepon overenchant danger only current spe>5; verify actual wielded +3 and c vs z cursed, full HP, no confuse, no threat. Read c once and verify weapon. Then pick gold57,10 and check room exits; no sink/fountain use until requirements. Seek formal ID/PR/MR/escape.",
+  "next_action": "Authorized handoff, not user pause. Resume same EU Ensslin nh367-hdf T11452 x72,19 HP78/78 Pw13/13 AC−4 MC3 XL8 XP1951 $107 St18/05 Wi10 +5 long sword Expert, dog72,18 attached, normal/unencumbered. Native D14 up74,6/down72,19 exact. Verify number_pad/display, dog and nearby dark room. Do NOT descend yet: D14 many unexplored routes (east end of room, north branch60,9, south exits70,10/74,10 at arrival, other map); goal actual ID/altar/PR/MR/escape, not depth. D15 may be Rogue special per source dat/dungeon.def 15–18, G7 required if applicable. No further enchant scroll blind, +5 sufficient now. D13 second stone giant still alive, dog boulder hit but recovered. Avoid repeating leprechaun weak ranged tactic with fast foe close. No fountain/sink blind tests. Full food supplies O2 N2 C2; known zero/failed wands not escape.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2454,6 +2456,12 @@
       "observed_at": "2026-12-31T00:23:27.206Z",
       "turn": 11430,
       "summary": "D14 straw golem safely killed. Hidden passage48,5 discovered by targeted search; room entered, exact enchant weapon roll found, dog pickup/drop confirmed noncurse, c retrieved at55,9 full HP. G4/G6 pre-use evidence."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T00:26:43.306Z",
+      "turn": 11452,
+      "summary": "Second verified noncurse enchant c read T11431 exact +5 weapon, recovered 100 gold to107, explored SE tunnel and dark down room, exact native down72,19, dog72,18 leashed, full HP, no hostile visible. Native S/y restored launcher same account/version."
     }
   ],
   "model_metadata": {
