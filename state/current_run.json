@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3257,
+  "sequence": 3258,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T13:10:30.954Z",
-  "checkpointed_at": "2026-12-31T13:10:30.954Z",
-  "base_revision": "086ef277b82439df9b54683bb5fb04b6e7c15d18",
+  "observed_at": "2026-12-31T13:11:15.823Z",
+  "checkpointed_at": "2026-12-31T13:11:15.823Z",
+  "base_revision": "c5431e98ee3908ca6ad93599d0c76700a0550a11",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 20,
-    "turn": 17397,
-    "x": 3,
+    "turn": 17400,
+    "x": 7,
     "y": 10
   },
   "stats": {
@@ -877,11 +877,11 @@
     },
     {
       "letter": "m",
-      "identity": "pyramidal amulet (unidentified)",
+      "identity": "amulet of ESP (behavior/source-confirmed; pyramidal)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "worn",
-      "notes": "Retrieved from blessed BoH T15420, altar lawful Tyr no flash T15421, exact pickup m UC T15422. identity uncertain; do not wear without resolving amulet of strangulation/other auto-curse risk, as no holy water or remove curse. T17372 exact 'uncursed pyramidal amulet (being worn)' no strangulation, disintegration, gender/status change. Source 3.6.7 do_wear.c Amulet_on/off shows UC strangulation can be removed within6, no autocurse on wear; timeout.c Sleep_resistance blocks SLEEPY. Identity not assumed, no confirmed PR yet."
+      "notes": "Retrieved from blessed BoH T15420, altar lawful Tyr no flash T15421, exact pickup m UC T15422. identity uncertain; do not wear without resolving amulet of strangulation/other auto-curse risk, as no holy water or remove curse. T17372 exact 'uncursed pyramidal amulet (being worn)' no strangulation, disintegration, gender/status change. Source 3.6.7 do_wear.c Amulet_on/off shows UC strangulation can be removed within6, no autocurse on wear; timeout.c Sleep_resistance blocks SLEEPY. Identity not assumed, no confirmed PR yet. T17400 sighted fullHP/no Blind, farlook peaceful tengu13,8 behind stone from7,10 explicitly [seen: telepathy]. Same armor/sword as before; only new worn m. NetHack 3.6.7 include/youprop.h Unblind_telepat (ETelepat) and objects.c amulet of ESP extrinsic TELEPAT. Keep worn; not PR."
     },
     {
       "letter": "r",
@@ -1591,7 +1591,8 @@
     "Dark Mines enabled surprise soldier ant: speed18 and poison sting, no PR. Need light before further optional dark exploration; telepathy scout from safe position when useful. Never eat ant corpse without PR.",
     "Exact hostile minotaur D6 at16,14 T17239, near stairs12,14; avoid descent until reliable means to avoid/neutralize. It may move; do not assume confinement or treat old route safe. No pet following after retreat, status unknown.",
     "Terminal stale rendering and first @ parser in stores can misinterpret actual hero. D3 attempted chained farlook unexpectedly entered shop and reached peaceful attack prompt; declined and synchronized. One farlook only, ensure exact mode/result and actual position before another.",
-    "New sleeping potion G accessible, hit and sleep duration uncertain; use as conditional tactical relief only. Pyramidal amulet safely worn UC but unknown identity; do not infer PR or life saving."
+    "New sleeping potion G accessible, hit and sleep duration uncertain; use as conditional tactical relief only. Pyramidal amulet safely worn UC but unknown identity; do not infer PR or life saving.",
+    "New amulet of ESP provides sighted local telepathy; detects minded monsters only within range. Previously only blind intrinsic. Still need blind scans for farther threats and watch mindless enemies."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1613,7 +1614,7 @@
     "Current D19 down58,16 near native path to up68,4. D20 left after U/z/T, no independent escape; not safe to re-enter just for depth. Camera allows conditional close flash, one C lizard left; no known healing potion carried."
   ],
   "objective": "Utilize confirmed ring of levitation and reflection as major Medusa readiness gains; still obtain MR/PR/FR/escape, ranged gear and level-specific plan before dangerous progression. Retreat from optional Soko blockage to shops/altar/ID.",
-  "next_action": "D4 mapped path via13,10→31,12→43,19→47,16→54,11→53,5 ordinary down. Optional confirmed backup sleeping potion if 100 and no nearby hazards.",
+  "next_action": "Keep ESP worn and use its earlier detection to travel known main route; obtain confirmed extra sleeping potion if practical, then D15 altar. No claim of poison resistance.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4333,6 +4334,12 @@
       "observed_at": "2026-12-31T13:10:30.954Z",
       "turn": 17397,
       "summary": "D4 native up3,10 verified HP103, unencumbered, no statuses."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T13:11:15.823Z",
+      "turn": 17400,
+      "summary": "Peaceful tengu13,8 exact farlook seen: telepathy with sight and m worn. Source confirms extrinsic ESP; no other gear changed."
     }
   ],
   "model_metadata": {
