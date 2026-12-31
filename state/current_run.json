@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3325,
+  "sequence": 3326,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T18:14:11.423Z",
-  "checkpointed_at": "2026-12-31T18:14:11.423Z",
-  "base_revision": "26e96c8222b76ffdec980f9aafb4433349974d45",
+  "observed_at": "2026-12-31T18:16:05.461Z",
+  "checkpointed_at": "2026-12-31T18:16:05.461Z",
+  "base_revision": "532ea721dada9b41f4632aaea6782a55e3a2980f",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 4,
     "max_dungeon_level": 20,
-    "turn": 19413,
+    "turn": 19421,
     "x": 53,
-    "y": 5
+    "y": 7
   },
   "stats": {
     "hp": 103,
@@ -1297,7 +1297,7 @@
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "T19192 D9 x31,5 exact pickup menu s - a scroll of teleportation; T19193 exact r scroll of teleportation, accessible outside BoH. Identity confirmed actual name. BUC unknown; formal altar check required before routine planned escape. 3.6.7 read.c SCR_TELEPORTATION cursed/confused level-tele; ordinary uncertain destination/restriction, no-teleport levels block. Preserve for emergency, not test-read."
+      "notes": "T19192 D9 x31,5 exact pickup menu s - a scroll of teleportation; T19193 exact r scroll of teleportation, accessible outside BoH. Identity confirmed actual name. BUC unknown; formal altar check required before routine planned escape. 3.6.7 read.c SCR_TELEPORTATION cursed/confused level-tele; ordinary uncertain destination/restriction, no-teleport levels block. Preserve for emergency, not test-read.; D4 T19414–21 isolated test: : no objects at52,5, drop sole r, dog normal step onto52,5, exact 'The dog picks up a scroll of teleportation' T19417. Source NetHack 3.6.7 dogmove.c dog_invent requires !obj->cursed for pickup: noncursed established (blessed vs UC remains unknown). Dog exact drop T19420 at53,7; recovered r T19421, accessible. No reading/consumption. This is a verified noncursed, conditional escape on teleport-enabled levels while not confused; destination control not established."
     }
   ],
   "identified_items": [
@@ -1766,7 +1766,8 @@
     "D8 T19238–41: backtracked 34,7→35,8 and dog moved35,9, then34,7→33,7 with tame dog34,7 adjacent. Native ascent to ordinary D7 down41,19 verified, HP103/103, dog in small room near40,17 and another d outside near48,17; distinguish by farlook before any encounter. D7 up58,9 known; route north40,15→40,14→39,12→38,10→38,8 or east41,17→43,16→44,14→44,11→47,9→58,9. Avoid trap x5,15; investigate new dog if near path.",
     "D7 T19241–68: exact wolf east bypassed via north door40,15; invisible black light39,12 exact farlook. Source 3.6.7 mhitu.c AD_HALU Blind protection: P v, moved one tile, bumped invisible light, single wait produced exact 'It explodes! You seem unaffected by it.' T19246; removed UC blindfold T19247, no hallucination or damage. North room38,8→39,8→40,8→40,7, avoided boulder39,7, east door41,7→47,7. Gnome mummy at47,9 and peaceful tengu58,8 verified, goblin behind east wall. Moved along row9 to58,9 with pet adjacent; mummy remained behind at55,9. Native ascent D6 x72,4 T19268 (possible displayed pre-next-turn), pet73,4, fullHP/no status. No local enemy.",
     "D6 T19268–19332: known east–south route 72,4→69,5→68,6→69,16→60,15→53,15→52,16→51,15 (exact pet reluctance cursed orcish dagger52,15; avoided), 51,12→43,12→41,10→30,10→29,8→25,10→24,14→22,16→19,16→18,18→15,19. Far peaceful dwarf and hill orc avoided; exact peaceful gnome lord32,11 remained; dog independently bit it, hero did not attack, pet followed. New hidden door14,20 discovered on up, not needed. Pet16,18 adjacent; native ascent ordinary D5 x3,16 with pet4,16 fullHP/no status.",
-    "D5 T19332–19413: via known southwest room→13,17→13,16→24,16→28,15→28,13→26,12→26,8→25,7→25,3→40,3→40,2→49,2→49,3→54,6. Hobgoblin and peaceful dwarf bypassed. Lantern dim T19362, switched off T19363. Yellow light adjacent26,3 neutralized by UC blindfold T19366, exact unaffected, removed v T19367. Four exact jackals on east corridor individually killed without damage T19386–91 from chokepoint44,2; pet behind, never attack ambiguous d. Kobold zombie49,3 destroyed in one blow T19397, no damage. Pet waited eating at45,2 until T19406, then followed. Native ascent with adjacent dog53,6 to D4 x53,5 T19413 HP103/103, XP8528, dog53,6; no local hostile. D4 objective known Mines down20,13 via mapped route; consider current light and M6 threats before branch travel."
+    "D5 T19332–19413: via known southwest room→13,17→13,16→24,16→28,15→28,13→26,12→26,8→25,7→25,3→40,3→40,2→49,2→49,3→54,6. Hobgoblin and peaceful dwarf bypassed. Lantern dim T19362, switched off T19363. Yellow light adjacent26,3 neutralized by UC blindfold T19366, exact unaffected, removed v T19367. Four exact jackals on east corridor individually killed without damage T19386–91 from chokepoint44,2; pet behind, never attack ambiguous d. Kobold zombie49,3 destroyed in one blow T19397, no damage. Pet waited eating at45,2 until T19406, then followed. Native ascent with adjacent dog53,6 to D4 x53,5 T19413 HP103/103, XP8528, dog53,6; no local hostile. D4 objective known Mines down20,13 via mapped route; consider current light and M6 threats before branch travel.",
+    "D4 T19414–21 isolated scroll BUC test52,5, exact dog pickup/drop, recovered at53,7. Full103HP, no threats. Noncursed proven by dogmove.c !obj->cursed; formal B/U distinction still unknown."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1937,10 +1938,11 @@
     "Current D19 down58,16 near native path to up68,4. D20 left after U/z/T, no independent escape; not safe to re-enter just for depth. Camera allows conditional close flash, one C lizard left; no known healing potion carried.",
     "Current D15 lawful altar65,5; native ordinary down66,5 adjacent, open west door64,6, south known route65,9. G UC healing open (not escape). Known C lizard, camera conditional, q conditional on undead; no true instant escape.",
     "Current D12 native down47,4 into D13, dog46,5. Known north/east hidden door alternatives x48 near stairs; verify trap/lock and loop before using. Two UC healing open, two lizards, levitation, camera conditional; no independent instant escape. G2 blocks direct q combat; seek route/control before approach.",
-    "New D9 r actual identified scroll of teleportation T19193, BUC unknown, accessible. Not a verified unconditional escape; source 3.6.7 cursed/confused level teleport and no-teleport restrictions. Prioritize altar BUC and preserve for justified emergency; no need to test-read."
+    "New D9 r actual identified scroll of teleportation T19193, BUC unknown, accessible. Not a verified unconditional escape; source 3.6.7 cursed/confused level teleport and no-teleport restrictions. Prioritize altar BUC and preserve for justified emergency; no need to test-read.",
+    "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
   ],
   "objective": "Obtain formal BUC for teleportation, priest protection if safe, and MR/late readiness; successful ascension remains goal.",
-  "next_action": "D4 route to Mines stair20,13, then known M5 and M6; verify current threats and light. Minetown priest protection/BUC remains objective.",
+  "next_action": "Continue toward Mines branch; reassess M6 critical lich/minotaur, no unsupported encounter. Noncursed teleport is now a conditional immediate escape; avoid optional exposure to known lich without MR.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5068,6 +5070,12 @@
       "observed_at": "2026-12-31T18:14:11.423Z",
       "turn": 19413,
       "summary": "D4 native arrival at 53,5, full HP103/103, AC−6, XP8528; second light blast avoided, four jackals/one kobold zombie killed, lantern switched off, dog intact."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T18:16:05.461Z",
+      "turn": 19421,
+      "summary": "Exact isolated dog pickup of identified scroll of teleportation, source dogmove.c excludes cursed. Dog dropped and recovered r with fullHP; no consumption. Noncursed verified, blessed vs uncursed unknown."
     }
   ],
   "model_metadata": {
