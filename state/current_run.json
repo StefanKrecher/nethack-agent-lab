@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3351,
+  "sequence": 3352,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T20:12:22.330Z",
-  "checkpointed_at": "2026-12-31T20:12:22.330Z",
-  "base_revision": "ea48377166faa7de668a81d4d760937c89f6c37d",
+  "observed_at": "2026-12-31T20:13:56.431Z",
+  "checkpointed_at": "2026-12-31T20:13:56.431Z",
+  "base_revision": "a247263f76f37d92c64c33544a50a74b969cc20a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 20090,
-    "x": 46,
-    "y": 10
+    "turn": 20102,
+    "x": 34,
+    "y": 4
   },
   "stats": {
     "hp": 103,
@@ -1892,7 +1892,8 @@
     "D10 T20007–43: ESP confirmed newt west, known pursuit. Packed f GHOTI, p puce potion, s UC opening to BoH T20008, safe. Dog eating corpse T20006 onward; movement at distance4 leash yelp T20013, corrected and removed UC leash T20019 at adjacent dog36,5. Do not yank leashed pet while eating; source dogmove.c long corpse duration; do.c cannot drop attached leash, use adjacent apply. Bugbear front of corridor43,6 hit l knife and 2 single darts; one sword kill from41,6 T20025 +22XP. Gnome lord wielding aklys behind, two sword hits killed T20027 +22XP. Moving onto43,6 loot exposed adjacent hobgoblin44,7, hit 4HP (min99), killed T20028 +7XP, recovered naturally to103 by T20039. Recovered d one and l knife at43,6, inventory actual d3 l1, no other knife (p earlier lost on floor44,9); did not pick aklys. Dog swapped safely, ate bugbear corpse. Newt killed T20032 +1XP. Hunger from T20022, withdrew to native up34,4, took last packed J ration T20036 and ate T20039 rotten/brief Conf, exact cleared atT20041 after monitored waits on stair (no damage). ESP T20042 exact tame dog43,6 and tame kitten44,8 alive; no adjacent enemy, several remaining mobile court creatures in south. Sight restored, I T20043 d3 l1 h4, BoH27, leash not attached, r/G2/w open, no MR. Court remains dispersed and dangerous if entering; no actual throne seen.",
     "T20063 D10 x45,10: hobgoblin killed. Earlier T20050 hobgoblin, T20051 gnome lord, T20062 bugbear killed; +58XP in total. D10 court still occupied, avoid room/crowd; distant k at48,11 identity unconfirmed. Dog x44,9 and kitten x45,7 last seen alive, leash detached.",
     "T20074 D10 native up x34,4 reached safely (103/103 HP). Cat last observed x43,6; dog last observed alive x45,10 T20068 eating bugbear corpse, final whereabouts unverified; separate leash still detached. Amulet glyph x45,10 observed but identity unverified; no assumption of corpse or pet death.",
-    "T20075 ESP confirmed dog and kitten alive, court still occupied + p west distant. T20076 removed blindfold. D10 T20084 gnome king zapped MM, killed large kobold, shield reflected ray toward king, no hero injury. Three E darts hit king, one checked sword strike killed +42 XP T20088; exact plains centaur one sword strike killed +34 XP T20089; goblin killed +6 XP T20090. Collected f concave amulet, p copper wand, s magic missile from x46,10, no burden, exact inventory incl E3. Both pets alive. D10 remaining court enemies distant, k x48,11 identity unverified; retreat rather than approach multiple. Copper wand unsafe to bag until ID."
+    "T20075 ESP confirmed dog and kitten alive, court still occupied + p west distant. T20076 removed blindfold. D10 T20084 gnome king zapped MM, killed large kobold, shield reflected ray toward king, no hero injury. Three E darts hit king, one checked sword strike killed +42 XP T20088; exact plains centaur one sword strike killed +34 XP T20089; goblin killed +6 XP T20090. Collected f concave amulet, p copper wand, s magic missile from x46,10, no burden, exact inventory incl E3. Both pets alive. D10 remaining court enemies distant, k x48,11 identity unverified; retreat rather than approach multiple. Copper wand unsafe to bag until ID.",
+    "T20101 native up x34,4 exact 'Someone shouts \"Off with her head!\"'. Source NetHack-3.6.7_Released src/sounds.c dosounds confirms level.flags.has_court and at least one living non-animal sleeping/lord/prince in COURT. src/mkroom.c fill_zoo(COURT) places THRONE and royal coffers CHEST. Operational inference: generated throne very likely exists, not yet observed/position or continued existence unverified. T20101–02 blind ESP: dog and kitten alive x47/46,10, k48,11 o50,12, ~15 still in court, p22,7 west. Sight restored, no HP harm."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -2067,8 +2068,8 @@
     "New D9 r actual identified scroll of teleportation T19193, BUC unknown, accessible. Not a verified unconditional escape; source 3.6.7 cursed/confused level teleport and no-teleport restrictions. Prioritize altar BUC and preserve for justified emergency; no need to test-read.",
     "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
   ],
-  "objective": "Acquire meaningful equipment/control/identification/escape capability from safely reachable ordinary dungeon; assess possible D10 court and throne, not M6 repeat; maintain ascension objective.",
-  "next_action": "Withdraw to protected stair room after assessing nearest k, then check identification options of new p/f/s. No blind wand use, no bagging p unknown. Do not enter court crowd.",
+  "objective": "Continue measured court attrition for source-supported throne/treasure opportunity and food/gear; no entry until verified safe. MR remains goal.",
+  "next_action": "From D10 safe native up, scout east approach with exact enemy assessment. Isolate only, retreat if crowd. Unknown p copper wand remains outside BoH. No throne sitting until actual clearance and source-validated effect/risk assessment.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2574,6 +2575,12 @@
       "observed_at": "2026-12-31T20:12:22.330Z",
       "turn": 20090,
       "summary": "Full HP103/103, AC-6 XL10 XP8922, Gold96, x46,10; inventory f concave amulet p copper wand s magic missile E3 darts confirmed; normal mode. Source monst.c verified plains centaur/gnome king stats; reflected MM exact."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T20:13:56.431Z",
+      "turn": 20102,
+      "summary": "x34,4 103/103 HP AC-6 XL10 XP8922, Gold96. Court sound source-confirmed; blindfold scan verified both pets alive then removed. No status. No actual throne seen yet."
     }
   ],
   "model_metadata": {
