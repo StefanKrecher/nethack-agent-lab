@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3076,
+  "sequence": 3077,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T00:46:40.429Z",
-  "checkpointed_at": "2026-12-31T00:46:40.429Z",
-  "base_revision": "e31db27f7285b06ce8a65429e5f7839461b4345a",
+  "observed_at": "2026-12-31T00:48:13.707Z",
+  "checkpointed_at": "2026-12-31T00:48:13.707Z",
+  "base_revision": "42373a5c5304dbb3046d280785be76e54eeae1db",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 14,
     "max_dungeon_level": 14,
-    "turn": 11577,
-    "x": 31,
-    "y": 8
+    "turn": 11606,
+    "x": 58,
+    "y": 5
   },
   "stats": {
     "hp": 78,
@@ -418,7 +418,7 @@
       "quantity": 1,
       "buc": "noncursed",
       "wear": "carried",
-      "notes": "Bought20z T8651; BUC check before use, cursed leash can choke pet. D13 isolated drop24,14 T10786; dog visible normal step T10789, remained then left with ( visible T10790; exact recovered T10792. Attached T10793, exact successful removal T10794 (rules out cursed per apply.c), reattached T10795. In use on tame large dog. Maintain Chebyshev distance<=3; stop if leash pulls, snaps or unexpectedly can't detach. Source noncursed no choking, can detach normally; don't rely on leash alone for dangerous terrain.; T11006 dog whined adjacent known bear trap. Source dogmove.c leashed pets whimper when candidate trap tile, unleased pets usually avoid known traps (39/40). Removed exact T11007, mitigated hazard, reattached outside room T11025. Avoid leashing when trap exposure possible; detaching preserves avoidance.; T11265 removed at55,5 before bear trap, dog ate bugbear, safely bypassed x51,5 along y6 and reattached T11294 at47,6 once away. T11368 exact dog hit by second giant boulder, alive and following outside locked door, no HP level known; don't expose to giant again. T11569 teleport separated pet; T11574 exact 'Its leash snaps loose!' after opening SE door failed to bring dog close; currently unattached, dog last observed70,9 before trap, condition unknown."
+      "notes": "Bought20z T8651; BUC check before use, cursed leash can choke pet. D13 isolated drop24,14 T10786; dog visible normal step T10789, remained then left with ( visible T10790; exact recovered T10792. Attached T10793, exact successful removal T10794 (rules out cursed per apply.c), reattached T10795. In use on tame large dog. Maintain Chebyshev distance<=3; stop if leash pulls, snaps or unexpectedly can't detach. Source noncursed no choking, can detach normally; don't rely on leash alone for dangerous terrain.; T11006 dog whined adjacent known bear trap. Source dogmove.c leashed pets whimper when candidate trap tile, unleased pets usually avoid known traps (39/40). Removed exact T11007, mitigated hazard, reattached outside room T11025. Avoid leashing when trap exposure possible; detaching preserves avoidance.; T11265 removed at55,5 before bear trap, dog ate bugbear, safely bypassed x51,5 along y6 and reattached T11294 at47,6 once away. T11368 exact dog hit by second giant boulder, alive and following outside locked door, no HP level known; don't expose to giant again. T11569 teleport separated pet; T11574 exact 'Its leash snaps loose!' after opening SE door failed to bring dog close; currently unattached, dog last observed70,9 before trap, condition unknown. T11604 broke boulder59,5 with pickaxe while no threats, dog appeared. Re-equipped +5 sword T11605, R high whistle, exact farlook tame large dog59,5, reattached P T11606 after reconciling threat and terrain. Pet recovered alive; no observed HP."
     },
     {
       "letter": "Q",
@@ -834,7 +834,8 @@
     "D14 second stone giant exact /M T11481 with front68,6 and back70,6. Both slow physical/rockthrow, not assume identical inventory. Dusted x58,5 first misspelled, second exact T11482, fallback only, no attack from ward and no projectile protection. Controlled corners kept HP78, dog alive. T11489 x61,5, dog62,5, front64,6, second last68,6 (not visible from current). No simultaneous adjacency. Route west58,5 fallback and long known corridor.",
     "D14 both front and back stone giants confirmed killed: T11490 from61,5 swapped with dog to62,5 when first H63,5, +5 sword hit/miss/hit/kill T11493, HP min71, XP2062. Retreat west to59,5, second H approached63,5. T11497/98 exact boulder missed both dog and hero, landing blocked swap ('dog won't fit'); stabilized x60,5, moved diagonal61,6 to isolate second at62,5, two verified hits T11502/03 killed it, HP min68, XP2173; dog immediately ate second corpse. First corpse63,5 visible after second had taken boulders; ate fresh from exact corpse prompt T11504–32, normal hunger at start, became satiated and message 'hard time getting all of it down'/'finally finished', no choke/injury, floor empty; St remains18/05, do not claim new strength gain. Dog62,5 alive eating. No hostile currently seen. Boulder from missed shot may be on59,5, avoid or confirm before crossing.",
     "D14 after both giant deaths recovered noncursed pet gem white c from63,6 T11547, full78 T11550. East return67,6→69,6→70,9; south exit70,10→70,11 dead end, 14 bounded searches no connection. On next route toward74,10, move toward72,9 T11569 involuntary teleport same Dlvl14 to31,9 full HP. Actual visible ^ at72,9 (teleport trap, avoid). New lit room x27–31 y6–10, gold31,8, tool30,10, closed east doors32,6 and32,10. No hostile. Dog last prior70,9 alive, after teleport not visible, exact I tools P still 'attached to the large dog' at T11569. Source teleport.c tele_trap next_to_u() before tele() and no post-call, apply.c check_leash may snap ordinary leash only if moving farther when already distant, dogmove.c leashed distant pet can relocate to valid nearby square but current x31,9 east wall. Waited two turns to T11571, no dog sight. Don't assume dead. Need safe door open and bounded recovery without deliberate leash tension.",
-    "D14 western lit room27..31 y6..10. SE door32,10 checked no trap, unlocked and opened T11573; tool30,10 looking glass collected and gold31,8 +28. NE door32,6 closed unexplored."
+    "D14 western lit room27..31 y6..10. SE door32,10 checked no trap, unlocked and opened T11573; tool30,10 looking glass collected and gold31,8 +28. NE door32,6 closed unexplored.",
+    "D14 return from western room: SE door32,10→41,10→42,9→42,8→44,8; connects known corridor44,5→58,5. Boulder59,5 safely destroyed T11604, sword restored T11605."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -883,7 +884,8 @@
     "Raven speed20, bite1d6, blind claw1d6: T8163 left ward for south exit at distance2, raven closed/attacked immediately, blind; safe single melee only once adjacent and telepathy verified, killed T8166, sight T8167. G2 future: don't assume flight continues or ward persists after movement/projectiles; enable strong ranged while protected or bypass at greater separation. Large dog follows from x30,9, cat fought, last dog33,8 unseen now. No safe food throw through cat.",
     "T8729 Mines D6 x12,14 actual poisoned dart on stairs, plains centaur14,17 exact and tame kitten15,14. G2 critical poison projectile risk even at full HP, do not repeat entry without new control/protection strategy. Ward not projectile protection. Q unknown BUC; source 3.6.7 read.c wand_explode(0) uses spe+2 dice, cold/lightning/fire d8; 4–8 initial charge mkobj.c, charge consumed first, maximum plausible 72 >HP69. Do not treat unknown-BUC engraving as zero risk. Prioritize tame domestic pet for isolated BUC or safer identified resources/XL8.",
     "D13 stone giant speed6 AC0 AT_WEAP2d10 plus wielded weapon, rockthrows/group. T11130 surprise15HP, T11168 thrown boulder missed, T11170 picked up two arrows. Avoid all direct lines and close corridors; exact east door45,15 locked T11175 but heard door crash at T11191, actual door status unknown now. Do not treat lock or Elbereth as projectile protection. Giant last37,15, likely mobile; l last32,14, acid blob last38,16, none confirmed dead. Retreated NE room. No PR/MR/known healing. Route planning with source-backed resources, no gratuitous return into giant.",
-    "D14 pet temporarily absent after teleport. Leash snapped loose on movement despite attempted doorway recovery, T11574; no evidence of death. Do not rely on pet presence or use it for floor BUC until visually reestablished."
+    "D14 pet temporarily absent after teleport. Leash snapped loose on movement despite attempted doorway recovery, T11574; no evidence of death. Do not rely on pet presence or use it for floor BUC until visually reestablished.",
+    "Earlier D14 pet separation risk now resolved; dog visibly tame and attached at T11606. Known teleport trap72,9 remains to be avoided."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -893,7 +895,7 @@
     "D14 native up74,6; route current72,19→72,18→66,18→65,18→65,17→62,17→62,16→61,16→61,13→60,13→60,10→59,10→resource room→45,8→44,8→44,5→48,5 hidden corridor→60,5→60,6→69,6→74,6. Exact native down72,19, not entered. Several alternate branches e.g.60,9 and south exits from arrival room unknown. No independent reliable escape, no PR/MR/known healing."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "Explore currently visible western room and its two doorways (SE door now open, NE still closed), aiming to reconnect to eastern explored areas and find support resources, watch single-step for threats without dog. Avoid D14 teleport trap72,9. Seek dog by actual visible evidence; no indefinite stalling. Prioritize identification, poison resistance, healing, escape.",
+  "next_action": "Recover full exploration posture with pet. D14 revisit east and investigate unexplored south exit74,10 without ever stepping on72,9; if map safe, scout other west branch via door32,6. Continue resource-first, especially PR/MR/known healing/escape; no D15 without gate review. Verify pet each move.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2521,6 +2523,12 @@
       "observed_at": "2026-12-31T00:46:40.429Z",
       "turn": 11577,
       "summary": "Door unlocked and opened without pet recovery; moving southwest leash snaps loose; exact t looking glass pickup; $28 collected, $135 total, HP78/78. Dog absent but death unconfirmed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T00:48:13.707Z",
+      "turn": 11606,
+      "summary": "Known reconnect corridor located. Boulder fell apart T11604; dog appeared. Exact +5 sword wielded T11605, whistle; farlook tame large dog; leash successfully attached T11606. HP78/78 no hostile."
     }
   ],
   "model_metadata": {
