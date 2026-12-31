@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3369,
+  "sequence": 3370,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T21:19:10.247Z",
-  "checkpointed_at": "2026-12-31T21:19:10.247Z",
-  "base_revision": "f30c9771472b76c36635a664e7f0b10f1836b1ca",
+  "observed_at": "2026-12-31T21:20:44.808Z",
+  "checkpointed_at": "2026-12-31T21:20:44.808Z",
+  "base_revision": "66fec3346096f41a3475aea9ff3a023f58973aa9",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 20,
-    "turn": 20608,
-    "x": 65,
+    "turn": 20611,
+    "x": 66,
     "y": 5
   },
   "stats": {
@@ -1389,11 +1389,12 @@
     },
     {
       "letter": "p",
-      "identity": "copper wand",
+      "identity": "wand of digging",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "T20090 from court pile. Identity/charges unknown; keep outside bag of holding until cancellation risk excluded.; T20607 altar and pickup exact uncursed copper wand. Remains unID, never bag until cancellation excluded."
+      "notes": "T20090 from court pile. Identity/charges unknown; keep outside bag of holding until cancellation risk excluded.; T20607 altar and pickup exact uncursed copper wand. Remains unID, never bag until cancellation excluded.; T20610–11 safe controlled engraving on native D15 down66,5 (not altar, source engrave.c wrath), exact 'This copper wand is a wand of digging!' and 'You engrave in the floor with an uncursed wand of digging.' One charge spent, remaining unknown, keep accessible as conditional emergency escape. Dig only if version/source and level permits; never blindly dig on restricted special level. T20611 colon exact permanent Elbereth.",
+      "appearance": "copper wand"
     },
     {
       "letter": "s",
@@ -1475,6 +1476,11 @@
       "appearance": "ELAM EBOW",
       "identity": "scroll of create monster (source-supported observed behavior)",
       "evidence": "T19188 exact hill orc reads scroll labeled ELAM EBOW, new barrow wight appeared adjacent. 3.6.7 src/muse.c MUSE_SCR_CREATE_MONSTER matches monster defensive read and makemon adjacent. Prior offered100/base200. Not an escape."
+    },
+    {
+      "appearance": "copper wand",
+      "identity": "wand of digging",
+      "evidence": "T20610 explicit game autoidentification from controlled engraving, T20611 exact permanent engraved Elbereth on D15 down66,5."
     }
   ],
   "map_summary": [
@@ -2099,10 +2105,15 @@
     "Current D15 lawful altar65,5; native ordinary down66,5 adjacent, open west door64,6, south known route65,9. G UC healing open (not escape). Known C lizard, camera conditional, q conditional on undead; no true instant escape.",
     "Current D12 native down47,4 into D13, dog46,5. Known north/east hidden door alternatives x48 near stairs; verify trap/lock and loop before using. Two UC healing open, two lizards, levitation, camera conditional; no independent instant escape. G2 blocks direct q combat; seek route/control before approach.",
     "New D9 r actual identified scroll of teleportation T19193, BUC unknown, accessible. Not a verified unconditional escape; source 3.6.7 cursed/confused level teleport and no-teleport restrictions. Prioritize altar BUC and preserve for justified emergency; no need to test-read.",
-    "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
+    "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints.",
+    {
+      "item": "p uncursed wand of digging",
+      "reliability": "conditional; one confirmed charge spent; remaining unknown, diggable terrain only",
+      "notes": "Explicit D15 T20610 autoidentification. Useful emergency down/horizontal escape if terrain permits; no guarantee on special levels."
+    }
   ],
   "objective": "D10 optional court objective completed. Pivot to purposeful preparation for Medusa/Castle: identify gear and improve emergency resources at actual lawful altar or safely reachable ordinary levels; avoid repetitive optional loops.",
-  "next_action": "D15 x65,5 lawful altar; pickaxe BUC proven rebagged, copper and concave uncursed. Move to non-altar floor (source engrave.c on altar anger); safe controlled wand test, nutrition and accessible healing. Advance toward D20 after ready.",
+  "next_action": "D15 down66,5 now permanent Elbereth. Keep digging wand p outside bag and accessible; pack uncursed concave, withdraw additional healing if unencumbered. Progress D16→D20.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2632,6 +2643,12 @@
       "observed_at": "2026-12-31T21:19:10.247Z",
       "turn": 20608,
       "summary": "Exact T20603 h12 carrots and f concave amulet, bag37; multiple-selection withdrawal aborted by load prompt after two, additional items still bagged. T20604 carrot consumed (rotten message, hunger normal, no adverse status). T20605 pickaxe e withdrawn temporary burden, lawful altar no flash, exact pickup menu all three UC: pickaxe, copper wand, concave amulet. T20608 pickaxe rebagged, normal unencumbered HP103/103; copper p and concave f carried. No unknown wand inserted."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T21:20:44.808Z",
+      "turn": 20611,
+      "summary": "On verified ordinary down stair66,5 not Tyr altar, finger dust Elbereth exact colon; uncursed copper wand p engraving gave explicit 'This copper wand is a wand of digging!' then engraved Elbereth and exact colon confirmed. One charge used, remaining unknown. HP103/103, AC−6, unencumbered normal hunger. New legitimate conditional escape capability."
     }
   ],
   "model_metadata": {
