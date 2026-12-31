@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3132,
+  "sequence": 3133,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-31T04:48:44.735Z",
-  "checkpointed_at": "2026-12-31T04:48:44.735Z",
-  "base_revision": "9cd6df0d812b7f4a02c2e362b3862e5d895b74fb",
+  "status": "paused",
+  "observed_at": "2026-12-31T04:54:40.676Z",
+  "checkpointed_at": "2026-12-31T04:54:40.676Z",
+  "base_revision": "14a6b4bad59612d60a31813601a54f53cc6de2ab",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 20,
     "max_dungeon_level": 20,
-    "turn": 13575,
-    "x": 49,
-    "y": 4
+    "turn": 13704,
+    "x": 28,
+    "y": 17
   },
   "stats": {
-    "hp": 84,
+    "hp": 89,
     "hp_max": 89,
     "power": 16,
     "power_max": 16,
@@ -33,7 +33,7 @@
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 38,
+    "gold": 95,
     "strength": 18,
     "strength_display": "18/05",
     "dexterity": 12,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 10,
     "charisma": 11,
-    "experience_points": 3386
+    "experience_points": 3600
   },
   "confirmed_protections": [
     "Reflection A +0 polished silver shield, MC3 UC +2 cloak protection i, armor AC−9 actual with +2 plate mail T, helmet j, gloves u, jumping boots g. AC and reflection not protection against poison, MR failures, sleep/drain (sleep now intrinsic), or every status threat.",
@@ -663,7 +663,7 @@
       "quantity": 1,
       "buc": "blessed",
       "wear": "carried",
-      "notes": "D16 x43,9 farlook exact bag, adjacent search no hidden monster, pickup exact T12511. Do not apply unknown bag (bag of tricks may summon). Source 3.6.7 pickup.c do_loot_cont: floor #loot bag of tricks bites rnd(10), identifies, aborts; bag holding cursed contents loss possible. BUC before use; no magic bag/wand of cancellation inside any bag of holding. T12654 altar BUC exactly UC, floor #loot opened (not bag of tricks), colon exact empty, q done and recovered T12657 empty UC bag; holding vs sack vs oilskin remains unknown, no magical objects inside. T12703 sale offer50, base100 (BoH or oilskin), returned no charge. T12739 ordinary contents made burdened→unencumbered; source mkobj.c weight() only BoH halves UC content, quarters blessed, doubles cursed. T12740 exact blue aura holy water, actual blessed bag containing13 items. Contents groups O3 food, N1 tripe, y ELAM, B2 FOOBIE, G blank, l blessed dark green base100, S UC emerald base300, H cursed black onyx base200 ring, D empty lamp, R tin whistle, P leash, s orange gem glass value2, q red glass4. No wands or other bags, h/p/C remain accessible! Do not put possible cancellation wands/bag tricks/nesting in. Consider pack U pickaxe when needed, but presently unencumbered and accessible. T12773 added 4 safe groups: elven leather helm W, elven mithril-coat X, THARR scroll Z all BUC unknown, UC pickaxe U. Exact T12812 blessed bag contains17 items. Nothing explosive inserted."
+      "notes": "D16 x43,9 farlook exact bag, adjacent search no hidden monster, pickup exact T12511. Do not apply unknown bag (bag of tricks may summon). Source 3.6.7 pickup.c do_loot_cont: floor #loot bag of tricks bites rnd(10), identifies, aborts; bag holding cursed contents loss possible. BUC before use; no magic bag/wand of cancellation inside any bag of holding. T12654 altar BUC exactly UC, floor #loot opened (not bag of tricks), colon exact empty, q done and recovered T12657 empty UC bag; holding vs sack vs oilskin remains unknown, no magical objects inside. T12703 sale offer50, base100 (BoH or oilskin), returned no charge. T12739 ordinary contents made burdened→unencumbered; source mkobj.c weight() only BoH halves UC content, quarters blessed, doubles cursed. T12740 exact blue aura holy water, actual blessed bag containing13 items. Contents groups O3 food, N1 tripe, y ELAM, B2 FOOBIE, G blank, l blessed dark green base100, S UC emerald base300, H cursed black onyx base200 ring, D empty lamp, R tin whistle, P leash, s orange gem glass value2, q red glass4. No wands or other bags, h/p/C remain accessible! Do not put possible cancellation wands/bag tricks/nesting in. Consider pack U pickaxe when needed, but presently unencumbered and accessible. T12773 added 4 safe groups: elven leather helm W, elven mithril-coat X, THARR scroll Z all BUC unknown, UC pickaxe U. Exact T12812 blessed bag contains17 items. Nothing explosive inserted. T13592 withdrew only UC pickaxe U, burdened, dug secret door40,6 T13597, rewielded sword and safely repacked U T13598. T13703 packed sky blue potion and TEMOV (no wands/bags), exact I T13704 blessed bag19 items. Contents prior 17 groups with U restored and new two; do not insert unknown wands or nesting."
     },
     {
       "letter": "z",
@@ -700,10 +700,10 @@
     {
       "letter": "Y",
       "identity": "food ration",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "D16 first Woodland elf pile20,12 T12772 exact Y food ration, open inventory. T12926 picked food ration and exact I T12950 two food rations."
+      "notes": "D16 first Woodland elf pile20,12 T12772 exact Y food ration, open inventory. T12926 picked food ration and exact I T12950 two food rations. T13631 hungry again after rotten slime mold, ate one ration in empty corridor15,12, exact finished T13637, normal status. Exact I T13704 Y1."
     },
     {
       "letter": "c",
@@ -718,9 +718,27 @@
       "identity": "scroll labeled TEMOV",
       "appearance": "TEMOV",
       "buc": "unknown",
+      "quantity": 0,
+      "wear": "carried",
+      "notes": "D20 x60,4 exact farlook and adjacent search; picked T13498, no burden. Unknown identity/BUC; no blind reading, seek altar/shop. T13703 safely packed into blessed BoH o, one unknown TEMOV, not consumed. Reassign actual slot on withdrawal."
+    },
+    {
+      "letter": "l",
+      "identity": "sky blue potion",
+      "appearance": "sky blue",
+      "buc": "unknown",
+      "quantity": 0,
+      "wear": "carried",
+      "notes": "Nurse hostile killed T13646 without injury; no corpse, exact only sky blue potion at16,4, acquired T13647, packed into blessed BoH o T13703. One unknown item in bag; no identity from monster drop; no blind use."
+    },
+    {
+      "letter": "q",
+      "identity": "swirly potion",
+      "appearance": "swirly",
+      "buc": "unknown",
       "quantity": 1,
       "wear": "carried",
-      "notes": "D20 x60,4 exact farlook and adjacent search; picked T13498, no burden. Unknown identity/BUC; no blind reading, seek altar/shop."
+      "notes": "D20 south room28,17 T13702; initial burden prompt declined. Packed sky blue potion l and TEMOV f, then picked swirly q T13704 exact unencumbered. Previous swirly sold75z in this run gives base150 hypothesis, unknown identity/BUC, no blind use."
     }
   ],
   "identified_items": [
@@ -990,7 +1008,8 @@
     "D19 T13365 telepathic captain26,13; rothe33,5 confirmed exact. Closed/locked24,8 from east side T13374, reached dead-end29,8, temporary U pickaxe from BoH, Burdened in clearly empty locked corridor only. Dig east30,8 then NE31,7, diagonal blocked by weight, dug east31,8 and moved orthogonally to31,7, finally wall opening32,7 into prior fountain room. Rewielded sword and stashed pick U exactly unencumbered T13400; locked door24,10 remains, shortcut from24,8 across y8 x25..31 then31,7→32,7→fountain33,7. At x32,7 T13401 exact captain34,5 and rothe33,5. No HP change or melee. **Captain has circled around through existing path, not safely contained behind locked door.**",
     "D19 west room south door24,10 unlocked T13433, crossed and relocked T13436; Captain last21,10 on west side, other path remains via newly dug route. Rothe killed T13428. Hero traversed known southern loop to fountain room and eastern path via peaceful sasquatch room to native down58,16 T13486; no harm. Southeast court avoided.",
     "D20 T13487 native up49,4 dark room, 3x3 immediately visible floor, no monster or item. Native up return to D19 down58,16. No further exploration yet.",
-    "D20 native up49,4 dark room. East path via60,4 (TEMOV picked)→60,7→61,7 doorway→62,7→62,10→61,11→61,16→62,16 doorway→lit SE room x63..71 y14..17 native down63,15. North doorway67,13 north corridor to door67,6 opened, dark NE room x67..72 y3..5, large box69,4 left unopened (poison trap risk). Returned via same path. Rock troll at61,7 T13560 threw potion called burns (89→81 hp); adjacent camera blind/flee T13561, safely passed north/west with 3 missed attacks, returned native up49,4 T13574; telepathic T62,10 at T13574. Blind scan exact nurse24,4, far west i/i/Y/r/k/q group x3–4 y7–10, identities otherwise unknown. v removed T13575."
+    "D20 native up49,4 dark room. East path via60,4 (TEMOV picked)→60,7→61,7 doorway→62,7→62,10→61,11→61,16→62,16 doorway→lit SE room x63..71 y14..17 native down63,15. North doorway67,13 north corridor to door67,6 opened, dark NE room x67..72 y3..5, large box69,4 left unopened (poison trap risk). Returned via same path. Rock troll at61,7 T13560 threw potion called burns (89→81 hp); adjacent camera blind/flee T13561, safely passed north/west with 3 missed attacks, returned native up49,4 T13574; telepathic T62,10 at T13574. Blind scan exact nurse24,4, far west i/i/Y/r/k/q group x3–4 y7–10, identities otherwise unknown. v removed T13575.",
+    "D20 main up-room west doorway47,5→46..44,5→43,6→41,6 dead end. 12 bounded searches no reveal, telepathy T13590 rock troll59,7 distant, nurse26,3. Took UC U pickaxe from BoH, controlled west dig from41,6 broke secret door40,6 in5 turns T13597. Rewielded sword and repacked immediately T13598; room34..39 y4..7, south doorway34,8→34,12→33,12 corridor W to26,12→26,14→18,14→small room13..17 y14..15, west door12,14 CLOSED. North doorway15,13→15,8→17,8, search hidden passage17,7 T13641; 17,6→17,5 north doorway into Nurse room x13..26 y3..4; Nurse16,4 attacked then isolated controlled sword kill T13646, no HP harm or corpse, potion l picked. Gold57 at23,3 T13653, axe19,4 left. West door12,3 CLOSED, behind far W group; no entry. From nurse room return via17,5→17,8→15,8→15,14→26,14→26,12→33,12; open south door33,13 T13696 into room x28..35 y14..17 (west doorway27,16 not traversed, gem29,16 left); swirly potion28,17 acquired, exact hero28,17 T13704; room no visible hostiles. Native save verified exact EU menu r nh367-hdf."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1063,7 +1082,8 @@
     "Current Captain x34,5 and rothe33,5, hero x32,7. Captain LV12 speed10 2 x 4d4 weapon, approx two ranged hits in prior episode; regeneration slow but time elapsed unknown. Rothe LV2 speed9, attacks physical, no special. Group contact at distance2 in 3-wide room is dangerous; do NOT enter room or attack blindly near both. Retreat through dug west path32,7→31,7→31,8→25,8, unlock24,8 from east if safe and establish wider clear room before deciding fight/evade. Both locked doors are delays; cannot assume enemy unable to traverse long loops. Do not rely on Elbereth for Captain. Hero faster; careful individually verified kite may be possible, arrows z5/m3 and p2/c1. Alternative route now created; avoid getting trapped in dead end with pursuing monster.",
     "Captain D19 west area remains alive; blinded/fleeing may regain sight, can circle via existing loop. Do not rely on locked door alone or blindness as containment. D19 SE court avoid.",
     "D20 dark arrival, unknown surroundings. No independent reliable escape, MR/PR/FR, light source exhausted. Scout from up with controlled brief v blindfold and exact unwear, no rest while blind/unknown threats. 3.6.7 dungeon.def Dungeons of Doom(25,5) and Medusa -5+0..3 implies earliest D21, so D20 routine level, do NOT preemptively cross into D21 before special readiness.",
-    "D20 rock troll LV9 speed12 AC0 3d6 weapon+2d8 claw+2d6 bite, regenerates and revives, no voluntary melee. Permanent blind/flee from near camera T13561, still attempted three strikes; last telepathy62,10, avoid east route or scout. Large box at69,4 not opened: trap.c chest_trap can deliver fatal poison, G4/G6 FAIL while no PR and no reliable disarm; #untrap detection false negatives. D21 could be Medusa; do not enter before G7. West nurse24,4 confirmed by blind telepathy; potential safe PR source if isolated and hostile, source monst.c LV11 speed6 AC0 AD_HEAL2d6, not poisonous; corpse cpostfx full heal, poison intrinsic chance 11/15, no same-race cannibalism as dwarf human target. Confirm actual fresh corpse and safe room pre-consume. Far-west group avoid until individually identified."
+    "D20 rock troll LV9 speed12 AC0 3d6 weapon+2d8 claw+2d6 bite, regenerates and revives, no voluntary melee. Permanent blind/flee from near camera T13561, still attempted three strikes; last telepathy62,10, avoid east route or scout. Large box at69,4 not opened: trap.c chest_trap can deliver fatal poison, G4/G6 FAIL while no PR and no reliable disarm; #untrap detection false negatives. D21 could be Medusa; do not enter before G7. West nurse24,4 confirmed by blind telepathy; potential safe PR source if isolated and hostile, source monst.c LV11 speed6 AC0 AD_HEAL2d6, not poisonous; corpse cpostfx full heal, poison intrinsic chance 11/15, no same-race cannibalism as dwarf human target. Confirm actual fresh corpse and safe room pre-consume. Far-west group avoid until individually identified.",
+    "D20 far west six exact telepathic threats T13665: homunculus3,7; quasit3,8; ape4,8; rock mole3,9; kobold shaman4,9; titanothere4,10. Static cluster suggests special room but layout unknown; G2 block multi-foe approach (quasit poison/dexterity, caster/shaman, titanothere physical). Avoid doors12,3 and12,14 that could lead toward group. Rock troll T53,7 at T13665, still alive and moves despite blindness/flee; east route may require deliberate bypass. Nurse killed without corpse, poison resistance NOT acquired; no assumptions. D20 south room west doorway27,16 unknown connection; do not step blindly. No G7 Medusa entry until PR/appropriate water-crossing and safe return plan."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1078,10 +1098,11 @@
     "D18 E now safely separated north of closed25,6, known alternative return via SE corridors if new route found. If needing to reopen, observe actual E. Conditional fresh dust Elbereth observed to repel this specific E twice, but no guarantee for other enemies/old ward. Retreat only with observed tiles and re-read after each step; no combat on ward.",
     "D19 immediate native up68,4 to D18 down47,4 lit room. D18 return path above, closed E north room may be obstacle; fresh Elbereth previously effective against E only. In D19 do not step off stair without verifying ogre movement and local geometry.",
     "D19 native down58,16 visible, up68,4 exact. Return from west x29,8 via24,8 open door into x13..23,y8..11 room then24,10 open door→26,10→26,17→28,17→28,19→30,19→35,19→35,15→35,10→34,9→34,8→small fountain room→36,4→45,4→45,8→46,8→47,9→48,10→48,12→51,12→55,13→55,14→58,16. Avoid SE court, verify return. No independent reliable escape.",
-    "New D19 legal horizontal dig shortcut to west room with door24,8 locked (key n carried). From32,7 retreat31,7→31,8→west along row8 to25,8; unlock/open24,8 if time safe, space in cleared x13..23,y8..11. Door24,10 earlier locked, captain now on other side near34,5. Could lure out, circle and exit 24,10 if unlock safely. No independent reliable escape."
+    "New D19 legal horizontal dig shortcut to west room with door24,8 locked (key n carried). From32,7 retreat31,7→31,8→west along row8 to25,8; unlock/open24,8 if time safe, space in cleared x13..23,y8..11. Door24,10 earlier locked, captain now on other side near34,5. Could lure out, circle and exit 24,10 if unlock safely. No independent reliable escape.",
+    "D20 southern room28,17 current retreat: north via33,14→33,13 open door→33,12→34,12→34,8→34,6→40,6 secret-door gap→41,6→43,6→44,5→47,5→49,4 native up; known route but rock troll last53,7 T13665, verify each junction and use telepathy from safe place. Alternative western nurse room via cleared small room15,14 and hidden corridor17,7, avoid closed doors toward group."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D20 native up49,4 T13575 HP84/89 AC−9, normal/unencumbered, no immediate visible monster; v removed. East rock troll last telepathy62,10, permanently blinded from adjacency, do not rely on flee. Native down63,15 found but G7 blocks potential D21 Medusa. Seek isolated hostile nurse confirmed24,4 by telepathy (PR 11/15 if fresh corpse); west dark room cautiously scout, keep retreat to up. Do not remove armor for nurse dance; no nearby foes and no G6 risk. G4 block box, no unknown item use. p2+c1 heal open, h1/C2/Y2 and BoH food. f unknown TEMOV. CP correction verified, CI before further actions.",
+  "next_action": "Native saved Attempt27 T13704 D20 south room28,17 HP89/89 AC−9 XP9/3600 $95, normal/unencumbered, sword +6 wielded. Exact inventory Y1/C2 h1 p2 blessed+c1 healing, z4/m3, q swirly unknown, x unknown UC ring, BoH19 (includes TEMOV + sky blue). Nurse killed but no corpse, no PR. Restore matching save and identity, confirm live threats; south room west doorway27,16 unexplored, scout if safe and avoid far-west 6-monster group; native up route recorded. Seek altar/shop/ID and safe PR/FR/MR; D21 potential Medusa G7 blocked until appropriate readiness or documented safe limited entry/return. No optional box opening, no blind item use, no forced melee with troll. User explicitly authorized ongoing automation, pause is technical epoch boundary not user stop.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3051,6 +3072,12 @@
       "observed_at": "2026-12-31T04:48:44.735Z",
       "turn": 13575,
       "summary": "D20 map/scroll T13498; hunger T13506 consumed UC slime mold caused Conf from old rotten food, bounded source-backed stationary recovery T13513 fully clear. D20 down63,15 found; north room large box69,4 left unopened per trap.c poison risk. T13560 rock troll potion 89→81 HP, T13561 camera permanently blinded/flee, T13562 three misses, bypassed to up49,4, HP84 T13575. Telepathy exact nurse24,4, troll62,10, far-west group unknown. Source monst.c, eat.c confirms nurse chance 11/15 poison resistance, full heal, speed6. G2/G4/G7 applied. No user intervention."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T04:54:40.676Z",
+      "turn": 13704,
+      "summary": "T13590 telepathy troll59,7/nurse26,3. G6 temporary pickaxe dig west at41,6 revealed secret door40,6 T13597, sword restored/pick repacked T13598 full HP. T13637 finished one ration, exact Y1. T13641 found hidden passage17,7. G2 hostile nurse attacked, four single controlled sword hits T13644–46 kill, no corpse; no PR; one sky blue potion. Gold +57 T13653. Blind telepathy exact far-west 6 identities T13665, v removed. Safe southern room, T13703 packed l and f, swirly q T13704. Exact I full HP weapon, armor, food/healing, BoH19; S/y native save at T13704 and same account Europe menu resume nh367-hdf verified. CI failure CP3129 array types corrected CP3130 green, full schema preflight prevents recurrence."
     }
   ],
   "model_metadata": {
