@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3153,
+  "sequence": 3154,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T06:08:53.284Z",
-  "checkpointed_at": "2026-12-31T06:08:53.284Z",
-  "base_revision": "e38296b725163f8dc88ee135d1f086d11be65b84",
+  "observed_at": "2026-12-31T06:10:42.534Z",
+  "checkpointed_at": "2026-12-31T06:10:42.534Z",
+  "base_revision": "92127a511800d3b7b3c6f8d0038c5e973e796b86",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Sokoban",
     "dungeon_level": 9,
     "max_dungeon_level": 20,
-    "turn": 14381,
-    "x": 34,
+    "turn": 14429,
+    "x": 38,
     "y": 16
   },
   "stats": {
@@ -779,6 +779,14 @@
       "buc": "unknown",
       "wear": "packed",
       "notes": "Sokoban bottom fixed x34–35,17 source 3.6.7_Released dat/sokoban.des two scrolls of earth. Both actual ASHPD SODALG; one each picked T14374 and T14378 and packed. In-game type not read/identified; strong source identity. BUC unknown, no blind read; reserve emergency puzzle correction."
+    },
+    {
+      "letter": "q",
+      "identity": "short wand (unidentified)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Sokoban source-guaranteed random wand revealed under F boulder x40,13 T14390, exact short wand q picked. Unknown type/BUC/charges; no blind use, do not put into BoH due possible cancellation. Seek reliable BUC and controlled identification."
     }
   ],
   "identified_items": [
@@ -1067,7 +1075,8 @@
     "D10 native down3,18→8,16→8,13 amulet→8,3→21,3→21,8→21,10→19,10→19,13→19,14→20,15 exact up T14280; < entered Sokoban T14281 native down38,10. Source 3.6.7_Released dat/sokoban.des confirms soko4-1 map offset x32,y6. Local boulders (2,2),(2,3),(10,2),(9,3),(10,4),(8,7),(9,8),(9,9),(8,10),(10,10); pits (3,6),(4,6),(5,6),(2,8),(2,9),(4,10),(5,10),(6,10),(7,10). Visible ring x37,8. Up staircase x38,12 separated by pit passage; down x38,10 safe retreat. No boulders pushed. No enemies visible. Map source flags no teleport/hardfloor/premapped.",
     "Sokoban correction: visible ivory ring was x36,8 exactly, not x37 (wall); now collected and packed. Exact observed boulders/pits unchanged. Validated abstract orthogonal solution, using enemy.org/nethack/sokoban.html 3.3-era matching pit/boulder layout and independent BFS reachability between live-map moves; no blindly copied 5.0 wiki. Labels local A(2,2),C(2,3),B(10,2),D(9,3),E(10,4),F(8,7),G(9,8),H(9,9),I(8,10),J(10,10). 133 pushes simulated, all 9 pits filled, spare A(3,2). Push groups (vi directions, * fills pit): A:l C:k D:lhhhhhhh E:jjj H:h I:h* J:hhhh* E:jjjhhhhh* G:jjhhhhh* H:jhhhhhhk* F:jjjhhhhhhkk* B:jjjjjhhjjjhhhhhhkkkkl* D:llllllljjjjhhjjjhhhhhhkkkkll* C:jlllllllljjjjhhjjjhhhhhhkkkklll*. Recompute orthogonal access without crossing traps, boulders or hostile glyphs; compare every actual push and trap fill to model, no action if discrepancy. No push yet.",
     "Sokoban soko4-1 solved plan start verified: A(35,8), C(34,8), D(35,9), E(42,13) actual after first 13 pushes. B(42,8), F(40,13), G(41,14), H(41,15), I(40,16), J(42,16) unchanged; all 9 pits remain. Native entry up/down known. Hero43,15 T14319 full87. Food found beneath path tile43,15, collected and packed; spent Q now on tile43,15. Another visible food at43,10. Plan next H west→40,15; then I west fill pit39,16. Match actual every action.",
-    "Sokoban 5/9 pits filled, all pushes individually matched model. A35,8 C34,8 B42,8 D35,9 F40,13 remain; pits35,12 36,12 37,12 34,14. Hero34,16 T14381 on tin; mithril-coat34,17, depleted cold wand43,15, food43,10. Tin at34,16 had been hidden under H; exact numeric farlook 'a tin' before push, source hack.c moverock() permits ordinary item pile, H shifted onto tin then north into pit34,15 and tin visible again. Two fixed earth scrolls at34–35,17 recovered. Next F group jjjhhhhhhkk then B,D,C per CP3151. Keep no unknown attacks or path into pits, no diagonal moves."
+    "Sokoban 5/9 pits filled, all pushes individually matched model. A35,8 C34,8 B42,8 D35,9 F40,13 remain; pits35,12 36,12 37,12 34,14. Hero34,16 T14381 on tin; mithril-coat34,17, depleted cold wand43,15, food43,10. Tin at34,16 had been hidden under H; exact numeric farlook 'a tin' before push, source hack.c moverock() permits ordinary item pile, H shifted onto tin then north into pit34,15 and tin visible again. Two fixed earth scrolls at34–35,17 recovered. Next F group jjjhhhhhhkk then B,D,C per CP3151. Keep no unknown attacks or path into pits, no diagonal moves.",
+    "Sokoban F completed sixth pit at34,14 T14401. Found short wand q beneath F x40,13 T14390, picked unencumbered. B partially completed path: B currently37,16, A35,8 C34,8 D35,9, 3 remaining pits35,12/36,12/37,12. Hero38,16 T14429. During next attempted west push B37→36,16 exact 'You hear a monster behind the boulder. Perhaps that's why you cannot move it.' No movement or geometry change; map I36,16 now. No HP/status damage. B group index 13/21 pushes, next west to36,16 only when threat resolved. Do not retry now."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1147,7 +1156,8 @@
     "D15 giant mummy65,6 adjacent hero66,5 native down. Source 3.6.7 monst.c LV8 speed14 AC3 MR30 two physical claws3d4, max24 raw/monster action, no special attack/passive, mindless undead, no corpse. One checked sword strike from full89 AC−9 on stair acceptable if isolated; retreat downstairs if HP<75, new hostile, adverse status, or unexpected damage, actual stair under hero (do not assume adjacent follow cannot occur); Elbereth if immediate escape needed, no attack from ward. Statue a67,7 confirmed. Avoid eating mummy.",
     "D13 second stone giant H28,14 actually broke prior locked door and threw rock at diagonal25,11; old door NO LONGER closed/locked. Boulder25,11 now on passage; Q teleports hero on hit, one 1HP hit no teleport, safely ward/bypassed. H and Q alive. D12 mumak exact46,7 adjacent route south to up; source LV5 speed9 AC0 butt4d12 + bite2d6, dangerous; no melee. Direct south path contested, detour east food room and SE loop to46,10 as mapped if safe; ward freshly if threatened, no attack from ward. Stair retreat to D13 safe arrival known but Q/H wander.",
     "D12 new fire trap34,16, explicit ^. Source trap.c dofiretrap() without FR d2d4 and maxHP reduction rn2(min(max,num+1)); burnarmor/destroy_item scroll/spellbook/potion. Exact damage HP82/87 and burnt g AC−8, no inventory loss. A previously explored level can contain unvisited tile traps. AVOID 34,16 and 29,15 rolling boulder. Prefer observed routes, check trap-sensitive unfamiliar tiles/safe alternative, prioritize FR. BoH protects packed supplies but not assume every effect. Mumak last52,15 T14161; other enemies alive may pursue, no permanent containment.",
-    "Sokoban irreversible boulder pushes and pits, no teleport; exact soko4-1 source layout. Explicitly model or verify solution before push, after each push compare actual map and remaining pits. Do not enter pit or attempt blind diagonal/corner movement, unknown ring not wear. No current visible hostile; reconsider every monster and new status."
+    "Sokoban irreversible boulder pushes and pits, no teleport; exact soko4-1 source layout. Explicitly model or verify solution before push, after each push compare actual map and remaining pits. Do not enter pit or attempt blind diagonal/corner movement, unknown ring not wear. No current visible hostile; reconsider every monster and new status.",
+    "New unidentified monster I x36,16 beyond B37,16, actual blocking push, no direct exposure yet. Unknown identity/danger; boulder may obstruct line of sight but not guarantee safety. G2/G8 stop puzzle execution; consider blind telepathy from safe side (UC blindfold v; remove immediately after identity check), check actual threat, avoid blind pushing or approaching. Retreat east toward native stairs if necessary. Full87/87, AC−8, healing outside bag, no confirmed PR/FR/MR/escape."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1167,7 +1177,7 @@
     "Sokoban entry stair down x38,10 leads D10 x20,15 (verified arrival); no teleport on branch. Fresh ward on appropriate floor if hostile affected, known healing, normal safe upstream route."
   ],
   "objective": "Sokoban resource acquisition and survivability, then PR/FR/MR, safe escape and equipment before deeper main dungeon progression.",
-  "next_action": "Continue validated solution from F(40,13), numeric 22244444488, filling pit34,14. G6 expected remaining actual B/P as map. Tin on hero tile optional and not necessary; no use unidentified food. After F fill three upper pits remain; B/D/C complete plan from CP3151. Full87/87, AC−8, unencumbered after dropping redundant mithril-coat. Native down remains route back through east chamber. Prioritize strategic resources and no risky optional actions.",
+  "next_action": "Resolve unexpected I36,16 before puzzle. B37,16 blocks line, hero38,16 full87. Read settled frame; use verified UC blindfold v only at safe location with no adjacent foe; identify via blind telepathy, remove and reassess. Consider controlled retreat east or fresh ward if applicable; no blind attack/advance. Rune route can resume B group at step13 (next 4 west) ONLY if actual path clear. Other B positions and pits exact in map summary. Short wand q unknown carried outside BoH. G2/G8 before any confrontation.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3263,6 +3273,12 @@
       "observed_at": "2026-12-31T06:08:53.284Z",
       "turn": 14381,
       "summary": "I,J,E,G,H filled first five pits with exact success messages and geometry, no HP harm. New tin target stopped prepush; exact farlook and source moverock ordinary pile safe, manual verified push and later tin remains. Both guaranteed fixed ASHPD SODALG scrolls from34,17+35,17 (source earth), packed; burden cleared by taking out X elven mithril-coat and dropping at34,17. No monster. Positions/pits and player verified T14381."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T06:10:42.534Z",
+      "turn": 14429,
+      "summary": "F group completed sixth pit T14401, short wand q discovered beneath F at40,13 and picked T14390 unencumbered. B group 13/21 pushes matched model through x37,16. Next command did not move player or boulder; exact monster behind boulder message and I36,16. Automatic verified stop immediately; no damage, full87/87. Threat identity unknown, no repeat input. G2/G8 fail until investigated."
     }
   ],
   "model_metadata": {
