@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3204,
+  "sequence": 3205,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T09:47:03.070Z",
-  "checkpointed_at": "2026-12-31T09:47:03.070Z",
-  "base_revision": "fef43e12046bc492c148ec6b229177417d4b938d",
+  "observed_at": "2026-12-31T09:51:11.418Z",
+  "checkpointed_at": "2026-12-31T09:51:11.418Z",
+  "base_revision": "c6e9285589f6bcb24417d483dc4afa780d842377",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 15,
     "max_dungeon_level": 20,
-    "turn": 15641,
+    "turn": 15704,
     "x": 66,
     "y": 5
   },
   "stats": {
-    "hp": 87,
+    "hp": 74,
     "hp_max": 87,
     "power": 16,
     "power_max": 16,
-    "ac": -6,
+    "ac": -7,
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -217,7 +217,7 @@
       "identity": "uncursed burnt +0 jumping boots (functional identification: snow boots)",
       "quantity": 1,
       "buc": "uncursed",
-      "wear": "worn",
+      "wear": "carried",
       "notes": "UC altar T6458, controlled wear T6486 after removing existing shoes, AC−3→−4, no speed/levitation message, no exact identity. Removed T6488; iron shoes restored AC−5 T6490. +0 inferred from AC and base1, confirm exact inventory before reliance. No blind use. T9688 actual wear then #jump exact 'Where do you want to jump? (For instructions type a ?)' at D2; canceled Escape no turn/movement. Source 3.6.7 apply.c jump: without Jumping and no spell only 'You can't jump very far'; with verified boots allows selection. No other change, therefore strong confirmed jumping capability; exact name not auto-ID. No actual jump yet. Jump consumes nutrition rnd25 and nomul(-1), range/landing/path restrictions; not guaranteed emergency escape. T9734–9735 exact 3-tile east jump D4 x18,12→21,12 unobstructed floor, full HP, normal status; actual post-jump position and T verified (first frame intermediate x20,12 stale), next east movement worked. Source apply.c is_valid_jump_pos physical extrinsic dist²≤9, visibility/obstacle/door checks; nomul(-1), rnd25 nutrition. Jump is not guaranteed escape against high speed foes, can be useful with checked destination. T9960–61 D9 tactical jump x23,5→20,5 three clear known tiles west, second fire ant moved25,7→23,5; actual distance3 at landing, full78. One step to native up19,5 T9962, immediate ascent T9963 no damage. Verified actual useful escape augmentation, not guaranteed. T9997 attempted dark corridor jump x41,5→44,5, cursor target illegal due visibility; Escape canceled no turn. T10006–07 actual clear lit room jump x51,6→54,6, fire ant51,6 distance3. Verified landing after stale intermediate frame. T14179 D12 hidden fire trap34,16 exact fire tower, boots smoulder. HP89→82 and max89→87, AC−9→−8; exact I burnt +0 UC snow boots worn. Jump function previously proved, not retested; no assumption lost. All other open gear and bag20 unchanged."
     },
     {
@@ -855,10 +855,10 @@
     {
       "letter": "e",
       "identity": "elven dagger",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
-      "wear": "carried",
-      "notes": "D12 ogre pile x19,10 exact picked after two enemy kills T15316; actual letter e. BUC unknown, only throw in safe direction, not blind wield."
+      "wear": "not carried",
+      "notes": "D12 ogre pile x19,10 exact picked after two enemy kills T15316; actual letter e. BUC unknown, only throw in safe direction, not blind wield. Thrown north at gargoyle T15689 missed, left x53,7 D15, not carried."
     },
     {
       "letter": "f",
@@ -912,9 +912,9 @@
       "letter": "c",
       "identity": "pair of combat boots",
       "quantity": 1,
-      "buc": "unknown",
+      "buc": "cursed",
       "wear": "carried",
-      "notes": "D17 Rogue east endpoint x40,2; farlook then adjacent search, exact pickup T15494. No wear until BUC and potential benefit verified."
+      "notes": "D17 Rogue east endpoint x40,2; farlook then adjacent search, exact pickup T15494. No wear until BUC and potential benefit verified. Exact black flash and pickup T15643 at lawful altar; do not wear."
     },
     {
       "letter": "l",
@@ -926,11 +926,19 @@
     },
     {
       "letter": "s",
-      "identity": "pair of mud boots",
+      "identity": "uncursed +0 pair of mud boots",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "worn",
+      "notes": "D18 north room25,5, selected only boots after closing and locking south door, exact pickup T15545. T15644 no flash, T15645 exact uncursed. T15649 worn after g removed, AC-6→-7; no speed/levitation message, no fumble in 23 game turns of fully checked movement T15649–72, likely not fumbling, no formal identity. Source do_wear.c confirms reversible UC wear. Preserve g for known jumping."
+    },
+    {
+      "letter": "y",
+      "identity": "orcish arrow",
       "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "D18 north room25,5, selected only boots after closing and locking south door, exact pickup T15545."
+      "notes": "D15 x65,9 actual T15676 pickup. Separate from l2 stack."
     }
   ],
   "identified_items": [
@@ -1361,7 +1369,8 @@
     "Ivory ring cursed actual T15423; potentially valuable but not safe worn. Pyramidal amulet UC actual, identity unresolved, amulet strangulation can autocurse; no independent curse removal, do not blind wear. Fountain potion dilution can summon snakes/water demon, no PR; defer optional use. No prayer performed.",
     "Energy vortex fast LV6 speed20 AC2, passive AD_ELEC up to (level+1)d4, engulf electrical + drain. No shock resistance; failed close and immediate melee inflicted 25 damage + engulf, survived next sword hit. Prefer ranged, preemptive isolation and reliable control or retreat before close range; no reliance on a single door. No item destruction reported, actual I rings/wands verified intact. Shop door7,5 remains visually open, no hostile now.",
     "D18 fire elemental x25,17 is now directly adjacent west of hero at native up26,17 T15528. Exact farlook. No FR, melee blocked G2. Full HP87, sighted, normal. Native up return verified D17. Prior successful ward and east horizontal shortcut possible if enemy driven away; no blind move past E.",
-    "Fire elemental still alive, no confirmed permanent confinement. Source monst.c LV8 speed12 fire 3d6 + passive0d4, M1_UNSOLID/Fly but not amorphous. 3.6.7 monmove.c door passage uses amorphous or wallpass, still avoid relying on static enclosure; south door25,6 actually locked. Other route via west22,6 connects start room. D18 cockatrice39,5 exact, rothe25,16 and glass piercer35,17. No melee cockatrice; preserve lizard and gloves."
+    "Fire elemental still alive, no confirmed permanent confinement. Source monst.c LV8 speed12 fire 3d6 + passive0d4, M1_UNSOLID/Fly but not amorphous. 3.6.7 monmove.c door passage uses amorphous or wallpass, still avoid relying on static enclosure; south door25,6 actually locked. Other route via west22,6 connects start room. D18 cockatrice39,5 exact, rothe25,16 and glass piercer35,17. No melee cockatrice; preserve lizard and gloves.",
+    "D15 gargoyle ordinary exact, LV6 speed10 AC−4, claws2d6 twice and bite2d4 max32 physical per action. Door53,8 close resisted; e throw missed, left53,7. G2 tested two sword actions T15694–95: one hit, one miss; HP87→81→71 despite AC−7. Pre-set stop<75 honored, withdrew via57,9→58,10→63,11→65,10→65,5→66,5. Gargoyle alive last55,9 T15694, may continue pursuit; no relying on empty screen. Native down under hero. Telepathy T15692 also p near36,9 and h17,13, not identified, west room loot not collected."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1382,7 +1391,7 @@
     "Mines5 use native up26,16 via known clear route from32,12, avoid trapdoor38,16–17. Do not descend back to M6 while critical threats unmitigated. p1 blessed, c1 UC healing; no independent teleport. Leashed kitten local."
   ],
   "objective": "Utilize confirmed ring of levitation and reflection as major Medusa readiness gains; still obtain MR/PR/FR/escape, ranged gear and level-specific plan before dangerous progression. Retreat from optional Soko blockage to shops/altar/ID.",
-  "next_action": "BUC combat boots c and mud boots s separately at altar65,5; controlled wear if noncurse and source potential risks bounded. Assess ID opportunities. No prayer before proven timeout.",
+  "next_action": "Recover safely at D15 native stair if actual no nearby threats; gargoyle still alive, consider G2 control/ranged or avoid to obtain new scroll at46,4 by alternate approach, not melee pursue. Keep jumping boots accessible; do not wear cursed combat boots. No prayer without eligibility.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3784,6 +3793,12 @@
       "observed_at": "2026-12-31T09:47:03.070Z",
       "turn": 15641,
       "summary": "D16 traversed known return route via west doorway and x20 corridor, no HP change. D15 arrival native down x66,5, full87HP, lawful altar65,5, closed west door64,6, known beetle statue67,7, no live hostile visible."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T09:51:11.418Z",
+      "turn": 15704,
+      "summary": "Both new boots BUC checked and UC mud boots tested, exact +0 AC improvement −7, no fumble after23 turns, no levitation/speed or formal subtype. Old jumping boots carried. One orcish arrow retrieved. G2 gargoyle encounter from doorway, one ranged miss, two controlled sword exchanges HP87→71, retreat threshold<75 applied before another attack, safely returned native stair HP74, no further damage. No kill/XP claimed."
     }
   ],
   "model_metadata": {
