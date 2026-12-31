@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3341,
+  "sequence": 3342,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T19:15:17.504Z",
-  "checkpointed_at": "2026-12-31T19:15:17.504Z",
-  "base_revision": "dc187d8ab2e934087121898b2c384a897dbcc8a7",
+  "observed_at": "2026-12-31T19:18:14.301Z",
+  "checkpointed_at": "2026-12-31T19:18:14.301Z",
+  "base_revision": "b1b79ef983c53683bf6ca5bd8c9d449454a00d10",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 19924,
+    "turn": 19935,
     "x": 50,
-    "y": 13
+    "y": 12
   },
   "stats": {
     "hp": 103,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 11,
     "charisma": 11,
-    "experience_points": 8590
+    "experience_points": 8597
   },
   "confirmed_protections": [
     "Crowned Hand of Elbereth T18187: intrinsic See Invisible, fire, cold, shock, sleep and poison resistance per exact gcrownu source; speed XL7, stealth, blind telepathy. Wielded blessed rustproof +6 Excalibur adds drain resistance/searching. UC ESP amulet m gives sighted local telepathy.",
@@ -1326,7 +1326,7 @@
     {
       "letter": "B",
       "identity": "dart",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "carried",
       "notes": "M5 x63,8 exact farlook and pickup T19543, separate from d4 darts."
@@ -1354,6 +1354,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Recovered own throw x38,10 T19912. Second knife not carried, no assumption of loss or dog pickup."
+    },
+    {
+      "letter": "s",
+      "identity": "wand of opening",
+      "quantity": 1,
+      "buc": "uncursed",
+      "wear": "carried",
+      "notes": "T19924 exact taken from BoH, T19925 door50,14 unlocked with one confirmed charge, remaining charges unknown; second unknown-BUC opening wand still packed."
     }
   ],
   "identified_items": [
@@ -1836,7 +1844,8 @@
     "D8 southern known bypass from33,7 to56,4 T19839, avoided cursed/rolling trap areas, peaceful gnome lord east confirmed and bypassed, hunger T19814 ate s pancake T19817 to normal. Native D9 x19,5 T19840 full103 dog adjacent, no local hostile.",
     "D9 T19840–19880 traversed known y6/north y5 bypass. Kontroller's ghost exact farlook blank at38,6, source ghost speed3 single 1d1 physical. Avoided intentional combat, touch at39,5 cost1HP, recovered by T19860 while walking away. Teleport trap63,6 bypass via63,5/64,5; dog whined on trap but followed. Native D10 up34,4, dog35,4 adjacent; no visible hostile.",
     "D10 T19881 full ESP blindfold scout at native up34,4 documented ~36 court creatures behind closed doors50,14 &53,15: Elvenking, kobold shaman, forest centaur, two plains centaurs, numerous bugbears/hobgoblins/gnomes/gnome kings/kobolds. Glass piercer hiding ceiling23,7. 'Off with her head!' ambient court message. Sight restored T19882. North approach route34,4→36,5→41,6→44,7→44,9→45/46,10, closed door not opened. Distant apparent tiger33,10 advanced behind potential retreat; G2/G6 delayed court. Isolated west of junction44,9, four/five checked ranged hits (2 knives, 3 darts) from44,10, then tiger transformed into giant ant T19903, one sword hit killed +10XP. Full103 throughout. x43,10 GHOTI f picked; two d darts and B UC dart recovered, one knife l recovered at38,10. Exact I readback d4 B1 l1, f GHOTI unknown BUC plus b UC GHOTI, no p, no other knife. Dog adjacent, closed court still intact; no hostile outside visible.",
-    "D10 T19913 second own knife p from39,10 after dog swap exposed pile. T19921 reached north court door50,14 closed via45–47,10→48,11→49,12→50,13. T19922 dust exact Elbereth read back, T19923–24 three bounded #untrap south results 'You find no traps on the door' (false negatives possible, source trap.c detection ~10/(30-10+11)); ward re-read exact T19924. No damage, dog50,12 adjacent, clear NW retreat49,12→48,11→47,10→44,9→up34,4. G2/G6 bounded exterior opening attempt rationale: full103/AC−6, r noncursed teleport in ordinary level, three healings, intact closed alternate door53,15, 1-square choke, no monster outside, source monmove.c Elbereth excludes S_HUMAN (Elvenking), does not protect dog, no offensive reliance; door trap possible <=~12HP+stun and nearby wake (source trap.c b_trapped), if trapped/stun immediately disengage/teleport as needed. Do not enter or fight crowd; verify response per single action."
+    "D10 T19913 second own knife p from39,10 after dog swap exposed pile. T19921 reached north court door50,14 closed via45–47,10→48,11→49,12→50,13. T19922 dust exact Elbereth read back, T19923–24 three bounded #untrap south results 'You find no traps on the door' (false negatives possible, source trap.c detection ~10/(30-10+11)); ward re-read exact T19924. No damage, dog50,12 adjacent, clear NW retreat49,12→48,11→47,10→44,9→up34,4. G2/G6 bounded exterior opening attempt rationale: full103/AC−6, r noncursed teleport in ordinary level, three healings, intact closed alternate door53,15, 1-square choke, no monster outside, source monmove.c Elbereth excludes S_HUMAN (Elvenking), does not protect dog, no offensive reliance; door trap possible <=~12HP+stun and nearby wake (source trap.c b_trapped), if trapped/stun immediately disengage/teleport as needed. Do not enter or fight crowd; verify response per single action.",
+    "D10 T19924 locked door exact. Source lock.c WAN_OPENING converts D_LOCKED→D_CLOSED preserving D_TRAPPED; avoids mechanical trigger on unlock. Took UC wand s from bag, zap south T19925 'The door unlocks!' then verified exact Elbereth and opened south T19926 no trap/damage. No entry. At50,12 line clear, threw B UC dart south T19928 hit exact hobgoblin50,15; it threw dagger striking dog, no hero injury. Retreated west to48,11 and dog followed, hobgoblin alone approached50,13 and wielded dagger, other court monsters stationary. Swapped dog safely from48,12 to49,12, one sword strike SE killed hobgoblin T19934 +7XP, HP103. Corpse+orcish helm/ dagger50,13 left. B dart not recovered, likely interior50,15 but unverified. Old ward degraded after walking off, not rely. Returned x50,12 T19935, dog49,12, open door50,14, next target bugbear suspected50,16 verify exactly."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -2012,7 +2021,7 @@
     "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
   ],
   "objective": "Acquire meaningful equipment/control/identification/escape capability from safely reachable ordinary dungeon; assess possible D10 court and throne, not M6 repeat; maintain ascension objective.",
-  "next_action": "One o south exterior opening check from verified dust ward; if locked do not blind unlock, evaluate source and no-trap uncertainty. If open, do not enter; inspect and isolate enemies from safe corridor, close/retreat if crowd advances; teleport r if immediate unsafe. Preserve character above optional court.",
+  "next_action": "D10 exterior x50,12: consider one more targeted isolated attack from corridor after exact target/line check, dog safety and no crowd movement, no blind entry. Preserve retreat toward44,9 and r. B dart floor uncertain. Do not rely on degraded ward. If multiple monsters advance or dog in danger retreat/reseal.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2548,6 +2557,12 @@
       "observed_at": "2026-12-31T19:15:17.504Z",
       "turn": 19924,
       "summary": "At x50,13 closed court door south; exact fresh Elbereth, three no-trap outputs, dog adjacent, no status and full103. p knife recovered. No actual throne seen. Opening-only bounded probe planned, no movement into court."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T19:18:14.301Z",
+      "turn": 19935,
+      "summary": "Court entrance opened without injury; locked door safely unlocked with UC s wand. One hobgoblin isolated and killed outside court. Dog alive but hit by dagger, actual HP unknown. Ward faded; B dart not carried. Full103 XP8597."
     }
   ],
   "model_metadata": {
