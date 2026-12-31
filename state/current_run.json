@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3159,
+  "sequence": 3160,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-31T06:22:30.786Z",
-  "checkpointed_at": "2026-12-31T06:22:30.786Z",
-  "base_revision": "671abca8d2ca231bf52ba1f186607b62fdd78816",
+  "status": "paused",
+  "observed_at": "2026-12-31T06:26:24.658Z",
+  "checkpointed_at": "2026-12-31T06:26:24.658Z",
+  "base_revision": "109793635a9cff0ef95e3876e2aa17b3ab54828c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 20,
-    "turn": 14489,
-    "x": 64,
-    "y": 6
+    "turn": 14526,
+    "x": 43,
+    "y": 5
   },
   "stats": {
-    "hp": 87,
+    "hp": 86,
     "hp_max": 87,
     "power": 16,
     "power_max": 16,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 10,
     "charisma": 11,
-    "experience_points": 3914
+    "experience_points": 3951
   },
   "confirmed_protections": [
     "Reflection A +0 polished silver shield, MC3 UC +2 cloak protection i, armor AC−9 actual with +2 plate mail T, helmet j, gloves u, jumping boots g. AC and reflection not protection against poison, MR failures, sleep/drain (sleep now intrinsic), or every status threat.",
@@ -646,7 +646,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D15 SW room x20,14 after explicit s (detect.c mimic reveal), exact pickup T12161. Camera is real known identity; BUC/charges unknown, verify safe application and source apply.c flash mechanics; not guaranteed escape. No blind use, prioritize BUC/actual charge check. D15 lawful altar T12228–34 exact uncursed glow/no-flash and pickup. T12235 controlled ceiling photo exact 'You take a picture of the ceiling.' One charge proven used, remaining unknown; source mkobj.c initial30–99 for newly generated camera, cannot inspect hidden charges. apply.c uncursed avoids self-flash; flash_hits_mon uhitm.c blinds nonresistant targets (adjacent dist²<3 permanent), ~75% close flee if awake/non-shopkeeper, sleeping just wakes, resistant may ignore. Not guaranteed escape; no friendly/peaceful target. Verify actual flash outcome. T12245 actual charged camera flash north from22,10 blinded shocking sphere22,8; one more charge spent, no self/pet flash or hero injury. Blindness didn't prevent pursuit; do not assume camera means target permanently flees. T13418 flash from distance2 blinded Captain and made him flee, exact message. His blind movement was not predictably away; did not reflash until sight restoration. At least 3 known camera charges spent, exact remainder unknown. T13561 adjacent diagonal camera exact rock troll blinded and fleeing; from62,8 toward61,7. Troll moved behind hero to62,8 then tried three melee attacks T13562, all missed; blindness/flee does not prevent attacks. Source flash_hits_mon dist²2 persistent blindness; actual recovery at D20 up T13575 after escape. At least four known charges spent."
+      "notes": "D15 SW room x20,14 after explicit s (detect.c mimic reveal), exact pickup T12161. Camera is real known identity; BUC/charges unknown, verify safe application and source apply.c flash mechanics; not guaranteed escape. No blind use, prioritize BUC/actual charge check. D15 lawful altar T12228–34 exact uncursed glow/no-flash and pickup. T12235 controlled ceiling photo exact 'You take a picture of the ceiling.' One charge proven used, remaining unknown; source mkobj.c initial30–99 for newly generated camera, cannot inspect hidden charges. apply.c uncursed avoids self-flash; flash_hits_mon uhitm.c blinds nonresistant targets (adjacent dist²<3 permanent), ~75% close flee if awake/non-shopkeeper, sleeping just wakes, resistant may ignore. Not guaranteed escape; no friendly/peaceful target. Verify actual flash outcome. T12245 actual charged camera flash north from22,10 blinded shocking sphere22,8; one more charge spent, no self/pet flash or hero injury. Blindness didn't prevent pursuit; do not assume camera means target permanently flees. T13418 flash from distance2 blinded Captain and made him flee, exact message. His blind movement was not predictably away; did not reflash until sight restoration. At least 3 known camera charges spent, exact remainder unknown. T13561 adjacent diagonal camera exact rock troll blinded and fleeing; from62,8 toward61,7. Troll moved behind hero to62,8 then tried three melee attacks T13562, all missed; blindness/flee does not prevent attacks. Source flash_hits_mon dist²2 persistent blindness; actual recovery at D20 up T13575 after escape. At least four known charges spent. T14524 camera west from43,5 blinded confirmed kobold40,5; Elbereth fades from offensive flash (hypocrite message). Five or more known charges spent; exact remaining unknown."
     },
     {
       "letter": "v",
@@ -700,10 +700,10 @@
     {
       "letter": "Y",
       "identity": "food ration",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
-      "wear": "carried",
-      "notes": "D16 first Woodland elf pile20,12 T12772 exact Y food ration, open inventory. T12926 picked food ration and exact I T12950 two food rations. T13631 hungry again after rotten slime mold, ate one ration in empty corridor15,12, exact finished T13637, normal status. Exact I T13704 Y1. D15 lawful Tyr altar65,5 T13935–54 direct no-flash drop/pick, exact uncursed inventory, quantity unchanged."
+      "wear": "consumed",
+      "notes": "D16 first Woodland elf pile20,12 T12772 exact Y food ration, open inventory. T12926 picked food ration and exact I T12950 two food rations. T13631 hungry again after rotten slime mold, ate one ration in empty corridor15,12, exact finished T13637, normal status. Exact I T13704 Y1. D15 lawful Tyr altar65,5 T13935–54 direct no-flash drop/pick, exact uncursed inventory, quantity unchanged. T14513 Hungry, T14514 ate known UC Y ration at exact Elbereth43,5; potion paralysis interrupted but exact 'You can move again. You finish eating the food ration.' T14523, normal hunger. BoH rations remain; withdraw known food now when safe."
     },
     {
       "letter": "c",
@@ -1079,7 +1079,8 @@
     "Sokoban 5/9 pits filled, all pushes individually matched model. A35,8 C34,8 B42,8 D35,9 F40,13 remain; pits35,12 36,12 37,12 34,14. Hero34,16 T14381 on tin; mithril-coat34,17, depleted cold wand43,15, food43,10. Tin at34,16 had been hidden under H; exact numeric farlook 'a tin' before push, source hack.c moverock() permits ordinary item pile, H shifted onto tin then north into pit34,15 and tin visible again. Two fixed earth scrolls at34–35,17 recovered. Next F group jjjhhhhhhkk then B,D,C per CP3151. Keep no unknown attacks or path into pits, no diagonal moves.",
     "Sokoban F completed sixth pit at34,14 T14401. Found short wand q beneath F x40,13 T14390, picked unencumbered. B partially completed path: B currently37,16, A35,8 C34,8 D35,9, 3 remaining pits35,12/36,12/37,12. Hero38,16 T14429. During next attempted west push B37→36,16 exact 'You hear a monster behind the boulder. Perhaps that's why you cannot move it.' No movement or geometry change; map I36,16 now. No HP/status damage. B group index 13/21 pushes, next west to36,16 only when threat resolved. Do not retry now.",
     "Sokoban native down38,10 from x38,9 confirmed ':' exact staircase down; > T14460, clear only exact --More--, D10 return20,15 T14461 full87/87, AC−8, no monster visible. Soko partial puzzle persists (6/9, B37,16 A35,8 C34,8 D35,9, 3 pits), no death or defeat. D10 native up northern room34,4 verified earlier, route known from branch up20,15 via19,14→19,13→19,10→21,10→21,8→21,7→21,3→24,4→33,4→34,4, adjust actual glyph geometry; avoid unfamiliar traps and unexplored rooms.",
-    "D10 T14461–88 traversed known north route x20,15→19,15→19,14 open door→19,13→19,10→21,10→21,8→21,4→24,4→32,4→32,6→33,6→34,6→34,4 native up. Several old degraded inscriptions stop/reassessed, no new threat/HP change. Exact : up T14488, < clear --More--, D9 native down64,6 T14489 full87; exact dust Elbereth still present. Actual kobold glyph k24,5 far, C glyphs Oracle statues from prior knowledge (do not assume newly changed C always statue), no adjacent enemy. Keep y5 path to bypass visible teleport trap63,6. Native up19,5 known. Prior old threats stale, investigate as needed."
+    "D10 T14461–88 traversed known north route x20,15→19,15→19,14 open door→19,13→19,10→21,10→21,8→21,4→24,4→32,4→32,6→33,6→34,6→34,4 native up. Several old degraded inscriptions stop/reassessed, no new threat/HP change. Exact : up T14488, < clear --More--, D9 native down64,6 T14489 full87; exact dust Elbereth still present. Actual kobold glyph k24,5 far, C glyphs Oracle statues from prior knowledge (do not assume newly changed C always statue), no adjacent enemy. Keep y5 path to bypass visible teleport trap63,6. Native up19,5 known. Prior old threats stale, investigate as needed.",
+    "D9 native down64,6 T14489: blind telepathy T14490 exact k25,6 S29,6, Oracle39,12, Y69,13 (exact species unknown), two d68/71,14–15, o12,14/16 and s13,15. Removed blindfold, bypassed teleport trap63,6 via y5 then x52,6; leather golem suddenly disappeared T14500, not killed. Snake adjacent46,6 missed T14506; fresh exact Elbereth47,6 T14507 fled. Blind telepathy x44,5, removed; moved west and snake returned abruptly (1 HP bite T14511 from42,5). Fresh exact Elbereth43,5 T14512 fled, telepathic S40,7, k35,5. Hungry, ate Y on ward; black potion thrown from kobold hit head (1HP), paralysis temporary, ruby potion slipped; exact can move again and finish ration T14523, full. Camera west T14524 exact kobold blinded but ward faded, new Z42,5. Fresh engraving malformed E,bereth; exact farlook human zombie (source LV4 speed6 AC8 one1d8 physical). 3 verified sword strikes, min86/87 after 1 HP hit, destroyed T14526, XP3951. Kobold last40,5 blinded, snake last40,7 alive/unknown, no current adjacent foe. Native S/y verified EU Ensslin menu r[n h367-hdf] actual nh367-hdf. Hero43,5 HP86/87, AC−8 XL9/3951, normal hunger/unencumbered."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1162,7 +1163,8 @@
     "Sokoban irreversible boulder pushes and pits, no teleport; exact soko4-1 source layout. Explicitly model or verify solution before push, after each push compare actual map and remaining pits. Do not enter pit or attempt blind diagonal/corner movement, unknown ring not wear. No current visible hostile; reconsider every monster and new status.",
     "New unidentified monster I x36,16 beyond B37,16, actual blocking push, no direct exposure yet. Unknown identity/danger; boulder may obstruct line of sight but not guarantee safety. G2/G8 stop puzzle execution; consider blind telepathy from safe side (UC blindfold v; remove immediately after identity check), check actual threat, avoid blind pushing or approaching. Retreat east toward native stairs if necessary. Full87/87, AC−8, healing outside bag, no confirmed PR/FR/MR/escape.",
     "I resolved by blind telepathy T14430 exactly LARGE MIMIC x36,16; source monst.c LV8 speed3 AC7 MR10 claw AD_STCK3d4, acidic resistance, eyeless, concealed. Boulder B37,16 prevents approach; actual hit messages confirm ordinary projectiles pass through boulder per zap.c bhit() (heavy iron ball exception). All conventional missiles plus glasses and spare tools spent without confirmed kill; telepathy T14438 still same m. No damage, not stuck, no HP change. Do not throw main sword or expose to grab. Need targeted additional solution; q short wand unknown BUC/damage risk, cannot blindly zap/engrave. Source read.c wand_explode can exceed87 max on some cursed wands; potion.c holy water dip ensures noncurse if strategically justified, one h left. Prefer safe native stair region, compare benefit of controlled q identification/alternative retreat. If no useful wand effect, retreat to earlier altar and replenish ranged gear, preserve puzzle.",
-    "New exact telepathy zruty x34,16 T14457 (farlook), large mimic no longer seen but NO confirmed death and no XP; possible moved out of sight, don't assume cleared. Zruty is dangerous high physical multiattack; do not pursue with no ranged equipment/independent escape; B37,16 still in place, 3 pits remain. Current G2/G7 optional puzzle continuation fails due unsafe blocked corridor. Retreat to D10 via known native down38,10 and acquire reliable ID/ranged gear/PR/FR/MR, then revisit only if worthwhile. Current stair area no visible threats."
+    "New exact telepathy zruty x34,16 T14457 (farlook), large mimic no longer seen but NO confirmed death and no XP; possible moved out of sight, don't assume cleared. Zruty is dangerous high physical multiattack; do not pursue with no ranged equipment/independent escape; B37,16 still in place, 3 pits remain. Current G2/G7 optional puzzle continuation fails due unsafe blocked corridor. Retreat to D10 via known native down38,10 and acquire reliable ID/ranged gear/PR/FR/MR, then revisit only if worthwhile. Current stair area no visible threats.",
+    "D9 snake concealment speed15 AD_DRST1d6 poison; it fled and then immediately returned biting after following on same row. Do not equate flee with safe pursuit. Use alternate parallel y6 after telepathy and camera if visible; no PR. Kobold T14514 threw black potion (1HP and temporary 'Something seems to be holding you'), ruby potion slipped T14517; source potionhit/potionbreathe may prove paralysis appearance but confirm separately. Elbereth does not prevent ranged throws, eating on ward interrupted although no adjacent foe. Exact T14523 'You can move again. You finish eating the food ration.' Camera west blinded k40,5 T14524 and faded ward; no reliance on blindness preventing further attacks. Human zombie exact killed T14526, no corpse eaten. Current malformed ward NOT protection, no adjacent foe at native save. Restore and assess before any turn. Retreat east known route if threats severe; avoid trap63,6."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1182,7 +1184,7 @@
     "Sokoban entry stair down x38,10 leads D10 x20,15 (verified arrival); no teleport on branch. Fresh ward on appropriate floor if hostile affected, known healing, normal safe upstream route."
   ],
   "objective": "Utilize confirmed ring of levitation and reflection as major Medusa readiness gains; still obtain MR/PR/FR/escape, ranged gear and level-specific plan before dangerous progression. Retreat from optional Soko blockage to shops/altar/ID.",
-  "next_action": "D9 native down64,6 T14489 on exact dust Elbereth, full87/87, AC−8, levitation ring available OFF. Avoid x63,6 explicit teleport trap; step64,5 then west along y5 and known corridor route toward native up19,5 only after threat assessment. Far k24,5, prior Oracle C statues, verify actual creature on approach; no ranged ammo, sword ready, no PR/FR/MR. Goal D5 general shop/Minetown altar and find ranged equipment/ID. Preserve health, no need to enter Oracle chamber. No further optional Soko pushes. Save near safe actual stair at epoch limit.",
+  "next_action": "Native saved T14526 x43,5 D9, 86/87 HP Pw16/16 AC−8 XL9/3951 normal/unencumbered, no active paralysis, sword ready. Same EU Hardfought Ensslin resume [nh367-hdf]. Next authorized restore exactly and verify. Current k40,5 blinded last, snake last40,7 alive, C statues (verify if changed), Y/d to southeast avoid. No reliable ward: E,bereth malformed earlier. G2/8 inspect actual and avoid poisonous snake; use telepathy only at safe location, camera if confirmed clear path, alternate y6 and retreat if needed. Do not assume black potion identity formally. Reach native up19,5 via known west route, D8/D5 shop/Mines altar; withdraw fresh known food from BoH at safe location since Y consumed. Confirm levitation ring x off; no holy water, ammo expended. Regular schedule continues; save due runtime boundary only.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3314,6 +3316,12 @@
       "observed_at": "2026-12-31T06:22:30.786Z",
       "turn": 14489,
       "summary": "D10 known north route passed, old dust messages interrupted and reviewed. No threat or damage. Exact native up34,4 T14488, ascended D9 native down64,6 T14489, full87, only distant k and known Oracle statues visible, exact Elbereth on arrival. Visible teleport trap63,6 avoid."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T06:26:24.658Z",
+      "turn": 14526,
+      "summary": "D9 telepathy showed distant snake/kobold and southeast Y/d, then route avoided visible teleport trap. Snake twice threatened, exact ward repelled; following flee caused 1HP bite, no poison effect. Hungry ate Y on verified ward but kobold threw black potion, 1HP and temporary holding, ruby potion slipped; exact recovered and finished eating T14523. Camera west blinded kobold T14524, ward faded. New Z farlook human zombie; source LV4 speed6 single1d8, controlled 3 hits destroyed T14526, min86/87, no poison/status. Stable native save S/y exact same account and r [nh367-hdf] verified at T14526, k40,5 distant and no adjacent foe; no further turns."
     }
   ],
   "model_metadata": {
