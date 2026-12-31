@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3345,
+  "sequence": 3346,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T19:29:34.059Z",
-  "checkpointed_at": "2026-12-31T19:29:34.059Z",
-  "base_revision": "d31af01c6b6561d84f9b9fbf97863b96ef620226",
+  "observed_at": "2026-12-31T19:33:49.056Z",
+  "checkpointed_at": "2026-12-31T19:33:49.056Z",
+  "base_revision": "a668962ada3645a8a649af1de5c5a64ce9f4deab",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 19978,
-    "x": 34,
-    "y": 4
+    "turn": 20006,
+    "x": 35,
+    "y": 5
   },
   "stats": {
     "hp": 103,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 11,
     "charisma": 11,
-    "experience_points": 8667
+    "experience_points": 8730
   },
   "confirmed_protections": [
     "Crowned Hand of Elbereth T18187: intrinsic See Invisible, fire, cold, shock, sleep and poison resistance per exact gcrownu source; speed XL7, stealth, blind telepathy. Wielded blessed rustproof +6 Excalibur adds drain resistance/searching. UC ESP amulet m gives sighted local telepathy.",
@@ -1118,7 +1118,7 @@
     {
       "letter": "p",
       "identity": "knife",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "unknown",
       "wear": "carried",
       "notes": "D15 T17968 exact pickup from Mordor orc at65,6, usable hand-thrown projectile.; both knives thrown T18249–50, recovered both exact p2 T18252.; 2 knives recovered D17 Q T18266, one thrown at mummy and recovered T18300; no deliberate loss, confirm exact I if discrepancy (pickup says p a knife).; both knives recovered after mimic T18308 and owlbear/bee T18341, one thrown at fire elemental then recovered T18377, both presumed carried; exact I check if needed.; p2 exact regained T18446 after floating eye.; D12 T19013–14 two throws west at mumak missed; both left on floor main corridor near x37–38, not carried final I T19034. Retrieve only after viable safe route.; T19048/50 recovered both knives from D12 x38/37,10 exactly, no loss.; D9 T19160/61 crocodile two hits, T19166/67 both recovered. T19169 one hit dust vortex, recovered T19172. Total2 knives carried.; T19185–87 two knives thrown into hill orc, two hits. Orc and wight killed, T19192 exact recovery p1 and f1 from loot menu (other knife stack differs, don't assume merged)."
@@ -1239,7 +1239,7 @@
       "letter": "K",
       "identity": "rocks",
       "buc": "unknown",
-      "quantity": 1,
+      "quantity": 0,
       "wear": "carried",
       "notes": "T18994 D13 x31,14 exact 2 ordinary rocks, prior thrown at acid blob, recovered T18995 as K. Preserve for controlled ranged tactics; no loadstone.; two throws T19012/T19024 missed mumak. Left in main corridor near x36–39; no rocks carried final I; don't chase loot near mumak.; T19047/52 recovered both thrown rocks, T19058 picked door-obstructing third rock at35,15; exact K in quiver pouch. Total3.; T19188/189 three shots (two hit hill orc, one hit barrow wight), all consumed from open stack; T19193 one rock recovered K, no longer confirmed quivered."
     },
@@ -1270,7 +1270,7 @@
     {
       "letter": "h",
       "identity": "carrots",
-      "quantity": 5,
+      "quantity": 4,
       "buc": "unknown",
       "wear": "carried",
       "notes": "T19193 exact pickup13, use sustainable food and pet if applicable.; 8 of 13 packed T19638, h5 open."
@@ -1362,6 +1362,14 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "T19924 exact taken from BoH, T19925 door50,14 unlocked with one confirmed charge, remaining charges unknown; second unknown-BUC opening wand still packed."
+    },
+    {
+      "letter": "p",
+      "identity": "puce potion (unidentified)",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T19994 exact pickup from gnome king loot43,9 D10. Initial burden declined, dropped K rock, recovered without burden. D4 Upernavik shop previous puce150 T17292; no confirmed base or identity. Do not quaff blind."
     }
   ],
   "identified_items": [
@@ -1847,7 +1855,8 @@
     "D10 T19913 second own knife p from39,10 after dog swap exposed pile. T19921 reached north court door50,14 closed via45–47,10→48,11→49,12→50,13. T19922 dust exact Elbereth read back, T19923–24 three bounded #untrap south results 'You find no traps on the door' (false negatives possible, source trap.c detection ~10/(30-10+11)); ward re-read exact T19924. No damage, dog50,12 adjacent, clear NW retreat49,12→48,11→47,10→44,9→up34,4. G2/G6 bounded exterior opening attempt rationale: full103/AC−6, r noncursed teleport in ordinary level, three healings, intact closed alternate door53,15, 1-square choke, no monster outside, source monmove.c Elbereth excludes S_HUMAN (Elvenking), does not protect dog, no offensive reliance; door trap possible <=~12HP+stun and nearby wake (source trap.c b_trapped), if trapped/stun immediately disengage/teleport as needed. Do not enter or fight crowd; verify response per single action.",
     "D10 T19924 locked door exact. Source lock.c WAN_OPENING converts D_LOCKED→D_CLOSED preserving D_TRAPPED; avoids mechanical trigger on unlock. Took UC wand s from bag, zap south T19925 'The door unlocks!' then verified exact Elbereth and opened south T19926 no trap/damage. No entry. At50,12 line clear, threw B UC dart south T19928 hit exact hobgoblin50,15; it threw dagger striking dog, no hero injury. Retreated west to48,11 and dog followed, hobgoblin alone approached50,13 and wielded dagger, other court monsters stationary. Swapped dog safely from48,12 to49,12, one sword strike SE killed hobgoblin T19934 +7XP, HP103. Corpse+orcish helm/ dagger50,13 left. B dart not recovered, likely interior50,15 but unverified. Old ward degraded after walking off, not rely. Returned x50,12 T19935, dog49,12, open door50,14, next target bugbear suspected50,16 verify exactly.",
     "D10 T19936 p knife thrown south from50,12 hit bugbear50,16; retreated, bugbear moved to door and threw knife missed dog. New kitten44,7 exact, attacked and missed. Withdrew packed tripe B T19939, threw NW at kitten T19942 'The kitten devours a tripe ration', exact farlook tame kitten and leashed dog. Swapped dog to position safely, bugbear missed then one sword strike south from50,13 killed T19944 +22XP. Cat eating bugbear at door50,14 (T19946–59). New raven44,7 exact (speed20, physical1d6+blind claw1d6), G2 stopped court engagement, tracked outside; at46,10 one sword strike killed adjacent45,10 T19953 +48XP, no damage/blindness. p knife recovered from50,12 T19959 at ready; both p and l carried. Dog50,13, cat50,14 eating, open door; no crowd movement, no other local threat. No room entry.",
-    "D10 T19960–78: kitten eating duration bugbear source dogmove.c 3+(1250>>6)=22 monster eating units; could not shoot or reseal doorway (pet then corpse/armor in way). Moved away to x46,10 and used ordinary whistle S T19963: both pets began following, but large court group simultaneously became mobile. Treat whistle near open court as wake hazard (observed correlation, source confirmation pending); G8 immediately withdrew, no attempt to fight group. Pursuers o and G outside near49,12/50,13 T19970 then lost vision while retreating via44,7→43,6→39,6→34,4 native up. Dog leash pull/growl T19966, dog thereafter followed; cat likewise safe in native stair room40,5, dog35,4 adjacent. No death or damage observed. Full103 XP8667. Native S/y verified same account Ensslin launcher r [nh367-hdf] T19978. Open north door50,14 with corpse/armor, alternate east door53,15 last closed; court awake and potentially following, not all asleep. No actual throne yet observed."
+    "D10 T19960–78: kitten eating duration bugbear source dogmove.c 3+(1250>>6)=22 monster eating units; could not shoot or reseal doorway (pet then corpse/armor in way). Moved away to x46,10 and used ordinary whistle S T19963: both pets began following, but large court group simultaneously became mobile. Treat whistle near open court as wake hazard (observed correlation, source confirmation pending); G8 immediately withdrew, no attempt to fight group. Pursuers o and G outside near49,12/50,13 T19970 then lost vision while retreating via44,7→43,6→39,6→34,4 native up. Dog leash pull/growl T19966, dog thereafter followed; cat likewise safe in native stair room40,5, dog35,4 adjacent. No death or damage observed. Full103 XP8667. Native S/y verified same account Ensslin launcher r [nh367-hdf] T19978. Open north door50,14 with corpse/armor, alternate east door53,15 last closed; court awake and potentially following, not all asleep. No actual throne yet observed.",
+    "D10 T19979 full ESP from native up: court awake; hobgoblins, gnome king outside, room still populated. Sight restored. T19989 one knife p south from44,7 killed isolated hobgoblin, +7XP. Gnome king43,9 exact hostile, two sword strikes T19992 +42XP no damage. Puce potion loot43,9: declined burden, dropped K1 rock, picked p T19994 unencumbered; old p knife last44,9 covered by dog/dropped there, not carried. Several hobgoblins approached from west/east, G8 withdrew to native up room. Hobgoblin west dagger missed, l knife hit/kill T20000 +7XP; hunger T19999, h carrot eaten T20001 rotten but no status effect, hunger normal. l knife recovered T20005. Next hobgoblin west wielded scimitar; pet swap and one sword kill T20006 +7XP. No HP loss, no local hostile visible, dog36,5 eating corpse, cat43,6 last exact. Court awake, no actual throne seen."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -2023,7 +2032,7 @@
     "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
   ],
   "objective": "Acquire meaningful equipment/control/identification/escape capability from safely reachable ordinary dungeon; assess possible D10 court and throne, not M6 repeat; maintain ascension objective.",
-  "next_action": "Restore exact D10 x34,4 T19978, dog35,4 cat40,5. Court now awake and mobile, open north door, multiple pursuers last near49,12 and50,13. G0/G2 full ESP scout from native up if safe; do not assume corridor clear, choose isolated fights at defensible choke or retreat D9 if crowd advances; no blind court entry, no whistle near court. No MR and G7 blocked. Preserve r and three healing potions. Reassess whether alternate ordinary dungeon resource acquisition preferable to court.",
+  "next_action": "D10 stair room; decide safe alternate objective rather than court if crowd persists. Need safe BUC/formal ID and resource improvement; known puce p unidentified. Monitor pets, no whistle near court. If isolated pursuers enter, single-step; native up close. No MR; preserve r and three healing potions.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2583,6 +2592,12 @@
       "observed_at": "2026-12-31T19:29:34.059Z",
       "turn": 19978,
       "summary": "Native launcher Ensslin r [nh367-hdf] restored exact NetHack3.6.7-1 dwarven Valkyrie D10 x34,4 T19978 HP103/103 XP8667. Dog35,4 and kitten40,5 same room, no local hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T19:33:49.056Z",
+      "turn": 20006,
+      "summary": "D10 x35,5 full103, XP8730; 3 hobgoblins and gnome king killed in controlled corridor/room fights, one puce potion recovered after burden refusal and rock disposal; one carrot eaten, no status. Dog beside, kitten last43,6. Native up34,4 adjacent; no local hostile."
     }
   ],
   "model_metadata": {
