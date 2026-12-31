@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3145,
+  "sequence": 3146,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T05:36:24.584Z",
-  "checkpointed_at": "2026-12-31T05:36:24.584Z",
-  "base_revision": "56e0b73272eb89e0bfc920c24a7773e0a8299aea",
+  "observed_at": "2026-12-31T05:47:44.521Z",
+  "checkpointed_at": "2026-12-31T05:47:44.521Z",
+  "base_revision": "96f240e4cba602ebd043bcaaa57f65c51d77b9ff",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 12,
     "max_dungeon_level": 20,
-    "turn": 14062,
-    "x": 47,
-    "y": 4
+    "turn": 14179,
+    "x": 33,
+    "y": 16
   },
   "stats": {
-    "hp": 89,
-    "hp_max": 89,
+    "hp": 82,
+    "hp_max": 87,
     "power": 16,
     "power_max": 16,
-    "ac": -9,
+    "ac": -8,
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 10,
     "charisma": 11,
-    "experience_points": 3756
+    "experience_points": 3849
   },
   "confirmed_protections": [
     "Reflection A +0 polished silver shield, MC3 UC +2 cloak protection i, armor AC−9 actual with +2 plate mail T, helmet j, gloves u, jumping boots g. AC and reflection not protection against poison, MR failures, sleep/drain (sleep now intrinsic), or every status threat.",
@@ -214,11 +214,11 @@
     },
     {
       "letter": "g",
-      "identity": "+0 jumping boots (functional identification: snow boots)",
+      "identity": "uncursed burnt +0 jumping boots (functional identification: snow boots)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "worn",
-      "notes": "UC altar T6458, controlled wear T6486 after removing existing shoes, AC−3→−4, no speed/levitation message, no exact identity. Removed T6488; iron shoes restored AC−5 T6490. +0 inferred from AC and base1, confirm exact inventory before reliance. No blind use. T9688 actual wear then #jump exact 'Where do you want to jump? (For instructions type a ?)' at D2; canceled Escape no turn/movement. Source 3.6.7 apply.c jump: without Jumping and no spell only 'You can't jump very far'; with verified boots allows selection. No other change, therefore strong confirmed jumping capability; exact name not auto-ID. No actual jump yet. Jump consumes nutrition rnd25 and nomul(-1), range/landing/path restrictions; not guaranteed emergency escape. T9734–9735 exact 3-tile east jump D4 x18,12→21,12 unobstructed floor, full HP, normal status; actual post-jump position and T verified (first frame intermediate x20,12 stale), next east movement worked. Source apply.c is_valid_jump_pos physical extrinsic dist²≤9, visibility/obstacle/door checks; nomul(-1), rnd25 nutrition. Jump is not guaranteed escape against high speed foes, can be useful with checked destination. T9960–61 D9 tactical jump x23,5→20,5 three clear known tiles west, second fire ant moved25,7→23,5; actual distance3 at landing, full78. One step to native up19,5 T9962, immediate ascent T9963 no damage. Verified actual useful escape augmentation, not guaranteed. T9997 attempted dark corridor jump x41,5→44,5, cursor target illegal due visibility; Escape canceled no turn. T10006–07 actual clear lit room jump x51,6→54,6, fire ant51,6 distance3. Verified landing after stale intermediate frame."
+      "notes": "UC altar T6458, controlled wear T6486 after removing existing shoes, AC−3→−4, no speed/levitation message, no exact identity. Removed T6488; iron shoes restored AC−5 T6490. +0 inferred from AC and base1, confirm exact inventory before reliance. No blind use. T9688 actual wear then #jump exact 'Where do you want to jump? (For instructions type a ?)' at D2; canceled Escape no turn/movement. Source 3.6.7 apply.c jump: without Jumping and no spell only 'You can't jump very far'; with verified boots allows selection. No other change, therefore strong confirmed jumping capability; exact name not auto-ID. No actual jump yet. Jump consumes nutrition rnd25 and nomul(-1), range/landing/path restrictions; not guaranteed emergency escape. T9734–9735 exact 3-tile east jump D4 x18,12→21,12 unobstructed floor, full HP, normal status; actual post-jump position and T verified (first frame intermediate x20,12 stale), next east movement worked. Source apply.c is_valid_jump_pos physical extrinsic dist²≤9, visibility/obstacle/door checks; nomul(-1), rnd25 nutrition. Jump is not guaranteed escape against high speed foes, can be useful with checked destination. T9960–61 D9 tactical jump x23,5→20,5 three clear known tiles west, second fire ant moved25,7→23,5; actual distance3 at landing, full78. One step to native up19,5 T9962, immediate ascent T9963 no damage. Verified actual useful escape augmentation, not guaranteed. T9997 attempted dark corridor jump x41,5→44,5, cursor target illegal due visibility; Escape canceled no turn. T10006–07 actual clear lit room jump x51,6→54,6, fire ant51,6 distance3. Verified landing after stale intermediate frame. T14179 D12 hidden fire trap34,16 exact fire tower, boots smoulder. HP89→82 and max89→87, AC−9→−8; exact I burnt +0 UC snow boots worn. Jump function previously proved, not retested; no assumption lost. All other open gear and bag20 unchanged."
     },
     {
       "letter": "i",
@@ -1020,7 +1020,8 @@
     "D15 native down66,5: isolated giant mummy65,6 killed in 3 checked sword hits T13930–32 (min HP85 from one 4HP hit, HP86 after kill, +135 XP). Exact old giant corpse65,6, not eaten/offered; source mon.c undead corpse age−100. Lawful altar65,5 verified colon; telepathy T13933 only distant h16,14; blindfold removed. BUC c UC; TEMOV blessed (light price-id); THARR UC (strong remove curse hypothesis); sky blue UC and swirly UC; safely rebagged one at time. Exact ammo V2/z4/m3, C2 lizard, Y1 ration UC, full89 by T13944, no new enemy. Statue a67,7 remains.",
     "D15 altar65,5→65,6 old giant corpse no-pickup pass→64,6→62,6→62,9→45,9→45,6→26,6→25,7→25,8→13,8→12,9→9,9→9,8→8,5 native up. No hostiles/HP loss, old magic missile wand (7 charges previously spent) and mirror still on D15 up8,5 left. D14 arrival72,19 T14007 HP89/89, no visible hostile.",
     "D14 native down72,19→73,18→74,18→74,17 open door→74,10→74,9→74,6 native up (avoided explicit teleport trap72,9). No HP damage/hostile. D13 arrival23,15 T14016 native down, full89, no visible threat. Exact I and S/y native save at T14016; verified same account Ensslin EU menu with r [nh367-hdf].",
-    "D13 telepathy T14017 H30,14 and H10,16, Q21,9, l10,5, G26,4 and N58,15/i37,13. G2 northern bypass via25,11: Q24,10 hit1; H28,14 smashed locked east door28,14 and threw boulder, missed, boulder now25,11. Fresh exact ward repelled Q, moved north out of rock line, more wards T14023/26/39 drove away Q (moves unpredictable), peaceful gnome identified and waited until clear; west room→31,6→31,7→35,7→35,8→37,8→37,10→39,10→39,12→37,12→37,14→39,14 native up. No further injury/teleport, HP89 restored, Dx+1 T14060 exact stat line Dx13. D12 arrival47,4 T14062 with exact dust Elbereth under hero, mumak46,7 exact farlook, distance3."
+    "D13 telepathy T14017 H30,14 and H10,16, Q21,9, l10,5, G26,4 and N58,15/i37,13. G2 northern bypass via25,11: Q24,10 hit1; H28,14 smashed locked east door28,14 and threw boulder, missed, boulder now25,11. Fresh exact ward repelled Q, moved north out of rock line, more wards T14023/26/39 drove away Q (moves unpredictable), peaceful gnome identified and waited until clear; west room→31,6→31,7→35,7→35,8→37,8→37,10→39,10→39,12→37,12→37,14→39,14 native up. No further injury/teleport, HP89 restored, Dx+1 T14060 exact stat line Dx13. D12 arrival47,4 T14062 with exact dust Elbereth under hero, mumak46,7 exact farlook, distance3.",
+    "D12 T14063 east door48,4 water elemental49,4; retreated fresh ward47,4 (old degraded). Mumak, water elemental, succubus and ogre controlled by fresh Elbereth. East route48,4→49,4→49,6→54,6→food room. Ogre throws dagger, missed; diagonal break line and route to68,9→68,10. Jaguar67,10 surprised at doorway, 2HP hit, isolated two sword hits killed T14098; closed and locked68,9 T14100. South loop to57,13→57,14→room, isolated quivering blob64,17 killed two strikes T14119, ate fresh corpse T14120–26 safely, NO poison resistance message. White unicorn peaceful avoided. West exit56,16, ogre armed spear and circled ahead via loop along53,15→53,11; thrown spear/dagger misses. Fresh exact wards and one-step refuge drove mumak and ogre back via53,11→51,11→49,11→49,12→47,12→46,11→46,10 T14164. Q not involved on D12; succubus/ogre/mumak/E alive, repeated flee not containment. West corridor to35,10→35,13→36,13→36,15→35,15→34,15 (rocks). At34,16 T14179 NEW hidden fire trap, actual ^ after moving west33,16. HP89→82, max89→87, AC−9→−8, snow boots burnt. Exact I confirms h1 p2 blessed c1 UC, ammo, all 20 bag groups, no lost items. No visible hostiles at33,16."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1098,7 +1099,8 @@
     "D18 fire elemental alive last24,18, original start room near up26,17, new shortcut row16 x27..32. G2 avoid melee without FR; actual fresh Elbereth repeatedly drove it to flee but it wandered toward hero too; dust degraded on return, verify/rewrite. Ghoul destroyed, LV3 speed6 paralyzing claw1d2 + claw1d3; mindless, no ordinary infravisibility, may disappear at dist2, not proof gone. Two daggers then ya in last confirmed straight corridor killed, no contact, no damage. D18 distant c60,11 telepathy may be cockatrice, avoid contact without confirmed identity.",
     "D16 energy vortex LV6 speed20 AC2 MR30 ENGULF shock1d6 and DREN2d6, passive electric 0d4, no shock resistance, fast and potentially destroys inventory; avoid contact. Actual fresh Elbereth worked thrice at costless and costly tiles, even though no eyes; movement while fleeing unpredictable. Shop exit door closed T13919, not permanent; no blind attacks around shkp/tengu. Price-ID confirms no identify scroll among four tested; do NOT read unknown ELAM/FOOBIE, base200 amnesia risk and base100 fire/destroy armor. TEMOV likely light, THARR likely remove curse, verify BUC at altar before controlled use.",
     "D15 giant mummy65,6 adjacent hero66,5 native down. Source 3.6.7 monst.c LV8 speed14 AC3 MR30 two physical claws3d4, max24 raw/monster action, no special attack/passive, mindless undead, no corpse. One checked sword strike from full89 AC−9 on stair acceptable if isolated; retreat downstairs if HP<75, new hostile, adverse status, or unexpected damage, actual stair under hero (do not assume adjacent follow cannot occur); Elbereth if immediate escape needed, no attack from ward. Statue a67,7 confirmed. Avoid eating mummy.",
-    "D13 second stone giant H28,14 actually broke prior locked door and threw rock at diagonal25,11; old door NO LONGER closed/locked. Boulder25,11 now on passage; Q teleports hero on hit, one 1HP hit no teleport, safely ward/bypassed. H and Q alive. D12 mumak exact46,7 adjacent route south to up; source LV5 speed9 AC0 butt4d12 + bite2d6, dangerous; no melee. Direct south path contested, detour east food room and SE loop to46,10 as mapped if safe; ward freshly if threatened, no attack from ward. Stair retreat to D13 safe arrival known but Q/H wander."
+    "D13 second stone giant H28,14 actually broke prior locked door and threw rock at diagonal25,11; old door NO LONGER closed/locked. Boulder25,11 now on passage; Q teleports hero on hit, one 1HP hit no teleport, safely ward/bypassed. H and Q alive. D12 mumak exact46,7 adjacent route south to up; source LV5 speed9 AC0 butt4d12 + bite2d6, dangerous; no melee. Direct south path contested, detour east food room and SE loop to46,10 as mapped if safe; ward freshly if threatened, no attack from ward. Stair retreat to D13 safe arrival known but Q/H wander.",
+    "D12 new fire trap34,16, explicit ^. Source trap.c dofiretrap() without FR d2d4 and maxHP reduction rn2(min(max,num+1)); burnarmor/destroy_item scroll/spellbook/potion. Exact damage HP82/87 and burnt g AC−8, no inventory loss. A previously explored level can contain unvisited tile traps. AVOID 34,16 and 29,15 rolling boulder. Prefer observed routes, check trap-sensitive unfamiliar tiles/safe alternative, prioritize FR. BoH protects packed supplies but not assume every effect. Mumak last52,15 T14161; other enemies alive may pursue, no permanent containment."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1117,7 +1119,7 @@
     "D20 southern room28,17 current retreat: north via33,14→33,13 open door→33,12→34,12→34,8→34,6→40,6 secret-door gap→41,6→43,6→44,5→47,5→49,4 native up; known route but rock troll last53,7 T13665, verify each junction and use telepathy from safe place. Alternative western nurse room via cleared small room15,14 and hidden corridor17,7, avoid closed doors toward group."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D12 native down47,4 T14062 HP89/89 AC−9 XP9/3756 $95, Dx13. Exact old Elbereth still shown, mumak46,7 distance3. G2 no engagement: east open door48,4→49,4→49,6→53,6→food room→68,9→68,10→67,11→61,11→61,12→59,12→59,13→57,13→57,14→56,16→53,16→53,11→49,11→49,12→47,12→47,11→46,11→46,10 then mapped west route35,10→35,13→36,13→36,15→35,15→room traverse y16 avoiding rolling boulder trap29,15→19,16→14,16→9,16 up. Check current threats; use shorter route if mummy-like threat cleared after verified scout, but avoid mumak. Goal D10 Sokoban.",
+  "next_action": "D12 southwest room33,16 T14179 HP82/87 AC−8 XP9/3849 $95, normal/unencumbered, no visible threat. Hidden fire trap34,16 triggered, avoid; burnt boots g still worn, other equipment and all BoH20/consumables intact. Seek D11 native up9,16 via y16 west, avoid rolling trap29,15 and hidden traps; search before unfamiliar steps when safe and no pursuing foe. Quivering blob eaten safely but no PR. G7 D10 Sokoban goal for supplies; no Medusa before FR/PR/MR/cross-water/escape. Check actual arrivals.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3165,6 +3167,12 @@
       "observed_at": "2026-12-31T05:36:24.584Z",
       "turn": 14062,
       "summary": "D13 restore and blind scan, Q hit1 T14020 no teleport, H smashed old lock and threw boulder missed; exact fresh wards and individual checked moves bypassed both with minimum88 and recovery89. Peaceful G not attacked, Dx gained exact13. D13 native up39,14 T14062, arrived D12 down47,4 with exact ward and visible q46,7 farlook mumak. No further moves; plan source-based evasion."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T05:47:44.521Z",
+      "turn": 14179,
+      "summary": "D12 source LV8 slow water elemental5d6 and mumak4d12+2d6 avoided with verified ward/east-south loop, succubus and ogre also drove off. Ogre missiles missed; jaguar isolated killed T14098 min87, recovered89; closed/locked68,9. Source quivering blob speed1 physical1d8, nonpoisonous, 5/15 PR; corpse consumed T14126 no PR message. Ogre/mumak circled, carefully repelled with verified Elbereth and corrections, escaped west T14164 no damage on passage. NEW fire trap34,16 T14179, HP82/87 AC−8 exact burnt UC +0 snow boots. Moved off to33,16. Exact I confirms 20 bag groups and all emergency consumables retained. Source trap.c d2d4 maxHP reduction and gear damage without FR. Document exact trap."
     }
   ],
   "model_metadata": {
