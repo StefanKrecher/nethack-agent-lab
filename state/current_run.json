@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3329,
+  "sequence": 3330,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-31T18:22:19.388Z",
-  "checkpointed_at": "2026-12-31T18:22:19.388Z",
-  "base_revision": "05cf28ddbe8f84781b41051beafb7245d6bc354a",
+  "status": "paused",
+  "observed_at": "2026-12-31T18:28:27.530Z",
+  "checkpointed_at": "2026-12-31T18:28:27.530Z",
+  "base_revision": "3b2cb9506ae6b201a67bd6e6b9a1eeb6a56c7376",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Gnomish Mines",
     "dungeon_level": 5,
     "max_dungeon_level": 20,
-    "turn": 19479,
-    "x": 32,
-    "y": 12
+    "turn": 19527,
+    "x": 73,
+    "y": 7
   },
   "stats": {
     "hp": 103,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 10,
     "charisma": 11,
-    "experience_points": 8536
+    "experience_points": 8538
   },
   "confirmed_protections": [
     "Crowned Hand of Elbereth T18187: intrinsic See Invisible, fire, cold, shock, sleep and poison resistance per exact gcrownu source; speed XL7, stealth, blind telepathy. Wielded blessed rustproof +6 Excalibur adds drain resistance/searching. UC ESP amulet m gives sighted local telepathy.",
@@ -1145,7 +1145,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D15 giant ant loot66,6 T18104, old empty h dropped same square, BUC altar no flash T18105, exact UC z pickup T18106. Actual apply on T18107, off T18108 ('Your lamp is now off.'). Fuel positive, remaining unknown; conserve until dark exploration; not old empty h.; lamp ON T18260; remains ON into D18.; exact lamp OFF T18447.; T19362 lantern getting dim, switched off T19363, remaining fuel uncertain; preserve for Mines dark portions."
+      "notes": "D15 giant ant loot66,6 T18104, old empty h dropped same square, BUC altar no flash T18105, exact UC z pickup T18106. Actual apply on T18107, off T18108 ('Your lamp is now off.'). Fuel positive, remaining unknown; conserve until dark exploration; not old empty h.; lamp ON T18260; remains ON into D18.; exact lamp OFF T18447.; T19362 lantern getting dim, switched off T19363, remaining fuel uncertain; preserve for Mines dark portions.; ON T19524 to illuminate east remembered I, OFF T19527, functional but low remainder."
     },
     {
       "letter": "P",
@@ -1298,6 +1298,22 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "T19192 D9 x31,5 exact pickup menu s - a scroll of teleportation; T19193 exact r scroll of teleportation, accessible outside BoH. Identity confirmed actual name. BUC unknown; formal altar check required before routine planned escape. 3.6.7 read.c SCR_TELEPORTATION cursed/confused level-tele; ordinary uncertain destination/restriction, no-teleport levels block. Preserve for emergency, not test-read.; D4 T19414–21 isolated test: : no objects at52,5, drop sole r, dog normal step onto52,5, exact 'The dog picks up a scroll of teleportation' T19417. Source NetHack 3.6.7 dogmove.c dog_invent requires !obj->cursed for pickup: noncursed established (blessed vs UC remains unknown). Dog exact drop T19420 at53,7; recovered r T19421, accessible. No reading/consumption. This is a verified noncursed, conditional escape on teleport-enabled levels while not confused; destination control not established."
+    },
+    {
+      "letter": "s",
+      "identity": "pancake",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "M5 x74,6 exact pickup T19526, ordinary food, BUC unknown."
+    },
+    {
+      "letter": "w",
+      "identity": "potion of healing",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "M5 x74,6 exact pickup T19526, separate from G2 UC healing, BUC unknown. Preserve for verified use."
     }
   ],
   "identified_items": [
@@ -1770,7 +1786,8 @@
     "D4 T19414–21 isolated scroll BUC test52,5, exact dog pickup/drop, recovered at53,7. Full103HP, no threats. Noncursed proven by dogmove.c !obj->cursed; formal B/U distinction still unknown.",
     "D4 T19421–68: route53,7→54,9/10→51,12→49,13→47,16→43,19→34,12→31,12→21,11→20,12→20,13. Fox exactly killed in one sword strike T19443; hungry, consumed J food ration T19445 exact finished (rotten, no debuff). Lichen at20,12 exact killed T19466, no corpse; peaceful tengu disappeared, not attacked. New hidden door45,20 irrelevant. Pet20,11 then20,12, adjacent at branch; native descent D4→Mines5 up26,16 T19468, dog27,16, full103HP, no local hostile. Distant I74–75 y5–6 unknown stale, peaceful G east. No lamp needed yet. Avoid trapdoor38,16–17; next verify actual known M5 route to32,12. M6 minotaur/lich risk needs deliberate G3 reassessment with independent noncursed teleport, no MR. Do not commit past stairs if either danger nearby.",
     "M5 T19468–78: safe up26,16→33,16→34,15→34,14→33,13→32,12. Avoided trapdoor38,16–17. Exact plains centaur far x46,8, peaceful hobbit51,5, no close threats; dog31,13 adjacent. Full103HP. Gate G3 bounded native-stair reconnaissance M6 only: previous minotaur16,14 (T17239) four tiles from arrival12,14, master lich last23,18 T14853; positions stale, do not assume safe. NEW independently noncursed identified teleport r accessible plus normal known stair, UC G2 heals, PR/FR/CR/shock/sleep/DR, full HP, normal hunger, high speed and verified return. M6 teleport trap9,11 historically confirms teleportable (avoid stepping). Source mhitu.c mattacku AT_MAGC range2 uses buzzmu (AD_SPEL > AD_SPC2 does nothing), adjacent castmu directed death touch, monmove.c only undirected spell in movement within squared distance49; avoid lich within7 and all adjacency. On arrival observe immediately, keep actual up underfoot, retreat if minotaur within4 or any dangerous status/near spellcaster; do not fight minotaur/lich or commit beyond stair before actual live risk assessment. North route via11,13→9,12→8,11 avoids prior south shortcut conflict; only if live separation established. If necessary escape immediately r in clear state or up, regardless of pet. No G7 special-level violation, this is ordinary known Mines level. Do not retry if bounded probe fails; alternate objective.",
-    "M5→M6 single controlled native stair probe T19478: full103HP, no damage on arrival12,14; directly observed H15,14 within distance3 of hero, dog13,14, two f at14,15 and17,14. Previously exact minotaur at16,14; H treated unknown high threat consistent with it, no time spent on farlook/attack/ESP. G3/G8 FAIL for proceeding: immediate native < with dog, actual M5 x32,12 T19479 full103HP, XP8536, dog31,11 adjacent and **recovered tame kitten33,12**, both exact farlook. No H followed. No further M6 probe without new materially safer capability or verified route; no blind trapdoor or teleport. Minetown priest objective currently blocked by near H. Consider alternative productive objective: investigate justifiable equipment/identification opportunities on already cleared levels, M5 central/east resources if route verified and no critical threats, or return to lawful altar D15; use teleport r as true emergency only."
+    "M5→M6 single controlled native stair probe T19478: full103HP, no damage on arrival12,14; directly observed H15,14 within distance3 of hero, dog13,14, two f at14,15 and17,14. Previously exact minotaur at16,14; H treated unknown high threat consistent with it, no time spent on farlook/attack/ESP. G3/G8 FAIL for proceeding: immediate native < with dog, actual M5 x32,12 T19479 full103HP, XP8536, dog31,11 adjacent and **recovered tame kitten33,12**, both exact farlook. No H followed. No further M6 probe without new materially safer capability or verified route; no blind trapdoor or teleport. Minetown priest objective currently blocked by near H. Consider alternative productive objective: investigate justifiable equipment/identification opportunities on already cleared levels, M5 central/east resources if route verified and no critical threats, or return to lawful altar D15; use teleport r as true emergency only.",
+    "M5 T19479–19527 after G3 retreat: existing eastern resource route via33,11→41,12→41,14→44,14 dug corridor→54,14→56,19→60,18→59,17→60,16→61,14→62,13→63,12→63,9→63,6→64,5→65,6→66,7→67,6→73,7. Exact peaceful gnomes/lord/hobbit avoided, kitten roamed and rejoined temporarily, last seen near58,19, dog leash maintained. Exact plains centaur fired poisoned dart and dart from ~57,10 at T19511–12, both missed; stepped north out of line, no pursuit or damage. Cave spider exact hiding at74,6, missed then killed T19523. Lamp ON T19524, I75,5 exact farlook remembered unseen creature (not proof of active monster or safety); no step onto I. At74,6 exact pile pancake+healing potion+corpse; selected only pancake s and potion w, recovered T19526, normal unencumbered. Returned73,7, dog consumed cave spider corpse at74,6, lamp OFF T19527. Native S/y verified Ensslin EU launcher r Resume last save [nh367-hdf]. No visible local hostile, full103HP, XP8538. New area mapped (additional south pocket), prior container not directly observed so no claim. Preserve new potion, avoid I until resolved, next investigate relevant additional resource opportunities not aimless loops. M6 blocked."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1946,7 +1963,7 @@
     "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
   ],
   "objective": "Obtain formal BUC for teleportation, priest protection if safe, and MR/late readiness; successful ascension remains goal.",
-  "next_action": "Avoid M6. Find safer capability improvement: consider M5 central/east known route/resource exploration or other verified source of MR/control. Two pets currently present, one leashed dog and tame kitten. Preserve both when possible; no repeated stair probe.",
+  "next_action": "Resume M5 x73,7 dog74,6, kitten distant last58,19, lamp off/low. Assess actual map, avoid old I75,5; potion w and pancake s acquired. No further M6 probe until materially safer control; consider returning M5 safe route and verified alternative equipment opportunities, including assessing known sleeping potion/wand capabilities and legal sources of MR. Keep r noncursed open.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -5098,6 +5115,12 @@
       "observed_at": "2026-12-31T18:22:19.388Z",
       "turn": 19479,
       "summary": "G3 planned probe revealed H within3, immediate stair retreat succeeded at full health; recovered tame kitten (farlook exact) and leashed dog. No attack, no consumption; no H followed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T18:28:27.530Z",
+      "turn": 19527,
+      "summary": "Mines5 east x73,7 full103HP, AC−6, XP8538, gold96 normal unencumbered. Exact w healing and s pancake picked; lamp off, dog74,6 eating. S/y native save returned exact account Ensslin Resume last save [nh367-hdf]."
     }
   ],
   "model_metadata": {
