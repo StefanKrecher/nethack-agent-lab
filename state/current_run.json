@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3314,
+  "sequence": 3315,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T17:40:30.391Z",
-  "checkpointed_at": "2026-12-31T17:40:30.391Z",
-  "base_revision": "28066583a8434cf3bfe20566aab3ae1afdf7d63e",
+  "observed_at": "2026-12-31T17:41:39.446Z",
+  "checkpointed_at": "2026-12-31T17:41:39.446Z",
+  "base_revision": "f6912ae66bea33812f531a056672a98b38beafed",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 11,
+    "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 19087,
-    "x": 40,
-    "y": 9
+    "turn": 19113,
+    "x": 3,
+    "y": 18
   },
   "stats": {
     "hp": 103,
@@ -1703,7 +1703,8 @@
     "D14 direct path72,19→74,17→74,10→74,6, known teleport trap72,9 bypassed, unknown @ x62,6 far west not approached. Dog adjacent, native up D13 x23,15 dog24,15, no local hostile. T18987 HP103/103 XP8335 normal.",
     "D13 direct route23,15→24,14→31,14 retrieved K2 rocks from known old stash→39,14 native up. D12 T19004 ordinary arrival x47,4, dog46,4, full HP, normal status; exact 'You find a hidden door.' from searching on arrival, verify actual door placement before use. Native D12 up9,16 known via north passage row10, avoid southern traps and mumak.",
     "D12 T19004–34: arrival x47,4 one tile south of native down, ESP q mumak, s scorpion and u distant; blindfold removed. Traveled south to main east-west corridor (actual y10; early AX parser omitted upper blank row). Mumak x36→40 in corridor exact farlook. Two rocks and two knives thrown, all exact misses; ammunition left x36–39 corridor, not carried. Dust Elbereth x43,10 exact T19015 then degraded on return, NOT protective now. Camera at range2 T19020 exact blinded/fled; q entered x40 branch then returned, moved unexpectedly adjacent T19025; withdrew immediately, no HP injury. Dog followed. Back to native down47,4, fullHP; colon confirmed stair, exact I, native S/y and same launcher Ensslin r nh367-hdf.",
-    "D12 bypass now verified T19034–87: ESP q moved west from33,10→23,10 while hero approached from east. Recovered both p knives and K2 rocks from x36–39 row10. Took south connector35,11→35,13→36,13→36,15→35,15 open east door, removed obstructing rock, 33,15. ESP q13,9 then q3,8 far NW while traversing southern room via33,15→30,15→30,16→21,16→21,15, bypassed ^29,15 ^34,16 ^28,17. Retrieved f dart. Unlocked20,15 exact with key, opened,21→20,15→19,16→9,16. Q last10,8 far north, no contact, no damage. Dog adjacent, native up T19087 D11 x40,9, dog40,8. West door now open/unlocked. Full HP103 and XL10/8335."
+    "D12 bypass now verified T19034–87: ESP q moved west from33,10→23,10 while hero approached from east. Recovered both p knives and K2 rocks from x36–39 row10. Took south connector35,11→35,13→36,13→36,15→35,15 open east door, removed obstructing rock, 33,15. ESP q13,9 then q3,8 far NW while traversing southern room via33,15→30,15→30,16→21,16→21,15, bypassed ^29,15 ^34,16 ^28,17. Retrieved f dart. Unlocked20,15 exact with key, opened,21→20,15→19,16→9,16. Q last10,8 far north, no contact, no damage. Dog adjacent, native up T19087 D11 x40,9, dog40,8. West door now open/unlocked. Full HP103 and XL10/8335.",
+    "D11 return verified T19087–19113 via40,9→33,5→32,6→31,8→29,10→19,10→19,12→14,12→12,15 native up, no hostiles or damage, dog followed. D10 native arrival3,18 dog4,18, full103, normal. Garbled inscription not a ward. D10 ordinary up34,4 rather than Sokoban up20,15."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1876,7 +1877,7 @@
     "Current D12 native down47,4 into D13, dog46,5. Known north/east hidden door alternatives x48 near stairs; verify trap/lock and loop before using. Two UC healing open, two lizards, levitation, camera conditional; no independent instant escape. G2 blocks direct q combat; seek route/control before approach."
   ],
   "objective": "Build readiness via targeted equipment/identification and possible temple protection (4313 gold); no optional D21 while critical escape gap remains.",
-  "next_action": "D11 known return route40,9→33,5→32,6→28,10→20,10→18,12→12,15 (verify actual offset from arrival), safe native up. Continue toward protection/identification; D12 mumak bypass available for future if x36 route and q location verified.",
+  "next_action": "D10 route to normal up34,4 via mapped west-to-north corridors; avoid Sokoban branch and verify actual threats. Continue shallow preparation.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4938,6 +4939,12 @@
       "observed_at": "2026-12-31T17:40:30.391Z",
       "turn": 19087,
       "summary": "D12 successful alternate south-room bypass while exact q moved NW, no contact or damage. p2 knives, K3 rocks including door obstruction, f dart recovered. Avoided all known traps, key-unlocked west door and used native up9,16 with dog. D11 arrival40,9 dog40,8, full103/103, Pw19, AC−6, XP8335, normal hunger/unencumbered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T17:41:39.446Z",
+      "turn": 19113,
+      "summary": "D11 traversed mapped route without loss, native D10 arrival3,18 dog4,18, HP103/103 Pw19/19 AC−6 XP8335, normal unencumbered; old dust garbled."
     }
   ],
   "model_metadata": {
