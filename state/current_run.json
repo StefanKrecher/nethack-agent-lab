@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3310,
+  "sequence": 3311,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T17:17:45.283Z",
-  "checkpointed_at": "2026-12-31T17:17:45.283Z",
-  "base_revision": "ac6fc9372ed4c0330bf21d2fe3c21334fe3e3b0c",
+  "observed_at": "2026-12-31T17:18:40.884Z",
+  "checkpointed_at": "2026-12-31T17:18:40.884Z",
+  "base_revision": "2766a7339a44b60f742e4c58e67422e30fb1a5f1",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 13,
+    "dungeon_level": 12,
     "max_dungeon_level": 20,
-    "turn": 18987,
-    "x": 23,
-    "y": 15
+    "turn": 19004,
+    "x": 47,
+    "y": 4
   },
   "stats": {
     "hp": 103,
@@ -1234,6 +1234,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "T18940 exact kill, T18942 exact pickup c from D15 x43,8, open second lizard alongside C. BUC unknown, corpse fresh at acquisition; lizard corpse doesn't rot for stoning cure in 3.6.7."
+    },
+    {
+      "letter": "K",
+      "identity": "rocks",
+      "buc": "unknown",
+      "quantity": 2,
+      "wear": "carried",
+      "notes": "T18994 D13 x31,14 exact 2 ordinary rocks, prior thrown at acid blob, recovered T18995 as K. Preserve for controlled ranged tactics; no loadstone."
     }
   ],
   "identified_items": [
@@ -1684,7 +1692,8 @@
     "D16 safe retrace from shop8,6→11,7→17,11→17,13, dog adjacent. Native up into D15 x66,5 T18902, dog65,5, statue a67,7 previously verified, no new hostile. Known lawful altar65,5.",
     "D15 Tyr altar x65,5 T18910, dog65,6, a67,7 remembered statue, peaceful couatl south corridor, o in northern room behind wall. GHOTI and ruby ring exact UC; GHOTI third overall pickup survived, scare less likely. Two G UC healing open merged.",
     "D15 NW return T18910–74: exact water elemental encountered x45–46,9. Two knife hits, two controlled Excalibur blows (flee, not confirmed kill), ammo recovered, one additional throw recovered. Brown mold killed +4XP without cold damage, lizard +50XP and corpse c; floating eye killed blind with ESP, +13XP and blindfold removed. Mountain nymph11,11 stationary, bypass via12,8→12,7→11,7→10,6→9,5→8,5 avoids contact. Q at8,1 across north wall, no approach. Native up into D14 x72,19, dog72,18 adjacent, current HP103/103, XP8335, normal.",
-    "D14 direct path72,19→74,17→74,10→74,6, known teleport trap72,9 bypassed, unknown @ x62,6 far west not approached. Dog adjacent, native up D13 x23,15 dog24,15, no local hostile. T18987 HP103/103 XP8335 normal."
+    "D14 direct path72,19→74,17→74,10→74,6, known teleport trap72,9 bypassed, unknown @ x62,6 far west not approached. Dog adjacent, native up D13 x23,15 dog24,15, no local hostile. T18987 HP103/103 XP8335 normal.",
+    "D13 direct route23,15→24,14→31,14 retrieved K2 rocks from known old stash→39,14 native up. D12 T19004 ordinary arrival x47,4, dog46,4, full HP, normal status; exact 'You find a hidden door.' from searching on arrival, verify actual door placement before use. Native D12 up9,16 known via north passage row10, avoid southern traps and mumak."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1855,7 +1864,7 @@
     "Current D15 lawful altar65,5; native ordinary down66,5 adjacent, open west door64,6, south known route65,9. G UC healing open (not escape). Known C lizard, camera conditional, q conditional on undead; no true instant escape."
   ],
   "objective": "Build readiness via targeted equipment/identification and possible temple protection (4313 gold); no optional D21 while critical escape gap remains.",
-  "next_action": "D13 native up39,14 reachable via previously mapped corridor east of down room, avoid known trap/hostile and verify arrival. Continue shallow direction toward Minetown protection or safer formal ID/test.",
+  "next_action": "D12 fresh threat scan, then mapped north passage and known up9,16, avoiding south hazards. Do not blindly enter newly found hidden door; known safe route suffices.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4893,6 +4902,12 @@
       "observed_at": "2026-12-31T17:17:45.283Z",
       "turn": 18987,
       "summary": "D14 direct east path bypassed teleport trap72,9 and distant unknown @. D13 native arrival x23,15 dog24,15, HP103/103 Pw19/19 AC−6 XP8335 $0, no status or local hostile."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T17:18:40.884Z",
+      "turn": 19004,
+      "summary": "D13 direct route fullHP through known corridor, K2 ordinary rocks retrieved at31,14, no damage. Native ascent D12 x47,4 dog46,4, exact hidden-door discovery message. HP103/103 Pw19/19 AC−6 XL10/8335, $0, no status."
     }
   ],
   "model_metadata": {
