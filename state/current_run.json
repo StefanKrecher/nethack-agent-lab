@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3228,
+  "sequence": 3229,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T11:50:32.246Z",
-  "checkpointed_at": "2026-12-31T11:50:32.246Z",
-  "base_revision": "bd751587ccdf39effef657480a3a7ec001cfb032",
+  "observed_at": "2026-12-31T11:52:29.387Z",
+  "checkpointed_at": "2026-12-31T11:52:29.387Z",
+  "base_revision": "25c0ec30c4188d771cd60d7e5408e466b9acd5e3",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 16,
+    "dungeon_level": 15,
     "max_dungeon_level": 20,
-    "turn": 16632,
-    "x": 26,
-    "y": 6
+    "turn": 16651,
+    "x": 65,
+    "y": 5
   },
   "stats": {
     "hp": 92,
@@ -1360,7 +1360,8 @@
     "D18 object detection T16424: dark green spellbook43,3, gem5,3, armor25,5, weapons35/36,16 and35,17, gems22,16 and6,17, scroll17,20 (outside known room, exact accessibility not established), gem41,12; multiple gold glyphs in unexplored/buried areas, not necessarily traversable. Exited map with Escape, object glyphs persist in memory; do NOT treat $ in unexplored rock as confirmed walkable.",
     "NEW D18 east loop: NE room east doorway54,3 exact farlook, previously unrecognized; path54,3→56,3→56,6→57,7 (west dead end52,7; 6 searches and F zap no passage)→57,9→59,9→59,11→61,11→61,12→62,12 open door→new room63..71 y9..13. Fountain63,9. Apparent tin65,9 was giant mimic! On attempted pickup at64,10 revealed and grabbed; 3 controlled sword hits T16469–70, fled/released then killed +171XP no HP loss. Corpse65,9 left (eat.c 50-turn mimic immobilization). Telepathy T16471 only distant west ants and p; current room clear. North door67,8 #untrap no traps found T16476 false negative, open T16477 booby-trap explosion HP92→86 Stun. Wait checked in room, Stun cleared T16482 HP87. Door destroyed and now traversable. New alternate loop north doorway67,8→67,7→west along row7 to57,7 and52,7. No alternate to main west from deadend yet. This loop can be used to lure E EAST and bypass it by circling via far room. West door42,4 remains locked from inside NE room. No current visible hostile at52,7, HP90.",
     "D18 east loop successful: lured E south through x59,11 into east room, circled north exit67,8 and west corridor, reached west door42,4 from east, closed and locked it externally at T16580. No damage despite two fire elemental hit messages; no melee initiated. West passage to D18 up26,17 clear; two arrows l and elven spear p recovered. D17 down12,10 reached at T16599, quantum mechanic Q13,10 directly east confirmed by farlook.",
-    "D17 Q escaped by NW to11,9→9,9→9,8 (doorless despite Rogue + symbol)→9,5→22,5→22,3→28,3→east room. Q missed once and pursued; native up37,2 under % glyph (farlook exact staircase up) reached T16631 from east, Q30,3. D16 native down26,6 T16632 full HP, e28,5 visually adjacent to onward route but avoid; P25,3 previously statue. Norn quest message, no quest entry."
+    "D17 Q escaped by NW to11,9→9,9→9,8 (doorless despite Rogue + symbol)→9,5→22,5→22,3→28,3→east room. Q missed once and pursued; native up37,2 under % glyph (farlook exact staircase up) reached T16631 from east, Q30,3. D16 native down26,6 T16632 full HP, e28,5 visually adjacent to onward route but avoid; P25,3 previously statue. Norn quest message, no quest entry.",
+    "D16 from26,6 via25,5→24,5 open doorway with old elven gear→23,5→23,7→22,8→22,10→21,11→21,12→20,13→20,16→19,16→17,13 native up. Floating eye avoided and peaceful tengu22,11 exact farlook, moved away. No damage. D15 arrival66,5 T16651, x67,7 exact statue giant beetle; lawful altar65,5 confirmed farlook, hero moved onto it."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1495,7 +1496,7 @@
     "Current D19 down58,16 near native path to up68,4. D20 left after U/z/T, no independent escape; not safe to re-enter just for depth. Camera allows conditional close flash, one C lizard left; no known healing potion carried."
   ],
   "objective": "Utilize confirmed ring of levitation and reflection as major Medusa readiness gains; still obtain MR/PR/FR/escape, ranged gear and level-specific plan before dangerous progression. Retreat from optional Soko blockage to shops/altar/ID.",
-  "next_action": "Avoid floating eye (no melee); retreat via western corridor to D16 shop and D15 altar, inventory stabilization, no descent.",
+  "next_action": "Perform systematic BUC reconciliation and food/healing/escape procurement from known resources; remain on safe earlier levels until G7 capabilities.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -4041,6 +4042,12 @@
       "observed_at": "2026-12-31T11:50:32.246Z",
       "turn": 16632,
       "summary": "D16 HP92/92 AC−6 XL9 XP5009; no damage, no teleported status. Q left D17, not killed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T11:52:29.387Z",
+      "turn": 16651,
+      "summary": "D15 lawful altar65,5, full92/92 AC−6 XL9 XP5009, normal status, no hostile visible. Down stair66,5."
     }
   ],
   "model_metadata": {
