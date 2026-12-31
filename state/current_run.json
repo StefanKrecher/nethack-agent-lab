@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3180,
+  "sequence": 3181,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T07:41:18.838Z",
-  "checkpointed_at": "2026-12-31T07:41:18.838Z",
-  "base_revision": "72e749be760c21ab26e6c3407f4574979973f6b8",
+  "observed_at": "2026-12-31T07:43:14.936Z",
+  "checkpointed_at": "2026-12-31T07:43:14.936Z",
+  "base_revision": "25684a4509ee9a49d61fb3a6f05e600d5405a9ff",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 8,
     "max_dungeon_level": 20,
-    "turn": 15073,
+    "turn": 15075,
     "x": 12,
     "y": 14
   },
@@ -29,7 +29,7 @@
     "hp_max": 87,
     "power": 16,
     "power_max": 16,
-    "ac": -3,
+    "ac": -6,
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -44,10 +44,10 @@
     "experience_points": 4091
   },
   "confirmed_protections": [
-    "Reflection A +0 polished silver shield, +2 plate mail T, helmet j, gloves u, jumping boots g. AC−3 observed after cloak destruction; prior MC3 protection lost, replacement necessary. No MR/PR/FR confirmed.",
+    "Reflection A +0 polished silver shield, +2 plate mail T, helmet j, gloves u, jumping boots g. AC−6 and MC3 restored with +0 cloak of protection i exact I T15075, noncursed source-confirmed by UC remove curse on worn armor. No MR/PR/FR confirmed.",
     "Intrinsic cold resistance, speed XL7, blind telepathy, sleep resistance; no magic/poison/fire/shock or drain resistance confirmed.",
     "Blessed +6 Expert long sword a, one blessed p healing, one UC c healing, C2 lizard corpses. Jump boots conditional; camera t UC; no independent reliable escape.",
-    "Blessed BoH o last confirmed T14855 16 items, no water remaining, e2 cursed arrows. No pet currently visible; kitten on D4 last x27,12 after leash removed, second kitten M6 last known, neither confirmed dead."
+    "Blessed BoH o last confirmed T14855 16 items, no water remaining, e2 verified uncursed arrows. No pet currently visible; kitten on D4 last x27,12 after leash removed, second kitten M6 last known, neither confirmed dead."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -800,9 +800,9 @@
       "letter": "e",
       "identity": "elven arrows",
       "quantity": 2,
-      "buc": "cursed",
+      "buc": "uncursed",
       "wear": "quivered",
-      "notes": "D8 x39,5 exact numeric farlook '2 uncursed elven arrows', adjacent searched then picked e T14567 quivered, unencumbered. Compatible with known UC elven bow w. Keep for high-risk ranged engagement; recover after if safe. T14853 master lich cast curse items ('You feel as if you need some help'), exact I T14855 2 CURSED elven arrows quivered. Don't fire; could slip. Other exact equipment unchanged, bag blessed16 confirmed via tools I."
+      "notes": "D8 x39,5 exact numeric farlook '2 uncursed elven arrows', adjacent searched then picked e T14567 quivered, unencumbered. Compatible with known UC elven bow w. Keep for high-risk ranged engagement; recover after if safe. T14853 master lich cast curse items ('You feel as if you need some help'), exact I T14855 2 CURSED elven arrows quivered. Don't fire; could slip. Other exact equipment unchanged, bag blessed16 confirmed via tools I. T15075 exact I weapons 2 UC elven arrows quivered after read UC THARR; safe ranged ammunition recovered."
     },
     {
       "letter": "h",
@@ -830,11 +830,19 @@
     },
     {
       "letter": "i",
-      "identity": "cloak of protection",
+      "identity": "+0 cloak of protection",
       "quantity": 1,
-      "buc": "unknown",
-      "wear": "carried",
-      "notes": "D8 Bayburt x6,14 exact farlook and actual price 50, bought T15068, p no debt T15069, I Armor exact 'i - a cloak of protection', enchant and BUC not yet known. Prior old +2 cloak destroyed T14862. New cloak not yet worn. Source 3.6.7 objects.c cost50, AC3 MC3. Source read.c confirms UC remove curse affects worn armor and quivered stack; THARR base80 distinct from known GNIK enchant armor, UC altar-confirmed, remains packed. At safe ward verify THARR, then bounded wear/remove test or simultaneous controlled remove curse if needed; avoid blind tests."
+      "buc": "noncursed",
+      "wear": "worn",
+      "notes": "D8 Bayburt x6,14 exact farlook and actual price 50, bought T15068, p no debt T15069, I Armor exact 'i - a cloak of protection', enchant and BUC not yet known. Prior old +2 cloak destroyed T14862. New cloak not yet worn. Source 3.6.7 objects.c cost50, AC3 MC3. Source read.c confirms UC remove curse affects worn armor and quivered stack; THARR base80 distinct from known GNIK enchant armor, UC altar-confirmed, remains packed. At safe ward verify THARR, then bounded wear/remove test or simultaneous controlled remove curse if needed; avoid blind tests. At D8 x12,14 exact UC THARR taken from blessed BoH as Z T15074, prior source 3.6.7 objects.c only enchant armor/remove curse base80, GNIK already confirmed enchant armor. G4 controlled wear test with source-confirmed uncursing fallback and full HP on safe ward: exact AC−3→−6 and I +0 cloak worn T15075. Read UC THARR T15075 exact 'You feel like someone is helping you' as src/read.c SCR_REMOVE_CURSE, named remove curse. Source uncurses all worn cursed armor; i noncursed source-backed, not formal blessed/UC label. No MR; MC3 restored."
+    },
+    {
+      "letter": "Z",
+      "identity": "scroll of remove curse (THARR, effect-confirmed)",
+      "quantity": 0,
+      "buc": "uncursed",
+      "wear": "consumed",
+      "notes": "Retrieved exact UC THARR from BoH T15074, label base80 and other label GNIK enchant armor; read T15075 'You feel like someone is helping you' and arrows uncursed. Prompt named remove curse. Consumed."
     }
   ],
   "identified_items": [
@@ -843,7 +851,8 @@
     "Bubbly potion called 'burns' source-confirmed ACID: exact NetHack-3.6.7_Released src/potion.c potionhit() L1323–1330 prints 'This burns!' for uncursed/unblessed acid hit (cursed a lot, blessed a little), so observed appearance identity acid confirmed by effect, no formal ID on inventory. Don't drink except verified stoning emergency.",
     "ETAOIN SHRDLU formally identified enchant weapon after c T10979; exact i shows z cursed enchant weapon. c was blessed by +3 from spe0, sacrificed to improve +0 sword to +3.",
     "TEMOV scroll: Maganasipi T13911 sale25, declined, recovered f and stored. 3.6.7 objects.c only light costs50, price-based strong identity; not formal, BUC unknown. THARR sold quote40 T13914, declined/recovered, base80 either enchant armor or remove curse; prior GNIK distinct behavior-confirmed enchant armor, thus strong remove curse hypothesis. ELAM quote100 (base200), FOOBIE50 (base100), no blind use.",
-    "Pearl ring x = uncursed ring of levitation, directly auto-ID T14459 at Sokoban safe floor; removal T14460 confirmed. Appearance valid only attempt27."
+    "Pearl ring x = uncursed ring of levitation, directly auto-ID T14459 at Sokoban safe floor; removal T14460 confirmed. Appearance valid only attempt27.",
+    "THARR behavior-confirmed remove curse T15075: exact read UC from altar-confirmed stash gave source read.c 'You feel like someone is helping you'; quivered formerly cursed e2 exact UC afterward; labeled by naming prompt. Identity valid this attempt. Consumed."
   ],
   "map_summary": [
     "D1 start room x65..69,y4..9; hero x67,5. Tame little dog x68,4 and kobold zombie x65,7 exact /M. Gold x69,5, west opening x64,4, closed doors x64,9 and x66,10. No stairs yet observed. Actual coordinates must reverify. All previous run-specific items/maps reset.",
@@ -1145,7 +1154,8 @@
     "D5 full HP known north dug shortcut via49,3→49,2→40,2→39,3→25,4, south corridor to28,14→17,15. Distant unknown o29,17 approached; later @31,17 and B33,17 appeared, avoided without combat via actual opening16,16 (x16,15 wall not open)→15,16→13,16→12,17→west corridor and room3,16 down. D6 ordinary arrival x15,19 T14969 full87 AC−3, no visible threat. No pet.",
     "D6 T14969–15018 traversed mapped route via24,13→30,8→35,9→36,10→53,12→60,15→69,16→68,6→69,5→72,4. G35,14 exact peaceful gnome lord, avoided; no other threat, no damage. D7 x58,9 T15019 full87, no current foe, down x42,19. Avoid known traps and pony if encountered.",
     "D7 traversed west hall from58,9; pony48,7 exact, attacked while attempting avoidance T15028; two controlled sword hits killed T15029 (+20XP, min85 HP). Exact Dexterity14 'You feel agile' T15032, full87 restored. Peaceful tengu42,16 exact around stair, avoided. Native down exact x41,19 (earlier x42 wrong), D8 x33,7 T15038 full87, B11,4 distant known possible statue, no nearby foe. D8 armor shop x5–10 y13–15; explore known armor alternatives and replacement cloak, native down55,4 verified by map after approach.",
-    "D8 B11,4 exact statue of raven, walked known west route to12,14, exact burned Elbereth. Bayburt shop entered, active merchant tracked separate hero, cloak protection x6,14 exact farlook/price and pickup i. Paid50 T15068, p no debt, I Armor shows i identity only. Safe exit back12,14 T15073 HP87, gold219, no foe. No further shopping required."
+    "D8 B11,4 exact statue of raven, walked known west route to12,14, exact burned Elbereth. Bayburt shop entered, active merchant tracked separate hero, cloak protection x6,14 exact farlook/price and pickup i. Paid50 T15068, p no debt, I Armor shows i identity only. Safe exit back12,14 T15073 HP87, gold219, no foe. No further shopping required.",
+    "D8 x12,14 permanent burned Elbereth. UC THARR retrieved (exact Z), new +0 cloak fitted, AC−6. Source read.c confirmed UC remove curse restores worn gear and quivered weapons, applied Z, exact source message and e2 UC arrows readback. No other foes, full87, gold219. BoH contents 15 inferred after one item removal, not verified by count yet."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1257,7 +1267,7 @@
     "Mines5 use native up26,16 via known clear route from32,12, avoid trapdoor38,16–17. Do not descend back to M6 while critical threats unmitigated. p1 blessed, c1 UC healing; no independent teleport. Leashed kitten local."
   ],
   "objective": "Utilize confirmed ring of levitation and reflection as major Medusa readiness gains; still obtain MR/PR/FR/escape, ranged gear and level-specific plan before dangerous progression. Retreat from optional Soko blockage to shops/altar/ID.",
-  "next_action": "On safe D8 ward verify packed altar-UC THARR (price-identified remove curse distinct from enchant armor). Source read.c supports worn cloak and cursed arrows uncurse, check no confusion. Controlled cloak wear with this verified fallback, then actual status/BUC and remove curse if justified; no blind unbounded item testing.",
+  "next_action": "Continue ordinary known route toward D9/10, avoiding D8 rolling boulder trap42,5 and boulders; pursue PR via safe corpse/known ring tests and MR/escape identification. No need leather cloak pickup now. Verify safe route and new enemies.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3515,6 +3525,12 @@
       "observed_at": "2026-12-31T07:41:18.838Z",
       "turn": 15073,
       "summary": "G1/G6 known shop route safe; B11,4 actual statue. Existing armor shop exact cloak protection i 50g, paid, no debt, I identity confirmed but BUC unknown. No injury; 219 gold. Safely left to permanent burned ward x12,14."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T07:43:14.936Z",
+      "turn": 15075,
+      "summary": "G4/G6 controlled cloak test with THARR available and source-verified bounded response: full HP, safe D8 burned ward; wore exact +0 protection cloak i AC−3→−6; read altar-UC THARR, exact 'feel like someone is helping you' and I Weapons e2 uncursed elven arrows. I Armor i+0 worn, no curse after source-confirmed remove curse, MC3 from objects.c. Not MR. No injury."
     }
   ],
   "model_metadata": {
