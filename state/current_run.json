@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3355,
+  "sequence": 3356,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-31T20:21:07.742Z",
-  "checkpointed_at": "2026-12-31T20:21:07.742Z",
-  "base_revision": "eaf3f84b739ed5253aa32682a74295a5331e08bc",
+  "status": "paused",
+  "observed_at": "2026-12-31T20:26:45.062Z",
+  "checkpointed_at": "2026-12-31T20:26:45.062Z",
+  "base_revision": "b337594d00d049e190e59232b689b8b1fe5abf7b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 20176,
-    "x": 38,
+    "turn": 20239,
+    "x": 34,
     "y": 4
   },
   "stats": {
-    "hp": 103,
+    "hp": 96,
     "hp_max": 103,
     "power": 19,
     "power_max": 19,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 11,
     "charisma": 11,
-    "experience_points": 8988
+    "experience_points": 9104
   },
   "confirmed_protections": [
     "Crowned Hand of Elbereth T18187: intrinsic See Invisible, fire, cold, shock, sleep and poison resistance per exact gcrownu source; speed XL7, stealth, blind telepathy. Wielded blessed rustproof +6 Excalibur adds drain resistance/searching. UC ESP amulet m gives sighted local telepathy.",
@@ -1254,7 +1254,7 @@
     {
       "letter": "d",
       "identity": "darts",
-      "quantity": 2,
+      "quantity": 0,
       "buc": "unknown",
       "wear": "carried",
       "notes": "T19193 exact pickup four darts from hill orc/barrow wight pile31,5, BUC unknown, no wield."
@@ -1402,6 +1402,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Gnome king used one ray T20084; auto-ID and direct reflection observed. Remaining charges unknown; pick T20090. No blind zap."
+    },
+    {
+      "letter": "E",
+      "identity": "darts",
+      "quantity": 4,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "T20220 acquired E6 from x43,6 court pile, four thrown at ochre jelly and two exact recovered. Inventory T20239 confirms E4, d absent."
     }
   ],
   "identified_items": [
@@ -1896,7 +1904,8 @@
     "T20101 native up x34,4 exact 'Someone shouts \"Off with her head!\"'. Source NetHack-3.6.7_Released src/sounds.c dosounds confirms level.flags.has_court and at least one living non-animal sleeping/lord/prince in COURT. src/mkroom.c fill_zoo(COURT) places THRONE and royal coffers CHEST. Operational inference: generated throne very likely exists, not yet observed/position or continued existence unverified. T20101–02 blind ESP: dog and kitten alive x47/46,10, k48,11 o50,12, ~15 still in court, p22,7 west. Sight restored, no HP harm.",
     "T20117 exact dust Elbereth x44,9 subsequently degraded at T20134, not effective. Pet blocked corridor eating; controlled waits until free. T20123–24 swap dog at48,11 exact isolated forest centaur kick 1HP then healed; one sword kill T20125 +45XP; three hobgoblins at49,12 killed T20126–28 (third by E dart), +21XP. Exact Elvenking x50,13, two E darts and one d dart hits, adjacent49,12, two sword hits. First exchange two broadsword hits 15HP total min88/103. Second sword hit, Elvenking read create monster and new F at48,12. G8 withdrew via47,10→46,10→45,10→44,9 to native up34,4; no further injury, HP92. Elvenking wounded but not confirmed dead; F identity uncertain, not attacked. Both pets last seen alive T20134; no pet death claim. Known ammo piles x46,10 and49,12. Shaman corpse x48,10 (not hero kill), no known spellcaster remains in immediate passage.",
     "T20151 exact 'You have a sad feeling for a moment, then it passes.' NetHack 3.6.7 src/mon.c monkilled() emits this for unseen tame monster killed by another monster, not survivor. T20152 ESP showed kitten x47,10, no d anywhere, exact tame kitten farlook; dog loss strongly supported, killer and precise location unknown. Dog was separated from hero during withdrawal; unleased due prior eating. No character damage during safe recovery. Sight restored T20153. Need prevent remaining kitten from following into court crowd; prioritize safe recall/releash from corridor when feasible, not enter crowd for rescue.",
-    "T20153–76 recovered kitten: approach known route with HP95→99, exact adjacent kitten48,11 T20164 leash P attached; from x45,10 single ordinary whistle T20167 with court already awakened, cat moved x47,10 T20169 then x44,10 T20170. Verified leash distance <=2 before each further move, no yelp, both hero and kitten safely returned to stair room, hero38,4 cat39,4 full103 HP. No attacks or resource use. Elvenking still observed in court (not confirmed killed), remaining h/o/C/G. Cat rescue successful."
+    "T20153–76 recovered kitten: approach known route with HP95→99, exact adjacent kitten48,11 T20164 leash P attached; from x45,10 single ordinary whistle T20167 with court already awakened, cat moved x47,10 T20169 then x44,10 T20170. Verified leash distance <=2 before each further move, no yelp, both hero and kitten safely returned to stair room, hero38,4 cat39,4 full103 HP. No attacks or resource use. Elvenking still observed in court (not confirmed killed), remaining h/o/C/G. Cat rescue successful.",
+    "T20176–89 copper wand p isolated pet test x38,4, cat crossed without reluctance but no pickup in bounded observation, inconclusive BUC; recovered p unchanged, keep outside BoH. T20199 Goblin killed with d, second dart hit hobgoblin. Smoky potion thrown, 2HP damage + brief confusion, exact cleared T20200; no directional action while Conf. T20202 hobgoblin and T20203 bugbear killed, total +35XP, min100 HP. Cat eaten corpses, monitored waits without pulling. T20220 E6 darts recovered from x43,6; scroll create monster and murky potion declined due burden, remain there along with more darts/knife; no overload. Unexpected ochre jelly x41,6 blocks retreat, source monst.c level6 speed3 AC8 acid engulf and passive3d6. Three dart hits, one sword hit caused 12HP acid damage (min91), final dart killed +81XP, two darts recovered, no corpse eaten. G8 switched to ranged after splash. Hero x34,4 native up, kitten35,4 leashed alive; E4 and HP96 exact inventory/frame. New e42,6 and h43,6 (bugbear wield context) distant, exact species of e unverified, don't assume safe. Native S/y verified EU Ensslin launcher r [nh367-hdf] T20239."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -2072,57 +2081,9 @@
     "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
   ],
   "objective": "Continue measured court attrition for source-supported throne/treasure opportunity and food/gear; no entry until verified safe. MR remains goal.",
-  "next_action": "Keep leashed kitten safe; identify valuable new items under G4, pet pickup can establish noncursed via source dogmove.c, no assumption from absence of reluctance. Consider safer alternate equipment route if optional court too costly.",
+  "next_action": "Resume same Ensslin save after control/CI checks, D10 native up T20239. Recover HP under observation; fresh ESP check, identify e/h before voluntary approach. Retain cat, no crowd entry; assess risk of remaining court vs advancing and alternate MR routes. Never repeat melee vs acid passive if ranged can safely finish. Unknown p copper wand not put in BoH; seek verifiable BUC/ID. No throne observed yet.",
   "pending_prompt": null,
   "evidence": [
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T13:38:13.705Z",
-      "turn": 17711,
-      "summary": "Q killed without damage; D11 native up12,15 T17711 HP103, XP5501, gold294, no status."
-    },
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T13:38:59.103Z",
-      "turn": 17737,
-      "summary": "Ordinary D12 native up9,16, full103, no local threats currently; map and route revalidated before onward movement."
-    },
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T13:43:52.384Z",
-      "turn": 17780,
-      "summary": "D12 both exact major blockers destroyed without damage; HP103, XP5732, no status. Sleep p consumed successfully, axe and rock recovered, ya not carried."
-    },
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T13:45:09.294Z",
-      "turn": 17798,
-      "summary": "Ordinary D13 entry, 103/103, XP5732; scorpion avoided; Q distant west, no damage."
-    },
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T13:48:46.100Z",
-      "turn": 17828,
-      "summary": "D14 ordinary arrival HP103, XP5807, immediate Q adjacent; D13 Q and manes killed, cat box dead."
-    },
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T13:50:24.831Z",
-      "turn": 17843,
-      "summary": "D15 native up8,5, full103, XP5880, Q killed D14, safe trap bypass."
-    },
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T13:54:49.919Z",
-      "turn": 17890,
-      "summary": "HP103/103, AC-6, XL10/5902, Pw19/19, $294; hero on D15 lawful altar x65,5. Native S then y confirmed Hardfought EU launcher Logged in as Ensslin with r Resume last save [nh367-hdf]. No turn after save."
-    },
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T14:05:32.812Z",
-      "turn": 17890,
-      "summary": "Original Hardfought EU launcher Ensslin r resumes nh367-hdf; restoration splash exact NetHack 3.6.7-1 Unix post-release; welcome back dwarven Valkyrie. Exact D15 x65,5 T17890 HP103/103 XP5902 AC-6 $294 unchanged. Single owner recovered cleanly."
-    },
     {
       "kind": "direct_terminal_observation",
       "observed_at": "2026-12-31T14:11:27.254Z",
@@ -2602,6 +2563,12 @@
       "observed_at": "2026-12-31T20:21:07.742Z",
       "turn": 20176,
       "summary": "Hero x38,4 D10 103/103 HP; kitten39,4 leashed alive, XP8988. Cat removed from court corridor, no new damage."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T20:26:45.062Z",
+      "turn": 20239,
+      "summary": "D10 x34,4 HP96/103 AC-6 XL10 XP9104 Gold96, normal/unencumbered, kitten x35,4 exactly attached P inventory, E4 darts, all other gear intact. Native S/y save confirmed and Ensslin launcher r [nh367-hdf]. No turn after save."
     }
   ],
   "model_metadata": {
