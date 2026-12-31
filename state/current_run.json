@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3384,
+  "sequence": 3385,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-31T22:25:28.074Z",
-  "checkpointed_at": "2026-12-31T22:25:28.074Z",
-  "base_revision": "e33a82e5fb9e44b5f3e65a7d92ab8e77bd1c91c7",
+  "status": "paused",
+  "observed_at": "2026-12-31T22:26:38.490Z",
+  "checkpointed_at": "2026-12-31T22:26:38.490Z",
+  "base_revision": "cd3748c06448ca110a9d8303aa3113be42ff8bec",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 22,
     "max_dungeon_level": 22,
-    "turn": 20840,
+    "turn": 20841,
     "x": 15,
     "y": 17
   },
@@ -46,7 +46,7 @@
   "confirmed_protections": [
     "Crowned Hand of Elbereth T18187 intrinsic See Invisible, fire, cold, shock, sleep, poison resistance, speed XL7, stealth, blind telepathy. Wielded blessed rustproof +6 Excalibur drain resistance/searching; UC ESP m sighted local telepathy.",
     "T20840 functionally verified Magic Resistance from worn +0 piece of cloth e: exact 'The missiles bounce!' on self-zap known magic missile, no HP loss; source zap.c checks Antimagic not reflection. Reflection A, plate T, helmet j, gloves u, jumping boots g, AC-4; former MC3 protection cloak i packed. MR prioritized before Castle/Gehennom; do not remove e casually.",
-    "2 UC healing G open, two lizards, x UC levitation, two teleportation r noncurse inferred, p UC wand digging two observed charges used (remaining unknown), s Magic Missile noncurse inferred one successful recent charge, b2 light scrolls unknown BUC. Blessed BoH34, 4622 gold packed, 9 carrots + partly eaten carrot, wolfsbane. Lantern exhausted; pet kitten leashed. No disintegration resistance confirmed."
+    "2 UC healing G open, two lizards, x UC levitation, two teleportation r noncurse inferred, p UC wand digging two observed charges used (remaining unknown), s Magic Missile noncurse inferred one successful recent charge, b1 light scroll noncursed by stack merge + tested effect. Blessed BoH34, 4622 gold packed, 9 carrots + partly eaten carrot, wolfsbane. Lantern exhausted; pet kitten leashed. No disintegration resistance confirmed."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -1439,10 +1439,10 @@
     {
       "letter": "b",
       "identity": "scroll of light",
-      "quantity": 2,
+      "quantity": 1,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "T20791 exact two scrolls of light withdrawn together from blessed BoH, actual open b. BUC unknown, cursed can darken, use only in safe controlled situation."
+      "notes": "T20791 exact two scrolls of light withdrawn together from blessed BoH, actual open b. BUC unknown, cursed can darken, use only in safe controlled situation.; T20841 one read in cleared room, exact 'A lit field surrounds you!' and no HP loss; source invent.c mergable requires same blessed/cursed flag, therefore remaining stack noncursed functionally confirmed, BUC exact blessed vs uncursed unknown. Room lit."
     },
     {
       "letter": "e",
@@ -1981,7 +1981,8 @@
     "D21 first native arrival from D20 down63,15 T20773; dark ordinary-looking room, native up18,10 (screen row10 physically verified), kitten19,10, ochre jelly19,11 exact farlook. Message 'You find a teleportation trap.' location uncertain; do not step onto unknown ^. No water visible/Medusa confirmed. No HP loss. G2 source ochre jelly speed3, engulf acid3d6 and passive acid3d6; no eyes/mind, avoid melee and camera. Next move west on actual observed floor17,10 to gain separation, light lantern when safe; retain native up. No changes after arrival except farlook.",
     "D21 T20773–91: escaped ochre jelly19,11 by native up18,10→17,10→16,10; trap exact ^19,11 after tile revealed; lamp ON T20776; B15,12 exact statue of raven not monster. West door14,11 opened; route15,11→14,11→13,11→10,11→10,12→9,13→9,16→7,16→6,17→5,17→6,16→native down7,15. No hostile contact, full HP. D21 ordinary dark level, down7,15, up18,10, teleport trap19,11 avoid; alternate north SW doorway7,14 and south door5,18 not explored. Exact b2 scrolls of light withdrawn, unknown BUC, lamp dim. Kitten7,16 adjacent.",
     "D22 first native arrival from D21 down7,15 T20791 (same T due speed). Screenshot confirms native up6,7, kitten6,6 adjacent, dark ordinary-looking starting room, south open doorway6,8 → corridor6,9 observed; no visible hostile, full HP103/103, no status. Lamp ON dim, open b2 light scrolls unknown BUC. No movement after arrival.",
-    "D22 T20791–20840: up6,7→6,9→9,9→10,10→10,12→15,12→15,13→door15,14→small S room x14–16,y15–18. x15,17 piece of cloth and KIRJE, pet noncurse crossing T20819, retrieved T20821. e worn T20823, validated MR via actual T20840 self-zap s magic missile exact bounce, HP103 unchanged. Old i packed; KIRJE packed. Lantern exhausted. Known west exit from14,18→11,18, east opening17,16, hidden south door15,19 untested; north retreat native up via known route. i peaceful tengu exact farlook. No hostile adjacent. Cat15,18, normal/unencumbered. D22 source-backed MR breakthrough."
+    "D22 T20791–20840: up6,7→6,9→9,9→10,10→10,12→15,12→15,13→door15,14→small S room x14–16,y15–18. x15,17 piece of cloth and KIRJE, pet noncurse crossing T20819, retrieved T20821. e worn T20823, validated MR via actual T20840 self-zap s magic missile exact bounce, HP103 unchanged. Old i packed; KIRJE packed. Lantern exhausted. Known west exit from14,18→11,18, east opening17,16, hidden south door15,19 untested; north retreat native up via known route. i peaceful tengu exact farlook. No hostile adjacent. Cat15,18, normal/unencumbered. D22 source-backed MR breakthrough.",
+    "D22 T20841 one b scroll of light read, exact lit field; b1 remains noncursed by same stack merge rule invent.c. D22 south room lit, no local hostile, kitten15,18, native S/y at15,17, verified EU Ensslin launcher r [nh367-hdf] same account."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -2163,7 +2164,7 @@
     }
   ],
   "objective": "D10 optional court objective completed. Pivot to purposeful preparation for Medusa/Castle: identify gear and improve emergency resources at actual lawful altar or safely reachable ordinary levels; avoid repetitive optional loops.",
-  "next_action": "D22 safe room15,17 now verified MR+reflection, full103 AC−4, no hostile, kitten15,18. Before moving re-evaluate lighting (exhausted lantern, b2 light scrolls unknown BUC, safe controlled test) and food. Search known exits toward native down, proceed Medusa/Castle G7 with MR, reflection, UC levitation, healing, lizards, and independent retreat. Native save at next execution boundary.",
+  "next_action": "Authorized next automation native resume same Ensslin nh367-hdf, D22 small south room15,17 T20841 full103 HP AC-4, newly verified MR cloak e and reflection; room lit, b1 noncursed light scroll, lantern empty, cat15,18. Check food and enemies; explore east doorway17,16 or west x11..18 after live observation, south hidden door15,19 untested. Native up6,7 known route. No water crossing before actual G7 Medusa plan. Proceed Castle, preserve MR/Reflection, heal and escape resources.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2651,6 +2652,12 @@
       "observed_at": "2026-12-31T22:25:28.074Z",
       "turn": 20840,
       "summary": "MR verified exact source zap.c WAN_MAGIC_MISSILE self-zap Antimagic branch, 'The missiles bounce!' HP103/103 unchanged. I exact e +0 piece of cloth worn, s known wand, i old protection and f KIRJE packed, lantern exhausted, no burden, cat leashed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T22:26:38.490Z",
+      "turn": 20841,
+      "summary": "b light effect confirmed, no damage; S/y native save on safe D22 room15,17 and EU launcher exact Logged in as Ensslin, r Resume last save [nh367-hdf]. End of execution block only, autonomous schedule continues."
     }
   ],
   "model_metadata": {
