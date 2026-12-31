@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3116,
+  "sequence": 3117,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T03:13:32.381Z",
-  "checkpointed_at": "2026-12-31T03:13:32.381Z",
-  "base_revision": "75ee6bcffe191c448d03d4cac9c0291fcaf1f729",
+  "observed_at": "2026-12-31T03:19:24.525Z",
+  "checkpointed_at": "2026-12-31T03:19:24.525Z",
+  "base_revision": "aa6799e88a4367fc4bd233cd6a8f9cf1bb64cb35",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 17,
-    "turn": 12750,
-    "x": 7,
+    "turn": 12812,
+    "x": 23,
     "y": 6
   },
   "stats": {
@@ -41,13 +41,13 @@
     "intelligence": 7,
     "wisdom": 10,
     "charisma": 11,
-    "experience_points": 2861
+    "experience_points": 2987
   },
   "confirmed_protections": [
-    "Current worn +0 polished silver shield A provides reflection; source NetHack 3.6.7_Released objnam.c/objects.c. MC3 via UC +2 cloak of protection; AC−4 with +0 scale mail, helmet, riding gloves and jumping boots. Reflection does not prevent physical projectiles or poison; no MR/PR/FR confirmed.",
-    "Intrinsic cold resistance from role and freezing sphere exact 'You seem unaffected by it' T10820; intrinsic speed from Valkyrie XL7 T7644; intrinsic telepathy from fresh floating eye T6874 (minded monsters when blind, not general ESP while sighted). No other confirmed resistances.",
-    "+5 long sword in hand, Expert skill #attributes T11210 and +5 exact I T11431. Two nonrotting lizard corpses C for actual stoning cure (not passive immunity). Worn snow boots identified jumping boots in prior observed use, only line/range/terrain-limited movement, not independently reliable escape.",
-    "Tame large dog with noncursed P leash exact I T11210, last72,18. Detach when approaching known trap; source dogmove.c leashed pets whimper and may enter traps, unleased pets usually avoid known traps. Cat killed T10760. No old wards assumed effective; exact dust at33,12 T11139, later dog crossed; verify before relying. No available independently guaranteed escape or known healing."
+    "Reflection A +0 polished silver shield, MC3 UC +2 cloak protection i, armor AC−9 actual with +2 plate mail T, helmet j, gloves u, jumping boots g. AC and reflection not protection against poison, MR failures, sleep/drain (sleep now intrinsic), or every status threat.",
+    "Intrinsic cold resistance from role and freezing sphere T10820, intrinsic speed from Valkyrie XL7 T7644, blind telepathy from fresh floating eye T6874, **intrinsic sleep resistance newly confirmed T12809 exact 'You feel wide awake' after fresh Woodland-elf corpse (source eat.c givit SLEEP_RES).** No confirmed magic/poison/fire/shock or drain resistance.",
+    "Blessed +6 Expert long sword a exact inventory, p2 blessed healing 8d4 each, blindness/sickness cure, h1 holy water, C2 lizard corpses open carried for stoning cure. Jumping boots conditional, UC camera t charged previously, no independent guaranteed escape. No old wards assumed effective.",
+    "Blessed source-confirmed Bag of Holding o, 17 safe groups stored, unencumbered; keep unknown wands and any explosive container combinations OUT; p/h/C, sword, bow, ammo and blindfold remain directly available. No current pet, dog migrated through D16 quest portal43,10. Lamp exhausted packed in bag."
   ],
   "hypotheses": [],
   "status_effects": [],
@@ -554,10 +554,10 @@
     {
       "letter": "L",
       "identity": "elven arrows",
-      "quantity": 1,
+      "quantity": 5,
       "buc": "unknown",
       "wear": "carried",
-      "notes": "Selected three elven arrows only from D12 Grey-elf loot5,8 T10469, left cursed elven bow and short sword. No burden. Exact T12585 inventory after D17 ranged combat and recovered floor ammo/food."
+      "notes": "Selected three elven arrows only from D12 Grey-elf loot5,8 T10469, left cursed elven bow and short sword. No burden. Exact T12585 inventory after D17 ranged combat and recovered floor ammo/food. T12772 +4 from Woodland-elf, exact T12812 L5 elven arrows."
     },
     {
       "letter": "t",
@@ -663,7 +663,7 @@
       "quantity": 1,
       "buc": "blessed",
       "wear": "carried",
-      "notes": "D16 x43,9 farlook exact bag, adjacent search no hidden monster, pickup exact T12511. Do not apply unknown bag (bag of tricks may summon). Source 3.6.7 pickup.c do_loot_cont: floor #loot bag of tricks bites rnd(10), identifies, aborts; bag holding cursed contents loss possible. BUC before use; no magic bag/wand of cancellation inside any bag of holding. T12654 altar BUC exactly UC, floor #loot opened (not bag of tricks), colon exact empty, q done and recovered T12657 empty UC bag; holding vs sack vs oilskin remains unknown, no magical objects inside. T12703 sale offer50, base100 (BoH or oilskin), returned no charge. T12739 ordinary contents made burdened→unencumbered; source mkobj.c weight() only BoH halves UC content, quarters blessed, doubles cursed. T12740 exact blue aura holy water, actual blessed bag containing13 items. Contents groups O3 food, N1 tripe, y ELAM, B2 FOOBIE, G blank, l blessed dark green base100, S UC emerald base300, H cursed black onyx base200 ring, D empty lamp, R tin whistle, P leash, s orange gem glass value2, q red glass4. No wands or other bags, h/p/C remain accessible! Do not put possible cancellation wands/bag tricks/nesting in. Consider pack U pickaxe when needed, but presently unencumbered and accessible."
+      "notes": "D16 x43,9 farlook exact bag, adjacent search no hidden monster, pickup exact T12511. Do not apply unknown bag (bag of tricks may summon). Source 3.6.7 pickup.c do_loot_cont: floor #loot bag of tricks bites rnd(10), identifies, aborts; bag holding cursed contents loss possible. BUC before use; no magic bag/wand of cancellation inside any bag of holding. T12654 altar BUC exactly UC, floor #loot opened (not bag of tricks), colon exact empty, q done and recovered T12657 empty UC bag; holding vs sack vs oilskin remains unknown, no magical objects inside. T12703 sale offer50, base100 (BoH or oilskin), returned no charge. T12739 ordinary contents made burdened→unencumbered; source mkobj.c weight() only BoH halves UC content, quarters blessed, doubles cursed. T12740 exact blue aura holy water, actual blessed bag containing13 items. Contents groups O3 food, N1 tripe, y ELAM, B2 FOOBIE, G blank, l blessed dark green base100, S UC emerald base300, H cursed black onyx base200 ring, D empty lamp, R tin whistle, P leash, s orange gem glass value2, q red glass4. No wands or other bags, h/p/C remain accessible! Do not put possible cancellation wands/bag tricks/nesting in. Consider pack U pickaxe when needed, but presently unencumbered and accessible. T12773 added 4 safe groups: elven leather helm W, elven mithril-coat X, THARR scroll Z all BUC unknown, UC pickaxe U. Exact T12812 blessed bag contains17 items. Nothing explosive inserted."
     },
     {
       "letter": "z",
@@ -684,10 +684,26 @@
     {
       "letter": "U",
       "identity": "pick-axe",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Former T staged outside shop7,6, recovered exact U UC pickaxe T12750, no unpaid goods."
+      "notes": "Former T staged outside shop7,6, recovered exact U UC pickaxe T12750, no unpaid goods. Stored in blessed bag o T12773, quantity1, not accessible until removed."
+    },
+    {
+      "letter": "V",
+      "identity": "elven daggers",
+      "quantity": 2,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Elf first corpse T12772 one V obtained then thrown at invis elf; recovered one from final pile24,5 and another thrown at23,6, exact T12812 V2."
+    },
+    {
+      "letter": "Y",
+      "identity": "food ration",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 first Woodland elf pile20,12 T12772 exact Y food ration, open inventory."
     }
   ],
   "identified_items": [
@@ -944,7 +960,8 @@
     "D17 T12537–12586: raven37,3 hit once, 4HP cumulative (brief blind cleared), killed second strike T12538, XL9/2678. Full recovery89 by T12552. Native up37,2 exact colon; Rogue '%' represents either stair, '+' doorway (no diagonals), ':' food, '*' gold status. Source mklev.c rogue rooms/ghost, mon.c LEVEL_SPECIFIC_NOCORPSE excludes all corpses/globs, do not farm resistances on Rogue. Blind scans identified barrow wight18,10 T12539 and W27,9 T12586 (last exact identity barrow wight, current W location likely same, must farlook). Food ration O+1 x34,3. Brown pudding28,3 approached, speed3; 4 orcish, 3 elven, 2 regular arrows fired from safe range, 6 hits approx; sword split T12575, two single kills T12575/76, HP/AC unchanged, no corpses. Recovered k2/L1 at30,3 and m3 at29,3. Exact inventory k2 quivered, L1, m3, O3, z7 ya found22,2, sword a wielded, lamp lit. Start room x29..37 y2..3, west doorway28,3→25,3→doorway24,3 to small room22..23 y2..3; south doorway22,4. Current x22,2, full89; retreat east via24,3→28,3→37,2. No pet. W27,9 telepathy, avoid drain/spell melee. Current lamp lit. No known down yet.",
     "D17 T12586–12629: from22,2 south doorway22,4→22,5, one search T12589 revealed hidden corridor21,5. West y5 x22..9, south9,6→9,7→doorway9,8→9,9. Encounter exact barrow wight12,9 T12602 at distance3, '%'12,10 seen (possibly down, verify farlook, both stairs identical on Rogue). Immediately withdrew north9,8→9,7→9,5→east22,5→22,4→22,3→24,3→28,3→37,3→native up37,2; no damage, no melee, no drain. Lamp went out at18,5 T12612. Blind telepathy at up T12628 shows W28,3 pursuing; removed blindfold, exact full89 sight with no adjacent seen threat T12629. Native S then y, same EU logged-in Ensslin resume [nh367-hdf] exact. No additional actions.",
     "D17 T12629–30 retreated native up ahead of advancing barrow wight, no follow observed. D16 arrival26,6, known ordinary stairs route via23,5→23,9→20,12→20,16→17,13, D15 down66,5. D15 small mimic66,8 exact farlook, controlled 3 sword hits killed T12647, min86/89, fresh corpse M briefly Burdened, offered on lawful altar65,5 T12652, exact flash/clover and unencumbered. Bag o altar UC/empty, floor loot no bite. T12658 dropped c cursed called water, source pray.c water_prayer and four-leaf clover standing evidence, safe prayer Tyr T12661 exact shimmer/light-blue/well-pleased. T12662 h2 water, full89. No pet or visible threat beyond known statue a67,7.",
-    "D15 potion resource attempt T12674 giant mummy53,7 exact (source monst.c speed14 2x3d4) G2 blocked approach; withdrew east without injury, M64,6 last as hero descended T12686, no follow into D16. D16 returned to Maganasipi, brown mold6,3 exact, cold-resist safe one kill T12701 no corpse (XP2861). Shop price tests bag50, K25/E25 base50, S150 base300, H100 base200; glass I12/J7/r5/s2/q4. Sold low-value K/E and glass I/J/r to fund plate, 626 total. Actual paid620 for plate at13,3 T12725, no debt. Source-verified h dip no effect/no consumption implies already blessed; exact +2 plate equipped and +2 MC3 cloak re-worn, AC−9 observed. Sold old f for23, $29. Packed 13 non-wand groups in UC bag and burdened→unencumbered proof BoH, blessed h one; h1 and p2 remain open. No pet or interruption; original pickaxe recovered U at7,6 T12750, full HP, unencumbered. Same shop no debt exact."
+    "D15 potion resource attempt T12674 giant mummy53,7 exact (source monst.c speed14 2x3d4) G2 blocked approach; withdrew east without injury, M64,6 last as hero descended T12686, no follow into D16. D16 returned to Maganasipi, brown mold6,3 exact, cold-resist safe one kill T12701 no corpse (XP2861). Shop price tests bag50, K25/E25 base50, S150 base300, H100 base200; glass I12/J7/r5/s2/q4. Sold low-value K/E and glass I/J/r to fund plate, 626 total. Actual paid620 for plate at13,3 T12725, no debt. Source-verified h dip no effect/no consumption implies already blessed; exact +2 plate equipped and +2 MC3 cloak re-worn, AC−9 observed. Sold old f for23, $29. Packed 13 non-wand groups in UC bag and burdened→unencumbered proof BoH, blessed h one; h1 and p2 remain open. No pet or interruption; original pickaxe recovered U at7,6 T12750, full HP, unencumbered. Same shop no debt exact.",
+    "D16 T12767–12812: three Woodland-elves (speed12 AT_WEAP2d4, small groups) defeated with new AC−9. First isolated corridor20,12, 3 strikes, no harm. Loot L+4, V dagger, W helm X mithril, Y food and Z THARR; packed W/X/Z and U pickaxe into blessed o, 17 groups. Two additional elves in stair room, one drank milky potion and went invisible (invisibility behavior confirmed this run, not carried); blind telepathy exactly identified invisible26,3; sight restored, threw V at verified hostile line from23,5, hit invisible and I24,5 marker. Killed invisible then second visible separately in doorway, fullHP/no damage, XP2987. Two fresh corpse pile24,5 consumed only when secure, second exact T12809 'You feel wide awake', source eat.c sleep resistance. Recovered V2 daggers, L5 arrows, Y1 ration, exact T12812. Hero x23,6, no visible immediate threats, native down26,6 via23,5→24,5→25,5→26,6."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1004,7 +1021,8 @@
     "D17 Rogue level: classic glyphs, status gold '*' parser corrected; do not treat different glyphs as movement/monster certainty. Adjacent raven37,3 exact /farlook, speed20 1d6 bite and 1d6 blindness claw, damage/disable risk. Full89/89, blessed +6 sword verified, intrinsic blind telepathy and two blessed healing potions cure blindness, stairs under hero. One controlled strike from stair, immediate reassess HP/status and location; no chase or blind movement; retreat on real danger. G2 pass for single controlled attack given full health and known target; no assumption HP prevents blindness. G7 arrival special unexpected; verify Rogue mechanics before progressing off stair.",
     "Rogue D17 no corpses (source mon.c LEVEL_SPECIFIC_NOCORPSE), so brown pudding kill is not an intrinsic opportunity here. Avoid spending ranged ammo solely to farm corpses. Outside Rogue, brown pudding 3 speed, 0d0 decay, no passive, iron melee can split; globs acid max15 and intrinsic cold/shock/PR chance from source eat.c; verified fresh glob only when safe, no eating unrelated. Raven killed no ongoing blindness. Barrow wight source monst.c LV3 speed12, AC5 MR5, weapon AD_DRLI 0d0, magic spell + claw1d4, source mhitu.c uncancelled 1/3 drain; MC3 not guaranteed. Avoid melee, use range or bypass, no MR/drain resist.",
     "Barrow wight pursuing on D17; exact12,9 T12602, retreat succeeded, W28,3 telepathy last T12628. On next restore start on up37,2, no fighting blind. D17 lamp out T12612, no reliable illumination now; use tactical sight, no blind advance, consider returning D16 for shop/altar or known lamp. Rogue down candidate12,10 not yet verified, W actively stalks. Prioritize range/control/escape; no obligatory melee. If W closes, retreat via native up with verified safe arrival and route; remember it may follow adjacent.",
-    "D15 giant mummy last64,6 near native down66,5, source speed14 two claws each3d4, max24 raw/monster action; avoid reentry for mere optional potion. D16 blessed bag of holding confirmed, do NOT put unknown wands/possible cancellation, bag of tricks or second magic bag inside; never curse; important p2/h1/lizards open. Empty lamp D packed; no light, seek replacement and next safe route. AC−9 greatly improves physical defense but not MR/PR/level drain."
+    "D15 giant mummy last64,6 near native down66,5, source speed14 two claws each3d4, max24 raw/monster action; avoid reentry for mere optional potion. D16 blessed bag of holding confirmed, do NOT put unknown wands/possible cancellation, bag of tricks or second magic bag inside; never curse; important p2/h1/lizards open. Empty lamp D packed; no light, seek replacement and next safe route. AC−9 greatly improves physical defense but not MR/PR/level drain.",
+    "D16 group Woodland elves speed12 weapon2d4 plus weapon dmg, possible ranged and consumables. Use chokepoint, never equate invis disappearance with death; brief blindfold telepathy and actual I marker allow precise target; restore sight before movement. Milky potion now behavior-confirmed invisibility, no transferred appearance across runs. Two fresh elf corp consumed on dwarf: no same-race penalty, source eat.c givit sleep exact. Far telepathy D16 e confirmed floating eye, i/G/& southeast unknown; do not pursue without identity."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -1017,7 +1035,7 @@
     "D17 arrival native up37,2 to D16 down26,6; retreat immediately if uncontrolled encounter, raven can follow if adjacent. No pet; p2 blessed heals, jump boots conditional, camera t. No MR/PR."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D16 x7,6 T12750 full89 AC−9 XP2861 $29 unencumbered. +2 plate mail T and +2 cloak, reflection, +6 sword, blessed bag o 13 safe groups packed, U pickaxe recovered, h1/p2 accessible. D15 giant mummy near down, avoid. D17 Rogue barrow wight follows, no light; consider remaining D16 south eye chamber alternate resource route or D17 controlled ranged/camera and stair retreat; prioritize actual progress/PR/MR/escape, no blind melee. Bag source-confirmed, no dangerous contents. No debt.",
+  "next_action": "D16 x23,6 T12812 HP89/89 AC−9 XL9/2987 $29, unencumbered. New intrinsic sleep resistance. Bag o blessed confirmed17 groups (U/W/X/Z additional), h1,p2 heal,C2 lizard, +6 sword, V2,L5,k2,m3,z7 ammo open. No pet/light. Three elves dead/no HP loss. Go via23,5→24,5→25,5→26,6 to D17, assess exact arrival/Wight and use controlled ranged or safe retreat. No corpses on Rogue. G2 no reckless drain melee; sleep resistance helps other threats, not drain/MR/PR.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2885,6 +2903,12 @@
       "observed_at": "2026-12-31T03:13:32.381Z",
       "turn": 12750,
       "summary": "D15 giant mummy avoided, D16 mold killed no corpse. In-game shop sales fund paid620 plate, source-supported +2 positive enchant and blessed from no-effect holy water, exact AC−9 after cloak. Sold old scale, gold29. Bag floor loot empty, price50; 13 safe groups packed and actual unencumbered → source confirms holding, blessed h one. Debt zero, U pickaxe recovered, full89/89 HP."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T03:19:24.525Z",
+      "turn": 12812,
+      "summary": "Three Woodland-elf kills with no injury and AC−9. Invisible elf telepathy and actual I marker, controlled corridor attacks. Two fresh corpses consumed (different race), second exact 'You feel wide awake' T12809 → intrinsic sleep resistance. Recovered L5 V2 Y1; exact o17 groups and h1/p2, full89 unencumbered."
     }
   ],
   "model_metadata": {
