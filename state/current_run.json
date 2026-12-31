@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3103,
+  "sequence": 3104,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T01:50:51.328Z",
-  "checkpointed_at": "2026-12-31T01:50:51.328Z",
-  "base_revision": "a220c736f4976900e7624350de27016880ede71d",
+  "observed_at": "2026-12-31T01:53:55.624Z",
+  "checkpointed_at": "2026-12-31T01:53:55.624Z",
+  "base_revision": "df5f8c3cd8edfad01f54588b772bde2af532541c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 16,
-    "turn": 12264,
+    "turn": 12277,
     "x": 8,
-    "y": 6
+    "y": 3
   },
   "stats": {
-    "hp": 89,
+    "hp": 77,
     "hp_max": 89,
     "power": 16,
     "power_max": 16,
@@ -33,7 +33,7 @@
     "xl": 9,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 476,
+    "gold": 456,
     "strength": 18,
     "strength_display": "18/05",
     "dexterity": 12,
@@ -41,7 +41,7 @@
     "intelligence": 7,
     "wisdom": 10,
     "charisma": 11,
-    "experience_points": 2565
+    "experience_points": 2630
   },
   "confirmed_protections": [
     "Current worn +0 polished silver shield A provides reflection; source NetHack 3.6.7_Released objnam.c/objects.c. MC3 via UC +2 cloak of protection; AC−4 with +0 scale mail, helmet, riding gloves and jumping boots. Reflection does not prevent physical projectiles or poison; no MR/PR/FR confirmed.",
@@ -447,10 +447,10 @@
     {
       "letter": "T",
       "identity": "pick-axe",
-      "quantity": 1,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Exact recovery T8674 of prior H from64,10 after shedding weight. No encumbrance. Staged D5 outside64,8 T8793, recovered same letter T8806, no burden. Restaged outside64,8 during price tests, exact recovered T8822 same letter, no debt or burden. T9526 staged outside Upernavik at64,10; exact T9559 recovered T uncursed."
+      "notes": "Exact recovery T8674 of prior H from64,10 after shedding weight. No encumbrance. Staged D5 outside64,8 T8793, recovered same letter T8806, no burden. Restaged outside64,8 during price tests, exact recovered T8822 same letter, no debt or burden. T9526 staged outside Upernavik at64,10; exact T9559 recovered T uncursed. T12265 staged outside shop native corridor8,6; dog picked up, dropped T12269 then picked again T12270. Last confirmed dog holding it; recover before departing further (not hero inventory)."
     },
     {
       "letter": "b",
@@ -638,7 +638,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D15 x33,8 searched before touching (no reveal), exact pickup T12113, randomized label, no known identity or price. BUC at altar; formal ID or shop price before read. D15 lawful altar T12228–34 exact uncursed glow/no-flash and pickup."
+      "notes": "D15 x33,8 searched before touching (no reveal), exact pickup T12113, randomized label, no known identity or price. BUC at altar; formal ID or shop price before read. D15 lawful altar T12228–34 exact uncursed glow/no-flash and pickup. T12275–77 Maganasipi offered 10 gold exact one UC JUYED AWK YACC, declined n then recovered exact o UC, no charge. 3.6.7 objects.c only identify scroll cost20; shk.c set_cost ordinary half or reduced3/8 for unknown; quote10 uniquely base20 (other scrolls≥50, no alternative). High-confidence price-identified scroll of identify, no random assumptions. Actual read still required to confirm."
     },
     {
       "letter": "t",
@@ -647,6 +647,14 @@
       "buc": "uncursed",
       "wear": "carried",
       "notes": "D15 SW room x20,14 after explicit s (detect.c mimic reveal), exact pickup T12161. Camera is real known identity; BUC/charges unknown, verify safe application and source apply.c flash mechanics; not guaranteed escape. No blind use, prioritize BUC/actual charge check. D15 lawful altar T12228–34 exact uncursed glow/no-flash and pickup. T12235 controlled ceiling photo exact 'You take a picture of the ceiling.' One charge proven used, remaining unknown; source mkobj.c initial30–99 for newly generated camera, cannot inspect hidden charges. apply.c uncursed avoids self-flash; flash_hits_mon uhitm.c blinds nonresistant targets (adjacent dist²<3 permanent), ~75% close flee if awake/non-shopkeeper, sleeping just wakes, resistant may ignore. Not guaranteed escape; no friendly/peaceful target. Verify actual flash outcome. T12245 actual charged camera flash north from22,10 blinded shocking sphere22,8; one more charge spent, no self/pet flash or hero injury. Blindness didn't prevent pursuit; do not assume camera means target permanently flees."
+    },
+    {
+      "letter": "v",
+      "identity": "blindfold",
+      "quantity": 1,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "D16 Maganasipi general store x8,3, verified 20z quote, paid T12275 exact bought, $456. No debt. BUC before use; blind telepathy already known intrinsic, use brief controlled scan then remove in safe location, no blind travel/fighting."
     }
   ],
   "identified_items": [
@@ -893,7 +901,8 @@
     "D16 ordinary Dungeons of Doom, native up17,13, dark room x12..18 y13..16, dog16,13, no hostile at arrival. Actual telepathic Norn message 'Your help is urgently needed at the Shrine of Destiny' and 'Look for a ...ic transporter.' Indicates Quest portal on this level; exact portal not located. XL9 below quest admission requirement (3.6.7 quest.c minimum14), no voluntary portal entry. D15 native down66,5 and lawful altar65,5 available for return. No HP/status loss.",
     "D16 start room x12..18 y13..16 native up17,13, east opening19,16→20,16→20,12→21,11→22,10. New e22,8 exact shocking sphere, distance2, dog22,11 behind, line via22,9 visible corridor. Full HP89. No other monsters.",
     "D16 shocking sphere pursued during retreat from22,10→22,11→21,12→20,13→20,16→19,16→17,14→17,13→17,12→17,11. T12256 exact dog bites, sphere explodes, dog gets zapped, e gone, dog17,12 visibly alive, hero still89/89. Dog HP unknown. No corpse (source G_NOCORPSE). Native up17,13, open north doorway17,12 now verified; current17,11 no hostile.",
-    "D16 north route17,11→16,10→15,9→14,8→13,7→11,7→11,6→8,6. At T12264 second @ x7,4 exact farlook peaceful Maganasipi (merchant), hero x8,6 confirmed by expected move from9,6 west and second @ there; parser first @ wrong; dog9,6. Nearby shop room x4..6 y3..4, item glyphs %, weapons ), merchant at x7,4. Door access geometry not yet verified. Chugging sound T12260 elsewhere, no hostile visible. Gold476 and camera, unknown potions/scrolls/rings. Shop strategic ID/price opportunity."
+    "D16 north route17,11→16,10→15,9→14,8→13,7→11,7→11,6→8,6. At T12264 second @ x7,4 exact farlook peaceful Maganasipi (merchant), hero x8,6 confirmed by expected move from9,6 west and second @ there; parser first @ wrong; dog9,6. Nearby shop room x4..6 y3..4, item glyphs %, weapons ), merchant at x7,4. Door access geometry not yet verified. Chugging sound T12260 elsewhere, no hostile visible. Gold476 and camera, unknown potions/scrolls/rings. Shop strategic ID/price opportunity.",
+    "D16 Maganasipi general store x4..15 y3..4, entrance open door7,5 from corridor7,6→8,6. Shopkeeper first @, actual hero confirmed via expected position/farlook, currently hero8,3, shkp6,4, dog8,4. Search adjacent stock T12268 revealed small mimic6,3 (even real priced spear tile can overlay monster), hero83 then min75/89, three +6 sword attacks killed T12271, no shopkeeper attack or debt. Blindfold8,3 genuine bought20 T12275; scroll9,3 genuine GHOTI sale133 likely base100 not identify, not acquired. Plate mail620 not afforded, leather jacket10 inferior. Own scroll o UC price offered10, declined and recovered. Need recover pickaxe last dog-held before departing. Shopkeeper remained peaceful, dog present."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -956,7 +965,7 @@
     "D14 native up74,6; route current72,19→72,18→66,18→65,18→65,17→62,17→62,16→61,16→61,13→60,13→60,10→59,10→resource room→45,8→44,8→44,5→48,5 hidden corridor→60,5→60,6→69,6→74,6. Exact native down72,19, not entered. Several alternate branches e.g.60,9 and south exits from arrival room unknown. No independent reliable escape, no PR/MR/known healing."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "G0 multiple @: always reconcile actual player position via expected movement and farlook (merchant7,4), never use first @ blindly. D16 Maganasipi peaceful shopkeeper observed; determine exact entrance route/shop class before interaction. Safely stage pickaxe T on known nonshop corridor8,6 or adjacent clean tile before admission if required (track exact, recover afterward; pet may move). Keep non-aggressive, no theft, verify visible actual price/applicable source; seek formal identify scroll (base20), PR/MR/known healing/escape, sell no vital resources or enter with outstanding debt. Price-test unknowns only if shkp appropriate and can recover each; exact decline/cost then pickup. Dog pet conflict risk, avoid letting it fight peaceful. Quest portal not entered, no new prayer, no overenchant.",
+  "next_action": "G4 PASS for one price-verified identify scroll o JUYED AWK YACC: exact UC offer10, source only base20 SCR_IDENTIFY; no other scroll class fits sell formula. Read in actual safe frame (hero8,3, merchant separate6,4, dog8,4, HP77/89, no visible hostile, no adjacent unsearched loot unless move to safe tile; prior small mimic killed). Verify identify menu before selection. Prioritize p2 UC orange base100 (two-dose potential healing) or choose H/x based on price evidence; l blessed base100 next if multiple, x pearl UC mobility/fire/FA/etc, H cursed unknown price, t camera exact charges if surplus. Don't spend unknown scrolls. Recover staged pickaxe from dog and no unpaid goods/debt before leave. BUC blindfold at lawful D15 altar, strategic use for telepathic scan only, no blindness travel. Continue resource-first, no prayer until eligibility.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2746,6 +2755,12 @@
       "observed_at": "2026-12-31T01:50:51.328Z",
       "turn": 12264,
       "summary": "Northwest corridor reached, goL halted on two @ glyphs, actual hero x8,6 per movement, farlook x7,4 exact peaceful Maganasipi, dog9,6. Potential shop and identification opportunity; no gameplay after identity ambiguity before checkpoint. HP89/89."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T01:53:55.624Z",
+      "turn": 12277,
+      "summary": "Shop admitted after dropping T. Exact greeting general store. Adjacent small mimic revealed via s and hit, killed three checked sword blows T12271, HP min75 now77, merchant unharmed. Blindfold paid20 exact $456. Own UC scroll o exact offer10, declined and recovered. Source set_cost & objects.c establishes identify uniquely. Pickaxe last observed dog pickup T12270; current hero8,3, merchant6,4, dog8,4. G4 planned exact read."
     }
   ],
   "model_metadata": {
