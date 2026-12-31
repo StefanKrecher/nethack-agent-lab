@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3343,
+  "sequence": 3344,
   "run_id": "attempt-27",
-  "status": "active",
-  "observed_at": "2026-12-31T19:21:56.131Z",
-  "checkpointed_at": "2026-12-31T19:21:56.131Z",
-  "base_revision": "96cddedfa09a0303d3bc63d6e9482327b2fbd019",
+  "status": "paused",
+  "observed_at": "2026-12-31T19:24:08.163Z",
+  "checkpointed_at": "2026-12-31T19:24:08.163Z",
+  "base_revision": "55c6b8dd7bf2df5ac7a3f7a6ce94045110b38acf",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 19959,
-    "x": 50,
-    "y": 12
+    "turn": 19978,
+    "x": 34,
+    "y": 4
   },
   "stats": {
     "hp": 103,
@@ -1846,7 +1846,8 @@
     "D10 T19881 full ESP blindfold scout at native up34,4 documented ~36 court creatures behind closed doors50,14 &53,15: Elvenking, kobold shaman, forest centaur, two plains centaurs, numerous bugbears/hobgoblins/gnomes/gnome kings/kobolds. Glass piercer hiding ceiling23,7. 'Off with her head!' ambient court message. Sight restored T19882. North approach route34,4→36,5→41,6→44,7→44,9→45/46,10, closed door not opened. Distant apparent tiger33,10 advanced behind potential retreat; G2/G6 delayed court. Isolated west of junction44,9, four/five checked ranged hits (2 knives, 3 darts) from44,10, then tiger transformed into giant ant T19903, one sword hit killed +10XP. Full103 throughout. x43,10 GHOTI f picked; two d darts and B UC dart recovered, one knife l recovered at38,10. Exact I readback d4 B1 l1, f GHOTI unknown BUC plus b UC GHOTI, no p, no other knife. Dog adjacent, closed court still intact; no hostile outside visible.",
     "D10 T19913 second own knife p from39,10 after dog swap exposed pile. T19921 reached north court door50,14 closed via45–47,10→48,11→49,12→50,13. T19922 dust exact Elbereth read back, T19923–24 three bounded #untrap south results 'You find no traps on the door' (false negatives possible, source trap.c detection ~10/(30-10+11)); ward re-read exact T19924. No damage, dog50,12 adjacent, clear NW retreat49,12→48,11→47,10→44,9→up34,4. G2/G6 bounded exterior opening attempt rationale: full103/AC−6, r noncursed teleport in ordinary level, three healings, intact closed alternate door53,15, 1-square choke, no monster outside, source monmove.c Elbereth excludes S_HUMAN (Elvenking), does not protect dog, no offensive reliance; door trap possible <=~12HP+stun and nearby wake (source trap.c b_trapped), if trapped/stun immediately disengage/teleport as needed. Do not enter or fight crowd; verify response per single action.",
     "D10 T19924 locked door exact. Source lock.c WAN_OPENING converts D_LOCKED→D_CLOSED preserving D_TRAPPED; avoids mechanical trigger on unlock. Took UC wand s from bag, zap south T19925 'The door unlocks!' then verified exact Elbereth and opened south T19926 no trap/damage. No entry. At50,12 line clear, threw B UC dart south T19928 hit exact hobgoblin50,15; it threw dagger striking dog, no hero injury. Retreated west to48,11 and dog followed, hobgoblin alone approached50,13 and wielded dagger, other court monsters stationary. Swapped dog safely from48,12 to49,12, one sword strike SE killed hobgoblin T19934 +7XP, HP103. Corpse+orcish helm/ dagger50,13 left. B dart not recovered, likely interior50,15 but unverified. Old ward degraded after walking off, not rely. Returned x50,12 T19935, dog49,12, open door50,14, next target bugbear suspected50,16 verify exactly.",
-    "D10 T19936 p knife thrown south from50,12 hit bugbear50,16; retreated, bugbear moved to door and threw knife missed dog. New kitten44,7 exact, attacked and missed. Withdrew packed tripe B T19939, threw NW at kitten T19942 'The kitten devours a tripe ration', exact farlook tame kitten and leashed dog. Swapped dog to position safely, bugbear missed then one sword strike south from50,13 killed T19944 +22XP. Cat eating bugbear at door50,14 (T19946–59). New raven44,7 exact (speed20, physical1d6+blind claw1d6), G2 stopped court engagement, tracked outside; at46,10 one sword strike killed adjacent45,10 T19953 +48XP, no damage/blindness. p knife recovered from50,12 T19959 at ready; both p and l carried. Dog50,13, cat50,14 eating, open door; no crowd movement, no other local threat. No room entry."
+    "D10 T19936 p knife thrown south from50,12 hit bugbear50,16; retreated, bugbear moved to door and threw knife missed dog. New kitten44,7 exact, attacked and missed. Withdrew packed tripe B T19939, threw NW at kitten T19942 'The kitten devours a tripe ration', exact farlook tame kitten and leashed dog. Swapped dog to position safely, bugbear missed then one sword strike south from50,13 killed T19944 +22XP. Cat eating bugbear at door50,14 (T19946–59). New raven44,7 exact (speed20, physical1d6+blind claw1d6), G2 stopped court engagement, tracked outside; at46,10 one sword strike killed adjacent45,10 T19953 +48XP, no damage/blindness. p knife recovered from50,12 T19959 at ready; both p and l carried. Dog50,13, cat50,14 eating, open door; no crowd movement, no other local threat. No room entry.",
+    "D10 T19960–78: kitten eating duration bugbear source dogmove.c 3+(1250>>6)=22 monster eating units; could not shoot or reseal doorway (pet then corpse/armor in way). Moved away to x46,10 and used ordinary whistle S T19963: both pets began following, but large court group simultaneously became mobile. Treat whistle near open court as wake hazard (observed correlation, source confirmation pending); G8 immediately withdrew, no attempt to fight group. Pursuers o and G outside near49,12/50,13 T19970 then lost vision while retreating via44,7→43,6→39,6→34,4 native up. Dog leash pull/growl T19966, dog thereafter followed; cat likewise safe in native stair room40,5, dog35,4 adjacent. No death or damage observed. Full103 XP8667. Native S/y verified same account Ensslin launcher r [nh367-hdf] T19978. Open north door50,14 with corpse/armor, alternate east door53,15 last closed; court awake and potentially following, not all asleep. No actual throne yet observed."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -2022,7 +2023,7 @@
     "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
   ],
   "objective": "Acquire meaningful equipment/control/identification/escape capability from safely reachable ordinary dungeon; assess possible D10 court and throne, not M6 repeat; maintain ascension objective.",
-  "next_action": "D10 x50,12; clear food-eating pets from doorway safely, do not shoot through them. Consider safe reseal and native save or next precisely isolated target if no new threat. Court ~34 remaining, throne not visible. Avoid simultaneous attacks and no early room entry.",
+  "next_action": "Restore exact D10 x34,4 T19978, dog35,4 cat40,5. Court now awake and mobile, open north door, multiple pursuers last near49,12 and50,13. G0/G2 full ESP scout from native up if safe; do not assume corridor clear, choose isolated fights at defensible choke or retreat D9 if crowd advances; no blind court entry, no whistle near court. No MR and G7 blocked. Preserve r and three healing potions. Reassess whether alternate ordinary dungeon resource acquisition preferable to court.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2570,6 +2571,12 @@
       "observed_at": "2026-12-31T19:21:56.131Z",
       "turn": 19959,
       "summary": "HP103/103 XP8667; second court guard and raven killed safely. New tame kitten confirmed; one tripe consumed, pet now at door eating. p knife recovered, s opening wand carried. B dart still not recovered."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T19:24:08.163Z",
+      "turn": 19978,
+      "summary": "G8 withdrew after ordinary whistle and court swarm movement; o/G left courtroom. Both pets escaped to same stair room. D10 native up34,4 HUD full103, XP8667 no status. Native save verified exact EU Ensslin launcher r [nh367-hdf]."
     }
   ],
   "model_metadata": {
