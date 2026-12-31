@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3158,
+  "sequence": 3159,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T06:20:54.181Z",
-  "checkpointed_at": "2026-12-31T06:20:54.181Z",
-  "base_revision": "f875de06aaea824155a9d65bb526b1c231eb9c40",
+  "observed_at": "2026-12-31T06:22:30.786Z",
+  "checkpointed_at": "2026-12-31T06:22:30.786Z",
+  "base_revision": "671abca8d2ca231bf52ba1f186607b62fdd78816",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 10,
+    "dungeon_level": 9,
     "max_dungeon_level": 20,
-    "turn": 14461,
-    "x": 20,
-    "y": 15
+    "turn": 14489,
+    "x": 64,
+    "y": 6
   },
   "stats": {
     "hp": 87,
@@ -1078,7 +1078,8 @@
     "Sokoban soko4-1 solved plan start verified: A(35,8), C(34,8), D(35,9), E(42,13) actual after first 13 pushes. B(42,8), F(40,13), G(41,14), H(41,15), I(40,16), J(42,16) unchanged; all 9 pits remain. Native entry up/down known. Hero43,15 T14319 full87. Food found beneath path tile43,15, collected and packed; spent Q now on tile43,15. Another visible food at43,10. Plan next H west→40,15; then I west fill pit39,16. Match actual every action.",
     "Sokoban 5/9 pits filled, all pushes individually matched model. A35,8 C34,8 B42,8 D35,9 F40,13 remain; pits35,12 36,12 37,12 34,14. Hero34,16 T14381 on tin; mithril-coat34,17, depleted cold wand43,15, food43,10. Tin at34,16 had been hidden under H; exact numeric farlook 'a tin' before push, source hack.c moverock() permits ordinary item pile, H shifted onto tin then north into pit34,15 and tin visible again. Two fixed earth scrolls at34–35,17 recovered. Next F group jjjhhhhhhkk then B,D,C per CP3151. Keep no unknown attacks or path into pits, no diagonal moves.",
     "Sokoban F completed sixth pit at34,14 T14401. Found short wand q beneath F x40,13 T14390, picked unencumbered. B partially completed path: B currently37,16, A35,8 C34,8 D35,9, 3 remaining pits35,12/36,12/37,12. Hero38,16 T14429. During next attempted west push B37→36,16 exact 'You hear a monster behind the boulder. Perhaps that's why you cannot move it.' No movement or geometry change; map I36,16 now. No HP/status damage. B group index 13/21 pushes, next west to36,16 only when threat resolved. Do not retry now.",
-    "Sokoban native down38,10 from x38,9 confirmed ':' exact staircase down; > T14460, clear only exact --More--, D10 return20,15 T14461 full87/87, AC−8, no monster visible. Soko partial puzzle persists (6/9, B37,16 A35,8 C34,8 D35,9, 3 pits), no death or defeat. D10 native up northern room34,4 verified earlier, route known from branch up20,15 via19,14→19,13→19,10→21,10→21,8→21,7→21,3→24,4→33,4→34,4, adjust actual glyph geometry; avoid unfamiliar traps and unexplored rooms."
+    "Sokoban native down38,10 from x38,9 confirmed ':' exact staircase down; > T14460, clear only exact --More--, D10 return20,15 T14461 full87/87, AC−8, no monster visible. Soko partial puzzle persists (6/9, B37,16 A35,8 C34,8 D35,9, 3 pits), no death or defeat. D10 native up northern room34,4 verified earlier, route known from branch up20,15 via19,14→19,13→19,10→21,10→21,8→21,7→21,3→24,4→33,4→34,4, adjust actual glyph geometry; avoid unfamiliar traps and unexplored rooms.",
+    "D10 T14461–88 traversed known north route x20,15→19,15→19,14 open door→19,13→19,10→21,10→21,8→21,4→24,4→32,4→32,6→33,6→34,6→34,4 native up. Several old degraded inscriptions stop/reassessed, no new threat/HP change. Exact : up T14488, < clear --More--, D9 native down64,6 T14489 full87; exact dust Elbereth still present. Actual kobold glyph k24,5 far, C glyphs Oracle statues from prior knowledge (do not assume newly changed C always statue), no adjacent enemy. Keep y5 path to bypass visible teleport trap63,6. Native up19,5 known. Prior old threats stale, investigate as needed."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -1181,7 +1182,7 @@
     "Sokoban entry stair down x38,10 leads D10 x20,15 (verified arrival); no teleport on branch. Fresh ward on appropriate floor if hostile affected, known healing, normal safe upstream route."
   ],
   "objective": "Utilize confirmed ring of levitation and reflection as major Medusa readiness gains; still obtain MR/PR/FR/escape, ranged gear and level-specific plan before dangerous progression. Retreat from optional Soko blockage to shops/altar/ID.",
-  "next_action": "D10 x20,15 branch up, T14461 full87/87, no hostiles, ring of levitation off. Move to D10 native up34,4 via known north route; verify actual tiles and unanticipated enemy, exact stair before ascent. D9 actual native down64,6 known teleport trap63,6 bypass via y5, prior threats last known stale. Goal earlier equipment/ID/altar, secure ammunition and retain all emergency resources, then prepare Medusa. Do not descend deeper without Gate G7. Sokoban optional incomplete, return only with safe plan and adequate offense.",
+  "next_action": "D9 native down64,6 T14489 on exact dust Elbereth, full87/87, AC−8, levitation ring available OFF. Avoid x63,6 explicit teleport trap; step64,5 then west along y5 and known corridor route toward native up19,5 only after threat assessment. Far k24,5, prior Oracle C statues, verify actual creature on approach; no ranged ammo, sword ready, no PR/FR/MR. Goal D5 general shop/Minetown altar and find ranged equipment/ID. Preserve health, no need to enter Oracle chamber. No further optional Soko pushes. Save near safe actual stair at epoch limit.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -3307,6 +3308,12 @@
       "observed_at": "2026-12-31T06:20:54.181Z",
       "turn": 14461,
       "summary": "G3 controlled retreat from optional blocked Sokoban: after levitation ring removal, step native down38,10, : exact staircase down. > exact descent prompt, cleared, actual D10 x20,15 T14461 all stats unchanged, no enemies. Soko not abandoned as character, branch remains for later."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T06:22:30.786Z",
+      "turn": 14489,
+      "summary": "D10 known north route passed, old dust messages interrupted and reviewed. No threat or damage. Exact native up34,4 T14488, ascended D9 native down64,6 T14489, full87, only distant k and known Oracle statues visible, exact Elbereth on arrival. Visible teleport trap63,6 avoid."
     }
   ],
   "model_metadata": {
