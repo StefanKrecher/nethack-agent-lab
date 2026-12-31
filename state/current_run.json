@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3353,
+  "sequence": 3354,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T20:17:53.232Z",
-  "checkpointed_at": "2026-12-31T20:17:53.232Z",
-  "base_revision": "50bd9d2d37f3b489d252945269071aaeeff26207",
+  "observed_at": "2026-12-31T20:19:14.759Z",
+  "checkpointed_at": "2026-12-31T20:19:14.759Z",
+  "base_revision": "183a68a1d2e793354126104c8d4d90a0c99ecec0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 10,
     "max_dungeon_level": 20,
-    "turn": 20142,
+    "turn": 20153,
     "x": 34,
     "y": 4
   },
   "stats": {
-    "hp": 92,
+    "hp": 95,
     "hp_max": 103,
     "power": 19,
     "power_max": 19,
@@ -1894,7 +1894,8 @@
     "T20074 D10 native up x34,4 reached safely (103/103 HP). Cat last observed x43,6; dog last observed alive x45,10 T20068 eating bugbear corpse, final whereabouts unverified; separate leash still detached. Amulet glyph x45,10 observed but identity unverified; no assumption of corpse or pet death.",
     "T20075 ESP confirmed dog and kitten alive, court still occupied + p west distant. T20076 removed blindfold. D10 T20084 gnome king zapped MM, killed large kobold, shield reflected ray toward king, no hero injury. Three E darts hit king, one checked sword strike killed +42 XP T20088; exact plains centaur one sword strike killed +34 XP T20089; goblin killed +6 XP T20090. Collected f concave amulet, p copper wand, s magic missile from x46,10, no burden, exact inventory incl E3. Both pets alive. D10 remaining court enemies distant, k x48,11 identity unverified; retreat rather than approach multiple. Copper wand unsafe to bag until ID.",
     "T20101 native up x34,4 exact 'Someone shouts \"Off with her head!\"'. Source NetHack-3.6.7_Released src/sounds.c dosounds confirms level.flags.has_court and at least one living non-animal sleeping/lord/prince in COURT. src/mkroom.c fill_zoo(COURT) places THRONE and royal coffers CHEST. Operational inference: generated throne very likely exists, not yet observed/position or continued existence unverified. T20101–02 blind ESP: dog and kitten alive x47/46,10, k48,11 o50,12, ~15 still in court, p22,7 west. Sight restored, no HP harm.",
-    "T20117 exact dust Elbereth x44,9 subsequently degraded at T20134, not effective. Pet blocked corridor eating; controlled waits until free. T20123–24 swap dog at48,11 exact isolated forest centaur kick 1HP then healed; one sword kill T20125 +45XP; three hobgoblins at49,12 killed T20126–28 (third by E dart), +21XP. Exact Elvenking x50,13, two E darts and one d dart hits, adjacent49,12, two sword hits. First exchange two broadsword hits 15HP total min88/103. Second sword hit, Elvenking read create monster and new F at48,12. G8 withdrew via47,10→46,10→45,10→44,9 to native up34,4; no further injury, HP92. Elvenking wounded but not confirmed dead; F identity uncertain, not attacked. Both pets last seen alive T20134; no pet death claim. Known ammo piles x46,10 and49,12. Shaman corpse x48,10 (not hero kill), no known spellcaster remains in immediate passage."
+    "T20117 exact dust Elbereth x44,9 subsequently degraded at T20134, not effective. Pet blocked corridor eating; controlled waits until free. T20123–24 swap dog at48,11 exact isolated forest centaur kick 1HP then healed; one sword kill T20125 +45XP; three hobgoblins at49,12 killed T20126–28 (third by E dart), +21XP. Exact Elvenking x50,13, two E darts and one d dart hits, adjacent49,12, two sword hits. First exchange two broadsword hits 15HP total min88/103. Second sword hit, Elvenking read create monster and new F at48,12. G8 withdrew via47,10→46,10→45,10→44,9 to native up34,4; no further injury, HP92. Elvenking wounded but not confirmed dead; F identity uncertain, not attacked. Both pets last seen alive T20134; no pet death claim. Known ammo piles x46,10 and49,12. Shaman corpse x48,10 (not hero kill), no known spellcaster remains in immediate passage.",
+    "T20151 exact 'You have a sad feeling for a moment, then it passes.' NetHack 3.6.7 src/mon.c monkilled() emits this for unseen tame monster killed by another monster, not survivor. T20152 ESP showed kitten x47,10, no d anywhere, exact tame kitten farlook; dog loss strongly supported, killer and precise location unknown. Dog was separated from hero during withdrawal; unleased due prior eating. No character damage during safe recovery. Sight restored T20153. Need prevent remaining kitten from following into court crowd; prioritize safe recall/releash from corridor when feasible, not enter crowd for rescue."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -2070,7 +2071,7 @@
     "r identified teleportation, source+direct controlled pet pickup proves noncursed (not formal blessed/UC distinction), recovered T19421, ready. Use only where teleport permitted and not confused, destination random unless control, not a guarantee of safety; can abandon pet if survival demands. M6 observed teleport trap proves ordinary teleport mechanics present historically, verify current constraints."
   ],
   "objective": "Continue measured court attrition for source-supported throne/treasure opportunity and food/gear; no entry until verified safe. MR remains goal.",
-  "next_action": "Recover HP on verified native up with monitored single waits; fresh ESP scan for pursuer/pets before rest and after. Do not rely on Elbereth vs Elvenking. Reassess known ranged ammunition/escape; optional court entry still blocked by remaining crowd.",
+  "next_action": "Recover full HP; assess remaining kitten's position and safe retrieval. Do not rely on pet attrition against group after unseen pet loss. Avoid court entry; isolate from covered corridor. Strongly consider alternative route if remaining court cost exceeds reward.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2588,6 +2589,12 @@
       "observed_at": "2026-12-31T20:17:53.232Z",
       "turn": 20142,
       "summary": "T20142 D10 x34,4 native up HP92/103 after controlled withdrawal, XP8988, normal status, exact inventory d2/E absent, other inventory unchanged. 15HP max transient Elvenking double hit; new F triggered G8 retreat. No perceived nearby hostile in sighted frame."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T20:19:14.759Z",
+      "turn": 20153,
+      "summary": "HP95/103 native up. Exact unseen-pet-death message T20151 source-validated, ESP T20152 no dog, tame kitten alive x47,10; dog death inferred high confidence, cause attacker unverified. No blindfold."
     }
   ],
   "model_metadata": {
