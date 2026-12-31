@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3100,
+  "sequence": 3101,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2026-12-31T01:46:12.782Z",
-  "checkpointed_at": "2026-12-31T01:46:12.782Z",
-  "base_revision": "4240c4f0f5bcad60790f0e64e2d51114ba4736b9",
+  "observed_at": "2026-12-31T01:47:44.235Z",
+  "checkpointed_at": "2026-12-31T01:47:44.235Z",
+  "base_revision": "f8b3756bc419d752ebf98e7b9909ac6ee80a196b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 16,
     "max_dungeon_level": 16,
-    "turn": 12236,
-    "x": 17,
-    "y": 13
+    "turn": 12244,
+    "x": 22,
+    "y": 10
   },
   "stats": {
     "hp": 89,
@@ -890,7 +890,8 @@
     "D15 SW room east exit22,13→31,13→31,12→31,10→31,6 verified links north corridor, peaceful dwarf lord left behind. At NE room west doorway approach45,4 T12189, exact live cockatrice46,4, dog45,5 immediately behind, statue67,7 remembered. Full HP78/78. No step further yet.",
     "D15 cockatrice46,4 killed by four checked blessed +6 hits T12190–92; actual touch T12191 but no hiss/stiffening/Stone or HP loss. Exact 'Welcome to experience level 9', HP89/89 Pw16/16 XL9/2565. Dog moved onto46,4 at kill (visible alive), possible cockatrice corpse underneath, avoid direct pickup/touch/corpse use. No lizard consumed. Current45,4 dog46,4, statue67,7 remembered. Verify settled turn before further input.",
     "D15 cockatrice corpse46,4 exact farlook T12193, m l no-pickup pass T12194 while sighted/gloves/boots, no contact, actual no damage or stoning; leave corpse and C2 intact. West branch52,9 connects45,9 then known45,8/7 corridor. Returned to lawful altar via53,9→62,9→62,6→64,6→65,6→65,5 T12228. BUC c cursed water, e UC slime mold, o UC new scroll, t UC camera. Camera ceiling photo T12235 confirms nonempty at test, one charge used. D15 all seven rooms and major paths mapped; leftover swirly potion57,6 (actual but prior burden warning), no new shop/altar resources except existing lawful altar; no reliable blind test for base100 (source potion.c blessed hallucination300–499, sleeping13–22).",
-    "D16 ordinary Dungeons of Doom, native up17,13, dark room x12..18 y13..16, dog16,13, no hostile at arrival. Actual telepathic Norn message 'Your help is urgently needed at the Shrine of Destiny' and 'Look for a ...ic transporter.' Indicates Quest portal on this level; exact portal not located. XL9 below quest admission requirement (3.6.7 quest.c minimum14), no voluntary portal entry. D15 native down66,5 and lawful altar65,5 available for return. No HP/status loss."
+    "D16 ordinary Dungeons of Doom, native up17,13, dark room x12..18 y13..16, dog16,13, no hostile at arrival. Actual telepathic Norn message 'Your help is urgently needed at the Shrine of Destiny' and 'Look for a ...ic transporter.' Indicates Quest portal on this level; exact portal not located. XL9 below quest admission requirement (3.6.7 quest.c minimum14), no voluntary portal entry. D15 native down66,5 and lawful altar65,5 available for return. No HP/status loss.",
+    "D16 start room x12..18 y13..16 native up17,13, east opening19,16→20,16→20,12→21,11→22,10. New e22,8 exact shocking sphere, distance2, dog22,11 behind, line via22,9 visible corridor. Full HP89. No other monsters."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -942,7 +943,8 @@
     "D14 pet temporarily absent after teleport. Leash snapped loose on movement despite attempted doorway recovery, T11574; no evidence of death. Do not rely on pet presence or use it for floor BUC until visually reestablished.",
     "Earlier D14 pet separation risk now resolved; dog visibly tame and attached at T11606. Known teleport trap72,9 remains to be avoided.",
     "NEW quantum mechanic65,10 farlook exact T12026, speed12 LV7 AC3 MR10, AD_TLPT claw1d4, source mhitu.c uncancelled tele() may separate hero and dog; MC3 not guaranteed. No prayer while approaching hostile.",
-    "CRITICAL cockatrice46,4 T12189: speed6, bite1d3 active AD_STON touch potentially delayed stoning, passive AD_STON instant if unprotected. Source uhitm.c passive AD_STON checks W_ARMG with neither gloves nor wielded weapon; actual blessed +6 long sword equipped AND uncursed gloves. mhitu.c AD_STON hiss chance can start five-turn stoning independent of ordinary HP, C2 lizard corpses checked carry; eat exact C immediately if stiff/stoned, source eat.c PM_LIZARD fix_petrification, not cockatrice corpse. Do not kick, bare-hand, touch/carry corpse, or expose pet. Dog behind blocks safe retreat without swapping adjacent to cockatrice. Camera BUC/charges unknown (apply.c cursed camera can self-flash) not reliable now."
+    "CRITICAL cockatrice46,4 T12189: speed6, bite1d3 active AD_STON touch potentially delayed stoning, passive AD_STON instant if unprotected. Source uhitm.c passive AD_STON checks W_ARMG with neither gloves nor wielded weapon; actual blessed +6 long sword equipped AND uncursed gloves. mhitu.c AD_STON hiss chance can start five-turn stoning independent of ordinary HP, C2 lizard corpses checked carry; eat exact C immediately if stiff/stoned, source eat.c PM_LIZARD fix_petrification, not cockatrice corpse. Do not kick, bare-hand, touch/carry corpse, or expose pet. Dog behind blocks safe retreat without swapping adjacent to cockatrice. Camera BUC/charges unknown (apply.c cursed camera can self-flash) not reliable now.",
+    "D16 shocking sphere22,8 source monst.c LV6 speed13 AC4, AT_EXPL AD_ELEC4d6, no corpse; no confirmed Shock_resistance, reflection doesn't cover blast, source mhitu.c explmu direct max24, optionally halves with Dex, no inventory-destroy routine in this branch. Avoid voluntary blast; camera uncursed t tested 1 charge, adjacent/below distance3 can blind/flee 75% if nonresistant (uhitm.c flash_hits_mon). Not guaranteed, no weapon swap; current target awake and hostile, cardinal line clear, pet behind."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -952,7 +954,7 @@
     "D14 native up74,6; route current72,19→72,18→66,18→65,18→65,17→62,17→62,16→61,16→61,13→60,13→60,10→59,10→resource room→45,8→44,8→44,5→48,5 hidden corridor→60,5→60,6→69,6→74,6. Exact native down72,19, not entered. Several alternate branches e.g.60,9 and south exits from arrival room unknown. No independent reliable escape, no PR/MR/known healing."
   ],
   "objective": "Ascend as Val-Dwa-Fem-Law 3.6.7. Early stabilize, develop strong weapon and armor, prioritize safe food/ranged, Minetown/Sokoban and MR/reflection before dangerous humanoids. Avoid Attempt26 repeated stalled cycles; explicit resource objectives. Preserve single viable character.",
-  "next_action": "D16 ordinary resource-first exploration; native up17,13 and nearby dog, room exits north17,12 and east at18/19,16 to inspect. Quest portal is a later milestone, no admission at XL9; locate/mark safely, do not enter deliberately now. Rogue can still occur D17–18. Seek ID, PR/MR/known healing and independent escape, evaluate threats; camera UC tested one charge, +6 blessed sword main, C2 lizard, holy water2. Avoid ambiguous traps, use actual observations; return up if major threat.",
+  "next_action": "G2 HIGH sphere at22,8 vs hero22,10, full89, +6 in hand, dog22,11. Use one controlled uncursed expensive camera t apply north k along exact clear corridor22,9; no pet/peaceful target. Verify actual flash outcome, never assume flee or that a charge exists. If it flees, bypass/withdraw without pursuit; if approaches adjacent, decisive checked sword strike or safe retreat based on actual geometry, max24 raw damage margin; no blind wand use. If HP drops, recover on previously explored safe tiles, no ordinary progression while risk unresolved.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -2724,6 +2726,12 @@
       "observed_at": "2026-12-31T01:46:12.782Z",
       "turn": 12236,
       "summary": "D16 native > from D15 x66,5, exact arrival ordinary glyphs, Norn quest message, hero x17,13, dog16,13, HP89/89 AC−4 XL9/2565 $476. No live hostile, no penalty, normal hunger."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2026-12-31T01:47:44.235Z",
+      "turn": 12244,
+      "summary": "D16 explored open east route from native up room. New e22,8 farlook shocking sphere, two spaces north, dog behind, no other threats, HP89/89. Source 4d6 electric explosion and camera flash mechanics verified; G2 plan prioritizes avoiding blast with ready camera and sword fallback."
     }
   ],
   "model_metadata": {
