@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3483,
+  "sequence": 3484,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T06:33:05.369Z",
-  "checkpointed_at": "2027-01-01T06:33:05.369Z",
-  "base_revision": "ecc528c601123c9bdc5f3b5e8166cd154264e14b",
+  "observed_at": "2027-01-01T06:35:36.227Z",
+  "checkpointed_at": "2027-01-01T06:35:36.227Z",
+  "base_revision": "b681937c96aca6ce85f6d1cdfcc3546509240585",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 5,
-    "turn": 2257,
-    "x": 27,
-    "y": 8
+    "turn": 2282,
+    "x": 12,
+    "y": 15
   },
   "stats": {
     "hp": 43,
@@ -387,10 +387,12 @@
     "D3 T2120 peaceful greeting; sale tile74,14, offers M4,w23,x38,y8,H113,C38,h56,v19,G38,I66,K56,L75; all declined/recovered with $266 unchanged. Exited at72,15. T2150 cursed identify y read, o exact enchant armor. T2158 targeted O with UC enchant armor after isolating as sole worn armor, then all other armor re-equipped T2162 AC-1; w blessed enchant weapon read T2163 +3 sword; exact inventory.",
     "T2163→2199 retraced safe D3 route via72,15→74,11→75,8→74,6→65,4→64,7→67,9→67,15→66,15→64,12; no hostiles, D4 native up17,11 reached full HP43/43 AC-1.",
     "T2199→2235 D4 previously explored direct route, no combat, D4 down35,15 dust read exact '[lb?ret?' T2234 (NOT Elbereth). D5 arrival up40,11 T2235 full43/43 AC-1, engraved '[?|ereth' still invalid; G at37,12 and noises in distance, pet not yet visible.",
-    "T2235–2257 D5 north room door39,10 (jackal corpse)→39,9→39,8→27,8 west corridor; spur32,7 dead end, 5 bounded searches T2248–52 no find. At27,8 northern bend26–27,7 visible and unvisited; continue there. Safe path back to up40,11 via row8→39,9→39,10→39,11→40,11. Native S/y verified at27,8 T2257, logged-in Ensslin launcher r [nh367-hdf] confirmed."
+    "T2235–2257 D5 north room door39,10 (jackal corpse)→39,9→39,8→27,8 west corridor; spur32,7 dead end, 5 bounded searches T2248–52 no find. At27,8 northern bend26–27,7 visible and unvisited; continue there. Safe path back to up40,11 via row8→39,9→39,10→39,11→40,11. Native S/y verified at27,8 T2257, logged-in Ensslin launcher r [nh367-hdf] confirmed.",
+    "D5 NW route T2257→2269 x27,8→27,7→20,7→20,6→17,6 connects mapped western passages. x20,7→19,8 diagonal failed due carrying too much, no turn, orthogonal route resolved. SW room door13,15 from known nonshop room locked T2280, #untrap T2281 no trap detected (not guaranteed). One kick T2282 failed, no damage. Second attempt rejected by safety layer as still-unclassified locked door, not executed; do NOT retry or bypass door via indirect workaround. Choose alternative exits/normal keys. Current D5 x12,15 HP43/43 AC-1."
   ],
   "known_risks": [
-    "D5 full 43/43 AC-1 XL4 +3 sword; no immediate hostile at27,8. Dog last exact tame near altar, subsequent noises unconfirmed; distinguish any d and verify. D5 ghosts may still roam; avoid purposeless combat. D5 native up40,11 and D4 down35,15 engravings degraded, not protective. Unknown cursed items and ring as prior; no known healing, poison resistance, or magic resistance."
+    "D5 full 43/43 AC-1 XL4 +3 sword; no immediate hostile at27,8. Dog last exact tame near altar, subsequent noises unconfirmed; distinguish any d and verify. D5 ghosts may still roam; avoid purposeless combat. D5 native up40,11 and D4 down35,15 engravings degraded, not protective. Unknown cursed items and ring as prior; no known healing, poison resistance, or magic resistance.",
+    "D5 SW door13,15 locked, safety denied second kick, no retries or indirect bypass. D5 other unexplored east room closed door64,7 and southeast boulder53,14; investigate through legitimate route, no forcing unclassified doors."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -400,7 +402,7 @@
     "D5 native up40,11 returns to D4 down35,15. CAUTION: engraving exact '[l|ereth' T1882, NOT Elbereth. Use stairs, checked route, conditional wands. Do not rely on an old engraving without current exact colon/read. D5 other stair not found."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Explore NW corridor from x27,8 and remaining branches; find descending stair and XL5, use verified Excalibur fountain procedure. Strong basic armor +3 sword; use lamp if dark, retain charges and identify healing/resistances.",
+  "next_action": "Investigate D5 other legitimate route(s) toward descending stair, especially east room door64,7 by regular open; avoid forced locked doors. Consider light and bounded searches/other legitimate progression options.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -654,6 +656,12 @@
       "observed_at": "2027-01-01T06:33:05.369Z",
       "turn": 2257,
       "summary": "06:30 UTC wake restored exact native save after all control, runtime and CI checks; launcher Ensslin nh367-hdf, version 3.6.7-1 splash, welcome back dwarven Valkyrie, D5 x27,8 T2257 HP43/43 Pw7/7 AC-1 XL4 $266. No new game."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T06:35:36.227Z",
+      "turn": 2282,
+      "summary": "Recovery from rejected second kick at distinct D5 SW door, actual same T2282, HP43/43, no loss, exact control/runtime/CI verified. No retry. Continue elsewhere."
     }
   ],
   "model_metadata": {
