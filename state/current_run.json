@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3466,
+  "sequence": 3467,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T05:32:30.888Z",
-  "checkpointed_at": "2027-01-01T05:32:30.888Z",
-  "base_revision": "7d31452f8b62201b11f009229866f3d461aa5f67",
+  "observed_at": "2027-01-01T05:35:17.333Z",
+  "checkpointed_at": "2027-01-01T05:35:17.333Z",
+  "base_revision": "9ff08e82f0aed4b60f852a5ebf73b6e5b04d9410",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 3,
+    "dungeon_level": 4,
     "max_dungeon_level": 5,
-    "turn": 1543,
-    "x": 13,
-    "y": 6
+    "turn": 1609,
+    "x": 17,
+    "y": 11
   },
   "stats": {
     "hp": 37,
@@ -107,9 +107,9 @@
       "letter": "l",
       "identity": "dagger",
       "buc": "unknown",
-      "quantity": 1,
+      "quantity": 2,
       "wear": "carried",
-      "notes": "Hobbit loot T552; not BUC tested."
+      "notes": "Hobbit loot T552; not BUC tested. T1555 picked dagger thrown by hostile hobbit (l), threw one T1556 killed hobbit, retrieved T1562; two expected by pickup/throw accounting, verify exact i."
     },
     {
       "letter": "m",
@@ -142,6 +142,14 @@
       "buc": "unknown",
       "wear": "carried",
       "notes": "Falling rock trap44,13 produced rock, picked T1238; **b now rock, old b dagger remains D5**."
+    },
+    {
+      "letter": "d",
+      "identity": "yellowish brown gems",
+      "quantity": 2,
+      "buc": "unknown",
+      "wear": "carried",
+      "notes": "Hobbit loot T1562. **d reassigned to gems, no longer food**."
     }
   ],
   "identified_items": [
@@ -182,7 +190,7 @@
     "Native up D5 x40,y11 exact colon; rothe speed9, avoid melee/group; stairs retreat before enemy adjacent; pet assist and safe ranged attacks, slow monster if reliable line. Permanent Elbereth on D2 x35,3. Native save confirmed current T1032."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Seek legitimate progress through a different route, no repeated kick or indirect workaround at locked D3 door. Given D5 grave potential and improved HP, cautiously prepare D5 entry with escape/Elbereth and nymph avoidance; if safer key or gear appears, exploit it.",
+  "next_action": "D4 known route to native down35,15, confirm full HP and inventory; D5 arrival observe immediately. If nymph adjacent and unsafe, retreat before attack; if room permits, establish exact permanent Elbereth with known digging wand (only if remaining charge and safe timing), use pet/ranged as appropriate. Confirm rothe and potential bones gear before exposure.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -334,6 +342,12 @@
       "observed_at": "2027-01-01T05:32:30.888Z",
       "turn": 1543,
       "summary": "05:30Z same Ensslin EU original launcher Resume [nh367-hdf] verified; native restore exact D3 (13,6) T1543, HP37/37 Pw5/5 AC5 XL3, $103 normal, no visible hostile. No game turn."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T05:35:17.333Z",
+      "turn": 1609,
+      "summary": "T1543–1609 D3 known route, no force at locked door. Hostile hobbit farlook at30,8 T1553, threw dagger missed T1554, picked it T1555 and ranged one-hit killed T1556; recovered l dagger and two yellowish brown gems d at28,8 T1562, corpse not picked. +2 dagger stack inferred (i verify), $103 HP37 full. D3 native down64,12 exact colon T1608, descended D4 T1609 x17,11 native up, no visible hostile. Source 3.6.7 water nymph speed12 AC9 MR20 AD_SITM/AD_SEDU, zero physical damage but gear theft; onscary excludes specific types, nymph/rothe affected by exact completed Elbereth in D5; steal.c prioritizes worn armor/accessories (weight5), serious shield theft hazard. Need cautious D5 return and stair escape, durable engraving if safe, no attack on Elbereth. No native save."
     }
   ],
   "model_metadata": {
