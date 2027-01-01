@@ -1,0 +1,1443 @@
+{
+  "version": "NetHack-3.6.7_Released",
+  "source": "https://github.com/NetHack/NetHack/blob/NetHack-3.6.7_Released/src/monst.c",
+  "description": "Base monster definitions from public source; attack dice are innate values, not total damage bounds. Do not infer hidden equipment, current speed, HP or status.",
+  "monsters": [
+    {
+      "name": "mumak",
+      "level": 5,
+      "speed": 9,
+      "ac": 0,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_BUTT",
+          "effect": "AD_PHYS",
+          "dice": 4,
+          "sides": 12
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 695
+    },
+    {
+      "name": "gargoyle",
+      "level": 6,
+      "speed": 10,
+      "ac": -4,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 6
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 6
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 401
+    },
+    {
+      "name": "rabid rat",
+      "level": 2,
+      "speed": 12,
+      "ac": 6,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_DRCO",
+          "dice": 2,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 746
+    },
+    {
+      "name": "umber hulk",
+      "level": 9,
+      "speed": 6,
+      "ac": 2,
+      "mr": 25,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 4
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 4
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 5
+        },
+        {
+          "method": "AT_GAZE",
+          "effect": "AD_CONF",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1836
+    },
+    {
+      "name": "red naga",
+      "level": 6,
+      "speed": 12,
+      "ac": 4,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 4
+        },
+        {
+          "method": "AT_BREA",
+          "effect": "AD_FIRE",
+          "dice": 2,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 1632
+    },
+    {
+      "name": "water troll",
+      "level": 11,
+      "speed": 14,
+      "ac": 4,
+      "mr": 40,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 8
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 8
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 1819
+    },
+    {
+      "name": "soldier ant",
+      "level": 3,
+      "speed": 18,
+      "ac": 3,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 4
+        },
+        {
+          "method": "AT_STNG",
+          "effect": "AD_DRST",
+          "dice": 3,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 120
+    },
+    {
+      "name": "rope golem",
+      "level": 4,
+      "speed": 9,
+      "ac": 8,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_HUGS",
+          "effect": "AD_PHYS",
+          "dice": 6,
+          "sides": 1
+        }
+      ],
+      "sourceLine": 2054
+    },
+    {
+      "name": "killer bee",
+      "level": 1,
+      "speed": 18,
+      "ac": -1,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_STNG",
+          "effect": "AD_DRST",
+          "dice": 1,
+          "sides": 3
+        }
+      ],
+      "sourceLine": 114
+    },
+    {
+      "name": "lynx",
+      "level": 5,
+      "speed": 15,
+      "ac": 6,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 10
+        }
+      ],
+      "sourceLine": 367
+    },
+    {
+      "name": "Green-elf",
+      "level": 5,
+      "speed": 12,
+      "ac": 10,
+      "mr": 10,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 2155
+    },
+    {
+      "name": "quasit",
+      "level": 3,
+      "speed": 15,
+      "ac": 2,
+      "mr": 20,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_DRDX",
+          "dice": 1,
+          "sides": 2
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_DRDX",
+          "dice": 1,
+          "sides": 2
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 493
+    },
+    {
+      "name": "rust monster",
+      "level": 5,
+      "speed": 18,
+      "ac": 2,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_RUST",
+          "dice": 0,
+          "sides": 0
+        },
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_RUST",
+          "dice": 0,
+          "sides": 0
+        },
+        {
+          "method": "AT_NONE",
+          "effect": "AD_RUST",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1736
+    },
+    {
+      "name": "mind flayer",
+      "level": 9,
+      "speed": 12,
+      "ac": 5,
+      "mr": 90,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_TENT",
+          "effect": "AD_DRIN",
+          "dice": 2,
+          "sides": 1
+        },
+        {
+          "method": "AT_TENT",
+          "effect": "AD_DRIN",
+          "dice": 2,
+          "sides": 1
+        },
+        {
+          "method": "AT_TENT",
+          "effect": "AD_DRIN",
+          "dice": 2,
+          "sides": 1
+        }
+      ],
+      "sourceLine": 449
+    },
+    {
+      "name": "master mind flayer",
+      "level": 13,
+      "speed": 12,
+      "ac": 0,
+      "mr": 90,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 8
+        },
+        {
+          "method": "AT_TENT",
+          "effect": "AD_DRIN",
+          "dice": 2,
+          "sides": 1
+        },
+        {
+          "method": "AT_TENT",
+          "effect": "AD_DRIN",
+          "dice": 2,
+          "sides": 1
+        },
+        {
+          "method": "AT_TENT",
+          "effect": "AD_DRIN",
+          "dice": 2,
+          "sides": 1
+        },
+        {
+          "method": "AT_TENT",
+          "effect": "AD_DRIN",
+          "dice": 2,
+          "sides": 1
+        },
+        {
+          "method": "AT_TENT",
+          "effect": "AD_DRIN",
+          "dice": 2,
+          "sides": 1
+        }
+      ],
+      "sourceLine": 457
+    },
+    {
+      "name": "frost giant",
+      "level": 10,
+      "speed": 12,
+      "ac": 3,
+      "mr": 10,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 12
+        }
+      ],
+      "sourceLine": 1421
+    },
+    {
+      "name": "shopkeeper",
+      "level": 12,
+      "speed": 18,
+      "ac": 0,
+      "mr": 50,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 4,
+          "sides": 4
+        },
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 4,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 2189
+    },
+    {
+      "name": "Demogorgon",
+      "level": 106,
+      "speed": 15,
+      "ac": -8,
+      "mr": 95,
+      "attacks": [
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 8,
+          "sides": 6
+        },
+        {
+          "method": "AT_STNG",
+          "effect": "AD_DRLI",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_DISE",
+          "dice": 1,
+          "sides": 6
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_DISE",
+          "dice": 1,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2554
+    },
+    {
+      "name": "Orcus",
+      "level": 66,
+      "speed": 9,
+      "ac": -6,
+      "mr": 85,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 6
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 4
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 4
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 8,
+          "sides": 6
+        },
+        {
+          "method": "AT_STNG",
+          "effect": "AD_DRST",
+          "dice": 2,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 2504
+    },
+    {
+      "name": "Medusa",
+      "level": 20,
+      "speed": 12,
+      "ac": 2,
+      "mr": 50,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 4
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 8
+        },
+        {
+          "method": "AT_GAZE",
+          "effect": "AD_STON",
+          "dice": 0,
+          "sides": 0
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_DRST",
+          "dice": 1,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2294
+    },
+    {
+      "name": "leather golem",
+      "level": 6,
+      "speed": 6,
+      "ac": 6,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 6
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2066
+    },
+    {
+      "name": "giant ant",
+      "level": 2,
+      "speed": 18,
+      "ac": 3,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 108
+    },
+    {
+      "name": "floating eye",
+      "level": 2,
+      "speed": 1,
+      "ac": 9,
+      "mr": 10,
+      "attacks": [
+        {
+          "method": "AT_NONE",
+          "effect": "AD_PLYS",
+          "dice": 0,
+          "sides": 70
+        }
+      ],
+      "sourceLine": 308
+    },
+    {
+      "name": "cockatrice",
+      "level": 5,
+      "speed": 6,
+      "ac": 6,
+      "mr": 30,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_STON",
+          "dice": 0,
+          "sides": 0
+        },
+        {
+          "method": "AT_NONE",
+          "effect": "AD_STON",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 181
+    },
+    {
+      "name": "green slime",
+      "level": 6,
+      "speed": 6,
+      "ac": 6,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_SLIM",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_NONE",
+          "effect": "AD_SLIM",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1705
+    },
+    {
+      "name": "minotaur",
+      "level": 15,
+      "speed": 15,
+      "ac": 6,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 10
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 10
+        },
+        {
+          "method": "AT_BUTT",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 8
+        }
+      ],
+      "sourceLine": 1450
+    },
+    {
+      "name": "lich",
+      "level": 11,
+      "speed": 6,
+      "ac": 0,
+      "mr": 30,
+      "attacks": [
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_COLD",
+          "dice": 1,
+          "sides": 10
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1514
+    },
+    {
+      "name": "master lich",
+      "level": 17,
+      "speed": 9,
+      "ac": -4,
+      "mr": 90,
+      "attacks": [
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_COLD",
+          "dice": 3,
+          "sides": 6
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1527
+    },
+    {
+      "name": "arch-lich",
+      "level": 25,
+      "speed": 9,
+      "ac": -6,
+      "mr": 90,
+      "attacks": [
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_COLD",
+          "dice": 5,
+          "sides": 6
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1536
+    },
+    {
+      "name": "water nymph",
+      "level": 3,
+      "speed": 12,
+      "ac": 9,
+      "mr": 20,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_SITM",
+          "dice": 0,
+          "sides": 0
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_SEDU",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 599
+    },
+    {
+      "name": "werewolf",
+      "level": 5,
+      "speed": 12,
+      "ac": 4,
+      "mr": 20,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_WERE",
+          "dice": 2,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 252
+    },
+    {
+      "name": "homunculus",
+      "level": 2,
+      "speed": 12,
+      "ac": 6,
+      "mr": 10,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_SLEE",
+          "dice": 1,
+          "sides": 3
+        }
+      ],
+      "sourceLine": 475
+    },
+    {
+      "name": "cave spider",
+      "level": 1,
+      "speed": 12,
+      "ac": 3,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 2
+        }
+      ],
+      "sourceLine": 776
+    },
+    {
+      "name": "violet fungus",
+      "level": 3,
+      "speed": 1,
+      "ac": 7,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_STCK",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1338
+    },
+    {
+      "name": "kobold",
+      "level": 0,
+      "speed": 6,
+      "ac": 10,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 532
+    },
+    {
+      "name": "orc shaman",
+      "level": 3,
+      "speed": 9,
+      "ac": 5,
+      "mr": 10,
+      "attacks": [
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 650
+    },
+    {
+      "name": "gelatinous cube",
+      "level": 6,
+      "speed": 6,
+      "ac": 8,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_TUCH",
+          "effect": "AD_PLYS",
+          "dice": 2,
+          "sides": 4
+        },
+        {
+          "method": "AT_NONE",
+          "effect": "AD_PLYS",
+          "dice": 1,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 161
+    },
+    {
+      "name": "Wizard of Yendor",
+      "level": 30,
+      "speed": 12,
+      "ac": -8,
+      "mr": 100,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_SAMU",
+          "dice": 2,
+          "sides": 12
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 2303
+    },
+    {
+      "name": "Yeenoghu",
+      "level": 56,
+      "speed": 18,
+      "ac": -5,
+      "mr": 80,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 6
+        },
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_CONF",
+          "dice": 2,
+          "sides": 8
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PLYS",
+          "dice": 1,
+          "sides": 6
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_MAGM",
+          "dice": 2,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2494
+    },
+    {
+      "name": "Juiblex",
+      "level": 50,
+      "speed": 3,
+      "ac": -7,
+      "mr": 65,
+      "attacks": [
+        {
+          "method": "AT_ENGL",
+          "effect": "AD_DISE",
+          "dice": 4,
+          "sides": 10
+        },
+        {
+          "method": "AT_SPIT",
+          "effect": "AD_ACID",
+          "dice": 3,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2483
+    },
+    {
+      "name": "Baalzebub",
+      "level": 89,
+      "speed": 9,
+      "ac": -5,
+      "mr": 85,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_DRST",
+          "dice": 2,
+          "sides": 6
+        },
+        {
+          "method": "AT_GAZE",
+          "effect": "AD_STUN",
+          "dice": 2,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2534
+    },
+    {
+      "name": "Asmodeus",
+      "level": 105,
+      "speed": 12,
+      "ac": -7,
+      "mr": 90,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 4,
+          "sides": 4
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_COLD",
+          "dice": 6,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2544
+    },
+    {
+      "name": "Geryon",
+      "level": 72,
+      "speed": 3,
+      "ac": -3,
+      "mr": 75,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 6
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 6
+        },
+        {
+          "method": "AT_STNG",
+          "effect": "AD_DRST",
+          "dice": 2,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 2516
+    },
+    {
+      "name": "Dispater",
+      "level": 78,
+      "speed": 15,
+      "ac": -2,
+      "mr": 80,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 4,
+          "sides": 6
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 6,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2525
+    },
+    {
+      "name": "fire ant",
+      "level": 3,
+      "speed": 18,
+      "ac": 3,
+      "mr": 10,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 4
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_FIRE",
+          "dice": 2,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 126
+    },
+    {
+      "name": "shocking sphere",
+      "level": 6,
+      "speed": 13,
+      "ac": 4,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_EXPL",
+          "effect": "AD_ELEC",
+          "dice": 4,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 329
+    },
+    {
+      "name": "yellow light",
+      "level": 3,
+      "speed": 15,
+      "ac": 0,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_EXPL",
+          "effect": "AD_BLND",
+          "dice": 10,
+          "sides": 20
+        }
+      ],
+      "sourceLine": 956
+    },
+    {
+      "name": "rock mole",
+      "level": 3,
+      "speed": 3,
+      "ac": 0,
+      "mr": 20,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 758
+    },
+    {
+      "name": "xorn",
+      "level": 8,
+      "speed": 9,
+      "ac": -2,
+      "mr": 20,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 4,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 1912
+    },
+    {
+      "name": "white unicorn",
+      "level": 4,
+      "speed": 24,
+      "ac": 2,
+      "mr": 70,
+      "attacks": [
+        {
+          "method": "AT_BUTT",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 12
+        },
+        {
+          "method": "AT_KICK",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 827
+    },
+    {
+      "name": "long worm",
+      "level": 9,
+      "speed": 3,
+      "ac": 5,
+      "mr": 10,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 925
+    },
+    {
+      "name": "vampire lord",
+      "level": 12,
+      "speed": 14,
+      "ac": 0,
+      "mr": 50,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 8
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_DRLI",
+          "dice": 1,
+          "sides": 8
+        }
+      ],
+      "sourceLine": 1854
+    },
+    {
+      "name": "disenchanter",
+      "level": 12,
+      "speed": 12,
+      "ac": -10,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_ENCH",
+          "dice": 4,
+          "sides": 4
+        },
+        {
+          "method": "AT_NONE",
+          "effect": "AD_ENCH",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1742
+    },
+    {
+      "name": "black dragon",
+      "level": 15,
+      "speed": 9,
+      "ac": -1,
+      "mr": 20,
+      "attacks": [
+        {
+          "method": "AT_BREA",
+          "effect": "AD_DISN",
+          "dice": 1,
+          "sides": 255
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 8
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 1219
+    },
+    {
+      "name": "black pudding",
+      "level": 10,
+      "speed": 6,
+      "ac": 6,
+      "mr": 0,
+      "attacks": [
+        {
+          "method": "AT_BITE",
+          "effect": "AD_CORR",
+          "dice": 3,
+          "sides": 8
+        },
+        {
+          "method": "AT_NONE",
+          "effect": "AD_CORR",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1714
+    },
+    {
+      "name": "red dragon",
+      "level": 15,
+      "speed": 9,
+      "ac": -1,
+      "mr": 20,
+      "attacks": [
+        {
+          "method": "AT_BREA",
+          "effect": "AD_FIRE",
+          "dice": 6,
+          "sides": 6
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 3,
+          "sides": 8
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 4
+        }
+      ],
+      "sourceLine": 1191
+    },
+    {
+      "name": "titan",
+      "level": 16,
+      "speed": 18,
+      "ac": -3,
+      "mr": 70,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 2,
+          "sides": 8
+        },
+        {
+          "method": "AT_MAGC",
+          "effect": "AD_SPEL",
+          "dice": 0,
+          "sides": 0
+        }
+      ],
+      "sourceLine": 1443
+    },
+    {
+      "name": "water demon",
+      "level": 8,
+      "speed": 12,
+      "ac": -4,
+      "mr": 30,
+      "attacks": [
+        {
+          "method": "AT_WEAP",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_SSEX",
+          "dice": 0,
+          "sides": 0
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 1,
+          "sides": 3
+        },
+        {
+          "method": "AT_BITE",
+          "effect": "AD_DRLI",
+          "dice": 2,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 2358
+    },
+    {
+      "name": "water elemental",
+      "level": 8,
+      "speed": 6,
+      "ac": 2,
+      "mr": 30,
+      "attacks": [
+        {
+          "method": "AT_CLAW",
+          "effect": "AD_PHYS",
+          "dice": 5,
+          "sides": 6
+        }
+      ],
+      "sourceLine": 1287
+    }
+  ]
+}
