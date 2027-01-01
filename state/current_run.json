@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3455,
+  "sequence": 3456,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T04:57:02.926Z",
-  "checkpointed_at": "2027-01-01T04:57:02.926Z",
-  "base_revision": "4549a871cffe4745f858ea79aa6cfa5de2703f37",
+  "observed_at": "2027-01-01T05:02:08.847Z",
+  "checkpointed_at": "2027-01-01T05:02:08.847Z",
+  "base_revision": "5cbb93175ae6d3ab8b46965709e3f2a0d3af1da4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -229,7 +229,7 @@
     "Native up D5 x40,y11 exact colon; rothe speed9, avoid melee/group; stairs retreat before enemy adjacent; pet assist and safe ranged attacks, slow monster if reliable line. Permanent Elbereth on D2 x35,3. Native save confirmed current T1032."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Next wake verify controls/CI/identity, restore exact T1032 D5 up40,11 and rothe at30,12. Do not enter voluntary melee; observe possible extra rothes, use one-at-time ranged attacks with clear line, keep stair retreat, let pet help. Source-verified damage max14 per sequence. Seek body armor and XL3 before deeper progression.",
+  "next_action": "Ranged/pet-controlled rothe encounter, avoid melee and potential group. Keep confirmed upstairs at current tile40,11 available; source speed9/max14 per sequence. Do not descend deeper before acquiring capabilities.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -315,6 +315,12 @@
       "observed_at": "2027-01-01T04:57:02.926Z",
       "turn": 1032,
       "summary": "Farlook exact rothe at30,12, D5 arrival up40,11 confirmed colon, pet41,11. Source 3.6.7 monst.c confirms speed9 AC7 XL2 G_SGROUP and attacks 1d3+1d3+1d8, significant danger at HP26 AC5; avoid direct melee/group, use ranged and retreat. No further game turn. Native S then verified 'Really save? [yn]' y; original Hardfought EU returns logged-in Ensslin launcher with r) Resume last save [nh367-hdf]. No action after saving."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T05:02:08.847Z",
+      "turn": 1032,
+      "summary": "05:00Z original EU tab same account Ensslin, Resume last save [nh367-hdf] shown; restored exact previous D5 (40,11) T1032, HP26/26 Pw4/4 AC5 XL2, identical attributes $21, tame dog41,11, rothe30,12. No game turn."
     }
   ],
   "model_metadata": {
