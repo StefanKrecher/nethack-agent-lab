@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3498,
+  "sequence": 3499,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T07:29:27.909Z",
-  "checkpointed_at": "2027-01-01T07:29:27.909Z",
-  "base_revision": "21622dd74db3b2b3fc99d7e8f8b4dd2cd55a8b58",
+  "observed_at": "2027-01-01T07:34:00.218Z",
+  "checkpointed_at": "2027-01-01T07:34:00.218Z",
+  "base_revision": "ddb874d09224da584464f5383dde46df2aa569a4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 5,
+    "dungeon_level": 4,
     "max_dungeon_level": 6,
-    "turn": 2992,
-    "x": 5,
-    "y": 4
+    "turn": 3074,
+    "x": 35,
+    "y": 15
   },
   "stats": {
     "hp": 53,
@@ -41,7 +41,7 @@
     "intelligence": 8,
     "wisdom": 8,
     "charisma": 7,
-    "experience_points": 171
+    "experience_points": null
   },
   "confirmed_protections": [
     "Starting +3 shield, AC6, +1 long sword; inherent cold resistance and stealth per verified source. No further observed protections.",
@@ -105,9 +105,9 @@
       "letter": "m",
       "identity": "food ration",
       "buc": "uncursed",
-      "quantity": 2,
+      "quantity": 1,
       "wear": "carried",
-      "notes": "Hobbit loot T552; separate from two starter rations. Two further rations at D4 (7,12) T948; exact i T958 totals m3, d1 UC. Two from bones T1713; possible curse/rotten. Confirmed via chaotic altar T1745, inventory T1746. T2327 ate one, normal hunger; T2332 deposited two, 2 carried."
+      "notes": "Hobbit loot T552; separate from two starter rations. Two further rations at D4 (7,12) T948; exact i T958 totals m3, d1 UC. Two from bones T1713; possible curse/rotten. Confirmed via chaotic altar T1745, inventory T1746. T2327 ate one, normal hunger; T2332 deposited two, 2 carried. T3020 dropped one UC ration at D5 stash x21,9 after acquiring v to preserve narrow diagonal mobility; 1 carried + lembas."
     },
     {
       "letter": "d",
@@ -276,6 +276,22 @@
       "buc": "blessed",
       "wear": "carried",
       "notes": "D6 orc shaman loot x4,12 T2555, BUC/identity unknown; no blind reading. T2821–22 verified at chaotic altar, exact i."
+    },
+    {
+      "letter": "v",
+      "identity": "purple-red potion",
+      "buc": "uncursed",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "Recovered known UC potion from D5 stash x21,9 T3019, identity unknown; price-identify at D3. No blind drink."
+    },
+    {
+      "letter": "b",
+      "identity": "tripe ration",
+      "buc": "cursed",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "T3056 precisely one from D5 chaotic altar. Source 3.6.7 dog.c dogfood returns DOGFOOD for carnivores and tripe irrespective BUC; dogmove.c carrying DOGFOOD promotes follower approach. For lure, not hero food."
     }
   ],
   "identified_items": [
@@ -328,10 +344,11 @@
     "D6 T2749 reclaimed thrown dagger, T2751 dog ate rothe corpse. Yellow light identified T2759, avoided (no blindness). D6 native up57,5, exact colon T2769; dog adjacent T2770. Ascended T2771 D5 native down56,16 HP53/53 AC-1 XL5, dog present x55,18. D6 down31,8. Fountain goal reviewed 3.6.7_Released fountain.c: lawful XL>=5 single nonartifact longsword qualifies 1/6 Excalibur, fountain disappears, bless and rustproof. Alternate effects include curses/water damage, 2–6 speed15 water moccasins with poisonous attack, water demon and nymph, pools; first prepare egress and preferably poison resist. Engraving impossible on fountain itself (engrave.c). Source monst.c verified shrieker, cave spider and red mold not M1_POIS, convey MR_POISON; correct earlier false shrieker poisoning assumption. No blind dip.",
     "D5 T2791 encountered post163 ghost blocking x40,15 and Kontroller ghost adjacent, only 1 HP lost, regen T2793; avoided via eastern route x42,15→43,14→50,14→51,13→51,9→50,8→44,8→44,6→45,5→45,4→48,4 altar. Pet visible following. T2822 altar BUC p blessed DUAM XNAHT, o uncursed KERNOD WEL. Cursed floor items left. No poison resistance confirmed.",
     "D5 T2838 confirmed up40,11 and invalid engraving '[?|ereth'. Little dog visible east x56,8 T2865; not dead, no current sight. Ghosts repeatedly obstructed main corridor; three sequential misses against Kontroller T2870–72, stopped combat. #enhance T2872 long sword and dagger still Basic, no upgrades. Gecko killed ranged T2862 and dagger recovered. Yellow light exact identified T2873 but at speed15 caught hero T2875 and blinded; no HP injury. Moved along known west corridor x29,8→27,8→26,7→22,7; unknown unseen creature x21,7 encountered T2892, did NOT attack; withdrew to x24,7 and waited with direct per-action verification to T2906. Blind only, full HP, no further attack. Dog last known east D5. Source monst.c yellow light AD_BLND 10d20, no corpse; expect temporary blindness, no high-risk activity until vision returns.",
-    "T2961 vision returned after 86 turns; HP52/53. D5 x23,7 trapped between identified Floating Eye x22,7 and Kontroller ghost x24,7. No melee: two UC daggers hit T2963/64, orcish missed T2965, one UC gem killed T2966. T2970 ate fresh floating-eye corpse, exact 'You feel a strange mental acuity.' intrinsic TELEPATHY confirmed. T2971 reclaimed both daggers, orcish dagger, gem (same quantities). Unknown food ration left x22,7. Post163 ghost and Kontroller ghost slow 1HP touches, HP restored. Retreat x21,7→20,7→20,6→17,6→18,5→18,4→7,4→6,4→5,4. D5 NW fountain x4,3 immediately adjacent diagonally, actual fountain intact, room x2–5 y3–6, eastern exit6,4 and SE exit5,6. No visible immediate foe; ghosts distant, dog not in sight, last positively seen east x56,8 T2865. Native S/y T2992 direct launcher logged in Ensslin + Resume nh367-hdf."
+    "T2961 vision returned after 86 turns; HP52/53. D5 x23,7 trapped between identified Floating Eye x22,7 and Kontroller ghost x24,7. No melee: two UC daggers hit T2963/64, orcish missed T2965, one UC gem killed T2966. T2970 ate fresh floating-eye corpse, exact 'You feel a strange mental acuity.' intrinsic TELEPATHY confirmed. T2971 reclaimed both daggers, orcish dagger, gem (same quantities). Unknown food ration left x22,7. Post163 ghost and Kontroller ghost slow 1HP touches, HP restored. Retreat x21,7→20,7→20,6→17,6→18,5→18,4→7,4→6,4→5,4. D5 NW fountain x4,3 immediately adjacent diagonally, actual fountain intact, room x2–5 y3–6, eastern exit6,4 and SE exit5,6. No visible immediate foe; ghosts distant, dog not in sight, last positively seen east x56,8 T2865. Native S/y T2992 direct launcher logged in Ensslin + Resume nh367-hdf.",
+    "D5 T2992–3074: bypass fountain optional risk; southern loop x5,7→6,12→13,13→16,10. Dog exact local T3013, separated again chasing ghosts. Retrieved UC purple-red potion v from stash21,9 T3019, weight blocked diagonal; dropped one UC ration T3020, then passed x22,10. Brown mold killed at range T3030, no corpse; dagger reclaimed. D5 T3056 picked 1 cursed tripe from altar to lure dog per source. Recovered dog exact swap T3069, pet adjacent at39,10 on D5 native up40,11 T3073. Ascended T3074 to D4 x35,15 with dog x36,15, full HP, invalid old dust engraving '[lb?ret' not relied on."
   ],
   "known_risks": [
-    "D5 NW room x5,4 safe native save full HP53/53; fountain x4,3 adjacent, undipped. No poison resistance or proven healing/teleport, pet separated on D5 last seen far east. Source 3.6.7 dig.c digging down directly on fountain gushes/dries instead of providing hole; engrave.c unable to engrave fountain. Optional Excalibur dip gate must account for water moccasins (2–6 speed15 AD_DRST; on qualifying bite 1/240 instant death per landed hit before magic cancellation), water demon and nymph; prefer poison resistance/proven emergency escape or explicitly justified safe alternative. Do not rely on old invalid Elbereth. Two ghosts wallwalk speed3, AC-5, 1d1; avoid chasing or lengthy blocked-path fights."
+    "D4 native down35,15, arrival safe with pet adjacent; no poison resistance/confirmed healing, MR/reflection; D5 fountain intact and undipped. D5 stash x21,9 now 3 UC rations and known cursed items; v retrieved. Pet now local, b cursed tripe carried as verified lure; do not eat b. D5 ghosts remain and can wallwalk. Avoid D3 locked door13,13 and D5 locked door13,15."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -342,7 +359,7 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter."
   ],
   "objective": "Early-game stabilization: XL5 attained, intrinsic telepathy, +3 sword and AC-1. Acquire poison resistance and verified healing/escape, then deliberate Excalibur/Sokoban progression; preserve current character and pet.",
-  "next_action": "Recover pet and seek poison resistance or identify escape/healing; do not dip fountain until gate met. Verify live route and actual enemy responses.",
+  "next_action": "Follow known D4 route to native up17,11, bringing pet. D3 shop price identify p blessed DUAM XNAHT and v UC purple-red, then assess useful safe purchase/identification; D2 known safe poison-source mold possibility if available. Avoid pointless backtrack; choose next safe meaningful objective.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -686,6 +703,12 @@
       "observed_at": "2027-01-01T07:29:27.909Z",
       "turn": 2992,
       "summary": "Native resume same Ensslin account, nh367-hdf 3.6.7-1; displayed D5 x5,4 T2992 HP53/53 AC-1 XL5 $322 matching CP3497."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T07:34:00.218Z",
+      "turn": 3074,
+      "summary": "D5→D4 native ascent, pet observed adjacent upon arrival; D4 x35,15 HP53/53 AC-1 XL5 normal status. v UC purple-red and b cursed tripe added, 1 UC ration plus lembas carried."
     }
   ],
   "model_metadata": {
