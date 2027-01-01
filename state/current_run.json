@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3422,
+  "sequence": 3423,
   "run_id": "attempt-27",
   "status": "active",
-  "observed_at": "2027-01-01T01:42:05.582Z",
-  "checkpointed_at": "2027-01-01T01:42:05.582Z",
-  "base_revision": "943d7a9b22d2e6ad56f59119183ad7a8a6c9ba71",
+  "observed_at": "2027-01-01T01:44:41.884Z",
+  "checkpointed_at": "2027-01-01T01:44:41.884Z",
+  "base_revision": "f60051b17bce7a8dd02b543553c841ab21111cc5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 27,
     "max_dungeon_level": 27,
-    "turn": 22127,
-    "x": 32,
+    "turn": 22133,
+    "x": 28,
     "y": 18
   },
   "stats": {
-    "hp": 111,
+    "hp": 88,
     "hp_max": 111,
     "power": 22,
     "power_max": 22,
@@ -1134,10 +1134,10 @@
     {
       "letter": "G",
       "identity": "potion of healing",
-      "quantity": 2,
+      "quantity": 0,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D15 T18075 exact loot potion of healing from Mordor orc at65,6; T18076 lawful altar no flash, T18077 menu exact UC, recovered G T18078. Keep OPEN for emergency, source potion.c known UC 6d4 healing and cures blindness; use before critical HP. Not teleport/escape.; T18369 temporarily bagged against fire inventory destruction, T18380 exact G UC healing withdrawn before D19 arrival, open again.; T18466 temporarily packed to protect during box trap risk, exact T18477 recovered in original letter, open now.; T18908–10 retrieved reserve l from BoH, altar exactly UC, pickup merged into G; two UC heals now available."
+      "notes": "D15 T18075 exact loot potion of healing from Mordor orc at65,6; T18076 lawful altar no flash, T18077 menu exact UC, recovered G T18078. Keep OPEN for emergency, source potion.c known UC 6d4 healing and cures blindness; use before critical HP. Not teleport/escape.; T18369 temporarily bagged against fire inventory destruction, T18380 exact G UC healing withdrawn before D19 arrival, open again.; T18466 temporarily packed to protect during box trap risk, exact T18477 recovered in original letter, open now.; T18908–10 retrieved reserve l from BoH, altar exactly UC, pickup merged into G; two UC heals now available. T22132–33 both UC healing consumed after teleport from high-speed leocrotta: HP58→75→88; no spare G. Reserve k unknown BUC only, B royal jelly unknown BUC."
     },
     {
       "letter": "z",
@@ -1294,10 +1294,10 @@
     {
       "letter": "r",
       "identity": "scroll of teleportation",
-      "quantity": 2,
-      "buc": "unknown",
+      "quantity": 1,
+      "buc": "blessed",
       "wear": "carried",
-      "notes": "T19192 D9 x31,5 exact pickup menu s - a scroll of teleportation; T19193 exact r scroll of teleportation, accessible outside BoH. Identity confirmed actual name. BUC unknown; formal altar check required before routine planned escape. 3.6.7 read.c SCR_TELEPORTATION cursed/confused level-tele; ordinary uncertain destination/restriction, no-teleport levels block. Preserve for emergency, not test-read.; D4 T19414–21 isolated test: : no objects at52,5, drop sole r, dog normal step onto52,5, exact 'The dog picks up a scroll of teleportation' T19417. Source NetHack 3.6.7 dogmove.c dog_invent requires !obj->cursed for pickup: noncursed established (blessed vs UC remains unknown). Dog exact drop T19420 at53,7; recovered r T19421, accessible. No reading/consumption. This is a verified noncursed, conditional escape on teleport-enabled levels while not confused; destination control not established."
+      "notes": "T19192 D9 x31,5 exact pickup menu s - a scroll of teleportation; T19193 exact r scroll of teleportation, accessible outside BoH. Identity confirmed actual name. BUC unknown; formal altar check required before routine planned escape. 3.6.7 read.c SCR_TELEPORTATION cursed/confused level-tele; ordinary uncertain destination/restriction, no-teleport levels block. Preserve for emergency, not test-read.; D4 T19414–21 isolated test: : no objects at52,5, drop sole r, dog normal step onto52,5, exact 'The dog picks up a scroll of teleportation' T19417. Source NetHack 3.6.7 dogmove.c dog_invent requires !obj->cursed for pickup: noncursed established (blessed vs UC remains unknown). Dog exact drop T19420 at53,7; recovered r T19421, accessible. No reading/consumption. This is a verified noncursed, conditional escape on teleport-enabled levels while not confused; destination control not established. T22130–31 emergency use one exact r; prompt Do you wish to teleport? [yn] confirms blessed scroll via read.c (same stack), accepted y; teleported from32,18 to28,18 on D27. One remains. No controlled destination assumed."
     },
     {
       "letter": "s",
@@ -2077,7 +2077,8 @@
     "D27 is dark maze (floor corridors '.' not '#'); native up65,7, no down yet. T21943–22012 route eastern maze: hero64,7→64,3→61,3, teleport trap60,3 discovered and bypassed via60,4→60,5→61,5→62,5→62,4→63,3→64,3 then back64,4..6→65,7→66,7→66,8..13→68,13→68,14..17; arrow trap69,17 avoided (go68,16→69,15→72,15→72,13→74,13→74,15 water potion left,74,16→73,17→71,17; boulder70,17 and trap69,17 loop, avoid). Back to73,17→74,18→73,19→66,19→66,15→64,15→64,19; Xorn pursued through walls (exact source speed9 AC−2, 3×1d3+4d6 =33 max; no special), adjacent x63,18, controlled 3 Excalibur blows killed T22000 (+201XP), min100HP, no inventory/status change. Moved x63→62→61,y19 and controlled regeneration to110/111 T22011 then west60,19 T22012. No current status effects. Exact near threats: rock piercer57,15 (telepathy, avoid beneath), Xan58,15 (fast leg wound), chickatrice56,17 (previously two chickatrices54,6/9, avoid unknown contact and corpses, gloves u/Excalibur/lizard C), Green-elf last54,17 (exact farlook55,17 T22011, possible ranged). No adjacent hostiles. Current x60,y19 south safe corridor, north exit60,18 observed, known east retreat61→64 y19 then via64,18→64,15→66,15 then maze route above to native up. Continue north only with fresh threat assessment; avoid chickatrice unless controlled ranged/melee with weapon and gloves necessary; no unverified food/corpse. Native save confirmed same Ensslin launcher r [nh367-hdf] after dynamic AX ID read failure; controls/runtime/CI reverified. D28 likely Castle, not reached.",
     "D27 explored southern maze from (60,19) via (60,17),(58,17),(57,19),(52,19), bear trap (48,19) bypass via (48,18),(48,17); green-elf killed T22029 near (50,16), thrown knife l recovered. North route via (48,15),(48,13),(44,13),(44,11),(46,11),(46,9),(41,9),(40,8),(40,5),(42,5),(42,4),(41,3); wolf killed T22053. Northern corridor to (20,3) blocked by boulder (19,3) and invisible lieutenant (18,4); avoided. Via (24,3),(24,5),(22,6),(22,7),(24,7),(24,9),(26,9) to (26,8). Giant spider (28,9) and orcs behind walls; chickatrices avoided. No HP loss. Scroll of enchant armor at (26,8), not yet picked up. Prior execution ended abruptly but terminal recovered same character at T22080, HP111/111; no retries of unverified actions.",
     "D27 explored from (26,8) north (26,7), pushed boulder east one at a time to (33,7), boulder cannot move farther; deadend south (30,8),(30,9),(29,9). Giant spider pursued, exact farlook and single Excalibur kill at (30,8) T22089; poison resistance confirmed, 0 HP loss. Hill orcs killed at (32,8),(39,11),(41,13) with exact farlook and single sword hits T22091/T22098/T22103. Route (32,7),(32,8),(33,9) east to (38,9),(38,10),(39,11) east to (41,11), diagonal (42,12),(41,13). Energy vortex newly approached at (42,12) T22104; exact farlook, shock resistance verified, hit once then engulfed with mild tingle and no damage, continued one verified strike from inside and destroyed it T22106. 111/111 HP, Pw22/22. Unexplored path west from (41,13) to (40,13),(40,14) and south/west, orcs and unknown q below separated by terrain. Chickatrice on other side of wall near (42,9) avoid. T22080–81 picked b scroll of enchant armor with BUC unknown.",
-    "D27 route (41,13)→(40,14),(40,15),(41,15),(42,16),(41,17 rockfall trap): hard helmet mitigated; hill orc threw potion of paralysis, immobilized during T22109–13, min observed107/111, automatic recovery 'You can move again' T22113, immediate single Excalibur kill adjacent orc T22114. Avoid known rock trap (41,17) on future travel (rock may obscure ^); use (42,17)/(42,16) alternate if feasible. West (40,17),(39,17),(38,17),(38,18),(37,19),(36,19), additional hill orc killed T22117. Exact farlook yellow light at33,19 moved adjacent35,19; T22121–22 apply confirmed UC blindfold v before explosion (mondata.c resists_blnd, mhitu.c explmu AD_BLND), exact 'It explodes! You seem unaffected by it.' then removed by a/v and sight restored without damage. Wumpus (36,18), exact farlook speed3 3d6, killed 2 strikes T22123 XP13834. West (35,19),(34,19),(33,19), exact hill orc killed (32,18) T22126; now (32,18) T22127. Exact farlook leocrotta (30,18) speed18 3x2d6, behind wall31,18, unknown path north/west; orc (28,18) not individually identified. Hazard HIGH; no blind melee, use known ward/retreat and source-based tactical prep."
+    "D27 route (41,13)→(40,14),(40,15),(41,15),(42,16),(41,17 rockfall trap): hard helmet mitigated; hill orc threw potion of paralysis, immobilized during T22109–13, min observed107/111, automatic recovery 'You can move again' T22113, immediate single Excalibur kill adjacent orc T22114. Avoid known rock trap (41,17) on future travel (rock may obscure ^); use (42,17)/(42,16) alternate if feasible. West (40,17),(39,17),(38,17),(38,18),(37,19),(36,19), additional hill orc killed T22117. Exact farlook yellow light at33,19 moved adjacent35,19; T22121–22 apply confirmed UC blindfold v before explosion (mondata.c resists_blnd, mhitu.c explmu AD_BLND), exact 'It explodes! You seem unaffected by it.' then removed by a/v and sight restored without damage. Wumpus (36,18), exact farlook speed3 3d6, killed 2 strikes T22123 XP13834. West (35,19),(34,19),(33,19), exact hill orc killed (32,18) T22126; now (32,18) T22127. Exact farlook leocrotta (30,18) speed18 3x2d6, behind wall31,18, unknown path north/west; orc (28,18) not individually identified. Hazard HIGH; no blind melee, use known ward/retreat and source-based tactical prep.",
+    "D27 leocrotta at (30,18) approached via (31,17), T22128 tried dust Elbereth but exact ':' read misspelled Elberetr despite typed correct. Took 10 HP, attacked twice with Excalibur, leocrotta acted twice per player move, HP101→87→56. G8 emergency at56/111; read confirmed teleportation r, blessed optional prompt yes, verified same-level teleport to (28,18), HP58. Two UC healing G used T22132–33 to HP88; no new wounds. Actual original hero green cursor verified (28,18); walls at29,17/18 block direct reach from leocrotta now (30,18), hill orc at30,17, orcs further east. Avoid leocrotta; don't assume that wounded monster remains low HP. Native down not found."
   ],
   "known_risks": [
     "Low HP18/AC6. Pet and single isolated low-threat foes; no optional melee with poison/disable opponents. No stairs up yet, do not ascend D1. No MR/reflection, instant death from intelligent hostile wand possible even full HP. Attempt26 report confirms exact Elbereth and scared giant DO NOT provide ray protection. Do not stay in exposed line or wait at breakable door with adjacent armed humanoid, especially while mobility reduced. Acquire MR/reflection proactively before optional late-midgame threat; readiness not depth. No random item use without G4.",
@@ -2230,7 +2231,8 @@
     "M6 native up12,14 now directly observed H15,14 T19478 (identity not rechecked due immediate retreat, previous exact minotaur same vicinity). G3/G8 blocked, one bounded probe done, no repeated descent until material improvement. Lich unverified, no MR. Two f present, one recovered exact tame kitten on M5. Do not send pets at H or deliberately enter melee.",
     "D22 lantern exhausted T20838, dark unexplored; b2 light scrolls BUC unknown (may darken if cursed), safe controlled reading or BUC test when useful. Two old carrots rotten; first unconscious for several turns despite safe room, afterward normal from cookie; plan sustainable nutrition not repeated stale food. Current e MR confirmed, AC -4 replaces old MC3 cloak i packed; verify item change not inferred formal ID. D22 nearby i exact peaceful tengu earlier, no hostile at T20840. No blind future melee in dark.",
     "D22 hive actual >39 bees, one exact killer and M distant unverified; room full of % possible royal jelly. G2 fail direct entry; withdrew safely, pet followed, door33,4 closed+key locked T20886, group trapped east. D22 alternatives south door15,19 opens hidden one-tile15,20, 5 search no route; west11,17 6 search no route; north12,9 connects via north room x11–17,y5–7 to x18,7 previous corridor. Need investigate first NW room or other possible route; if hive route necessary/food needed, only single-file controlled fight at locked door33,4; no entering swarm. Intrinsic PR and full103 HP but queen speed24 1d8, killer speed18 1d3; healing, teleport and digging conditional. Food now constrained due repeated rotten; prayer T20923–26 exact well-pleased but DID NOT fix mild Hungry, no repeat until cooldown confirmed. Spare c eaten, keep C UC for stoning. Sustainable food priority.",
-    "D22 hive actual cleared: 38 killer bees + queen in whole engagement (XP increments 26 each/queen224), wererat human killed +15, giant mummy +154, homunculus +16. Full health at native save. Queen speed24 poison1d8, PR mitigated; one HP lost then recovered. Giant mummy camera blinded but still hit twice8HP; withdrew, one melee hit and second kill no further damage. Do not assume blind causes flee. Sleep resistance vs homunculus. MR e conserved; hunger resolved with w royal jelly, B4 D1 ration fresh reserve, avoid stale carrots except emergency. D22 prayer last T20923–26, well pleased but minor trouble not fixed; no retry without verified cooldown."
+    "D22 hive actual cleared: 38 killer bees + queen in whole engagement (XP increments 26 each/queen224), wererat human killed +15, giant mummy +154, homunculus +16. Full health at native save. Queen speed24 poison1d8, PR mitigated; one HP lost then recovered. Giant mummy camera blinded but still hit twice8HP; withdrew, one melee hit and second kill no further damage. Do not assume blind causes flee. Sleep resistance vs homunculus. MR e conserved; hunger resolved with w royal jelly, B4 D1 ration fresh reserve, avoid stale carrots except emergency. D22 prayer last T20923–26, well pleased but minor trouble not fixed; no retry without verified cooldown.",
+    "Leocrotta D27, speed18 3×2d6, actual double attacks in consecutive player turns (up to 6 attacks) at player intrinsic speed. Dust Elbereth misspelling demonstrated; do not rely on unverified ward. At 88/111 and only 1 teleport, avoid all approaches. Potion-paralysis risk and armor AC-4 gap."
   ],
   "escape_options": [
     "D4 up3,10 via13,10 hidden passage, ordinary D5 down53,5, Mines down20,13. Verified safe Mines route: D4 x20,13 -> Mines D5 up26,16 via33,16→34,15→34,14→33,13→native down32,12 -> Mines D6 native up12,14. Avoid D5 trapdoor38,16/17, D6 teleport9,11 (bypass8,11→9,12), bear25,10, rust23,13. D6 down76,2 unused. No independent escape or pet; conditional prayer and fresh exact Elbereth.",
@@ -2261,15 +2263,9 @@
     }
   ],
   "objective": "Prepare for Castle and wishing, then quest/endgame preparation; survival first.",
-  "next_action": "G2/G6/G8: do not advance blindly toward speed18 leocrotta. Current full 111/111, verified retreat via (33,19) east to (37,19),(38,18),(38,17),(40,17), avoid rockfall at41,17, or alternative routes. Verify current threats and Elbereth mechanics, use safe ward/ranged control or alternate route; only enter melee when justified. Find D27 native down. Free action capability gap highlighted by paralysis; consider acquisition.",
+  "next_action": "G8 survival: no pursuit of leocrotta. Move away along explored immediate floor (28,17 or28,19) only after checking hostile routes; restore HP via safe time or known sources, avoid optional combat until healthy. One blessed teleport r remains; no G healing, k unknown BUC and royal jelly B unknown. Need armor/free action/independent escape before Castle, no descent unless gate satisfied.",
   "pending_prompt": null,
   "evidence": [
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T19:18:14.301Z",
-      "turn": 19935,
-      "summary": "Court entrance opened without injury; locked door safely unlocked with UC s wand. One hobgoblin isolated and killed outside court. Dog alive but hit by dagger, actual HP unknown. Ward faded; B dart not carried. Full103 XP8597."
-    },
     {
       "kind": "direct_terminal_observation",
       "observed_at": "2026-12-31T19:21:56.131Z",
@@ -2749,6 +2745,12 @@
       "observed_at": "2027-01-01T01:42:05.582Z",
       "turn": 22127,
       "summary": "G8 rockfall/paralysis automatic turns monitored, no commands while incapacitated; recovered and full health. G2/4 yellow light neutralized by UC blindfold, source-confirmed blindness protection, sight restored before exact wumpus melee. Leocrotta exact farlook (30,18), high speed and three attacks, stop before approach. D27 (32,18) HP111/111 Pw22/22 AC-4 XL11 XP13849, normal."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T01:44:41.884Z",
+      "turn": 22133,
+      "summary": "Critical threat resolved: exact input Elbereth produced actual Elberetr, HP101 then two Excalibur attacks and double enemy action rounds lost 45 HP. Teleport r from56 HP, confirmed y and new position (28,18) HP58; both UC G drained to HP88, Pw22/22 XP13849. No lethal or irreversible status; leocrotta remains alive separated by wall. G2/G8 lesson: speed mismatch substantially worse than assumed, retreat much earlier; verified durable ward or confirmed escape before high-speed exposure."
     }
   ],
   "model_metadata": {
