@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3477,
+  "sequence": 3478,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T06:15:15.410Z",
-  "checkpointed_at": "2027-01-01T06:15:15.410Z",
-  "base_revision": "1a56a51fcc2e4bd8769a0ca26a2dde43ece57b75",
+  "observed_at": "2027-01-01T06:16:42.686Z",
+  "checkpointed_at": "2027-01-01T06:16:42.686Z",
+  "base_revision": "1732d80711f7727b3296e483e0b4aab80c5966e0",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,14 +18,14 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 3,
     "max_dungeon_level": 5,
-    "turn": 2049,
-    "x": 35,
-    "y": 15
+    "turn": 2084,
+    "x": 64,
+    "y": 12
   },
   "stats": {
-    "hp": 40,
+    "hp": 43,
     "hp_max": 43,
     "power": 7,
     "power_max": 7,
@@ -405,7 +405,8 @@
     "D5 south room exit37,14→37,15→42,15→43,14→51,14→51,13→51,8 connects altar route; boulder53,14 not moved. East corridor51,8→56,8; boulder57,8 push twice then x58,8→59,9→67,9 into east room x65–72,y7–10. Second bones grave67,8 Kontroller killed by rothe, many items. Loot T1953–56 include 2 studded armors, 4 scrolls, 7 potions including clear water, 2 rings, 4 wands, lamp, 2 daggers + orc dagger, gem and136 gold; no burden. q previously cursed ring mail dropped T1954 at67,8; another ring mail, helms, axe, sword, sling, darts, rations remain. E room west gate64,9, NW closed door64,7. Ghost Kontroller attacks 1HP; dog x68,8. No down stairs found yet.",
     "D5 altar48,4 T1980 BUC both studded armors cursed; left one (previous s, actual selected O) and 2 cursed daggers +2 cursed orc daggers on altar, plus old cursed food. Returned one cursed studded O and w blessed GARVEN DEH, u cursed same label, other items verified BUC as inventory. No burden. Large kobold killed ranged at T1970 on row8 x47, projectile and corpse there (do not eat poisonous corpse). Dog last x53,8 T1973 and noise; pet local prior.",
     "D5 loot x36,13 T1999 exact iron shoes, dagger, wand of digging and 16 gold; obtained T2000; dagger P cursed left altar, shoes Q UC worn and R UC wand kept. D5 up40,11 engraving further eroded exact '[?|ereth' T2004. T1983 Elbereth dust at49,5 converted by J to random engraving, NOT protective.",
-    "T2039 D5 hobgoblin wielded cursed lance, killed with one +1 sword attack, XL4 43HP/7Pw; corpse and cursed lance x43,8 left. Jackal attacked at D5 native stair T2045, killed T2048 after 2 misses, HP40/43, corpse x39,10. T2049 ascended to D4 (35,15) native down, exact dust Elbereth, no visible hostile/pet. Route toward D3 price identification."
+    "T2039 D5 hobgoblin wielded cursed lance, killed with one +1 sword attack, XL4 43HP/7Pw; corpse and cursed lance x43,8 left. Jackal attacked at D5 native stair T2045, killed T2048 after 2 misses, HP40/43, corpse x39,10. T2049 ascended to D4 (35,15) native down, exact dust Elbereth, no visible hostile/pet. Route toward D3 price identification.",
+    "T2049→2084 D4 known route down35,15→38,13→38,9→30,9→30,8→29,6→26,6→25,6→24,7→24,8→23,9→22,12→21,12→17,11. No hostile encountered, full regen. Ascended D3 native down64,12 T2084 full HP43/43 AC3 XL4 $266."
   ],
   "known_risks": [
     "D4 native down35,15 exact dust Elbereth verified T2049; no visible hostile. D5 ghosts remain and dog left behind (last exact tame local near altar; no follower visible D4). D5 north stair engraving damaged '[?|ereth', do not rely. D5 hobgoblin and hostile jackal confirmed killed T2039/2048, pet identity must be rechecked with any d. Cursed O armor/p gloves, cursed new wands/scrolls/potions; controlled ID only. D3 known peaceful general store, no forcing door13,13, prior scare-scroll pickup loss."
@@ -418,7 +419,7 @@
     "D5 native up40,11 returns to D4 down35,15. CAUTION: engraving exact '[l|ereth' T1882, NOT Elbereth. Use stairs, checked route, conditional wands. Do not rely on an old engraving without current exact colon/read. D5 other stair not found."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Follow mapped D4 safe north route to native up17,11, ascend D3 and use verified general-store price identification. Prioritize lamp, w blessed scroll, x/y, useful potion/ring price groups. Do not incur debt or force locked door. Continue XP towards XL5 and rejoin pet on return.",
+  "next_action": "Navigate mapped D3 route to verified general store at74–76,14–16, price-ID lamp plus important scrolls. Never force locked door or take unpaid inventory. Check actual sale prompts, decline/recover immediately; no scare scroll drop unless known safe.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -636,6 +637,12 @@
       "observed_at": "2027-01-01T06:15:15.410Z",
       "turn": 2049,
       "summary": "T2039 exact XL4 success following hobgoblin kill, HP43/43; T2048 jackal killed, only minor injuries. T2049 exact D4 return, HP40/43, Pw7/7 AC3 XL4 $266, no follower. Prior dog local in D5; do not assume gone."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T06:16:42.686Z",
+      "turn": 2084,
+      "summary": "Native D3 return exact T2084 at64,12, full health. No visible hostile or follower. Shop visibly still in SE."
     }
   ],
   "model_metadata": {
