@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3511,
+  "sequence": 3512,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T08:08:46.328Z",
-  "checkpointed_at": "2027-01-01T08:08:46.328Z",
-  "base_revision": "3f31d06e06be00b6e7a96156e34df2f034ade53e",
+  "observed_at": "2027-01-01T08:13:23.476Z",
+  "checkpointed_at": "2027-01-01T08:13:23.476Z",
+  "base_revision": "e43b7334110c2d66de29cb7f58dfd3e770fc6853",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 7,
     "max_dungeon_level": 7,
-    "turn": 3638,
+    "turn": 3778,
     "x": 47,
     "y": 18
   },
@@ -354,7 +354,8 @@
     "D3 T3406–3434 followed known shortest route from up72,3 via 64,4→64,7→67,9→67,15→66,15→64,12. Pet caught up after three checked searches, adjacent at63,12 T3433; native descend T3434 D4 up17,11, little dog17,10 adjacent. No combat or harm.",
     "D4 T3434–3463 followed shorter mapped route via east door21,12 to x23,9→24,8→row9 circumvent boulder25,9, main row9→36,10→38,13→35,15 with no combat or HP loss. Invalid dust '[lb re' not relied on. Native down exact colon T3462, dog35,14 adjacent; descended D5 up40,11 T3463, dog local near east corridor x43,10. HP53/53 AC-1, no status effects.",
     "D5 T3463–3525: recovered one UC ration at stash21,9 T3484 (2 UC rations remain); narrow diagonal failed T3484 after purchase g and food. Stored v UC purple-red (base50 candidate, no known healing, no blind drink) T3485, verified diagonal freedom T3486. Ghost blocked x25,11 T3489–91 so retreated and used north alternative via x21,9→18,8→19,6→20,7→22,7→25,7 (m6 removed old I memory, actual path empty)→27,8→39,8→40,11. HP restored full. Dog local on D5 arrival but not visible near end; heard distant combat, no confirmed death. Exact native S/y at T3525, same logged Ensslin launcher with r Resume [nh367-hdf] confirmed.",
-    "D7 NEW: safe arrival up47,18; lit southeast room x45–51 y15–18, closed doors x45,14 and44,15, open north exit x50,14; container x51,18. F45,16 is statue of yellow mold, u46,15 peaceful white unicorn. Dog adjacent47,17."
+    "D7 NEW: safe arrival up47,18; lit southeast room x45–51 y15–18, closed doors x45,14 and44,15, open north exit x50,14; container x51,18. F45,16 is statue of yellow mold, u46,15 peaceful white unicorn. Dog adjacent47,17.",
+    "D7 north passage from room via50,14→50,13→51,12→51,11→51,10→52,9→53,8 seen, unexplored beyond. Large box at51,18 #untrap T3643 no traps detected (not guaranteed). G6 FAIL to open before poison resistance: src/trap.c chest_trap can deliver fatal poison gas/needle; do not loot until stronger readiness. White unicorn remains peaceful, no attack. Telepathy while blind revealed unknown s around13,3, l23,8, p65,14, iguana came into room and disappeared with dog nearby, exact kill unconfirmed."
   ],
   "known_risks": [
     "D5 save up40,11 full HP53/53, invalid '[?|ereth' engraving. Ghosts wallwalk, no immediate hostile visible but distant noises; dog last local D5 x34,13 around T3476, no confirmed injury/death, recover before deeper descent. D5 fountain undipped; no poison resistance/confirmed healing teleport/MR/reflection. g wand light tested twice, low fuel M OFF. One UC ration + UC lembas; D5 stash x21,9 two UC rations and v UC purple-red base50, cursed items. Verified weight allows narrow diagonal after dropping v. Avoid prior unclassified locked doors."
@@ -368,7 +369,7 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter."
   ],
   "objective": "Early-game stabilization: XL5 attained, intrinsic telepathy, +3 sword and AC-1. Acquire poison resistance and verified healing/escape, then deliberate Excalibur/Sokoban progression; preserve current character and pet.",
-  "next_action": "Explore lit room and inspect container only with lawful safe procedure; do not harm peaceful unicorn. Verify any closed door before action and no forced lock. Seek safe equipment/poison resistance and Sokoban.",
+  "next_action": "Resume D7 north corridor single-step, or alternate normal door with risk assessment; seek poison resistance / healing, Sokoban. Avoid yellow light via ranged attack when clear line and pet not behind; do not risk container poison.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -790,6 +791,12 @@
       "observed_at": "2027-01-01T08:08:46.328Z",
       "turn": 3638,
       "summary": "D7 arrival, full HP, dog followed, up verified by colon. Farlook peaceful white unicorn and yellow mold statue, no hostile visible. No turns beyond controlled descent."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T08:13:23.476Z",
+      "turn": 3778,
+      "summary": "T3656 yellow light exploded at up47,18 after retreat to known room; blindness, no HP damage. Sat on verified up with telepathy and dog, individual observed recovery actions; stopped on any messages/new threats; identified iguana and monitored until gone. T3778 'You can see again' HP53/53 AC-1 and pet adjacent. NetHack 3.6.7 monst.c confirms yellow light speed15 AD_BLND 10d20; low HP loss does not mean low tactical cost."
     }
   ],
   "model_metadata": {
