@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3448,
+  "sequence": 3449,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T04:35:19.999Z",
-  "checkpointed_at": "2027-01-01T04:35:19.999Z",
-  "base_revision": "e85aff448e5815f2f1375403e1adadc24cde3c5d",
+  "observed_at": "2027-01-01T04:38:12.712Z",
+  "checkpointed_at": "2027-01-01T04:38:12.712Z",
+  "base_revision": "aa34f5db120b5db3d9c9e21eecb1c69fba35a18d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 2,
-    "max_dungeon_level": 2,
-    "turn": 442,
-    "x": 35,
+    "dungeon_level": 3,
+    "max_dungeon_level": 3,
+    "turn": 520,
+    "x": 72,
     "y": 3
   },
   "stats": {
@@ -152,17 +152,19 @@
     "D1 far east room north opening66,12 (not67)→66,11→65,11→64,10→64,8→64,7 normally opened north door into NE-most empty room x64–68,y3–6. South return path known. Newt at east room T150–153 four missed melee strikes and HP18→13; retreated with pet T154, dagger killed from distance3 T156, retrieved T160, $3. Gold previously dog dropped. '+'59,15 was actually thin spellbook as farlook T166, picked T168, not locked door. Southern room north door41,13→41,12→37,12 dead end, 10 searches T195–204 no result; returned via46,13 and48,8 through N room/long loop, HP18 T225. Goblin corridor T252–259, two ranged misses, one melee hit killed T259, h helm recovered. Both daggers recovered. Current initial room12,10, pet12,9. **Only known untouched frontier is initial closed east door13,8; never force if locked.** Also 53,6 and37,12 corridor dead ends explored bounded. Native down not found.",
     "D1 required access: initial east door13,8 opened normally T289; through14,8→15,9→18,9, hidden door19,9 found T304; locked. Source verified vanilla 3.6.7 mklev.c mkroom(SHOPBASE) only u_depth>1, dungeon.def no shop-bearing special D1, bones.c can_make_bones depth1 always false outside wizard. Therefore specific normal D1 locked door classified non-shop by version/source and observed level; only known remaining frontier after extensive D1 exploration. #untrap T305 no traps found, b_trapped source trap.c max6 at D1 with full18 HP, safe retreat and pet. One kick T306 door opened, no hostility or damage, revealed actual down21,10. D1 this is narrow evidence-based exception, never generalize to D2+ unknown doors (Attempt28). Entered D2 T310 full HP dog adjacent. D2 arrival native up36,13, room x28–36,y11–13, pet36,11, closed doors33,10 north and27,13 west, no visible hostile.",
     "D2: initial room north door33,10 normally opened T315; corridor33,9→29,9→28,8, hidden door28,7 T325 opened normally. Large north room x25–38,y3–6, native down34,3, west closed door24,6 not assessed, east opening39,4. **Teleport trap35,4 triggered T338**, same level relocated43,17 in SE room x43–53,y12–17, pet initially separated. Goblin43,13 killed T345, gold7 and wand k51,15, extra dagger/helm. SE north doors45,11 and51,11 (51 opened T364). Corridor51,10→42,10→42,9→41,9→41,8; hidden passage40,8 found T383, west to39,8, boulder38,8 blocked (one attempted push T385 no move), no further push. Alternative via41,8→42,9→42,10→46,10→46,9→49,9→49,8→50,8→50,7→51,7→51,5→48,5→47,4→45,4 hidden passage found T426, exact tame dog43,4 identified, returned via42,4→39,4→38,4→37,3→35,3, avoid teleport trap35,4. Current35,3 adjacent native down34,3, tame dog37,3, no visible hostile. Native up36,13 known via north room28,7 and earlier route. D2 west door24,6 and initial room27,13 still safe unexplored candidates (normal opening only).",
-    "T442 (35,3) permanently engraved exact Elbereth; pet33,3, nearby stairs34,3. T440 heard someone counting money, probable D2 shop. No unclassified door forcing."
+    "T442 (35,3) permanently engraved exact Elbereth; pet33,3, nearby stairs34,3. T440 heard someone counting money, probable D2 shop. No unclassified door forcing.",
+    "D2 T443–519 west door24,6 normal opened, explored corridor23,6→18,6→18,9→14,9→11,9, small western room x11–13,y9–13 empty; east door14,11 normal opened T475, corridor21,11→21,13→24,13, hidden passage25,13 T493, normal door27,13 T496 connects to initial up room. Returned via33,10→28,7→34,3 native down with dog adjacent. D2 shop indicated via counting money but not located; no known unvisited next door except southeast45,11 (loop area); no forcing. D2 permanent Elbereth35,3. D3 T520 arrival at72,3 native up in lit room x66–73,y3–6, two d at71,3 and72,4 (one dog, one jackal; exact identity unresolved), combat message dog misses jackal twice. Full HP26/26, no damage."
   ],
   "known_risks": [
-    "XL2 HP26/26, AC5, no known healing, no starter light. Digging wand conditional escape, unknown charges; avoid use in shops and no-dig levels; verify floor/target. D2 teleport trap35,4 avoid. Shop on D2 indicated by counting money message T440; no destructive unclassified doors. Pet local."
+    "D3 immediate two canine glyphs (one pet, one hostile jackal), exact farlook before action; don't strike pet. HP26/26 AC5 XL2, no known healing, no light. Digging and slowdown wands unknown charges, conditional. Never force unknown locked doors."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
-    "Wand k digging down or wall escape only when terrain and destination permit, charges unknown; source-check before reliance. Verified permanent Elbereth D2 (35,3) next to down34,3, no protection against all monsters."
+    "Wand k digging down or wall escape only when terrain and destination permit, charges unknown; source-check before reliance. Verified permanent Elbereth D2 (35,3) next to down34,3, no protection against all monsters.",
+    "D3 arrival native up72,3 (verify colon if needed), pet and jackal adjacent; immediate safe D2 return possible conditional on enemy following, permanent D2 Elbereth35,3 by down34,3; exact source rules apply."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "D2 ordinary opening of west door24,6, then explore safely with pet; seek body armor, light, gold and early XP. Never force locked doors; use return paths and confirmed digging only in suitable non-shop terrain.",
+  "next_action": "Farlook each adjacent d to identify tame dog and jackal, controlled attack only confirmed jackal, or native up if unexpected. Avoid unknown locked doors; prioritize armor, food, early controlled XP.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -206,6 +208,12 @@
       "observed_at": "2027-01-01T04:35:19.999Z",
       "turn": 442,
       "summary": "T437 isolated k drop 35,3; tame dog quietly stepped atop T438, swap T439, recovered T440. Heard counting money. Dust test exact Elbereth T441; wand k explicitly autoidentified wand of digging, completed engraving T442 and colon verified exact permanent Elbereth. Full HP26/26 and no status change, x35,y3. No native save during intermediate checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T04:38:12.712Z",
+      "turn": 520,
+      "summary": "T442→519 D2 west loop mapped, normal opened three doors, no damage/hostility, no new resources; hidden passage found T493. Full HP26/26, 2 rations, pet nearby, conditional known slowdown and digging, D2 down exact colon and dog adjacent (33,4) at T519. Descent justified for resources and early XP after substantial exploration. T520 D3 (72,3) HP26/26 Pw4/4 AC5 XL2 $10. 'The little dog misses the jackal' twice, d at71,3 and72,4; exact target identity yet unknown. No gameplay after observation."
     }
   ],
   "model_metadata": {
