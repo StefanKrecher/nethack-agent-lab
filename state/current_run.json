@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3458,
+  "sequence": 3459,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T05:07:39.267Z",
-  "checkpointed_at": "2027-01-01T05:07:39.267Z",
-  "base_revision": "ea4928c491c3d98aa1e126db0866f63e608cb34b",
+  "observed_at": "2027-01-01T05:11:16.197Z",
+  "checkpointed_at": "2027-01-01T05:11:16.197Z",
+  "base_revision": "c3850c80ab6b18a13fc9034b7db5caf1e3633e9e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 3,
     "max_dungeon_level": 5,
-    "turn": 1112,
-    "x": 64,
-    "y": 12
+    "turn": 1172,
+    "x": 74,
+    "y": 14
   },
   "stats": {
     "hp": 26,
@@ -33,7 +33,7 @@
     "xl": 2,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 21,
+    "gold": 103,
     "strength": 18,
     "strength_display": "18/02",
     "dexterity": 12,
@@ -87,14 +87,6 @@
       "notes": "D1 east room67,15 T116, isolated pet traversed without reluctance T118 before dropping gold on same square; strong noncurse evidence, formal B/U unknown. T122/123 controlled engraving test exact 'The bugs on the floor slow down!' from wand of slow monster; remains appearance in i. One charge used, remaining unknown, do not assume guaranteed escape; appropriate hostile targets, line clear of pet/peaceful, verify. T1040 zap west at rothe, exact 'The rothe seems to be moving slower.' One additional charge used. Remaining unknown."
     },
     {
-      "letter": "g",
-      "identity": "thin spellbook",
-      "buc": "noncursed inferred",
-      "quantity": 1,
-      "wear": "carried",
-      "notes": "Pet fetched/dropped repeatedly, recovered at59,15 T168; farlook confirms + glyph spellbook, not door. No reading, potential sale."
-    },
-    {
       "letter": "h",
       "identity": "+0 orcish helm",
       "buc": "noncursed",
@@ -135,20 +127,12 @@
       "notes": "Hobbit loot T552; separate from two starter rations. Two further rations at D4 (7,12) T948; exact i T958 totals m3, d1 UC."
     },
     {
-      "letter": "n",
-      "identity": "yellow gem",
-      "buc": "unknown",
-      "quantity": 1,
-      "wear": "carried",
-      "notes": "D3 west room11,8 picked up T630; identity/value unknown."
-    },
-    {
       "letter": "o",
       "identity": "scroll labeled EIRIS SAZUN IDISI",
       "buc": "unknown",
       "quantity": 1,
       "wear": "carried",
-      "notes": "D3 corridor34,7 acquired T701 after gecko kill; identify before reading."
+      "notes": "D3 corridor34,7 acquired T701 after gecko kill; identify before reading. T1168 general store sale offer30, declined and recovered no debt. Source 3.6.7 shk.c set_cost and base 100 for verified scare scroll sold-offer38 → shop markdown 3/8, o base80, candidates enchant armor or remove curse per objects.c. Do not treat either confirmed; BUC unknown."
     },
     {
       "letter": "q",
@@ -157,27 +141,12 @@
       "quantity": 1,
       "wear": "carried",
       "notes": "At D4 33,6 T793 after yellow mold kill; useful pet food/taming, don't eat casually."
-    },
-    {
-      "letter": "r",
-      "identity": "scroll labeled KIRJE",
-      "buc": "unknown",
-      "quantity": 1,
-      "wear": "carried",
-      "notes": "D4 southeast room60,17 acquired T843. Dog turned to flee T842 near this scroll, hypothesis only scare monster possible; no identity confirmed. Do not read/drop blindly."
-    },
-    {
-      "letter": "s",
-      "identity": "yellowish brown gems",
-      "buc": "unknown",
-      "quantity": 2,
-      "wear": "carried",
-      "notes": "D4 west room6,13 picked T946, exact i T958."
     }
   ],
   "identified_items": [
     "Iron wand f: slow monster functionally identified by exact engraving message T123; no carryover from prior attempts.",
-    "Copper wand k: exact wand of digging, autoidentified engraving T441/442."
+    "Copper wand k: exact wand of digging, autoidentified engraving T441/442.",
+    "KIRJE functionally scare monster, exact disintegration on pickup T1171 and call prompt T1172 named 'scare monster'; earlier dog flee cue. **Destroyed**, no item carried. Appearance run-specific only; source pickup.c confirms 2nd ordinary pickup destroys after spe=1."
   ],
   "map_summary": [
     "D1 native up9,7, initial room x3–12,y7–10, closed east door13,8 not used, open east13,10→14,10→14,11→17,11→17,12→30,12→30,7→34,7→34,5→39,5 into NE room x40–50,y4–7. East exit51,5→52,5→52,6→53,6 dead end; 5 searches found nothing. South door48,8 opened from inside, corridor48,11→47,11→46,12→46,13 doorway into southern room x41–48,y14–16; goblin killed T84, e orc dagger acquired. North door41,13 not explored. East exit49,16→56,16→56,15→60,15→60,14→62,14→63,14 normal opened door into far east room x64–68,y13–15; closed door59,15 not assessed. Orc corpse65,15 exact farlook, avoid eating. Wand at67,15, gold collected, north opening67,12 unexplored. Current67,13, dog66,14, no visible hostile. Native down not yet found. Pet fetched spellbook, last seen carrying after T99, dropped T107 but location not verified, not carried by hero.",
@@ -193,10 +162,11 @@
     "D4 T989–1031: returned known route via north chamber and main corridor; T1013 heard counting money, probable shop not located. Central east door42,14 normally opened T1020, corridor43,14 north connects toward main corridor, no new room visible. Returned down35,15 exact colon T1030, pet36,15 adjacent T1031. Substantial D4 exploration six rooms, no armor; 4 food rations, full HP26/26, no status effects, XP33, conditional known slowdown/digging, pet. D5 T1032 arrival (40,11), lit room x28–41,y11–13, tame dog41,11, q glyph at30,12 unknown exact type, closed/open north doorway39,10, west opening27,13, south opening37,14. No immediate damage. Native return stairs location verify colon/actual glyph. Do not approach q until farlook and source threat check.",
     "D5 T1032 exact farlook q30,12 = rothe, unqualified hostile, no second q visible. Colon at40,11 confirms native up stairs. Pet41,11, no immediate danger. Native S/y verified direct return to same logged-in Ensslin launcher with Resume last save [nh367-hdf] after save, no gameplay turns.",
     "D5 T1032–1043: rothe aware moved toward east, b +0 dagger missed T1037, e orc dagger hit T1038, f slow wand T1040 exact slowing, j orc dagger hit T1041. Three thrown daggers lie around D5 row11 x32–34, not carried. Rothe at35,11 by T1043 (injured, slowed, not killed). New n at39,9 T1042 farlook exact water nymph; advanced to north doorway39,10 T1043 adjacent diagonally as hero returned native up40,11. Dog ended D5 at41,13, not adjacent. Immediate retreat upstairs T1044 due theft risk + rothe; D4 native down35,15 HP26/26, no follower visible, pet not visible D4 (presumed left D5, verify), no current threat. Avoid blindly returning into nymph.",
-    "D4 T1044–1111: no follower. Grid bug exact killed T1049 after one 1HP zap; natural regen HP26 T1056. Corridor43,14→43,9 confirmed connects to main loop. Second exact grid bug killed T1070, no damage. West route from 22,8→22,6→15,6→15,12 confirms loop, no new room. Two more exact grid bugs killed T1109/1110, no damage. Native up17,11 colon confirmed T1111 and ascended T1112 D3 (64,12) full HP26/26, no immediate hostile. Pet still last D5; priority find remaining D3/D2 resource/branch, especially unexplored NE east exit74,6. D3 unknown locked13,13 remains no forcing."
+    "D4 T1044–1111: no follower. Grid bug exact killed T1049 after one 1HP zap; natural regen HP26 T1056. Corridor43,14→43,9 confirmed connects to main loop. Second exact grid bug killed T1070, no damage. West route from 22,8→22,6→15,6→15,12 confirms loop, no new room. Two more exact grid bugs killed T1109/1110, no damage. Native up17,11 colon confirmed T1111 and ascended T1112 D3 (64,12) full HP26/26, no immediate hostile. Pet still last D5; priority find remaining D3/D2 resource/branch, especially unexplored NE east exit74,6. D3 unknown locked13,13 remains no forcing.",
+    "D3 T1112–1172: returned via east NE room, exit74,6→75,6→75,9→74,9, hidden passage74,10 found T1151, then74,12→72,12→72,15→73,15 entrance. Peaceful Possogroenoe farlook and greeting general store T1160, shop x74–76,y14–16, no damaged door or hostility. Legal sold g thin spellbook75, n yellow gem2, s2 yellowish brown gems5, total $103. Entrance free spot74,15 no offer; actual shop floor75,15 and74,14 valid. o price offer30 declined/recovered T1170; r KIRJE offer38 declined, T1171 second pickup turns to dust, documented preventable error given prior scare hypothesis, named scare monster T1172. Source verified 3.6.7 pickup.c spe/cursed mechanics. Shopkeeper peaceful, no purchased/unpaid items yet. Current74,14 in shop; other @75,14 shopkeeper. Stock scroll75,14, food76,14, wand76,15, gem75,16, ring76,16, mixed items75,15. Exact prices pending. No body armor visible."
   ],
   "known_risks": [
-    "D5 near up40,11 injured/slowed rothe at35,11 and water nymph39,10 at T1043, dangerous simultaneous theft/multiple physical attacks. Pet41,13 last D5 and not confirmed on D4. D4 safe full HP26/26, AC5 XL2, no known healing/body armor/light. Thrown daggers b/e/j left on D5 row11; only l dagger plus wielded sword carried. Wands conditional charges unknown, f used twice total."
+    "D3 inside peaceful general store, never attack @ or leave with unpaid item. Hero74,14, peaceful keeper75,14. Scare scroll r destroyed, no second pickup of suspected scare scroll next time. o base80 hypothesis, BUC unknown. D5 water nymph/rothe danger and pet left there, no blind return. HP26 AC5 XL2, no healing or body armor."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -207,7 +177,7 @@
     "Native up D5 x40,y11 exact colon; rothe speed9, avoid melee/group; stairs retreat before enemy adjacent; pet assist and safe ranged attacks, slow monster if reliable line. Permanent Elbereth on D2 x35,3. Native save confirmed current T1032."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "D3 safe exploration of NE east exit74,6 via known corridor; search for Mines branch/armor. Never force locked13,13. Return to D2 option if no accessible progress. D5 pet/rothe/nymph status unresolved.",
+  "next_action": "Inspect actual stocked scroll/wand/ring prices without pickup; identify cheap scroll if price class warrants, buy only useful affordable stock and verify payment before leaving. Avoid destructive price testing of suspected scare scroll. Preserve peaceful shopkeeper; inspect inventory for unpaid before departure. Seek critical equipment.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -311,6 +281,12 @@
       "observed_at": "2027-01-01T05:07:39.267Z",
       "turn": 1112,
       "summary": "D4 T1044–1111 cleared four individually classified grid bugs; one 1HP zap T1048 naturally healed T1056; no further damage. Two newly traversed loops confirmed no new resources. D4 substantial exploration and no body armor, shop/branch not located. Return to D3 via exact up17,11 at T1112, full HP26/26, T1112 D3 native down64,12, no visible threat. Rationale: seek earlier-level capabilities rather than reenter known combination threat D5. Pet remains unverified, last D5. No native save during intermediate checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T05:11:16.197Z",
+      "turn": 1172,
+      "summary": "T1112–1172 D3 new hidden passage and peaceful Possogroenoe's general store. Sold book75, gem2, gem pair5, $103. No HP changes. o offer30, declined/recovered no debt. r KIRJE previous possible scare scroll offered38, declined, repick T1171 'The scroll turns to dust as you pick it up'; called scare monster at T1172. Preventable loss: price-ID by drop/repick must not be used for known/suspected scare scroll. Source pickup.c confirms second pickup disintegration; source shk.c set_cost shows 3/8 markdown on unknown item here, base100→38; objects.c base80 candidates o enchant armor/remove curse (not identity). Current74,14 shop, keeper75,14, no known debt, full HP26/26, no native save."
     }
   ],
   "model_metadata": {
