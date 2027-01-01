@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3435,
+  "sequence": 3436,
   "run_id": "attempt-28",
   "status": "active",
-  "observed_at": "2027-01-01T03:02:52.637Z",
-  "checkpointed_at": "2027-01-01T03:02:52.637Z",
-  "base_revision": "bbb18aa22c6bd284829d817d07845f4c620dcfe6",
+  "observed_at": "2027-01-01T03:10:24.534Z",
+  "checkpointed_at": "2027-01-01T03:10:24.534Z",
+  "base_revision": "6a1ba1594620579cc5c427ab822b6a12d7423b9e",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 1,
-    "turn": 1,
-    "x": 19,
-    "y": 6
+    "turn": 118,
+    "x": 21,
+    "y": 5
   },
   "stats": {
-    "hp": 18,
+    "hp": 17,
     "hp_max": 18,
     "power": 1,
     "power_max": 1,
-    "ac": 6,
+    "ac": 5,
     "xl": 1,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -44,7 +44,8 @@
     "experience_points": null
   },
   "confirmed_protections": [
-    "Starting +3 small shield, AC6, +1 long sword; lawful dwarf Valkyrie innate cold resistance/stealth per verified 3.6.7 source role advancement, no additional observed resistances."
+    "Starting +3 small shield, AC6, +1 long sword; lawful dwarf Valkyrie innate cold resistance/stealth per verified 3.6.7 source role advancement, no additional observed resistances.",
+    "T118 +0 orcish helm worn, AC6→5. Dog tame verified by swaps and dropping/picking, not independent escape."
   ],
   "hypotheses": [
     "Oil lamp fuel unknown; starter dog presumed tame from initial role initialization, verify if needed. Visible floor items not identified."
@@ -89,21 +90,47 @@
       "buc": "uncursed",
       "quantity": 1,
       "wear": "carried",
-      "notes": "Exact initial i, fuel unknown."
+      "notes": "Exact initial i, fuel unknown. Lit T13, off T103, fuel remaining unknown."
+    },
+    {
+      "letter": "f",
+      "identity": "crossbow",
+      "buc": "noncursed",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "Dog picked up/dropped T8; acquired T10, B/U unverified; no bolts."
+    },
+    {
+      "letter": "g",
+      "identity": "cream pie",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "D1 NW room7,5 T83, food or thrown blinding, not reliable escape."
+    },
+    {
+      "letter": "h",
+      "identity": "+0 orcish helm",
+      "buc": "noncursed",
+      "quantity": 1,
+      "wear": "worn",
+      "notes": "T97 goblin drop; isolated floor pet traversed and picked up T110, dropped T112 x21,5, recovered T117, worn T118 with AC improvement; exact inventory +0, B/U unverified."
     }
   ],
-  "identified_items": [],
+  "identified_items": [
+    "Riding gloves appearance found on goblin, exact isolated floor dog reluctance T113 at22,5 = cursed; left there, not worn or carried. Identity unconfirmed; do not assume same as prior runs."
+  ],
   "map_summary": [
-    "D1 initial lit room walls x18–28,y4–8; hero x19,y6, d x20,y5, visible ) at26,5 and ( at22,6; west/east openings in row6. Both stairs unknown. No hostile identified. Map rows retained only from T1 actual observations."
+    "D1 native up19,6 in initial room x19–27,y5–7; locked large box22,6 (one #untrap T5 found no traps, not certainty; no key, not opened); cursed riding gloves22,5 left. West route from initial room x18,6→16,6→16,5→16,4→10,4 open door into NW room x3–9,y4–6. NW room cream pie7,5 acquired; south door7,7→7,8→8,8→8,12 opening into SW room x2–13,y13–17. SW east exit14,16→22,16→22,15→24,15→24,13→26,13→26,14→27,14 open west door into SE room x28–40,y13–15. Grave bell29,14 left (dog picked it up). SE north door32,12 (open vertical glyph, confirmed dog and hero passed); corridor32,11→30,11→30,9→29,9→29,6 (hidden passage discovered south T16)→28,6 initial room east opening. SE room east opening41,14 and top gap x38,12 unexplored; corridor east from34,9→34,10 boulder35,10 not pushed. No native down found."
   ],
   "known_risks": [
-    "XL1, HP18, AC6; no independent emergency escape, no identified healing. Observe each meaningful attack and threat, avoid poison/paralysis/lightless unknowns. Prior Attempt27 lessons in knowledge/candidate_lessons/attempt-27-castle.md, but previous randomized inventory/maps are not applied."
+    "XL1, HP17/18 AC5; no independent emergency escape/healing; kobold last visible16,13 T73, not fought (may roam). Goblin killed T95, pet ate corpse. Do not eat poisonous goblin corpse. Cursed gloves left22,5. Open doorway may look like | or -, distinguish farlook or pet movement."
   ],
   "escape_options": [
-    "Initial safe lit room only; both stairs unknown, no reliable escape item; priority early map, pets, food, armor, ranged, identification and safe retreat route."
+    "Initial native up19,6 is dungeon exit (do not ascend). D1 fully verified ring-shaped route as map summary; use lit clear room and pet for safe recovery. No instant escape."
   ],
   "objective": "Early stabilization: deliberate resource-focused Val-Dwa-Fem-Law, seek Excalibur at XL5, adequate armor/food, safe pet and identification; no unnecessary descent.",
-  "next_action": "Explore lit starting room's nearby items, verify pet and exits; identify safe early armor/food, no blind item use.",
+  "next_action": "Explore remaining SE east exit and possible top gap without blind risky boulder pushes; keep pet close. Heal one HP while safe, prioritize armor, food, ranged projectiles, and native down mapping.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -117,6 +144,12 @@
       "observed_at": "2027-01-01T03:02:52.637Z",
       "turn": 1,
       "summary": "Original Hardfought EU launcher logged in Ensslin, r [nh367-hdf] restored NetHack 3.6.7-1. Welcome back dwarven Valkyrie, D1 T1 HP18/18 Pw1/1 AC6 XL1 St17 Dx18 Co15 In9 Wi8 Ch8 Lawful, same hero and room map. No game turn elapsed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T03:10:24.534Z",
+      "turn": 118,
+      "summary": "T1→118 D1, no death or branch transition. Initial vi l was Loot prompt (numpad enabled), Esc canceled at T1, numeric 6 worked T2. Large locked box no trap found T5 but not opened. Pet fetched crossbow f T10; lamp lit T13/off T103, hidden passage discovered T16; dog killed newt T30; cream pie g T83. Farlook goblin exact T92, three checked attacks T93–95, HP18→16, one kill. Loot h helm, i gloves T97; isolated dog picked up helm T110 (noncursed), reluctantly stepped over gloves T113 (cursed; left). Recovered helm T117, wore T118 AC6→5. Exact i at T118 confirms a +1 longsword,b +0 dagger,c UC +3 shield,d UC ration,e UC oil lamp,f crossbow,g cream pie,h +0 orcish helm. Hero21,5 HP17/18 Pw1/1 AC5 XL1 normal unencumbered; pet nearby. No native save during intermediate checkpoint."
     }
   ],
   "model_metadata": {
