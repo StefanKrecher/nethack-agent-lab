@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3478,
+  "sequence": 3479,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T06:16:42.686Z",
-  "checkpointed_at": "2027-01-01T06:16:42.686Z",
-  "base_revision": "1732d80711f7727b3296e483e0b4aab80c5966e0",
+  "observed_at": "2027-01-01T06:22:03.486Z",
+  "checkpointed_at": "2027-01-01T06:22:03.486Z",
+  "base_revision": "fcbbd8d360f22135962d759ef99d3358246cdc07",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,16 +20,16 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 3,
     "max_dungeon_level": 5,
-    "turn": 2084,
-    "x": 64,
-    "y": 12
+    "turn": 2163,
+    "x": 72,
+    "y": 15
   },
   "stats": {
     "hp": 43,
     "hp_max": 43,
     "power": 7,
     "power_max": 7,
-    "ac": 3,
+    "ac": -1,
     "xl": 4,
     "hunger": "normal",
     "encumbrance": "unencumbered",
@@ -52,7 +52,8 @@
     "T1646 worn helm stolen; current AC6, no helm. T1669 full HP37/37, no new resistances.",
     "T1684 replacement +0 helm i worn, strong pet noncurse evidence, AC5. XL3 and full37HP at T1713.",
     "T2021 UC +0 iron shoes Q equipped, AC3; second UC digging wand R reserve, not charge-tested. Still no body armor.",
-    "T2039 one checked attack on adjacent lance-equipped hobgoblin killed, XL4 HPcap43 Pwcap7. AC3 worn UC +0 iron shoes, shield/helm unchanged."
+    "T2039 one checked attack on adjacent lance-equipped hobgoblin killed, XL4 HPcap43 Pwcap7. AC3 worn UC +0 iron shoes, shield/helm unchanged.",
+    "T2162 AC-1 from uncursed +1 studded leather armor plus +3 shield, helm and iron shoes; T2163 +3 long sword exact. HP43/43 XL4. No new resistances."
   ],
   "hypotheses": [
     "Starter d presumed tame, verify; x grid bug class likely, exact identity before combat."
@@ -61,11 +62,11 @@
   "inventory": [
     {
       "letter": "a",
-      "identity": "+1 long sword",
+      "identity": "+3 long sword",
       "buc": "unknown",
       "quantity": 1,
       "wear": "wielded",
-      "notes": "Exact i T1."
+      "notes": "Exact i T1. T2163 blessed enchant weapon raised +1 to +3, exact i."
     },
     {
       "letter": "c",
@@ -106,14 +107,6 @@
       "quantity": 5,
       "wear": "carried",
       "notes": "Hobbit loot T552; separate from two starter rations. Two further rations at D4 (7,12) T948; exact i T958 totals m3, d1 UC. Two from bones T1713; possible curse/rotten. Confirmed via chaotic altar T1745, inventory T1746."
-    },
-    {
-      "letter": "o",
-      "identity": "scroll labeled EIRIS SAZUN IDISI",
-      "buc": "uncursed",
-      "quantity": 1,
-      "wear": "carried",
-      "notes": "D3 corridor34,7 acquired T701 after gecko kill; identify before reading. T1168 general store sale offer30, declined and recovered no debt. Source 3.6.7 shk.c set_cost and base 100 for verified scare scroll sold-offer38 → shop markdown 3/8, o base80, candidates enchant armor or remove curse per objects.c. Do not treat either confirmed; BUC unknown. Confirmed via chaotic altar T1745, inventory T1746."
     },
     {
       "letter": "d",
@@ -177,7 +170,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "Nymph T1707; unknown identity, do not drink untested. Confirmed via chaotic altar T1745, inventory T1746."
+      "notes": "Nymph T1707; unknown identity, do not drink untested. Confirmed via chaotic altar T1745, inventory T1746. D3 offer56 base150 candidates blindness/invisibility/monster detection/object detection/gain energy. All offers declined and item recovered, no debt."
     },
     {
       "letter": "l",
@@ -193,31 +186,23 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D5 SW room x8,13 T1843; BUC/identity unknown, test at altar before use. Altar T1915/16 exact UC."
+      "notes": "D5 SW room x8,13 T1843; BUC/identity unknown, test at altar before use. Altar T1915/16 exact UC. D3 offer19 base50 candidates see invisible/booze/sickness/fruit juice; not healing. All offers declined and item recovered, no debt."
     },
     {
       "letter": "O",
-      "identity": "studded leather armor",
+      "identity": "+1 studded leather armor",
       "quantity": 1,
-      "buc": "cursed",
-      "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "buc": "uncursed",
+      "wear": "worn",
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. T2153 wore cursed +0 intentionally only after confirmed UC enchant armor and source verification. Removed all other armor, T2158 read o, O uncurse/+1, re-equipped shield/helm/shoes T2162 AC-1, full HP. Exact i T2163."
     },
     {
       "letter": "u",
-      "identity": "scroll labeled GARVEN DEH",
+      "identity": "scroll of enchant weapon",
       "quantity": 1,
       "buc": "cursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
-    },
-    {
-      "letter": "w",
-      "identity": "scroll labeled GARVEN DEH",
-      "quantity": 1,
-      "buc": "blessed",
-      "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. w same label used T2163, game identifies u; cursed do not read normally."
     },
     {
       "letter": "x",
@@ -225,15 +210,7 @@
       "quantity": 1,
       "buc": "cursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
-    },
-    {
-      "letter": "y",
-      "identity": "scroll labeled ZLORFIK",
-      "quantity": 1,
-      "buc": "cursed",
-      "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. D3 offer38 base100 candidates destroy armor/confuse monster/teleport/gold detection/food detection/magic mapping/fire, scare excluded by cursed survival. All offers declined and item recovered, no debt."
     },
     {
       "letter": "z",
@@ -265,7 +242,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. D3 offer38 base100 candidates restore ability/confusion/hallucination/healing/extra healing/sleep; same label D cursed. All offers declined and item recovered, no debt."
     },
     {
       "letter": "D",
@@ -297,7 +274,7 @@
       "quantity": 1,
       "buc": "cursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. D3 offer38 base100 candidates adornment/protection/stealth/sustain/hunger/warning/shape changers. All offers declined and item recovered, no debt."
     },
     {
       "letter": "H",
@@ -305,7 +282,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. D3 offer113 base300, candidates conflict/teleport control/polymorph/polymorph control; don't wear unknown. All offers declined and item recovered, no debt."
     },
     {
       "letter": "I",
@@ -313,7 +290,7 @@
       "quantity": 1,
       "buc": "cursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. D3 offer66 base175 candidates fire/cold/sleep/lightning; cursed avoid zap until uncurse. All offers declined and item recovered, no debt."
     },
     {
       "letter": "J",
@@ -329,7 +306,7 @@
       "quantity": 1,
       "buc": "cursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. D3 offer56 base150 candidates secret door detection/enlightenment/striking/make invisible/speed/undead turning/opening/locking/probing/magic missile (known digging/slow elsewhere). All offers declined and item recovered, no debt."
     },
     {
       "letter": "L",
@@ -337,15 +314,15 @@
       "quantity": 1,
       "buc": "cursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. D3 offer75 base200 candidates create monster/cancellation/teleportation (poly J confirmed different). All offers declined and item recovered, no debt."
     },
     {
       "letter": "M",
-      "identity": "lamp",
+      "identity": "oil lamp (price-confirmed)",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. D3 offer4 at3/8 implies base10 oil lamp (not magic base50). All offers declined and item recovered, no debt."
     },
     {
       "letter": "N",
@@ -406,10 +383,11 @@
     "D5 altar48,4 T1980 BUC both studded armors cursed; left one (previous s, actual selected O) and 2 cursed daggers +2 cursed orc daggers on altar, plus old cursed food. Returned one cursed studded O and w blessed GARVEN DEH, u cursed same label, other items verified BUC as inventory. No burden. Large kobold killed ranged at T1970 on row8 x47, projectile and corpse there (do not eat poisonous corpse). Dog last x53,8 T1973 and noise; pet local prior.",
     "D5 loot x36,13 T1999 exact iron shoes, dagger, wand of digging and 16 gold; obtained T2000; dagger P cursed left altar, shoes Q UC worn and R UC wand kept. D5 up40,11 engraving further eroded exact '[?|ereth' T2004. T1983 Elbereth dust at49,5 converted by J to random engraving, NOT protective.",
     "T2039 D5 hobgoblin wielded cursed lance, killed with one +1 sword attack, XL4 43HP/7Pw; corpse and cursed lance x43,8 left. Jackal attacked at D5 native stair T2045, killed T2048 after 2 misses, HP40/43, corpse x39,10. T2049 ascended to D4 (35,15) native down, exact dust Elbereth, no visible hostile/pet. Route toward D3 price identification.",
-    "T2049→2084 D4 known route down35,15→38,13→38,9→30,9→30,8→29,6→26,6→25,6→24,7→24,8→23,9→22,12→21,12→17,11. No hostile encountered, full regen. Ascended D3 native down64,12 T2084 full HP43/43 AC3 XL4 $266."
+    "T2049→2084 D4 known route down35,15→38,13→38,9→30,9→30,8→29,6→26,6→25,6→24,7→24,8→23,9→22,12→21,12→17,11. No hostile encountered, full regen. Ascended D3 native down64,12 T2084 full HP43/43 AC3 XL4 $266.",
+    "D3 T2120 peaceful greeting; sale tile74,14, offers M4,w23,x38,y8,H113,C38,h56,v19,G38,I66,K56,L75; all declined/recovered with $266 unchanged. Exited at72,15. T2150 cursed identify y read, o exact enchant armor. T2158 targeted O with UC enchant armor after isolating as sole worn armor, then all other armor re-equipped T2162 AC-1; w blessed enchant weapon read T2163 +3 sword; exact inventory."
   ],
   "known_risks": [
-    "D4 native down35,15 exact dust Elbereth verified T2049; no visible hostile. D5 ghosts remain and dog left behind (last exact tame local near altar; no follower visible D4). D5 north stair engraving damaged '[?|ereth', do not rely. D5 hobgoblin and hostile jackal confirmed killed T2039/2048, pet identity must be rechecked with any d. Cursed O armor/p gloves, cursed new wands/scrolls/potions; controlled ID only. D3 known peaceful general store, no forcing door13,13, prior scare-scroll pickup loss."
+    "D3 general store visited peacefully, all offers declined/recovered, no debt and no actual sale. Cursed scroll u enchant weapon, x base100 unknown, don't read casually. Cursed wand I likely useful ray but unidentified, K/L unknown and cursed. H ring base300 includes polymorph/conflict; no wear without ID. C golden potion base100 may heal but not confirmed. M oil lamp price confirmed, apply for dark exploration. Remaining cursed gloves p and other items need uncurse; no confirmed healing or poison resistance. D5 ghosts/left pet as earlier, damaged Elbereth. No forced D3 door."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -419,7 +397,7 @@
     "D5 native up40,11 returns to D4 down35,15. CAUTION: engraving exact '[l|ereth' T1882, NOT Elbereth. Use stairs, checked route, conditional wands. Do not rely on an old engraving without current exact colon/read. D5 other stair not found."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Navigate mapped D3 route to verified general store at74–76,14–16, price-ID lamp plus important scrolls. Never force locked door or take unpaid inventory. Check actual sale prompts, decline/recover immediately; no scare scroll drop unless known safe.",
+  "next_action": "Return toward D5 with strong basic gear, use oil lamp when dark and conserve wand charges, seek XL5 for verified Excalibur fountain and remaining branch/down. Keep H unknown ring off, find healing/uncurse. Save by time window.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -643,6 +621,12 @@
       "observed_at": "2027-01-01T06:16:42.686Z",
       "turn": 2084,
       "summary": "Native D3 return exact T2084 at64,12, full health. No visible hostile or follower. Shop visibly still in SE."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T06:22:03.486Z",
+      "turn": 2163,
+      "summary": "Shop items returned without debt. Price IDs source src/shk.c getprice & set_cost and objects.c. Cursed identify exact y, o confirmed UC enchant armor. Source some_armor and read.c established controlled target/uncurse. D3 outside shop at72,15 exact inventory +1 UC studded armor worn, +3 sword, AC-1 HP43/43. Reobserved unchanged after checkpoint script syntax exception; no write occurred."
     }
   ],
   "model_metadata": {
