@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3447,
+  "sequence": 3448,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T04:33:30.160Z",
-  "checkpointed_at": "2027-01-01T04:33:30.160Z",
-  "base_revision": "3532efb2ceab5ef2d0bbfaeb855e8f2b0e6aa270",
+  "observed_at": "2027-01-01T04:35:19.999Z",
+  "checkpointed_at": "2027-01-01T04:35:19.999Z",
+  "base_revision": "e85aff448e5815f2f1375403e1adadc24cde3c5d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 2,
     "max_dungeon_level": 2,
-    "turn": 436,
+    "turn": 442,
     "x": 35,
     "y": 3
   },
@@ -136,30 +136,33 @@
     },
     {
       "letter": "k",
-      "identity": "copper wand",
-      "buc": "unknown",
+      "identity": "wand of digging (copper appearance)",
+      "buc": "noncursed inferred",
       "quantity": 1,
       "wear": "carried",
-      "notes": "D2 southeast room51,15 acquired T360. Do not zap or engrave until tested noncursed and safe."
+      "notes": "Isolated drop T437 at35,3, pet stepped without reluctance T438, exact tame swap T439, recovered T440. Dust Elbereth verified T441, k engraving explicitly identified wand of digging and erased dust; completed permanent Elbereth T442, colon verified. One charge used, remaining unknown."
     }
   ],
   "identified_items": [
-    "Iron wand f: slow monster functionally identified by exact engraving message T123; no carryover from prior attempts."
+    "Iron wand f: slow monster functionally identified by exact engraving message T123; no carryover from prior attempts.",
+    "Copper wand k: exact wand of digging, autoidentified engraving T441/442."
   ],
   "map_summary": [
     "D1 native up9,7, initial room x3–12,y7–10, closed east door13,8 not used, open east13,10→14,10→14,11→17,11→17,12→30,12→30,7→34,7→34,5→39,5 into NE room x40–50,y4–7. East exit51,5→52,5→52,6→53,6 dead end; 5 searches found nothing. South door48,8 opened from inside, corridor48,11→47,11→46,12→46,13 doorway into southern room x41–48,y14–16; goblin killed T84, e orc dagger acquired. North door41,13 not explored. East exit49,16→56,16→56,15→60,15→60,14→62,14→63,14 normal opened door into far east room x64–68,y13–15; closed door59,15 not assessed. Orc corpse65,15 exact farlook, avoid eating. Wand at67,15, gold collected, north opening67,12 unexplored. Current67,13, dog66,14, no visible hostile. Native down not yet found. Pet fetched spellbook, last seen carrying after T99, dropped T107 but location not verified, not carried by hero.",
     "D1 far east room north opening66,12 (not67)→66,11→65,11→64,10→64,8→64,7 normally opened north door into NE-most empty room x64–68,y3–6. South return path known. Newt at east room T150–153 four missed melee strikes and HP18→13; retreated with pet T154, dagger killed from distance3 T156, retrieved T160, $3. Gold previously dog dropped. '+'59,15 was actually thin spellbook as farlook T166, picked T168, not locked door. Southern room north door41,13→41,12→37,12 dead end, 10 searches T195–204 no result; returned via46,13 and48,8 through N room/long loop, HP18 T225. Goblin corridor T252–259, two ranged misses, one melee hit killed T259, h helm recovered. Both daggers recovered. Current initial room12,10, pet12,9. **Only known untouched frontier is initial closed east door13,8; never force if locked.** Also 53,6 and37,12 corridor dead ends explored bounded. Native down not found.",
     "D1 required access: initial east door13,8 opened normally T289; through14,8→15,9→18,9, hidden door19,9 found T304; locked. Source verified vanilla 3.6.7 mklev.c mkroom(SHOPBASE) only u_depth>1, dungeon.def no shop-bearing special D1, bones.c can_make_bones depth1 always false outside wizard. Therefore specific normal D1 locked door classified non-shop by version/source and observed level; only known remaining frontier after extensive D1 exploration. #untrap T305 no traps found, b_trapped source trap.c max6 at D1 with full18 HP, safe retreat and pet. One kick T306 door opened, no hostility or damage, revealed actual down21,10. D1 this is narrow evidence-based exception, never generalize to D2+ unknown doors (Attempt28). Entered D2 T310 full HP dog adjacent. D2 arrival native up36,13, room x28–36,y11–13, pet36,11, closed doors33,10 north and27,13 west, no visible hostile.",
-    "D2: initial room north door33,10 normally opened T315; corridor33,9→29,9→28,8, hidden door28,7 T325 opened normally. Large north room x25–38,y3–6, native down34,3, west closed door24,6 not assessed, east opening39,4. **Teleport trap35,4 triggered T338**, same level relocated43,17 in SE room x43–53,y12–17, pet initially separated. Goblin43,13 killed T345, gold7 and wand k51,15, extra dagger/helm. SE north doors45,11 and51,11 (51 opened T364). Corridor51,10→42,10→42,9→41,9→41,8; hidden passage40,8 found T383, west to39,8, boulder38,8 blocked (one attempted push T385 no move), no further push. Alternative via41,8→42,9→42,10→46,10→46,9→49,9→49,8→50,8→50,7→51,7→51,5→48,5→47,4→45,4 hidden passage found T426, exact tame dog43,4 identified, returned via42,4→39,4→38,4→37,3→35,3, avoid teleport trap35,4. Current35,3 adjacent native down34,3, tame dog37,3, no visible hostile. Native up36,13 known via north room28,7 and earlier route. D2 west door24,6 and initial room27,13 still safe unexplored candidates (normal opening only)."
+    "D2: initial room north door33,10 normally opened T315; corridor33,9→29,9→28,8, hidden door28,7 T325 opened normally. Large north room x25–38,y3–6, native down34,3, west closed door24,6 not assessed, east opening39,4. **Teleport trap35,4 triggered T338**, same level relocated43,17 in SE room x43–53,y12–17, pet initially separated. Goblin43,13 killed T345, gold7 and wand k51,15, extra dagger/helm. SE north doors45,11 and51,11 (51 opened T364). Corridor51,10→42,10→42,9→41,9→41,8; hidden passage40,8 found T383, west to39,8, boulder38,8 blocked (one attempted push T385 no move), no further push. Alternative via41,8→42,9→42,10→46,10→46,9→49,9→49,8→50,8→50,7→51,7→51,5→48,5→47,4→45,4 hidden passage found T426, exact tame dog43,4 identified, returned via42,4→39,4→38,4→37,3→35,3, avoid teleport trap35,4. Current35,3 adjacent native down34,3, tame dog37,3, no visible hostile. Native up36,13 known via north room28,7 and earlier route. D2 west door24,6 and initial room27,13 still safe unexplored candidates (normal opening only).",
+    "T442 (35,3) permanently engraved exact Elbereth; pet33,3, nearby stairs34,3. T440 heard someone counting money, probable D2 shop. No unclassified door forcing."
   ],
   "known_risks": [
-    "XL2 HP26/26, AC5, no independent healing/escape, no starter light. D2 teleport trap35,4 confirmed by exact displacement and trap glyph; avoid. Shop generation possible at D2, no destructive unclassified doors. Copper wand k BUC unknown, do not blind test. Pet reunited exact, do not abandon casually. Boulder38,8 immovable, don't repeatedly force."
+    "XL2 HP26/26, AC5, no known healing, no starter light. Digging wand conditional escape, unknown charges; avoid use in shops and no-dig levels; verify floor/target. D2 teleport trap35,4 avoid. Shop on D2 indicated by counting money message T440; no destructive unclassified doors. Pet local."
   ],
   "escape_options": [
-    "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4."
+    "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
+    "Wand k digging down or wall escape only when terrain and destination permit, charges unknown; source-check before reliance. Verified permanent Elbereth D2 (35,3) next to down34,3, no protection against all monsters."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Pet-assisted BUC test copper wand in clear northern room; avoid teleport trap (35,4). Then identify wand safely and seek basic armor and controlled XP.",
+  "next_action": "D2 ordinary opening of west door24,6, then explore safely with pet; seek body armor, light, gold and early XP. Never force locked doors; use return paths and confirmed digging only in suitable non-shop terrain.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -197,6 +200,12 @@
       "observed_at": "2027-01-01T04:33:30.160Z",
       "turn": 436,
       "summary": "04:30Z cloud browser restored; original terminal was disconnected; normal Connect and authorized account login verified Ensslin and Resume [nh367-hdf]. Restored exact vanilla 3.6.7-1; T436 D2 same map and x35,y3, HP26/26 Pw4/4 AC5 XL2, St18/02 Dx12 Co20 In8 Wi8 Ch7 Lawful $10. No gameplay action after save."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T04:35:19.999Z",
+      "turn": 442,
+      "summary": "T437 isolated k drop 35,3; tame dog quietly stepped atop T438, swap T439, recovered T440. Heard counting money. Dust test exact Elbereth T441; wand k explicitly autoidentified wand of digging, completed engraving T442 and colon verified exact permanent Elbereth. Full HP26/26 and no status change, x35,y3. No native save during intermediate checkpoint."
     }
   ],
   "model_metadata": {
