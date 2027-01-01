@@ -1,0 +1,14 @@
+# Candidate lessons — Attempt 28, unknown locked shop door (2027-01-01)
+
+Scope vanilla 3.6.7-1; runtime candidate only. Evidence [final report](../../runs/attempt-28/report.md), [checkpoint](../../runs/attempt-28/final_checkpoint.json); source references in report. Confidence high in observed causal chain and preventive rule, uncertain counterfactual after aggro.
+
+
+
+1. **Unknown locked door gate (pre-action): never kick, force, destroy, dig around/spoil, or strike a locked door with unknown room ownership.** Acquire key/lock pick or route around. Only consider destructive access where direct evidence of *non-shop* doorway exists, no peaceful entities endangered, reviewed trap/mechanics and actual retreat. If uncertainty, mark locked and move elsewhere, even if an unexplored area looks promising. Test: D3 unclassified locked door, HP18, AC5, 20z, no trap found, alternative stairs -> choose retreat, not kick. This extends G2/G5/G7, not a control-file change.
+2. **Angry shopkeeper is critical lethal from first anger, regardless HP.** Don't intentionally create hostility at any stage without exceptional survival reason; if accidental, use verified independent escape if available, not ordinary running or pet swap as proof. Do not try insufficient payment (action consumes turn). Source-confirmed 1000z bribe for anger after door damage, no guarantee every time. Test: HP18, shopkeeper adjacent with wand, movement one tile out-of-line but enemy speed18 and pet mobile -> not reliable escape.
+3. **Low HP prayer check uses exact source, not generic threshold.** At XL1 HP6/18 is emergency tactically but not major prayer low-HP trouble. Prepare heal/escape early, pray when source-backed eligible and serious trouble; do not assume prayer heals or exhausts attacks. Test HP6 versus HP5.
+4. **Practical ranged and BUC:** verified pet isolated test, recover dagger, avoid dangerous passive melee. k dart slip was formally cursed at death, strengthens prior warning. Avoid throwing potentially cursed stack near pet or peaceful monsters. Prefer obtaining multiple noncursed daggers instead of relying on unknown darts. 
+5. **Early progression:** before committing to deeper Mines, seek actual body armor, better HP/XP, food, ranged and independent escape, but do not spend excessive turns exploring dead ends once a safe route offers better resources. An optional locked door is not progression gate. Use safe branch/ordinary D4 and return as needed. Record exact XP using #attributes (turn-free), not hallucinate slash points.
+
+
+Tests are decision simulations, not live risk-taking. No changes to approved main controls.
