@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3462,
+  "sequence": 3463,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T05:20:19.147Z",
-  "checkpointed_at": "2027-01-01T05:20:19.147Z",
-  "base_revision": "c5de2adf8557e24d5482e724dbca94762751edaa",
+  "observed_at": "2027-01-01T05:21:45.200Z",
+  "checkpointed_at": "2027-01-01T05:21:45.200Z",
+  "base_revision": "61da109c2329e87d219079750345fb596d59b366",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,11 +18,11 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 2,
+    "dungeon_level": 3,
     "max_dungeon_level": 5,
-    "turn": 1396,
-    "x": 11,
-    "y": 13
+    "turn": 1427,
+    "x": 72,
+    "y": 3
   },
   "stats": {
     "hp": 37,
@@ -189,7 +189,7 @@
     "Native up D5 x40,y11 exact colon; rothe speed9, avoid melee/group; stairs retreat before enemy adjacent; pet assist and safe ranged attacks, slow monster if reliable line. Permanent Elbereth on D2 x35,3. Native save confirmed current T1032."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Avoid further purposeless search. Investigate version-source D3 ordinary level shop uniqueness and explicit gate for locked13,13 (known shop at far east, potential non-shop classification if proven); consider retreat toward D3 with safe red-mold ranged or route around. D5 bones possibility remains but theft danger. Preserve survival first.",
+  "next_action": "Navigate via known D3 west route to locked door13,13; reverify actual door local state and shop uniqueness classification from source + coordinates, G6 before any force. Prefer safe key/unlock if available; check #untrap and full health. If safe and no alternative, single bounded kick with immediate reassessment; otherwise stop. This is not authorization for any unclassified door.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -317,6 +317,12 @@
       "observed_at": "2027-01-01T05:20:19.147Z",
       "turn": 1396,
       "summary": "T1251–1396 D2 no HP changes. Repeated targeted bounded searches in several plausible frontiers no new passages. Official source sounds.c corrects prior interpretation: counting money/guard = vault; bubbling water/water falling on coins = fountain; cash register = tended shop. #overview T1253 exact D5 grave of post163-Kni-Hum-Mal-Law killed by a rothe, potential bones gear not observed. Peaceful hobbit farlook T1303 and red mold T1363, both avoided. Current safe 11,13, $103 HP37/37 XL3, no visible threat. Search has high opportunity cost, reevaluate progression and don't endlessly search. No native save."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T05:21:45.200Z",
+      "turn": 1427,
+      "summary": "T1396–1427 D2 red mold18,11 deliberately bypassed through north approach, peaceful hobbit absent/local avoided, full HP37/37. Exact native down34,3 colon then descend to D3 T1427 (72,3) on up, HP37/37 Pw5/5 AC5 XL3 $103, no visible threat. D2 exhaustive bounded search unmet, not spending further turns randomly. Version source dungeon.def Mines branch at D2–4 (2,3) and D3 is ordinary level; mklev.c nonwizard normal shop creation exactly one mkroom(SHOPBASE) call in exclusive branch, mkroom.c mkshop makes one room. Known actual D3 general shop at east entrance73,15, x74–76, y14–16; remote locked13,13 cannot be same shop entrance, ordinary branch no multiple shops from this source. Need verify actual local door and no conflict, full HP, safe retreat; source trap.c b_trapped max 5+level_difficulty under5 and stun, check #untrap without assuming certainty. This supports a **conditional non-shop classification** ONLY for D3 13,13; no general forced unknown doors. No action at locked door yet."
     }
   ],
   "model_metadata": {
