@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3480,
+  "sequence": 3481,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T06:23:46.933Z",
-  "checkpointed_at": "2027-01-01T06:23:46.933Z",
-  "base_revision": "ada648a248e97c95b98b5f39f75dc223854f045f",
+  "observed_at": "2027-01-01T06:25:00.238Z",
+  "checkpointed_at": "2027-01-01T06:25:00.238Z",
+  "base_revision": "fe8149307e92610209a1f19c1a7e77b5dd97ffc4",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -18,10 +18,10 @@
   },
   "position": {
     "branch": "Dungeons of Doom",
-    "dungeon_level": 4,
+    "dungeon_level": 5,
     "max_dungeon_level": 5,
-    "turn": 2199,
-    "x": 17,
+    "turn": 2235,
+    "x": 40,
     "y": 11
   },
   "stats": {
@@ -385,10 +385,12 @@
     "T2039 D5 hobgoblin wielded cursed lance, killed with one +1 sword attack, XL4 43HP/7Pw; corpse and cursed lance x43,8 left. Jackal attacked at D5 native stair T2045, killed T2048 after 2 misses, HP40/43, corpse x39,10. T2049 ascended to D4 (35,15) native down, exact dust Elbereth, no visible hostile/pet. Route toward D3 price identification.",
     "T2049→2084 D4 known route down35,15→38,13→38,9→30,9→30,8→29,6→26,6→25,6→24,7→24,8→23,9→22,12→21,12→17,11. No hostile encountered, full regen. Ascended D3 native down64,12 T2084 full HP43/43 AC3 XL4 $266.",
     "D3 T2120 peaceful greeting; sale tile74,14, offers M4,w23,x38,y8,H113,C38,h56,v19,G38,I66,K56,L75; all declined/recovered with $266 unchanged. Exited at72,15. T2150 cursed identify y read, o exact enchant armor. T2158 targeted O with UC enchant armor after isolating as sole worn armor, then all other armor re-equipped T2162 AC-1; w blessed enchant weapon read T2163 +3 sword; exact inventory.",
-    "T2163→2199 retraced safe D3 route via72,15→74,11→75,8→74,6→65,4→64,7→67,9→67,15→66,15→64,12; no hostiles, D4 native up17,11 reached full HP43/43 AC-1."
+    "T2163→2199 retraced safe D3 route via72,15→74,11→75,8→74,6→65,4→64,7→67,9→67,15→66,15→64,12; no hostiles, D4 native up17,11 reached full HP43/43 AC-1.",
+    "T2199→2235 D4 previously explored direct route, no combat, D4 down35,15 dust read exact '[lb?ret?' T2234 (NOT Elbereth). D5 arrival up40,11 T2235 full43/43 AC-1, engraved '[?|ereth' still invalid; G at37,12 and noises in distance, pet not yet visible."
   ],
   "known_risks": [
-    "D3 general store visited peacefully, all offers declined/recovered, no debt and no actual sale. Cursed scroll u enchant weapon, x base100 unknown, don't read casually. Cursed wand I likely useful ray but unidentified, K/L unknown and cursed. H ring base300 includes polymorph/conflict; no wear without ID. C golden potion base100 may heal but not confirmed. M oil lamp price confirmed, apply for dark exploration. Remaining cursed gloves p and other items need uncurse; no confirmed healing or poison resistance. D5 ghosts/left pet as earlier, damaged Elbereth. No forced D3 door."
+    "D3 general store visited peacefully, all offers declined/recovered, no debt and no actual sale. Cursed scroll u enchant weapon, x base100 unknown, don't read casually. Cursed wand I likely useful ray but unidentified, K/L unknown and cursed. H ring base300 includes polymorph/conflict; no wear without ID. C golden potion base100 may heal but not confirmed. M oil lamp price confirmed, apply for dark exploration. Remaining cursed gloves p and other items need uncurse; no confirmed healing or poison resistance. D5 ghosts/left pet as earlier, damaged Elbereth. No forced D3 door.",
+    "Both D4 dust and D5 carved inscriptions are now invalid, exact text checked. D5 G visible upon return, prior peaceful gnome lord but reconfirm as appropriate. Do not equate any d with pet."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -398,7 +400,7 @@
     "D5 native up40,11 returns to D4 down35,15. CAUTION: engraving exact '[l|ereth' T1882, NOT Elbereth. Use stairs, checked route, conditional wands. Do not rely on an old engraving without current exact colon/read. D5 other stair not found."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Follow known D4 loop to native down35,15, then D5 verify threat/ghosts and pet; save near safe stair before end of wake.",
+  "next_action": "Explore original room north exit39,10 if clear; locate remaining descending stair/branch, get XP to XL5 then verified fountain dip. Retain safe stairs, save before next execution window.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -634,6 +636,12 @@
       "observed_at": "2027-01-01T06:23:46.933Z",
       "turn": 2199,
       "summary": "Verified arrival D4 T2199, same character HP43/43, AC-1, XL4 $266, no threats visible. No shop debt."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T06:25:00.238Z",
+      "turn": 2235,
+      "summary": "Returned D5 native up with full improved kit, exact invalid inscription, no immediate hostile attacks. D4 return route clear and HP unchanged. Pet not confirmed after return."
     }
   ],
   "model_metadata": {
