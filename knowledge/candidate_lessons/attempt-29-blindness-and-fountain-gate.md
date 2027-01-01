@@ -1,0 +1,15 @@
+# Candidate lessons — Attempt 29, T2559–2992 (NetHack 3.6.7-1)
+## Evidence
+- XL5, 53 max HP achieved on D6 T2745 via controlled ranged kill of rothe. D6 down stairs (31,8), safe southern circuit and ordinary hidden door discovered. Returned D5 T2771 to improve capabilities rather than descend prematurely.
+- D5 yellow light identified but speed 15 and the diagonal approach gave it enough actions to explode T2875. Blind until T2961. Retreat along verified corridor, no attacking unidentified creatures. Ghosts eventually blocked either side, but only 1 HP touches and natural regen; no dangerous movement or unconfirmed potions.
+- With vision restored, Floating Eye identified immediately adjacent at x22,7: no melee due passive paralysis, two UC daggers hit, orcish missed, one known UC gem killed T2966. Fresh corpse consumed T2970: exact mental acuity message, intrinsic telepathy. All four projectiles recovered. Telepathy mitigates future blindness but does not detect mindless opponents.
+- Yellow light source: monst.c speed 15 AT_EXPL AD_BLND 10d20; treat visible approach as high-priority ranged/avoid, do not assume normal movement outruns it. When blind, use known route, checked movement, nonattack m+direction when uncertain; a remembered I is not verified current occupant. Restore sight before risk.
+- Ghosts: monst.c speed3 AC-5 touch1d1, wallwalk; do not fight optional ghosts repeatedly to free passage. Their slow movement can nonetheless cut off escape while waiting; prefer distance and open room.
+## Fountain gate
+- Official [3.6.7 release source](https://github.com/NetHack/NetHack/tree/NetHack-3.6.7_Released): fountain.c lawful XL>=5, single non-artifact long sword, 1/6 Excalibur outcome, then bless/rustproof; other outcomes include 2–6 water moccasins, demon, nymph, pools, curse/rust/dry. At full HP, do not mistake eligibility for safe execution.
+- monst.c moccasin speed15 1d6 AD_DRST; mhitu.c qualifying poison attack has 1/8 chance calling poisoned(...30), attrib.c with no poison resistance 1/30 instant death on that event. Death possible irrespective of HP; seek poison resistance or proven escape first.
+- dig.c direct digging down while standing on a fountain gushes and dries it, not immediate hole! engrave.c forbids engraving on a fountain. Prepare a separate verified landing/escape tile and do not assume a crowd permits movement there. D5 fountain remains undipped at T2992.
+- Correct previous false inference: shrieker, cave spider and red mold **lack M1_POIS** and have MR_POISON conveyance in official monst.c; fresh corpses are potential poison resistance sources, not guaranteed (verify eat.c and species-specific effects). Passive mold attacks require ranged combat. Still verify actual freshness and hunger.
+- D5 altar verified p blessed DUAM XNAHT, o uncursed KERNOD WEL. Price-identify p at D3 if feasible. No blind scroll/wand use. 
+## Outcome
+T2992 native save D5 (5,4), 53/53 HP, AC -1, XL5 171 XP, no current blindness, telepathy. Pet last seen east D5 not dead or verified adjacent. CP3497 validated; no changes to main.
