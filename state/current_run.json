@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3442,
+  "sequence": 3443,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T03:37:42.020Z",
-  "checkpointed_at": "2027-01-01T03:37:42.020Z",
-  "base_revision": "573e2598c097dbc86c1ee9fefa1f07eddb96e7c1",
+  "observed_at": "2027-01-01T03:43:28.130Z",
+  "checkpointed_at": "2027-01-01T03:43:28.130Z",
+  "base_revision": "b14c68a4cf0678dee0eaa193f3dd0b1ee06453be",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 1,
     "max_dungeon_level": 1,
-    "turn": 1,
-    "x": 9,
-    "y": 7
+    "turn": 126,
+    "x": 67,
+    "y": 13
   },
   "stats": {
     "hp": 18,
@@ -33,7 +33,7 @@
     "xl": 1,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 0,
+    "gold": 2,
     "strength": 18,
     "strength_display": "18/02",
     "dexterity": 12,
@@ -44,7 +44,8 @@
     "experience_points": null
   },
   "confirmed_protections": [
-    "Starting +3 shield, AC6, +1 long sword; inherent cold resistance and stealth per verified source. No further observed protections."
+    "Starting +3 shield, AC6, +1 long sword; inherent cold resistance and stealth per verified source. No further observed protections.",
+    "Conditional slowdown wand f exists; not a reliable separate escape, charges unknown. T1 standard dwarf Valkyrie cold resistance/stealth; no light."
   ],
   "hypotheses": [
     "Starter d presumed tame, verify; x grid bug class likely, exact identity before combat."
@@ -82,20 +83,38 @@
       "quantity": 2,
       "wear": "carried",
       "notes": "Exact i T1. No starter light."
+    },
+    {
+      "letter": "e",
+      "identity": "orcish dagger",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "Goblin killed T84, doorway46,13 recovered T86. Check BUC before throwing near pet."
+    },
+    {
+      "letter": "f",
+      "identity": "iron wand, functionally identified wand of slow monster",
+      "buc": "noncursed",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "D1 east room67,15 T116, isolated pet traversed without reluctance T118 before dropping gold on same square; strong noncurse evidence, formal B/U unknown. T122/123 controlled engraving test exact 'The bugs on the floor slow down!' from wand of slow monster; remains appearance in i. One charge used, remaining unknown, do not assume guaranteed escape; appropriate hostile targets, line clear of pet/peaceful, verify."
     }
   ],
-  "identified_items": [],
+  "identified_items": [
+    "Iron wand f: slow monster functionally identified by exact engraving message T123; no carryover from prior attempts."
+  ],
   "map_summary": [
-    "D1 initial room x2–13,y6–11, hero9,7; pet d8,7, x7,10, east closed door13,8 and east open gap13,10. Both stairs not yet visible."
+    "D1 native up9,7, initial room x3–12,y7–10, closed east door13,8 not used, open east13,10→14,10→14,11→17,11→17,12→30,12→30,7→34,7→34,5→39,5 into NE room x40–50,y4–7. East exit51,5→52,5→52,6→53,6 dead end; 5 searches found nothing. South door48,8 opened from inside, corridor48,11→47,11→46,12→46,13 doorway into southern room x41–48,y14–16; goblin killed T84, e orc dagger acquired. North door41,13 not explored. East exit49,16→56,16→56,15→60,15→60,14→62,14→63,14 normal opened door into far east room x64–68,y13–15; closed door59,15 not assessed. Orc corpse65,15 exact farlook, avoid eating. Wand at67,15, gold collected, north opening67,12 unexplored. Current67,13, dog66,14, no visible hostile. Native down not yet found. Pet fetched spellbook, last seen carrying after T99, dropped T107 but location not verified, not carried by hero."
   ],
   "known_risks": [
-    "XL1, no independent escape or healing. No initial lamp, do not fight unknowns in darkness. Absolute conservative doorway rule from Attempt28: no destruction/kicking of unclassified locked doors. Mark and route elsewhere. No inherited randomized identities or map."
+    "XL1, no independent escape or healing; no light, dark exploration only single checked steps. Grid bug killed T4, goblin killed T84 one hit, no damage in this block. Locked or unknown commercial door never broken; use normal o or route alternative. f slowdown conditional, not universal; BUC noncurse inferred only. Orc corpse unsafe; no eating."
   ],
   "escape_options": [
-    "Initial lit room, no escape items, stairs not yet observed; use pet and checked retreat, avoid darkness."
+    "D1 native up9,7 is surface exit, do not ascend; known route south/west loop to initial room. Use pet, clear room, f slowdown where appropriate with checked line; no independent instant escape."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Inspect x, handle if appropriate, map room and exit; acquire light and armor before riskier exploration.",
+  "next_action": "Explore open north exit67,12; identify gold/gear/light and safe controlled XP. Native down unknown. Keep pet close and avoid unknown locked door damage.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -103,6 +122,12 @@
       "observed_at": "2027-01-01T03:37:42.020Z",
       "turn": 1,
       "summary": "Previous Attempt28 confirmed terminal and archived CP3441/report/candidates, all CI green. Original logged-in Hardfought EU launcher Ensslin r [none]; p nh367-hdf banner 3.6.7-1; deliberately n/v/d then verified lawful female dwarf Valkyrie + y. T1 welcome D1 (9,7) HP18/18 Pw1/1 AC6 XL1 St18/02 Dx12 Co20 In8 Wi8 Ch7 $0; exact initial inventory a +1 longsword wielded,b +0 dagger alternate,c UC +3 shield worn,d2 UC rations; no lamp. d8,7 x7,10. Normal screen after inventory close; live active, no game turn."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T03:43:28.130Z",
+      "turn": 126,
+      "summary": "T1→126 D1: exact grid bug killed T4; goblin one hit T84, no HP loss, recovered e orcish dagger T86. Open east/south routes, no destructive door; dog blocked corner, resolved by checked retreat/wait/diagonal T79–82. Far east room iron wand f T116, isolated dog stepped on it T118 without reluctance, dropped gold T119; recovered f and first gold T121. Exact dust Elbereth T122, wand engraving T123 'The bugs on the floor slow down!' functional slow monster, no harm. Extra gold T126 $2. Exact i at T126 a+1 sword,b+0 dagger,c UC+3 shield,d2 UC rations,e orcish dagger,f iron wand; no lamp. HP18/18 Pw1/1 AC6 XL1 unchanged, (67,13), pet local, normal. No native save during intermediate checkpoint."
     }
   ],
   "model_metadata": {
