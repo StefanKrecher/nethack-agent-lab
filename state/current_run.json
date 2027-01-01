@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3445,
+  "sequence": 3446,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T03:51:25.015Z",
-  "checkpointed_at": "2027-01-01T03:51:25.015Z",
-  "base_revision": "99e99322b35772c45d3a956f7e7e47192fa24f2f",
+  "observed_at": "2027-01-01T03:56:54.432Z",
+  "checkpointed_at": "2027-01-01T03:56:54.432Z",
+  "base_revision": "be784669065d37b4a4c07777e79e8bee4d6f3c6c",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,20 +20,20 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 2,
     "max_dungeon_level": 2,
-    "turn": 310,
-    "x": 36,
-    "y": 13
+    "turn": 436,
+    "x": 35,
+    "y": 3
   },
   "stats": {
-    "hp": 18,
-    "hp_max": 18,
-    "power": 1,
-    "power_max": 1,
+    "hp": 26,
+    "hp_max": 26,
+    "power": 4,
+    "power_max": 4,
     "ac": 5,
-    "xl": 1,
+    "xl": 2,
     "hunger": "normal",
     "encumbrance": "unencumbered",
-    "gold": 3,
+    "gold": 10,
     "strength": 18,
     "strength_display": "18/02",
     "dexterity": 12,
@@ -46,7 +46,8 @@
   "confirmed_protections": [
     "Starting +3 shield, AC6, +1 long sword; inherent cold resistance and stealth per verified source. No further observed protections.",
     "Conditional slowdown wand f exists; not a reliable separate escape, charges unknown. T1 standard dwarf Valkyrie cold resistance/stealth; no light.",
-    "T286 +0 orcish helm worn, AC5, strong pet noncurse evidence."
+    "T286 +0 orcish helm worn, AC5, strong pet noncurse evidence.",
+    "XL2 at T345, HPmax26 Pwmax4; still AC5, no new confirmed resistances."
   ],
   "hypotheses": [
     "Starter d presumed tame, verify; x grid bug class likely, exact identity before combat."
@@ -66,8 +67,8 @@
       "identity": "+0 dagger",
       "buc": "unknown",
       "quantity": 1,
-      "wear": "carried",
-      "notes": "Exact i T1. T156 killed newt at range3 after retreat, recovered T160; T253 missed goblin, recovered T266."
+      "wear": "at the ready",
+      "notes": "Exact i T1. T156 killed newt at range3 after retreat, recovered T160; T253 missed goblin, recovered T266. T341 missed goblin, recovered T347 ready."
     },
     {
       "letter": "c",
@@ -90,8 +91,8 @@
       "identity": "orcish dagger",
       "buc": "unknown",
       "quantity": 1,
-      "wear": "at the ready",
-      "notes": "Goblin killed T84, doorway46,13 recovered T86. Check BUC before throwing near pet. T257 missed goblin, no slip; recovered T264 ready. BUC unknown."
+      "wear": "carried",
+      "notes": "Goblin killed T84, doorway46,13 recovered T86. Check BUC before throwing near pet. T257 missed goblin, no slip; recovered T264 ready. BUC unknown. T342 missed goblin, recovered T347."
     },
     {
       "letter": "f",
@@ -116,6 +117,30 @@
       "quantity": 1,
       "wear": "worn",
       "notes": "Goblin loot23,12 T261. Isolated drop12,10 T277, dog traversed T282 with no reluctance, recovered T285, worn T286 AC6→5. Formal B/U unknown."
+    },
+    {
+      "letter": "i",
+      "identity": "orcish helm",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "Goblin loot T347, spare; test BUC and exact enchant before use."
+    },
+    {
+      "letter": "j",
+      "identity": "orcish dagger",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "Goblin threw at hero T340, missed; recovered from43,16 T351, separate from e."
+    },
+    {
+      "letter": "k",
+      "identity": "copper wand",
+      "buc": "unknown",
+      "quantity": 1,
+      "wear": "carried",
+      "notes": "D2 southeast room51,15 acquired T360. Do not zap or engrave until tested noncursed and safe."
     }
   ],
   "identified_items": [
@@ -124,16 +149,17 @@
   "map_summary": [
     "D1 native up9,7, initial room x3–12,y7–10, closed east door13,8 not used, open east13,10→14,10→14,11→17,11→17,12→30,12→30,7→34,7→34,5→39,5 into NE room x40–50,y4–7. East exit51,5→52,5→52,6→53,6 dead end; 5 searches found nothing. South door48,8 opened from inside, corridor48,11→47,11→46,12→46,13 doorway into southern room x41–48,y14–16; goblin killed T84, e orc dagger acquired. North door41,13 not explored. East exit49,16→56,16→56,15→60,15→60,14→62,14→63,14 normal opened door into far east room x64–68,y13–15; closed door59,15 not assessed. Orc corpse65,15 exact farlook, avoid eating. Wand at67,15, gold collected, north opening67,12 unexplored. Current67,13, dog66,14, no visible hostile. Native down not yet found. Pet fetched spellbook, last seen carrying after T99, dropped T107 but location not verified, not carried by hero.",
     "D1 far east room north opening66,12 (not67)→66,11→65,11→64,10→64,8→64,7 normally opened north door into NE-most empty room x64–68,y3–6. South return path known. Newt at east room T150–153 four missed melee strikes and HP18→13; retreated with pet T154, dagger killed from distance3 T156, retrieved T160, $3. Gold previously dog dropped. '+'59,15 was actually thin spellbook as farlook T166, picked T168, not locked door. Southern room north door41,13→41,12→37,12 dead end, 10 searches T195–204 no result; returned via46,13 and48,8 through N room/long loop, HP18 T225. Goblin corridor T252–259, two ranged misses, one melee hit killed T259, h helm recovered. Both daggers recovered. Current initial room12,10, pet12,9. **Only known untouched frontier is initial closed east door13,8; never force if locked.** Also 53,6 and37,12 corridor dead ends explored bounded. Native down not found.",
-    "D1 required access: initial east door13,8 opened normally T289; through14,8→15,9→18,9, hidden door19,9 found T304; locked. Source verified vanilla 3.6.7 mklev.c mkroom(SHOPBASE) only u_depth>1, dungeon.def no shop-bearing special D1, bones.c can_make_bones depth1 always false outside wizard. Therefore specific normal D1 locked door classified non-shop by version/source and observed level; only known remaining frontier after extensive D1 exploration. #untrap T305 no traps found, b_trapped source trap.c max6 at D1 with full18 HP, safe retreat and pet. One kick T306 door opened, no hostility or damage, revealed actual down21,10. D1 this is narrow evidence-based exception, never generalize to D2+ unknown doors (Attempt28). Entered D2 T310 full HP dog adjacent. D2 arrival native up36,13, room x28–36,y11–13, pet36,11, closed doors33,10 north and27,13 west, no visible hostile."
+    "D1 required access: initial east door13,8 opened normally T289; through14,8→15,9→18,9, hidden door19,9 found T304; locked. Source verified vanilla 3.6.7 mklev.c mkroom(SHOPBASE) only u_depth>1, dungeon.def no shop-bearing special D1, bones.c can_make_bones depth1 always false outside wizard. Therefore specific normal D1 locked door classified non-shop by version/source and observed level; only known remaining frontier after extensive D1 exploration. #untrap T305 no traps found, b_trapped source trap.c max6 at D1 with full18 HP, safe retreat and pet. One kick T306 door opened, no hostility or damage, revealed actual down21,10. D1 this is narrow evidence-based exception, never generalize to D2+ unknown doors (Attempt28). Entered D2 T310 full HP dog adjacent. D2 arrival native up36,13, room x28–36,y11–13, pet36,11, closed doors33,10 north and27,13 west, no visible hostile.",
+    "D2: initial room north door33,10 normally opened T315; corridor33,9→29,9→28,8, hidden door28,7 T325 opened normally. Large north room x25–38,y3–6, native down34,3, west closed door24,6 not assessed, east opening39,4. **Teleport trap35,4 triggered T338**, same level relocated43,17 in SE room x43–53,y12–17, pet initially separated. Goblin43,13 killed T345, gold7 and wand k51,15, extra dagger/helm. SE north doors45,11 and51,11 (51 opened T364). Corridor51,10→42,10→42,9→41,9→41,8; hidden passage40,8 found T383, west to39,8, boulder38,8 blocked (one attempted push T385 no move), no further push. Alternative via41,8→42,9→42,10→46,10→46,9→49,9→49,8→50,8→50,7→51,7→51,5→48,5→47,4→45,4 hidden passage found T426, exact tame dog43,4 identified, returned via42,4→39,4→38,4→37,3→35,3, avoid teleport trap35,4. Current35,3 adjacent native down34,3, tame dog37,3, no visible hostile. Native up36,13 known via north room28,7 and earlier route. D2 west door24,6 and initial room27,13 still safe unexplored candidates (normal opening only)."
   ],
   "known_risks": [
-    "XL1, HP18/18 AC5; no independent healing/escape, no current light. D2 shops may generate: NEVER force unclassified locked doors. D1 source-confirmed exception only, not precedent for D2."
+    "XL2 HP26/26, AC5, no independent healing/escape, no starter light. D2 teleport trap35,4 confirmed by exact displacement and trap glyph; avoid. Shop generation possible at D2, no destructive unclassified doors. Copper wand k BUC unknown, do not blind test. Pet reunited exact, do not abandon casually. Boulder38,8 immovable, don't repeatedly force."
   ],
   "escape_options": [
-    "D2 native up36,13 to D1 down21,10; safe lit room and pet; slowdown wand f conditional, no instant escape."
+    "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Explore D2 via normal door opening only, prioritize gold/cash sale, body armor/light, controlled XP. If locked choose other route; do not damage unclassified D2 doors.",
+  "next_action": "Resume Attempt29 T436 D2 x35,3, exact full HP. Pet reunited. Test k BUC in isolated safe room and identify if noncursed; test spare helm/second daggers, explore west doors normally or descend known stair after readiness. Prioritize body armor/light, XP, gold and early Excalibur plan. No forced unknown D2+ doors.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -159,6 +185,12 @@
       "observed_at": "2027-01-01T03:51:25.015Z",
       "turn": 310,
       "summary": "T286–310 D1: initial east door opened normally T289, new corridor and hidden door19,9 discovered T304 locked. Source review at exact 3.6.7: mklev.c excludes shop creation u_depth1, dungeon.def ordinary entrance and no special shop, bones.c can_make_bones depth1 false; dokick.c shop damage only shopdoor, trap.c b_trapped max6 at D1. Classified door non-shop, full18/18 and safe retreat, no alternative remaining viable, #untrap T305 no traps (not certainty), one kick T306 successful/no damage/no hostility. Revealed down21,10 actual colon. T309 dog20,10 adjacent, descended T310 D2 (36,13), HP18/18 Pw1/1 AC5 XL1 $3, pet36,11; new room no immediate threat. No native save during intermediate checkpoint."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T03:56:54.432Z",
+      "turn": 436,
+      "summary": "T310–436 D2. North route hidden door28,7 discovered T325, opened normally; down34,3. T338 step onto35,4 teleported from north room to43,17 with no HP loss; trap glyph ^ confirmed, no pet locally. Gold7 T340 $10, goblin threw orc dagger miss. b/e throws missed T341/342, one sword hit killed T345 and XL2 HP25/26 Pw4/4. Recovered both daggers/spare i helm T347 and j thrown orc dagger T351; copper wand k T360. HP26/26 T352. Explored north corridor, hidden passage40,8 T383, boulder38,8 push failed T385 no turn, alternative north loop via51,5→45,4, hidden passage T426. Exact farlook tame little dog43,4; reunited, returned to north room through39,4, bypassed trap35,4 via row3. Exact i T436 a+1 sword,b+0 dagger ready,e/j orc daggers, h +0 helm worn,i spare helm,c UC+3 shield,d2 UC rations,g thin spellbook,f iron slowdown wand,k copper wand,$10. T436 (35,3), pet37,3, HP26/26 AC5 XL2, no status effects; native S/y verified Ensslin launcher Resume [nh367-hdf] after read-only recovery of transient 'Missing terminal'. All controls and exact prior CI verified again before write. No action after saving."
     }
   ],
   "model_metadata": {
