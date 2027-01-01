@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3463,
+  "sequence": 3464,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T05:21:45.200Z",
-  "checkpointed_at": "2027-01-01T05:21:45.200Z",
-  "base_revision": "61da109c2329e87d219079750345fb596d59b366",
+  "observed_at": "2027-01-01T05:24:05.374Z",
+  "checkpointed_at": "2027-01-01T05:24:05.374Z",
+  "base_revision": "6473b57260561aba9f880c7ae2e0fa4a0191fd1a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 3,
     "max_dungeon_level": 5,
-    "turn": 1427,
-    "x": 72,
-    "y": 3
+    "turn": 1523,
+    "x": 13,
+    "y": 12
   },
   "stats": {
     "hp": 37,
@@ -189,7 +189,7 @@
     "Native up D5 x40,y11 exact colon; rothe speed9, avoid melee/group; stairs retreat before enemy adjacent; pet assist and safe ranged attacks, slow monster if reliable line. Permanent Elbereth on D2 x35,3. Native save confirmed current T1032."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "Navigate via known D3 west route to locked door13,13; reverify actual door local state and shop uniqueness classification from source + coordinates, G6 before any force. Prefer safe key/unlock if available; check #untrap and full health. If safe and no alternative, single bounded kick with immediate reassessment; otherwise stop. This is not authorization for any unclassified door.",
+  "next_action": "One single kick south at classified non-shop D3 door13,13, only while exact state T1523 full HP and no new threat. Verify. Retreat/reassess on changed HP/status/hostile.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -323,6 +323,12 @@
       "observed_at": "2027-01-01T05:21:45.200Z",
       "turn": 1427,
       "summary": "T1396–1427 D2 red mold18,11 deliberately bypassed through north approach, peaceful hobbit absent/local avoided, full HP37/37. Exact native down34,3 colon then descend to D3 T1427 (72,3) on up, HP37/37 Pw5/5 AC5 XL3 $103, no visible threat. D2 exhaustive bounded search unmet, not spending further turns randomly. Version source dungeon.def Mines branch at D2–4 (2,3) and D3 is ordinary level; mklev.c nonwizard normal shop creation exactly one mkroom(SHOPBASE) call in exclusive branch, mkroom.c mkshop makes one room. Known actual D3 general shop at east entrance73,15, x74–76, y14–16; remote locked13,13 cannot be same shop entrance, ordinary branch no multiple shops from this source. Need verify actual local door and no conflict, full HP, safe retreat; source trap.c b_trapped max 5+level_difficulty under5 and stun, check #untrap without assuming certainty. This supports a **conditional non-shop classification** ONLY for D3 13,13; no general forced unknown doors. No action at locked door yet."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T05:24:05.374Z",
+      "turn": 1523,
+      "summary": "T1427–1523 known route to D3 southwest 13,12, full37 HP, no status effects, $103. One unforeseen jackal killed near66,15 T1450 no HP loss; due visible frame latency reassessed before next move. Local door13,13 normal open again 'This door is locked.' T1522. #untrap south T1523 'You find no traps on the door' (not guaranteed). G0/G1 PASS settled exact local x13,12, normal state, clear escape x12,12→12,11→11,10. G6 PASS narrowly classified non-shop by version 3.6.7 ordinary D3, only one mkroom(SHOPBASE) in mklev.c exclusive branch, mkroom.c creates one room, dungeon.def no shop-bearing special D3; observed actual peaceful general store at73,15 on far opposite edge, cannot share same room boundary with locked13,13. dokick.c checks `*in_rooms(x,y,SHOPBASE)` for shopdoor. Current no key/pick; no other known accessible frontier D3, D2 exhaustive; no voluntary D5 nymph. Source b_trapped bounded damage plus stun; HP37, no nearby visible monster, retreat established. Permit one kick only, observe actual result, stop if hostile/trap/failed and reassess. This is not a general rule for unknown doors."
     }
   ],
   "model_metadata": {
