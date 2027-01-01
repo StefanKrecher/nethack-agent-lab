@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3468,
+  "sequence": 3469,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-01T05:37:44.560Z",
-  "checkpointed_at": "2027-01-01T05:37:44.560Z",
-  "base_revision": "5be86d53238fda1e77259a88273767ce8ba6c9ce",
+  "observed_at": "2027-01-01T05:41:43.633Z",
+  "checkpointed_at": "2027-01-01T05:41:43.633Z",
+  "base_revision": "dd314b610998798c280e33cfd11739c3cd4e99b5",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,8 +20,8 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 5,
     "max_dungeon_level": 5,
-    "turn": 1647,
-    "x": 40,
+    "turn": 1669,
+    "x": 38,
     "y": 11
   },
   "stats": {
@@ -48,7 +48,8 @@
     "Conditional slowdown wand f exists; not a reliable separate escape, charges unknown. T1 standard dwarf Valkyrie cold resistance/stealth; no light.",
     "T286 +0 orcish helm worn, AC5, strong pet noncurse evidence.",
     "XL2 at T345, HPmax26 Pwmax4; still AC5, no new confirmed resistances.",
-    "T1237 falling rock trap44,13 hard helm h mitigated damage to 2HP. T1247 XL3 full cap37 HP and Pw5; regen T1251 full37."
+    "T1237 falling rock trap44,13 hard helm h mitigated damage to 2HP. T1247 XL3 full cap37 HP and Pw5; regen T1251 full37.",
+    "T1646 worn helm stolen; current AC6, no helm. T1669 full HP37/37, no new resistances."
   ],
   "hypotheses": [
     "Starter d presumed tame, verify; x grid bug class likely, exact identity before combat."
@@ -85,7 +86,7 @@
       "buc": "unknown",
       "quantity": 1,
       "wear": "carried",
-      "notes": "Goblin loot T347, spare; test BUC and exact enchant before use. D4 T975 isolated drop19,12, pet did not visibly traverse that tile in 11 turns; no reliable BUC conclusion, recovered T988, do not equip. Current +0 h remains worn. T1179 price offer5, declined/recovered unpaid-free, BUC remains unknown."
+      "notes": "Goblin loot T347, spare; test BUC and exact enchant before use. D4 T975 isolated drop19,12, pet did not visibly traverse that tile in 11 turns; no reliable BUC conclusion, recovered T988, do not equip. Current +0 h remains worn. T1179 price offer5, declined/recovered unpaid-free, BUC remains unknown. T1646 h stolen by water nymph; current spare not worn."
     },
     {
       "letter": "k",
@@ -94,14 +95,6 @@
       "quantity": 1,
       "wear": "carried",
       "notes": "Isolated drop T437 at35,3, pet stepped without reluctance T438, exact tame swap T439, recovered T440. Dust Elbereth verified T441, k engraving explicitly identified wand of digging and erased dust; completed permanent Elbereth T442, colon verified. One charge used, remaining unknown. T1647 second engraving charge used on D5 native up40,11, exact Elbereth permanent verified. Remaining unknown."
-    },
-    {
-      "letter": "l",
-      "identity": "dagger",
-      "buc": "unknown",
-      "quantity": 2,
-      "wear": "carried",
-      "notes": "Hobbit loot T552; not BUC tested. T1555 picked dagger thrown by hostile hobbit (l), threw one T1556 killed hobbit, retrieved T1562; two expected by pickup/throw accounting, verify exact i."
     },
     {
       "letter": "m",
@@ -118,14 +111,6 @@
       "quantity": 1,
       "wear": "carried",
       "notes": "D3 corridor34,7 acquired T701 after gecko kill; identify before reading. T1168 general store sale offer30, declined and recovered no debt. Source 3.6.7 shk.c set_cost and base 100 for verified scare scroll sold-offer38 → shop markdown 3/8, o base80, candidates enchant armor or remove curse per objects.c. Do not treat either confirmed; BUC unknown."
-    },
-    {
-      "letter": "q",
-      "identity": "tripe ration",
-      "buc": "unknown",
-      "quantity": 1,
-      "wear": "carried",
-      "notes": "At D4 33,6 T793 after yellow mold kill; useful pet food/taming, don't eat casually."
     },
     {
       "letter": "d",
@@ -161,10 +146,11 @@
     "D2 T1206–1251: permanent Elbereth35,3 verified on pass, avoided teleport35,4 via row3. Known east loop to45,10, normal door45,11 opened T1234. T1237 falling rock trap44,13, hard helm mitigated to2HP; exact colon and b rock picked T1238. Avoid known trap44,13. West opening42,15→41,15→38,15→38,14, faced exact shrieker at38,13. Source 3.6.7 monst.c speed1 and NO_ATTK, hostile with shriek, killed with 2 checked melee hits T1247 before shriek, XL3 HP36/37 Pw5/5; poisonous corpse not eaten. Continued38,13→38,12→40,12, regen full37 T1251, loop toward west opening42,12. Current40,12 safe corridor. D2 still 4 known rooms; missing shop/branch likely hidden frontier elsewhere.",
     "D2 T1251–1396: SE west loop38,12→42,12 fully verified. T1253 `water falling on coins` and T1349 bubbling water: exact `sounds.c` vanilla3.6.7 proves fountain exists on D2, location unknown; correction: `someone counting money` and guard footsteps are VAULT sounds, not proof of shop on D2/D4. Actual shop on D3 verified cash register and Possogroenoe. #overview T1253 shows D3 general store and grave, D5 grave of post163-Kni-Hum-Mal-Law killed by rothe (game-provided public info; possible bones loot but unconfirmed, BUC risk). D2 failed bounded searches at boulder frontier39,8 (8), NE corner51,5 (8), north room west wall25,3 (8),25,5 (6), corridor18,6 (10), western room11,9 (10),11,11 (8),11,13 (8). No new passage. Peaceful hobbit exact farlook in top room32,5; bypassed without attack. Exact red mold F18,11 avoided (passive hazard, stationary). Current D2 west room11,13 full HP37/37, no immediate hostile. Don't continue purposeless random searches. Need reevaluate D3 locked door via exact source/geometry or other legitimate strategic path.",
     "D3 T1523–1543: classified door13,13 nonshop via exact sources and actual shop far away; three separately assessed kicks T1524/T1525/T1526 each WHAMMM!!!, door stayed locked, HP37/37, no trap/hostile. Fourth attempt was rejected by safety layer due repeated identical unsuccessful action; no execution (readback T1526). Do NOT retry forced opening or use indirect workaround; seek a key/unlock or different route. After controls/head/CI reverified, withdrew to northwest room x13,6. Hungry T1531, exact gnome zombie at15,6 then adjacent14,6, four checked melee hits (2 misses and 2 hits) destroyed T1537 no loss; unsafe corpse not eaten. Ate last UC d ration T1543, normal hunger now m3 rations + q tripe. #enhance T1543 confirmed long sword + dagger Basic, no available upgrade. Original native S/y and logged-in Ensslin launcher r [nh367-hdf] verified, no further action.",
-    "D4 T1645 native down35,15 exact dust Elbereth verified. D5 T1646 reentry on up40,11: adjacent nymph charmed, stole b rock and +0 worn h orc helmet, teleported out of local sight, no HP loss, AC5→6. Tame dog visible again (39,11 then40,12); exact identity reconfirm before interacting. Rothe alive at35,11 then36,11 T1647, old dagger glyphs32–34 row11. Permanent Elbereth engraved by k T1647 on native up40,11, colon exact. No visible nymph now, don't assume eliminated. Exact i after theft: $103 l2 daggers,a+1 sword,i spare orc helm BUC unknown,c UC+3 shield,m3 rations,q tripe,o base80 uncertain scroll,k digging,f slow,d2 gems. No worn helm. Current40,11 HP37/37, AC6, no status effects and dog local."
+    "D4 T1645 native down35,15 exact dust Elbereth verified. D5 T1646 reentry on up40,11: adjacent nymph charmed, stole b rock and +0 worn h orc helmet, teleported out of local sight, no HP loss, AC5→6. Tame dog visible again (39,11 then40,12); exact identity reconfirm before interacting. Rothe alive at35,11 then36,11 T1647, old dagger glyphs32–34 row11. Permanent Elbereth engraved by k T1647 on native up40,11, colon exact. No visible nymph now, don't assume eliminated. Exact i after theft: $103 l2 daggers,a+1 sword,i spare orc helm BUC unknown,c UC+3 shield,m3 rations,q tripe,o base80 uncertain scroll,k digging,f slow,d2 gems. No worn helm. Current40,11 HP37/37, AC6, no status effects and dog local.",
+    "D5 T1669: initial room x28–40 y11–13, E door41,11, corridor42,11→42,10→43,9; N door39,10; S opening37,14; W opening27,13. Rothe dog killed and ate T1665, no hero injury. Daggers/weapon glyphs row11 x32–34, y13 x37,39. Dog local x39,11 T1669."
   ],
   "known_risks": [
-    "D5 water nymph stole h worn helm and b rock on arrival T1646, teleported (not dead), possible further theft. Rothe x36,11 at distance4 alive, slowed status uncertain after offlevel. Dog at40,12 local (reconfirm fate). D5 native up40,11 permanent Elbereth exact T1647, don't attack while standing on it; stairs and pet/ranged as appropriate. HP37/37 XL3 AC6, no body armor/healing/light. Spare helm BUC unknown. Old b/e/j daggers on D5 row11 (currently empty inventory letters)."
+    "Water nymph remains unconfirmed killed after T1646 theft, teleported. Rothe confirmed dead T1665 dog ate corpse. D5 native up40,11 permanent Elbereth. Five or more weapon glyphs across room, exact identities verify on pickup. No carried projectiles in exact inventory T1669. No helmet/body armor/healing/light; spare i BUC unknown."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -175,7 +161,7 @@
     "Native up D5 x40,y11 exact colon; rothe speed9, avoid melee/group; stairs retreat before enemy adjacent; pet assist and safe ranged attacks, slow monster if reliable line. Permanent Elbereth on D2 x35,3. Native save confirmed current T1032."
   ],
   "objective": "Early resource and controlled XP development, safe body armor, light, pet, food, ranged and Excalibur at XL5. No destructive unknown locked doors.",
-  "next_action": "While on exact permanent Elbereth, observe one turn to allow pet to engage rothe if safe; don't attack from engraving. If pet not engaging, step to safe nonadjacent position (avoid nymph) and use cleared ranged line, retreat to stair/Elbereth promptly. Recover daggers and armor loot only after threat neutralized. Pet-assisted spare helm BUC test when safe.",
+  "next_action": "Recover projectile weapons on clear room floor, safely test spare helm BUC with pet, map D5 cautiously, preserve safe upstairs.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -339,6 +325,12 @@
       "observed_at": "2027-01-01T05:37:44.560Z",
       "turn": 1647,
       "summary": "T1609–1645 known D4 route no damage, exact inventory l2; D4 native down35,15 dust Elbereth verified. D5 (40,11) T1646 water nymph stole b rock and worn h +0 orc helm on immediate arrival, teleported, no HP loss AC6. Pet d39,11 then40,12 recovered local; rothe alive. Source onscary plus known safe engraving mechanism justified k charge, permanent Elbereth exact T1647 at native up40,11. Exact i after theft confirms only b/h lost and l2. Full HP37/37. Avoid further unnecessary theft, don't pretend nymph defeated. No native save."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T05:41:43.633Z",
+      "turn": 1669,
+      "summary": "Recovery from local display formatting exception; terminal reobserved normal live state, exact i confirmed no q tripe or l daggers, HP37/37 AC6. Dog ate rothe corpse T1665."
     }
   ],
   "model_metadata": {
