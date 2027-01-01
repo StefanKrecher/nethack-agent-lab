@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3410,
+  "sequence": 3411,
   "run_id": "attempt-27",
-  "status": "paused",
-  "observed_at": "2027-01-01T00:27:01.531Z",
-  "checkpointed_at": "2027-01-01T00:27:01.531Z",
-  "base_revision": "63777a183740f460eeac6371e074aafc8d4438f0",
+  "status": "active",
+  "observed_at": "2027-01-01T00:34:18.416Z",
+  "checkpointed_at": "2027-01-01T00:34:18.416Z",
+  "base_revision": "1594c3989d508ba40d09f1c9c2bbd8d66a36ee30",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -2243,15 +2243,9 @@
     }
   ],
   "objective": "Prepare for Castle and wishing, then quest/endgame preparation; survival first.",
-  "next_action": "Resume native Attempt27 T21723 D24 x38,y10; exact game/version and CP before moving. Descend one action from proven >, observe D25 before further input, identify whether ordinary or Castle (source D25–28 possible). Apply G7 Castle: reflection/MR/PR/FR/CR/shock, full HP, s UC opening (unknown charges), x UC persistent ring, G2 heals, source west up/actual retreat, no teleport, avoid moat eels and drawbridge crushing, no falling through trapdoor; do not fight strong fast monsters on arrival. If Castle, plan safe first tower and wand; do not consume a wish without complete capability-gap assessment.",
+  "next_action": "Verified native D24 >38,10 and account/version. Descend exactly once, verify D25 arrival before further input, no resting or movement until G3/G7 passed.",
   "pending_prompt": null,
   "evidence": [
-    {
-      "kind": "direct_terminal_observation",
-      "observed_at": "2026-12-31T18:28:27.530Z",
-      "turn": 19527,
-      "summary": "Mines5 east x73,7 full103HP, AC−6, XP8538, gold96 normal unencumbered. Exact w healing and s pancake picked; lamp off, dog74,6 eating. S/y native save returned exact account Ensslin Resume last save [nh367-hdf]."
-    },
     {
       "kind": "direct_terminal_observation",
       "observed_at": "2026-12-31T18:34:00.074Z",
@@ -2731,6 +2725,12 @@
       "observed_at": "2027-01-01T00:27:01.531Z",
       "turn": 21723,
       "summary": "Medusa killed earlier; exact native down38,10 under statues; 111/111 HP Pw22/22 AC−4 XL11/12605, normal and unencumbered. Exact I UC wand of opening s, A shield worn, x ring carried, bag39. Native S save confirmed launcher Ensslin Resume last save [nh367-hdf]."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-01T00:34:18.416Z",
+      "turn": 21723,
+      "summary": "Same account Ensslin native r, 3.6.7-1 postrelease. Restored D24 T21723 HP111/111 Pw22/22 AC−4 XL11/12605 and exact : staircase down with Medusa/Perseus statues. AX terminal parser recovered after dynamic row-node ID change, controls/head/CI reverified, no game-state drift."
     }
   ],
   "model_metadata": {
