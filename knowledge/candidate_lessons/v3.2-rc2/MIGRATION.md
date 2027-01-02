@@ -1,0 +1,12 @@
+# v3.2-RC2 offline migration record — 2027-01-02 UTC
+
+Owner explicitly approved the one-time reviewed merge of RC2 to main and lossless runtime synchronization. The authorization is for migration only; gameplay and the existing automation remain paused. No further control changes have been authorized.
+
+- Candidate: 38da72734313e1f19ddea6ed74cbae983b88fb4c.
+- [Main PR #1](https://github.com/StefanKrecher/nethack-agent-lab/pull/1), reviewed exact head 59dfb8e4dd781c5b88b51cbb8d49dcf9efbe207a, merged to main e527658608226ae790f4f53925c56dafe9fb0675.
+- Independent read-only review (GPT-6.2 Astra/high as actually invoked for the candidate): approve **offline promotion only**; all nine tool files match pinned candidate Git blob SHA, 62 Node and 17 Python tests, no critical merge blocker. This does not establish production/live tty compatibility.
+- CI: [PR #1 validate](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/53283281416), [main validate](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/53283361120), [runtime validate](https://github.com/StefanKrecher/nethack-agent-lab/actions/runs/53283462993); each job logs independently confirmed 62 Node passing, 17 Python passing, and repository/checkpoint checks passed.
+- [Runtime sync PR #2](https://github.com/StefanKrecher/nethack-agent-lab/pull/2), merge commit 4aff4f071b897f73bb811fcad170751406ffda71. The prospective and final merge diff from the preceding runtime head was exactly the 23 RC2 promotion files. Runtime merge base is the new main SHA. No force push/checkpoint replacement/parallel execution.
+- Checkpoint attempt-29 CP3532, turn 4639, D9, status paused, exact preserved checkpoint blob SHA 4e140cf5b9e5b58b4a005ab372ab1b8e98e822be; STATUS, LESSONS_LEARNED.md, and all five archived final checkpoints/reports (Attempts 24–28) read back with unchanged blobs. No gameplay or browser interaction; native save not loaded. Schedule is_enabled=false confirmed.
+
+Next: additional explicit authorization must identify the new main control SHA and authorize the controlled live integration/pilot. Until then no gameplay or schedule activation. The existing disabled schedule retains its previous instructions; update its pinned revision/protocol only under appropriate explicit authorization, without enabling it for the pilot. Initial adapter support remains limited and a genuine live observation/capture and prompt-mode check is still required before turn-taking input. No claim of successful Ascension or live verification.
