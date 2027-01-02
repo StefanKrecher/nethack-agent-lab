@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3535,
+  "sequence": 3536,
   "run_id": "attempt-29",
-  "status": "active",
-  "observed_at": "2027-01-02T11:11:29.715Z",
-  "checkpointed_at": "2027-01-02T11:11:29.715Z",
-  "base_revision": "ada1ccf35309d59754fce939e87e5529b49d0020",
+  "status": "paused",
+  "observed_at": "2027-01-02T11:13:24.623Z",
+  "checkpointed_at": "2027-01-02T11:13:24.623Z",
+  "base_revision": "a1f2f92e91d1708fe488e268f28bd63bb7a54d46",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -430,8 +430,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "Authorized controlled v3.2-RC2 pilot, start T4639, absolute maximum T5639. Preserve Attempt 29; no continuous automation or new game; stop on death, ascension or unresolved technical blocker.",
-  "next_action": "T4640 D9 x61,11 HP26/59 AC1. Water moccasin N61,10 replaces quasit, rust monster SE62,12. Poison risk persists, new independent tactical review for next action. J now 2 successful charges observed; no known healing, PR or assured escape. Native save remains possible at genuine pilot end. One turn consumed of 1000 cap.",
+  "objective": "Controlled v3.2-RC2 pilot terminated at unresolved guard blocker after one world turn of cap. Native save confirmed, no automation. Preserve current character; no resumption until explicit authorization of a reviewed safe plan/guard correction.",
+  "next_action": "PAUSED: T4640 D9 x61,11 HP26/59 AC1. Water moccasin N, rust monster SE, life saving unused. Independent reviewer selected one SW step to x60,12 ordinary visible corridor, opens Chebyshev separation from both to 2; no verified interruption/safe arrival due faster enemies and possible poison. Exact RC2 assess returned BLOCK RETREAT_NOT_PROVEN with conservative flags false. Do not falsify fields or use inferior repeated random polymorph simply to satisfy guard. Need candidate reviewed emergency mobility exception and farlook prompt compatibility; no live input until authorized. Native S save y confirmed, launcher same account and Resume [nh367-hdf] visible.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -997,6 +997,12 @@
       "observed_at": "2027-01-02T11:11:29.715Z",
       "turn": 4640,
       "summary": "First real v3.2 guarded action: frame attempt-29:1dd99200:4639, decision REVIEW_REQUIRED reasons ITEM_OR_BUC_OR_CHARGE_UNKNOWN/POLYMORPH_LAST_RESORT, independent high-reasoning reviewer approved this exact single J north at quasit; no proven safer ready alternative. Guarded relay exact z prompt, J letter, direction prompt, numeric8. 'The quasit turns into a water moccasin!' observed, two distinct More pages acknowledged with no extra game action, rust shoes completely, bite -1 HP. Result OBSERVED / OBSERVED_EFFECT_UNVERIFIED (actual transformation separately verified), T4640 HP26/59 AC1, same pos; one world turn, q unused. Frame attempt-29:c3743cfc:4640."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T11:13:24.623Z",
+      "turn": 4640,
+      "summary": "At fresh frame attempt-29:c3743cfc:4640, independent reviewer favored one SW step (x60,12) with 2-tile separation, but could not prove safe arrival due enemies speed15/18. Exact guarded assess returned BLOCK RETREAT_NOT_PROVEN; zero input for proposed movement. No deliberate repeated hopeful polymorph or other blind risk. Native S save confirmed y, same Ensslin launcher Resume [nh367-hdf]. Pilot ended after exactly +1 world turn, q unused, HP26/59 AC1, no automation activation."
     }
   ],
   "model_metadata": {
