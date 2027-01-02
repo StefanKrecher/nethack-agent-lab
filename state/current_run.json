@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3533,
+  "sequence": 3534,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-02T11:00:26.315Z",
-  "checkpointed_at": "2027-01-02T11:00:26.315Z",
-  "base_revision": "06293aae99b47a421d7edcb4e6a3508e78ee1711",
+  "observed_at": "2027-01-02T11:08:04.758Z",
+  "checkpointed_at": "2027-01-02T11:08:04.758Z",
+  "base_revision": "c58c801790f9a72a8d391b09bbda863f4d75673d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -417,7 +417,8 @@
     "D5 save up40,11 full HP53/53, invalid '[?|ereth' engraving. Ghosts wallwalk, no immediate hostile visible but distant noises; dog last local D5 x34,13 around T3476, no confirmed injury/death, recover before deeper descent. D5 fountain undipped; no poison resistance/confirmed healing teleport/MR/reflection. g wand light tested twice, low fuel M OFF. One UC ration + UC lembas; D5 stash x21,9 two UC rations and v UC purple-red base50, cursed items. Verified weight allows narrow diagonal after dropping v. Avoid prior unclassified locked doors.",
     "D8 two soldier ants speed18 fatal poison risk, pet killed T4429, no poison resistance. Hero on intact ward58,16; do not fight from ward or rely on remembered out-of-sight positions.",
     "D9 soldier ant is active near new ward69,15. D8 has ≥2 soldier ants and leather golem, pit12,14, new hole10,13. No verified poison resistance. R 8 uses, do not rely on any charge.",
-    "Quasit adjacent north has poisoned claw/sting messages, HP58→57→41→40→27 T4636–39; max spike observed16 HP per turn. Rust monster southeast twice rusted shoes; AC1. Two correct typed dust attempts garbled ElberetF and El#ereth, did NOT protect. Current ward invalid. Both digging wands substantially depleted; no reliable escape. Native save at emergency preserves state, not resolution."
+    "Quasit adjacent north has poisoned claw/sting messages, HP58→57→41→40→27 T4636–39; max spike observed16 HP per turn. Rust monster southeast twice rusted shoes; AC1. Two correct typed dust attempts garbled ElberetF and El#ereth, did NOT protect. Current ward invalid. Both digging wands substantially depleted; no reliable escape. Native save at emergency preserves state, not resolution.",
+    "Pilot RC2 live adapter Farlook mismatch: target name replaces 'Pick an object' after cursor move; pre-dispatch observation caught, no turn input. Need candidate regression. Native game still T4639 immediate poison threat."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -429,7 +430,7 @@
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
   "objective": "Authorized controlled v3.2-RC2 pilot, start T4639, absolute maximum T5639. Preserve Attempt 29; no continuous automation or new game; stop on death, ascension or unresolved technical blocker.",
-  "next_action": "Native recovery confirmed exact T4639 D9 x61,11 HP27/59 AC1. Verify RC2 live capture + supported input bridge before gameplay; adjacent quasit north and rust monster southeast. No verified poison resistance, heal or escape. Review conditional alternatives; do not assume lifesaving is protection.",
+  "next_action": "RC2 local approved code linked via actual CUA I/O relay; inventory VERIFIED_INSPECTION, J UC marble/poly identity previously confirmed, q life saving worn, same T4639. Farlook cursor N moved with numeric8 and displayed exact quasit; prompt changed from Pick an object to quasit, so prevented dot and latched STOP; native Escape returned same character/position/T and cursor on hero; reinitialize after CI. Independent GPT-6.2 Astra/high reviewed conditional J north if no verified safer escape; live map west and SW cannot guarantee interruption of speed15 poison attacker. Assess exact action at fresh frame.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -983,6 +984,12 @@
       "observed_at": "2027-01-02T11:00:26.315Z",
       "turn": 4639,
       "summary": "Authorized v3.2 pilot at exact main e527658608226ae790f4f53925c56dafe9fb0675. Native launcher Ensslin and Resume [nh367-hdf] confirmed, login successful, 3.6.7-1 restore, matching T4639 D9 x61,11 HP27/59, AC1, XL6, ward El#ereth invalid. No turn-taking input. Automation remains disabled."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T11:08:04.758Z",
+      "turn": 4639,
+      "summary": "v3.2 RC2 guard/adapter/observe/threats/catalog Git blob hashes match exact main, Node local bridge invoked real createGuardedTTY; no raw gameplay bypass. Inventory query through gateway returned VERIFIED_INSPECTION unchanged T4639, J uncursed marble wand and q UC life saving worn. Farlook cursor north numeric8 revealed quasit, real UI changes prompt to name; gateway expected Pick an object, STOP before period; native Escape recovery verified T4639 unchanged. No world turns. CUA runtime does not permit code generation; use local approved pure guard with documented UI relay only."
     }
   ],
   "model_metadata": {
