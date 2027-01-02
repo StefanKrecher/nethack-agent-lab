@@ -1,5 +1,5 @@
 {
-  "directive_version": "3.1.0",
+  "directive_version": "3.2.0-rc2",
   "target": "one verified ascension",
   "server": "Hardfought",
   "preferred_region": "EU",
@@ -21,5 +21,18 @@
   "runtime_branch": "runtime",
   "require_owner_approved_control_sha": true,
   "require_runtime_ci_before_resume": true,
-  "mandatory_decision_gates": true
+  "mandatory_decision_gates": true,
+  "guard_required": true,
+  "guard_scope": "approved_main_only",
+  "require_offline_regressions": true,
+  "require_actual_adapter_compatibility": true,
+  "review_model_preference": [
+    "gpt-6.3-astra",
+    "gpt-6.2-astra"
+  ],
+  "review_reasoning_effort": "high",
+  "review_model_availability": "verify_actual_invocation",
+  "critical_action_batch_size": 1,
+  "require_separate_resume_authorization": true,
+  "early_poison_review_depth": 8
 }
