@@ -10,3 +10,8 @@ After confirmed death or ascension:
 7. Track turns, maximum depth, final depth, XL, result, model if verified, and directive revision. Don't treat missing values as zeros. If ascended, notify Stefan and stop unless instructed otherwise; otherwise start a new run only within authorization.
 
 v3.1: keep proposed learning in runtime LESSONS_LEARNED.md and knowledge/. Do not update the approved Playbook directly; request owner review. Archived final checkpoint: runs/<run_id>/final_checkpoint.json; report: runs/<run_id>/report.md.
+
+## v3.2 regression-driven learning and measurement
+For preventable failure, reconstruct only pre-decision observed facts, add a candidate negative test rejecting the old action and positive alternative with explicit residual risk, independent review and versioned source. Do not convert a candidate into controlling policy or executable runtime code. Track turns to milestones and capability acquisitions, unique eligible threat encounters, confirmed violations, blocked commands, unknown and false blocks separately; do not equate every block with avoided death. Update the baseline after verified terminal outcome; paused/unknown runs excluded from completed rate.
+
+RC2: record movement outcome verification (target reached, mismatch, reached with unexpected change) and reviewed false-block counts independently from confirmed violation/prevention. Do not equate any rejected input with an avoided death.
