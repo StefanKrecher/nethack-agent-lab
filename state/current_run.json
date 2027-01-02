@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3541,
+  "sequence": 3542,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-02T17:16:04.566Z",
-  "checkpointed_at": "2027-01-02T17:16:04.566Z",
-  "base_revision": "e0c36bbd95eb91fa87c5d0cf9b7b9f8732a9b04b",
+  "observed_at": "2027-01-02T17:17:46.222Z",
+  "checkpointed_at": "2027-01-02T17:17:46.222Z",
+  "base_revision": "2c06f2f1902c1df9176df030a862006804947e26",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 9,
-    "turn": 4642,
+    "turn": 4643,
     "x": 60,
     "y": 12
   },
@@ -422,7 +422,8 @@
     "Water moccasin at61,10 (actual polymorph replacement) bit once at T4640, -1 HP; PR not confirmed. Rust monster touched and completely rusted iron shoes; full item effect verified. Quasit no longer present in observed frame. J charge remaining unknown; do not assume further zaps.",
     "RC3 verified retreat T4640→4641 SW [61,11]→[60,12], HP26/59 unchanged; both enemies pursued, moccasin [60,11] N and rust [61,12] E. No guaranteed route, known west branch only south two squares.",
     "T4642 dust ward on fresh x60,12 actually caused rust monster AND water moccasin to flee, HP unchanged; engraving text itself not yet read, flee temporary and absent rust not eliminated.",
-    "Exact Elbereth confirmed T4642 via guarded non-turn look_here; both threats fled, rust not visible but no kill evidence. Stay on ward while recovering if approved guard supports that; do not infer no new threat or protection against immunity/ranged attacks. Actual RC3 false block on rest due physical reach unresolved; no turn sent."
+    "Exact Elbereth confirmed T4642 via guarded non-turn look_here; both threats fled, rust not visible but no kill evidence. Stay on ward while recovering if approved guard supports that; do not infer no new threat or protection against immunity/ranged attacks. Actual RC3 false block on rest due physical reach unresolved; no turn sent.",
+    "RC4 T4642→4643 actual one reviewed passive rest no HP loss, no HP gain, snake moved out of sight after flee; both known monsters offscreen not confirmed dead. Exact ward to re-read."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -433,8 +434,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "RC4 authorized bounded pilot, absolute cap T5639. Recover on exact verified ward using one independently reviewed action after fresh gateway inspection, then recheck actual state.",
-  "next_action": "T4642 restored exact D9 [60,12], HP26/59 AC1, exact Elbereth welcome message, snake [61,10], rust offscreen not dead, no current status. Fresh guarded look_here must observe exact message transition for new RC4 receipt. Review known offscreen rust from CP3540 and use exact risk-based one action.",
+  "objective": "RC4 verified actual ward recovery action; both known foes now offscreen, no visible hostile. Maintain verified exact ward, bounded recovery with complete known offscreen history then advance on safe route.",
+  "next_action": "T4643 same D9 [60,12], HP26/59 AC1, no visible monster/warning/status effect, previous rust offscreen after fleeing T4642; water moccasin last seen61,10 at T4642 now outside view after passive rest. Both known alive until proven otherwise. Fresh guarded look_here exact ward then review one more recovery action. Do not equate no visible monsters with all threats eliminated.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1036,6 +1037,12 @@
       "observed_at": "2027-01-02T17:16:04.566Z",
       "turn": 4642,
       "summary": "Owner authorized RC4 pinned reviewed patch ea8881201bfcd1528bd54277a4d837cdb235b9c9 plus pilot continuation. PR5 main b3a62a4d5715e5cf338aea23f78058528a69d39d CI53330362845, PR6 runtime e0c36bbd95eb91fa87c5d0cf9b7b9f8732a9b04b CI53330414379, CP3540 blob unchanged, 77 Node/17 Python tests and independent exact patch review. Actual saved same Ensslin launcher nh367-hdf restored version banner 3.6.7-1; T4642 D9 x60,12 HP26/59 AC1, welcome reads exact Elbereth. Snake at61,10; rust still unseen (not dead). No world turn consumed. No automation."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T17:17:46.222Z",
+      "turn": 4643,
+      "summary": "RC4 actual fresh look_here transitioned welcome to exact Elbereth message, VERIFIED_INSPECTION T4642 frame attempt-29:76af5ad8:4642, gateway-owned receipt. Exact independent review verified CP3541, visible water moccasin physical reach true and prior rust offscreen list. Guard REVIEW_REQUIRED REST_UNSAFE/RECOVERY_UNSAFE/WARD_RECOVERY_REVIEW. Exact review and fresh reobservations, one dot dispatched. Result REASSESS WARD_RECHECK_REQUIRED / WARD_RECOVERY_OBSERVED frame attempt-29:64531efd:4643; T advanced one, same pos and HP26/59 AC1; snake now absent from view, no new warning/status/message. No macro; re-inspect."
     }
   ],
   "model_metadata": {
