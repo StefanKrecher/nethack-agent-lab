@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3532,
+  "sequence": 3533,
   "run_id": "attempt-29",
-  "status": "paused",
-  "observed_at": "2027-01-01T09:40:55.835Z",
-  "checkpointed_at": "2027-01-01T09:40:55.835Z",
-  "base_revision": "839eebd30c7195a4eea933218525cf3179e83ed2",
+  "status": "active",
+  "observed_at": "2027-01-02T11:00:26.315Z",
+  "checkpointed_at": "2027-01-02T11:00:26.315Z",
+  "base_revision": "06293aae99b47a421d7edcb4e6a3508e78ee1711",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -428,8 +428,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "Preserve Attempt 29. User explicitly paused on 2027-01-01. No gameplay or schedule activation until expressly authorized.",
-  "next_action": "PAUSED on Stefan's explicit request 2027-01-01 10:39:57 MEZ. Native save confirmed for Ensslin nh367-hdf and automation disabled. Do not resume without Stefan's explicit authorization. On authorized resume, immediate emergency: Quasit north adjacent at (61,10), rust monster southeast adjacent (62,12), HP27/59 AC1. Dust ward El#ereth INVALID. Review reliable emergency options before any move; no confirmed poison resistance, healing, or escape charge. No intentionally testing life saving. Need countermeasure to quasit venom; don't default to repeated unreliable dust attempts.",
+  "objective": "Authorized controlled v3.2-RC2 pilot, start T4639, absolute maximum T5639. Preserve Attempt 29; no continuous automation or new game; stop on death, ascension or unresolved technical blocker.",
+  "next_action": "Native recovery confirmed exact T4639 D9 x61,11 HP27/59 AC1. Verify RC2 live capture + supported input bridge before gameplay; adjacent quasit north and rust monster southeast. No verified poison resistance, heal or escape. Review conditional alternatives; do not assume lifesaving is protection.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -977,6 +977,12 @@
       "observed_at": "2027-01-01T09:40:55.835Z",
       "turn": 4639,
       "summary": "Stefan requested pause 10:39:57 MEZ. Last observed D9 x61,11 T4639 HP27/59 Pw9/9 AC1 XL6 $239, normal status, invalid El#ereth. No gameplay after explicit pause. Native S save confirmed y, launcher Logged in as Ensslin and Resume last save [nh367-hdf] visible. Automation is_enabled=false schedule_status=paused confirmed."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T11:00:26.315Z",
+      "turn": 4639,
+      "summary": "Authorized v3.2 pilot at exact main e527658608226ae790f4f53925c56dafe9fb0675. Native launcher Ensslin and Resume [nh367-hdf] confirmed, login successful, 3.6.7-1 restore, matching T4639 D9 x61,11 HP27/59, AC1, XL6, ward El#ereth invalid. No turn-taking input. Automation remains disabled."
     }
   ],
   "model_metadata": {
