@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3537,
+  "sequence": 3538,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-02T16:54:21.050Z",
-  "checkpointed_at": "2027-01-02T16:54:21.050Z",
-  "base_revision": "61ebdda5a07a3a326dd334f9b78c87a7b4096c1a",
+  "observed_at": "2027-01-02T16:56:18.062Z",
+  "checkpointed_at": "2027-01-02T16:56:18.062Z",
+  "base_revision": "305eb0f5c953e256e90a195ba828127990a3d94d",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,9 +20,9 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 9,
-    "turn": 4640,
-    "x": 61,
-    "y": 11
+    "turn": 4641,
+    "x": 60,
+    "y": 12
   },
   "stats": {
     "hp": 26,
@@ -419,7 +419,8 @@
     "D9 soldier ant is active near new ward69,15. D8 has ≥2 soldier ants and leather golem, pit12,14, new hole10,13. No verified poison resistance. R 8 uses, do not rely on any charge.",
     "Quasit adjacent north has poisoned claw/sting messages, HP58→57→41→40→27 T4636–39; max spike observed16 HP per turn. Rust monster southeast twice rusted shoes; AC1. Two correct typed dust attempts garbled ElberetF and El#ereth, did NOT protect. Current ward invalid. Both digging wands substantially depleted; no reliable escape. Native save at emergency preserves state, not resolution.",
     "Pilot RC2 live adapter Farlook mismatch: target name replaces 'Pick an object' after cursor move; pre-dispatch observation caught, no turn input. Need candidate regression. Native game still T4639 immediate poison threat.",
-    "Water moccasin at61,10 (actual polymorph replacement) bit once at T4640, -1 HP; PR not confirmed. Rust monster touched and completely rusted iron shoes; full item effect verified. Quasit no longer present in observed frame. J charge remaining unknown; do not assume further zaps."
+    "Water moccasin at61,10 (actual polymorph replacement) bit once at T4640, -1 HP; PR not confirmed. Rust monster touched and completely rusted iron shoes; full item effect verified. Quasit no longer present in observed frame. J charge remaining unknown; do not assume further zaps.",
+    "RC3 verified retreat T4640→4641 SW [61,11]→[60,12], HP26/59 unchanged; both enemies pursued, moccasin [60,11] N and rust [61,12] E. No guaranteed route, known west branch only south two squares."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -430,8 +431,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "Owner-authorized RC3 continuation of bounded pilot (absolute stop T5639). Resolve D9 emergency by exact guarded reviewed risk-reducing alternative; preserve character and no autonomous schedule.",
-  "next_action": "T4640 restored matching position, HP, AC, adjacent snake and rust monster. Source-backed confirmed prior water moccasin N and rust monster SE; one SW move to mapped corridor x60,12 proposed, not guaranteed interruption/safe arrival. Submit only through exact RC3 gateway with fresh frame-bound independent review; assess actual outcome immediately.",
+  "objective": "RC3 pilot: one reviewed residual risk movement completed without HP loss; critical enemy pursuit remains. Resolve poison-contact emergency before optional progress.",
+  "next_action": "Reassess T4641 water moccasin adjacent N [60,11] and rust monster E [61,12]. Known south corridor [60,13],[60,14] but no observed exit; no safe arrival or interruption proof. Source-check bounded alternatives and independent review, G8/G9/G11. No blind move or repeated random polymorph.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1009,6 +1010,12 @@
       "observed_at": "2027-01-02T16:54:21.050Z",
       "turn": 4640,
       "summary": "Owner explicitly authorized RC3 adoption and pilot continuation, cap T5639. Exact reviewed patch d34368e838b25a7b52b1fc09d3cdc94583d5bfb0 promoted via PR3 main f503645528610a5407a7da8d62e8040be7a5f6d5 CI53327627598; PR4 runtime61ebdda5a07a3a326dd334f9b78c87a7b4096c1a CI53327714095, CP blob unchanged, 69 Node and 17 Python tests passed, separate adviser approved exact patch. Native same account resume nh367-hdf, version banner 3.6.7-1, T4640 D9 x61,11 HP26/59 AC1 XL6, ward El#ereth, same snake and rust glyph positions. No turn consumed. No permanent automation."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T16:56:18.062Z",
+      "turn": 4641,
+      "summary": "Actual RC3 guard REVIEW_REQUIRED RETREAT_NOT_PROVEN, critical POISON_CONTACT/UNKNOWN_BURST/LOW_HP, frame attempt-29:74bd0de9:4640; separate adviser approved exact movement SW [60,12] with false safeArrival and interruptsThreat flags; fresh pre-dispatch reobs matched. One numeric 1 input; after frame attempt-29:6d6edf1a:4641 position [60,12], HP26/59 AC1 unchanged, no status effects, both enemies repositioned. Gateway REASSESS REASSESS_CHANGED_CONDITION, MOVE_REACHED_WITH_CHANGE. No other world action or speculative guarantee. RC3 removed RC2 false block for this action; danger not ended."
     }
   ],
   "model_metadata": {
