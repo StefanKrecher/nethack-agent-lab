@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3538,
+  "sequence": 3539,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-02T16:56:18.062Z",
-  "checkpointed_at": "2027-01-02T16:56:18.062Z",
-  "base_revision": "305eb0f5c953e256e90a195ba828127990a3d94d",
+  "observed_at": "2027-01-02T16:59:02.886Z",
+  "checkpointed_at": "2027-01-02T16:59:02.886Z",
+  "base_revision": "d62f6f1655b6f778b3536d76070d04d80646b4bb",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 9,
-    "turn": 4641,
+    "turn": 4642,
     "x": 60,
     "y": 12
   },
@@ -420,7 +420,8 @@
     "Quasit adjacent north has poisoned claw/sting messages, HP58→57→41→40→27 T4636–39; max spike observed16 HP per turn. Rust monster southeast twice rusted shoes; AC1. Two correct typed dust attempts garbled ElberetF and El#ereth, did NOT protect. Current ward invalid. Both digging wands substantially depleted; no reliable escape. Native save at emergency preserves state, not resolution.",
     "Pilot RC2 live adapter Farlook mismatch: target name replaces 'Pick an object' after cursor move; pre-dispatch observation caught, no turn input. Need candidate regression. Native game still T4639 immediate poison threat.",
     "Water moccasin at61,10 (actual polymorph replacement) bit once at T4640, -1 HP; PR not confirmed. Rust monster touched and completely rusted iron shoes; full item effect verified. Quasit no longer present in observed frame. J charge remaining unknown; do not assume further zaps.",
-    "RC3 verified retreat T4640→4641 SW [61,11]→[60,12], HP26/59 unchanged; both enemies pursued, moccasin [60,11] N and rust [61,12] E. No guaranteed route, known west branch only south two squares."
+    "RC3 verified retreat T4640→4641 SW [61,11]→[60,12], HP26/59 unchanged; both enemies pursued, moccasin [60,11] N and rust [61,12] E. No guaranteed route, known west branch only south two squares.",
+    "T4642 dust ward on fresh x60,12 actually caused rust monster AND water moccasin to flee, HP unchanged; engraving text itself not yet read, flee temporary and absent rust not eliminated."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -431,8 +432,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "RC3 pilot: one reviewed residual risk movement completed without HP loss; critical enemy pursuit remains. Resolve poison-contact emergency before optional progress.",
-  "next_action": "Reassess T4641 water moccasin adjacent N [60,11] and rust monster E [61,12]. Known south corridor [60,13],[60,14] but no observed exit; no safe arrival or interruption proof. Source-check bounded alternatives and independent review, G8/G9/G11. No blind move or repeated random polymorph.",
+  "objective": "Temporary tactical control achieved: both monsters observed fleeing after new dust ward. Verify exact engraving, seek safe HP recovery without assuming flee duration or ward immunity.",
+  "next_action": "T4642 x60,12 HP26/59 AC1. Both foes visibly turned to flee, snake [61,10], rust offscreen (not dead). Guarded nonturn look_here to verify exact actual engraving before planning. Keep life saving unused. No automatic repeat or rest while credible danger.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1016,6 +1017,12 @@
       "observed_at": "2027-01-02T16:56:18.062Z",
       "turn": 4641,
       "summary": "Actual RC3 guard REVIEW_REQUIRED RETREAT_NOT_PROVEN, critical POISON_CONTACT/UNKNOWN_BURST/LOW_HP, frame attempt-29:74bd0de9:4640; separate adviser approved exact movement SW [60,12] with false safeArrival and interruptsThreat flags; fresh pre-dispatch reobs matched. One numeric 1 input; after frame attempt-29:6d6edf1a:4641 position [60,12], HP26/59 AC1 unchanged, no status effects, both enemies repositioned. Gateway REASSESS REASSESS_CHANGED_CONDITION, MOVE_REACHED_WITH_CHANGE. No other world action or speculative guarantee. RC3 removed RC2 false block for this action; danger not ended."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T16:59:02.886Z",
+      "turn": 4642,
+      "summary": "At T4641, new tile look_here via guard VERIFIED_INSPECTION 'You see no objects here.' (no engraving/trap reported) unchanged world turn. South retreat not RC3 eligible as rust distance remains1, unverified dead end. Source verified 3.6.7 monst.c rust touch 0 damage, water moccasin 1d6 poison; monmove.c onscary susceptible sighted nonhuman monsters, engrave.c DUST rn2(25)/letter stochastic. Independent adviser approved exact frame attempt-29:82ac1335:4641 single dust inscription. Adapter confirmed E prompt, '-', exact More, text echo Elbereth before Enter. At T4642 frame attempt-29:3c013b36:4642 actual messages 'The rust monster turns to flee. The water moccasin turns to flee.' HP26/59 unchanged; gateway OBSERVED_EFFECT_UNVERIFIED, flee separately verified, exact inscription pending look_here. No blind prompt input."
     }
   ],
   "model_metadata": {
