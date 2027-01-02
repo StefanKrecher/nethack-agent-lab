@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3544,
+  "sequence": 3545,
   "run_id": "attempt-29",
-  "status": "active",
-  "observed_at": "2027-01-02T17:21:22.608Z",
-  "checkpointed_at": "2027-01-02T17:21:22.608Z",
-  "base_revision": "0e0261ee1a4f7ae856edaf2b2bc53aac6ae9283a",
+  "status": "paused",
+  "observed_at": "2027-01-02T17:23:02.175Z",
+  "checkpointed_at": "2027-01-02T17:23:02.175Z",
+  "base_revision": "b138431dcb6f811613c6272485019d5fad98aa19",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -435,8 +435,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "Rest action observed without damage, R glyph reappeared at [63,12]. Verify current exact identity and ward; no assumed continuity of offscreen enemy.",
-  "next_action": "T4645 same D9 [60,12], HP27/59 AC1, R visible at [63,12], likely rust but not confirmed from glyph alone; water moccasin last seen T4642 [61,10] still offscreen. Guarded farlook exact target before further recovery, no raw keys; if unsupported prompt variant, safe recovery/stop. Current ward last verified T4644, re-inspect after identity.",
+  "objective": "RC4 verified recovery, +3 turns and +1 HP with no damage; genuine Farlook intermediate tile prompt compatibility blocker. Native save confirmed. Preserve current character and exact bounded pilot.",
+  "next_action": "PAUSED T4645 D9 [60,12], HP27/59 AC1. R glyph at [63,12] unknown identity (likely former rust, not proven). Ward last verified T4644, snake offscreen. Farlook guard on intended [63,12] opened mode; first east cursor moved [61,12], actual displayed 'lit corridor' instead of 'Pick an object', RC4 STOP DISPATCH_OUTCOME_UNKNOWN; no world turn. Escape recovery confirmed normal hero cursor and unchanged turn; native S y confirmed launcher Resume. Need generalized read-only intermediate Farlook cursor label compatibility and reinspection, no false certainty. No additional actions until separately authorized.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1056,6 +1056,12 @@
       "observed_at": "2027-01-02T17:21:22.608Z",
       "turn": 4645,
       "summary": "Third RC4 rest at T4644 exact ward frame attempt-29:ab743b3f:4644, fresh receipt and independent CP3543-bound review. Guard REVIEW_REQUIRED, one dot dispatched, actual REASSESS WARD_RECHECK_REQUIRED / WARD_RECOVERY_OBSERVED frame attempt-29:4b630e67:4645; HP27 unchanged, same pos; R glyph reappeared east at63,12; unknown identity not assumed. Stop recovery plan and inspect."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T17:23:02.175Z",
+      "turn": 4645,
+      "summary": "Guarded farlook of R glyph [63,12]: normal start T4645, ';' confirmed Pick an object, cursor [60,12]; exact first numeric6 moves cursor [61,12] with actual visible 'lit corridor' and unchanged displayed hero/HP/map/turn. RC3/RC4 allows label only at final target; gateway STOP DISPATCH_OUTCOME_UNKNOWN and latch. No further cursor/movement in latch. Native Escape recovery, observed normal hero cursor [60,12], same T4645, HP27/59, no world turn. Native save prompt S y confirmed same Ensslin launcher Resume [nh367-hdf]. RC4 +3 world turns, HP26→27, cumulative +6 from T4639; no damage or life saving use. Automation disabled."
     }
   ],
   "model_metadata": {
