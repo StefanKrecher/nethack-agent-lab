@@ -2,7 +2,7 @@
 
 **Ensslin — The Autonomous NetHack Ascension Experiment**
 
-Version 3.1.0 · Agent harness · 2026-12-21
+Version 3.2.0-rc2 · Agent harness · 2026-12-21
 
 Goal: achieve a genuine NetHack ascension through Ensslin's autonomous operation on Hardfought, prioritizing survival and verifiable results. This repository is the durable agent memory, not a game save or an autonomous bot implementation.
 
@@ -45,3 +45,6 @@ See [RESEARCH.md](RESEARCH.md), [SECURITY.md](SECURITY.md), and [CONTRIBUTING.md
 ## v3.1 operation
 [DECISION_GATES.md](DECISION_GATES.md) defines mandatory gameplay checks. [Branch policy](protocols/BRANCH_POLICY.md) defines control trust and runtime writes. **The canonical live checkpoint is on [runtime](https://github.com/StefanKrecher/nethack-agent-lab/tree/runtime).** State on main is the migration baseline. Read controls from an explicitly owner-approved main commit SHA; no gameplay until Stefan separately authorizes resumption.
 GitHub Actions runs structural and transition validation, tests, relative-link checks and high-confidence secret-pattern checks on pushes to main/runtime and PRs to main. It does not prove game facts, enforce gameplay gates, or prevent direct runtime pushes. GitHub-side branch protection requires verified owner configuration; see branch policy.
+
+## v3.2 candidate guard and regression validation
+Offline tools under `tools/v32/` check declared facts, decision rules, exact mocked terminal prompts, path/puzzle proposals, and decision/experiment metrics. `node --test tools/v32/regression.test.mjs` runs their offline tests. These tests are not a live game replay and do not guarantee survival. CI validates structure/transition and offline predicates; no automated live terminal deployment. Actual Dot integration, server-method compliance and owner-approved main SHA must be verified before an explicitly authorized pilot; no changes to the runtime save or automation on main approval alone.
