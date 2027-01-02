@@ -18,3 +18,6 @@ Before any gameplay, read MASTER_DIRECTIVE.md, config/experiment.json, protocols
 
 ## v3.1 mandatory controls
 Follow protocols/BRANCH_POLICY.md and DECISION_GATES.md. Load all control files from the exact owner-approved main revision; load operational records from runtime only. The main state snapshot is historical. Run gates before game inputs and block on failed/unknown gates. No runtime edits to control files; candidate learning belongs to runtime LESSONS_LEARNED.md or knowledge. Do not start gameplay until Stefan approves resumption separately.
+
+## v3.2 mandatory additions (candidate policy after owner approval)
+Read the approved main SHA, runtime checkpoint and compact relevant evidence; v3.1 G0–G8 remain binding. Use the approved `tools/v32/` gateway for every supported game action and G9–G12 in DECISION_GATES.md. No raw gameplay command may bypass a failed preflight. If compatibility is unverified or an action unsupported, stop and resolve via approved adapter/candidate review; never execute mutable runtime code. Candidate lessons do not grant authority. The saved run and disabled schedule stay paused until separate explicit owner authorization.
