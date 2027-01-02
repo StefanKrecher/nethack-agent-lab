@@ -1,13 +1,13 @@
 // Ensslin v3.2 CANDIDATE. Pure 3.6.7 decision filter; NO network, login or game inputs.
 // A PASS means only that supplied observable evidence satisfies these rules, not survival.
 import {verifyMove} from './observe.mjs';
-export const VERSION = '3.2.0-rc2';
+export const VERSION = '3.2.0-rc3';
 const MODES = new Set(['normal','menu','direction','item','confirmation','text','more']);
 const TYPES = new Set(['move','melee','ranged','rest','wait','search','descend','ascend','enter_special','invoke','pickup_amulet','offer_amulet','kick_door','force_door','dig_wall','dig_down','wield','apply','wear','remove','read','quaff','zap','engrave','pray','close_door','open_door','pickup','drop','eat','prompt_response','observe','inspect','save']);
 const DEFENSES = new Set(['retreat','cover','teleport','healing','sickness_cure','stoning_cure','sliming_cure','slow','sleep','elbereth','attack','dig','close_door','prayer','polymorph','safe_recovery','food']);
 const STAGES = new Set(['early','mines','sokoban','midgame','medusa','castle','quest','gehennom','invocation','return','planes','astral']);
 const RANGED_NAMES = /^(?:(?:(?:hill|stone|fire|frost|storm) )?giant|titan|ettin|soldier|captain|lieutenant|sergeant|shopkeeper|guard|(?:green-|woodland-|grey-)?elf|orc shaman|wizard of yendor|(?:master |arch-|demi-)?lich|(?:red |black |golden |guardian )?naga|aligned priest)$/i;
-const POISON_NAMES = /(?:soldier ant|killer bee|quasit|rabid rat|snake|cobra|spider|scorpion|homunculus)/i;
+const POISON_NAMES = /(?:soldier ant|killer bee|quasit|rabid rat|water moccasin|snake|cobra|spider|scorpion|homunculus)/i;
 const FLAYER_NAMES = /(?:mind flayer)/i;
 const DEMON_NAMES = /(?:demogorgon|orcus|yeenoghu|juiblex|baalzebub|asmodeus|geryon|dispater)/i;
 const WIZARD_NAMES = /wizard of yendor/i;
@@ -216,7 +216,16 @@ function strategy(s,a,r) {
 const FALLBACK_REASONS=new Set(['DUST_NOT_RELIABLE_ENOUGH','OFFENSE_NOT_RELIABLE_DEFENSE','POISON_ATTACK_OPTIONAL','ITEM_OR_BUC_OR_CHARGE_UNKNOWN','POLYMORPH_LAST_RESORT']);
 function fallbackEligible(s,a,r,reasons) {
   const e=a.emergencyFallback;
-  if(!r.critical||!e||e.frameId!==s.frameId||!text(e.rationale)||!text(e.failurePlan)||!Array.isArray(e.alternatives)||e.alternatives.length<2||new Set(e.alternatives.map(x=>x.kind)).size<2||e.alternatives.some(x=>!text(x.kind)||x.available!==false||!text(x.reason))||!reasons.length||reasons.some(x=>!FALLBACK_REASONS.has(x)))return false;
+  if(!r.critical||!e||e.frameId!==s.frameId||!text(e.rationale)||!text(e.failurePlan)||!Array.isArray(e.alternatives)||e.alternatives.length<2||new Set(e.alternatives.map(x=>x.kind)).size<2||e.alternatives.some(x=>!text(x.kind)||x.available!==false||!text(x.reason))||!reasons.length||reasons.some(x=>!FALLBACK_REASONS.has(x)&&!(x==='RETREAT_NOT_PROVEN'&&a.defense==='retreat'&&a.type==='move'&&a.residualRiskRetreat===true)))return false;
+  if(a.defense==='retreat'){
+    if(a.type!=='move'||a.residualRiskRetreat!==true||reasons.length!==1||reasons[0]!=='RETREAT_NOT_PROVEN'||a.reachable!==true||a.noKnownTrap!==true||a.routeFrame!==s.frameId||s.warningUnknown!==false||s.threatsComplete!==true||s.hazardAssessmentComplete!==true||s.status.some(x=>['terminal_illness','food_poisoning','stoning','sliming','strangled','drowning','grabbed','paralyzed','fainting','fainted','starved','blind','confused','stunned','hallucinating','wounded_legs','burdened','stressed','strained','overtaxed','overloaded'].includes(x)))return false;
+    // Strict lower-risk geometry, NOT a claim of safe arrival or complete interruption.
+    // No new line-of-fire or unknown threat, no concealment of residual damage possibility.
+    if(!Array.isArray(a.target)||!passable(s,a.target)||!r.hostile.length||r.hostile.some(t=>t.identity!=='confirmed'||t.attitude!=='hostile'||!Array.isArray(t.position)||t.lineDanger!==false||t.canOpenLine!==false||t.rayCapable===true||RANGED_NAMES.test(t.name)||t.baseKnown!==true||!Array.isArray(t.baseAttacks)||!t.baseAttacks.length||t.baseAttacks.some(a=>!['AT_BITE','AT_TUCH','AT_CLAW','AT_KICK','AT_BUTT','AT_STNG','AT_HUGS','AT_NONE','AT_TENT'].includes(a.method))||same(t.position,a.target)))return false;
+    const dist=(x,y)=>Math.max(Math.abs(x[0]-y[0]),Math.abs(x[1]-y[1]));
+    if(r.hostile.some(t=>t.distance!==dist(t.position,s.position)||dist(t.position,a.target)<dist(t.position,s.position)))return false;
+    return r.hostile.filter(t=>near(t)).length>0&&r.hostile.filter(t=>near(t)).every(t=>dist(t.position,a.target)>dist(t.position,s.position));
+  }
   if(a.defense==='polymorph')return ready(byId(s,a.itemId),s,false)&&a.clearLine===true&&a.selfTarget===false;
   if(a.defense==='elbereth')return a.medium==='dust'&&a.surfaceValid===true&&a.wardTargetSusceptible===true;
   if(a.defense==='attack')return a.damageAssessed===true&&a.isolated===true&&a.clearLine===true&&a.immediateThreatReduction===true;
@@ -301,7 +310,7 @@ export function createGateway(adapter,{review=null}={}) {
         resultVerification=check?'VERIFIED_MOVE':'MOVE_POSITION_ONLY_VERIFIED';
       }
       // Other effects still require explicit source/terminal evidence; OBSERVED is not proof of success.
-      return {verdict:'OBSERVED',resultVerification,before:before.frameId,after,decision,review:reviewRecord,inspectionReceipt:action.type==='inspect'?{query:receipt.query,evidence:receipt.evidence}:null,requiresReassessment:true};
+      return {verdict:'OBSERVED',resultVerification,before:before.frameId,after,decision,review:reviewRecord,inspectionReceipt:action.type==='inspect'?{query:receipt.query,evidence:receipt.evidence,variant:receipt.variant??null,identityVerified:false}:null,requiresReassessment:true};
     } catch {needsReconcile=true;return {verdict:'STOP',reasons:['GATEWAY_ERROR'],requiresReconcile:true};}
     finally{busy=false;}
   };
