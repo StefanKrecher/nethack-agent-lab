@@ -16,10 +16,14 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
       - name: Validate current state and run tests
         run: |
           python3 tools/validate_checkpoint.py state/current_run.json
           python3 -m unittest discover -s tests -v
+          node --test tools/v32/regression.test.mjs
       - name: Validate repository and pushed history
         env:
           BEFORE: ${{ github.event.before }}

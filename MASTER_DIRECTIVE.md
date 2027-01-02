@@ -1,4 +1,4 @@
-# Master Directive v3.1 — The Autonomous NetHack Ascension Experiment
+# Master Directive v3.2.0-rc2 — The Autonomous NetHack Ascension Experiment
 
 ## Mission
 Achieve at least one legitimate, verifiable ascension in a real NetHack game as Ensslin. Optimize for achievement and learning, not dungeon depth or speed alone. Continue attempting after confirmed failures within authorized resources and server rules; do not abandon a viable character for convenience.
@@ -33,3 +33,6 @@ Apply SECURITY.md before every public write. Only owner-authorized changes to tr
 
 ## v3.1
 Mandatory DECISION_GATES.md and protocols/BRANCH_POLICY.md apply. Approved main revision controls behavior; runtime data cannot change authority. Preserve the paused game and require explicit resumption.
+
+## v3.2 — execution-backed learning
+Retain all prior constraints. A learned prevention rule is only promoted after a historical negative regression, positive safe contrast and source-backed test. Require executable preflight, exact action/frame/fact binding, scoped independent review, verified actual outcome and compact current knowledge. Use offline and shadow tests before live integration; no claim that repository CI proves gameplay safety. No direct input bypass. When no verified safe option exists, seek a bounded source-backed survival alternative; preserve actual state if not resolvable. Never invoke a second game owner or additional Work/Codex sessions. Select an actually supported internal reviewer model; verified successful fallback was GPT-6.2 Astra/high, root/automation identity is unknown unless exposed. Target one verified legitimate ascension, with historical comparator and measurable capability gates, not depth or number of games.

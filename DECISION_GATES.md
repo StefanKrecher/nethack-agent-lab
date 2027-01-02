@@ -23,3 +23,12 @@ These are execution preconditions, not advisory knowledge. Before every turn-tak
 
 ## Enforcement contract
 Execution protocol requires gates; failure/unknown blocks routine/optional action. An independent reviewer may advise, but only the execution owner sends input. Gate checks are procedural instructions, not a claim that CI controls NetHack commands. Report repeat violations in postmortems and propose tested improvements.
+
+## v3.2 — additional mandatory execution and progress gates
+| Gate | Required precondition | Failure response |
+|---|---|---|
+| G9 — INPUT GUARD | Approved versioned `tools/v32/guard.mjs` and guarded adapter; current exact observation, action/target, observed map/door/stair/gear evidence, no intervening fact drift, one owner. PASS only for one logical action; exact prompts checked. | No input; reconcile. Unknown dispatch outcome latches until recovery. |
+| G10 — CAPABILITY BUDGET | Actual available healing, at least one ready response; early poison risk review for optional D8+ reconnaissance; MR/reflection and verified target-specific/no-teleport exits before dangerous special levels; reserve audit and actual return/food plan before invocation. Count known charge lower bounds and ready versus protected backups separately. | Seek distinct safer resource objective; use reviewed specific alternatives for bounded necessary recon; no blind descent. |
+| G11 — LEARNING/REVIEW | Historical failure rules must have negative+positive tests. Critical planned actions and narrowly scoped last-resort uncertain response require independent frame/action-bound review; verified immediate reliable emergency response does not wait for reviewer. | Reject original unsafe optional action; inspect, source-check, redesign; stop if genuinely unresolved. |
+| G12 — NO STALL | World turns since last meaningful capability, new verified frontier or objective result. After 100 turns require changed evidence or different objective; two bounded attempts at most, not identical risky probe loops. | Safe change of objective, not arbitrary progress/depth or permanent inactivity. |
+All G0–G8 apply as before. In emergencies prioritize verified survival responses; no exception to pause, identity, authorization, server rules, single ownership or repo branch trust. Use current displayed evidence, not glyph guess or exact ward as protection against every attack. CI and guards do not prove safety of factual assumptions.
