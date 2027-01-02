@@ -1,4 +1,4 @@
-# Master Directive v3.2.0-rc3 — The Autonomous NetHack Ascension Experiment
+# Master Directive v3.2.0-rc4 — The Autonomous NetHack Ascension Experiment
 
 ## Mission
 Achieve at least one legitimate, verifiable ascension in a real NetHack game as Ensslin. Optimize for achievement and learning, not dungeon depth or speed alone. Continue attempting after confirmed failures within authorized resources and server rules; do not abandon a viable character for convenience.
@@ -39,3 +39,6 @@ Retain all prior constraints. A learned prevention rule is only promoted after a
 
 ## v3.2-RC3 proposed pilot remediation
 Do not interpret survival-first as requiring certainty no NetHack action can provide. The bounded independently reviewed relative-risk retreat exception is an alternative only in a live critical situation with verified geometry and source-backed melee-only threats; it is not permission to travel blind or label an unproven escape safe. Apply only after explicit owner-approved new control revision and pilot authorization. The RC2 pilot showed the need for precise prompt-variant and real observed-result regressions.
+
+## v3.2-RC4 proposed ward recovery
+Separate enemy physical reach from the conditional inability to attack on a freshly verified intact ward. Permit no routine rest in danger. The narrow, independently reviewed one-action ward recovery exception requires exact current terminal inscription, version-verified susceptibility, no other threats, and fresh readback after every action; never relabel reach or claim guaranteed safety.
