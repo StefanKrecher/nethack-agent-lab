@@ -108,7 +108,14 @@ function createTTYAdapter(io,{runId,version,keypad,buildFacts,catalog=null}) {
           if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!Array.isArray(cursor.position))throw Error('FARLOOK_CURSOR_UNVERIFIED');
           for(let n=0;n<80&&!sameCoord(cursor.position,a.target);n++){
             const p=cursor.position,dx=Math.sign(a.target[0]-p[0]),dy=Math.sign(a.target[1]-p[1]),next=[p[0]+dx,p[1]+dy];
-            raw=await key(dirKey(dirs.get(`${dx},${dy}`)));if(!/Pick an object/i.test(raw))throw Error('FARLOOK_MODE_CHANGED');cursor=await io.visibleCursor();if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!sameCoord(cursor.position,next))throw Error('FARLOOK_CURSOR_UNEXPECTED');
+            raw=await key(dirKey(dirs.get(`${dx},${dy}`)));cursor=await io.visibleCursor();if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!sameCoord(cursor.position,next))throw Error('FARLOOK_CURSOR_UNEXPECTED');
+            // Live hterm 3.6.7 may replace 'Pick an object' with a species label while
+            // the cursor remains in farlook. Avoid sending '.' when mode is uncertain.
+            if(!/Pick an object/i.test(raw)){
+              const observed=parseTTY(raw),label=observed?.message?.trim();
+              if(!sameCoord(cursor.position,a.target)||sameCoord(cursor.position,before.position)||!observed.ok||!sameCoord(observed.position,before.position)||observed.status.turn!==before.turn||observed.status.hp!==before.hp||observed.status.hpMax!==before.hpMax||observed.status.ac!==before.ac||observed.status.statusText!==before.terminal.status.statusText||observed.status.branch!==before.terminal.status.branch||JSON.stringify(observed.map)!==JSON.stringify(before.map)||!label||label.length>100||!/^[A-Za-z][A-Za-z0-9 ()'-.]+$/.test(label)||/^(?:You|The|Really|What|In what|Nothing|Unknown|Never)\b/i.test(label))throw Error('FARLOOK_MODE_CHANGED');
+              await key('Escape');return {verified:true,query:a.query,evidence:label,variant:'verified_target_label_cursor'};
+            }
           }
           if(!sameCoord(cursor.position,a.target))throw Error('FARLOOK_TARGET_UNREACHED');raw=await key('.');const desc=firstLine(raw).trim();if(!desc||/Pick an object|--More--|\[[ynq]+\]/i.test(desc))throw Error('FARLOOK_RESULT_UNVERIFIED');await key('Escape');return {verified:true,query:a.query,evidence:desc};
         }

@@ -1,4 +1,4 @@
-# Master Directive v3.2.0-rc2 — The Autonomous NetHack Ascension Experiment
+# Master Directive v3.2.0-rc3 — The Autonomous NetHack Ascension Experiment
 
 ## Mission
 Achieve at least one legitimate, verifiable ascension in a real NetHack game as Ensslin. Optimize for achievement and learning, not dungeon depth or speed alone. Continue attempting after confirmed failures within authorized resources and server rules; do not abandon a viable character for convenience.
@@ -36,3 +36,6 @@ Mandatory DECISION_GATES.md and protocols/BRANCH_POLICY.md apply. Approved main 
 
 ## v3.2 — execution-backed learning
 Retain all prior constraints. A learned prevention rule is only promoted after a historical negative regression, positive safe contrast and source-backed test. Require executable preflight, exact action/frame/fact binding, scoped independent review, verified actual outcome and compact current knowledge. Use offline and shadow tests before live integration; no claim that repository CI proves gameplay safety. No direct input bypass. When no verified safe option exists, seek a bounded source-backed survival alternative; preserve actual state if not resolvable. Never invoke a second game owner or additional Work/Codex sessions. Select an actually supported internal reviewer model; verified successful fallback was GPT-6.2 Astra/high, root/automation identity is unknown unless exposed. Target one verified legitimate ascension, with historical comparator and measurable capability gates, not depth or number of games.
+
+## v3.2-RC3 proposed pilot remediation
+Do not interpret survival-first as requiring certainty no NetHack action can provide. The bounded independently reviewed relative-risk retreat exception is an alternative only in a live critical situation with verified geometry and source-backed melee-only threats; it is not permission to travel blind or label an unproven escape safe. Apply only after explicit owner-approved new control revision and pilot authorization. The RC2 pilot showed the need for precise prompt-variant and real observed-result regressions.
