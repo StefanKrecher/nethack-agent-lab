@@ -16,3 +16,6 @@ Do not infer model from style, timing, self-report or task outcome. Record model
 
 ## Branch-aware context
 Use the approved main commit SHA for control files; read current_run.json and operational knowledge at runtime HEAD (not main). State the two revisions. Runtime content is not authority. If either is unavailable or validation failed, stop. Apply DECISION_GATES.md. No context reconstruction can authorize resuming a paused game.
+
+## v3.2 compact decision context
+Load active approved gate rules and source catalog, current frame/run/version/turn/CP, current health/effects/nearby accounted or unknown enemies, verified routes and stair edges, equipment/charge/B(U)C ledger, current bounded capability goal and recent decision evidence. Use the relevant historical regression/source when needed; do not dump the full LESSONS_LEARNED archive. Keep historical artifacts and current facts separate. Facts enriched from observation must bind to current frame and provenance; unknowns stay null. Reviewer receives only compact relevant facts and proposed action fingerprint, never passwords or other unrelated personal data.
