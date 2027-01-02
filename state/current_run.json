@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3534,
+  "sequence": 3535,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-02T11:08:04.758Z",
-  "checkpointed_at": "2027-01-02T11:08:04.758Z",
-  "base_revision": "c58c801790f9a72a8d391b09bbda863f4d75673d",
+  "observed_at": "2027-01-02T11:11:29.715Z",
+  "checkpointed_at": "2027-01-02T11:11:29.715Z",
+  "base_revision": "ada1ccf35309d59754fce939e87e5529b49d0020",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 9,
-    "turn": 4639,
+    "turn": 4640,
     "x": 61,
     "y": 11
   },
   "stats": {
-    "hp": 27,
+    "hp": 26,
     "hp_max": 59,
     "power": 9,
     "power_max": 9,
@@ -195,7 +195,7 @@
       "quantity": 1,
       "buc": "uncursed",
       "wear": "carried",
-      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. T1984 exact engraving changed from verified Elbereth to random text; 3.6.7 engrave.c WAN_POLYMORPH exact effect, confirmed operational identity though game i still marble. One charge used, remaining unknown, do not zap self/pet, poly objects preserves BUC per zap.c."
+      "notes": "D5 second bones pile Kontroller grave67,8 T1953-56; unknown BUC, high curse likelihood, test at altar before use. Exact i T1956. Confirmed exact altar BUC T1980 and i T1981; inventory letters read back after pickup. T1984 exact engraving changed from verified Elbereth to random text; 3.6.7 engrave.c WAN_POLYMORPH exact effect, confirmed operational identity though game i still marble. One charge used, remaining unknown, do not zap self/pet, poly objects preserves BUC per zap.c. T4640 actual reviewed emergency zap north transformed quasit into water moccasin; two observed successful uses, remaining unknown."
     },
     {
       "letter": "K",
@@ -223,11 +223,11 @@
     },
     {
       "letter": "Q",
-      "identity": "+0 pair of very rusty iron shoes",
+      "identity": "+0 pair of thoroughly rusty iron shoes",
       "quantity": 1,
       "buc": "uncursed",
       "wear": "worn",
-      "notes": "D5 x36,13 floor loot T2000, BUC at altar T2018, worn T2021 AC5→3 exact i. T4639 twice rusted by rust monster, AC -1→1; still worn. Exact rust messages."
+      "notes": "D5 x36,13 floor loot T2000, BUC at altar T2018, worn T2021 AC5→3 exact i. T4639 twice rusted by rust monster, AC -1→1; still worn. Exact rust messages. T4640 exact 'Your pair of iron shoes rusts completely!' AC remains1."
     },
     {
       "letter": "R",
@@ -418,7 +418,8 @@
     "D8 two soldier ants speed18 fatal poison risk, pet killed T4429, no poison resistance. Hero on intact ward58,16; do not fight from ward or rely on remembered out-of-sight positions.",
     "D9 soldier ant is active near new ward69,15. D8 has ≥2 soldier ants and leather golem, pit12,14, new hole10,13. No verified poison resistance. R 8 uses, do not rely on any charge.",
     "Quasit adjacent north has poisoned claw/sting messages, HP58→57→41→40→27 T4636–39; max spike observed16 HP per turn. Rust monster southeast twice rusted shoes; AC1. Two correct typed dust attempts garbled ElberetF and El#ereth, did NOT protect. Current ward invalid. Both digging wands substantially depleted; no reliable escape. Native save at emergency preserves state, not resolution.",
-    "Pilot RC2 live adapter Farlook mismatch: target name replaces 'Pick an object' after cursor move; pre-dispatch observation caught, no turn input. Need candidate regression. Native game still T4639 immediate poison threat."
+    "Pilot RC2 live adapter Farlook mismatch: target name replaces 'Pick an object' after cursor move; pre-dispatch observation caught, no turn input. Need candidate regression. Native game still T4639 immediate poison threat.",
+    "Water moccasin at61,10 (actual polymorph replacement) bit once at T4640, -1 HP; PR not confirmed. Rust monster touched and completely rusted iron shoes; full item effect verified. Quasit no longer present in observed frame. J charge remaining unknown; do not assume further zaps."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -430,7 +431,7 @@
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
   "objective": "Authorized controlled v3.2-RC2 pilot, start T4639, absolute maximum T5639. Preserve Attempt 29; no continuous automation or new game; stop on death, ascension or unresolved technical blocker.",
-  "next_action": "RC2 local approved code linked via actual CUA I/O relay; inventory VERIFIED_INSPECTION, J UC marble/poly identity previously confirmed, q life saving worn, same T4639. Farlook cursor N moved with numeric8 and displayed exact quasit; prompt changed from Pick an object to quasit, so prevented dot and latched STOP; native Escape returned same character/position/T and cursor on hero; reinitialize after CI. Independent GPT-6.2 Astra/high reviewed conditional J north if no verified safer escape; live map west and SW cannot guarantee interruption of speed15 poison attacker. Assess exact action at fresh frame.",
+  "next_action": "T4640 D9 x61,11 HP26/59 AC1. Water moccasin N61,10 replaces quasit, rust monster SE62,12. Poison risk persists, new independent tactical review for next action. J now 2 successful charges observed; no known healing, PR or assured escape. Native save remains possible at genuine pilot end. One turn consumed of 1000 cap.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -990,6 +991,12 @@
       "observed_at": "2027-01-02T11:08:04.758Z",
       "turn": 4639,
       "summary": "v3.2 RC2 guard/adapter/observe/threats/catalog Git blob hashes match exact main, Node local bridge invoked real createGuardedTTY; no raw gameplay bypass. Inventory query through gateway returned VERIFIED_INSPECTION unchanged T4639, J uncursed marble wand and q UC life saving worn. Farlook cursor north numeric8 revealed quasit, real UI changes prompt to name; gateway expected Pick an object, STOP before period; native Escape recovery verified T4639 unchanged. No world turns. CUA runtime does not permit code generation; use local approved pure guard with documented UI relay only."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T11:11:29.715Z",
+      "turn": 4640,
+      "summary": "First real v3.2 guarded action: frame attempt-29:1dd99200:4639, decision REVIEW_REQUIRED reasons ITEM_OR_BUC_OR_CHARGE_UNKNOWN/POLYMORPH_LAST_RESORT, independent high-reasoning reviewer approved this exact single J north at quasit; no proven safer ready alternative. Guarded relay exact z prompt, J letter, direction prompt, numeric8. 'The quasit turns into a water moccasin!' observed, two distinct More pages acknowledged with no extra game action, rust shoes completely, bite -1 HP. Result OBSERVED / OBSERVED_EFFECT_UNVERIFIED (actual transformation separately verified), T4640 HP26/59 AC1, same pos; one world turn, q unused. Frame attempt-29:c3743cfc:4640."
     }
   ],
   "model_metadata": {
