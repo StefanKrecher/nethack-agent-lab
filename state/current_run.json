@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3543,
+  "sequence": 3544,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-02T17:19:28.731Z",
-  "checkpointed_at": "2027-01-02T17:19:28.731Z",
-  "base_revision": "61d2ee50ad61ccbd5fbd7ebaeb07e01934a6b962",
+  "observed_at": "2027-01-02T17:21:22.608Z",
+  "checkpointed_at": "2027-01-02T17:21:22.608Z",
+  "base_revision": "0e0261ee1a4f7ae856edaf2b2bc53aac6ae9283a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,7 +20,7 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 9,
-    "turn": 4644,
+    "turn": 4645,
     "x": 60,
     "y": 12
   },
@@ -423,7 +423,8 @@
     "RC3 verified retreat T4640→4641 SW [61,11]→[60,12], HP26/59 unchanged; both enemies pursued, moccasin [60,11] N and rust [61,12] E. No guaranteed route, known west branch only south two squares.",
     "T4642 dust ward on fresh x60,12 actually caused rust monster AND water moccasin to flee, HP unchanged; engraving text itself not yet read, flee temporary and absent rust not eliminated.",
     "Exact Elbereth confirmed T4642 via guarded non-turn look_here; both threats fled, rust not visible but no kill evidence. Stay on ward while recovering if approved guard supports that; do not infer no new threat or protection against immunity/ranged attacks. Actual RC3 false block on rest due physical reach unresolved; no turn sent.",
-    "RC4 T4642→4643 actual one reviewed passive rest no HP loss, no HP gain, snake moved out of sight after flee; both known monsters offscreen not confirmed dead. Exact ward to re-read."
+    "RC4 T4642→4643 actual one reviewed passive rest no HP loss, no HP gain, snake moved out of sight after flee; both known monsters offscreen not confirmed dead. Exact ward to re-read.",
+    "New/reappearing R glyph [63,12] after T4645, identity unconfirmed pending exact farlook. Do not equate every R with rust monster. No damage, snake unseen."
   ],
   "escape_options": [
     "D2 native up36,13 via known north room south door28,7→28,8→29,9→33,9→33,10→36,13. f slow wand conditional on known hostile and verified line (not instant escape). Known loop through eastern corridors as map summary; avoid teleport35,4.",
@@ -434,8 +435,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "Continue cautious recovery to health reserve, verified ward; both known foes offscreen; first actual +1 HP achieved.",
-  "next_action": "T4644 same D9 [60,12], HP27/59 AC1, no visible foes or warning. Both old known hostile animals offscreen not confirmed dead. Verify ward before another bounded reviewed recovery. Track HP and hunger; no blind repeats.",
+  "objective": "Rest action observed without damage, R glyph reappeared at [63,12]. Verify current exact identity and ward; no assumed continuity of offscreen enemy.",
+  "next_action": "T4645 same D9 [60,12], HP27/59 AC1, R visible at [63,12], likely rust but not confirmed from glyph alone; water moccasin last seen T4642 [61,10] still offscreen. Guarded farlook exact target before further recovery, no raw keys; if unsupported prompt variant, safe recovery/stop. Current ward last verified T4644, re-inspect after identity.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1049,6 +1050,12 @@
       "observed_at": "2027-01-02T17:19:28.731Z",
       "turn": 4644,
       "summary": "Second RC4 action exact ward reinspection from blank to exact T4643 frame attempt-29:5c72753b:4643; independent adviser verified CP3542, both known offscreen rust and snake. REVIEW_REQUIRED REST_UNSAFE/RECOVERY_UNSAFE/WARD_RECOVERY_REVIEW level routine; one dot, actual result REASSESS WARD_RECHECK_REQUIRED / WARD_RECOVERY_OBSERVED frame attempt-29:f348b5ed:4644, same location and no visible foes or warning/status, HP26→27. No other world action. Healing first observed, not complete recovery."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T17:21:22.608Z",
+      "turn": 4645,
+      "summary": "Third RC4 rest at T4644 exact ward frame attempt-29:ab743b3f:4644, fresh receipt and independent CP3543-bound review. Guard REVIEW_REQUIRED, one dot dispatched, actual REASSESS WARD_RECHECK_REQUIRED / WARD_RECOVERY_OBSERVED frame attempt-29:4b630e67:4645; HP27 unchanged, same pos; R glyph reappeared east at63,12; unknown identity not assumed. Stop recovery plan and inspect."
     }
   ],
   "model_metadata": {
