@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3542,
+  "sequence": 3543,
   "run_id": "attempt-29",
   "status": "active",
-  "observed_at": "2027-01-02T17:17:46.222Z",
-  "checkpointed_at": "2027-01-02T17:17:46.222Z",
-  "base_revision": "2c06f2f1902c1df9176df030a862006804947e26",
+  "observed_at": "2027-01-02T17:19:28.731Z",
+  "checkpointed_at": "2027-01-02T17:19:28.731Z",
+  "base_revision": "61d2ee50ad61ccbd5fbd7ebaeb07e01934a6b962",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -20,12 +20,12 @@
     "branch": "Dungeons of Doom",
     "dungeon_level": 9,
     "max_dungeon_level": 9,
-    "turn": 4643,
+    "turn": 4644,
     "x": 60,
     "y": 12
   },
   "stats": {
-    "hp": 26,
+    "hp": 27,
     "hp_max": 59,
     "power": 9,
     "power_max": 9,
@@ -434,8 +434,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "RC4 verified actual ward recovery action; both known foes now offscreen, no visible hostile. Maintain verified exact ward, bounded recovery with complete known offscreen history then advance on safe route.",
-  "next_action": "T4643 same D9 [60,12], HP26/59 AC1, no visible monster/warning/status effect, previous rust offscreen after fleeing T4642; water moccasin last seen61,10 at T4642 now outside view after passive rest. Both known alive until proven otherwise. Fresh guarded look_here exact ward then review one more recovery action. Do not equate no visible monsters with all threats eliminated.",
+  "objective": "Continue cautious recovery to health reserve, verified ward; both known foes offscreen; first actual +1 HP achieved.",
+  "next_action": "T4644 same D9 [60,12], HP27/59 AC1, no visible foes or warning. Both old known hostile animals offscreen not confirmed dead. Verify ward before another bounded reviewed recovery. Track HP and hunger; no blind repeats.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1043,6 +1043,12 @@
       "observed_at": "2027-01-02T17:17:46.222Z",
       "turn": 4643,
       "summary": "RC4 actual fresh look_here transitioned welcome to exact Elbereth message, VERIFIED_INSPECTION T4642 frame attempt-29:76af5ad8:4642, gateway-owned receipt. Exact independent review verified CP3541, visible water moccasin physical reach true and prior rust offscreen list. Guard REVIEW_REQUIRED REST_UNSAFE/RECOVERY_UNSAFE/WARD_RECOVERY_REVIEW. Exact review and fresh reobservations, one dot dispatched. Result REASSESS WARD_RECHECK_REQUIRED / WARD_RECOVERY_OBSERVED frame attempt-29:64531efd:4643; T advanced one, same pos and HP26/59 AC1; snake now absent from view, no new warning/status/message. No macro; re-inspect."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T17:19:28.731Z",
+      "turn": 4644,
+      "summary": "Second RC4 action exact ward reinspection from blank to exact T4643 frame attempt-29:5c72753b:4643; independent adviser verified CP3542, both known offscreen rust and snake. REVIEW_REQUIRED REST_UNSAFE/RECOVERY_UNSAFE/WARD_RECOVERY_REVIEW level routine; one dot, actual result REASSESS WARD_RECHECK_REQUIRED / WARD_RECOVERY_OBSERVED frame attempt-29:f348b5ed:4644, same location and no visible foes or warning/status, HP26→27. No other world action. Healing first observed, not complete recovery."
     }
   ],
   "model_metadata": {
