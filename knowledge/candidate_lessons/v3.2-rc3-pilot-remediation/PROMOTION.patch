@@ -1,0 +1,205 @@
+diff --git a/MASTER_DIRECTIVE.md b/MASTER_DIRECTIVE.md
+index ad0b383..971a5f0 100644
+--- a/MASTER_DIRECTIVE.md
++++ b/MASTER_DIRECTIVE.md
+@@ -1,4 +1,4 @@
+-# Master Directive v3.2.0-rc2 — The Autonomous NetHack Ascension Experiment
++# Master Directive v3.2.0-rc3 — The Autonomous NetHack Ascension Experiment
+ 
+ ## Mission
+ Achieve at least one legitimate, verifiable ascension in a real NetHack game as Ensslin. Optimize for achievement and learning, not dungeon depth or speed alone. Continue attempting after confirmed failures within authorized resources and server rules; do not abandon a viable character for convenience.
+@@ -36,3 +36,6 @@ Mandatory DECISION_GATES.md and protocols/BRANCH_POLICY.md apply. Approved main
+ 
+ ## v3.2 — execution-backed learning
+ Retain all prior constraints. A learned prevention rule is only promoted after a historical negative regression, positive safe contrast and source-backed test. Require executable preflight, exact action/frame/fact binding, scoped independent review, verified actual outcome and compact current knowledge. Use offline and shadow tests before live integration; no claim that repository CI proves gameplay safety. No direct input bypass. When no verified safe option exists, seek a bounded source-backed survival alternative; preserve actual state if not resolvable. Never invoke a second game owner or additional Work/Codex sessions. Select an actually supported internal reviewer model; verified successful fallback was GPT-6.2 Astra/high, root/automation identity is unknown unless exposed. Target one verified legitimate ascension, with historical comparator and measurable capability gates, not depth or number of games.
++
++## v3.2-RC3 proposed pilot remediation
++Do not interpret survival-first as requiring certainty no NetHack action can provide. The bounded independently reviewed relative-risk retreat exception is an alternative only in a live critical situation with verified geometry and source-backed melee-only threats; it is not permission to travel blind or label an unproven escape safe. Apply only after explicit owner-approved new control revision and pilot authorization. The RC2 pilot showed the need for precise prompt-variant and real observed-result regressions.
+diff --git a/README.md b/README.md
+index 6a3c1c3..2d321ec 100644
+--- a/README.md
++++ b/README.md
+@@ -2,7 +2,7 @@
+ 
+ **Ensslin — The Autonomous NetHack Ascension Experiment**
+ 
+-Version 3.2.0-rc2 · Agent harness · 2026-12-21
++Version 3.2.0-rc3 · Agent harness · 2026-12-21
+ 
+ Goal: achieve a genuine NetHack ascension through Ensslin's autonomous operation on Hardfought, prioritizing survival and verifiable results. This repository is the durable agent memory, not a game save or an autonomous bot implementation.
+ 
+diff --git a/config/experiment.json b/config/experiment.json
+index 7340a0f..6825e46 100644
+--- a/config/experiment.json
++++ b/config/experiment.json
+@@ -1,5 +1,5 @@
+ {
+-  "directive_version": "3.2.0-rc2",
++  "directive_version": "3.2.0-rc3",
+   "target": "one verified ascension",
+   "server": "Hardfought",
+   "preferred_region": "EU",
+diff --git a/protocols/EXECUTION.md b/protocols/EXECUTION.md
+index 6ff9da4..f5d4675 100644
+--- a/protocols/EXECUTION.md
++++ b/protocols/EXECUTION.md
+@@ -21,3 +21,5 @@ Before each turn-taking action classify it according to DECISION_GATES.md and ap
+ Run `assess` and `createGuardedTTY` from the exact approved main revision; all action inputs bind to current run/frame/fact signature, exact typed intent and observed target/item/direction. The adapter checks prompts and re-observes immediately before dispatch; use only documented browser I/O with the existing authorized terminal. No raw turn-taking key paths outside the gateway. A BLOCK never sends input. REVIEW_REQUIRED is exact frame/action-bound independent approval, not unrestricted override. A verified immediate critical escape or cure does not wait for a reviewer. Unsupported commands, ambiguous UI and uncertain dispatch return STOP; reconcile before new instance. Initial adapter support is partial, must prove real read-only/capture/prompt integration after authorization; no live play while paused and no hidden game state. `More` acknowledgement only exact bound in-flight prompt; native save via established protocol. After every input re-observe: same world turn may be legitimate at very fast speed, but unchanged/ambiguous result is not proof. For proposals planned by route/Sokoban helpers, verify each actual move/push and stop on novel danger or prompt.
+ 
+ RC2 movement postcondition: an actual position mismatch, unexpected branch/depth change or more than one world turn for the single move must return STOP and latch reconciliation, even when a new frame is visible. Verified target reached with novel hazard/status/message/map change returns REASSESS; this is not routine continuation. For every other effect, OBSERVED means the result is visible, not that the intended effect succeeded. Log resultVerification and confirmed/unknown false blocks separately.
++
++RC3 proposed residual-risk retreat: if exact current critical situation has no proven safe ready response, one observed adjacent move may be independently reviewed as a lower-risk alternative, without asserting safe arrival or complete interruption. Require known passable tile/diagonal corners, no known trap, complete known threat set, source-backed melee-only attackers, no increased danger/line-of-fire/approach to any hostile, strictly increased distance to every nearby threat, no severe disabling condition needing immediate cure, explicitly compared alternatives and exact action/frame approval. Never override authority/paused/identity/version/control/CI/observation/map checks. Observe after exactly one action; no macro. Farlook target-label variant: only when the actual visible cursor is at the intended nonhero tile, map/hero/status/world turn unchanged and the observed label is unambiguous in the UI; cancel safely without sending period. A label is raw evidence, not independently verified species identity.
+diff --git a/tools/v32/adapter.mjs b/tools/v32/adapter.mjs
+index 2e44e32..652e462 100644
+--- a/tools/v32/adapter.mjs
++++ b/tools/v32/adapter.mjs
+@@ -108,7 +108,14 @@ function createTTYAdapter(io,{runId,version,keypad,buildFacts,catalog=null}) {
+           if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!Array.isArray(cursor.position))throw Error('FARLOOK_CURSOR_UNVERIFIED');
+           for(let n=0;n<80&&!sameCoord(cursor.position,a.target);n++){
+             const p=cursor.position,dx=Math.sign(a.target[0]-p[0]),dy=Math.sign(a.target[1]-p[1]),next=[p[0]+dx,p[1]+dy];
+-            raw=await key(dirKey(dirs.get(`${dx},${dy}`)));if(!/Pick an object/i.test(raw))throw Error('FARLOOK_MODE_CHANGED');cursor=await io.visibleCursor();if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!sameCoord(cursor.position,next))throw Error('FARLOOK_CURSOR_UNEXPECTED');
++            raw=await key(dirKey(dirs.get(`${dx},${dy}`)));cursor=await io.visibleCursor();if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!sameCoord(cursor.position,next))throw Error('FARLOOK_CURSOR_UNEXPECTED');
++            // Live hterm 3.6.7 may replace 'Pick an object' with a species label while
++            // the cursor remains in farlook. Avoid sending '.' when mode is uncertain.
++            if(!/Pick an object/i.test(raw)){
++              const observed=parseTTY(raw),label=observed?.message?.trim();
++              if(!sameCoord(cursor.position,a.target)||sameCoord(cursor.position,before.position)||!observed.ok||!sameCoord(observed.position,before.position)||observed.status.turn!==before.turn||observed.status.hp!==before.hp||observed.status.hpMax!==before.hpMax||observed.status.ac!==before.ac||observed.status.statusText!==before.terminal.status.statusText||observed.status.branch!==before.terminal.status.branch||JSON.stringify(observed.map)!==JSON.stringify(before.map)||!label||label.length>100||!/^[A-Za-z][A-Za-z0-9 ()'-.]+$/.test(label)||/^(?:You|The|Really|What|In what|Nothing|Unknown|Never)\b/i.test(label))throw Error('FARLOOK_MODE_CHANGED');
++              await key('Escape');return {verified:true,query:a.query,evidence:label,variant:'verified_target_label_cursor'};
++            }
+           }
+           if(!sameCoord(cursor.position,a.target))throw Error('FARLOOK_TARGET_UNREACHED');raw=await key('.');const desc=firstLine(raw).trim();if(!desc||/Pick an object|--More--|\[[ynq]+\]/i.test(desc))throw Error('FARLOOK_RESULT_UNVERIFIED');await key('Escape');return {verified:true,query:a.query,evidence:desc};
+         }
+diff --git a/tools/v32/guard.mjs b/tools/v32/guard.mjs
+index 9e81ef3..435f41d 100644
+--- a/tools/v32/guard.mjs
++++ b/tools/v32/guard.mjs
+@@ -1,13 +1,13 @@
+ // Ensslin v3.2 CANDIDATE. Pure 3.6.7 decision filter; NO network, login or game inputs.
+ // A PASS means only that supplied observable evidence satisfies these rules, not survival.
+ import {verifyMove} from './observe.mjs';
+-export const VERSION = '3.2.0-rc2';
++export const VERSION = '3.2.0-rc3';
+ const MODES = new Set(['normal','menu','direction','item','confirmation','text','more']);
+ const TYPES = new Set(['move','melee','ranged','rest','wait','search','descend','ascend','enter_special','invoke','pickup_amulet','offer_amulet','kick_door','force_door','dig_wall','dig_down','wield','apply','wear','remove','read','quaff','zap','engrave','pray','close_door','open_door','pickup','drop','eat','prompt_response','observe','inspect','save']);
+ const DEFENSES = new Set(['retreat','cover','teleport','healing','sickness_cure','stoning_cure','sliming_cure','slow','sleep','elbereth','attack','dig','close_door','prayer','polymorph','safe_recovery','food']);
+ const STAGES = new Set(['early','mines','sokoban','midgame','medusa','castle','quest','gehennom','invocation','return','planes','astral']);
+ const RANGED_NAMES = /^(?:(?:(?:hill|stone|fire|frost|storm) )?giant|titan|ettin|soldier|captain|lieutenant|sergeant|shopkeeper|guard|(?:green-|woodland-|grey-)?elf|orc shaman|wizard of yendor|(?:master |arch-|demi-)?lich|(?:red |black |golden |guardian )?naga|aligned priest)$/i;
+-const POISON_NAMES = /(?:soldier ant|killer bee|quasit|rabid rat|snake|cobra|spider|scorpion|homunculus)/i;
++const POISON_NAMES = /(?:soldier ant|killer bee|quasit|rabid rat|water moccasin|snake|cobra|spider|scorpion|homunculus)/i;
+ const FLAYER_NAMES = /(?:mind flayer)/i;
+ const DEMON_NAMES = /(?:demogorgon|orcus|yeenoghu|juiblex|baalzebub|asmodeus|geryon|dispater)/i;
+ const WIZARD_NAMES = /wizard of yendor/i;
+@@ -216,7 +216,16 @@ function strategy(s,a,r) {
+ const FALLBACK_REASONS=new Set(['DUST_NOT_RELIABLE_ENOUGH','OFFENSE_NOT_RELIABLE_DEFENSE','POISON_ATTACK_OPTIONAL','ITEM_OR_BUC_OR_CHARGE_UNKNOWN','POLYMORPH_LAST_RESORT']);
+ function fallbackEligible(s,a,r,reasons) {
+   const e=a.emergencyFallback;
+-  if(!r.critical||!e||e.frameId!==s.frameId||!text(e.rationale)||!text(e.failurePlan)||!Array.isArray(e.alternatives)||e.alternatives.length<2||new Set(e.alternatives.map(x=>x.kind)).size<2||e.alternatives.some(x=>!text(x.kind)||x.available!==false||!text(x.reason))||!reasons.length||reasons.some(x=>!FALLBACK_REASONS.has(x)))return false;
++  if(!r.critical||!e||e.frameId!==s.frameId||!text(e.rationale)||!text(e.failurePlan)||!Array.isArray(e.alternatives)||e.alternatives.length<2||new Set(e.alternatives.map(x=>x.kind)).size<2||e.alternatives.some(x=>!text(x.kind)||x.available!==false||!text(x.reason))||!reasons.length||reasons.some(x=>!FALLBACK_REASONS.has(x)&&!(x==='RETREAT_NOT_PROVEN'&&a.defense==='retreat'&&a.type==='move'&&a.residualRiskRetreat===true)))return false;
++  if(a.defense==='retreat'){
++    if(a.type!=='move'||a.residualRiskRetreat!==true||reasons.length!==1||reasons[0]!=='RETREAT_NOT_PROVEN'||a.reachable!==true||a.noKnownTrap!==true||a.routeFrame!==s.frameId||s.warningUnknown!==false||s.threatsComplete!==true||s.hazardAssessmentComplete!==true||s.status.some(x=>['terminal_illness','food_poisoning','stoning','sliming','strangled','drowning','grabbed','paralyzed','fainting','fainted','starved','blind','confused','stunned','hallucinating','wounded_legs','burdened','stressed','strained','overtaxed','overloaded'].includes(x)))return false;
++    // Strict lower-risk geometry, NOT a claim of safe arrival or complete interruption.
++    // No new line-of-fire or unknown threat, no concealment of residual damage possibility.
++    if(!Array.isArray(a.target)||!passable(s,a.target)||!r.hostile.length||r.hostile.some(t=>t.identity!=='confirmed'||t.attitude!=='hostile'||!Array.isArray(t.position)||t.lineDanger!==false||t.canOpenLine!==false||t.rayCapable===true||RANGED_NAMES.test(t.name)||t.baseKnown!==true||!Array.isArray(t.baseAttacks)||!t.baseAttacks.length||t.baseAttacks.some(a=>!['AT_BITE','AT_TUCH','AT_CLAW','AT_KICK','AT_BUTT','AT_STNG','AT_HUGS','AT_NONE','AT_TENT'].includes(a.method))||same(t.position,a.target)))return false;
++    const dist=(x,y)=>Math.max(Math.abs(x[0]-y[0]),Math.abs(x[1]-y[1]));
++    if(r.hostile.some(t=>t.distance!==dist(t.position,s.position)||dist(t.position,a.target)<dist(t.position,s.position)))return false;
++    return r.hostile.filter(t=>near(t)).length>0&&r.hostile.filter(t=>near(t)).every(t=>dist(t.position,a.target)>dist(t.position,s.position));
++  }
+   if(a.defense==='polymorph')return ready(byId(s,a.itemId),s,false)&&a.clearLine===true&&a.selfTarget===false;
+   if(a.defense==='elbereth')return a.medium==='dust'&&a.surfaceValid===true&&a.wardTargetSusceptible===true;
+   if(a.defense==='attack')return a.damageAssessed===true&&a.isolated===true&&a.clearLine===true&&a.immediateThreatReduction===true;
+@@ -301,7 +310,7 @@ export function createGateway(adapter,{review=null}={}) {
+         resultVerification=check?'VERIFIED_MOVE':'MOVE_POSITION_ONLY_VERIFIED';
+       }
+       // Other effects still require explicit source/terminal evidence; OBSERVED is not proof of success.
+-      return {verdict:'OBSERVED',resultVerification,before:before.frameId,after,decision,review:reviewRecord,inspectionReceipt:action.type==='inspect'?{query:receipt.query,evidence:receipt.evidence}:null,requiresReassessment:true};
++      return {verdict:'OBSERVED',resultVerification,before:before.frameId,after,decision,review:reviewRecord,inspectionReceipt:action.type==='inspect'?{query:receipt.query,evidence:receipt.evidence,variant:receipt.variant??null,identityVerified:false}:null,requiresReassessment:true};
+     } catch {needsReconcile=true;return {verdict:'STOP',reasons:['GATEWAY_ERROR'],requiresReconcile:true};}
+     finally{busy=false;}
+   };
+diff --git a/tools/v32/regression.test.mjs b/tools/v32/regression.test.mjs
+index 7e80f7f..8a648c8 100644
+--- a/tools/v32/regression.test.mjs
++++ b/tools/v32/regression.test.mjs
+@@ -148,3 +148,12 @@ test('RC2 integrated regression: bump or unexpected displacement latches reconci
+ test('RC2 integrated positive controls: correct target same world turn is verified; arrival with changed HP/new threat requires fresh reassessment',async()=>{for(const scenario of [{turn:100,expect:'OBSERVED',verification:'VERIFIED_MOVE'},{turn:101,hp:58,expect:'REASSESS',verification:'MOVE_REACHED_WITH_CHANGE'},{turn:101,monsters:[[12,10,'a']],expect:'REASSESS',verification:'MOVE_REACHED_WITH_CHANGE'}]){const io=ttyMock(tty(),{'6':tty({...scenario,x:11})});const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(move({frameId:f.frameId,routeFrame:f.frameId}));assert.equal(res.verdict,scenario.expect);assert.equal(res.resultVerification,scenario.verification);assert.deepEqual(io.keys,['6']);}});
+ test('RC2 integrated regression: correct coordinate after unexpected multi-turn advance is not verified',async()=>{const io=ttyMock(tty(),{'6':tty({x:11,turn:102})});const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(move({frameId:f.frameId,routeFrame:f.frameId}));assert.equal(res.verdict,'STOP');assert.equal(res.resultVerification,'MOVE_MISMATCH');assert.deepEqual(io.keys,['6']);});
+ test('RC2 metrics: false block, unresolved block, and observed movement mismatch remain distinct',()=>{const rows=[{runId:'a',encounterId:'x',ruleId:'move',eligible:true,verdict:'BLOCK',inputSent:false,falseBlockConfirmed:true},{runId:'a',encounterId:'x',ruleId:'move',eligible:true,verdict:'BLOCK',inputSent:false,falseBlockConfirmed:true},{runId:'a',encounterId:'y',ruleId:'move',eligible:true,verdict:'BLOCK',inputSent:false},{runId:'a',encounterId:'z',ruleId:'move',eligible:true,verdict:'STOP',inputSent:true,resultVerification:'MOVE_MISMATCH'}];const r=summarizeDecisions(rows).move;assert.equal(r.eligible,3);assert.equal(r.falseBlockConfirmed,1);assert.equal(r.falseBlockUnknown,1);assert.equal(r.moveMismatchObserved,1);assert.equal(r.preventedConfirmed,0);});
++// Actual RC2 pilot: T4640, observed snake N and rust SE, one SW corridor step opens
++// distance from both. Arrival safety and guaranteed interruption explicitly false.
++test('pilot T4640 reviewed emergency separation is REVIEW_REQUIRED not false-safe PASS',()=>{const map=withGlyph(withGlyph(flatMap(),10,9,'S'),11,11,'R');const s=frame({hp:26,hpMax:59,map,threats:[enemy('water moccasin',{id:'snake',baseKnown:true,baseAttacks:[{method:'AT_BITE'}],position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null}),enemy('rust monster',{id:'rust',baseKnown:true,baseAttacks:[{method:'AT_TUCH'}],position:[11,11],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]});const a=move({target:[9,11],defense:'retreat',effectFrame:'f1',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:'f1',rationale:'One step increases actual distance from both faster threats; damage may occur.',failurePlan:'Observe and reassess.',alternatives:[{kind:'heal',available:false,reason:'unknown potions'},{kind:'escape',available:false,reason:'no confirmed charge'}]}});verdict(s,a,'REVIEW_REQUIRED');verdict(s,{...a,residualRiskRetreat:false},'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,warningUnknown:true},a,'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,threats:[...s.threats,enemy('unknown',{id:'more',position:[8,11],distance:2,identity:'unknown',lineDanger:false,canOpenLine:false,maxBurst:null})]},a,'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,knownTraps:[[9,11]]},a,'BLOCK','MAP_TILE_NOT_VERIFIED');});
++test('pilot emergency separation cannot send input without bound independent approval or when not critical',async()=>{let calls=0;const m=withGlyph(flatMap(),10,9,'S'),s=frame({hp:26,map:m,threats:[enemy('water moccasin',{baseKnown:true,baseAttacks:[{method:'AT_BITE'}],position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]});const a=move({target:[9,11],defense:'retreat',effectFrame:'f1',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:'f1',rationale:'distance increases',failurePlan:'reobserve',alternatives:[{kind:'heal',available:false,reason:'none verified'},{kind:'escape',available:false,reason:'none verified'}]}});const g=createGateway({observe:async()=>s,dispatch:async()=>calls++});assert.equal((await g(a)).verdict,'BLOCK');assert.equal(calls,0);verdict(frame(),a,'BLOCK','RETREAT_NOT_PROVEN');});
++test('actual farlook variant: target name replaces Pick an object; no period sent; unchanged-turn receipt',async()=>{const normal=tty({monsters:[[10,9,'i']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw='Pick an object';else if(k==='8'){pos=[10,9];raw=tty({monsters:[[10,9,'i']],msg:'quasit'});}else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[10,9]}));assert.equal(res.verdict,'OBSERVED');assert.equal(res.resultVerification,'VERIFIED_INSPECTION');assert.equal(res.inspectionReceipt.evidence,'quasit');assert.equal(res.inspectionReceipt.variant,'verified_target_label_cursor');assert.equal(res.inspectionReceipt.identityVerified,false);assert.deepEqual(keys,[';','8','Escape']);});
++test('pilot water moccasin source data and poison risk; water demon profile contains its three actual attacks',()=>{const c=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url)));const m=threatEstimator(c)(enemy('water moccasin'));assert.equal(m.baseSpeed,15);assert.equal(m.poisonThreat,true);assert.equal(m.baseAttacks.length,1);assert.equal(c.monsters.find(x=>x.name==='water demon').attacks.length,3);});
++test('reviewed residual retreat cannot assume line of fire stays closed for dragons, unknown ranged threat or no profile',()=>{const map=withGlyph(flatMap(),10,9,'D'),s=frame({hp:26,map,threats:[enemy('red dragon',{baseKnown:true,baseAttacks:[{method:'AT_BREA'}],position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]});const a=move({target:[9,11],defense:'retreat',effectFrame:'f1',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:'f1',rationale:'distance increases',failurePlan:'reobserve',alternatives:[{kind:'heal',available:false,reason:'none verified'},{kind:'escape',available:false,reason:'none verified'}]}});verdict(s,a,'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,threats:[enemy('unknown melee',{baseKnown:false,position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]},a,'BLOCK','RETREAT_NOT_PROVEN');});
++test('approved exact live-geometry fallback dispatches one logical movement and reobserves; new danger is not routine continuation',async()=>{const raw=tty({hp:26,monsters:[[10,9,'S'],[11,11,'R']]}),next=tty({x:9,y:11,turn:101,hp:25,monsters:[[9,10,'S'],[10,12,'R']]}),io=ttyMock(raw,{'1':next});const catalog=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url)));const facts=(p,m)=>adaptFacts(p,m,{threats:p.monsterGlyphs.map((g,i)=>enemy(g.glyph==='S'?'water moccasin':'rust monster',{id:`t${i}`,glyph:g.glyph,position:[g.x,g.y],distance:Math.max(Math.abs(g.x-p.position[0]),Math.abs(g.y-p.position[1])),lineDanger:false,canOpenLine:false,maxBurst:null,evidenceFrame:m.frameId}))});const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:facts,catalog},{review:async(s,a)=>({approved:true,frameId:s.frameId,actionFingerprint:actionFingerprint(a),rationale:'exact one-step relative-risk review'})});const v=await ad.observe();const a=move({frameId:v.frameId,routeFrame:v.frameId,effectFrame:v.frameId,target:[9,11],defense:'retreat',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:v.frameId,rationale:'distance increases',failurePlan:'reobserve',alternatives:[{kind:'heal',available:false,reason:'none verified'},{kind:'escape',available:false,reason:'none verified'}]}});const result=await ad.submit(a);assert.equal(result.verdict,'REASSESS');assert.equal(result.resultVerification,'MOVE_REACHED_WITH_CHANGE');assert.deepEqual(io.keys,['1']);assert.equal((await ad.submit(a)).verdict,'BLOCK');assert.deepEqual(io.keys,['1']);});
++test('farlook generic label may be observed evidence but never independently asserted monster identity',async()=>{const normal=tty({monsters:[[10,9,'I']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw='Pick an object';else if(k==='8'){pos=[10,9];raw=tty({monsters:[[10,9,'I']],msg:'unseen creature'});}else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[10,9]}));assert.equal(res.inspectionReceipt?.evidence,'unseen creature');assert.equal(res.inspectionReceipt?.identityVerified,false);assert.deepEqual(keys,[';','8','Escape']);});
+diff --git a/tools/v32/threats-367.json b/tools/v32/threats-367.json
+index 2816f0c..dc90ef0 100644
+--- a/tools/v32/threats-367.json
++++ b/tools/v32/threats-367.json
+@@ -1383,42 +1383,6 @@
+           "effect": "AD_PHYS",
+           "dice": 1,
+           "sides": 3
+-        },
+-        {
+-          "method": "AT_BITE",
+-          "effect": "AD_SSEX",
+-          "dice": 0,
+-          "sides": 0
+-        },
+-        {
+-          "method": "AT_CLAW",
+-          "effect": "AD_PHYS",
+-          "dice": 1,
+-          "sides": 3
+-        },
+-        {
+-          "method": "AT_CLAW",
+-          "effect": "AD_PHYS",
+-          "dice": 1,
+-          "sides": 3
+-        },
+-        {
+-          "method": "AT_CLAW",
+-          "effect": "AD_PHYS",
+-          "dice": 1,
+-          "sides": 3
+-        },
+-        {
+-          "method": "AT_CLAW",
+-          "effect": "AD_PHYS",
+-          "dice": 1,
+-          "sides": 3
+-        },
+-        {
+-          "method": "AT_BITE",
+-          "effect": "AD_DRLI",
+-          "dice": 2,
+-          "sides": 6
+         }
+       ],
+       "sourceLine": 2358
+@@ -1438,6 +1402,22 @@
+         }
+       ],
+       "sourceLine": 1287
++    },
++    {
++      "name": "water moccasin",
++      "level": 4,
++      "speed": 15,
++      "ac": 3,
++      "mr": 0,
++      "attacks": [
++        {
++          "method": "AT_BITE",
++          "effect": "AD_DRST",
++          "dice": 1,
++          "sides": 6
++        }
++      ],
++      "sourceLine": 1765
+     }
+   ]
+ }
