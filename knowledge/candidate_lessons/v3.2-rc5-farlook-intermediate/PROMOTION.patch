@@ -1,0 +1,194 @@
+diff --git a/MASTER_DIRECTIVE.md b/MASTER_DIRECTIVE.md
+index cdc9597..fd84490 100644
+--- a/MASTER_DIRECTIVE.md
++++ b/MASTER_DIRECTIVE.md
+@@ -1,4 +1,4 @@
+-# Master Directive v3.2.0-rc4 — The Autonomous NetHack Ascension Experiment
++# Master Directive v3.2.0-rc5 — The Autonomous NetHack Ascension Experiment
+ 
+ ## Mission
+ Achieve at least one legitimate, verifiable ascension in a real NetHack game as Ensslin. Optimize for achievement and learning, not dungeon depth or speed alone. Continue attempting after confirmed failures within authorized resources and server rules; do not abandon a viable character for convenience.
+@@ -42,3 +42,6 @@ Do not interpret survival-first as requiring certainty no NetHack action can pro
+ 
+ ## v3.2-RC4 proposed ward recovery
+ Separate enemy physical reach from the conditional inability to attack on a freshly verified intact ward. Permit no routine rest in danger. The narrow, independently reviewed one-action ward recovery exception requires exact current terminal inscription, version-verified susceptibility, no other threats, and fresh readback after every action; never relabel reach or claim guaranteed safety.
++
++## v3.2-RC5 proposed distant read-only inspection
++Verify each visible Farlook cursor step and map/hero/full status invariants. A source-defined intermediate mundane terrain label can establish the read-only mode, not monster identity or physical traversability. Ambiguous cursor, prompt, changed game state or unmatched terrain label latches stop; only final target label is raw inspection evidence.
+diff --git a/README.md b/README.md
+index c85ed64..dc74080 100644
+--- a/README.md
++++ b/README.md
+@@ -2,7 +2,7 @@
+ 
+ **Ensslin — The Autonomous NetHack Ascension Experiment**
+ 
+-Version 3.2.0-rc4 · Agent harness · 2026-12-21
++Version 3.2.0-rc5 · Agent harness · 2026-12-21
+ 
+ Goal: achieve a genuine NetHack ascension through Ensslin's autonomous operation on Hardfought, prioritizing survival and verifiable results. This repository is the durable agent memory, not a game save or an autonomous bot implementation.
+ 
+diff --git a/config/experiment.json b/config/experiment.json
+index 9566746..b520ef7 100644
+--- a/config/experiment.json
++++ b/config/experiment.json
+@@ -1,5 +1,5 @@
+ {
+-  "directive_version": "3.2.0-rc4",
++  "directive_version": "3.2.0-rc5",
+   "target": "one verified ascension",
+   "server": "Hardfought",
+   "preferred_region": "EU",
+diff --git a/protocols/EXECUTION.md b/protocols/EXECUTION.md
+index ae033f7..b593c5e 100644
+--- a/protocols/EXECUTION.md
++++ b/protocols/EXECUTION.md
+@@ -27,3 +27,7 @@ RC3 proposed residual-risk retreat: if exact current critical situation has no p
+ RC4 proposed ward recovery: only a bounded single rest on the same freshly inspected exact dust Elbereth, with audited susceptible melee-only water moccasin/rust monster threats and reviewed known offscreen threats, no warning/unknown/ranged hostile or status change, and no fabricated geometric safety. Exact frame/action-bound independent approval required. After one key, enforce unchanged position/branch and at most one world turn, REASSESS always; re-inspect exact ward, new monsters, actual HP and conditions before any next action. No automatic multi-turn resting, no assumption of immortal ward or valid old flee duration.
+ 
+ RC4 fresh-inspection binding: the gateway itself must receive a successful look_here inspection with the exact current text, frame, turn and position; its one-use receipt is cleared on any non-observation action or frame change. Require an observed transition from a different previous message into the exact inscription text; sticky displayed text or a self-attested action flag is not a new inspection. Known offscreen threats must match the frame-bound checkpoint-reviewed threat history, independently confirmed complete for known threats (not hidden state).
++
++RC5 proposed distant Farlook: on 3.6.7 autodescribe, intermediate label matching source-defined displayed mundane terrain may occur before the target. For every cursor step require exact expected cursor, unchanged full status/hero/map and safe literal label; a terrain label must match the source table for that glyph. Never treat intermediate description as target identity; do not dispatch period when target label variant appears, cancel and verify unchanged normal frame. Unexpected or monster/object intermediate label latches recovery. No change to world action or ward recovery gates.
++
++RC5 legacy selection variant: only send period while exact full-frame Pick an object prompt persists at intended target cursor; require a stable full result and explicit visible cursor. If already returned to normal hero cursor, return evidence without Escape; otherwise only a validated target label permits Escape. Unexpected post-selection prompt or status/map/cursor change stops before any further key.
+diff --git a/tools/v32/adapter.mjs b/tools/v32/adapter.mjs
+index 652e462..d0f7eaf 100644
+--- a/tools/v32/adapter.mjs
++++ b/tools/v32/adapter.mjs
+@@ -18,6 +18,20 @@ function promptHasLetter(prompt,letter){
+     if(i+2<opts.length&&opts[i+1]==='-'&&opts.at(i).charCodeAt(0)<=letter.charCodeAt(0)&&letter.charCodeAt(0)<=opts[i+2].charCodeAt(0)){return true;}
+   }return false;
+ }
++const FARLOOK_TERRAIN_LABELS=Object.freeze({
++  '#':['corridor','lit corridor','iron bars','tree','sink','raised drawbridge','cloud'],
++  '.':['doorway','floor of a room','dark part of a room','ice','lowered drawbridge'],
++  '|':['wall','open door','grave'],'-':['wall','open door'],'+':['closed door'],
++  '<':['staircase up','ladder up'],'>':['staircase down','ladder down'],
++  '_':['altar'],'{':['fountain'],'}':['water','molten lava'],
++});
++function stableFarlookState(observed,before) {return sameCoord(observed?.position,before.position)&&JSON.stringify(observed?.status)===JSON.stringify(before.terminal.status)&&JSON.stringify(observed?.map)===JSON.stringify(before.map);}
++function stableFarlookPrompt(raw,before){const parsed=parseTTY(raw);return parsed.mode==='menu'&&/^Pick an object\.?$/i.test(parsed.message??'')&&stableFarlookState(parsed,before);}
++function stableFarlookLabel(raw,before,cursor) {
++  const observed=parseTTY(raw),label=observed?.message?.trim();
++  if(sameCoord(cursor.position,before.position)||!observed.ok||!stableFarlookState(observed,before)||!label||label.length>100||!/^[A-Za-z][A-Za-z0-9 ()'.-]+$/.test(label)||/^(?:You|The|Really|What|In what|Nothing|Unknown|Never)\b/i.test(label))return null;
++  return label;
++}
+ function createTTYAdapter(io,{runId,version,keypad,buildFacts,catalog=null}) {
+   if(typeof io?.readText!=='function'||typeof io?.pressKey!=='function'||typeof buildFacts!=='function'||typeof runId!=='string'||!['numeric','vi'].includes(keypad))throw Error('ADAPTER_CONFIG');
+   const estimate=catalog?threatEstimator(catalog):null;
+@@ -104,20 +118,36 @@ function createTTYAdapter(io,{runId,version,keypad,buildFacts,catalog=null}) {
+         }
+         if(a.query==='farlook'){
+           if(typeof io.visibleCursor!=='function')throw Error('CURSOR_NOT_AVAILABLE_NO_INPUT');
+-          let raw=await key(';');if(!/Pick an object/i.test(raw))throw Error('FARLOOK_PROMPT_UNEXPECTED');let cursor=await io.visibleCursor();
+-          if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!Array.isArray(cursor.position))throw Error('FARLOOK_CURSOR_UNVERIFIED');
++          let raw=await key(';');if(!stableFarlookPrompt(raw,before))throw Error('FARLOOK_PROMPT_UNEXPECTED');let cursor=await io.visibleCursor();
++          if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!sameCoord(cursor.position,before.position))throw Error('FARLOOK_CURSOR_UNVERIFIED');
++          const cancelFarlook=async()=>{const result=await key('Escape'),p=parseTTY(result),c=await io.visibleCursor();if(!p.ok||!stableFarlookState(p,before)||c?.source!=='visible_cursor'||c.settled!==true||!sameCoord(c.position,before.position))throw Error('FARLOOK_CANCEL_UNVERIFIED');};
+           for(let n=0;n<80&&!sameCoord(cursor.position,a.target);n++){
+             const p=cursor.position,dx=Math.sign(a.target[0]-p[0]),dy=Math.sign(a.target[1]-p[1]),next=[p[0]+dx,p[1]+dy];
+             raw=await key(dirKey(dirs.get(`${dx},${dy}`)));cursor=await io.visibleCursor();if(cursor?.source!=='visible_cursor'||cursor.settled!==true||!sameCoord(cursor.position,next))throw Error('FARLOOK_CURSOR_UNEXPECTED');
+             // Live hterm 3.6.7 may replace 'Pick an object' with a species label while
+             // the cursor remains in farlook. Avoid sending '.' when mode is uncertain.
+-            if(!/Pick an object/i.test(raw)){
+-              const observed=parseTTY(raw),label=observed?.message?.trim();
+-              if(!sameCoord(cursor.position,a.target)||sameCoord(cursor.position,before.position)||!observed.ok||!sameCoord(observed.position,before.position)||observed.status.turn!==before.turn||observed.status.hp!==before.hp||observed.status.hpMax!==before.hpMax||observed.status.ac!==before.ac||observed.status.statusText!==before.terminal.status.statusText||observed.status.branch!==before.terminal.status.branch||JSON.stringify(observed.map)!==JSON.stringify(before.map)||!label||label.length>100||!/^[A-Za-z][A-Za-z0-9 ()'-.]+$/.test(label)||/^(?:You|The|Really|What|In what|Nothing|Unknown|Never)\b/i.test(label))throw Error('FARLOOK_MODE_CHANGED');
+-              await key('Escape');return {verified:true,query:a.query,evidence:label,variant:'verified_target_label_cursor'};
++            if(!stableFarlookPrompt(raw,before)){
++              const label=stableFarlookLabel(raw,before,cursor);
++              if(!label)throw Error('FARLOOK_MODE_CHANGED');
++              if(!sameCoord(cursor.position,a.target)){
++                // 3.6.7 autodescribe also emits an ordinary terrain label before
++                // reaching a distant target. Require exact source-defined text
++                // consistent with the currently displayed intermediate glyph.
++                const [cx,cy]=cursor.position,glyph=before.map[cy]?.[cx];
++                if(!FARLOOK_TERRAIN_LABELS[glyph]?.includes(label))throw Error('FARLOOK_INTERMEDIATE_LABEL_UNVERIFIED');
++                continue;
++              }
++              await cancelFarlook();return {verified:true,query:a.query,evidence:label,variant:'verified_target_label_cursor'};
+             }
+           }
+-          if(!sameCoord(cursor.position,a.target))throw Error('FARLOOK_TARGET_UNREACHED');raw=await key('.');const desc=firstLine(raw).trim();if(!desc||/Pick an object|--More--|\[[ynq]+\]/i.test(desc))throw Error('FARLOOK_RESULT_UNVERIFIED');await key('Escape');return {verified:true,query:a.query,evidence:desc};
++          if(!sameCoord(cursor.position,a.target)||!stableFarlookPrompt(raw,before))throw Error('FARLOOK_TARGET_UNREACHED');
++          raw=await key('.');const picked=parseTTY(raw),c=await io.visibleCursor(),desc=picked?.message?.trim();
++          if(!picked.ok||!stableFarlookState(picked,before)||!desc||desc===before.terminal.message||/Pick an object|--More--|\[[ynq]+\]|\?|^(?:You|The|Really|What|In what|Nothing|Unknown|Never)\b/i.test(desc)||c?.source!=='visible_cursor'||c.settled!==true)throw Error('FARLOOK_RESULT_UNVERIFIED');
++          // If the selection has already returned to the hero, do not send an
++          // extra Escape. Only a verified target-cursor label warrants cancel.
++          if(sameCoord(c.position,before.position))return {verified:true,query:a.query,evidence:desc,variant:'verified_normal_after_selection'};
++          if(!sameCoord(c.position,a.target)||!stableFarlookLabel(raw,before,c))throw Error('FARLOOK_SELECTION_MODE_UNVERIFIED');
++          await cancelFarlook();return {verified:true,query:a.query,evidence:desc};
+         }
+         throw Error('INSPECTION_VARIANT_UNSUPPORTED_NO_INPUT');
+       }
+diff --git a/tools/v32/guard.mjs b/tools/v32/guard.mjs
+index 27f10a6..647942c 100644
+--- a/tools/v32/guard.mjs
++++ b/tools/v32/guard.mjs
+@@ -1,7 +1,7 @@
+ // Ensslin v3.2 CANDIDATE. Pure 3.6.7 decision filter; NO network, login or game inputs.
+ // A PASS means only that supplied observable evidence satisfies these rules, not survival.
+ import {verifyMove} from './observe.mjs';
+-export const VERSION = '3.2.0-rc4';
++export const VERSION = '3.2.0-rc5';
+ const MODES = new Set(['normal','menu','direction','item','confirmation','text','more']);
+ const TYPES = new Set(['move','melee','ranged','rest','wait','search','descend','ascend','enter_special','invoke','pickup_amulet','offer_amulet','kick_door','force_door','dig_wall','dig_down','wield','apply','wear','remove','read','quaff','zap','engrave','pray','close_door','open_door','pickup','drop','eat','prompt_response','observe','inspect','save']);
+ const DEFENSES = new Set(['retreat','cover','teleport','healing','sickness_cure','stoning_cure','sliming_cure','slow','sleep','elbereth','attack','dig','close_door','prayer','polymorph','safe_recovery','food']);
+diff --git a/tools/v32/regression.test.mjs b/tools/v32/regression.test.mjs
+index bb77e37..0237f8c 100644
+--- a/tools/v32/regression.test.mjs
++++ b/tools/v32/regression.test.mjs
+@@ -142,7 +142,7 @@ test('regression from independent review: freeform destination or unknown deep f
+ test('regression from independent review: unbounded ranged threat with unknown total damage at distance prevents wait',()=>{const s=frame({threats:[enemy('unknown caster',{distance:6,canReachNext:false,lineDanger:true,canOpenLine:false,maxBurst:null,requiresSpecificAssessment:true})]});verdict(s,act('wait'),'BLOCK','UNKNOWN_BURST');});
+ test('regression from independent review: same framebuffer changed fact fingerprint at third observation sends zero inputs',async()=>{let calls=0,builds=0;const io=ttyMock(tty(),{'6':tty({x:11,turn:101})});const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>{builds++;return adaptFacts(p,m,{stalledTurns:builds>=4?1:0});}});const f=await ad.observe();const a=move({frameId:f.frameId,routeFrame:f.frameId});assert.equal((await ad.submit(a)).verdict,'STOP');assert.equal(io.keys.length,0);});
+ import {acknowledgeExpectedMore} from './adapter.mjs';
+-test('farlook via genuinely visible cursor checks each step and exposes verified inspection receipt',async()=>{const normal=tty({monsters:[[11,10,'a']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw='Pick an object';else if(k==='6'){pos=[11,10];raw='Pick an object';}else if(k==='.')raw='a        an ant or other insect (soldier ant)';else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();assert.equal(f.threatsComplete,false);const result=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[11,10]}));assert.equal(result.verdict,'OBSERVED');assert.match(result.inspectionReceipt.evidence,/soldier ant/);assert.deepEqual(keys,[';','6','.','Escape']);});
++test('farlook via genuinely visible cursor checks each step and exposes verified inspection receipt',async()=>{const normal=tty({monsters:[[11,10,'a']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw=tty({monsters:[[11,10,'a']],msg:'Pick an object'});else if(k==='6'){pos=[11,10];raw=tty({monsters:[[11,10,'a']],msg:'Pick an object'});}else if(k==='.')raw=tty({monsters:[[11,10,'a']],msg:'a        an ant or other insect (soldier ant)'});else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();assert.equal(f.threatsComplete,false);const result=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[11,10]}));assert.equal(result.verdict,'OBSERVED');assert.match(result.inspectionReceipt.evidence,/soldier ant/);assert.deepEqual(keys,[';','6','.','Escape']);});
+ test('recovery only acknowledges a matching bound More prompt; refuses yes/no or paused even if text looks similar',async()=>{const raw=tty({msg:'The quasit misses!--More--'}),io=ttyMock(raw,{'space':tty()});const proof={authorization:true,paused:false,controlVerified:true,singleOwner:true,inFlight:true,expectedRaw:raw};assert.equal((await acknowledgeExpectedMore(io,{...proof,paused:true})).ok,false);assert.equal((await acknowledgeExpectedMore(io,{...proof,expectedRaw:'wrong'})).ok,false);assert.deepEqual(io.keys,[]);assert.equal((await acknowledgeExpectedMore(io,proof)).ok,true);assert.deepEqual(io.keys,['space']);});
+ test('RC2 integrated regression: bump or unexpected displacement latches reconciliation; fresh-frame action sends no second key',async()=>{for(const scenario of [{x:10,msg:'You bump into a wall.'},{x:12,msg:''}]){const io=ttyMock(tty(),{'6':tty({...scenario,turn:101})});const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(move({frameId:f.frameId,routeFrame:f.frameId}));assert.equal(res.verdict,'STOP');assert.equal(res.resultVerification,'MOVE_MISMATCH');assert.equal(res.requiresReconcile,true);assert.ok(res.reasons.includes('MOVE_RESULT_UNVERIFIED'));const fresh=await ad.observe();const second=await ad.submit(move({frameId:fresh.frameId,routeFrame:fresh.frameId,target:[fresh.position[0]+1,fresh.position[1]]}));assert.equal(second.verdict,'STOP');assert.deepEqual(second.reasons,['RECONCILIATION_REQUIRED']);assert.deepEqual(io.keys,['6']);}});
+ test('RC2 integrated positive controls: correct target same world turn is verified; arrival with changed HP/new threat requires fresh reassessment',async()=>{for(const scenario of [{turn:100,expect:'OBSERVED',verification:'VERIFIED_MOVE'},{turn:101,hp:58,expect:'REASSESS',verification:'MOVE_REACHED_WITH_CHANGE'},{turn:101,monsters:[[12,10,'a']],expect:'REASSESS',verification:'MOVE_REACHED_WITH_CHANGE'}]){const io=ttyMock(tty(),{'6':tty({...scenario,x:11})});const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(move({frameId:f.frameId,routeFrame:f.frameId}));assert.equal(res.verdict,scenario.expect);assert.equal(res.resultVerification,scenario.verification);assert.deepEqual(io.keys,['6']);}});
+@@ -152,11 +152,11 @@ test('RC2 metrics: false block, unresolved block, and observed movement mismatch
+ // distance from both. Arrival safety and guaranteed interruption explicitly false.
+ test('pilot T4640 reviewed emergency separation is REVIEW_REQUIRED not false-safe PASS',()=>{const map=withGlyph(withGlyph(flatMap(),10,9,'S'),11,11,'R');const s=frame({hp:26,hpMax:59,map,threats:[enemy('water moccasin',{id:'snake',baseKnown:true,baseAttacks:[{method:'AT_BITE'}],position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null}),enemy('rust monster',{id:'rust',baseKnown:true,baseAttacks:[{method:'AT_TUCH'}],position:[11,11],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]});const a=move({target:[9,11],defense:'retreat',effectFrame:'f1',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:'f1',rationale:'One step increases actual distance from both faster threats; damage may occur.',failurePlan:'Observe and reassess.',alternatives:[{kind:'heal',available:false,reason:'unknown potions'},{kind:'escape',available:false,reason:'no confirmed charge'}]}});verdict(s,a,'REVIEW_REQUIRED');verdict(s,{...a,residualRiskRetreat:false},'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,warningUnknown:true},a,'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,threats:[...s.threats,enemy('unknown',{id:'more',position:[8,11],distance:2,identity:'unknown',lineDanger:false,canOpenLine:false,maxBurst:null})]},a,'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,knownTraps:[[9,11]]},a,'BLOCK','MAP_TILE_NOT_VERIFIED');});
+ test('pilot emergency separation cannot send input without bound independent approval or when not critical',async()=>{let calls=0;const m=withGlyph(flatMap(),10,9,'S'),s=frame({hp:26,map:m,threats:[enemy('water moccasin',{baseKnown:true,baseAttacks:[{method:'AT_BITE'}],position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]});const a=move({target:[9,11],defense:'retreat',effectFrame:'f1',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:'f1',rationale:'distance increases',failurePlan:'reobserve',alternatives:[{kind:'heal',available:false,reason:'none verified'},{kind:'escape',available:false,reason:'none verified'}]}});const g=createGateway({observe:async()=>s,dispatch:async()=>calls++});assert.equal((await g(a)).verdict,'BLOCK');assert.equal(calls,0);verdict(frame(),a,'BLOCK','RETREAT_NOT_PROVEN');});
+-test('actual farlook variant: target name replaces Pick an object; no period sent; unchanged-turn receipt',async()=>{const normal=tty({monsters:[[10,9,'i']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw='Pick an object';else if(k==='8'){pos=[10,9];raw=tty({monsters:[[10,9,'i']],msg:'quasit'});}else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[10,9]}));assert.equal(res.verdict,'OBSERVED');assert.equal(res.resultVerification,'VERIFIED_INSPECTION');assert.equal(res.inspectionReceipt.evidence,'quasit');assert.equal(res.inspectionReceipt.variant,'verified_target_label_cursor');assert.equal(res.inspectionReceipt.identityVerified,false);assert.deepEqual(keys,[';','8','Escape']);});
++test('actual farlook variant: target name replaces Pick an object; no period sent; unchanged-turn receipt',async()=>{const normal=tty({monsters:[[10,9,'i']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw=tty({monsters:[[10,9,'i']],msg:'Pick an object'});else if(k==='8'){pos=[10,9];raw=tty({monsters:[[10,9,'i']],msg:'quasit'});}else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[10,9]}));assert.equal(res.verdict,'OBSERVED');assert.equal(res.resultVerification,'VERIFIED_INSPECTION');assert.equal(res.inspectionReceipt.evidence,'quasit');assert.equal(res.inspectionReceipt.variant,'verified_target_label_cursor');assert.equal(res.inspectionReceipt.identityVerified,false);assert.deepEqual(keys,[';','8','Escape']);});
+ test('pilot water moccasin source data and poison risk; water demon profile contains its three actual attacks',()=>{const c=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url)));const m=threatEstimator(c)(enemy('water moccasin'));assert.equal(m.baseSpeed,15);assert.equal(m.poisonThreat,true);assert.equal(m.baseAttacks.length,1);assert.equal(c.monsters.find(x=>x.name==='water demon').attacks.length,3);});
+ test('reviewed residual retreat cannot assume line of fire stays closed for dragons, unknown ranged threat or no profile',()=>{const map=withGlyph(flatMap(),10,9,'D'),s=frame({hp:26,map,threats:[enemy('red dragon',{baseKnown:true,baseAttacks:[{method:'AT_BREA'}],position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]});const a=move({target:[9,11],defense:'retreat',effectFrame:'f1',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:'f1',rationale:'distance increases',failurePlan:'reobserve',alternatives:[{kind:'heal',available:false,reason:'none verified'},{kind:'escape',available:false,reason:'none verified'}]}});verdict(s,a,'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,threats:[enemy('unknown melee',{baseKnown:false,position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]},a,'BLOCK','RETREAT_NOT_PROVEN');});
+ test('approved exact live-geometry fallback dispatches one logical movement and reobserves; new danger is not routine continuation',async()=>{const raw=tty({hp:26,monsters:[[10,9,'S'],[11,11,'R']]}),next=tty({x:9,y:11,turn:101,hp:25,monsters:[[9,10,'S'],[10,12,'R']]}),io=ttyMock(raw,{'1':next});const catalog=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url)));const facts=(p,m)=>adaptFacts(p,m,{threats:p.monsterGlyphs.map((g,i)=>enemy(g.glyph==='S'?'water moccasin':'rust monster',{id:`t${i}`,glyph:g.glyph,position:[g.x,g.y],distance:Math.max(Math.abs(g.x-p.position[0]),Math.abs(g.y-p.position[1])),lineDanger:false,canOpenLine:false,maxBurst:null,evidenceFrame:m.frameId}))});const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:facts,catalog},{review:async(s,a)=>({approved:true,frameId:s.frameId,actionFingerprint:actionFingerprint(a),rationale:'exact one-step relative-risk review'})});const v=await ad.observe();const a=move({frameId:v.frameId,routeFrame:v.frameId,effectFrame:v.frameId,target:[9,11],defense:'retreat',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:v.frameId,rationale:'distance increases',failurePlan:'reobserve',alternatives:[{kind:'heal',available:false,reason:'none verified'},{kind:'escape',available:false,reason:'none verified'}]}});const result=await ad.submit(a);assert.equal(result.verdict,'REASSESS');assert.equal(result.resultVerification,'MOVE_REACHED_WITH_CHANGE');assert.deepEqual(io.keys,['1']);assert.equal((await ad.submit(a)).verdict,'BLOCK');assert.deepEqual(io.keys,['1']);});
+-test('farlook generic label may be observed evidence but never independently asserted monster identity',async()=>{const normal=tty({monsters:[[10,9,'I']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw='Pick an object';else if(k==='8'){pos=[10,9];raw=tty({monsters:[[10,9,'I']],msg:'unseen creature'});}else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[10,9]}));assert.equal(res.inspectionReceipt?.evidence,'unseen creature');assert.equal(res.inspectionReceipt?.identityVerified,false);assert.deepEqual(keys,[';','8','Escape']);});
++test('farlook generic label may be observed evidence but never independently asserted monster identity',async()=>{const normal=tty({monsters:[[10,9,'I']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw=tty({monsters:[[10,9,'I']],msg:'Pick an object'});else if(k==='8'){pos=[10,9];raw=tty({monsters:[[10,9,'I']],msg:'unseen creature'});}else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[10,9]}));assert.equal(res.inspectionReceipt?.evidence,'unseen creature');assert.equal(res.inspectionReceipt?.identityVerified,false);assert.deepEqual(keys,[';','8','Escape']);});
+ const rc4WardMessage='Something is written here in the dust.  You read: "Elbereth".  You see no objects here.';
+ const rc4WardRaw=()=>tty({hp:26,turn:4642,msg:rc4WardMessage,monsters:[[11,8,'S']]});
+ const rc4BeforeLook=()=>tty({hp:26,turn:4642,msg:'The water moccasin turns to flee.',monsters:[[11,8,'S']]});
+@@ -175,3 +175,31 @@ test('RC4 sticky exact text on new turn OR same-world-turn new frame cannot reus
+ test('RC4 cannot silently drop known offscreen rust or use unrelated checkpoint history',()=>{const s=rc4WardState(),a=rc4WardAction(s);verdict(s,{...a,wardRecovery:{...a.wardRecovery,knownOffscreen:[]}},'BLOCK','WARD_RECOVERY_REVIEW');verdict({...s,wardThreatHistory:{...s.wardThreatHistory,checkpointSequence:0}},a,'BLOCK','WARD_RECOVERY_REVIEW');verdict({...s,wardThreatHistory:null},a,'BLOCK','WARD_RECOVERY_REVIEW');});
+ 
+ test('RC4 unchanged old ward text after a nominal colon is not fresh evidence: no dot dispatch',async()=>{const raw=rc4WardRaw(),catalog=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url))),io=ttyMock(raw,{':':raw,'.':tty({hp:27,turn:4643})}),g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',catalog,buildFacts:(p,m)=>adaptFacts(p,m,{safetyForRest:false,threats:rc4WardFoes(p,m),wardThreatHistory:rc4History(p,m)})},{review:async(s,a)=>({approved:true,frameId:s.frameId,actionFingerprint:actionFingerprint(a),rationale:'exact review'})});const start=await g.observe();const look=await g.submit(act('inspect',{frameId:start.frameId,query:'look_here'}));assert.equal(look.verdict,'OBSERVED');assert.deepEqual((await g.submit(rc4WardAction(look.after))).reasons,['WARD_FRESH_INSPECTION_REQUIRED']);assert.deepEqual(io.keys,[':']);});
++function rc5CorridorTTY(msg='',opts={}){
++  const lines=tty({turn:4645,hp:27,msg,monsters:[[13,10,'R']],...opts}).split('\n');
++  lines[11]=lines[11].slice(0,11)+'##'+lines[11].slice(13);
++  return lines.join('\n');
++}
++function rc5FarlookMock({intermediate='lit corridor',intermediateOpts={},wrongCursor=false,badCancel=false,secondLabel='corridor'}={}){
++  const normal=rc5CorridorTTY();let raw=normal,pos=[10,10],n=0;const keys=[];
++  return {keys,readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{
++    keys.push(k);
++    if(k===';')raw=rc5CorridorTTY('Pick an object.');
++    else if(k==='6'){n++;pos=wrongCursor&&n===1?[10,10]:[10+n,10];raw=rc5CorridorTTY(n===1?intermediate:n===2?secondLabel:'rust monster',n===1?intermediateOpts:{});}
++    else if(k==='Escape'){pos=badCancel?[13,10]:[10,10];raw=normal;}
++  }};
++}
++test('RC5 actual T4645 farlook distant target through lit corridor and ordinary corridor gives final raw evidence without period',async()=>{
++  const io=rc5FarlookMock(),g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)}),f=await g.observe(),r=await g.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[13,10]}));
++  assert.equal(r.verdict,'OBSERVED');assert.equal(r.resultVerification,'VERIFIED_INSPECTION');assert.equal(r.after.turn,4645);assert.deepEqual(r.after.position,[10,10]);assert.equal(r.inspectionReceipt.evidence,'rust monster');assert.equal(r.inspectionReceipt.identityVerified,false);assert.deepEqual(io.keys,[';','6','6','6','Escape']);
++});
++test('RC5 distant farlook stops after first intermediate mismatched label, prompt, changed full status/map, or incorrect actual cursor',async()=>{
++  for(const opts of [{intermediate:'rust monster'},{intermediate:'Really save? [yn]'},{intermediate:'Pick an object. --More--'},{intermediateOpts:{hp:26}},{intermediateOpts:{turn:4646}},{intermediateOpts:{monsters:[[13,10,'R'],[12,9,'S']]}},{wrongCursor:true}]){
++    const io=rc5FarlookMock(opts),g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)}),f=await g.observe(),r=await g.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[13,10]}));assert.equal(r.verdict,'STOP');assert.equal(r.requiresReconcile,true);assert.deepEqual(io.keys,[';','6']);assert.equal((await g.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[13,10]}))).verdict,'STOP');
++  }
++});
++test('RC5 target label cancellation must visibly return cursor to hero, unchanged status/map; no further key if cancellation ambiguous',async()=>{
++  const io=rc5FarlookMock({badCancel:true}),g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)}),f=await g.observe(),r=await g.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[13,10]}));assert.equal(r.verdict,'STOP');assert.equal(r.requiresReconcile,true);assert.deepEqual(io.keys,[';','6','6','6','Escape']);
++});
++
++test('RC5 legacy period selection: full stable result already at hero returns without Escape; unexpected prompt/status stops before Escape',async()=>{const normal=tty({monsters:[[11,10,'a']]});for(const kind of ['normal','prompt','changed','missing-frame']){let raw=normal,pos=[10,10];const keys=[],io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw=tty({monsters:[[11,10,'a']],msg:'Pick an object.'});else if(k==='6'){pos=[11,10];raw=tty({monsters:[[11,10,'a']],msg:'Pick an object.'});}else if(k==='.'){if(kind==='normal'){pos=[10,10];raw=tty({monsters:[[11,10,'a']],msg:'a        an ant or other insect (soldier ant)'});}else if(kind==='prompt')raw=tty({monsters:[[11,10,'a']],msg:'Really save? [yn]'});else if(kind==='changed')raw=tty({hp:58,monsters:[[11,10,'a']],msg:'soldier ant'});else raw='soldier ant';}}};const g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)}),f=await g.observe(),r=await g.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[11,10]}));assert.equal(r.verdict,kind==='normal'?'OBSERVED':'STOP');if(kind==='normal'){assert.equal(r.inspectionReceipt.variant,'verified_normal_after_selection');assert.equal(r.inspectionReceipt.identityVerified,false);}else assert.equal(r.requiresReconcile,true);assert.deepEqual(keys,[';','6','.']);}});
