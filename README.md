@@ -2,7 +2,7 @@
 
 **Ensslin — The Autonomous NetHack Ascension Experiment**
 
-Version 3.2.0-rc2 · Agent harness · 2026-12-21
+Version 3.2.0-rc3 · Agent harness · 2026-12-21
 
 Goal: achieve a genuine NetHack ascension through Ensslin's autonomous operation on Hardfought, prioritizing survival and verifiable results. This repository is the durable agent memory, not a game save or an autonomous bot implementation.
 
