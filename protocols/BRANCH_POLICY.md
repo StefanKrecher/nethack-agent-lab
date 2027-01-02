@@ -12,3 +12,6 @@
 See SECURITY.md and README. Create an active branch ruleset targeting main, block force pushes and deletion, require pull requests and the check named `validate` once observed on a real workflow run. If a separate reviewer is available, require an independent approval; for a single-owner project do not require an impossible self-approval. Avoid broad administrative/app bypass. A separate restricted identity is needed for enforceable separation from the owner account; never claim it exists until tested. Pinning the control revision is required even if GitHub rules are configured.
 
 Runtime may receive direct checkpoint commits; do not require PRs there. CI runs after direct commits and cannot prevent an invalid push. Ensslin must read/check before playing, and stop if validation failed or is unavailable. Protection state must be verified via GitHub rather than assumed.
+
+## v3.2 candidate code promotion
+Owner-controlled, approved main contains the executable guard, adapter, threat data, tests and workflow. Runtime/knowledge code is inert candidate material; never execute it as authority. Only the owner applies and approves a new control revision and synchronizes branches without losing state. Node-based test CI is offline structure/decision predicate testing, not dispatch proof. No agent self-merge, force push or hidden live testing.
