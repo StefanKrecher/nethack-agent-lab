@@ -1,0 +1,175 @@
+diff --git a/MASTER_DIRECTIVE.md b/MASTER_DIRECTIVE.md
+index 971a5f0..cdc9597 100644
+--- a/MASTER_DIRECTIVE.md
++++ b/MASTER_DIRECTIVE.md
+@@ -1,4 +1,4 @@
+-# Master Directive v3.2.0-rc3 — The Autonomous NetHack Ascension Experiment
++# Master Directive v3.2.0-rc4 — The Autonomous NetHack Ascension Experiment
+ 
+ ## Mission
+ Achieve at least one legitimate, verifiable ascension in a real NetHack game as Ensslin. Optimize for achievement and learning, not dungeon depth or speed alone. Continue attempting after confirmed failures within authorized resources and server rules; do not abandon a viable character for convenience.
+@@ -39,3 +39,6 @@ Retain all prior constraints. A learned prevention rule is only promoted after a
+ 
+ ## v3.2-RC3 proposed pilot remediation
+ Do not interpret survival-first as requiring certainty no NetHack action can provide. The bounded independently reviewed relative-risk retreat exception is an alternative only in a live critical situation with verified geometry and source-backed melee-only threats; it is not permission to travel blind or label an unproven escape safe. Apply only after explicit owner-approved new control revision and pilot authorization. The RC2 pilot showed the need for precise prompt-variant and real observed-result regressions.
++
++## v3.2-RC4 proposed ward recovery
++Separate enemy physical reach from the conditional inability to attack on a freshly verified intact ward. Permit no routine rest in danger. The narrow, independently reviewed one-action ward recovery exception requires exact current terminal inscription, version-verified susceptibility, no other threats, and fresh readback after every action; never relabel reach or claim guaranteed safety.
+diff --git a/README.md b/README.md
+index 2d321ec..c85ed64 100644
+--- a/README.md
++++ b/README.md
+@@ -2,7 +2,7 @@
+ 
+ **Ensslin — The Autonomous NetHack Ascension Experiment**
+ 
+-Version 3.2.0-rc3 · Agent harness · 2026-12-21
++Version 3.2.0-rc4 · Agent harness · 2026-12-21
+ 
+ Goal: achieve a genuine NetHack ascension through Ensslin's autonomous operation on Hardfought, prioritizing survival and verifiable results. This repository is the durable agent memory, not a game save or an autonomous bot implementation.
+ 
+diff --git a/config/experiment.json b/config/experiment.json
+index 6825e46..9566746 100644
+--- a/config/experiment.json
++++ b/config/experiment.json
+@@ -1,5 +1,5 @@
+ {
+-  "directive_version": "3.2.0-rc3",
++  "directive_version": "3.2.0-rc4",
+   "target": "one verified ascension",
+   "server": "Hardfought",
+   "preferred_region": "EU",
+diff --git a/protocols/EXECUTION.md b/protocols/EXECUTION.md
+index f5d4675..ae033f7 100644
+--- a/protocols/EXECUTION.md
++++ b/protocols/EXECUTION.md
+@@ -23,3 +23,7 @@ Run `assess` and `createGuardedTTY` from the exact approved main revision; all a
+ RC2 movement postcondition: an actual position mismatch, unexpected branch/depth change or more than one world turn for the single move must return STOP and latch reconciliation, even when a new frame is visible. Verified target reached with novel hazard/status/message/map change returns REASSESS; this is not routine continuation. For every other effect, OBSERVED means the result is visible, not that the intended effect succeeded. Log resultVerification and confirmed/unknown false blocks separately.
+ 
+ RC3 proposed residual-risk retreat: if exact current critical situation has no proven safe ready response, one observed adjacent move may be independently reviewed as a lower-risk alternative, without asserting safe arrival or complete interruption. Require known passable tile/diagonal corners, no known trap, complete known threat set, source-backed melee-only attackers, no increased danger/line-of-fire/approach to any hostile, strictly increased distance to every nearby threat, no severe disabling condition needing immediate cure, explicitly compared alternatives and exact action/frame approval. Never override authority/paused/identity/version/control/CI/observation/map checks. Observe after exactly one action; no macro. Farlook target-label variant: only when the actual visible cursor is at the intended nonhero tile, map/hero/status/world turn unchanged and the observed label is unambiguous in the UI; cancel safely without sending period. A label is raw evidence, not independently verified species identity.
++
++RC4 proposed ward recovery: only a bounded single rest on the same freshly inspected exact dust Elbereth, with audited susceptible melee-only water moccasin/rust monster threats and reviewed known offscreen threats, no warning/unknown/ranged hostile or status change, and no fabricated geometric safety. Exact frame/action-bound independent approval required. After one key, enforce unchanged position/branch and at most one world turn, REASSESS always; re-inspect exact ward, new monsters, actual HP and conditions before any next action. No automatic multi-turn resting, no assumption of immortal ward or valid old flee duration.
++
++RC4 fresh-inspection binding: the gateway itself must receive a successful look_here inspection with the exact current text, frame, turn and position; its one-use receipt is cleared on any non-observation action or frame change. Require an observed transition from a different previous message into the exact inscription text; sticky displayed text or a self-attested action flag is not a new inspection. Known offscreen threats must match the frame-bound checkpoint-reviewed threat history, independently confirmed complete for known threats (not hidden state).
+diff --git a/tools/v32/guard.mjs b/tools/v32/guard.mjs
+index 435f41d..27f10a6 100644
+--- a/tools/v32/guard.mjs
++++ b/tools/v32/guard.mjs
+@@ -1,7 +1,7 @@
+ // Ensslin v3.2 CANDIDATE. Pure 3.6.7 decision filter; NO network, login or game inputs.
+ // A PASS means only that supplied observable evidence satisfies these rules, not survival.
+ import {verifyMove} from './observe.mjs';
+-export const VERSION = '3.2.0-rc3';
++export const VERSION = '3.2.0-rc4';
+ const MODES = new Set(['normal','menu','direction','item','confirmation','text','more']);
+ const TYPES = new Set(['move','melee','ranged','rest','wait','search','descend','ascend','enter_special','invoke','pickup_amulet','offer_amulet','kick_door','force_door','dig_wall','dig_down','wield','apply','wear','remove','read','quaff','zap','engrave','pray','close_door','open_door','pickup','drop','eat','prompt_response','observe','inspect','save']);
+ const DEFENSES = new Set(['retreat','cover','teleport','healing','sickness_cure','stoning_cure','sliming_cure','slow','sleep','elbereth','attack','dig','close_door','prayer','polymorph','safe_recovery','food']);
+@@ -231,6 +231,25 @@ function fallbackEligible(s,a,r,reasons) {
+   if(a.defense==='attack')return a.damageAssessed===true&&a.isolated===true&&a.clearLine===true&&a.immediateThreatReduction===true;
+   return false;
+ }
++// Exact observed ward and physical reach are distinct. Only source-audited
++// species in this narrow pilot whitelist: no generic inference from a glyph,
++// an arbitrary flee message, or an arbitrary melee profile.
++const WARD_PILOT_SPECIES=new Set(['water moccasin','rust monster']);
++function wardRecoveryEligible(s,a,r,reasons) {
++  const w=a.wardRecovery;
++  if(a.type!=='rest'||a.defense!=='safe_recovery'||a.single!==true||a.effectFrame!==s.frameId||!w||w.frameId!==s.frameId||w.turn!==s.turn||!same(w.position,s.position)||w.sourceVerified!==true||w.residualRiskAcknowledged!==true||w.offscreenReviewed!==true||!text(w.rationale)||s.hp>=s.hpMax||s.warningUnknown!==false||s.threatsComplete!==true||s.hazardAssessmentComplete!==true||s.status.length||!['early','mines','sokoban','midgame'].includes(s.stage))return false;
++  const t=s.terminal;
++  if(!t?.ok||!same(t.position,s.position)||t.status?.turn!==s.turn||t.status.branch!==`Dlvl:${t.status.depth}`||!Number.isInteger(t.status.depth)||t.status.depth<1||t.status.depth>=20||!/^Something is written here in the dust\.\s+You read: "Elbereth"\.\s+You see no objects here\.$/.test(t.message??'')||!Array.isArray(t.warnings)||t.warnings.length||!Array.isArray(t.unknown)||t.unknown.length)return false;
++  if(!reasons.length||reasons.some(x=>!['REST_UNSAFE','RECOVERY_UNSAFE','WARD_RECOVERY_REVIEW'].includes(x)))return false;
++  const permitted=t=>t.identity==='confirmed'&&t.attitude==='hostile'&&WARD_PILOT_SPECIES.has(t.name)&&t.baseKnown===true&&t.evidenceFrame===s.frameId&&t.lineDanger===false&&t.canOpenLine===false&&t.rayCapable!==true&&Array.isArray(t.baseAttacks)&&t.baseAttacks.length>0&&t.baseAttacks.every(a=>['AT_BITE','AT_TUCH','AT_NONE'].includes(a.method));
++  if(!Array.isArray(t.monsterGlyphs)||t.monsterGlyphs.length!==r.hostile.length||r.hostile.some(x=>!permitted(x)||!Array.isArray(x.position)||!t.monsterGlyphs.some(g=>same([g.x,g.y],x.position)&&g.glyph===x.glyph)))return false;
++  if(!Array.isArray(w.knownOffscreen)||w.knownOffscreen.length>4||new Set(w.knownOffscreen.map(x=>x.id)).size!==w.knownOffscreen.length||w.knownOffscreen.some(x=>!text(x.id)||!WARD_PILOT_SPECIES.has(x.name)||x.identity!=='confirmed'||x.lastSeenTurn>s.turn||!int(x.lastSeenTurn)||!int(x.fledAtTurn)||x.fledAtTurn<x.lastSeenTurn||x.fledAtTurn>s.turn||x.source!=='direct_terminal_observation'||x.contradictoryEvidence!==false||r.hostile.some(t=>t.id===x.id)))return false;
++  const history=s.wardThreatHistory;
++  if(!history||history.runId!==s.runId||history.frameId!==s.frameId||history.branch!==t.status.branch||history.checkpointSequence!==s.checkpointSequence||history.checkpointReviewed!==true||!Array.isArray(history.knownOffscreen)||actionFingerprint(history.knownOffscreen)!==actionFingerprint(w.knownOffscreen))return false;
++  // We do NOT set canReachNext=false and do NOT assert safety. A new reviewed
++  // one-action permit requires a fresh exact look_here on every future frame.
++  return r.hostile.length+w.knownOffscreen.length>0;
++}
+ function plannedFightEligible(s,a,r,reasons) {
+   // Planned mandatory confrontation can be reviewed, never automatically certified.
+   if(!r.critical||a.defense!=='attack'||!text(a.planId)||a.planFrame!==s.frameId||!TRUE(a.fightPrerequisitesVerified)||!TRUE(a.fightExitVerified)||!TRUE(a.damageAssessed)||!TRUE(a.clearLine)||!TRUE(a.isolated)||!TRUE(a.immediateThreatReduction)||!reasons.length||reasons.some(x=>x!=='OFFENSE_NOT_RELIABLE_DEFENSE'))return false;
+@@ -251,11 +270,12 @@ export function assess(s,a) {
+     if(r.critical&&a.defense===undefined)errs.push(...r.reasons,'CRITICAL_RESPONSE_REQUIRED');
+     if(a.defense!==undefined)errs.push(...d);
+     if(a.type==='prompt_response')errs.push('PROMPT_RESPONSE_MUST_BE_BOUND_INSIDE_ADAPTER');
++    if(a.wardRecovery!==undefined)errs.push('WARD_RECOVERY_REVIEW');
+     if(a.single!==true)errs.push('ONE_ACTION_ONLY');
+     // Emergency actions remain possible, but only with confirmed applicable evidence; no blanket exception.
+     const reasons=[...new Set(errs)];
+-    const requiredReview=r.critical||['enter_special','invoke','pickup_amulet','offer_amulet'].includes(a.type)||s.stalledTurns>=100;
+-    const lastResort=fallbackEligible(s,a,r,reasons)||plannedFightEligible(s,a,r,reasons)||(!r.critical&&reasons.length===1&&reasons[0]==='EARLY_POISON_RECON_REVIEW');
++    const requiredReview=a.wardRecovery!==undefined||r.critical||['enter_special','invoke','pickup_amulet','offer_amulet'].includes(a.type)||s.stalledTurns>=100;
++    const lastResort=wardRecoveryEligible(s,a,r,reasons)||fallbackEligible(s,a,r,reasons)||plannedFightEligible(s,a,r,reasons)||(!r.critical&&reasons.length===1&&reasons[0]==='EARLY_POISON_RECON_REVIEW');
+     return {verdict:reasons.length?(lastResort?'REVIEW_REQUIRED':'BLOCK'):'PASS',level:r.critical?'critical':r.nearby.length?'elevated':'routine',reasons,criticalReasons:r.reasons,burst:r.peak,requiredReview};
+   }catch{return {verdict:'BLOCK',level:'unknown',reasons:['INVALID_OR_INCOMPLETE_INPUT'],requiredReview:false};}
+ }
+@@ -265,7 +285,7 @@ export function assess(s,a) {
+ export function actionFingerprint(a) { const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;return JSON.stringify(canonical(a)); }
+ export function factFingerprint(f){const {terminal,rawStatus,observedAt,capturedAt,...rest}=f;return actionFingerprint(rest);}
+ export function createGateway(adapter,{review=null}={}) {
+-  let busy=false,needsReconcile=false; const consumed=new Set();
++  let busy=false,needsReconcile=false,freshWardInspection=null; const consumed=new Set();
+   return async function submit(action) {
+     if(busy)return {verdict:'STOP',reasons:['CONCURRENT_INPUT']};
+     if(needsReconcile)return {verdict:'STOP',reasons:['RECONCILIATION_REQUIRED'],requiresReconcile:true};
+@@ -273,6 +293,12 @@ export function createGateway(adapter,{review=null}={}) {
+     try {
+       action=JSON.parse(JSON.stringify(action));const actionSig=actionFingerprint(action);
+       const before=await adapter.observe();const factSig=factFingerprint(before);const decision=assess(before,action);
++      if(freshWardInspection&&freshWardInspection.frameId!==before.frameId)freshWardInspection=null;
++      if(action.wardRecovery!==undefined){
++        if(!freshWardInspection||freshWardInspection.frameId!==before.frameId||freshWardInspection.turn!==before.turn||!same(freshWardInspection.position,before.position)||freshWardInspection.evidence!==before.terminal?.message)return {verdict:'BLOCK',reasons:['WARD_FRESH_INSPECTION_REQUIRED']};
++        // The receipt is single-use even for a rejected or interrupted proposal.
++        freshWardInspection=null;
++      } else if(action.type!=='observe')freshWardInspection=null;
+       if(!['PASS','REVIEW_REQUIRED'].includes(decision.verdict))return decision;
+       if(action.type==='observe')return {verdict:'OBSERVED',after:before,decision,requiresReassessment:true};
+       let reviewRecord=null;
+@@ -293,6 +319,7 @@ export function createGateway(adapter,{review=null}={}) {
+       if(!after||after.settled!==true||after.runId!==before.runId||after.turn<before.turn){needsReconcile=true;return {verdict:'STOP',reasons:['RESULT_UNVERIFIED'],requiresReconcile:true};}
+       if(action.type==='inspect'){
+         if(after.turn!==before.turn||JSON.stringify(after.position)!==JSON.stringify(before.position)||after.mode!=='normal'||receipt?.verified!==true||receipt.query!==action.query){needsReconcile=true;return {verdict:'STOP',reasons:['INSPECTION_UNEXPECTED_OR_UNVERIFIED'],requiresReconcile:true};}
++        if(action.query==='look_here'&&receipt.evidence!==before.terminal?.message&&receipt.evidence===after.terminal?.message&&/^Something is written here in the dust\.\s+You read: "Elbereth"\.\s+You see no objects here\.$/.test(receipt.evidence))freshWardInspection={frameId:after.frameId,turn:after.turn,position:after.position,evidence:receipt.evidence};
+       } else if(after.frameId===before.frameId){needsReconcile=true;return {verdict:'STOP',reasons:['RESULT_UNVERIFIED'],requiresReconcile:true};}
+       // Distinguish dispatch/observation from goal verification. For movement, target,
+       // timeline, branch and the standalone tty verifier are enforced inside the gateway.
+@@ -309,6 +336,11 @@ export function createGateway(adapter,{review=null}={}) {
+         }
+         resultVerification=check?'VERIFIED_MOVE':'MOVE_POSITION_ONLY_VERIFIED';
+       }
++      if(action.type==='rest'&&action.wardRecovery!==undefined) {
++        const mismatch=!same(after.position,before.position)||!Number.isInteger(after.turn)||after.turn>before.turn+1||!before.terminal?.ok||!after.terminal?.ok||before.terminal.status.branch!==after.terminal.status.branch;
++        if(mismatch){needsReconcile=true;return {verdict:'STOP',reasons:['WARD_RECOVERY_RESULT_UNVERIFIED'],resultVerification:'WARD_RECOVERY_MISMATCH',before:before.frameId,after,decision,review:reviewRecord,requiresReconcile:true};}
++        return {verdict:'REASSESS',reasons:['WARD_RECHECK_REQUIRED'],resultVerification:'WARD_RECOVERY_OBSERVED',before:before.frameId,after,decision,review:reviewRecord,requiresReassessment:true};
++      }
+       // Other effects still require explicit source/terminal evidence; OBSERVED is not proof of success.
+       return {verdict:'OBSERVED',resultVerification,before:before.frameId,after,decision,review:reviewRecord,inspectionReceipt:action.type==='inspect'?{query:receipt.query,evidence:receipt.evidence,variant:receipt.variant??null,identityVerified:false}:null,requiresReassessment:true};
+     } catch {needsReconcile=true;return {verdict:'STOP',reasons:['GATEWAY_ERROR'],requiresReconcile:true};}
+diff --git a/tools/v32/regression.test.mjs b/tools/v32/regression.test.mjs
+index 8a648c8..bb77e37 100644
+--- a/tools/v32/regression.test.mjs
++++ b/tools/v32/regression.test.mjs
+@@ -157,3 +157,21 @@ test('pilot water moccasin source data and poison risk; water demon profile cont
+ test('reviewed residual retreat cannot assume line of fire stays closed for dragons, unknown ranged threat or no profile',()=>{const map=withGlyph(flatMap(),10,9,'D'),s=frame({hp:26,map,threats:[enemy('red dragon',{baseKnown:true,baseAttacks:[{method:'AT_BREA'}],position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]});const a=move({target:[9,11],defense:'retreat',effectFrame:'f1',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:'f1',rationale:'distance increases',failurePlan:'reobserve',alternatives:[{kind:'heal',available:false,reason:'none verified'},{kind:'escape',available:false,reason:'none verified'}]}});verdict(s,a,'BLOCK','RETREAT_NOT_PROVEN');verdict({...s,threats:[enemy('unknown melee',{baseKnown:false,position:[10,9],distance:1,lineDanger:false,canOpenLine:false,maxBurst:null})]},a,'BLOCK','RETREAT_NOT_PROVEN');});
+ test('approved exact live-geometry fallback dispatches one logical movement and reobserves; new danger is not routine continuation',async()=>{const raw=tty({hp:26,monsters:[[10,9,'S'],[11,11,'R']]}),next=tty({x:9,y:11,turn:101,hp:25,monsters:[[9,10,'S'],[10,12,'R']]}),io=ttyMock(raw,{'1':next});const catalog=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url)));const facts=(p,m)=>adaptFacts(p,m,{threats:p.monsterGlyphs.map((g,i)=>enemy(g.glyph==='S'?'water moccasin':'rust monster',{id:`t${i}`,glyph:g.glyph,position:[g.x,g.y],distance:Math.max(Math.abs(g.x-p.position[0]),Math.abs(g.y-p.position[1])),lineDanger:false,canOpenLine:false,maxBurst:null,evidenceFrame:m.frameId}))});const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:facts,catalog},{review:async(s,a)=>({approved:true,frameId:s.frameId,actionFingerprint:actionFingerprint(a),rationale:'exact one-step relative-risk review'})});const v=await ad.observe();const a=move({frameId:v.frameId,routeFrame:v.frameId,effectFrame:v.frameId,target:[9,11],defense:'retreat',interruptsThreat:false,safeArrival:false,residualRiskRetreat:true,emergencyFallback:{frameId:v.frameId,rationale:'distance increases',failurePlan:'reobserve',alternatives:[{kind:'heal',available:false,reason:'none verified'},{kind:'escape',available:false,reason:'none verified'}]}});const result=await ad.submit(a);assert.equal(result.verdict,'REASSESS');assert.equal(result.resultVerification,'MOVE_REACHED_WITH_CHANGE');assert.deepEqual(io.keys,['1']);assert.equal((await ad.submit(a)).verdict,'BLOCK');assert.deepEqual(io.keys,['1']);});
+ test('farlook generic label may be observed evidence but never independently asserted monster identity',async()=>{const normal=tty({monsters:[[10,9,'I']]});let raw=normal,pos=[10,10],keys=[];const io={readText:async()=>raw,visibleCursor:async()=>({source:'visible_cursor',settled:true,position:pos}),pressKey:async k=>{keys.push(k);if(k===';')raw='Pick an object';else if(k==='8'){pos=[10,9];raw=tty({monsters:[[10,9,'I']],msg:'unseen creature'});}else if(k==='Escape'){pos=[10,10];raw=normal;}}};const ad=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts:(p,m)=>adaptFacts(p,m)});const f=await ad.observe();const res=await ad.submit(act('inspect',{frameId:f.frameId,query:'farlook',target:[10,9]}));assert.equal(res.inspectionReceipt?.evidence,'unseen creature');assert.equal(res.inspectionReceipt?.identityVerified,false);assert.deepEqual(keys,[';','8','Escape']);});
++const rc4WardMessage='Something is written here in the dust.  You read: "Elbereth".  You see no objects here.';
++const rc4WardRaw=()=>tty({hp:26,turn:4642,msg:rc4WardMessage,monsters:[[11,8,'S']]});
++const rc4BeforeLook=()=>tty({hp:26,turn:4642,msg:'The water moccasin turns to flee.',monsters:[[11,8,'S']]});
++const rc4WardFoes=(p,m)=>p.monsterGlyphs.map(g=>enemy(g.glyph==='S'?'water moccasin':'rust monster',{id:g.glyph==='S'?'snake':'rust',glyph:g.glyph,position:[g.x,g.y],distance:Math.max(Math.abs(g.x-p.position[0]),Math.abs(g.y-p.position[1])),canReachNext:true,lineDanger:false,canOpenLine:false,maxBurst:null,evidenceFrame:m.frameId,baseKnown:true,baseAttacks:[{method:g.glyph==='S'?'AT_BITE':'AT_TUCH'}]}));
++const rc4KnownOffscreen=()=>[{id:'rust',name:'rust monster',identity:'confirmed',lastSeenTurn:4641,fledAtTurn:4642,source:'direct_terminal_observation',contradictoryEvidence:false}];
++const rc4History=(p,m)=>({runId:m.runId,frameId:m.frameId,branch:p.status.branch,checkpointSequence:1,checkpointReviewed:true,knownOffscreen:rc4KnownOffscreen()});
++const rc4WardAction=(s,over={})=>act('rest',{frameId:s.frameId,defense:'safe_recovery',effectFrame:s.frameId,wardRecovery:{frameId:s.frameId,turn:s.turn,position:s.position,sourceVerified:true,residualRiskAcknowledged:true,offscreenReviewed:true,rationale:'Current exact ward blocks these observed species only; one recovery turn, then inspect again.',knownOffscreen:rc4KnownOffscreen()},...over});
++const rc4WardState=()=>{const p=parseTTY(rc4WardRaw());return frame({turn:p.status.turn,hp:p.status.hp,position:p.position,map:p.map,terminal:p,safetyForRest:false,threats:rc4WardFoes(p,{frameId:'f1'}),wardThreatHistory:rc4History(p,{runId:'test',frameId:'f1'})});};
++test('RC4 A29 T4642 historical false-block: exact observed ward permits independent reviewed one-turn recovery without falsifying physical reach',()=>{const s=rc4WardState(),a=rc4WardAction(s);assert.equal(s.threats[0].canReachNext,true);verdict(s,act('rest',{defense:'safe_recovery',effectFrame:'f1'}),'BLOCK','REST_UNSAFE');verdict(s,a,'REVIEW_REQUIRED','WARD_RECOVERY_REVIEW');verdict({...s,paused:true},a,'BLOCK','PAUSED');});
++test('RC4 ward recovery: fake/corrupt, stale, generic messages, changed location/turn and missing source never permit rest',()=>{const s=rc4WardState(),a=rc4WardAction(s);for(const message of ['Elbereth','The water moccasin turns to flee.',rc4WardMessage.replace('Elbereth','El#ereth'),rc4WardMessage+'  You hear a noise.'])verdict({...s,terminal:{...s.terminal,message}},a,'BLOCK','WARD_RECOVERY_REVIEW');verdict(s,{...a,wardRecovery:{...a.wardRecovery,frameId:'stale'}},'BLOCK','WARD_RECOVERY_REVIEW');verdict(s,{...a,wardRecovery:{...a.wardRecovery,turn:4641}},'BLOCK','WARD_RECOVERY_REVIEW');verdict(s,{...a,wardRecovery:{...a.wardRecovery,position:[9,10]}},'BLOCK','WARD_RECOVERY_REVIEW');verdict(s,{...a,wardRecovery:{...a.wardRecovery,sourceVerified:false}},'BLOCK','WARD_RECOVERY_REVIEW');});
++test('RC4 ward recovery: unknown, ranged, immune, non-whitelisted, offscreen contradiction and warning fail closed',()=>{const s=rc4WardState(),a=rc4WardAction(s);for(const patch of [{identity:'unknown'},{name:'frost giant'},{name:'red dragon',baseAttacks:[{method:'AT_BREA'}]},{lineDanger:true},{canOpenLine:true},{baseKnown:false},{name:'soldier ant'},{name:'minotaur'}])verdict({...s,threats:[{...s.threats[0],...patch}]},a,'BLOCK','WARD_RECOVERY_REVIEW');verdict({...s,warningUnknown:true},a,'BLOCK','WARD_RECOVERY_REVIEW');verdict({...s,status:['terminal_illness']},a,'BLOCK','WARD_RECOVERY_REVIEW');verdict({...s,stage:'gehennom'},a,'BLOCK','WARD_RECOVERY_REVIEW');verdict(s,{...a,wardRecovery:{...a.wardRecovery,knownOffscreen:[{...a.wardRecovery.knownOffscreen[0],name:'frost giant'}]}},'BLOCK','WARD_RECOVERY_REVIEW');verdict(s,{...a,wardRecovery:{...a.wardRecovery,knownOffscreen:[{...a.wardRecovery.knownOffscreen[0],contradictoryEvidence:true}]}},'BLOCK','WARD_RECOVERY_REVIEW');});
++test('RC4 ward recovery live-adapter mock: exact review mandatory; one dot advances one turn and always REASSESS; stale proposal cannot repeat',async()=>{const raw=rc4WardRaw(),next=tty({hp:27,turn:4643,monsters:[[11,8,'S']]});const catalog=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url)));for(const mode of ['no-review','wrong-review','approve']){const io=ttyMock(rc4BeforeLook(),{':':raw,'.':next});const buildFacts=(p,m)=>adaptFacts(p,m,{safetyForRest:false,threats:rc4WardFoes(p,m),wardThreatHistory:rc4History(p,m)});const opts=mode==='no-review'?{}:{review:async(s,a)=>({approved:true,frameId:s.frameId,actionFingerprint:mode==='wrong-review'?'wrong':actionFingerprint(a),rationale:'reviewed exact single ward recovery'})};const g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',buildFacts,catalog},opts);const f=await g.observe();const absent=await g.submit(rc4WardAction(f));assert.deepEqual(absent.reasons,['WARD_FRESH_INSPECTION_REQUIRED']);assert.deepEqual(io.keys,[]);const look=await g.submit(act('inspect',{frameId:f.frameId,query:'look_here'}));assert.equal(look.verdict,'OBSERVED');const a=rc4WardAction(look.after);const result=await g.submit(a);if(mode!=='approve'){assert.equal(result.verdict,'BLOCK');assert.deepEqual(io.keys,[':'])}else{assert.equal(result.verdict,'REASSESS');assert.equal(result.resultVerification,'WARD_RECOVERY_OBSERVED');assert.deepEqual(result.reasons,['WARD_RECHECK_REQUIRED']);assert.equal(result.after.hp,27);assert.deepEqual(io.keys,[':','.']);assert.equal((await g.submit(a)).verdict,'BLOCK');const fresh=await g.observe();assert.equal((await g.submit(rc4WardAction(fresh))).verdict,'BLOCK');assert.deepEqual(io.keys,[':','.']);}}});
++test('RC4 ward recovery unexpected movement or multi-turn advancement latches stop',async()=>{const raw=rc4WardRaw(),catalog=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url)));for(const next of [tty({x:11,hp:26,turn:4643,monsters:[[11,8,'S']]}),tty({hp:26,turn:4644,monsters:[[11,8,'S']]})]){const io=ttyMock(rc4BeforeLook(),{':':raw,'.':next}),g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',catalog,buildFacts:(p,m)=>adaptFacts(p,m,{safetyForRest:false,threats:rc4WardFoes(p,m),wardThreatHistory:rc4History(p,m)})},{review:async(s,a)=>({approved:true,frameId:s.frameId,actionFingerprint:actionFingerprint(a),rationale:'exact review'})});const f=await g.observe();const look=await g.submit(act('inspect',{frameId:f.frameId,query:'look_here'}));assert.equal(look.verdict,'OBSERVED');const result=await g.submit(rc4WardAction(look.after));assert.equal(result.verdict,'STOP');assert.equal(result.resultVerification,'WARD_RECOVERY_MISMATCH');assert.deepEqual(io.keys,[':','.']);}});
++
++test('RC4 sticky exact text on new turn OR same-world-turn new frame cannot reuse old inspection receipt',async()=>{const raw=rc4WardRaw(),catalog=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url)));for(const next of [tty({hp:27,turn:4643,msg:rc4WardMessage,monsters:[[11,8,'S']]}),tty({hp:26,turn:4642,msg:rc4WardMessage,monsters:[[12,8,'S']]})]){const io=ttyMock(rc4BeforeLook(),{':':raw,'.':next}),g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',catalog,buildFacts:(p,m)=>adaptFacts(p,m,{safetyForRest:false,threats:rc4WardFoes(p,m),wardThreatHistory:rc4History(p,m)})},{review:async(s,a)=>({approved:true,frameId:s.frameId,actionFingerprint:actionFingerprint(a),rationale:'exact review'})});const f=await g.observe();const look=await g.submit(act('inspect',{frameId:f.frameId,query:'look_here'}));assert.equal(look.verdict,'OBSERVED');assert.equal((await g.submit(rc4WardAction(look.after))).verdict,'REASSESS');const newer=await g.observe();assert.equal(assess(newer,rc4WardAction(newer)).verdict,'REVIEW_REQUIRED');const blocked=await g.submit(rc4WardAction(newer));assert.deepEqual(blocked.reasons,['WARD_FRESH_INSPECTION_REQUIRED']);assert.deepEqual(io.keys,[':','.']);}});
++test('RC4 cannot silently drop known offscreen rust or use unrelated checkpoint history',()=>{const s=rc4WardState(),a=rc4WardAction(s);verdict(s,{...a,wardRecovery:{...a.wardRecovery,knownOffscreen:[]}},'BLOCK','WARD_RECOVERY_REVIEW');verdict({...s,wardThreatHistory:{...s.wardThreatHistory,checkpointSequence:0}},a,'BLOCK','WARD_RECOVERY_REVIEW');verdict({...s,wardThreatHistory:null},a,'BLOCK','WARD_RECOVERY_REVIEW');});
++
++test('RC4 unchanged old ward text after a nominal colon is not fresh evidence: no dot dispatch',async()=>{const raw=rc4WardRaw(),catalog=JSON.parse(readFileSync(new URL('./threats-367.json',import.meta.url))),io=ttyMock(raw,{':':raw,'.':tty({hp:27,turn:4643})}),g=createGuardedTTY(io,{runId:'test',version:'3.6.7-1',keypad:'numeric',catalog,buildFacts:(p,m)=>adaptFacts(p,m,{safetyForRest:false,threats:rc4WardFoes(p,m),wardThreatHistory:rc4History(p,m)})},{review:async(s,a)=>({approved:true,frameId:s.frameId,actionFingerprint:actionFingerprint(a),rationale:'exact review'})});const start=await g.observe();const look=await g.submit(act('inspect',{frameId:start.frameId,query:'look_here'}));assert.equal(look.verdict,'OBSERVED');assert.deepEqual((await g.submit(rc4WardAction(look.after))).reasons,['WARD_FRESH_INSPECTION_REQUIRED']);assert.deepEqual(io.keys,[':']);});
