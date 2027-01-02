@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3540,
+  "sequence": 3541,
   "run_id": "attempt-29",
-  "status": "paused",
-  "observed_at": "2027-01-02T17:01:16.128Z",
-  "checkpointed_at": "2027-01-02T17:01:16.128Z",
-  "base_revision": "eed55aead2cb6efe9cd77d18a8dd47c8a7e1325a",
+  "status": "active",
+  "observed_at": "2027-01-02T17:16:04.566Z",
+  "checkpointed_at": "2027-01-02T17:16:04.566Z",
+  "base_revision": "e0c36bbd95eb91fa87c5d0cf9b7b9f8732a9b04b",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -433,8 +433,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "RC3 pilot paused safely at genuine guard recovery blocker. Character alive on verified exact Elbereth with both dangerous foes observed fleeing; preserve current save. Pilot absolute cap T5639, 3 cumulative world turns used (RC2+RC3).",
-  "next_action": "PAUSED T4642 D9 x60,12 HP26/59 AC1. Guarded look_here exact Elbereth on tile, no objects, water moccasin x61,10 fleeing, rust offscreen not dead. Source-backed independent adviser supports one passive recovery turn on this ward, but RC3 rejects REST_UNSAFE/RECOVERY_UNSAFE because physical reach and effective attack blocked by ward are not separate. Do not falsify canReachNext or move off ward into worse risk. Candidate separate ward-protected recovery guard needed, exact frame/readback, known susceptible melee-only set and one turn then verify ward. Native S save y confirmed, launcher Resume [nh367-hdf] same account. No schedule.",
+  "objective": "RC4 authorized bounded pilot, absolute cap T5639. Recover on exact verified ward using one independently reviewed action after fresh gateway inspection, then recheck actual state.",
+  "next_action": "T4642 restored exact D9 [60,12], HP26/59 AC1, exact Elbereth welcome message, snake [61,10], rust offscreen not dead, no current status. Fresh guarded look_here must observe exact message transition for new RC4 receipt. Review known offscreen rust from CP3540 and use exact risk-based one action.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1030,6 +1030,12 @@
       "observed_at": "2027-01-02T17:01:16.128Z",
       "turn": 4642,
       "summary": "Guarded look_here VERIFIED_INSPECTION at T4642: 'Something is written here in the dust. You read: \"Elbereth\". You see no objects here.' (frame attempt-29:76af5ad8:4642), both previously fled, same HP26. Source 3.6.7 monmove.c distfleeck onscary updates scared/rechecks after m_move, skips mattacku when scared; engrave.c strict sengr_at; adviser supports one bounded passive recovery, not false geometry. Exact assess rest safe_recovery BLOCK REST_UNSAFE/RECOVERY_UNSAFE, critical POISON_CONTACT/UNKNOWN_BURST/LOW_HP; physically capable snake dist2 cannot be marked canReachNext=false solely due ward. No rest input or bypass; native S prompt Really save [yn] y, same Ensslin launcher Resume [nh367-hdf] confirms save. Pilot RC3 +2 turns, cumulative +3; no HP loss, q unused, no permanent automation."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T17:16:04.566Z",
+      "turn": 4642,
+      "summary": "Owner authorized RC4 pinned reviewed patch ea8881201bfcd1528bd54277a4d837cdb235b9c9 plus pilot continuation. PR5 main b3a62a4d5715e5cf338aea23f78058528a69d39d CI53330362845, PR6 runtime e0c36bbd95eb91fa87c5d0cf9b7b9f8732a9b04b CI53330414379, CP3540 blob unchanged, 77 Node/17 Python tests and independent exact patch review. Actual saved same Ensslin launcher nh367-hdf restored version banner 3.6.7-1; T4642 D9 x60,12 HP26/59 AC1, welcome reads exact Elbereth. Snake at61,10; rust still unseen (not dead). No world turn consumed. No automation."
     }
   ],
   "model_metadata": {
