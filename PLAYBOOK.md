@@ -19,3 +19,10 @@
 
 ## v3.1
 These tactics supplement, not replace, mandatory DECISION_GATES.md. Runtime candidate lessons require evidence and may not override approved control rules.
+
+## v3.2 active high-value rules
+- Before optional descent build basic armor, known nutrition, projectiles/pet substitute and actual return path. D8+ without PR requires bounded evidence-backed recon with a verified response and review; no repeated stagnant probes. Seek Minetown/shops/altar and Sokoban when adequate; identify prize before assuming reflection. Excalibur after eligible XL5 only under source-backed fountain safety.
+- Before named special levels verify actual depth/branch/edge, return route and version-specific kit; prioritize MR/reflection before Castle and reliable flayer countermeasures, water crossing and stoning plan before Medusa. No-teleport zones need a relevant alternative.
+- Before invocation/Amulet, require real ready and protected independent supplies: usable escape mechanisms rather than duplicate unknown charges, ready healing and deterministic disease cure plus protected reserve, immediately available uncurse, confirmed offensive control, and route-based nutrition with margin. First disease with Demogorgon critical regardless of HP. Never rely on horn/prayer/dust alone. Curse aura invalidates prior BUC until reverified; no wield/apply of stale cursed tool.
+- Exact Elbereth does not prevent rays, psychic damage or all spell attacks; dust can be corrupted even if input was correct. Fear/flash is not neutralization. Never force an unclassified locked door or dig around unknown shop boundary.
+- Keep an evidence-bound compact threat/route/resource packet. If high-risk action fails guard, choose safer objective, independently review an explicit residual-risk alternative only if warranted, not repeated uncertain inputs.
