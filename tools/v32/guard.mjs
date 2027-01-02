@@ -1,7 +1,7 @@
 // Ensslin v3.2 CANDIDATE. Pure 3.6.7 decision filter; NO network, login or game inputs.
 // A PASS means only that supplied observable evidence satisfies these rules, not survival.
 import {verifyMove} from './observe.mjs';
-export const VERSION = '3.2.0-rc3';
+export const VERSION = '3.2.0-rc4';
 const MODES = new Set(['normal','menu','direction','item','confirmation','text','more']);
 const TYPES = new Set(['move','melee','ranged','rest','wait','search','descend','ascend','enter_special','invoke','pickup_amulet','offer_amulet','kick_door','force_door','dig_wall','dig_down','wield','apply','wear','remove','read','quaff','zap','engrave','pray','close_door','open_door','pickup','drop','eat','prompt_response','observe','inspect','save']);
 const DEFENSES = new Set(['retreat','cover','teleport','healing','sickness_cure','stoning_cure','sliming_cure','slow','sleep','elbereth','attack','dig','close_door','prayer','polymorph','safe_recovery','food']);
@@ -231,6 +231,25 @@ function fallbackEligible(s,a,r,reasons) {
   if(a.defense==='attack')return a.damageAssessed===true&&a.isolated===true&&a.clearLine===true&&a.immediateThreatReduction===true;
   return false;
 }
+// Exact observed ward and physical reach are distinct. Only source-audited
+// species in this narrow pilot whitelist: no generic inference from a glyph,
+// an arbitrary flee message, or an arbitrary melee profile.
+const WARD_PILOT_SPECIES=new Set(['water moccasin','rust monster']);
+function wardRecoveryEligible(s,a,r,reasons) {
+  const w=a.wardRecovery;
+  if(a.type!=='rest'||a.defense!=='safe_recovery'||a.single!==true||a.effectFrame!==s.frameId||!w||w.frameId!==s.frameId||w.turn!==s.turn||!same(w.position,s.position)||w.sourceVerified!==true||w.residualRiskAcknowledged!==true||w.offscreenReviewed!==true||!text(w.rationale)||s.hp>=s.hpMax||s.warningUnknown!==false||s.threatsComplete!==true||s.hazardAssessmentComplete!==true||s.status.length||!['early','mines','sokoban','midgame'].includes(s.stage))return false;
+  const t=s.terminal;
+  if(!t?.ok||!same(t.position,s.position)||t.status?.turn!==s.turn||t.status.branch!==`Dlvl:${t.status.depth}`||!Number.isInteger(t.status.depth)||t.status.depth<1||t.status.depth>=20||!/^Something is written here in the dust\.\s+You read: "Elbereth"\.\s+You see no objects here\.$/.test(t.message??'')||!Array.isArray(t.warnings)||t.warnings.length||!Array.isArray(t.unknown)||t.unknown.length)return false;
+  if(!reasons.length||reasons.some(x=>!['REST_UNSAFE','RECOVERY_UNSAFE','WARD_RECOVERY_REVIEW'].includes(x)))return false;
+  const permitted=t=>t.identity==='confirmed'&&t.attitude==='hostile'&&WARD_PILOT_SPECIES.has(t.name)&&t.baseKnown===true&&t.evidenceFrame===s.frameId&&t.lineDanger===false&&t.canOpenLine===false&&t.rayCapable!==true&&Array.isArray(t.baseAttacks)&&t.baseAttacks.length>0&&t.baseAttacks.every(a=>['AT_BITE','AT_TUCH','AT_NONE'].includes(a.method));
+  if(!Array.isArray(t.monsterGlyphs)||t.monsterGlyphs.length!==r.hostile.length||r.hostile.some(x=>!permitted(x)||!Array.isArray(x.position)||!t.monsterGlyphs.some(g=>same([g.x,g.y],x.position)&&g.glyph===x.glyph)))return false;
+  if(!Array.isArray(w.knownOffscreen)||w.knownOffscreen.length>4||new Set(w.knownOffscreen.map(x=>x.id)).size!==w.knownOffscreen.length||w.knownOffscreen.some(x=>!text(x.id)||!WARD_PILOT_SPECIES.has(x.name)||x.identity!=='confirmed'||x.lastSeenTurn>s.turn||!int(x.lastSeenTurn)||!int(x.fledAtTurn)||x.fledAtTurn<x.lastSeenTurn||x.fledAtTurn>s.turn||x.source!=='direct_terminal_observation'||x.contradictoryEvidence!==false||r.hostile.some(t=>t.id===x.id)))return false;
+  const history=s.wardThreatHistory;
+  if(!history||history.runId!==s.runId||history.frameId!==s.frameId||history.branch!==t.status.branch||history.checkpointSequence!==s.checkpointSequence||history.checkpointReviewed!==true||!Array.isArray(history.knownOffscreen)||actionFingerprint(history.knownOffscreen)!==actionFingerprint(w.knownOffscreen))return false;
+  // We do NOT set canReachNext=false and do NOT assert safety. A new reviewed
+  // one-action permit requires a fresh exact look_here on every future frame.
+  return r.hostile.length+w.knownOffscreen.length>0;
+}
 function plannedFightEligible(s,a,r,reasons) {
   // Planned mandatory confrontation can be reviewed, never automatically certified.
   if(!r.critical||a.defense!=='attack'||!text(a.planId)||a.planFrame!==s.frameId||!TRUE(a.fightPrerequisitesVerified)||!TRUE(a.fightExitVerified)||!TRUE(a.damageAssessed)||!TRUE(a.clearLine)||!TRUE(a.isolated)||!TRUE(a.immediateThreatReduction)||!reasons.length||reasons.some(x=>x!=='OFFENSE_NOT_RELIABLE_DEFENSE'))return false;
@@ -251,11 +270,12 @@ export function assess(s,a) {
     if(r.critical&&a.defense===undefined)errs.push(...r.reasons,'CRITICAL_RESPONSE_REQUIRED');
     if(a.defense!==undefined)errs.push(...d);
     if(a.type==='prompt_response')errs.push('PROMPT_RESPONSE_MUST_BE_BOUND_INSIDE_ADAPTER');
+    if(a.wardRecovery!==undefined)errs.push('WARD_RECOVERY_REVIEW');
     if(a.single!==true)errs.push('ONE_ACTION_ONLY');
     // Emergency actions remain possible, but only with confirmed applicable evidence; no blanket exception.
     const reasons=[...new Set(errs)];
-    const requiredReview=r.critical||['enter_special','invoke','pickup_amulet','offer_amulet'].includes(a.type)||s.stalledTurns>=100;
-    const lastResort=fallbackEligible(s,a,r,reasons)||plannedFightEligible(s,a,r,reasons)||(!r.critical&&reasons.length===1&&reasons[0]==='EARLY_POISON_RECON_REVIEW');
+    const requiredReview=a.wardRecovery!==undefined||r.critical||['enter_special','invoke','pickup_amulet','offer_amulet'].includes(a.type)||s.stalledTurns>=100;
+    const lastResort=wardRecoveryEligible(s,a,r,reasons)||fallbackEligible(s,a,r,reasons)||plannedFightEligible(s,a,r,reasons)||(!r.critical&&reasons.length===1&&reasons[0]==='EARLY_POISON_RECON_REVIEW');
     return {verdict:reasons.length?(lastResort?'REVIEW_REQUIRED':'BLOCK'):'PASS',level:r.critical?'critical':r.nearby.length?'elevated':'routine',reasons,criticalReasons:r.reasons,burst:r.peak,requiredReview};
   }catch{return {verdict:'BLOCK',level:'unknown',reasons:['INVALID_OR_INCOMPLETE_INPUT'],requiredReview:false};}
 }
@@ -265,7 +285,7 @@ export function assess(s,a) {
 export function actionFingerprint(a) { const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;return JSON.stringify(canonical(a)); }
 export function factFingerprint(f){const {terminal,rawStatus,observedAt,capturedAt,...rest}=f;return actionFingerprint(rest);}
 export function createGateway(adapter,{review=null}={}) {
-  let busy=false,needsReconcile=false; const consumed=new Set();
+  let busy=false,needsReconcile=false,freshWardInspection=null; const consumed=new Set();
   return async function submit(action) {
     if(busy)return {verdict:'STOP',reasons:['CONCURRENT_INPUT']};
     if(needsReconcile)return {verdict:'STOP',reasons:['RECONCILIATION_REQUIRED'],requiresReconcile:true};
@@ -273,6 +293,12 @@ export function createGateway(adapter,{review=null}={}) {
     try {
       action=JSON.parse(JSON.stringify(action));const actionSig=actionFingerprint(action);
       const before=await adapter.observe();const factSig=factFingerprint(before);const decision=assess(before,action);
+      if(freshWardInspection&&freshWardInspection.frameId!==before.frameId)freshWardInspection=null;
+      if(action.wardRecovery!==undefined){
+        if(!freshWardInspection||freshWardInspection.frameId!==before.frameId||freshWardInspection.turn!==before.turn||!same(freshWardInspection.position,before.position)||freshWardInspection.evidence!==before.terminal?.message)return {verdict:'BLOCK',reasons:['WARD_FRESH_INSPECTION_REQUIRED']};
+        // The receipt is single-use even for a rejected or interrupted proposal.
+        freshWardInspection=null;
+      } else if(action.type!=='observe')freshWardInspection=null;
       if(!['PASS','REVIEW_REQUIRED'].includes(decision.verdict))return decision;
       if(action.type==='observe')return {verdict:'OBSERVED',after:before,decision,requiresReassessment:true};
       let reviewRecord=null;
@@ -293,6 +319,7 @@ export function createGateway(adapter,{review=null}={}) {
       if(!after||after.settled!==true||after.runId!==before.runId||after.turn<before.turn){needsReconcile=true;return {verdict:'STOP',reasons:['RESULT_UNVERIFIED'],requiresReconcile:true};}
       if(action.type==='inspect'){
         if(after.turn!==before.turn||JSON.stringify(after.position)!==JSON.stringify(before.position)||after.mode!=='normal'||receipt?.verified!==true||receipt.query!==action.query){needsReconcile=true;return {verdict:'STOP',reasons:['INSPECTION_UNEXPECTED_OR_UNVERIFIED'],requiresReconcile:true};}
+        if(action.query==='look_here'&&receipt.evidence!==before.terminal?.message&&receipt.evidence===after.terminal?.message&&/^Something is written here in the dust\.\s+You read: "Elbereth"\.\s+You see no objects here\.$/.test(receipt.evidence))freshWardInspection={frameId:after.frameId,turn:after.turn,position:after.position,evidence:receipt.evidence};
       } else if(after.frameId===before.frameId){needsReconcile=true;return {verdict:'STOP',reasons:['RESULT_UNVERIFIED'],requiresReconcile:true};}
       // Distinguish dispatch/observation from goal verification. For movement, target,
       // timeline, branch and the standalone tty verifier are enforced inside the gateway.
@@ -308,6 +335,11 @@ export function createGateway(adapter,{review=null}={}) {
           return {verdict:'REASSESS',reasons:[check.reason],resultVerification:'MOVE_REACHED_WITH_CHANGE',before:before.frameId,after,decision,review:reviewRecord,requiresReassessment:true};
         }
         resultVerification=check?'VERIFIED_MOVE':'MOVE_POSITION_ONLY_VERIFIED';
+      }
+      if(action.type==='rest'&&action.wardRecovery!==undefined) {
+        const mismatch=!same(after.position,before.position)||!Number.isInteger(after.turn)||after.turn>before.turn+1||!before.terminal?.ok||!after.terminal?.ok||before.terminal.status.branch!==after.terminal.status.branch;
+        if(mismatch){needsReconcile=true;return {verdict:'STOP',reasons:['WARD_RECOVERY_RESULT_UNVERIFIED'],resultVerification:'WARD_RECOVERY_MISMATCH',before:before.frameId,after,decision,review:reviewRecord,requiresReconcile:true};}
+        return {verdict:'REASSESS',reasons:['WARD_RECHECK_REQUIRED'],resultVerification:'WARD_RECOVERY_OBSERVED',before:before.frameId,after,decision,review:reviewRecord,requiresReassessment:true};
       }
       // Other effects still require explicit source/terminal evidence; OBSERVED is not proof of success.
       return {verdict:'OBSERVED',resultVerification,before:before.frameId,after,decision,review:reviewRecord,inspectionReceipt:action.type==='inspect'?{query:receipt.query,evidence:receipt.evidence,variant:receipt.variant??null,identityVerified:false}:null,requiresReassessment:true};
