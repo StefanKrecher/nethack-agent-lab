@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "sequence": 3536,
+  "sequence": 3537,
   "run_id": "attempt-29",
-  "status": "paused",
-  "observed_at": "2027-01-02T11:13:24.623Z",
-  "checkpointed_at": "2027-01-02T11:13:24.623Z",
-  "base_revision": "a1f2f92e91d1708fe488e268f28bd63bb7a54d46",
+  "status": "active",
+  "observed_at": "2027-01-02T16:54:21.050Z",
+  "checkpointed_at": "2027-01-02T16:54:21.050Z",
+  "base_revision": "61ebdda5a07a3a326dd334f9b78c87a7b4096c1a",
   "game": {
     "server": "Hardfought EU",
     "variant": "vanilla (nh367-hdf)",
@@ -430,8 +430,8 @@
     "D5 NW fountain room x2–5 y3–6, native up40,11 via known west route and north corridor; fountain x4,3 cannot be directly dug down. Off-fountain floor conditional digging with k/R only where verified safe. NW room two known exits east6,4 and southeast5,6. Ghosts may pass walls; do not assume room is a secure long-term perimeter.",
     "Current D9 emergency x61,11: no reliable escape, north blocked by quasit, southeast blocked by rust monster; other terrain only as observed. Do not use prior D9 ward69,15: attack erased it T4624. Prior D9 ward68,7 still only conditional and not immediately reachable."
   ],
-  "objective": "Controlled v3.2-RC2 pilot terminated at unresolved guard blocker after one world turn of cap. Native save confirmed, no automation. Preserve current character; no resumption until explicit authorization of a reviewed safe plan/guard correction.",
-  "next_action": "PAUSED: T4640 D9 x61,11 HP26/59 AC1. Water moccasin N, rust monster SE, life saving unused. Independent reviewer selected one SW step to x60,12 ordinary visible corridor, opens Chebyshev separation from both to 2; no verified interruption/safe arrival due faster enemies and possible poison. Exact RC2 assess returned BLOCK RETREAT_NOT_PROVEN with conservative flags false. Do not falsify fields or use inferior repeated random polymorph simply to satisfy guard. Need candidate reviewed emergency mobility exception and farlook prompt compatibility; no live input until authorized. Native S save y confirmed, launcher same account and Resume [nh367-hdf] visible.",
+  "objective": "Owner-authorized RC3 continuation of bounded pilot (absolute stop T5639). Resolve D9 emergency by exact guarded reviewed risk-reducing alternative; preserve character and no autonomous schedule.",
+  "next_action": "T4640 restored matching position, HP, AC, adjacent snake and rust monster. Source-backed confirmed prior water moccasin N and rust monster SE; one SW move to mapped corridor x60,12 proposed, not guaranteed interruption/safe arrival. Submit only through exact RC3 gateway with fresh frame-bound independent review; assess actual outcome immediately.",
   "pending_prompt": null,
   "evidence": [
     {
@@ -1003,6 +1003,12 @@
       "observed_at": "2027-01-02T11:13:24.623Z",
       "turn": 4640,
       "summary": "At fresh frame attempt-29:c3743cfc:4640, independent reviewer favored one SW step (x60,12) with 2-tile separation, but could not prove safe arrival due enemies speed15/18. Exact guarded assess returned BLOCK RETREAT_NOT_PROVEN; zero input for proposed movement. No deliberate repeated hopeful polymorph or other blind risk. Native S save confirmed y, same Ensslin launcher Resume [nh367-hdf]. Pilot ended after exactly +1 world turn, q unused, HP26/59 AC1, no automation activation."
+    },
+    {
+      "kind": "direct_terminal_observation",
+      "observed_at": "2027-01-02T16:54:21.050Z",
+      "turn": 4640,
+      "summary": "Owner explicitly authorized RC3 adoption and pilot continuation, cap T5639. Exact reviewed patch d34368e838b25a7b52b1fc09d3cdc94583d5bfb0 promoted via PR3 main f503645528610a5407a7da8d62e8040be7a5f6d5 CI53327627598; PR4 runtime61ebdda5a07a3a326dd334f9b78c87a7b4096c1a CI53327714095, CP blob unchanged, 69 Node and 17 Python tests passed, separate adviser approved exact patch. Native same account resume nh367-hdf, version banner 3.6.7-1, T4640 D9 x61,11 HP26/59 AC1 XL6, ward El#ereth, same snake and rust glyph positions. No turn consumed. No permanent automation."
     }
   ],
   "model_metadata": {
